@@ -3,3 +3,4 @@ pillow>=10.0
 google-api-python-client>=2.100
 google-auth-oauthlib>=1.2
 anthropic>=0.40
+numpy>=1.26

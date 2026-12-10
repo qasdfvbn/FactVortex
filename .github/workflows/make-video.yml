@@ -1,0 +1,49 @@
+name: Make video
+
+on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload to YouTube after rendering"
+        type: boolean
+        default: false
+      id:
+        description: "Script id (blank = next in queue)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt
+      - name: Render${{ inputs.upload && ' and upload' || '' }}
+        run: python -m yt.run ${{ inputs.upload && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            output/*/video.mp4
+            output/*/thumbnail.png
+            output/*/meta.json
+          retention-days: 14
+      - name: Mark script as published
+        if: inputs.upload
+        run: |
+          git config user.name "Fact Vortex Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content
+          git commit -m "Published $(ls -t content/done | head -1)" || exit 0
+          git push

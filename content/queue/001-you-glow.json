@@ -1,0 +1,17 @@
+{
+  "id": "001-you-glow",
+  "title": "Your Body Glows in the Dark (1,000x Too Faint to See)",
+  "thumbnail_text": ["YOU", "GLOW"],
+  "beats": [
+    {"text": "You glow brightest at 4 pm, but almost nobody knows why.", "keyword": "YOU GLOW"},
+    {"text": "In 2009, scientists in Japan put volunteers in total darkness and filmed them with ultra-sensitive cameras.", "keyword": "TOTAL DARKNESS"},
+    {"text": "The cameras caught them glowing. Faint visible light, strongest around the cheeks and forehead.", "keyword": "VISIBLE LIGHT"},
+    {"text": "It comes from your metabolism. Chemical reactions inside your cells release tiny bursts of light.", "keyword": "METABOLISM"},
+    {"text": "And it follows your body clock. Dimmest around 10 am. Brightest around 4 pm.", "keyword": "4 PM"},
+    {"text": "So why can't you see it? It's about a thousand times too weak for the human eye.", "keyword": "1000x TOO WEAK"},
+    {"text": "Right now, in the dark, you're shining. Follow for one strange fact a day.", "keyword": "YOU SHINE"}
+  ],
+  "description": "Your body gives off real visible light — it's just about 1,000 times too faint for your eyes to see.\n\nIn 2009, researchers in Japan filmed volunteers in complete darkness with ultra-sensitive cameras and caught their bodies glowing, brightest on the face and peaking in the late afternoon. The light comes from chemical reactions in your metabolism.\n\nSource: Kobayashi, Kikuchi & Okamura (2009), \"Imaging of Ultraweak Spontaneous Photon Emission from Human Body Displaying Diurnal Rhythm\", PLoS ONE 4(7): e6256.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #facts #science #humanbody #didyouknow",
+  "tags": ["human body facts", "bioluminescence", "humans glow", "science facts", "biophotons", "fun facts", "facts", "shorts"],
+  "sources": ["https://doi.org/10.1371/journal.pone.0006256"]
+}
