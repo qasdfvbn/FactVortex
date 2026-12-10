@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FactVortex Uploader — YouTube upload automation for Fact Vortex</title>
+<meta name="description" content="FactVortex Uploader renders fact-checked Shorts and uploads them to the Fact Vortex YouTube channel via the YouTube Data API.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="img/logo.png" alt="Fact Vortex logo"><span>FactVortex <b>Uploader</b></span></a>
+<nav><a href="./" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<img src="img/logo.png" alt="Fact Vortex">
+<h1>FactVortex <span class="y">Uploader</span></h1>
+<p class="lead">An automation tool that renders short, fact-checked science videos and uploads them to the <strong>Fact Vortex</strong> YouTube channel using the official YouTube Data API.</p>
+<div class="cta">
+<a class="btn primary" href="https://www.youtube.com/channel/UCFZ1FbpH02mjXTMmGbLfNJQ">Visit the channel</a>
+<a class="btn" href="privacy.html">Privacy Policy</a>
+<a class="btn" href="terms.html">Terms of Service</a>
+</div>
+</section>
+
+<section>
+<h2>What it does</h2>
+<div class="grid">
+<div class="card"><div class="n">1</div><h3>Script</h3><p>Takes a reviewed, source-backed script from the channel&rsquo;s content queue.</p></div>
+<div class="card"><div class="n">2</div><h3>Voice &amp; sound</h3><p>Generates narration with text-to-speech and adds original, code-generated music and sound effects.</p></div>
+<div class="card"><div class="n">3</div><h3>Render</h3><p>Builds a vertical Short with animated captions and a matching thumbnail.</p></div>
+<div class="card"><div class="n">4</div><h3>Upload</h3><p>Uploads the finished video to the Fact Vortex channel with its title, description and tags.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Who uses it</h2>
+<p>FactVortex Uploader is a private tool operated by the owner of the Fact Vortex YouTube channel to publish to <strong>that channel only</strong>. It is not offered to the public and does not access anyone else&rsquo;s YouTube account.</p>
+<p>It runs on GitHub Actions. The owner authorizes it once through Google&rsquo;s OAuth consent screen; the resulting credentials are stored as encrypted GitHub Actions secrets and are never published.</p>
+</section>
+
+<section>
+<h2>Google permissions requested</h2>
+<div class="table-wrap"><table>
+<tr><th>Scope</th><th>Why it is needed</th></tr>
+<tr><td><code>youtube.upload</code></td><td>Upload the rendered videos and their thumbnails to the Fact Vortex channel.</td></tr>
+<tr><td><code>youtube.readonly</code></td><td>Confirm which channel is connected (channel name and public statistics) before uploading.</td></tr>
+</table></div>
+<p class="meta">Read exactly how this data is handled in the <a href="privacy.html">Privacy Policy</a>.</p>
+</section>
+
+</main>
+<footer><div class="wrap">
+<span>&copy; 2026 Fact Vortex. FactVortex Uploader is an independent project and is not affiliated with or endorsed by Google or YouTube.</span>
+<span><a href="./">Home</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="https://github.com/qasdfvbn/FactVortex">Source code</a></span>
+</div></footer>
+</body>
+</html>
