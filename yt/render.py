@@ -24,29 +24,27 @@ def _hex(c):
 
 # ---------------------------------------------------------------- timing ----
 def map_beats(beats, words):
-    """Give every beat a [start, end] using the TTS word timings."""
-    def norm(s):
-        return "".join(ch for ch in s.lower() if ch.isalnum())
+    """Give every beat a start time, aligning TTS words to beat text by characters."""
+    def norm(x):
+        return "".join(ch for ch in x.lower() if ch.isalnum())
 
-    flat = [norm(w["word"]) for w in words]
-    i = 0
-    spans = []
+    full, bounds = "", []
     for b in beats:
-        toks = [norm(t) for t in b["text"].split() if norm(t)]
-        start_i = i
-        for tok in toks:
-            # advance to the next matching word (tolerates TTS tokenisation)
-            j = i
-            while j < len(flat) and not (flat[j] and (flat[j] in tok or tok in flat[j])):
-                j += 1
-            if j < len(flat):
-                i = j + 1
-        end_i = max(start_i, i - 1)
-        spans.append((start_i, min(end_i, len(words) - 1)))
+        bounds.append(len(full))
+        full += norm(b["text"])
+    # character offset of each spoken word inside the full normalised script
+    offs, cur = [], 0
+    for w in words:
+        t = norm(w["word"])
+        pos = full.find(t, cur) if t else -1
+        if pos == -1 or pos - cur > 40:  # TTS spelled it differently: keep moving
+            pos = cur
+        offs.append(pos)
+        cur = pos + len(t)
     out = []
-    for k, (a, b) in enumerate(spans):
-        start = words[a]["start"] if k else 0.0
-        out.append({"start": start, "first": a, "last": b})
+    for k, start_char in enumerate(bounds):
+        idx = next((i for i, o in enumerate(offs) if o >= start_char), len(words) - 1)
+        out.append({"start": 0.0 if k == 0 else words[idx]["start"], "first": idx})
     return out
 
 
