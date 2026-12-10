@@ -1,0 +1,20 @@
+name: Check website links
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch the public pages
+        run: |
+          fail=0
+          for p in "" privacy.html terms.html; do
+            url="https://qasdfvbn.github.io/FactVortex/$p"
+            code=$(curl -sL -o page.html -w '%{http_code}' "$url")
+            title=$(grep -o '<title>[^<]*' page.html | head -1 | sed 's/<title>//')
+            echo "$code  $url  |  $title"
+            [ "$code" = "200" ] || fail=1
+          done
+          exit $fail
