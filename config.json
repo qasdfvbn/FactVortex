@@ -1,0 +1,28 @@
+{
+  "channel_name": "Mind Blown Daily",
+  "niche": "mind-blowing facts about science, space, nature, the human body and history",
+  "language": "en",
+  "format": "shorts",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "voice_rate": "+8%",
+  "music_volume": 0.08,
+  "palettes": [
+    ["#0f2027", "#2c5364"],
+    ["#1a002e", "#5b2a86"],
+    ["#141e30", "#243b55"],
+    ["#0b3d2e", "#1f7a5a"],
+    ["#3a0a0a", "#8e2d1e"],
+    ["#0a1f44", "#1565c0"]
+  ],
+  "accent": "#FFD400",
+  "upload": {
+    "privacy": "private",
+    "category_id": "27",
+    "made_for_kids": false,
+    "contains_synthetic_media": false,
+    "default_language": "en"
+  }
+}
