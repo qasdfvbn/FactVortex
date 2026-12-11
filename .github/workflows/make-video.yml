@@ -1,9 +1,13 @@
 name: Make video
 
 on:
-  # 3 Shorts a day (UTC): ~11:40am, 4:40pm and 7:40pm US Eastern time
+  # 5 Shorts a day (UTC) = 7:40am, 10:40am, 1:40pm, 4:40pm, 7:40pm US Eastern.
+  # Scheduled runs only happen while publishing.json says {"shorts": true}.
+  # It is false until the owner approves the cinematic test videos.
   schedule:
-    - cron: "40 16 * * *"
+    - cron: "40 12 * * *"
+    - cron: "40 15 * * *"
+    - cron: "40 18 * * *"
     - cron: "40 21 * * *"
     - cron: "40 0 * * *"
   workflow_dispatch:
@@ -24,7 +28,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: g
+        run: |
+          on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['shorts']).lower())")
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$on" = "true" ]; then echo go=true >> $GITHUB_OUTPUT; else echo go=false >> $GITHUB_OUTPUT; echo "Scheduled publishing is paused (publishing.json)"; fi
   make:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
