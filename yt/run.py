@@ -6,6 +6,7 @@
 """
 import argparse
 import json
+import re
 import os
 import shutil
 from pathlib import Path
@@ -19,10 +20,42 @@ QUEUE, DONE, OUT = ROOT / "content/queue", ROOT / "content/done", ROOT / "output
 CINEMATIC, FAILED = ROOT / "content/cinematic", ROOT / "content/failed"
 
 
+STOP = {"the", "a", "an", "is", "are", "of", "in", "on", "than", "and", "can", "your", "you", "it", "its",
+        "this", "that", "with", "to", "for", "from", "be", "has", "have", "how", "why", "what", "3", "three",
+        "as", "s", "their", "they", "hot", "hotter", "almost", "surface", "more", "times", "really", "actually"}
+
+
+def _words(title):
+    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if w not in STOP}
+
+
+def is_repeat(path):
+    """True when a script's topic is already published (same key words as a done title,
+    or an explicit matching "topic" field)."""
+    me = json.loads(path.read_text())
+    mw, mt = _words(me.get("id", "")[4:]) | _words(me.get("title", "")), me.get("topic")
+    for d in DONE.glob("*.json"):
+        if d.name == path.name:
+            continue
+        o = json.loads(d.read_text())
+        if mt and mt == o.get("topic"):
+            return True
+        sid, oid = _words(me.get("id", "")[4:]), _words(o.get("id", "")[4:])
+        if len(sid & oid) >= 2 and len(sid & oid) / min(len(sid), len(oid)) >= 0.75:
+            return True
+        ow = _words(o.get("title", ""))
+        if len(mw & ow) >= 2 and len(mw & ow) / min(len(mw), len(ow)) >= 0.6:
+            return True
+    return False
+
+
 def next_script(script_id=None):
     files = sorted(QUEUE.glob("*.json"))
     if not script_id:  # a topic with a cinematic version waits for it (unless that one failed)
         files = [f for f in files if not (CINEMATIC / f.name).exists()] or files
+        for f in [f for f in files if is_repeat(f)]:
+            park(f, "topic already published")
+        files = [f for f in files if f.exists()]
     if script_id:
         files = [f for f in files if f.stem == script_id]
     if not files:
@@ -78,6 +111,9 @@ def park(path: Path, why: str):
 def cinematic_next():
     done = {p.name for p in DONE.glob("*.json")}
     todo = [p for p in CINEMATIC.glob("*.json") if p.name not in done]
+    for p in [p for p in todo if is_repeat(p)]:
+        park(p, "topic already published")
+        todo.remove(p)
     return min(todo, key=lambda p: (json.loads(p.read_text()).get("priority", 1), p.name), default=None)
 
 

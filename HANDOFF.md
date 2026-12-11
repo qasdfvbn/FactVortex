@@ -38,3 +38,8 @@ GitHub runs a schedule as the account that last changed the cron lines. Commits 
 "Claude <noreply@anthropic.com>" map to an unrelated GitHub account, and the schedules never fired
 (2026-12-11). Any commit that changes a `cron:` line must be authored by the owner:
 `git -c user.name=qasdfvbn -c user.email=190007505+qasdfvbn@users.noreply.github.com commit ...`
+
+## Growth rules (2026-12-11)
+- yt/run.py `is_repeat`: a script whose topic is already in content/done is parked, never published twice.
+- Cinematic `priority`: 1 = animals/space (stronger on this channel), 2 = history/body/everyday topics (later).
+- The first shot's callout is fully visible from frame 0 (hook).

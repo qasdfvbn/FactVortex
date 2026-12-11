@@ -119,5 +119,6 @@
  "sources": [
   "USGS: Understanding plate motions",
   "BBC News (2020): Everest height announced"
- ]
+ ],
+ "priority": 2
 }

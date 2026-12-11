@@ -154,7 +154,8 @@ class KitDirector:
         spec = sh["spec"]
         since = t - sh["start"]
         d = max(0.5, sh["end"] - sh["start"])
-        self._callout(c, spec.get("callout"), since, d)
+        # the hook: the first shot's callout is fully on screen from the very first frame
+        self._callout(c, spec.get("callout"), since + (0.8 if k == 0 else 0.0), d + (0.8 if k == 0 else 0.0))
         for j, lab in enumerate(spec.get("labels", [])):
             key = (k, j)
             L = self.labels.get(key)
