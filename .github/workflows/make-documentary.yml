@@ -4,8 +4,7 @@ name: Make documentary
 # content/documentaries/ that is not yet in content/done/, only if publishing.json has
 # "documentaries": true, QC passes, and every storyboard visual module exists.
 on:
-  schedule:
-    - cron: '10 15 * * 0,4'
+  # Slots are started by slot-clock.yml (GitHub's cron never fired in this repo).
   workflow_dispatch:
     inputs:
       doc:

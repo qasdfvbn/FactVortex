@@ -4,12 +4,7 @@ on:
   # 5 Shorts a day (UTC) = 7:40am, 10:40am, 1:40pm, 4:40pm, 7:40pm US Eastern.
   # Scheduled runs only happen while publishing.json says {"shorts": true}.
   # It is false until the owner approves the cinematic test videos.
-  schedule:
-    - cron: '40 12 * * *'
-    - cron: '40 15 * * *'
-    - cron: '40 18 * * *'
-    - cron: '40 21 * * *'
-    - cron: '40 0 * * *'
+  # Slots are started by slot-clock.yml (GitHub's cron never fired in this repo).
   workflow_dispatch:
     inputs:
       upload:

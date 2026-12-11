@@ -1,0 +1,78 @@
+name: Slot clock
+
+# GitHub's cron never fired in this repository, so this workflow keeps the publishing
+# times itself: it sleeps until the next slot, starts "Make video" (or "Make documentary"),
+# then starts a fresh copy of itself for the following slot. Runs are free on public repos.
+# A push of this file (re)starts the chain and publishes one Short right away (catch-up).
+# The cron below only restarts the chain if it ever stops (one copy runs at a time).
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/slot-clock.yml"]
+  workflow_dispatch:
+    inputs:
+      catchup:
+        description: "Publish one Short now before waiting"
+        type: boolean
+        default: false
+  schedule:
+    - cron: '17 */6 * * *'
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: slot-clock
+  cancel-in-progress: true
+
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Catch-up Short
+        if: github.event_name == 'push' || inputs.catchup
+        run: |
+          if python3 -c "import json,sys;sys.exit(0 if json.load(open('publishing.json'))['shorts'] else 1)"; then
+            gh workflow run make-video.yml -R "$REPO" -f upload=true
+          fi
+      - name: Wait for the next slot
+        id: wait
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import datetime as dt, time
+          now = dt.datetime.now(dt.timezone.utc)
+          slots = []
+          for d in range(0, 3):
+              day = (now + dt.timedelta(days=d)).date()
+              for h in (0, 12, 15, 18, 21):
+                  slots.append((dt.datetime(day.year, day.month, day.day, h, 40, tzinfo=dt.timezone.utc), "short"))
+              if day.weekday() in (3, 6):  # Thursday, Sunday
+                  slots.append((dt.datetime(day.year, day.month, day.day, 15, 10, tzinfo=dt.timezone.utc), "documentary"))
+          t, kind = min((s for s in slots if s[0] > now + dt.timedelta(seconds=60)), key=lambda s: s[0])
+          wait = (t - now).total_seconds()
+          limit = 5 * 3600
+          if wait > limit:  # a job may not run longer than 6 h: hop and keep waiting
+              time.sleep(limit)
+              print("kind=none")
+          else:
+              time.sleep(wait)
+              print(f"kind={kind}")
+          EOF
+      - name: Start the slot
+        run: |
+          kind="${{ steps.wait.outputs.kind }}"
+          on() { python3 -c "import json,sys;sys.exit(0 if json.load(open('publishing.json'))['$1'] else 1)"; }
+          git pull -q || true
+          if [ "$kind" = short ] && on shorts; then gh workflow run make-video.yml -R "$REPO" -f upload=true; fi
+          if [ "$kind" = documentary ] && on documentaries; then gh workflow run make-documentary.yml -R "$REPO" -f upload=true; fi
+          echo "slot: $kind"
+      - name: Keep the clock running
+        if: success() || failure()   # not when cancelled by a newer copy (avoids ping-pong)
+        run: gh workflow run slot-clock.yml -R "$REPO"
