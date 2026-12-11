@@ -162,7 +162,8 @@ def channel_due(db, now, every_h=20):
 # ------------------------------------------------------------------ sources
 def make_sources(log=print):
     src, clients = {}, {}
-    if all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")):
+    from .yt_source import SECRETS
+    if all(os.environ.get(k) for k in SECRETS):
         from .yt_source import YouTube
         yt = YouTube()
         clients["youtube"] = yt
@@ -177,7 +178,7 @@ def make_sources(log=print):
             return got, miss
         src["youtube"] = youtube
     else:
-        log("[youtube] secrets missing: skipped")
+        log("[youtube] YT_ANALYTICS_* secrets missing: skipped")
     if os.environ.get("META_ACCESS_TOKEN"):
         from .meta_source import Facebook, Instagram
         g = Graph()
@@ -196,7 +197,7 @@ def channel_snapshot(clients, now):
         yt = clients["youtube"]
         try:
             c = yt.channel()
-            c.pop("uploads", None)
+            c.pop("uploads", None); c.pop("id", None)
             an, miss = yt.channel_analytics((now - timedelta(days=28)).date().isoformat())
             snap["youtube"] = {**c, **an, "unavailable": miss}
         except Exception as exc:
@@ -227,17 +228,43 @@ def check(clients, db, out=print):
         except Exception as e:
             row("YouTube", "token scopes", False, str(e)[:200])
         try:
+            from .yt_source import CHANNEL_ID
             c = yt.channel()
+            row("YouTube", "refresh token valid + channel match", c["id"] == CHANNEL_ID,
+                "token works; channel matches Fact Vortex" if c["id"] == CHANNEL_ID else
+                "token works but belongs to a DIFFERENT channel")
             row("YouTube", "Data API (views, likes, comments, subscribers)", True,
                 f"{c['subscribers']} subscribers, {c['videos']} videos, {c['views']} views")
         except Exception as e:
-            row("YouTube", "Data API", False, str(e)[:200])
+            row("YouTube", "refresh token / Data API", False, redact(e)[:200])
         ok = yt.can_analytics()
-        row("YouTube", "Analytics API (watch time, retention, geography, traffic, subs gained)", ok,
-            "available" if ok else "MISSING scope https://www.googleapis.com/auth/yt-analytics.readonly "
-                                   "(new refresh token needed) + 'YouTube Analytics API' enabled in Google Cloud")
+        row("YouTube", "Analytics API scope", ok,
+            "yt-analytics.readonly granted" if ok else "MISSING scope https://www.googleapis.com/auth/yt-analytics.readonly")
+        if ok:  # real queries: what the API actually returns today
+            start = (NOW() - timedelta(days=28)).date().isoformat()
+            ch, miss = yt.channel_analytics(start)
+            days = ch.get("daily", [])
+            tot = lambda k: sum(r.get(k, 0) or 0 for r in days)
+            row("YouTube", "channel analytics, last 28 days", bool(days),
+                f"{len(days)} days with data: views={tot('views')}, watch minutes={tot('estimatedMinutesWatched')}, "
+                f"subscribers gained={tot('subscribersGained')}, lost={tot('subscribersLost')}")
+            geo = ch.get("geography", [])
+            row("YouTube", "audience geography (top countries)", bool(geo),
+                ", ".join(f"{r['country']}={r['views']}" for r in geo[:6]) or f"no rows ({miss.get('geography', 'none yet')})")
+            src = ch.get("traffic_sources", [])
+            row("YouTube", "traffic sources", bool(src),
+                ", ".join(f"{r['insightTrafficSourceType']}={r['views']}" for r in src[:6]) or f"no rows ({miss.get('traffic_sources', 'none yet')})")
+            dated = [r for r in db["videos"].values() if r["platforms"].get("youtube", {}).get("published_at")]
+            best = min(dated, key=lambda r: r["platforms"]["youtube"]["published_at"], default=None)  # oldest: most data
+            if best:
+                pr = best["platforms"]["youtube"]
+                got, vmiss = yt.video_analytics(pr["post_id"], (pr.get("published_at") or "2026-12-01")[:10])
+                flat = {k: v for k, v in got.items() if not isinstance(v, list)}
+                row("YouTube", f"per-video analytics ({best['id']})", bool(flat),
+                    ", ".join(f"{k}={v}" for k, v in flat.items()) + (f"; retention points={len(got['retention'])}" if got.get("retention") else "")
+                    + ("; unavailable: " + "; ".join(f"{k}: {v}" for k, v in vmiss.items()) if vmiss else ""))
     else:
-        row("YouTube", "secrets", False, "YT_* secrets missing")
+        row("YouTube", "secrets", False, "YT_ANALYTICS_CLIENT_ID / _CLIENT_SECRET / _REFRESH_TOKEN missing")
     if "instagram" in clients:
         g = clients["instagram"].g
         try:

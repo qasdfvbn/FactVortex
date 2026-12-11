@@ -13,10 +13,16 @@ VIDEO_METRICS = ["views", "engagedViews", "estimatedMinutesWatched", "averageVie
                  "subscribersLost"]
 
 
+# Analytics uses its OWN OAuth client (read-only scopes), never the publishing credentials.
+SECRETS = ("YT_ANALYTICS_CLIENT_ID", "YT_ANALYTICS_CLIENT_SECRET", "YT_ANALYTICS_REFRESH_TOKEN")
+CHANNEL_ID = os.environ.get("YT_CHANNEL_ID", "UCFZ1FbpH02mjXTMmGbLfNJQ")
+
+
 def _creds():
     from google.oauth2.credentials import Credentials
-    return Credentials(token=None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
-                       client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+    return Credentials(token=None, refresh_token=os.environ["YT_ANALYTICS_REFRESH_TOKEN"],
+                       client_id=os.environ["YT_ANALYTICS_CLIENT_ID"],
+                       client_secret=os.environ["YT_ANALYTICS_CLIENT_SECRET"],
                        token_uri="https://oauth2.googleapis.com/token")
 
 
@@ -76,7 +82,7 @@ class YouTube:
     def channel(self):
         it = self.data.channels().list(part="statistics,contentDetails", mine=True).execute()["items"][0]
         s = it["statistics"]
-        return {"subscribers": int(s.get("subscriberCount", 0)), "views": int(s.get("viewCount", 0)),
+        return {"id": it["id"], "subscribers": int(s.get("subscriberCount", 0)), "views": int(s.get("viewCount", 0)),
                 "videos": int(s.get("videoCount", 0)),
                 "uploads": it["contentDetails"]["relatedPlaylists"]["uploads"]}
 
