@@ -32,6 +32,40 @@
    },
    "sha256": "b2d3d0c517a758d62cae01133bf45d0972841ecfc9afeaefe1c07ec19b9b99dc",
    "title": "This Food Never Spoils"
+  },
+  "006-sharks-older-than-trees": {
+   "created": "2026-12-11T21:47:50Z",
+   "id": "006-sharks-older-than-trees",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Sharks Are Older Than Trees\n\nThe earliest shark-like fish date to about 450 million years ago, while the first true trees (such as Archaeopteris) appeared around 385 million years ago. Sharks have survived all five mass extinctions, including the end-Cretaceous event that ended the non-avian dinosaurs. Saturn's rings may be much younger than the solar system (estimates range from about 100 million years to billions), and…\n\nHad you heard this before? Which sharks fact should we cover next?\n\n#Sharks #OceanFacts #Prehistoric",
+     "last_attempt": "2026-12-11T21:48:27Z",
+     "post_id": "1219789223951783",
+     "status": "published",
+     "updated": "2026-12-11T21:49:01Z",
+     "url": "https://www.facebook.com/reel/1219789223951783/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Sharks Are Older Than Trees 🤯\n\nThe earliest shark-like fish date to about 450 million years ago, while the first true trees (such as Archaeopteris) appeared around 385 million years ago. Sharks have survived all five mass extinctions, including the end-Cretaceous event that ended the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Sharks #OceanFacts #Prehistoric #Evolution #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-11T21:47:50Z",
+     "post_id": "18439950289199255",
+     "status": "published",
+     "updated": "2026-12-11T21:48:27Z",
+     "url": "https://www.instagram.com/reel/Dg0utKDydNS/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-11T21:47:50Z",
+     "post_id": "-0o3OJW97lI",
+     "status": "published",
+     "updated": "2026-12-11T21:47:50Z",
+     "url": "https://youtu.be/-0o3OJW97lI"
+    }
+   },
+   "sha256": "5c6bedcedcecad51eefcae0bdb8c93447d1d3a85ce83e9dbc5afaedc0c18ca46",
+   "title": "Sharks Are Older Than Trees"
   }
  }
 }

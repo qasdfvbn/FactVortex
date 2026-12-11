@@ -1,0 +1,209 @@
+{
+ "id": "006-sharks-older-than-trees",
+ "title": "Sharks Are Older Than Trees",
+ "narration": "Sharks have been around longer than trees. The first sharks appeared about 450 million years ago. The first real trees came roughly 60 million years later. Sharks have survived five mass extinctions, including the one that wiped out the dinosaurs. They were here before flowers, before dinosaurs, and before Saturn had its rings. Next time you see a shark, you're looking at a true survivor. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "OLDER THAN",
+  "TREES"
+ ],
+ "thumb_shot": 0,
+ "ambience": "ocean",
+ "shots": [
+  {
+   "scene": "sea.shark",
+   "args": {
+    "x0": -520,
+    "x1": 120,
+    "y": -40,
+    "L": 820,
+    "depth": 0.3
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "callout": [
+    "OLDER THAN",
+    "TREES"
+   ]
+  },
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "ocean",
+    "range": [
+     -470,
+     0
+    ],
+    "view": [
+     [
+      -520,
+      -330
+     ],
+     [
+      -520,
+      -330
+     ]
+    ],
+    "tick": 20,
+    "events": [
+     [
+      -450,
+      "450 MYA",
+      "shark"
+     ]
+    ]
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "callout": [
+    "450 MILLION",
+    "YEARS AGO"
+   ]
+  },
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "ocean",
+    "range": [
+     -470,
+     0
+    ],
+    "view": [
+     [
+      -520,
+      -330
+     ],
+     [
+      -520,
+      -330
+     ]
+    ],
+    "tick": 20,
+    "stagger": 0.0,
+    "events": [
+     [
+      -450,
+      "SHARKS",
+      "shark"
+     ],
+     [
+      -390,
+      "TREES",
+      "tree"
+     ]
+    ],
+    "span": [
+     -450,
+     -390,
+     "~60 MILLION YRS"
+    ],
+    "span_at": 0.3,
+    "alternate": false
+   },
+   "cam": "static",
+   "grade": "ocean",
+   "tr": "cut",
+   "callout": [
+    "THEN",
+    "TREES"
+   ]
+  },
+  {
+   "scene": "sea.extinctions",
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "shake": 1,
+   "callout": [
+    "5 MASS",
+    "EXTINCTIONS"
+   ]
+  },
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "ocean",
+    "range": [
+     -470,
+     0
+    ],
+    "view": [
+     [
+      -520,
+      -330
+     ],
+     [
+      -480,
+      -10
+     ]
+    ],
+    "tick": 50,
+    "stagger": 0.18,
+    "events": [
+     [
+      -450,
+      "SHARKS",
+      "shark"
+     ],
+     [
+      -230,
+      "DINOSAURS",
+      "dino"
+     ],
+     [
+      -130,
+      "FLOWERS",
+      "flower"
+     ],
+     [
+      -100,
+      "RINGS?",
+      "rings"
+     ]
+    ],
+    "label_size": 44
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "callout": [
+    "HERE BEFORE",
+    "ALL OF THEM"
+   ]
+  },
+  {
+   "scene": "sea.shark",
+   "args": {
+    "x0": 420,
+    "x1": 60,
+    "y": -60,
+    "L": 980,
+    "depth": 0.35
+   },
+   "cam": "crash",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "A TRUE",
+    "SURVIVOR"
+   ]
+  }
+ ],
+ "description": "The earliest shark-like fish date to about 450 million years ago, while the first true trees (such as Archaeopteris) appeared around 385 million years ago. Sharks have survived all five mass extinctions, including the end-Cretaceous event that ended the non-avian dinosaurs. Saturn's rings may be much younger than the solar system (estimates range from about 100 million years to billions), and flowering plants appeared about 130 million years ago.\n\nAnimated diagrams are simplified illustrations.",
+ "tags": [
+  "sharks",
+  "ocean facts",
+  "prehistoric",
+  "evolution",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "hashtags": "#shorts #sharks #ocean",
+ "sources": [
+  "Natural History Museum (London): Sharks — 450 million years of evolution",
+  "Smithsonian Ocean: Sharks",
+  "Stein et al. (2007), Nature: Archaeopteris and the first trees",
+  "NASA: Saturn's rings may be young (Cassini Grand Finale, Iess et al. 2019)"
+ ]
+}
