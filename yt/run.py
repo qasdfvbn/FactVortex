@@ -21,6 +21,8 @@ CINEMATIC, FAILED = ROOT / "content/cinematic", ROOT / "content/failed"
 
 def next_script(script_id=None):
     files = sorted(QUEUE.glob("*.json"))
+    if not script_id:  # a topic with a cinematic version waits for it (unless that one failed)
+        files = [f for f in files if not (CINEMATIC / f.name).exists()] or files
     if script_id:
         files = [f for f in files if f.stem == script_id]
     if not files:
@@ -75,7 +77,8 @@ def park(path: Path, why: str):
 
 def cinematic_next():
     done = {p.name for p in DONE.glob("*.json")}
-    return next((p for p in sorted(CINEMATIC.glob("*.json")) if p.name not in done), None)
+    todo = [p for p in CINEMATIC.glob("*.json") if p.name not in done]
+    return min(todo, key=lambda p: (json.loads(p.read_text()).get("priority", 1), p.name), default=None)
 
 
 def make_cinematic(path: Path):
@@ -100,13 +103,15 @@ def main():
     cin = None if a.id else cinematic_next()
     if cin:
         res = make_cinematic(cin)
-        if res is None:
+        if res is None:  # the illustrated version of the same topic (if queued) takes the slot
             park(cin, "cinematic render or QC failed (see output/*/qc.md)")
         else:
             out, meta = res
             if a.upload:
                 upload(out / "video.mp4", meta, out / "thumbnail.png")
                 shutil.copy(str(cin), DONE / cin.name)
+                if (QUEUE / cin.name).exists():
+                    (QUEUE / cin.name).unlink()
             return
     # 2) illustrated Shorts from the queue
     for _ in range(3):  # if one fails QC, try the next script in the same slot

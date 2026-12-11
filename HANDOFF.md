@@ -1,0 +1,33 @@
+# HANDOFF — where the work stands (read this first in a new session)
+
+## Live automation (GitHub Actions, no Claude session needed)
+- `publishing.json`: shorts=true, documentaries=true (owner approved 2026-12-11).
+- `make-video.yml`: 5 Shorts/day at 12:40, 15:40, 18:40, 21:40, 00:40 UTC.
+  Order: `content/cinematic/*.json` first (sorted by `priority`, then name), then `content/queue/`.
+  A queued topic that also exists in `content/cinematic/` waits for the cinematic version;
+  if the cinematic render fails QC it is parked in `content/failed/` and the illustrated
+  queue version takes the slot.
+- `make-documentary.yml`: Sun/Thu 15:10 UTC, next `content/documentaries/*.json` not in done.
+
+## Current project: make EVERY Short cinematic (owner request)
+Engine: `studio/kit/` (scene library) + `studio/kit/director.py` (KitDirector).
+A cinematic script = queue script + `narration` + `shots` (one shot per narration sentence;
+the "Follow…" CTA extends the last shot). See `content/cinematic/004-honey-never-spoils.json`.
+
+Workflow per topic:
+1. Read `content/queue/<id>.json`; print sentences:
+   `python3 -c "import json,sys;from studio.storyboard import sentences;print(sentences(json.load(open(sys.argv[1]))['narration']))" file`
+2. Write `content/cinematic/<id>.json` (same filename as the queue file!) with shots.
+   Reuse scenes; add new scenes in `studio/kit/<domain>.py` with `@scene("domain.name")`.
+3. Contact sheet: `python3 -m studio.kit.preview content/cinematic/<id>.json /tmp/x.jpg --at 0.3,0.8` and LOOK at it.
+4. Optional full render: `python3 -m studio.make_short content/cinematic/<id>.json` (QC must PASS).
+5. Commit + push to main.
+
+Scene domains: things (honey jar, cube_spin), micro (honey molecules, bacteria, enzyme),
+animals (bee, quadruped species: wombat koala cat rat elephant sloth otter platypus; intestine),
+bg (studio, warm, space, sky, meadow, tomb). Stubs to fill: space, earth, sea, nature, history, graphics.
+
+## Progress
+Cinematic done: 035 octopus (rig engine), 004 honey, 005 wombat.
+Next in publishing order: 006 sharks, 007 cleopatra, 008 neutron star, 009 sea otters, 010 cloud weight, ...
+Also pending: documentaries 02–08 (only 01-deep-ocean exists), YouTube channel verification (owner) for thumbnails.

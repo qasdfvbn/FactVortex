@@ -1,0 +1,31 @@
+{
+ "id": "005-wombat-cubes",
+ "title": "The Animal That Poops Cubes",
+ "narration": "Wombats poop cubes. Actual little cubes. For years, nobody could explain how. In 2018, scientists found the answer inside the intestine. Its walls stretch unevenly, stiff in some places and flexible in others. That squeezes the poop into corners as it dries. Wombats stack them on rocks to mark their territory. Follow for one strange fact a day.",
+ "thumbnail_text": ["CUBE", "POOP"],
+ "thumb_shot": 1,
+ "ambience": "air",
+ "shots": [
+  {"scene": "animals.critter", "args": {"species": "wombat", "x0": -260, "x1": 140, "scale": 1.25, "cube_drop": true}, "cam": "push", "grade": "warm",
+   "callout": ["WOMBATS", "POOP CUBES"]},
+  {"scene": "things.cube_spin", "args": {"col": [120, 82, 55]}, "cam": "push", "grade": "warm", "tr": "zoom",
+   "callout": ["ACTUAL", "CUBES"]},
+  {"scene": "animals.critter_think", "args": {"species": "wombat", "bg": "night", "scale": 1.35, "x0": -40, "x1": -40, "thought": "???"}, "cam": "pull", "grade": "space",
+   "callout": ["A MYSTERY", "FOR YEARS"]},
+  {"scene": "animals.intestine", "args": {"mode": "walls"}, "cam": "pan_r", "grade": "neutral", "tr": "zoom", "badge": "SIMPLIFIED DIAGRAM",
+   "callout": ["2018:", "THE INTESTINE"]},
+  {"scene": "animals.intestine", "args": {"mode": "walls"}, "cam": "push", "grade": "neutral", "tr": "cut", "badge": "SIMPLIFIED DIAGRAM", "t0": 3.0,
+   "callout": ["STIFF +", "FLEXIBLE WALLS"],
+   "labels": [{"at": "stiff", "text": "STIFF", "side": -1, "dy": -170, "delay": 0.3},
+              {"at": "flex", "text": "FLEXIBLE", "side": 1, "dy": 160, "delay": 0.9}]},
+  {"scene": "animals.intestine", "args": {"mode": "squeeze"}, "cam": "pan_r", "grade": "neutral", "tr": "cut", "badge": "SIMPLIFIED DIAGRAM", "t0": 6.0,
+   "callout": ["SQUEEZED INTO", "CORNERS"],
+   "labels": [{"at": "poop", "text": "DRYING", "side": 1, "dy": -120, "delay": 0.5}]},
+  {"scene": "animals.critter", "args": {"species": "wombat", "x0": 230, "x1": 230, "scale": 1.0, "y": 420, "face": -1, "rock": [-200, 330], "cubes": 6}, "cam": "pull", "grade": "warm", "tr": "whip",
+   "callout": ["TERRITORY", "MARKERS"]}
+ ],
+ "description": "Wombats produce cube-shaped scat. Research presented in 2018 (Yang, Hu et al.) and published in Soft Matter in 2021 found that the intestine wall has regions of different stiffness: as faeces dry in the final part of the gut, the uneven contractions form flat sides and sharp corners. Wombats leave the cubes on rocks and logs to mark territory.\n\nAnimated diagrams are simplified illustrations.",
+ "tags": ["wombat", "animal facts", "australia", "weird animals", "science facts", "facts", "shorts"],
+ "hashtags": "#shorts #wombat #animals",
+ "sources": ["Yang, P. J. et al. (2021), Soft Matter: Intestinal mechanics of cubic faeces in the bare-nosed wombat", "American Physical Society DFD meeting 2018: How do wombats make cubed poo?", "Australian Museum: Common Wombat"]
+}

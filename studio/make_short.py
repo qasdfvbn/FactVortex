@@ -50,7 +50,8 @@ def main():
         return w, d
     words, dur = stage(man, "narration", voice)
 
-    sb = stage(man, "storyboard", lambda: storyboard.build(script, words, dur))
+    kit = "shots" in script
+    sb = stage(man, "storyboard", lambda: (storyboard.build_kit if kit else storyboard.build)(script, words, dur))
     total = dur + 1.4
     sb["duration"] = round(total, 3)
     storyboard.save(sb, out / "storyboard.json")
@@ -58,9 +59,10 @@ def main():
     def sound():
         sfx = audio.library(out / "sfx")
         audio.score(out / "music.wav", total, seed=len(script["id"]))
-        audio.underwater(out / "amb.wav", total, seed=3)
+        amb = script.get("ambience", "ocean" if not kit else "air")
+        audio.ambience(out / "amb.wav", total, amb, seed=3)
         ev = [(s["at"], s["name"], s["vol"]) for sh in sb["shots"] for s in sh["sfx"]]
-        ev += audio.heartbeat_events(sb["shots"])
+        ev += audio.heartbeat_events(sb["shots"]) if not kit else []
         man["sfx_events"] = len(ev)
         return audio.mix(out / "voice.mp3", out / "music.wav", out / "amb.wav", sfx, ev, out / "mix.m4a")
     stage(man, "sound_design", sound)
@@ -69,7 +71,11 @@ def main():
     render_secs = min(total, a.seconds) if a.seconds else total
 
     def render():
-        d = ShortDirector(sb, words, W, H, fps)
+        if kit:
+            from .kit.director import KitDirector
+            d = KitDirector(sb, words, W, H, fps)
+        else:
+            d = ShortDirector(sb, words, W, H, fps)
         n = int(render_secs * fps)
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba",
                "-s", f"{W}x{H}", "-r", str(fps), "-i", "-", "-i", str(out / "mix.m4a"),
@@ -92,10 +98,16 @@ def main():
     def thumb():
         from PIL import Image, ImageDraw
         from yt import brand
-        k = next((i for i, s in enumerate(sb["shots"]) if s["event"] == "xray_systemic"), 0)
-        t = (sb["shots"][k]["start"] + sb["shots"][k]["end"]) / 2
-        fr = d._world(d.params(k, t), t, k)
-        fr = d.grade.apply(np.ascontiguousarray(fr), 0, "ocean")
+        if kit:
+            k = script.get("thumb_shot", min(2, len(sb["shots"]) - 1))
+            sh = sb["shots"][k]
+            fr, _ = d.render_shot(k, sh["start"] + (sh["end"] - sh["start"]) * 0.6)
+            fr = d.grade.apply(np.ascontiguousarray(fr), 0, sh["spec"].get("grade", "neutral"))
+        else:
+            k = next((i for i, s in enumerate(sb["shots"]) if s["event"] == "xray_systemic"), 0)
+            t = (sb["shots"][k]["start"] + sb["shots"][k]["end"]) / 2
+            fr = d._world(d.params(k, t), t, k)
+            fr = d.grade.apply(np.ascontiguousarray(fr), 0, "ocean")
         im = Image.fromarray(fr[..., :3]).crop((0, 300, 1080, 300 + 1080 * 720 // 1280 * 2)).resize((1280, 720))
         im = im.convert("RGBA")
         f = brand.font("anton", 150)
@@ -106,7 +118,7 @@ def main():
     stage(man, "thumbnail", thumb)
 
     ok, rep = stage(man, "quality_control", lambda: qc.check(
-        out / "video.mp4", (W, H), (30, 50) if not a.seconds else (1, 999), fps, words=words, out_dir=out))
+        out / "video.mp4", (W, H), ((20, 59) if kit else (30, 50)) if not a.seconds else (1, 999), fps, words=words, out_dir=out))
     man["qc"] = rep["summary"]
     man["total_seconds"] = round(time.time() - T0, 1)
     man["tools"] = {"render": "skia-python (CPU raster)", "grade": "OpenCV/NumPy", "voice": man.get("voice_engine"),
@@ -115,7 +127,7 @@ def main():
     man["licenses"] = {"fonts": "SIL OFL (Anton, Montserrat)", "music_sfx": "original, generated in code",
                        "visuals": "original procedural animation", "voice": "Microsoft Edge neural TTS"}
     (out / "manifest.json").write_text(json.dumps(man, indent=1))
-    meta = {"title": script["title"], "description": script["description"] + "\n\nSources:\n" + "\n".join(script["sources"]) + "\n\n#shorts #octopus #science",
+    meta = {"title": script["title"], "description": script["description"] + "\n\nSources:\n" + "\n".join(script["sources"]) + "\n\n" + script.get("hashtags", "#shorts #science #facts"),
             "tags": script["tags"]}
     (out / "meta.json").write_text(json.dumps(meta, indent=1))
     print(json.dumps({"qc": rep["summary"], "total_s": man["total_seconds"]}))

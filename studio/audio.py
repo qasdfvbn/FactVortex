@@ -53,6 +53,23 @@ def underwater(path, seconds, seed=0, depth=0.5):
     return _write(path, x / (np.abs(x).max() + 1e-9) * 0.5)
 
 
+def ambience(path, seconds, kind="ocean", seed=0):
+    """Bed under the score: ocean (underwater), air (soft wind), space (deep drone), room."""
+    if kind == "ocean":
+        return underwater(path, seconds, seed)
+    rng = np.random.default_rng(seed)
+    n = int(seconds * SR)
+    t = np.arange(n) / SR
+    noise = rng.normal(0, 1, (n, 2))
+    if kind == "space":
+        x = _lp(noise, 90) * 3 + 0.25 * np.sin(2 * np.pi * 41 * t)[:, None] * (0.6 + 0.4 * np.sin(2 * np.pi * t / 9))[:, None]
+    elif kind == "room":
+        x = _lp(noise, 300) * 1.2
+    else:  # air: band-limited wind that swells
+        x = _hp(_lp(noise, 900), 120) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 6.1 + np.array([0, 1.3])) ** 2)
+    return _write(path, x / (np.abs(x).max() + 1e-9) * 0.45)
+
+
 def score(path, seconds, seed=0, mood="wonder", bpm=72):
     """Slow evolving pad (minor 9th voicings) + soft sub pulse + sparkle arpeggio."""
     rng = np.random.default_rng(seed)
