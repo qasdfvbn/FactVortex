@@ -23,7 +23,7 @@ jobs:
       - run: python -m growth.ideas --out out/ideas
       - name: Publish report to ideas-preview branch
         run: |
-          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git config --global user.name github-actions; git config --global user.email github-actions@users.noreply.github.com
           git clone -q --depth 1 -b ideas-preview "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" prev 2>/dev/null \
             || { mkdir prev; cd prev; git init -q -b ideas-preview; git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; cd ..; }
           cp out/ideas/* prev/

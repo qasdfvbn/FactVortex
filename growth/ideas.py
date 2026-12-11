@@ -307,6 +307,8 @@ def main(argv=None):
     el = sum(i["eligible"] for i in r["ideas"])
     print(f"[ideas] {len(r['ideas'])} scored, {el} eligible, {len(r['leads'])} trend leads, "
           f"{len(r['errors'])} source errors, sources {r['sources_ok']}")
+    for e in r["errors"][:8]:
+        print("  [source error]", e)
 
 
 if __name__ == "__main__":
