@@ -78,6 +78,16 @@ def upload(video: Path, meta: dict, thumbnail: Path | None = None) -> str:
         _, resp = req.next_chunk()
     vid = resp["id"]
     print(f"✅ Uploaded: https://youtu.be/{vid}")
+    info = yt.videos().list(part="status,snippet", id=vid).execute().get("items", [])
+    if info:
+        st = info[0]["status"]
+        print(f"   title: {info[0]['snippet']['title']}")
+        print(f"   uploadStatus={st.get('uploadStatus')} privacy={st.get('privacyStatus')}"
+              f" madeForKids={st.get('madeForKids')}")
+    out = os.environ.get("GITHUB_STEP_SUMMARY")
+    if out:
+        with open(out, "a") as f:
+            f.write(f"### ✅ Uploaded\n\nhttps://youtu.be/{vid}\n")
     if thumbnail and thumbnail.exists():
         try:
             yt.thumbnails().set(videoId=vid, media_body=str(thumbnail)).execute()
