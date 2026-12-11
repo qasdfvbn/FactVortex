@@ -25,7 +25,8 @@ def hashtags(script, n, base=()):
 
 def topic(script):
     t = next((t for t in script.get("tags", []) if t.lower() not in GENERIC), "")
-    return t.lower() or "science"
+    t = re.sub(r"\b(facts?|animals?)\b", "", t.lower()).strip()
+    return t or "science"
 
 
 def instagram(script) -> str:
@@ -39,7 +40,7 @@ def instagram(script) -> str:
 def facebook(script) -> str:
     title = script["title"].strip()
     body = _first_sentences(script.get("description") or script.get("narration", ""), 3, 400)
-    q = script.get("question") or f"What other {topic(script)} fact should we explain next?"
+    q = script.get("question") or f"Had you heard this before? Which {topic(script)} fact should we cover next?"
     tags = hashtags(script, 3, ("#ScienceFacts",))
     return f"{title}\n\n{body}\n\n{q}\n\n{' '.join(tags)}"[:FB_MAX]
 

@@ -147,7 +147,8 @@ def test_captions_per_platform():
     ig, fb = captions.instagram(SCRIPT), captions.facebook(SCRIPT)
     assert ig.startswith("Honey Never Spoils") and "@fact.vortexofficial" in ig and "#Honey" in ig
     assert "#Shorts" not in ig and len(ig) <= 2200
-    assert "?" in fb and "#Honey" in fb
+    assert "?" in fb and "#Honey" in fb and "Which honey fact" in fb
+    assert "wombat fact should" in captions.facebook({**SCRIPT, "tags": ["wombat facts", "animal facts"]})
     assert not any(b in fb.lower() for b in ("like if", "share if", "tag a friend", "comment yes"))
     assert captions.dedupe_key(ig) == captions.dedupe_key("honey never spoils 🤯\nother")
 
