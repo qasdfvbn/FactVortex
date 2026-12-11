@@ -30,5 +30,5 @@ bg (studio, warm, space, sky, meadow, tomb). Stubs to fill: space, earth, sea, n
 
 ## Progress
 Cinematic done: 035 octopus (rig engine), 004-034, 036.
-Next in publishing order: 037 onward (see content/queue order; skip 035, 049).
+Next in publishing order: 037 onward (skip 035, 049). Draft scenes for 037-041 are in studio/kit/critters.py: NOT yet registered in load_all, previewed or given cinematic JSONs.
 Also pending: documentaries 02–08 (only 01-deep-ocean exists), YouTube channel verification (owner) for thumbnails.
