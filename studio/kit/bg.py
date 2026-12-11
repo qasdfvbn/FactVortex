@@ -176,6 +176,10 @@ def surface_sea(ctx, top=(255, 170, 110), bottom=(120, 90, 160), water=(30, 90, 
             p.lineTo(*q)
         p.lineTo(1500, 2500); p.close()
         c.drawPath(p, lin((0, level), (0, level + 900), [mix(water, (255, 255, 255), 0.2), water, mix(water, (0, 0, 0), 0.6)]))
+        for k in range(6):  # light shafts under the surface
+            sx0 = -500 + k * 200 + 40 * math.sin(T * 0.3 + k)
+            sh = skia.Path(); sh.moveTo(sx0, level + 20); sh.lineTo(sx0 + 90, level + 20); sh.lineTo(sx0 + 260, level + 1300); sh.lineTo(sx0 + 80, level + 1300); sh.close()
+            c.drawPath(sh, lin((0, level), (0, level + 1300), [(255, 255, 255, 22), (255, 255, 255, 0)]))
         for k in range(14):  # sun glints
             gx = x + ((k * 97 + T * 40) % 600) - 300
             c.drawLine(gx, level + 20 + k * 9, gx + 50, level + 20 + k * 9, P((255, 240, 200), 140 * (0.5 + 0.5 * math.sin(T * 3 + k)), stroke=4))

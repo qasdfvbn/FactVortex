@@ -164,15 +164,15 @@ def otters(ctx):
         else:
             gap = 0
             if a("drift"):
-                gap = 220 * smooth(u)
+                gap = 110 * smooth(u)
             y = 110
-            ox1, ox2 = -230 - (0 if a("hold", True) else gap), 230 + (0 if a("hold", True) else gap)
-            otter_back(c, ox1, y, 0.85, T, face=1, seed=1)
-            otter_back(c, ox2, y + 20, 0.85, T, face=-1, seed=2, paw=None)
+            ox1, ox2 = -250 - (0 if a("hold", True) else gap), 250 + (0 if a("hold", True) else gap)
+            otter_back(c, ox1, y, 0.95, T, face=1, seed=1)
+            otter_back(c, ox2, y + 20, 0.95, T, face=-1, seed=2, paw=None)
             if a("hold", True):
-                mid = ((ox1 + ox2) / 2, y - 120 + 6 * math.sin(T))
-                for sx in (ox1 + 80 * 0.85, ox2 - 80 * 0.85):
-                    c.drawPath(smooth_path([(sx, y - 50), ((sx + mid[0]) / 2, y - 150), mid], False), P((95, 65, 45), 255, stroke=24))
+                mid = ((ox1 + ox2) / 2, y - 60 + 6 * math.sin(T))
+                for sx in (ox1 + 70, ox2 - 70):
+                    c.drawPath(smooth_path([(sx, y - 50), ((sx + mid[0]) / 2, y - 110), mid], False), P((95, 65, 45), 255, stroke=24))
                 c.drawCircle(mid[0], mid[1], 26, P((90, 60, 42)))
                 c.drawCircle(mid[0], mid[1] - 60, 26, glow((255, 120, 150), 14, 200 * (0.6 + 0.4 * math.sin(T * 3))))
                 ctx.anchor("paws", mid[0], mid[1])

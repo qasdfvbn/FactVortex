@@ -1,0 +1,127 @@
+{
+ "id": "010-cloud-weight",
+ "title": "A Cloud Weighs More Than 100 Elephants",
+ "narration": "That fluffy little cloud weighs about a million pounds. Scientists at the US Geological Survey did the math. A typical cumulus cloud holds about 500,000 kilograms of water. That's roughly the weight of a hundred elephants. It floats because the droplets are tiny and spread over a huge space, held up by rising warm air. Look up. There are elephants in the sky. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "CLOUD",
+  "= 100 ELEPHANTS"
+ ],
+ "shots": [
+  {
+   "scene": "nature.cloud",
+   "args": {
+    "counter": 1000000,
+    "unit": "LB"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "callout": [
+    "A CLOUD",
+    "~1 MILLION LB"
+   ]
+  },
+  {
+   "scene": "nature.cloud",
+   "args": {
+    "grid": true
+   },
+   "cam": "pull",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "USGS",
+    "DID THE MATH"
+   ]
+  },
+  {
+   "scene": "nature.cloud",
+   "args": {
+    "droplets": true,
+    "counter": 500000,
+    "unit": "KG"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "~500,000 KG",
+    "OF WATER"
+   ]
+  },
+  {
+   "scene": "nature.elephant_herd",
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "= ABOUT 100",
+    "ELEPHANTS"
+   ]
+  },
+  {
+   "scene": "nature.droplet_macro",
+   "cam": "rise",
+   "grade": "neutral",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "TINY DROPLETS",
+    "RISING WARM AIR"
+   ],
+   "labels": [
+    {
+     "at": "drop",
+     "text": "DROPLET",
+     "side": 1,
+     "dy": -100,
+     "delay": 0.6,
+     "sub": "about 0.02 mm across"
+    }
+   ]
+  },
+  {
+   "scene": "nature.cloud",
+   "args": {
+    "thermals": true,
+    "y": -260
+   },
+   "cam": "rise",
+   "grade": "neutral",
+   "tr": "zoom",
+   "callout": [
+    "LOOK",
+    "UP"
+   ]
+  },
+  {
+   "scene": "nature.cloud",
+   "args": {
+    "morph": true,
+    "y": -180
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "ELEPHANTS",
+    "IN THE SKY"
+   ]
+  }
+ ],
+ "thumb_shot": 3,
+ "ambience": "air",
+ "hashtags": "#shorts #weather #science",
+ "description": "According to the USGS, a typical cumulus cloud can hold around 1.1 million pounds (about 500,000 kg) of water.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "cloud facts",
+  "weather facts",
+  "nature",
+  "earth science",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "USGS Water Science School: How much does a cloud weigh?"
+ ]
+}

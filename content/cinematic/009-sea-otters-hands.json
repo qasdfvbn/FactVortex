@@ -1,0 +1,180 @@
+{
+ "id": "009-sea-otters-hands",
+ "title": "Why Sea Otters Hold Hands",
+ "narration": "Sea otters sometimes hold hands while they sleep. It's not just cute. It keeps them from drifting apart. They also wrap themselves in kelp, like a seatbelt for the ocean. A group of resting otters is called a raft. And they have the thickest fur of any animal, up to a million hairs per square inch. Ocean napping, done right. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "HOLDING",
+  "HANDS"
+ ],
+ "shots": [
+  {
+   "scene": "sea.otters",
+   "args": {
+    "n": 2,
+    "hold": true
+   },
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "HOLDING",
+    "HANDS"
+   ],
+   "labels": [
+    {
+     "at": "paws",
+     "text": "PAWS",
+     "side": 1,
+     "dy": -140,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "sea.otters",
+   "args": {
+    "n": 1,
+    "awake": true,
+    "sky": [
+     120,
+     180,
+     240
+    ],
+    "sky2": [
+     200,
+     230,
+     250
+    ]
+   },
+   "cam": "crash",
+   "grade": "neutral",
+   "tr": "whip",
+   "callout": [
+    "NOT JUST",
+    "CUTE"
+   ]
+  },
+  {
+   "scene": "sea.otters",
+   "args": {
+    "n": 2,
+    "hold": false,
+    "drift": true,
+    "sky": [
+     120,
+     180,
+     240
+    ],
+    "sky2": [
+     200,
+     230,
+     250
+    ]
+   },
+   "cam": "pull",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "NO DRIFTING",
+    "APART"
+   ]
+  },
+  {
+   "scene": "sea.otters",
+   "args": {
+    "n": 1,
+    "kelp": true,
+    "sky": [
+     120,
+     180,
+     240
+    ],
+    "sky2": [
+     200,
+     230,
+     250
+    ]
+   },
+   "cam": "fall",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "callout": [
+    "KELP",
+    "SEATBELT"
+   ],
+   "labels": [
+    {
+     "at": "otter",
+     "text": "KELP",
+     "side": 1,
+     "dy": -120,
+     "delay": 0.8
+    }
+   ]
+  },
+  {
+   "scene": "sea.otters",
+   "args": {
+    "n": 8,
+    "raft": true
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "A GROUP IS",
+    "A RAFT"
+   ]
+  },
+  {
+   "scene": "sea.fur_macro",
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "THICKEST FUR",
+    "OF ANY ANIMAL"
+   ]
+  },
+  {
+   "scene": "sea.otters",
+   "args": {
+    "n": 2,
+    "hold": true,
+    "sky": [
+     90,
+     60,
+     140
+    ],
+    "sky2": [
+     255,
+     150,
+     110
+    ]
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "OCEAN NAPPING",
+    "DONE RIGHT"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "ocean",
+ "hashtags": "#shorts #seaotter #animals",
+ "description": "Sea otters often rest in groups called rafts and may hold paws or wrap themselves in kelp to avoid drifting apart. Their fur is the densest of any mammal.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "sea otter",
+  "animal facts",
+  "cute animals",
+  "ocean facts",
+  "nature",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Monterey Bay Aquarium: Sea Otters",
+  "NOAA Fisheries: Sea Otter"
+ ]
+}
