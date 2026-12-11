@@ -1,0 +1,55 @@
+"""Per-platform English captions built from the script / YouTube metadata."""
+import re
+
+IG_MAX, FB_MAX = 2200, 5000
+HANDLE = "@fact.vortexofficial"
+GENERIC = {"facts", "fact", "shorts", "science facts", "fun facts", "did you know"}
+
+
+def _tag(t):
+    return "#" + re.sub(r"[^0-9A-Za-z]", "", t.title()) if t else ""
+
+
+def _first_sentences(text, n=2, limit=260):
+    text = re.split(r"\n\s*\n", (text or "").strip())[0]
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    out = " ".join(parts[:n]).strip()
+    return out if len(out) <= limit else out[:limit].rsplit(" ", 1)[0] + "…"
+
+
+def hashtags(script, n, base=()):
+    topical = [t for t in script.get("tags", []) if t.lower() not in GENERIC]
+    tags = [_tag(t) for t in topical] + list(base)
+    return list(dict.fromkeys(t for t in tags if len(t) > 2))[:n]
+
+
+def topic(script):
+    t = next((t for t in script.get("tags", []) if t.lower() not in GENERIC), "")
+    return t.lower() or "science"
+
+
+def instagram(script) -> str:
+    hook = script["title"].strip()
+    body = _first_sentences(script.get("description") or script.get("narration", ""))
+    tags = hashtags(script, 6, ("#ScienceFacts", "#DidYouKnow"))
+    cta = f"Follow {HANDLE} for one mind-blowing fact every day. Save this one for later."
+    return f"{hook} 🤯\n\n{body}\n\n{cta}\n\n{' '.join(tags)}"[:IG_MAX]
+
+
+def facebook(script) -> str:
+    title = script["title"].strip()
+    body = _first_sentences(script.get("description") or script.get("narration", ""), 3, 400)
+    q = script.get("question") or f"What other {topic(script)} fact should we explain next?"
+    tags = hashtags(script, 3, ("#ScienceFacts",))
+    return f"{title}\n\n{body}\n\n{q}\n\n{' '.join(tags)}"[:FB_MAX]
+
+
+def youtube(meta) -> dict:
+    """YouTube keeps its existing SEO metadata (yt/metadata.py) unchanged."""
+    return meta
+
+
+def dedupe_key(caption: str) -> str:
+    """Stable key to find our own post again: the first line, normalised."""
+    first = caption.strip().splitlines()[0] if caption.strip() else ""
+    return re.sub(r"[^a-z0-9]+", " ", first.lower()).strip()

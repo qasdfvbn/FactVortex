@@ -14,6 +14,14 @@ on:
       id:
         description: "Script id (blank = next in queue)"
         required: false
+      platforms:
+        description: "auto = YouTube + Meta platforms on in publishing.json; or e.g. youtube,instagram,facebook"
+        required: false
+        default: auto
+      dry_run:
+        description: "Render and check every platform, publish nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -46,11 +54,28 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng
       - run: pip install -q -r requirements.txt -r requirements-studio.txt
       - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
-        run: python -m yt.run ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }}
+        run: python -m yt.run ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }} --platforms "${{ inputs.platforms || 'auto' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Retry failed Instagram/Facebook posts (stored original MP4, failed platform only)
+        if: always() && (github.event_name == 'schedule' || inputs.upload) && !inputs.dry_run
+        run: |
+          plats=$(python3 -c "import json;f=json.load(open('publishing.json'));print(','.join(p for p in ('instagram','facebook') if f.get(p)))")
+          [ -n "$plats" ] || { echo "Meta publishing is off in publishing.json"; exit 0; }
+          python -m social.publish --retry --platforms "$plats"
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          GH_TOKEN: ${{ github.token }}
       - name: Publish preview frames (branch "previews")
         if: always()
         run: |
@@ -71,8 +96,8 @@ jobs:
             output/*/thumbnail.png
             output/*/meta.json
           retention-days: 14
-      - name: Mark script as published
-        if: github.event_name == 'schedule' || inputs.upload
+      - name: Mark script as published + save publishing state
+        if: always() && (github.event_name == 'schedule' || inputs.upload) && !inputs.dry_run
         run: |
           git config user.name "Fact Vortex Bot"
           git config user.email "actions@users.noreply.github.com"
