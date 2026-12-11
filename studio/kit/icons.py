@@ -88,7 +88,19 @@ def _you(c, s, T, a):
     c.drawRoundRect(skia.Rect(-s * 0.3, -s * 0.15, s * 0.3, s * 0.7), s * 0.2, s * 0.2, P((255, 255, 255), a))
 
 
-ICONS = {"shark": _shark, "tree": _tree, "dino": _dino, "flower": _flower, "rings": _rings, "pyramid": _pyramid,
+def _college(c, s, T, a):
+    c.drawRect(skia.Rect(-s * 0.8, -s * 0.3, s * 0.8, s * 0.6), P((225, 200, 150), a))
+    c.drawRect(skia.Rect(-s * 0.2, -s * 0.8, s * 0.2, s * 0.6), P((235, 210, 160), a))
+    for sx in (-0.8, 0.8):
+        sp = skia.Path(); sp.moveTo((sx - 0.15) * s, -s * 0.3); sp.lineTo(sx * s, -s * 0.8); sp.lineTo((sx + 0.15) * s, -s * 0.3); sp.close()
+        c.drawPath(sp, P((150, 130, 100), a))
+    sp = skia.Path(); sp.moveTo(-s * 0.25, -s * 0.8); sp.lineTo(0, -s * 1.15); sp.lineTo(s * 0.25, -s * 0.8); sp.close()
+    c.drawPath(sp, P((150, 130, 100), a))
+    for k in (-0.55, 0.55):
+        c.drawRect(skia.Rect((k - 0.08) * s, -s * 0.1, (k + 0.08) * s, s * 0.25), P((70, 80, 110), a))
+
+
+ICONS = {"college": _college, "shark": _shark, "tree": _tree, "dino": _dino, "flower": _flower, "rings": _rings, "pyramid": _pyramid,
          "cleopatra": _crown, "lander": _rocket, "skull": _skull, "star": _star, "you": _you}
 
 

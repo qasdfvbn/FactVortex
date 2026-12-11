@@ -165,32 +165,46 @@ def save(sb, path: Path):
     return path
 
 
+def shot_groups(specs):
+    """Specs with "join": true share the previous spec's sentence (its time is split)."""
+    groups = []
+    for spec in specs:
+        if spec.get("join") and groups:
+            groups[-1].append(spec)
+        else:
+            groups.append([spec])
+    return groups
+
+
 def build_kit(script, words, duration):
-    """Kit scripts carry an authored shot per narration sentence (the CTA extends the last).
+    """Kit scripts carry authored shots per narration sentence (the CTA extends the last).
     Timing still comes from the voice; sound effects follow the cuts and callouts."""
     sents = sentences(script["narration"])
     timing = align(sents, words, duration)
-    specs = script["shots"]
+    groups = shot_groups(script["shots"])
+    n_need = len([s for s in sents if not s.lower().startswith("follow")])
+    if len(groups) != n_need:
+        raise ValueError(f"{script['id']}: {len(groups)} shot groups for {n_need} sentences: {sents}")
     shots = []
     for i, (s, (a, b)) in enumerate(zip(sents, timing)):
-        if shots and (s.lower().startswith("follow") or i >= len(specs)):
+        if shots and (s.lower().startswith("follow") or i >= len(groups)):
             shots[-1]["end"] = round(b, 3)
             shots[-1]["narration"] += " " + s
             continue
-        spec = specs[i]
-        sfx = [] if i == 0 else [("whoosh", a - 0.1, 0.22)]
-        if i == 0:
-            sfx.append(("riser", 0.0, 0.3))
-        if spec.get("callout"):
-            sfx.append(("pop", a + 0.15, 0.3))
-        for name, frac, vol in spec.get("sfx", []):
-            sfx.append((name, a + frac * (b - a), vol))
-        shots.append({"index": i, "start": round(a, 3), "end": round(b, 3), "narration": s,
-                      "entities": analyze(s), "event": spec["scene"], "camera": spec.get("cam", "push"),
-                      "lighting": spec.get("grade", "neutral"), "transition_in": "cut" if i == 0 else spec.get("tr", "dissolve"),
-                      "spec": spec, "sfx": [{"name": n, "at": round(max(0, at), 3), "vol": v} for n, at, v in sfx]})
-    n_need = len([s for s in sents if not s.lower().startswith("follow")])
-    if len(specs) != n_need:
-        raise ValueError(f"{script['id']}: {len(specs)} shots for {n_need} sentences: {sents}")
+        g = groups[i]
+        for j, spec in enumerate(g):
+            sa, sb = a + (b - a) * j / len(g), a + (b - a) * (j + 1) / len(g)
+            k = len(shots)
+            sfx = [] if k == 0 else [("whoosh", sa - 0.1, 0.22)]
+            if k == 0:
+                sfx.append(("riser", 0.0, 0.3))
+            if spec.get("callout"):
+                sfx.append(("pop", sa + 0.15, 0.3))
+            for name, frac, vol in spec.get("sfx", []):
+                sfx.append((name, sa + frac * (sb - sa), vol))
+            shots.append({"index": k, "start": round(sa, 3), "end": round(sb, 3), "narration": s if j == 0 else "",
+                          "entities": analyze(s), "event": spec["scene"], "camera": spec.get("cam", "push"),
+                          "lighting": spec.get("grade", "neutral"), "transition_in": "cut" if k == 0 else spec.get("tr", "dissolve"),
+                          "spec": spec, "sfx": [{"name": n, "at": round(max(0, at), 3), "vol": v} for n, at, v in sfx]})
     return {"id": script["id"], "title": script.get("title"), "duration": round(duration, 3),
             "subject": "kit", "shots": shots}

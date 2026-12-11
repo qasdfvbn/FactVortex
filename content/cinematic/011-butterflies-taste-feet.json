@@ -1,0 +1,134 @@
+{
+ "id": "011-butterflies-taste-feet",
+ "title": "Butterflies Taste With Their Feet",
+ "narration": "Butterflies taste with their feet. They have taste sensors on their legs. When a butterfly lands on a leaf, it's checking the flavor. Females use this to find the right plant to lay their eggs on. So the caterpillars hatch right on their favorite food. Imagine tasting everything you step on. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "TASTE",
+  "WITH FEET"
+ ],
+ "shots": [
+  {
+   "scene": "animals.butterfly",
+   "args": {
+    "mode": "fly"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "TASTE WITH",
+    "THEIR FEET"
+   ]
+  },
+  {
+   "scene": "animals.butterfly",
+   "args": {
+    "mode": "feet"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "TASTE SENSORS",
+    "ON THEIR LEGS"
+   ],
+   "labels": [
+    {
+     "at": "feet",
+     "text": "TASTE RECEPTORS",
+     "side": 1,
+     "dy": 120,
+     "delay": 0.6
+    }
+   ]
+  },
+  {
+   "scene": "animals.butterfly",
+   "args": {
+    "mode": "land"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "LANDS =",
+    "TASTE TEST"
+   ],
+   "labels": [
+    {
+     "at": "feet",
+     "text": "TASTING...",
+     "side": 1,
+     "dy": -120,
+     "delay": 1.6
+    }
+   ]
+  },
+  {
+   "scene": "animals.butterfly",
+   "args": {
+    "mode": "eggs"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "dissolve",
+   "t0": 2.0,
+   "callout": [
+    "THE RIGHT",
+    "PLANT FOR EGGS"
+   ],
+   "labels": [
+    {
+     "at": "eggs",
+     "text": "EGGS",
+     "side": -1,
+     "dy": 150,
+     "delay": 1.8
+    }
+   ]
+  },
+  {
+   "scene": "animals.butterfly",
+   "args": {
+    "mode": "hatch"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "BABIES HATCH",
+    "ON THEIR FOOD"
+   ]
+  },
+  {
+   "scene": "animals.butterfly",
+   "args": {
+    "mode": "fly"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "IMAGINE",
+    "TASTING EVERYTHING"
+   ]
+  }
+ ],
+ "thumb_shot": 1,
+ "ambience": "air",
+ "hashtags": "#shorts #butterfly #insects",
+ "description": "Butterflies have chemoreceptors on their feet that let them taste plants. Females use them to choose plants for their eggs.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "butterfly facts",
+  "insect facts",
+  "animal facts",
+  "nature",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Smithsonian: Butterflies",
+  "Natural History Museum: Butterflies and moths"
+ ]
+}

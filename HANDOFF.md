@@ -19,6 +19,7 @@ Workflow per topic:
    `python3 -c "import json,sys;from studio.storyboard import sentences;print(sentences(json.load(open(sys.argv[1]))['narration']))" file`
 2. Write `content/cinematic/<id>.json` (same filename as the queue file!) with shots.
    Reuse scenes; add new scenes in `studio/kit/<domain>.py` with `@scene("domain.name")`.
+2b. Validate: `python3 -m studio.kit.check` (shot groups vs sentences, scenes, label anchors). A spec with "join": true shares the previous sentence.
 3. Contact sheet: `python3 -m studio.kit.preview content/cinematic/<id>.json /tmp/x.jpg --at 0.3,0.8` and LOOK at it.
 4. Optional full render: `python3 -m studio.make_short content/cinematic/<id>.json` (QC must PASS).
 5. Commit + push to main.
@@ -28,6 +29,6 @@ animals (bee, quadruped species: wombat koala cat rat elephant sloth otter platy
 bg (studio, warm, space, sky, meadow, tomb). Stubs to fill: space, earth, sea, nature, history, graphics.
 
 ## Progress
-Cinematic done: 035 octopus (rig engine), 004-010.
-Next in publishing order: 011 butterflies, 012 oxford/aztecs, 013 lightning, 014 trees vs stars, 015 flamingo, ...
+Cinematic done: 035 octopus (rig engine), 004-015.
+Next in publishing order: 016 everest, 017 eiffel, 018 saturn floats, 019 blue whale heart, 020 pistol shrimp, ...
 Also pending: documentaries 02–08 (only 01-deep-ocean exists), YouTube channel verification (owner) for thumbnails.

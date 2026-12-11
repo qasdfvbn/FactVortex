@@ -1,0 +1,137 @@
+{
+ "id": "014-trees-vs-stars",
+ "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
+ "narration": "There are more trees on Earth than stars in the Milky Way. A 2015 study counted about three trillion trees. Our galaxy has somewhere between 100 and 400 billion stars. That's at least seven trees for every star. But humans cut down billions every year, so the gap is shrinking. Every tree counts, maybe more than every star. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "TREES >",
+  "STARS"
+ ],
+ "shots": [
+  {
+   "scene": "nature.forest",
+   "cam": "pull",
+   "grade": "neutral",
+   "callout": [
+    "MORE TREES",
+    "THAN STARS"
+   ]
+  },
+  {
+   "scene": "nature.forest",
+   "args": {
+    "counter": 3000000000000,
+    "unit": "TREES ON EARTH",
+    "grow": false
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "2015 STUDY:",
+    "~3 TRILLION"
+   ]
+  },
+  {
+   "scene": "space.galaxy",
+   "args": {
+    "counter": 400000000000,
+    "unit": "STARS (100-400 BILLION)",
+    "sun": true
+   },
+   "cam": "orbit",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "MILKY WAY",
+    "100-400 BILLION"
+   ],
+   "labels": [
+    {
+     "at": "sun",
+     "text": "OUR SUN",
+     "side": 1,
+     "dy": -120,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "graphics.ratio",
+   "args": {
+    "one": "star",
+    "many": "tree",
+    "n": 7,
+    "bg": "space"
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "7+ TREES",
+    "PER STAR"
+   ]
+  },
+  {
+   "scene": "nature.forest",
+   "args": {
+    "chop": true,
+    "grow": false,
+    "counter": 15000000000,
+    "fmt": "-{:,.0f}",
+    "unit": "TREES CUT EVERY YEAR"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "whip",
+   "callout": [
+    "BILLIONS CUT",
+    "EVERY YEAR"
+   ]
+  },
+  {
+   "scene": "nature.forest",
+   "args": {
+    "chop": true,
+    "grow": false
+   },
+   "cam": "pull",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "t0": 3.0,
+   "callout": [
+    "THE GAP IS",
+    "SHRINKING"
+   ]
+  },
+  {
+   "scene": "nature.forest",
+   "args": {
+    "grow": true
+   },
+   "cam": "rise",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "EVERY TREE",
+    "COUNTS"
+   ]
+  }
+ ],
+ "thumb_shot": 3,
+ "ambience": "air",
+ "hashtags": "#shorts #trees #space",
+ "description": "A 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars. The same study estimated that more than 15 billion trees are cut down each year.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "tree facts",
+  "space facts",
+  "nature",
+  "milky way",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Crowther et al., Nature (2015)",
+  "NASA: Milky Way"
+ ]
+}

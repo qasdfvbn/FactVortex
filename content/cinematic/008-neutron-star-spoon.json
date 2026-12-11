@@ -2,30 +2,148 @@
  "id": "008-neutron-star-spoon",
  "title": "A Teaspoon of This Star Weighs a Billion Tons",
  "narration": "A single teaspoon of a neutron star would weigh about a billion tons. A neutron star is the collapsed core of a giant star that exploded. It packs more mass than our Sun into a ball about 20 kilometers wide. The atoms are crushed so hard that protons and electrons merge into neutrons. Some spin hundreds of times every second. The densest thing you could ever hold, if you could lift it. Follow for one strange fact a day.",
- "thumbnail_text": ["1 SPOON", "1B TONS"],
+ "thumbnail_text": [
+  "1 SPOON",
+  "1B TONS"
+ ],
  "thumb_shot": 0,
  "ambience": "space",
  "shots": [
-  {"scene": "space.spoon", "cam": "push", "grade": "space", "callout": ["1 TEASPOON", "~1 BILLION TONS"],
-   "labels": [{"at": "spoon", "text": "NEUTRON STAR MATTER", "side": -1, "dy": -150, "delay": 1.0}]},
-  {"scene": "space.supernova", "cam": "pull", "grade": "space", "tr": "zoom", "shake": 0.6,
-   "callout": ["A GIANT STAR", "EXPLODES"],
-   "labels": [{"at": "core", "text": "NEUTRON STAR", "side": 1, "dy": -140, "delay": 2.6}]},
-  {"scene": "space.mass_balance", "cam": "push", "grade": "space", "tr": "dissolve",
-   "callout": ["MORE MASS", "THAN THE SUN"],
-   "labels": [{"at": "sun", "text": "SUN", "side": -1, "dy": -200, "delay": 0.4}, {"at": "ns", "text": "NEUTRON STAR", "side": 1, "dy": -260, "delay": 0.8}]},
-  {"scene": "space.city_scale", "cam": "pull", "grade": "space", "tr": "whip", "t0": 0.0,
-   "callout": ["ONLY ABOUT", "20 KM WIDE"]},
-  {"scene": "space.atoms_crush", "cam": "push", "grade": "space", "tr": "zoom", "badge": "SIMPLIFIED DIAGRAM",
-   "callout": ["PROTONS + ELECTRONS", "= NEUTRONS"]},
-  {"scene": "space.pulsar", "cam": "orbit", "grade": "space", "tr": "zoom",
-   "callout": ["HUNDREDS OF SPINS", "EVERY SECOND"],
-   "labels": [{"at": "star", "text": "PULSAR", "side": 1, "dy": -160, "delay": 0.8, "sub": "record: 716 per second"}]},
-  {"scene": "space.spoon", "args": {"crush": true}, "cam": "static", "grade": "space", "tr": "whip", "shake": 1,
-   "callout": ["GOOD LUCK", "LIFTING IT"]}
+  {
+   "scene": "space.spoon",
+   "cam": "push",
+   "grade": "space",
+   "callout": [
+    "1 TEASPOON",
+    "~1 BILLION TONS"
+   ],
+   "labels": [
+    {
+     "at": "spoon",
+     "text": "NEUTRON STAR MATTER",
+     "side": -1,
+     "dy": -150,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "space.supernova",
+   "cam": "pull",
+   "grade": "space",
+   "tr": "zoom",
+   "shake": 0.6,
+   "callout": [
+    "A GIANT STAR",
+    "EXPLODES"
+   ],
+   "labels": [
+    {
+     "at": "core",
+     "text": "NEUTRON STAR",
+     "side": 1,
+     "dy": -140,
+     "delay": 2.6
+    }
+   ]
+  },
+  {
+   "scene": "space.mass_balance",
+   "cam": "push",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "MORE MASS",
+    "THAN THE SUN"
+   ],
+   "labels": [
+    {
+     "at": "sun",
+     "text": "SUN",
+     "side": -1,
+     "dy": -200,
+     "delay": 0.4
+    },
+    {
+     "at": "ns",
+     "text": "NEUTRON STAR",
+     "side": 1,
+     "dy": -260,
+     "delay": 0.8
+    }
+   ]
+  },
+  {
+   "scene": "space.city_scale",
+   "cam": "pull",
+   "grade": "space",
+   "tr": "whip",
+   "t0": 0.0,
+   "callout": [
+    "ONLY ABOUT",
+    "20 KM WIDE"
+   ],
+   "join": true
+  },
+  {
+   "scene": "space.atoms_crush",
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "PROTONS + ELECTRONS",
+    "= NEUTRONS"
+   ]
+  },
+  {
+   "scene": "space.pulsar",
+   "cam": "orbit",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "HUNDREDS OF SPINS",
+    "EVERY SECOND"
+   ],
+   "labels": [
+    {
+     "at": "star",
+     "text": "PULSAR",
+     "side": 1,
+     "dy": -160,
+     "delay": 0.8,
+     "sub": "record: 716 per second"
+    }
+   ]
+  },
+  {
+   "scene": "space.spoon",
+   "args": {
+    "crush": true
+   },
+   "cam": "static",
+   "grade": "space",
+   "tr": "whip",
+   "shake": 1,
+   "callout": [
+    "GOOD LUCK",
+    "LIFTING IT"
+   ]
+  }
  ],
  "description": "A neutron star is the collapsed core left after a massive star explodes as a supernova. It holds roughly 1.4 to 2 times the Sun's mass in a sphere about 20 km across, so a teaspoon of its matter would weigh around a billion tons on Earth. Under that pressure, protons and electrons combine into neutrons. Pulsars are rotating neutron stars; the fastest known spins 716 times per second.\n\nAnimated diagrams are simplified illustrations.",
- "tags": ["neutron star", "space facts", "astronomy", "pulsar", "science facts", "facts", "shorts"],
+ "tags": [
+  "neutron star",
+  "space facts",
+  "astronomy",
+  "pulsar",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
  "hashtags": "#shorts #space #astronomy",
- "sources": ["NASA Goddard (Imagine the Universe): Neutron Stars", "NASA: Pulsar PSR J1748-2446ad spins 716 times per second (Hessels et al. 2006, Science)"]
+ "sources": [
+  "NASA Goddard (Imagine the Universe): Neutron Stars",
+  "NASA: Pulsar PSR J1748-2446ad spins 716 times per second (Hessels et al. 2006, Science)"
+ ]
 }

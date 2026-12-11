@@ -177,3 +177,92 @@ def moon_landing(ctx):
         ctx.anchor("flag", fx + 80, fy)
         if a("year"):
             text(c, a("year"), 0, 600, 130, (255, 255, 255), 255 * smooth(u / 0.3), glow_col=(0, 229, 255))
+
+
+def college(c, x, y, s, T, a=255):
+    """Gothic college quad: hall with pointed windows, spires and a gate tower."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    stone, dark = (225, 200, 150), (170, 145, 100)
+    c.drawRect(skia.Rect(-420, -260, 420, 0), lin((0, -260), (0, 0), [stone, dark]))
+    for k in range(-3, 4):
+        wx = k * 115
+        win = skia.Path(); win.moveTo(wx - 30, -40); win.lineTo(wx - 30, -170); win.quadTo(wx, -230, wx + 30, -170); win.lineTo(wx + 30, -40); win.close()
+        glow_on = 0.5 + 0.5 * math.sin(T * 0.8 + k)
+        c.drawPath(win, P(mix((60, 70, 100), (255, 210, 130), glow_on * 0.6), a))
+    for k in range(-4, 5):  # battlements
+        c.drawRect(skia.Rect(k * 95 - 25, -300, k * 95 + 25, -260), P(stone, a))
+    for sx in (-420, 420):
+        c.drawRect(skia.Rect(sx - 50, -430, sx + 50, 0), lin((0, -430), (0, 0), [stone, dark]))
+        sp = skia.Path(); sp.moveTo(sx - 55, -430); sp.lineTo(sx, -620); sp.lineTo(sx + 55, -430); sp.close()
+        c.drawPath(sp, P((150, 130, 100), a))
+    c.drawRect(skia.Rect(-90, -560, 90, 0), lin((0, -560), (0, 0), [mix(stone, (255, 255, 255), 0.1), dark]))
+    door = skia.Path(); door.moveTo(-50, 0); door.lineTo(-50, -110); door.quadTo(0, -170, 50, -110); door.lineTo(50, 0); door.close()
+    c.drawPath(door, P((70, 45, 30), a))
+    c.drawCircle(0, -420, 48, P((250, 245, 230), a))
+    c.drawLine(0, -420, 22 * math.cos(T * 0.5), -420 + 22 * math.sin(T * 0.5), P((40, 40, 40), a, stroke=5))
+    for k in range(4):
+        sp = skia.Path(); sp.moveTo(-90 + k * 60, -560); sp.lineTo(-60 + k * 60, -660); sp.lineTo(-30 + k * 60, -560); sp.close()
+        c.drawPath(sp, P((150, 130, 100), a))
+    c.restore()
+
+
+def scholar(c, x, y, s, T, seed=0, a=255):
+    c.save(); c.translate(x, y + 3 * math.sin(T * 2 + seed)); c.scale(s, s)
+    c.drawPath(smooth_path([(-40, 0), (-30, -120), (30, -120), (40, 0)]), P((40, 30, 60), a))
+    c.drawCircle(0, -150, 34, P((230, 190, 160), a))
+    c.drawRect(skia.Rect(-38, -190, 38, -175), P((30, 30, 40), a))
+    c.drawRect(skia.Rect(-20, -95, 40, -60), P((200, 60, 50), a))
+    c.drawLine(10, -95, 10, -60, P((250, 230, 200), a, stroke=3))
+    c.restore()
+
+
+@scene("history.oxford")
+def oxford(ctx):
+    a = ctx.a
+    bg.sky(ctx, (110, 150, 200), (230, 220, 200), sun=(-330, -600, (255, 240, 210)),
+           hills=[((110, 140, 100), 400, 50, 0.3)], ground=((100, 140, 80), 560))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        college(c, 0, 560, 1.05, T)
+        for k in range(4):
+            scholar(c, -330 + k * 210 + 20 * math.sin(T * 0.5 + k), 760, 0.9, T, seed=k)
+        ctx.anchor("college", 0, -40)
+        if a("year"):
+            text(c, a("year"), 0, -330, 120, (255, 255, 255), 255 * smooth(u / 0.3), glow_col=(60, 60, 120))
+
+
+@scene("history.tenochtitlan")
+def tenochtitlan(ctx):
+    """Island city on a lake: twin-temple pyramid, causeways, canoes."""
+    a = ctx.a
+    bg.sky(ctx, (90, 160, 220), (240, 225, 190), sun=(330, -620, (255, 240, 200)),
+           hills=[((110, 130, 140), 180, 140, 0.2), ((90, 120, 110), 280, 80, 0.35)], ground=((70, 140, 170), 300))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    rise = smooth(clamp(u / 0.6)) if a("build", True) else 1.0
+    with ctx.layer(1.0):
+        c.drawOval(skia.Rect(-520, 360, 520, 640), P((215, 195, 150)))
+        c.drawRect(skia.Rect(-900, 485, -500, 510), P((200, 180, 140)))
+        c.drawRect(skia.Rect(500, 485, 900, 510), P((200, 180, 140)))
+        r = random.Random(2)
+        for k in range(16):  # houses
+            hx, hy = r.uniform(-450, 450), r.uniform(430, 580)
+            if abs(hx) < 200 and hy < 520:
+                continue
+            c.drawRect(skia.Rect(hx - 28, hy - 30 * rise, hx + 28, hy), P((235, 225, 200)))
+            c.drawRect(skia.Rect(hx - 30, hy - 34 * rise, hx + 30, hy - 26 * rise), P((190, 120, 80)))
+        # stepped twin-temple pyramid
+        for k in range(6):
+            w = 330 - k * 45
+            yy = 470 - k * 55 * rise
+            c.drawRect(skia.Rect(-w, yy - 55 * rise, w, yy), lin((0, yy - 55), (0, yy), [(235, 220, 190), (190, 170, 135)]))
+        c.drawRect(skia.Rect(-40, 470 - 330 * rise, 40, 470), P((200, 180, 140)))
+        top = 470 - 330 * rise
+        for sx, col in ((-75, (60, 110, 200)), (75, (200, 60, 50))):
+            c.drawRect(skia.Rect(sx - 55, top - 110 * rise, sx + 55, top), P((240, 235, 220)))
+            c.drawRect(skia.Rect(sx - 60, top - 140 * rise, sx + 60, top - 105 * rise), P(col))
+        for k in range(3):  # canoes
+            x = ((T * 40 + k * 400) % 1600) - 800
+            c.drawOval(skia.Rect(x - 50, 680 + k * 40, x + 50, 700 + k * 40), P((120, 80, 50)))
+        ctx.anchor("temple", 0, top - 140)
+        if a("year"):
+            text(c, a("year"), 0, -330, 120, (255, 255, 255), 255 * smooth(u / 0.3), glow_col=(60, 60, 120))

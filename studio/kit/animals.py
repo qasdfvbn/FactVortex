@@ -325,3 +325,170 @@ def intestine(ctx):
                 ph = (T * 0.8 + k / 6) % 1
                 c.drawCircle(px - 60 + k * 25, -r - ph * 90, 8, P((140, 200, 255), 200 * (1 - ph) * (1 - dry * 0.7)))
             ctx.anchor("poop", px, -r)
+
+
+# -------------------------------------------------------------- butterfly ---
+def butterfly(c, x, y, s, T, flap=1.0, angle=0.0, col=(255, 140, 30), col2=(30, 20, 20), seed=0, sensors=0.0, a=255):
+    """Top-down-ish monarch-style butterfly. flap 0..1 speed; sensors: glowing taste receptors on feet."""
+    c.save(); c.translate(x, y); c.rotate(angle); c.scale(s, s)
+    ph = math.sin(T * 14 * flap + seed) if flap else 0.85
+    sx = 0.25 + 0.75 * abs(ph)
+    for side in (-1, 1):
+        c.save(); c.scale(side * sx, 1)
+        for (rx, ry, oy, ang) in ((150, 110, -60, -20), (110, 90, 60, 25)):
+            c.save(); c.translate(0, oy); c.rotate(ang)
+            wing = skia.Rect(0, -ry, rx * 1.6, ry)
+            c.drawOval(wing, rad((rx * 0.5, 0), rx * 1.3, [(*mix(col, (255, 255, 255), 0.25), a), (*col, a), (*mix(col, (120, 40, 0), 0.4), a)], [0, 0.6, 1]))
+            c.drawOval(wing, P(col2, a, stroke=14))
+            for k in range(3):
+                c.drawLine(rx * 0.2, 0, rx * (0.9 + k * 0.25), (k - 1) * ry * 0.55, P(col2, a, stroke=6))
+            for k in range(6):
+                an = -1.2 + k * 0.48
+                c.drawCircle(rx * 0.8 + math.cos(an) * rx * 0.72, math.sin(an) * ry * 0.82, 7, P((255, 255, 255), a))
+            c.restore()
+        c.restore()
+    c.drawRoundRect(skia.Rect(-14, -110, 14, 120), 14, 14, P((40, 30, 30), a))
+    c.drawCircle(0, -125, 22, P((40, 30, 30), a))
+    for side in (-1, 1):
+        c.drawPath(smooth_path([(side * 6, -140), (side * 30, -210), (side * 50, -250)], False), P((40, 30, 30), a, stroke=4))
+        c.drawCircle(side * 50, -250, 7, P((40, 30, 30), a))
+        for k in range(3):  # legs
+            ly = -60 + k * 45
+            fx, fy = side * 70, ly + 30 + 6 * math.sin(T * 3 + k)
+            c.drawLine(side * 10, ly, fx, fy, P((40, 30, 30), a, stroke=5))
+            if sensors > 0:
+                c.drawCircle(fx, fy, 16, glow((0, 255, 180), 10, 255 * sensors * (0.6 + 0.4 * math.sin(T * 6 + k))))
+                c.drawCircle(fx, fy, 7, P((200, 255, 230), 255 * sensors))
+    c.restore()
+
+
+def leaf(c, x, y, s, rot, T, col=(70, 160, 60), bite=0.0):
+    c.save(); c.translate(x, y); c.rotate(rot + 3 * math.sin(T * 1.2 + x)); c.scale(s, s)
+    p = skia.Path(); p.moveTo(0, 0); p.cubicTo(120, -120, 320, -80, 400, 0); p.cubicTo(320, 80, 120, 120, 0, 0)
+    c.drawPath(p, lin((0, -80), (0, 80), [mix(col, (255, 255, 255), 0.25), col, mix(col, (0, 0, 0), 0.3)]))
+    c.drawLine(0, 0, 390, 0, P(mix(col, (255, 255, 255), 0.4), 255, stroke=6))
+    for k in range(1, 6):
+        xx = k * 62
+        c.drawLine(xx, 0, xx + 50, -55 + k * 3, P(mix(col, (255, 255, 255), 0.3), 200, stroke=3))
+        c.drawLine(xx, 0, xx + 50, 55 - k * 3, P(mix(col, (255, 255, 255), 0.3), 200, stroke=3))
+    if bite > 0:
+        for k in range(int(5 * bite) + 1):
+            c.drawCircle(400 - k * 50 * bite, -20 + 15 * (k % 2), 45, P((0, 0, 0), 255, ))
+    c.restore()
+
+
+def caterpillar(c, x, y, s, T, a=255):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    for k in range(9, -1, -1):
+        hump = 18 * max(0, math.sin(T * 4 - k * 0.7))
+        cx = -k * 38
+        col = [(250, 250, 250), (30, 30, 30), (255, 210, 40)][k % 3]
+        c.drawCircle(cx, -hump, 30, rad((cx - 8, -hump - 10), 38, [mix(col, (255, 255, 255), 0.3), col]))
+    eye(c, 14, -12, 9, T, (0.5, 0.0), seed=3)
+    c.drawLine(8, -30, 18, -60, P((30, 30, 30), a, stroke=4))
+    c.drawLine(-8, -30, -12, -60, P((30, 30, 30), a, stroke=4))
+    c.restore()
+
+
+@scene("animals.butterfly")
+def butterfly_scene(ctx):
+    """args: mode = fly | land | feet | eggs | hatch; bg meadow."""
+    a = ctx.a
+    mode = a("mode", "fly")
+    if mode == "feet":
+        bg.studio(ctx, (20, 50, 40), accent=(0, 255, 180))
+    else:
+        bg.meadow(ctx)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        if mode == "fly":
+            x, y = 300 * math.sin(T * 0.7), -150 + 120 * math.sin(T * 1.3)
+            butterfly(c, x, y, 1.1, T, angle=15 * math.cos(T * 0.7))
+            ctx.anchor("bf", x, y - 150)
+        elif mode in ("land", "eggs", "hatch"):
+            leaf(c, -320, 200, 1.6, -8, T)
+            leaf(c, -200, 420, 1.1, 20, T, col=(60, 140, 50))
+            land = smooth(clamp(u / 0.45))
+            x = 160 + (1 - land) * 360
+            y = 60 - (1 - land) * 600
+            if mode != "hatch":
+                butterfly(c, x, y, 0.9, T, flap=1.0 - 0.85 * land, angle=-10 + 20 * (1 - land), sensors=land if mode == "land" else 0.4)
+                ctx.anchor("feet", x + 60, y + 40)
+            if mode == "eggs":
+                for k in range(5):
+                    ap = clamp((u - 0.4 - k * 0.1) / 0.1)
+                    if ap > 0:
+                        ex, ey = 40 + k * 46, 200 + 8 * (k % 2)
+                        c.drawOval(skia.Rect(ex - 12, ey - 18 * ap, ex + 12, ey + 4), rad((ex - 4, ey - 8), 18, [(255, 250, 220), (230, 210, 150)]))
+                ctx.anchor("eggs", 120, 190)
+            if mode == "hatch":
+                caterpillar(c, 120 + 60 * smooth(u), 170, 1.1, T)
+                ctx.anchor("cat", 120 + 60 * smooth(u), 120)
+        elif mode == "feet":
+            butterfly(c, 0, -60, 2.2, T, flap=0.0, sensors=1.0)
+            ctx.anchor("feet", 154, -60 + 2.2 * 35)
+
+
+# --------------------------------------------------------------- flamingo ---
+def flamingo(c, x, y, s, T, col=(255, 120, 150), one_leg=1.0, face=1, seed=0, a=255, feed=0.0):
+    c.save(); c.translate(x, y); c.scale(s * face, s)
+    sway = 4 * math.sin(T * 1.2 + seed)
+    leg = (230, 120, 140) if col[1] < 200 else (200, 160, 160)
+    # legs: standing leg + tucked leg (one_leg=1) or both down
+    c.drawLine(0, 0, sway * 0.3, 330, P(leg, a, stroke=10))
+    c.drawLine(sway * 0.3, 330, 30 + sway * 0.3, 340, P(leg, a, stroke=10))
+    if one_leg < 1:
+        c.drawLine(20, 0, 40, 330 * (1 - one_leg) + 90 * one_leg, P(leg, a, stroke=10))
+    else:
+        c.drawPath(smooth_path([(15, 0), (60, 80), (10, 120)], False), P(leg, a, stroke=10))
+    # body
+    c.drawOval(skia.Rect(-120 + sway, -120, 110 + sway, 20), rad((-20 + sway, -90), 200, [mix(col, (255, 255, 255), 0.3), col, mix(col, (60, 0, 20), 0.35)], [0, 0.6, 1]))
+    c.drawPath(smooth_path([(-120 + sway, -60), (-175 + sway, -40), (-120 + sway, -20)], False), P(mix(col, (0, 0, 0), 0.4), a, stroke=12))
+    # S-neck down to feeding when feed=1
+    hx = 70 + sway + 60 * feed
+    hy = -330 + 420 * feed
+    neck = smooth_path([(80 + sway, -80), (150 + sway, -160 + 60 * feed), (40 + sway, -230 + 150 * feed), (hx, hy)], False)
+    c.drawPath(neck, P(col, a, stroke=24))
+    c.drawCircle(hx, hy, 30, P(col, a))
+    beak = skia.Path(); beak.moveTo(hx + 20, hy - 10); beak.cubicTo(hx + 90, hy - 10, hx + 90, hy + 30, hx + 60, hy + 60); beak.lineTo(hx + 40, hy + 20); beak.close()
+    c.drawPath(beak, P((245, 230, 220), a))
+    c.drawCircle(hx + 66, hy + 46, 12, P((30, 30, 30), a))
+    eye(c, hx + 6, hy - 6, 8, T, (0.5, 0.0), seed=seed, iris=(230, 180, 40))
+    c.restore()
+
+
+@scene("animals.flamingo")
+def flamingo_scene(ctx):
+    """Lagoon. args: n, col, fade (pink->white over the shot), grey (chick), one_leg, feed, sleep."""
+    a = ctx.a
+    bg.sky(ctx, (255, 170, 150), (255, 220, 190), sun=(250, -500, (255, 240, 210)), clouds=True,
+           hills=[((150, 140, 160), 300, 60, 0.3)], ground=((120, 170, 190), 360))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        for k in range(8):  # ripples
+            yy = 420 + k * 70
+            c.drawLine(-700, yy, 700, yy + 10 * math.sin(T + k), P((255, 255, 255), 50, stroke=3))
+        col = tuple(a("col", (255, 120, 150)))
+        if a("fade"):
+            col = mix((255, 110, 150), (245, 235, 235), smooth(clamp((u - 0.1) / 0.7)))
+        n = a("n", 1)
+        if a("grey"):
+            # fluffy grey chick next to a pink parent
+            flamingo(c, 220, 60, 1.0, T, col=(255, 120, 150), one_leg=0.0, face=-1)
+            for k in range(14):
+                an = k * 0.45
+                c.drawCircle(-160 + 60 * math.cos(an), 200 + 45 * math.sin(an), 45, P((170, 170, 175)))
+            c.drawCircle(-90, 120, 45, P((180, 180, 185)))
+            eye(c, -78, 112, 11, T, (0.5, -0.2), seed=2)
+            c.drawPath(smooth_path([(-55, 120), (-20, 130), (-40, 150)], False), P((60, 60, 60), 255, stroke=10))
+            c.drawLine(-180, 250, -180, 380, P((120, 120, 120), 255, stroke=8))
+            c.drawLine(-140, 250, -140, 380, P((120, 120, 120), 255, stroke=8))
+            ctx.anchor("chick", -160, 130)
+            return
+        positions = [(0, 80, 1.15)] if n == 1 else [(-300 + (k % 4) * 200 + (k // 4) * 90, -20 + (k // 4) * 130, 0.55 + 0.1 * (k // 4)) for k in range(n)]
+        for k, (x, y, s) in enumerate(positions):
+            flamingo(c, x + 8 * math.sin(T * 0.5 + k), y, s, T, col=col, one_leg=a("one_leg", 1.0), face=1 if k % 3 else -1, seed=k, feed=a("feed", 0.0) * (0.5 + 0.5 * math.sin(T * 1.5 + k)))
+        ctx.anchor("bird", positions[0][0], positions[0][1] - 300 * positions[0][2])
+        if a("sleep"):
+            text(c, "z", -170, -420 - 20 * math.sin(T * 2), 80, (255, 255, 255), 230, glow_col=(120, 80, 160))
+            text(c, "z", -230, -500 - 20 * math.sin(T * 2 + 1), 60, (255, 255, 255), 200, glow_col=(120, 80, 160))

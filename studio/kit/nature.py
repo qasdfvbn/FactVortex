@@ -135,3 +135,136 @@ def elephant_herd(ctx):
             y = 300 + j * 56
             mini_elephant(c, x, y, sc, T, seed=k)
         text(c, f"x{n}", 380, 900, 90, (255, 255, 255), 255, glow_col=(0, 0, 0))
+
+
+def bolt_points(seed, x0, y0, x1, y1, depth=5, rough=0.35):
+    r = random.Random(seed)
+    pts = [(x0, y0), (x1, y1)]
+    branches = []
+    for d in range(depth):
+        new = [pts[0]]
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            L = math.hypot(bx - ax, by - ay)
+            mx = (ax + bx) / 2 + r.uniform(-1, 1) * L * rough
+            my = (ay + by) / 2 + r.uniform(-0.2, 0.2) * L * rough
+            new += [(mx, my), (bx, by)]
+            if d < 3 and r.random() < 0.25:
+                branches.append(((mx, my), (mx + r.uniform(-1, 1) * L, my + L * r.uniform(0.4, 0.9))))
+        pts = new
+    return pts, branches
+
+
+def draw_bolt(c, seed, x0, y0, x1, y1, a=255, width=10):
+    pts, br = bolt_points(seed, x0, y0, x1, y1)
+    path = skia.Path(); path.moveTo(*pts[0])
+    for q in pts[1:]:
+        path.lineTo(*q)
+    c.drawPath(path, glow((160, 180, 255), width * 3, a))
+    c.drawPath(path, P((230, 235, 255), a, stroke=width))
+    c.drawPath(path, P((255, 255, 255), a, stroke=width * 0.4))
+    for (s, e) in br:
+        bp, _ = bolt_points(seed + int(s[0]), s[0], s[1], e[0], e[1], depth=4)
+        p2 = skia.Path(); p2.moveTo(*bp[0])
+        for q in bp[1:]:
+            p2.lineTo(*q)
+        c.drawPath(p2, P((210, 220, 255), a * 0.8, stroke=width * 0.4))
+
+
+def storm(ctx, flash):
+    c, T = ctx.c, ctx.T
+    bg.fill_bg(c, mix((20, 22, 40), (180, 180, 230), flash), mix((40, 40, 60), (120, 120, 160), flash))
+    with ctx.layer(0.3):
+        r = random.Random(9)
+        for k in range(18):
+            x = ((r.uniform(-900, 900) + T * 15) % 2000) - 1000
+            y = r.uniform(-900, -350)
+            rr = r.uniform(120, 260)
+            c.drawCircle(x, y, rr, P(mix((50, 52, 75), (210, 210, 240), flash), 240))
+    with ctx.layer(0.8):
+        pts = [(-1400, 1400)] + [(-1400 + 2800 * k / 30, 650 + 60 * math.sin(k * 0.9)) for k in range(31)] + [(1400, 1400)]
+        c.drawPath(smooth_path(pts), P(mix((15, 20, 25), (60, 70, 90), flash)))
+
+
+@scene("nature.lightning")
+def lightning(ctx):
+    """args: thermo (compare to the Sun), shock (air explodes outward), thunder (sound waves)."""
+    a = ctx.a
+    c, T, u = ctx.c, ctx.T, ctx.u
+    period = a("period", 1.6)
+    ph = (ctx.tl % period) / period
+    k = int(ctx.tl / period)
+    flash = max(0.0, 1 - ph * 5) if ph < 0.3 else 0.0
+    storm(ctx, flash * 0.8)
+    with ctx.layer(1.0):
+        if ph < 0.35:
+            draw_bolt(c, k * 13 + ctx.seed, -40 + 120 * math.sin(k), -760, 60, 640, 255 * (1 - ph / 0.35))
+        if a("shock"):
+            for j in range(4):
+                R = 80 + (ph + j * 0.25) % 1 * 700
+                c.drawCircle(0, 0, R, P((200, 210, 255), 200 * (1 - R / 780), stroke=10))
+        if a("thunder"):
+            for j in range(5):
+                R = ((ctx.tl * 0.6 + j * 0.2) % 1) * 900
+                c.drawArc(skia.Rect(-R, -R + 300, R, R + 300), 200, 140, False, P((255, 255, 255), 180 * (1 - R / 900), stroke=12))
+            from .animals import quadruped  # small house + listener silhouette
+            c.drawRect(skia.Rect(250, 520, 450, 680), P((30, 30, 40)))
+            tri = skia.Path(); tri.moveTo(230, 520); tri.lineTo(350, 430); tri.lineTo(470, 520); tri.close()
+            c.drawPath(tri, P((30, 30, 40)))
+            c.drawRect(skia.Rect(320, 560, 370, 610), P((255, 220, 120), 230))
+        if a("thermo"):
+            for i, (lab, val, col, x) in enumerate((("SUN", 5500, (255, 190, 80), -220), ("LIGHTNING", 30000, (170, 190, 255), 220))):
+                h = 900 * val / 30000 * smooth(clamp((u - 0.1 - i * 0.2) / 0.5))
+                c.drawRoundRect(skia.Rect(x - 50, 600 - 900, x + 50, 600), 50, 50, P((255, 255, 255), 50))
+                c.drawRoundRect(skia.Rect(x - 36, 600 - h, x + 36, 600), 36, 36, P(col, 255))
+                c.drawCircle(x, 640, 70, P(col, 255))
+                text(c, lab, x, 770, 52, (255, 255, 255), 255)
+                text(c, f"{int(val * smooth(clamp((u - 0.1 - i * 0.2) / 0.5))):,}°C", x, 560 - h, 56, (255, 255, 255), 255, glow_col=col)
+        ctx.anchor("bolt", 40, -100)
+
+
+def tree(c, x, y, s, T, seed=0, col=(60, 140, 60), a=255, fall=0.0):
+    r = random.Random(seed)
+    c.save(); c.translate(x, y); c.rotate(85 * fall * fall); c.scale(s, s)
+    sway = 3 * math.sin(T * 1.1 + seed)
+    c.drawRect(skia.Rect(-14, -160, 14, 0), P((100, 65, 40), a))
+    kind = seed % 3
+    if kind == 0:  # conifer
+        for k in range(4):
+            w = 110 - k * 22
+            tri = skia.Path(); tri.moveTo(-w + sway, -100 - k * 70); tri.lineTo(sway * 1.5, -230 - k * 70); tri.lineTo(w + sway, -100 - k * 70); tri.close()
+            c.drawPath(tri, P(mix(col, (0, 40, 20), 0.3 - k * 0.05), a))
+    else:
+        for k in range(5):
+            dx, dy = r.uniform(-70, 70), r.uniform(-300, -180)
+            rr = r.uniform(60, 95)
+            c.drawCircle(dx + sway, dy, rr, rad((dx - 20 + sway, dy - 30), rr * 1.4, [mix(col, (255, 255, 255), 0.2), col, mix(col, (0, 0, 0), 0.3)]))
+    c.restore()
+
+
+@scene("nature.forest")
+def forest(ctx):
+    """Rolling forest; args: counter (number), unit, chop (trees fall, counter drops)."""
+    a = ctx.a
+    bg.sky(ctx, (90, 160, 230), (210, 235, 250), sun=(330, -620, (255, 245, 210)),
+           hills=[((80, 140, 90), 120, 90, 0.2)], ground=((60, 120, 50), 400))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(0.5):
+        for k in range(30):
+            tree(c, -900 + k * 62, 220 + (k % 3) * 20, 0.35, T, seed=k + 50, col=(50, 110, 60))
+    with ctx.layer(1.0):
+        grow = smooth(clamp(u / 0.4)) if a("grow", True) else 1.0
+        for row in range(4):
+            for k in range(9):
+                idx = row * 9 + k
+                x = -560 + k * 140 + (row % 2) * 70
+                y = 420 + row * 140
+                fall = 0.0
+                if a("chop") and idx % 3 == 0:
+                    fall = smooth(clamp((u - 0.2 - (idx % 7) * 0.06) / 0.3))
+                tree(c, x, y, (0.6 + row * 0.15) * grow, T, seed=idx, fall=fall)
+        if a("counter"):
+            n = a("counter") * smooth(clamp(u / 0.6))
+            text(c, a("fmt", "{:,.0f}").format(n), 0, -190, 110, (255, 255, 255), 255 * smooth(u / 0.2), glow_col=(20, 80, 30))
+            if a("unit"):
+                text(c, a("unit"), 0, -105, 56, (255, 212, 0), 255 * smooth(u / 0.2))
+        ctx.anchor("tree", 0, 200)

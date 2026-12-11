@@ -291,3 +291,59 @@ def spoon(ctx):
         if ctx.a("counter", True) and not crush:
             n = 1_000_000_000 * smooth(clamp((u - 0.1) / 0.7)) ** 3
             text(c, f"{n:,.0f} TONS", 0, 380, 84, (255, 255, 255), 255 * smooth(u / 0.2), glow_col=(120, 180, 255))
+
+
+@scene("space.galaxy")
+def galaxy(ctx):
+    """Spiral galaxy (two arms of stars, glowing bulge) rotating slowly; args: counter, unit, sun (marker)."""
+    a = ctx.a
+    bg.space(ctx)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        c.save(); c.translate(0, -40); c.scale(1, a("tilt", 0.55)); c.rotate(T * 3)
+        r = random.Random(1)
+        for k in range(1400):
+            arm = k % 2
+            t = r.random() ** 0.7
+            ang = t * 4.2 + arm * math.pi + r.gauss(0, 0.25)
+            rad_ = 40 + t * 520 + r.gauss(0, 18)
+            x, y = math.cos(ang) * rad_, math.sin(ang) * rad_
+            col = mix((180, 200, 255), (255, 220, 180), r.random())
+            c.drawCircle(x, y, r.uniform(1.2, 3.6), P(col, 200 * (1 - t * 0.5)))
+        c.drawCircle(0, 0, 200, rad((0, 0), 200, [(255, 240, 200, 255), (255, 200, 150, 120), (255, 180, 120, 0)]))
+        for k in range(30):
+            ang = k * 0.7
+            rr = 120 + k * 14
+            c.drawCircle(math.cos(ang) * rr, math.sin(ang) * rr, 60, glow((150, 100, 255), 40, 40))
+        if a("sun"):
+            ang = 3.3
+            c.drawCircle(math.cos(ang) * 330, math.sin(ang) * 330, 10, glow((255, 230, 120), 6, 255))
+        c.restore()
+        if a("sun"):
+            ang = 3.3 + math.radians(T * 3)
+            ctx.anchor("sun", math.cos(ang) * 330, -40 + math.sin(ang) * 330 * a("tilt", 0.55))
+        if a("counter"):
+            lo = a("counter")
+            n = lo * smooth(clamp(u / 0.6))
+            text(c, a("fmt", "{:,.0f}").format(n), 0, 480, 110, (255, 255, 255), 255 * smooth(u / 0.2), glow_col=(120, 100, 255))
+            if a("unit"):
+                text(c, a("unit"), 0, 570, 54, (255, 212, 0), 255 * smooth(u / 0.2))
+
+
+@scene("space.sun")
+def sun_scene(ctx):
+    """Close view of the Sun's boiling surface with an optional temperature readout."""
+    a = ctx.a
+    bg.space(ctx, stars=True)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        star(c, 0, 150, a("r", 520), T, col=(255, 170, 60))
+        rr = random.Random(4)
+        for k in range(40):  # granulation cells
+            an, d = rr.uniform(0, 6.28), rr.uniform(0, 470)
+            x, y = math.cos(an) * d, 150 + math.sin(an) * d
+            c.drawCircle(x, y, 40 + 10 * math.sin(T * 2 + k), glow((255, 230, 150), 18, 70 + 50 * math.sin(T * 3 + k)))
+        ctx.anchor("sun", 200, -250)
+        if a("temp"):
+            n = a("temp") * smooth(clamp(u / 0.6))
+            text(c, f"{n:,.0f}°C", 0, -300, 130, (255, 255, 255), 255 * smooth(u / 0.2), glow_col=(255, 120, 30))

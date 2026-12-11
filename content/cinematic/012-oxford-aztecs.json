@@ -1,0 +1,175 @@
+{
+ "id": "012-oxford-aztecs",
+ "title": "Oxford University Is Older Than the Aztecs",
+ "narration": "Oxford University is older than the Aztec Empire. Teaching at Oxford existed by 1096. The Aztec capital, Tenochtitlan, was founded around 1325. That's more than two centuries later. Oxford students were reading books long before the Aztecs built their great city. History overlaps in strange ways. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "OXFORD",
+  "VS AZTECS"
+ ],
+ "shots": [
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "warm",
+    "range": [
+     1050,
+     1550
+    ],
+    "view": [
+     [
+      1000,
+      1600
+     ],
+     [
+      1000,
+      1600
+     ]
+    ],
+    "tick": 50,
+    "stagger": 0.25,
+    "label_size": 46,
+    "alternate": false,
+    "events": [
+     [
+      1096,
+      "OXFORD",
+      "college"
+     ],
+     [
+      1325,
+      "TENOCHTITLAN",
+      "pyramid"
+     ]
+    ]
+   },
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "OXFORD IS OLDER THAN",
+    "THE AZTEC EMPIRE"
+   ]
+  },
+  {
+   "scene": "history.oxford",
+   "args": {},
+   "cam": "rise",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "TEACHING AT OXFORD",
+    "BY 1096"
+   ]
+  },
+  {
+   "scene": "history.tenochtitlan",
+   "args": {},
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "TENOCHTITLAN",
+    "FOUNDED ~1325"
+   ],
+   "labels": [
+    {
+     "at": "temple",
+     "text": "GREAT TEMPLE",
+     "side": 1,
+     "dy": -120,
+     "delay": 2.2,
+     "sub": "built in later centuries"
+    }
+   ]
+  },
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "warm",
+    "range": [
+     1050,
+     1550
+    ],
+    "view": [
+     [
+      1000,
+      1600
+     ],
+     [
+      1000,
+      1600
+     ]
+    ],
+    "tick": 50,
+    "stagger": 0.0,
+    "label_size": 46,
+    "alternate": false,
+    "events": [
+     [
+      1096,
+      "OXFORD",
+      "college"
+     ],
+     [
+      1325,
+      "TENOCHTITLAN",
+      "pyramid"
+     ]
+    ],
+    "span": [
+     1096,
+     1325,
+     "229 YEARS"
+    ],
+    "span_at": 0.1
+   },
+   "cam": "static",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "2+ CENTURIES",
+    "LATER"
+   ]
+  },
+  {
+   "scene": "history.oxford",
+   "args": {},
+   "cam": "push",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "READING BOOKS",
+    "LONG BEFORE"
+   ]
+  },
+  {
+   "scene": "history.tenochtitlan",
+   "args": {
+    "build": false
+   },
+   "cam": "pan_r",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "HISTORY",
+    "OVERLAPS"
+   ]
+  }
+ ],
+ "thumb_shot": 2,
+ "ambience": "air",
+ "hashtags": "#shorts #history #facts",
+ "description": "Teaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "history facts",
+  "oxford",
+  "aztec",
+  "fun facts",
+  "education",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "University of Oxford: Introduction and history",
+  "Britannica: Tenochtitlan"
+ ]
+}

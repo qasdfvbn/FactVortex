@@ -103,3 +103,27 @@ def counter(ctx):
         if a("icon"):
             pul = 1 + 0.06 * math.sin(T * 4)
             icon(c, a("icon"), 0, -260, 150 * pul, T)
+
+
+@scene("graphics.ratio")
+def ratio(ctx):
+    """One icon equals N other icons, popping in one by one. args: one, many, n, bg, label."""
+    a = ctx.a
+    _bg(ctx, a("bg", "studio"))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        icon(c, a("one", "star"), 0, -330, 150, T)
+        text(c, "=", 0, -110, 150, (255, 212, 0), 255 * smooth(u / 0.2))
+        n = a("n", 7)
+        for k in range(n):
+            p = ease_out(clamp((u - 0.15 - k * 0.07) / 0.15), 3)
+            if p <= 0:
+                continue
+            col, row = k % 4, k // 4
+            x = (col - 1.5) * 230 + (115 if row and n - 4 < 4 else 0)
+            y = 120 + row * 260
+            c.save(); c.translate(x, y); c.scale(p, p)
+            icon(c, a("many", "tree"), 0, 0, 110, T)
+            c.restore()
+        if a("label"):
+            text(c, a("label"), 0, 700, 64, (255, 255, 255), 255 * smooth((u - 0.5) / 0.2))

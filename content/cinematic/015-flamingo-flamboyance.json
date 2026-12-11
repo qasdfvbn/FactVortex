@@ -1,0 +1,140 @@
+{
+ "id": "015-flamingo-flamboyance",
+ "title": "A Group of Flamingos Is Called a Flamboyance",
+ "narration": "A group of flamingos is called a flamboyance. And they're not born pink. Baby flamingos are grey. The pink comes from their food: shrimp and algae full of pigments. Eat less of it, and they slowly fade to white. They sleep standing on one leg, probably to save energy. You really are what you eat. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "A",
+  "FLAMBOYANCE"
+ ],
+ "shots": [
+  {
+   "scene": "animals.flamingo",
+   "args": {
+    "n": 10
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "callout": [
+    "A",
+    "FLAMBOYANCE"
+   ]
+  },
+  {
+   "scene": "animals.flamingo",
+   "args": {
+    "n": 1
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "NOT BORN",
+    "PINK"
+   ]
+  },
+  {
+   "scene": "animals.flamingo",
+   "args": {
+    "grey": true
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "BABIES",
+    "ARE GREY"
+   ],
+   "labels": [
+    {
+     "at": "chick",
+     "text": "CHICK",
+     "side": -1,
+     "dy": -150,
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "scene": "micro.pigment",
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "PINK FROM",
+    "THEIR FOOD"
+   ],
+   "labels": [
+    {
+     "at": "shrimp",
+     "text": "SHRIMP + ALGAE",
+     "side": 1,
+     "dy": -120,
+     "delay": 0.4,
+     "sub": "carotenoid pigments"
+    }
+   ]
+  },
+  {
+   "scene": "animals.flamingo",
+   "args": {
+    "n": 1,
+    "fade": true,
+    "one_leg": 0.0
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "LESS PIGMENT",
+    "FADES TO WHITE"
+   ]
+  },
+  {
+   "scene": "animals.flamingo",
+   "args": {
+    "n": 1,
+    "one_leg": 1.0,
+    "sleep": true
+   },
+   "cam": "orbit",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "SLEEPS ON",
+    "ONE LEG"
+   ]
+  },
+  {
+   "scene": "animals.flamingo",
+   "args": {
+    "n": 10,
+    "feed": 1.0
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "YOU ARE",
+    "WHAT YOU EAT"
+   ]
+  }
+ ],
+ "thumb_shot": 1,
+ "ambience": "air",
+ "hashtags": "#shorts #flamingo #animals",
+ "description": "Flamingos get their pink color from carotenoid pigments in their diet; chicks are born grey. A group is often called a flamboyance.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "flamingo facts",
+  "bird facts",
+  "animal facts",
+  "nature",
+  "fun facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "San Diego Zoo Wildlife Alliance: Flamingo",
+  "National Geographic: Flamingos"
+ ]
+}

@@ -149,3 +149,44 @@ def enzyme_peroxide(ctx):
                 c.drawCircle(x, y, 22 + 10 * q, P((230, 250, 255), 220 * (1 - q), stroke=4))
                 text(c, "H2O2", x, y + 10, 26, (255, 255, 255), 255 * (1 - q), name="Montserrat.ttf")
         ctx.anchor("bubble", 250, ey - 330)
+
+
+@scene("micro.pigment")
+def pigment(ctx):
+    """Brine shrimp and algae carrying orange carotenoid pigment that flows into a feather."""
+    c, T, u = ctx.c, ctx.T, ctx.u
+    bg.fill_bg(c, (40, 90, 110), (15, 40, 60))
+    with ctx.layer(0.6):
+        r = random.Random(3)
+        for k in range(26):  # algae cells
+            x, y = r.uniform(-600, 600), r.uniform(-900, 900)
+            x += 20 * math.sin(T * 0.5 + k)
+            c.drawCircle(x, y, r.uniform(18, 34), rad((x - 6, y - 6), 40, [(255, 170, 80), (200, 90, 40)]))
+    with ctx.layer(1.0):
+        for k in range(3):  # brine shrimp
+            x = -380 + k * 170 + 30 * math.sin(T + k)
+            y = -260 + k * 140
+            c.save(); c.translate(x, y); c.rotate(-20 + 10 * math.sin(T * 2 + k))
+            for j in range(8):
+                c.drawCircle(-j * 22, 0, 22 - j * 1.8, P((240, 110, 70), 230))
+                c.drawLine(-j * 22, 0, -j * 22 - 6, 30 + 8 * math.sin(T * 9 + j), P((250, 150, 110), 200, stroke=4))
+            c.drawCircle(14, -6, 7, P((20, 20, 20)))
+            c.restore()
+        # feather on the right, gradually turning pink as pigment arrives
+        fill = smooth(clamp((u - 0.2) / 0.6))
+        fx, fy = 300, 250
+        col = mix((240, 240, 240), (255, 110, 150), fill)
+        c.drawLine(fx - 60, fy + 260, fx + 40, fy - 300, P((240, 230, 230), 255, stroke=6))
+        for j in range(22):
+            t = j / 21
+            px, py = fx - 60 + 100 * t, fy + 260 - 560 * t
+            L = 160 * math.sin(math.pi * min(1, t * 1.1 + 0.05))
+            for side in (-1, 1):
+                c.drawLine(px, py, px + side * L, py - 40 + 5 * math.sin(T * 2 + j), P(col, 230, stroke=8))
+        for k in range(14):  # pigment particles streaming into the feather
+            ph = (T * 0.4 + k / 14) % 1
+            x = -300 + (fx + 300) * ph
+            y = -200 + (fy - 100 + 200) * ph + 60 * math.sin(ph * 6 + k)
+            c.drawCircle(x, y, 9, glow((255, 120, 40), 6, 230))
+        ctx.anchor("feather", fx + 60, fy - 200)
+        ctx.anchor("shrimp", -380, -260)
