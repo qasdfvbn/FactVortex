@@ -1,0 +1,54 @@
+{
+ "id": "024-sunlight-8-minutes",
+ "title": "The Sunlight You See Is 8 Minutes Old",
+ "thumbnail_text": [
+  "8 MINUTES",
+  "OLD"
+ ],
+ "character": "a curious cartoon kid astronaut in an orange suit",
+ "beats": [
+  {
+   "text": "When you look at the Sun, you're seeing the past.",
+   "keyword": "THE PAST",
+   "scene": "the kid astronaut looking at the Sun through special glasses"
+  },
+  {
+   "text": "Sunlight takes about 8 minutes and 20 seconds to reach Earth.",
+   "keyword": "8 MIN 20 SEC",
+   "scene": "a beam of light racing from the Sun to Earth"
+  },
+  {
+   "text": "So if the Sun vanished right now, you wouldn't know for 8 minutes.",
+   "keyword": "8 MINUTES",
+   "scene": "the kid checking a stopwatch while the sky is still bright"
+  },
+  {
+   "text": "Light from other stars is even older, sometimes thousands of years.",
+   "keyword": "THOUSANDS OF YEARS",
+   "scene": "a starry night sky with faraway glowing stars"
+  },
+  {
+   "text": "Some of the stars you see may not even exist anymore.",
+   "keyword": "ALREADY GONE",
+   "scene": "a fading star in deep space"
+  },
+  {
+   "text": "Every time you look up, you're time traveling. Follow for one strange fact a day.",
+   "keyword": "TIME TRAVEL",
+   "scene": "the kid floating among stars with a clock"
+  }
+ ],
+ "description": "Sunlight takes about 8 minutes and 20 seconds to travel the roughly 150 million km from the Sun to Earth.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "sun facts",
+  "space facts",
+  "light",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Space Place: How far away is the Sun?"
+ ]
+}

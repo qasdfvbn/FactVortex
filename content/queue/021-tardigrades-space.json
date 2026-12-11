@@ -1,0 +1,54 @@
+{
+ "id": "021-tardigrades-space",
+ "title": "This Tiny Animal Survived Outer Space",
+ "thumbnail_text": [
+  "SURVIVED",
+  "SPACE"
+ ],
+ "character": "a chubby adorable cartoon tardigrade (water bear) with eight stubby legs",
+ "beats": [
+  {
+   "text": "This tiny animal survived the vacuum of outer space.",
+   "keyword": "SURVIVED SPACE",
+   "scene": "the tardigrade floating in space next to a satellite"
+  },
+  {
+   "text": "It's called a tardigrade, or water bear, and it's smaller than a millimeter.",
+   "keyword": "WATER BEAR",
+   "scene": "the tardigrade on a green moss leaf, magnified"
+  },
+  {
+   "text": "In 2007, scientists sent them into orbit, exposed to space.",
+   "keyword": "2007",
+   "scene": "a small capsule orbiting Earth with tardigrades inside"
+  },
+  {
+   "text": "Many came back and still had babies.",
+   "keyword": "STILL ALIVE",
+   "scene": "the tardigrade with tiny baby tardigrades around it"
+  },
+  {
+   "text": "They survive by drying out and almost shutting down, a state called a tun.",
+   "keyword": "TUN MODE",
+   "scene": "the tardigrade curled into a tiny dry ball"
+  },
+  {
+   "text": "Nature's toughest survivor fits on the tip of a needle. Follow for one strange fact a day.",
+   "keyword": "TOUGHEST",
+   "scene": "the tardigrade wearing a tiny superhero cape"
+  }
+ ],
+ "description": "In the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "tardigrade",
+  "water bear",
+  "space facts",
+  "animal facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Jönsson et al., Current Biology (2008)"
+ ]
+}

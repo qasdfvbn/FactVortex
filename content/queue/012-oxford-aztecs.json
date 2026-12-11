@@ -1,0 +1,55 @@
+{
+ "id": "012-oxford-aztecs",
+ "title": "Oxford University Is Older Than the Aztecs",
+ "thumbnail_text": [
+  "OXFORD",
+  "VS AZTECS"
+ ],
+ "character": "a smart cartoon student character with round glasses and a graduation cap",
+ "beats": [
+  {
+   "text": "Oxford University is older than the Aztec Empire.",
+   "keyword": "OLDER",
+   "scene": "the student standing between a medieval university and an Aztec pyramid"
+  },
+  {
+   "text": "Teaching at Oxford existed by 1096.",
+   "keyword": "1096",
+   "scene": "a medieval classroom with candles and old books"
+  },
+  {
+   "text": "The Aztec capital, Tenochtitlan, was founded around 1325.",
+   "keyword": "1325",
+   "scene": "a beautiful ancient city built on a lake with temples"
+  },
+  {
+   "text": "That's more than two centuries later.",
+   "keyword": "200+ YEARS",
+   "scene": "a glowing timeline with two points far apart"
+  },
+  {
+   "text": "Oxford students were reading books long before the Aztecs built their great city.",
+   "keyword": "BOOKS FIRST",
+   "scene": "the student reading by candlelight in an old library"
+  },
+  {
+   "text": "History overlaps in strange ways. Follow for one strange fact a day.",
+   "keyword": "STRANGE TIMES",
+   "scene": "a swirling clock with historical images around it"
+  }
+ ],
+ "description": "Teaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "history facts",
+  "oxford",
+  "aztec",
+  "fun facts",
+  "education",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "University of Oxford: Introduction and history",
+  "Britannica: Tenochtitlan"
+ ]
+}

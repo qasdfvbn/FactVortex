@@ -1,0 +1,55 @@
+{
+ "id": "006-sharks-older-than-trees",
+ "title": "Sharks Are Older Than Trees",
+ "thumbnail_text": [
+  "OLDER THAN",
+  "TREES"
+ ],
+ "character": "a goofy friendly cartoon shark with a big toothy smile",
+ "beats": [
+  {
+   "text": "Sharks have been around longer than trees.",
+   "keyword": "SHARKS > TREES",
+   "scene": "the shark swimming next to a tiny sapling in a prehistoric ocean"
+  },
+  {
+   "text": "The first sharks appeared about 450 million years ago.",
+   "keyword": "450 MILLION",
+   "scene": "the shark in an ancient ocean with strange prehistoric sea creatures"
+  },
+  {
+   "text": "The first real trees came roughly 60 million years later.",
+   "keyword": "60 MILLION LATER",
+   "scene": "the shark peeking out of the water at an early forest growing on land"
+  },
+  {
+   "text": "Sharks have survived five mass extinctions, including the one that wiped out the dinosaurs.",
+   "keyword": "5 EXTINCTIONS",
+   "scene": "the shark watching a meteor fall from the sky while dinosaurs panic on the shore"
+  },
+  {
+   "text": "They were here before flowers, before dinosaurs, and before Saturn had its rings.",
+   "keyword": "BEFORE RINGS",
+   "scene": "the shark in space looking at the planet Saturn without rings"
+  },
+  {
+   "text": "Next time you see a shark, you're looking at a true survivor. Follow for one strange fact a day.",
+   "keyword": "SURVIVOR",
+   "scene": "the shark wearing a tiny gold medal, smiling"
+  }
+ ],
+ "description": "The earliest sharks date back around 450 million years, while the first trees appeared about 385–390 million years ago.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "shark facts",
+  "evolution",
+  "prehistoric",
+  "ocean facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Natural History Museum (London): Sharks",
+  "Smithsonian Ocean: Sharks"
+ ]
+}

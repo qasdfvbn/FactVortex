@@ -1,0 +1,54 @@
+{
+ "id": "030-space-silence",
+ "title": "Space Is Completely Silent",
+ "thumbnail_text": [
+  "SPACE IS",
+  "SILENT"
+ ],
+ "character": "a cartoon astronaut holding a guitar",
+ "beats": [
+  {
+   "text": "If a star exploded right next to you in space, you wouldn't hear a thing.",
+   "keyword": "NO SOUND",
+   "scene": "a huge silent explosion in space with the astronaut watching"
+  },
+  {
+   "text": "Sound needs something to travel through, like air or water.",
+   "keyword": "NEEDS AIR",
+   "scene": "sound waves moving through air in a cartoon diagram"
+  },
+  {
+   "text": "Space is almost a perfect vacuum, so sound can't travel.",
+   "keyword": "VACUUM",
+   "scene": "the astronaut playing guitar with no sound waves"
+  },
+  {
+   "text": "Astronauts talk using radios, which use radio waves.",
+   "keyword": "RADIO",
+   "scene": "two astronauts talking through helmet radios"
+  },
+  {
+   "text": "Those movie space battles with loud explosions? Totally fake.",
+   "keyword": "MOVIE MYTH",
+   "scene": "a cartoon spaceship battle with a big red X"
+  },
+  {
+   "text": "The universe is the quietest place there is. Follow for one strange fact a day.",
+   "keyword": "SILENCE",
+   "scene": "the astronaut floating peacefully among stars"
+  }
+ ],
+ "description": "Sound needs a medium to travel. In the near-vacuum of space there is almost nothing to carry sound waves.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "space facts",
+  "sound",
+  "physics",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: Sound in space"
+ ]
+}

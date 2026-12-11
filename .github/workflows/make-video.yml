@@ -31,6 +31,18 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - name: Publish preview frames (branch "previews")
+        if: always()
+        run: |
+          v=$(ls output/*/video.mp4 2>/dev/null | head -1); [ -n "$v" ] || exit 0
+          mkdir -p /tmp/pv && d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$v")
+          for f in 0.15 0.35 0.55 0.8; do
+            ffmpeg -loglevel error -y -ss $(python3 -c "print($d*$f)") -i "$v" -frames:v 1 -vf scale=540:-1 /tmp/pv/frame_$f.jpg
+          done
+          cp output/*/meta.json /tmp/pv/ 2>/dev/null || true
+          cd /tmp/pv && git init -q -b previews && git add -A
+          git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "preview $(basename $(dirname $v))"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" previews
       - uses: actions/upload-artifact@v4
         with:
           name: video

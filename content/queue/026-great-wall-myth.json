@@ -1,0 +1,54 @@
+{
+ "id": "026-great-wall-myth",
+ "title": "You Can't See the Great Wall From Space",
+ "thumbnail_text": [
+  "MYTH",
+  "BUSTED"
+ ],
+ "character": "a friendly cartoon astronaut with binoculars",
+ "beats": [
+  {
+   "text": "You can't see the Great Wall of China from space with your eyes.",
+   "keyword": "MYTH",
+   "scene": "the astronaut looking down at Earth through binoculars, confused"
+  },
+  {
+   "text": "It's one of the most repeated myths ever.",
+   "keyword": "MYTH",
+   "scene": "a cartoon textbook with a big red question mark"
+  },
+  {
+   "text": "The wall is very long, but only about 6 meters wide.",
+   "keyword": "6 METERS",
+   "scene": "the Great Wall winding across mountains"
+  },
+  {
+   "text": "And it's made from materials the same color as the land around it.",
+   "keyword": "SAME COLOR",
+   "scene": "the wall blending into brown hills"
+  },
+  {
+   "text": "Astronauts, including China's first, say they couldn't spot it.",
+   "keyword": "ASTRONAUTS SAY NO",
+   "scene": "an astronaut in the space station looking out a window"
+  },
+  {
+   "text": "What you can see? City lights at night. Follow for one strange fact a day.",
+   "keyword": "CITY LIGHTS",
+   "scene": "Earth at night with glowing cities"
+  }
+ ],
+ "description": "NASA notes the Great Wall is generally not visible to the naked eye from low Earth orbit; China's first astronaut Yang Liwei also said he couldn't see it.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "great wall",
+  "myths",
+  "space facts",
+  "history facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Earth Observatory: Great Wall of China"
+ ]
+}

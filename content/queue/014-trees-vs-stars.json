@@ -1,0 +1,55 @@
+{
+ "id": "014-trees-vs-stars",
+ "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
+ "thumbnail_text": [
+  "TREES >",
+  "STARS"
+ ],
+ "character": "a cheerful cartoon tree character with big eyes and leafy hair",
+ "beats": [
+  {
+   "text": "There are more trees on Earth than stars in the Milky Way.",
+   "keyword": "TREES > STARS",
+   "scene": "the tree character looking up at a sky full of stars"
+  },
+  {
+   "text": "A 2015 study counted about three trillion trees.",
+   "keyword": "3 TRILLION",
+   "scene": "a huge green forest seen from above, stretching to the horizon"
+  },
+  {
+   "text": "Our galaxy has somewhere between 100 and 400 billion stars.",
+   "keyword": "400 BILLION",
+   "scene": "the Milky Way galaxy glowing in space"
+  },
+  {
+   "text": "That's at least seven trees for every star.",
+   "keyword": "7 PER STAR",
+   "scene": "seven tiny trees standing around one bright star"
+  },
+  {
+   "text": "But humans cut down billions every year, so the gap is shrinking.",
+   "keyword": "SHRINKING",
+   "scene": "the tree character looking worried at stumps"
+  },
+  {
+   "text": "Every tree counts, maybe more than every star. Follow for one strange fact a day.",
+   "keyword": "EVERY TREE",
+   "scene": "a child planting a small tree under the night sky"
+  }
+ ],
+ "description": "A 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "tree facts",
+  "space facts",
+  "nature",
+  "milky way",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Crowther et al., Nature (2015)",
+  "NASA: Milky Way"
+ ]
+}

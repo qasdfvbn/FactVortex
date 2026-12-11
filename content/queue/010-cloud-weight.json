@@ -1,0 +1,54 @@
+{
+ "id": "010-cloud-weight",
+ "title": "A Cloud Weighs More Than 100 Elephants",
+ "thumbnail_text": [
+  "CLOUD",
+  "= 100 ELEPHANTS"
+ ],
+ "character": "a cute cartoon cloud character with a happy face",
+ "beats": [
+  {
+   "text": "That fluffy little cloud weighs about a million pounds.",
+   "keyword": "1,000,000 LBS",
+   "scene": "the cloud character floating above green hills with a giant weight scale"
+  },
+  {
+   "text": "Scientists at the US Geological Survey did the math.",
+   "keyword": "USGS MATH",
+   "scene": "a cartoon scientist with a calculator looking up at the sky"
+  },
+  {
+   "text": "A typical cumulus cloud holds about 500,000 kilograms of water.",
+   "keyword": "500,000 KG",
+   "scene": "the cloud full of sparkling water droplets"
+  },
+  {
+   "text": "That's roughly the weight of a hundred elephants.",
+   "keyword": "100 ELEPHANTS",
+   "scene": "a herd of cartoon elephants standing on a giant scale balanced against the cloud"
+  },
+  {
+   "text": "It floats because the droplets are tiny and spread over a huge space, held up by rising warm air.",
+   "keyword": "TINY DROPS",
+   "scene": "warm air arrows lifting tiny droplets upward"
+  },
+  {
+   "text": "Look up. There are elephants in the sky. Follow for one strange fact a day.",
+   "keyword": "LOOK UP",
+   "scene": "a sky full of clouds shaped like elephants"
+  }
+ ],
+ "description": "According to the USGS, a typical cumulus cloud can hold around 1.1 million pounds (about 500,000 kg) of water.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "cloud facts",
+  "weather facts",
+  "nature",
+  "earth science",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "USGS Water Science School: How much does a cloud weigh?"
+ ]
+}

@@ -62,7 +62,7 @@ def caption_chunks(words, max_words=3):
 
 # --------------------------------------------------------------- drawing ----
 class Renderer:
-    def __init__(self, cfg, script, words, duration, palette_idx=0):
+    def __init__(self, cfg, script, words, duration, palette_idx=0, scenes=None):
         self.W, self.H, self.fps = cfg["width"], cfg["height"], cfg["fps"]
         self.script, self.words, self.duration = script, words, duration
         pal = cfg["palettes"][palette_idx % len(cfg["palettes"])]
@@ -73,6 +73,34 @@ class Renderer:
         self.vortex_frames = [half.rotate(-a, resample=Image.BICUBIC) for a in range(0, 90, 2)]
         self._kw_cache = {}
         self.beats = map_beats(script["beats"], words)
+        ends = [b["start"] for b in self.beats[1:]] + [duration + 0.6]
+        for b, e in zip(self.beats, ends):
+            b["end"] = e
+        # scene illustrations, pre-scaled with 20% margin for the Ken Burns move
+        self.scenes = []
+        for path in (scenes or [None] * len(self.beats)):
+            img = None
+            if path:
+                try:
+                    src = Image.open(path).convert("RGB")
+                    bw, bh = int(self.W * 1.2), int(self.H * 1.2)
+                    sc = max(bw / src.width, bh / src.height)
+                    src = src.resize((int(src.width * sc) + 1, int(src.height * sc) + 1),
+                                     Image.LANCZOS)
+                    l, t = (src.width - bw) // 2, (src.height - bh) // 2
+                    img = src.crop((l, t, l + bw, t + bh))
+                except Exception:
+                    img = None
+            self.scenes.append(img)
+        self.has_scenes = any(self.scenes)
+        shade = Image.new("L", (1, self.H))
+        for y in range(self.H):
+            u = y / self.H
+            a = 0 if u < 0.5 else int(215 * ((u - 0.5) / 0.5) ** 1.3)
+            a = max(a, int(120 * max(0, 0.16 - u) / 0.16))
+            shade.putpixel((0, y), a)
+        self.shade = Image.new("RGBA", (self.W, self.H), (0, 0, 0, 0))
+        self.shade.putalpha(shade.resize((self.W, self.H)))
         self.chunks = caption_chunks(words)
         self.f_cap = brand.font("anton", 118)  # static font: strokes render cleanly
         self.f_key = brand.font("anton", 210)
@@ -100,8 +128,36 @@ class Renderer:
                 cur = k
         return cur
 
+    def _scene_frame(self, k, t):
+        """Ken Burns move inside the beat: alternate zoom-in / zoom-out and pan direction."""
+        b = self.beats[k]
+        u = min(1.0, max(0.0, (t - b["start"]) / max(0.5, b["end"] - b["start"])))
+        u = u * u * (3 - 2 * u)  # smoothstep
+        zin = k % 2 == 0
+        s = 1.0 + 0.16 * ((1 - u) if zin else u)  # crop factor 1.16 -> 1.0 (zoom in)
+        src = self.scenes[k]
+        cw, ch = src.width / 1.2 * s, src.height / 1.2 * s
+        dx = (src.width - cw) * (0.5 + (0.35 if k % 4 < 2 else -0.35) * (u - 0.5))
+        dy = (src.height - ch) * (0.5 + 0.25 * (0.5 - u))
+        return src.resize((self.W, self.H), Image.BILINEAR,
+                          box=(dx, dy, dx + cw, dy + ch)).convert("RGBA")
+
     def frame(self, t):
         W, H = self.W, self.H
+        k0 = self._beat_at(t)
+        if self.has_scenes and self.scenes[k0] is not None:
+            img = self._scene_frame(k0, t)
+            since0 = t - self.beats[k0]["start"]
+            # crossfade from the previous scene
+            if k0 > 0 and since0 < 0.3 and self.scenes[k0 - 1] is not None:
+                prev = self._scene_frame(k0 - 1, t)
+                img = Image.blend(prev, img, since0 / 0.3)
+            img.alpha_composite(self.shade)
+            if k0 > 0 and since0 < 0.12:  # quick flash on the cut
+                img = Image.blend(img, Image.new("RGBA", (W, H), (255, 255, 255, 255)),
+                                  0.35 * (1 - since0 / 0.12))
+            d = ImageDraw.Draw(img)
+            return self._overlay(img, d, t, scene_mode=True)
         img = self.bg.copy()
         d = ImageDraw.Draw(img)
         # drifting particles
@@ -117,13 +173,19 @@ class Renderer:
         s = int(1300 * scale)
         vx = vx.resize((s, s), Image.BILINEAR)
         img.alpha_composite(vx, (W // 2 - s // 2, int(H * 0.40) - s // 2))
+        return self._overlay(img, d, t, scene_mode=False)
 
+    def _overlay(self, img, d, t, scene_mode):
+        W, H = self.W, self.H
+        k = self._beat_at(t)
+        since = t - self.beats[k]["start"]
         # keyword card (pops in at each beat)
         kw = self.script["beats"][k].get("keyword", "")
         if kw:
             pop = min(1.0, since / 0.25)
             ease = 1 - (1 - pop) ** 3
-            size = int(210 * (0.6 + 0.4 * ease))
+            base = 135 if scene_mode else 210
+            size = int(base * (0.6 + 0.4 * ease))
             f = self.f_key.font_variant(size=size)
             # fit width
             while d.textlength(kw, font=f) > W * 0.86 and size > 80:
@@ -139,8 +201,9 @@ class Renderer:
                 brand.text_with_glow(sprite, (sw / 2, sh / 2), kw, f, col, blur=20,
                                      stroke=6, stroke_fill=NIGHT)
                 self._kw_cache[key] = sprite
+            ky = H * (0.115 if scene_mode else 0.40)
             img.alpha_composite(sprite, (int(W / 2 - sprite.width / 2),
-                                         int(H * 0.40 - sprite.height / 2)))
+                                         int(ky - sprite.height / 2)))
 
         # captions (karaoke)
         wi = self._word_at(t)
@@ -157,7 +220,7 @@ class Renderer:
                 space = d.textlength(" ", font=fcap)
                 total = sum(widths) + space * (len(parts) - 1)
             x = W / 2 - total / 2
-            y = H * 0.70
+            y = H * (0.74 if scene_mode else 0.70)
             for i, p, w in zip(chunk, parts, widths):
                 active = i == wi
                 fill = YELLOW if active else WHITE
@@ -175,8 +238,8 @@ class Renderer:
 
 
 def render_video(cfg, script, words, duration, audio_path: Path, out_path: Path,
-                 palette_idx=0):
-    r = Renderer(cfg, script, words, duration, palette_idx)
+                 palette_idx=0, scenes=None):
+    r = Renderer(cfg, script, words, duration, palette_idx, scenes)
     W, H, fps = r.W, r.H, r.fps
     n = int(math.ceil((duration + 0.6) * fps))
     cmd = ["ffmpeg", "-y", "-loglevel", "error",

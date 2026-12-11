@@ -1,0 +1,55 @@
+{
+ "id": "002-octopus-hearts",
+ "title": "An Octopus Has 3 Hearts (and Blue Blood)",
+ "thumbnail_text": [
+  "3",
+  "HEARTS"
+ ],
+ "character": "a cute friendly purple cartoon octopus with big sparkly eyes",
+ "beats": [
+  {
+   "text": "An octopus has three hearts, and its blood is blue.",
+   "keyword": "3 HEARTS",
+   "scene": "the octopus floating in a coral reef holding three glowing hearts in its tentacles"
+  },
+  {
+   "text": "Two hearts pump blood through its gills. The third sends it to the rest of the body.",
+   "keyword": "GILLS",
+   "scene": "the octopus pointing at its gills with a glowing blue blood flow diagram"
+  },
+  {
+   "text": "And when it swims, that third heart actually stops beating.",
+   "keyword": "IT STOPS",
+   "scene": "the octopus swimming fast and looking exhausted, one heart dimmed"
+  },
+  {
+   "text": "That's why octopuses prefer crawling. Swimming wears them out.",
+   "keyword": "CRAWLING",
+   "scene": "the octopus happily crawling over rocks on the sea floor"
+  },
+  {
+   "text": "The blue color comes from copper in their blood, instead of iron like ours.",
+   "keyword": "COPPER",
+   "scene": "the octopus next to a giant shiny copper coin, blue liquid swirling"
+  },
+  {
+   "text": "Three hearts, blue blood, and no bones. Follow for one strange fact a day.",
+   "keyword": "NO BONES",
+   "scene": "the octopus waving goodbye with all eight arms, bubbles rising"
+  }
+ ],
+ "description": "An octopus has three hearts and blue, copper-based blood. Two hearts serve the gills, and the main heart stops beating while it swims.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "octopus facts",
+  "animal facts",
+  "ocean facts",
+  "marine biology",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Smithsonian Ocean: Octopus",
+  "Britannica: Octopus"
+ ]
+}

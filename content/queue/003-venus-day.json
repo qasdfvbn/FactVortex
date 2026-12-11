@@ -1,0 +1,53 @@
+{
+ "id": "003-venus-day",
+ "title": "A Day on Venus Is Longer Than Its Year",
+ "thumbnail_text": [
+  "DAY > YEAR"
+ ],
+ "character": "a small cute astronaut cartoon character in a white suit with a round glass helmet",
+ "beats": [
+  {
+   "text": "On Venus, one day lasts longer than a whole year.",
+   "keyword": "DAY > YEAR",
+   "scene": "the astronaut standing on a hot orange rocky planet holding a calendar, confused"
+  },
+  {
+   "text": "Venus spins so slowly that one full turn takes 243 Earth days.",
+   "keyword": "243 DAYS",
+   "scene": "a slowly spinning yellow planet Venus in space with the astronaut riding it like a merry-go-round"
+  },
+  {
+   "text": "But it circles the Sun in just 225 days.",
+   "keyword": "225 DAYS",
+   "scene": "Venus orbiting a bright sun along a glowing orbit line"
+  },
+  {
+   "text": "And it spins backwards, so the Sun rises in the west.",
+   "keyword": "BACKWARDS",
+   "scene": "the astronaut watching a sunrise on the wrong side of the sky, pointing in surprise"
+  },
+  {
+   "text": "It's also the hottest planet, around 465 degrees Celsius. Hot enough to melt lead.",
+   "keyword": "465°C",
+   "scene": "the astronaut sweating next to a melting metal block on a glowing hot surface"
+  },
+  {
+   "text": "Wait a full day there, and you'd see your birthday first. Follow for one strange fact a day.",
+   "keyword": "BIRTHDAY",
+   "scene": "the astronaut celebrating with a birthday cake on Venus"
+  }
+ ],
+ "description": "Venus takes about 243 Earth days to spin once but only about 225 days to orbit the Sun. It also rotates backwards.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "venus facts",
+  "space facts",
+  "planets",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Venus Facts"
+ ]
+}

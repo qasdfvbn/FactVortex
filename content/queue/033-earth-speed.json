@@ -1,0 +1,54 @@
+{
+ "id": "033-earth-speed",
+ "title": "You're Moving 107,000 km/h Right Now",
+ "thumbnail_text": [
+  "107,000",
+  "KM/H"
+ ],
+ "character": "a relaxed cartoon kid sitting in an armchair",
+ "beats": [
+  {
+   "text": "Sitting still? You're actually flying through space at 107,000 kilometers per hour.",
+   "keyword": "107,000 KM/H",
+   "scene": "the kid in an armchair floating in space next to Earth"
+  },
+  {
+   "text": "That's how fast Earth orbits the Sun.",
+   "keyword": "ORBIT",
+   "scene": "Earth racing around the Sun with speed lines"
+  },
+  {
+   "text": "Earth also spins, up to about 1,670 kilometers per hour at the equator.",
+   "keyword": "1,670 KM/H",
+   "scene": "Earth spinning with a cartoon arrow"
+  },
+  {
+   "text": "And the whole solar system is racing around the galaxy even faster.",
+   "keyword": "EVEN FASTER",
+   "scene": "the solar system speeding through the Milky Way"
+  },
+  {
+   "text": "You don't feel it because everything moves together with you.",
+   "keyword": "NO FEELING",
+   "scene": "the kid sipping juice calmly"
+  },
+  {
+   "text": "You're the fastest you've ever been, all the time. Follow for one strange fact a day.",
+   "keyword": "ZOOM",
+   "scene": "the kid riding Earth like a rocket"
+  }
+ ],
+ "description": "Earth orbits the Sun at about 107,000 km/h (30 km/s) and spins at about 1,670 km/h at the equator.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "earth facts",
+  "space facts",
+  "physics",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Space Place: Earth"
+ ]
+}

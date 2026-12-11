@@ -1,0 +1,54 @@
+{
+ "id": "005-wombat-cubes",
+ "title": "This Animal Poops Cubes",
+ "thumbnail_text": [
+  "CUBE",
+  "POOP"
+ ],
+ "character": "a chubby adorable cartoon wombat with round ears and a proud smile",
+ "beats": [
+  {
+   "text": "Wombats poop cubes. Actual little cubes.",
+   "keyword": "CUBES",
+   "scene": "the wombat proudly standing next to a neat stack of small brown cubes in the Australian bush"
+  },
+  {
+   "text": "For years, nobody could explain how.",
+   "keyword": "A MYSTERY",
+   "scene": "puzzled cartoon scientists scratching their heads around a wombat"
+  },
+  {
+   "text": "In 2018, scientists found the answer inside the intestine.",
+   "keyword": "2018",
+   "scene": "the wombat inside a glowing lab with a scientist holding a magnifying glass"
+  },
+  {
+   "text": "Its walls stretch unevenly, stiff in some places and flexible in others.",
+   "keyword": "STIFF + SOFT",
+   "scene": "a colorful cartoon diagram of a tube squeezing a soft shape into corners"
+  },
+  {
+   "text": "That squeezes the poop into corners as it dries.",
+   "keyword": "CORNERS",
+   "scene": "a cartoon cube shape forming with sparkles"
+  },
+  {
+   "text": "Wombats stack them on rocks to mark their territory. Follow for one strange fact a day.",
+   "keyword": "TERRITORY",
+   "scene": "the wombat placing a cube on top of a rock like a trophy"
+  }
+ ],
+ "description": "Wombats produce cube-shaped droppings. A 2018 study found the shape comes from uneven elasticity in the wombat's intestine.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "wombat facts",
+  "animal facts",
+  "australia",
+  "weird animals",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Yang et al., Soft Matter (2021); 2018 APS Division of Fluid Dynamics study on wombat feces"
+ ]
+}

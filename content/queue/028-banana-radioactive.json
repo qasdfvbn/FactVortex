@@ -1,0 +1,54 @@
+{
+ "id": "028-banana-radioactive",
+ "title": "Bananas Are Slightly Radioactive",
+ "thumbnail_text": [
+  "RADIOACTIVE",
+  "BANANA"
+ ],
+ "character": "a funny cartoon banana character wearing safety goggles",
+ "beats": [
+  {
+   "text": "Bananas are slightly radioactive.",
+   "keyword": "RADIOACTIVE",
+   "scene": "the banana character next to a cartoon Geiger counter clicking"
+  },
+  {
+   "text": "They contain potassium, and a tiny part of it is potassium-40.",
+   "keyword": "POTASSIUM-40",
+   "scene": "glowing atoms floating around the banana"
+  },
+  {
+   "text": "Potassium-40 naturally gives off a little radiation.",
+   "keyword": "NATURAL",
+   "scene": "soft glowing particles coming from the banana"
+  },
+  {
+   "text": "But you'd need millions of bananas at once to be harmed.",
+   "keyword": "TOTALLY SAFE",
+   "scene": "a mountain of bananas with a smiling scientist"
+  },
+  {
+   "text": "Your own body is a little radioactive too, for the same reason.",
+   "keyword": "YOU TOO",
+   "scene": "a cartoon person glowing slightly"
+  },
+  {
+   "text": "Go ahead, eat the banana. Follow for one strange fact a day.",
+   "keyword": "EAT IT",
+   "scene": "the banana character giving a thumbs up"
+  }
+ ],
+ "description": "Bananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "banana facts",
+  "radiation",
+  "food facts",
+  "physics",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "US EPA: Radiation in food"
+ ]
+}

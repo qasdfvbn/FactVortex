@@ -1,0 +1,55 @@
+{
+ "id": "016-everest-growing",
+ "title": "Mount Everest Is Still Growing",
+ "thumbnail_text": [
+  "EVEREST",
+  "IS GROWING"
+ ],
+ "character": "a determined cartoon mountain climber with a red jacket and goggles",
+ "beats": [
+  {
+   "text": "Mount Everest is still getting taller.",
+   "keyword": "STILL GROWING",
+   "scene": "the climber on the snowy summit of Everest under a blue sky"
+  },
+  {
+   "text": "It rises a few millimeters every year.",
+   "keyword": "MM PER YEAR",
+   "scene": "a tiny measuring tape stretched next to the peak"
+  },
+  {
+   "text": "India is slowly crashing into Asia, pushing the Himalayas upward.",
+   "keyword": "PLATES COLLIDE",
+   "scene": "a cartoon map of India pushing into Asia, mountains crumpling up"
+  },
+  {
+   "text": "This collision started about 50 million years ago, and it hasn't stopped.",
+   "keyword": "50 MILLION YEARS",
+   "scene": "giant tectonic plates pushing together with dramatic force"
+  },
+  {
+   "text": "In 2020, China and Nepal announced its new official height: 8,848.86 meters.",
+   "keyword": "8,848.86 M",
+   "scene": "surveyors with flags on the summit"
+  },
+  {
+   "text": "The roof of the world is still under construction. Follow for one strange fact a day.",
+   "keyword": "UNDER CONSTRUCTION",
+   "scene": "a cartoon construction sign on top of Everest"
+  }
+ ],
+ "description": "The ongoing collision of the Indian and Eurasian plates continues to uplift the Himalayas by a few millimeters per year. Everest's official height was set at 8,848.86 m in 2020.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "mount everest",
+  "geology",
+  "earth science",
+  "himalayas",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "USGS: Understanding plate motions",
+  "BBC News (2020): Everest height announced"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "027-sloth-breath",
+ "title": "Sloths Can Hold Their Breath for 40 Minutes",
+ "thumbnail_text": [
+  "40 MIN",
+  "BREATH"
+ ],
+ "character": "a sleepy adorable cartoon sloth with a big smile",
+ "beats": [
+  {
+   "text": "A sloth can hold its breath for up to 40 minutes.",
+   "keyword": "40 MINUTES",
+   "scene": "the sloth swimming underwater, cheeks puffed"
+  },
+  {
+   "text": "That's longer than a dolphin can.",
+   "keyword": "> DOLPHIN",
+   "scene": "the sloth and a surprised dolphin underwater"
+  },
+  {
+   "text": "Sloths slow their heart rate way down to save oxygen.",
+   "keyword": "SLOW HEART",
+   "scene": "a slow pulsing heart icon"
+  },
+  {
+   "text": "And yes, they're surprisingly good swimmers.",
+   "keyword": "GOOD SWIMMERS",
+   "scene": "the sloth doing a happy breaststroke in a jungle river"
+  },
+  {
+   "text": "On land they move slowly, but in water they're about three times faster.",
+   "keyword": "3X FASTER",
+   "scene": "the sloth zooming in water with speed lines"
+  },
+  {
+   "text": "Slow on land, secret swimmer. Follow for one strange fact a day.",
+   "keyword": "SECRET SWIMMER",
+   "scene": "the sloth relaxing on a floating leaf"
+  }
+ ],
+ "description": "Sloths can slow their heart rate and hold their breath for up to around 40 minutes, and they swim well.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "sloth facts",
+  "animal facts",
+  "rainforest",
+  "nature",
+  "fun facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "World Wildlife Fund: Sloth facts",
+  "The Sloth Conservation Foundation"
+ ]
+}

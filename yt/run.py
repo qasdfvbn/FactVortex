@@ -10,7 +10,7 @@ import os
 import shutil
 from pathlib import Path
 
-from . import metadata, sound, tts
+from . import metadata, sound, tts, visuals
 from .render import mix_audio, render_video
 from .thumbnail import make_thumbnail
 
@@ -44,8 +44,9 @@ def make(path: Path):
     starts = [b["start"] for b in map_beats(script["beats"], words)]
     mix_audio(out / "voice.mp3", out / "sfx" / "bed.wav", sfx, starts, out / "mix.m4a")
 
+    scenes = visuals.make_scenes(script, out / "scenes")
     palette = sum(map(ord, script["id"]))
-    render_video(cfg, script, words, dur, out / "mix.m4a", out / "video.mp4", palette)
+    render_video(cfg, script, words, dur, out / "mix.m4a", out / "video.mp4", palette, scenes)
     make_thumbnail(script.get("thumbnail_text", ["FACT"]), out / "thumbnail.png")
     meta = metadata.build(script)
     (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))

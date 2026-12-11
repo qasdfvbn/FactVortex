@@ -1,0 +1,54 @@
+{
+ "id": "017-eiffel-summer",
+ "title": "The Eiffel Tower Grows in Summer",
+ "thumbnail_text": [
+  "TALLER IN",
+  "SUMMER"
+ ],
+ "character": "a charming cartoon Parisian pigeon wearing a little beret",
+ "beats": [
+  {
+   "text": "The Eiffel Tower gets taller every summer.",
+   "keyword": "TALLER",
+   "scene": "the pigeon sitting on the Eiffel Tower on a sunny summer day"
+  },
+  {
+   "text": "It's made of iron, and iron expands when it heats up.",
+   "keyword": "IRON EXPANDS",
+   "scene": "a glowing diagram of iron beams stretching in the heat"
+  },
+  {
+   "text": "On hot days, the tower can grow by up to 15 centimeters.",
+   "keyword": "+15 CM",
+   "scene": "a measuring tape on the side of the tower"
+  },
+  {
+   "text": "The sun also heats one side more, so the top leans slightly away from it.",
+   "keyword": "IT LEANS",
+   "scene": "the tower gently bending away from a bright sun"
+  },
+  {
+   "text": "In winter, it shrinks back down.",
+   "keyword": "WINTER SHRINK",
+   "scene": "the Eiffel Tower covered in snow, the pigeon shivering"
+  },
+  {
+   "text": "Even landmarks breathe with the seasons. Follow for one strange fact a day.",
+   "keyword": "BREATHING",
+   "scene": "the Eiffel Tower at night with sparkling lights"
+  }
+ ],
+ "description": "According to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "eiffel tower",
+  "physics",
+  "paris",
+  "fun facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "toureiffel.paris: Eiffel Tower facts"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "023-hummingbird-heart",
+ "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
+ "thumbnail_text": [
+  "1,200",
+  "BPM"
+ ],
+ "character": "a tiny sparkly cartoon hummingbird with iridescent green feathers",
+ "beats": [
+  {
+   "text": "A hummingbird's heart can beat over 1,200 times a minute.",
+   "keyword": "1,200 BPM",
+   "scene": "the hummingbird hovering by a red flower, a glowing heart pulsing fast"
+  },
+  {
+   "text": "Its wings flap up to around 80 times a second.",
+   "keyword": "80 FLAPS/SEC",
+   "scene": "blurred wings of the hummingbird in motion"
+  },
+  {
+   "text": "It burns so much energy it must eat constantly.",
+   "keyword": "ALWAYS HUNGRY",
+   "scene": "the hummingbird sipping nectar from many flowers"
+  },
+  {
+   "text": "At night, it enters torpor, slowing its heartbeat to save energy.",
+   "keyword": "TORPOR",
+   "scene": "the hummingbird sleeping on a branch under the moon"
+  },
+  {
+   "text": "And it's the only bird that can fly backwards.",
+   "keyword": "FLIES BACKWARDS",
+   "scene": "the hummingbird flying backwards with a cheeky smile"
+  },
+  {
+   "text": "Tiny bird, turbo engine. Follow for one strange fact a day.",
+   "keyword": "TURBO",
+   "scene": "the hummingbird zooming away in a streak of light"
+  }
+ ],
+ "description": "Hummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "hummingbird",
+  "bird facts",
+  "animal facts",
+  "nature",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Smithsonian's National Zoo: Hummingbirds",
+  "Audubon: Hummingbird facts"
+ ]
+}

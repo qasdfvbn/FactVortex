@@ -1,0 +1,55 @@
+{
+ "id": "029-stomach-acid-lining",
+ "title": "Your Stomach Makes a New Lining Every Few Days",
+ "thumbnail_text": [
+  "NEW",
+  "STOMACH"
+ ],
+ "character": "a friendly cartoon stomach character with a big smile",
+ "beats": [
+  {
+   "text": "Your stomach acid is strong enough to dissolve some metals.",
+   "keyword": "STRONG ACID",
+   "scene": "a cartoon stomach with bubbling green acid inside"
+  },
+  {
+   "text": "So why doesn't it digest itself?",
+   "keyword": "WHY NOT?",
+   "scene": "the stomach character scratching its head"
+  },
+  {
+   "text": "It's protected by a thick layer of mucus.",
+   "keyword": "MUCUS SHIELD",
+   "scene": "a glowing protective shield lining the stomach"
+  },
+  {
+   "text": "And the cells of its inner lining are replaced every few days.",
+   "keyword": "EVERY FEW DAYS",
+   "scene": "tiny cartoon cells being swapped like tiles"
+  },
+  {
+   "text": "Your body is constantly rebuilding itself.",
+   "keyword": "REBUILDING",
+   "scene": "construction-worker cells repairing the stomach"
+  },
+  {
+   "text": "You have a fresh stomach lining every week. Follow for one strange fact a day.",
+   "keyword": "FRESH",
+   "scene": "the stomach character wearing a party hat"
+  }
+ ],
+ "description": "Gastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "human body facts",
+  "stomach",
+  "biology",
+  "health facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Britannica: Stomach",
+  "Cleveland Clinic: Stomach acid"
+ ]
+}

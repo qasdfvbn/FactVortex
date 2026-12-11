@@ -1,0 +1,54 @@
+{
+ "id": "013-lightning-hotter-sun",
+ "title": "Lightning Is Hotter Than the Sun",
+ "thumbnail_text": [
+  "5X HOTTER",
+  "THAN SUN"
+ ],
+ "character": "a brave cartoon storm cloud character with lightning bolt hair",
+ "beats": [
+  {
+   "text": "A bolt of lightning is about five times hotter than the surface of the Sun.",
+   "keyword": "5X HOTTER",
+   "scene": "a giant lightning bolt striking next to a cartoon sun wearing sunglasses"
+  },
+  {
+   "text": "The Sun's surface is around 5,500 degrees Celsius.",
+   "keyword": "5,500°C",
+   "scene": "the cartoon sun glowing in space"
+  },
+  {
+   "text": "Lightning can heat the air to about 30,000 degrees.",
+   "keyword": "30,000°C",
+   "scene": "a close-up of a glowing white-hot lightning channel"
+  },
+  {
+   "text": "That sudden heat makes the air explode outward.",
+   "keyword": "EXPLOSION",
+   "scene": "air waves blasting away from a lightning strike"
+  },
+  {
+   "text": "That explosion is the thunder you hear.",
+   "keyword": "THUNDER",
+   "scene": "a cartoon family covering their ears during a storm"
+  },
+  {
+   "text": "Hotter than the Sun, gone in a blink. Follow for one strange fact a day.",
+   "keyword": "IN A BLINK",
+   "scene": "a dramatic night storm with lightning over a city"
+  }
+ ],
+ "description": "The US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "lightning facts",
+  "weather facts",
+  "sun",
+  "physics",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Weather Service: Lightning Science"
+ ]
+}

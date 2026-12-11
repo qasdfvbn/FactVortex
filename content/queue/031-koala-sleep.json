@@ -1,0 +1,55 @@
+{
+ "id": "031-koala-sleep",
+ "title": "Koalas Sleep Up to 20 Hours a Day",
+ "thumbnail_text": [
+  "20 HOURS",
+  "SLEEP"
+ ],
+ "character": "a sleepy fluffy cartoon koala hugging a eucalyptus branch",
+ "beats": [
+  {
+   "text": "Koalas can sleep up to 20 hours a day.",
+   "keyword": "20 HOURS",
+   "scene": "the koala sleeping on a eucalyptus tree"
+  },
+  {
+   "text": "It's not laziness. It's their diet.",
+   "keyword": "IT'S THE DIET",
+   "scene": "the koala holding a eucalyptus leaf, yawning"
+  },
+  {
+   "text": "They eat eucalyptus leaves, which are low in nutrients.",
+   "keyword": "LOW ENERGY",
+   "scene": "a pile of eucalyptus leaves with a low battery icon"
+  },
+  {
+   "text": "The leaves are also tough and a bit toxic, so digesting them takes energy.",
+   "keyword": "TOUGH TO DIGEST",
+   "scene": "a cartoon digestive system working hard"
+  },
+  {
+   "text": "So sleeping helps them save energy.",
+   "keyword": "SAVE ENERGY",
+   "scene": "the koala snoozing under a starry sky"
+  },
+  {
+   "text": "The ultimate nap champion. Follow for one strange fact a day.",
+   "keyword": "NAP CHAMP",
+   "scene": "the koala with a tiny golden trophy"
+  }
+ ],
+ "description": "Koalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "koala facts",
+  "animal facts",
+  "australia",
+  "cute animals",
+  "nature",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Australian Koala Foundation",
+  "San Diego Zoo Wildlife Alliance: Koala"
+ ]
+}

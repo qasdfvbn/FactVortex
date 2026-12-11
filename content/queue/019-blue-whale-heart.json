@@ -1,0 +1,55 @@
+{
+ "id": "019-blue-whale-heart",
+ "title": "A Blue Whale's Heart Is the Size of a Car",
+ "thumbnail_text": [
+  "HEART =",
+  "A CAR"
+ ],
+ "character": "a gentle giant cartoon blue whale with kind sparkling eyes",
+ "beats": [
+  {
+   "text": "A blue whale's heart is about the size of a small car.",
+   "keyword": "CAR-SIZED HEART",
+   "scene": "the blue whale next to a small cartoon car in the ocean"
+  },
+  {
+   "text": "One heart, studied in 2014, weighed around 180 kilograms.",
+   "keyword": "180 KG",
+   "scene": "scientists measuring a giant heart in a museum"
+  },
+  {
+   "text": "When it dives, it can beat just two times per minute.",
+   "keyword": "2 BEATS/MIN",
+   "scene": "the whale diving deep into dark blue water"
+  },
+  {
+   "text": "At the surface, it speeds up to around 37 beats.",
+   "keyword": "37 BEATS",
+   "scene": "the whale breathing at the surface with a big spout"
+  },
+  {
+   "text": "Blue whales are the largest animals that have ever lived, bigger than any dinosaur.",
+   "keyword": "BIGGEST EVER",
+   "scene": "the whale next to a dinosaur skeleton for scale"
+  },
+  {
+   "text": "The biggest heart on the planet. Follow for one strange fact a day.",
+   "keyword": "BIGGEST HEART",
+   "scene": "the whale making a heart shape with bubbles"
+  }
+ ],
+ "description": "A blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "blue whale",
+  "animal facts",
+  "ocean facts",
+  "marine biology",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Royal Ontario Museum: Blue whale heart",
+  "Goldbogen et al., PNAS (2019)"
+ ]
+}
