@@ -45,6 +45,13 @@ jobs:
         if: always()
         run: |
           v=$(ls output/*/video.mp4 | head -1); [ -n "$v" ] && ffprobe -v error -show_entries stream=codec_name,width,height,avg_frame_rate,sample_rate,bit_rate -show_entries format=duration -of compact "$v" || true
+      - name: Push served-video frames (branch meta-verify) for a visual check
+        if: always()
+        run: |
+          ls output/verify/*.jpg >/dev/null 2>&1 || exit 0
+          mkdir -p /tmp/mv && cp output/verify/*.jpg /tmp/mv/ && cd /tmp/mv && git init -q -b meta-verify && git add -A
+          git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "served frames"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" meta-verify
       - uses: actions/upload-artifact@v4
         if: always()
         with:
