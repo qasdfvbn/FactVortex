@@ -85,8 +85,11 @@ def check(path: Path, expect=(1080, 1920), dur_range=(30, 50), fps=30, script_wo
     if words:
         try:
             from faster_whisper import WhisperModel
+            wav = out_dir / "qc_speech.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", "16000",
+                            str(wav)], check=True)
             m = WhisperModel("tiny.en", device="cpu", compute_type="int8")
-            segs, _ = m.transcribe(str(path), word_timestamps=True)
+            segs, _ = m.transcribe(str(wav), word_timestamps=True)
             heard = [w for s in segs for w in s.words]
             norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
             offs, j = [], 0
@@ -101,7 +104,9 @@ def check(path: Path, expect=(1080, 1920), dur_range=(30, 50), fps=30, script_wo
             add("caption_sync", match > 0.6 and med < 0.25,
                 f"{match * 100:.0f}% words matched by speech recognition, median offset {med * 1000:.0f} ms", "warn")
         except Exception as exc:
-            add("caption_sync", True, f"skipped ({exc.__class__.__name__}: speech model unavailable)", "info")
+            import traceback
+            last = traceback.format_exc().strip().splitlines()[-1][:160]
+            add("caption_sync", True, f"not checked ({last})", "info")
     fails = [c for c in r["checks"] if not c["ok"] and c["severity"] == "fail"]
     r["passed"] = not fails
     r["summary"] = "PASS" if not fails else "FAIL: " + ", ".join(c["name"] for c in fails)

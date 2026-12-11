@@ -1,0 +1,71 @@
+name: Make documentary
+
+# Sunday and Thursday 15:10 UTC (10:10am US Eastern). Publishes the next documentary in
+# content/documentaries/ that is not yet in content/done/, only if publishing.json has
+# "documentaries": true, QC passes, and every storyboard visual module exists.
+on:
+  schedule:
+    - cron: "10 15 * * 0,4"
+  workflow_dispatch:
+    inputs:
+      doc:
+        description: "Documentary file (blank = next unpublished)"
+        required: false
+      upload:
+        description: "Upload to YouTube (only if QC passes)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-video   # shares the slot with Shorts so uploads never overlap
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - id: pick
+        run: |
+          on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['documentaries']).lower())")
+          doc="${{ inputs.doc }}"
+          if [ -z "$doc" ]; then
+            for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || { doc=$f; break; }; done
+          fi
+          go=true
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$on" != "true" ]; then go=false; echo "Documentary publishing paused (publishing.json)"; fi
+          if [ -z "$doc" ]; then go=false; echo "No unpublished documentary"; fi
+          echo "doc=$doc" >> $GITHUB_OUTPUT; echo "go=$go" >> $GITHUB_OUTPUT
+      - if: steps.pick.outputs.go == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.pick.outputs.go == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng && pip install -q -r requirements.txt -r requirements-studio.txt
+      - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
+        if: steps.pick.outputs.go == 'true'
+        run: python -m studio.doc "${{ steps.pick.outputs.doc }}" ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - name: Publish previews (branch "cinematic-previews")
+        if: always() && steps.pick.outputs.go == 'true'
+        run: |
+          mkdir -p /tmp/pv; for d in output/*/; do n=$(basename $d); mkdir -p /tmp/pv/$n
+            cp $d/qc.md $d/manifest.json $d/storyboard.json $d/chapters.txt $d/meta.json $d/thumbnail.png /tmp/pv/$n/ 2>/dev/null || true
+            for v in $d/*.mp4; do [ -f "$v" ] || continue; dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$v")
+              for f in 0.1 0.3 0.5 0.7 0.9; do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i "$v" -frames:v 1 -vf scale=640:-2 /tmp/pv/$n/frame_$f.jpg; done; done; done
+          cd /tmp/pv && git init -q -b cinematic-previews && git add -A
+          git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "documentary preview ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cinematic-previews
+      - name: Mark documentary as published
+        if: steps.pick.outputs.go == 'true' && (github.event_name == 'schedule' || inputs.upload)
+        run: |
+          git config user.name "Fact Vortex Bot"; git config user.email "actions@users.noreply.github.com"
+          git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
+          git pull --rebase -q && git push

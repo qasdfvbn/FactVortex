@@ -35,7 +35,7 @@ def main():
     ap.add_argument("script")
     ap.add_argument("--seconds", type=float, default=None, help="render only the first N seconds")
     ap.add_argument("--voice", default="en-US-AndrewNeural")
-    ap.add_argument("--rate", default="-8%")
+    ap.add_argument("--rate", default="-12%")
     a = ap.parse_args()
     script = json.loads(Path(a.script).read_text())
     out = ROOT / "output" / script["id"]
@@ -51,7 +51,7 @@ def main():
     words, dur = stage(man, "narration", voice)
 
     sb = stage(man, "storyboard", lambda: storyboard.build(script, words, dur))
-    total = dur + 0.9
+    total = dur + 1.4
     sb["duration"] = round(total, 3)
     storyboard.save(sb, out / "storyboard.json")
 

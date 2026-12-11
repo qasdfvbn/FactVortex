@@ -126,7 +126,12 @@ def build(script, words, duration, rig=None):
     timing = align(sents, words, duration)
     shots, prev = [], None
     for i, (s, (a, b)) in enumerate(zip(sents, timing)):
-        ev, _, cam, light, sfx, labels = choose(rig, s, i, len(sents))
+        if prev and s.lower().startswith("follow"):  # CTA: extend the closing shot
+            prev["end"] = round(b, 3)
+            prev["narration"] += " " + s
+            continue
+        n_eff = len(sents) - (1 if sents[-1].lower().startswith("follow") else 0)
+        ev, _, cam, light, sfx, labels = choose(rig, s, i, n_eff)
         if prev and prev["event"] == ev and ev == "hero_hover":  # avoid repeating a shot
             ev = "xray_branchial" if "heart" in s.lower() else ev
         shot = {"index": i, "start": round(a, 3), "end": round(b, 3), "narration": s,

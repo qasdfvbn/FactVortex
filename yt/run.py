@@ -16,6 +16,7 @@ from .thumbnail import make_thumbnail
 
 ROOT = Path(__file__).resolve().parent.parent
 QUEUE, DONE, OUT = ROOT / "content/queue", ROOT / "content/done", ROOT / "output"
+CINEMATIC, FAILED = ROOT / "content/cinematic", ROOT / "content/failed"
 
 
 def next_script(script_id=None):
@@ -54,18 +55,74 @@ def make(path: Path):
     return out, meta
 
 
+def quality_gate(out: Path, words=None) -> bool:
+    """Run the studio QC on a rendered Short; failed videos are never uploaded."""
+    try:
+        from studio import qc
+    except Exception as exc:  # studio deps missing: keep publishing with the old checks
+        print(f"[qc] skipped ({exc.__class__.__name__})")
+        return True
+    ok, rep = qc.check(out / "video.mp4", (1080, 1920), (8, 60), 30, words=words, out_dir=out)
+    print("[qc]", rep["summary"])
+    return ok
+
+
+def park(path: Path, why: str):
+    FAILED.mkdir(exist_ok=True)
+    shutil.move(str(path), FAILED / path.name)
+    print(f"[skip] {path.name} moved to content/failed: {why}")
+
+
+def cinematic_next():
+    done = {p.name for p in DONE.glob("*.json")}
+    return next((p for p in sorted(CINEMATIC.glob("*.json")) if p.name not in done), None)
+
+
+def make_cinematic(path: Path):
+    """Cinematic engine (studio/). Returns (out_dir, meta) or None if QC failed."""
+    import subprocess
+    import sys
+    r = subprocess.run([sys.executable, "-m", "studio.make_short", str(path)], cwd=ROOT)
+    out = OUT / json.loads(path.read_text())["id"]
+    if r.returncode != 0:
+        return None
+    return out, json.loads((out / "meta.json").read_text())
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--id")
     a = ap.parse_args()
-    path = next_script(a.id)
-    out, meta = make(path)
-    if a.upload:
-        from .upload import upload
-        upload(out / "video.mp4", meta, out / "thumbnail.png")
-        DONE.mkdir(exist_ok=True)
-        shutil.move(str(path), DONE / path.name)
+    from .upload import upload
+    DONE.mkdir(exist_ok=True)
+    # 1) cinematic Shorts (rigged animation) go first
+    cin = None if a.id else cinematic_next()
+    if cin:
+        res = make_cinematic(cin)
+        if res is None:
+            park(cin, "cinematic render or QC failed (see output/*/qc.md)")
+        else:
+            out, meta = res
+            if a.upload:
+                upload(out / "video.mp4", meta, out / "thumbnail.png")
+                shutil.copy(str(cin), DONE / cin.name)
+            return
+    # 2) illustrated Shorts from the queue
+    for _ in range(3):  # if one fails QC, try the next script in the same slot
+        path = next_script(a.id)
+        out, meta = make(path)
+        words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
+        if not quality_gate(out, words):
+            if a.id:
+                raise SystemExit("QC failed")
+            park(path, "QC failed")
+            continue
+        if a.upload:
+            upload(out / "video.mp4", meta, out / "thumbnail.png")
+            shutil.move(str(path), DONE / path.name)
+        return
+    raise SystemExit("three scripts in a row failed QC — stopping")
 
 
 if __name__ == "__main__":

@@ -378,6 +378,7 @@ def main():
     ap.add_argument("--seconds", type=float)
     ap.add_argument("--voice", default="en-US-AndrewNeural")
     ap.add_argument("--rate", default="-4%")
+    ap.add_argument("--upload", action="store_true", help="publish if QC passes and every visual module exists")
     a = ap.parse_args()
     doc = json.loads(Path(a.doc).read_text())
     out = ROOT / "output" / doc["id"]
@@ -429,6 +430,34 @@ def main():
     man["total_seconds"] = round(time.time() - T0, 1)
     man["modules_missing"] = sorted({s["visual"] for s in sb["shots"] if s["module"] != "ready"})
     (out / "manifest.json").write_text(json.dumps(man, indent=1))
+    # thumbnail from the most striking moment (first chapter after the title)
+    from PIL import Image
+    from yt import brand
+    k = next((i for i, it in enumerate(items) if it["visual"] in ("angler", "jelly_and_angler")), 0)
+    tt = items[k]["start"] + 3.5
+    fr = d.frame(tt, 0)
+    im = Image.fromarray(fr[..., :3]).resize((1280, 720)).convert("RGBA")
+    f = brand.font("anton", 130)
+    for i, wd in enumerate(doc.get("thumbnail_text", [])[:2]):
+        brand.text_with_glow(im, (60, 190 + i * 150), wd, f, (255, 212, 0) if i else (255, 255, 255),
+                             glow=(0, 229, 255), anchor="lm", blur=18, stroke=8, stroke_fill=(8, 8, 32))
+    im.convert("RGB").save(out / "thumbnail.png")
+    desc = (doc["description"] + "\n\nChapters:\n" + (out / "chapters.txt").read_text() +
+            "\nSources:\n" + "\n".join(doc["sources"]) + "\n\nFact Vortex: science documentaries and daily facts.")
+    meta = {"title": doc["title"], "description": desc[:5000], "tags": doc["tags"]}
+    (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
+    if a.upload:
+        if a.seconds:
+            raise SystemExit("refusing to upload a partial render")
+        if not ok:
+            raise SystemExit(f"QC failed, not uploading: {rep['summary']}")
+        if man["modules_missing"]:
+            raise SystemExit(f"visual modules missing, not uploading: {man['modules_missing']}")
+        from yt.upload import upload
+        upload(out / name, meta, out / "thumbnail.png")
+        done = ROOT / "content" / "done"
+        done.mkdir(exist_ok=True)
+        (done / Path(a.doc).name).write_text(Path(a.doc).read_text())
     print(json.dumps({"qc": rep["summary"], "minutes": man["narration_minutes"], "total_s": man["total_seconds"]}))
 
 
