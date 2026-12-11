@@ -27,7 +27,7 @@
   }
  ],
  "errors": [],
- "updated": "2026-12-11T21:19:23Z",
+ "updated": "2026-12-11T21:20:17Z",
  "version": 1,
  "videos": {
   "001-you-glow": {
@@ -241,8 +241,23 @@
     },
     "youtube": {
      "post_id": "K8MyDjdru4A",
-     "published_at": null,
-     "snapshots": [],
+     "published_at": "2026-12-11T17:35:49Z",
+     "snapshots": [
+      {
+       "age_h": 3.74,
+       "at": "2026-12-11T21:20:17Z",
+       "label": "1h",
+       "metrics": {
+        "comments": 1,
+        "duration": "PT30S",
+        "likes": 0,
+        "views": 6
+       },
+       "unavailable": {
+        "analytics": "token lacks https://www.googleapis.com/auth/yt-analytics.readonly"
+       }
+      }
+     ],
      "url": "https://youtu.be/K8MyDjdru4A"
     }
    },
