@@ -91,8 +91,9 @@ def upload(video: Path, meta: dict, thumbnail: Path | None = None) -> str:
     if thumbnail and thumbnail.exists():
         try:
             yt.thumbnails().set(videoId=vid, media_body=str(thumbnail)).execute()
-        except Exception as exc:  # needs a phone-verified channel
-            print("   (thumbnail not set:", exc.__class__.__name__, ")")
+        except Exception as exc:  # usually: channel not phone-verified yet
+            reason = getattr(exc, "reason", "") or exc.__class__.__name__
+            print(f"   (thumbnail not set: {reason} — verify the channel at youtube.com/verify)")
     return vid
 
 
