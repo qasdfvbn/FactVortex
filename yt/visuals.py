@@ -15,7 +15,7 @@ STYLE = ("vibrant 3D Pixar-style animated movie still, cute expressive cartoon c
          "vertical 9:16 composition, subject centered in upper half, "
          "no text, no letters, no words, no watermark, no logo")
 
-URL = "https://image.pollinations.ai/prompt/{prompt}?width=768&height=1344&seed={seed}&nologo=true&model=flux"
+URL = "https://image.pollinations.ai/prompt/{prompt}?width=1080&height=1920&seed={seed}&nologo=true&model=flux"
 
 
 def prompt_for(script: dict, beat: dict) -> str:
@@ -26,7 +26,7 @@ def prompt_for(script: dict, beat: dict) -> str:
     return ". ".join(parts)
 
 
-def fetch(prompt: str, seed: int, dest: Path, tries: int = 4) -> bool:
+def fetch(prompt: str, seed: int, dest: Path, tries: int = 5) -> bool:
     url = URL.format(prompt=urllib.parse.quote(prompt[:900]), seed=seed)
     for attempt in range(tries):
         try:
@@ -38,8 +38,9 @@ def fetch(prompt: str, seed: int, dest: Path, tries: int = 4) -> bool:
                 return True
             print(f"[visuals] unexpected response ({len(data)} bytes)")
         except Exception as exc:
-            print(f"[visuals] attempt {attempt + 1} failed: {exc.__class__.__name__}")
-        time.sleep(8 * (attempt + 1))
+            code = getattr(exc, "code", "")
+            print(f"[visuals] attempt {attempt + 1} failed: {exc.__class__.__name__} {code}")
+        time.sleep(20 * (attempt + 1))
     return False
 
 
@@ -53,5 +54,5 @@ def make_scenes(script: dict, folder: Path) -> list:
         ok = dest.exists() or fetch(prompt_for(script, beat), seed + i, dest)
         print(f"[visuals] beat {i + 1}: {'ok' if ok else 'fallback'}")
         paths.append(dest if ok else None)
-        time.sleep(3)
+        time.sleep(16)  # free tier: about one request every 15 s
     return paths

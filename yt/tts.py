@@ -58,6 +58,26 @@ def _espeak(text: str, audio_path: Path):
     return words
 
 
+def attach_punctuation(words, text):
+    """edge-tts word boundaries drop punctuation; copy it back from the script text."""
+    def norm(x):
+        return "".join(ch for ch in x.lower() if ch.isalnum())
+
+    tokens = text.split()
+    ti = 0
+    for w in words:
+        nw = norm(w["word"])
+        j = ti
+        while j < len(tokens) and j < ti + 4 and nw and nw not in norm(tokens[j]):
+            j += 1
+        if j < len(tokens) and j < ti + 4:
+            tok = tokens[j]
+            if norm(tok).endswith(nw) and tok[-1] in ".,!?;:" and not w["word"].endswith(tok[-1]):
+                w["word"] += tok[-1]
+            ti = j + 1 if norm(tok).endswith(nw) else j
+    return words
+
+
 def synthesize(text: str, audio_path: Path, voice: str, rate: str = "+0%"):
     """Write narration to audio_path (mp3); return (words, duration, engine)."""
     audio_path = Path(audio_path)
@@ -72,6 +92,7 @@ def synthesize(text: str, audio_path: Path, voice: str, rate: str = "+0%"):
         print(f"[tts] edge-tts failed ({exc.__class__.__name__}); using espeak-ng fallback")
         engine = "espeak-ng"
         words = _espeak(text, audio_path)
+    words = attach_punctuation(words, text)
     duration = _probe_duration(audio_path)
     audio_path.with_suffix(".words.json").write_text(json.dumps(words, indent=1))
     return words, duration, engine
