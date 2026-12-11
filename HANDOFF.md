@@ -32,3 +32,9 @@ bg (studio, warm, space, sky, meadow, tomb). Stubs to fill: space, earth, sea, n
 Cinematic done: 035 octopus (rig engine), 004-034, 036.
 Next in publishing order: 037 onward (skip 035, 049). Draft scenes for 037-041 are in studio/kit/critters.py: NOT yet registered in load_all, previewed or given cinematic JSONs.
 Also pending: documentaries 02–08 (only 01-deep-ocean exists), YouTube channel verification (owner) for thumbnails.
+
+## Scheduled runs: who last edited the cron
+GitHub runs a schedule as the account that last changed the cron lines. Commits authored
+"Claude <noreply@anthropic.com>" map to an unrelated GitHub account, and the schedules never fired
+(2026-12-11). Any commit that changes a `cron:` line must be authored by the owner:
+`git -c user.name=qasdfvbn -c user.email=190007505+qasdfvbn@users.noreply.github.com commit ...`
