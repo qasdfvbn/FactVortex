@@ -1,0 +1,10 @@
+# Cinematic studio (CPU-only, runs on GitHub-hosted ubuntu-24.04 runners). Pinned + tested.
+skia-python==144.1
+numpy>=2.0,<3
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+pillow>=11
+edge-tts>=7.0
+faster-whisper==1.2.1
+rembg==2.0.91
+onnxruntime>=1.20

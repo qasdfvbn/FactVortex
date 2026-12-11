@@ -1,0 +1,69 @@
+name: Cinematic test render
+
+# Manual only. Renders the cinematic Short demo and/or a documentary sample, runs QC,
+# and pushes the videos + QC reports to the "cinematic-previews" branch for review.
+# Nothing is uploaded to YouTube by this workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      short:
+        description: "Cinematic Short script (blank = skip)"
+        default: "content/cinematic/035-octopus-three-hearts.json"
+      doc:
+        description: "Documentary script (blank = skip)"
+        default: "content/documentaries/01-deep-ocean.json"
+      doc_seconds:
+        description: "Documentary seconds to render (blank = full film)"
+        default: "60"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cinematic-test
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng
+      - run: pip install -q -r requirements.txt -r requirements-studio.txt
+      - name: Cinematic Short
+        if: inputs.short != ''
+        run: python -m studio.make_short "${{ inputs.short }}" 2>&1 | tee short.log
+      - name: Documentary
+        if: always() && inputs.doc != ''
+        run: python -m studio.doc "${{ inputs.doc }}" ${{ inputs.doc_seconds && format('--seconds {0}', inputs.doc_seconds) || '' }} 2>&1 | tee doc.log
+      - name: Publish previews (branch "cinematic-previews")
+        if: always()
+        run: |
+          mkdir -p /tmp/pv
+          for d in output/*/; do
+            n=$(basename $d); mkdir -p /tmp/pv/$n
+            cp $d/*.mp4 $d/qc.md $d/qc.json $d/manifest.json $d/storyboard.json $d/thumbnail.png $d/chapters.txt $d/meta.json /tmp/pv/$n/ 2>/dev/null || true
+            for v in $d/*.mp4; do [ -f "$v" ] || continue
+              dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$v")
+              for f in 0.1 0.3 0.5 0.7 0.9; do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i "$v" -frames:v 1 -vf scale=540:-2 /tmp/pv/$n/$(basename $v .mp4)_$f.jpg; done
+            done
+          done
+          cp short.log doc.log /tmp/pv/ 2>/dev/null || true
+          find /tmp/pv -size +95M -delete
+          cd /tmp/pv && git init -q -b cinematic-previews && git add -A
+          git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "cinematic preview ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cinematic-previews
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cinematic-test
+          path: |
+            output/*/*.mp4
+            output/*/qc.md
+            output/*/manifest.json
+            output/*/storyboard.json
+          retention-days: 14
