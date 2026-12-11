@@ -1,0 +1,147 @@
+{
+ "id": "033-earth-speed",
+ "title": "You're Moving 107,000 km/h Right Now",
+ "narration": "Sitting still? You're actually flying through space at 107,000 kilometers per hour. That's how fast Earth orbits the Sun. Earth also spins, up to about 1,670 kilometers per hour at the equator. And the whole solar system is racing around the galaxy even faster. You don't feel it because everything moves together with you. You're the fastest you've ever been, all the time. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "107,000",
+  "KM/H"
+ ],
+ "shots": [
+  {
+   "scene": "space.light_travel",
+   "args": {
+    "mode": "gaze"
+   },
+   "cam": "push",
+   "grade": "space",
+   "callout": [
+    "SITTING",
+    "STILL?"
+   ]
+  },
+  {
+   "scene": "space.earth_orbit",
+   "args": {
+    "readout": "{n:,.0f} KM/H",
+    "to": 107000
+   },
+   "cam": "pull",
+   "grade": "space",
+   "tr": "zoom",
+   "badge": "NOT TO SCALE",
+   "callout": [
+    "107,000",
+    "KM/H"
+   ],
+   "labels": [
+    {
+     "at": "earth",
+     "text": "YOU",
+     "side": 1,
+     "dy": -90,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "space.earth_orbit",
+   "cam": "orbit",
+   "grade": "space",
+   "tr": "dissolve",
+   "badge": "NOT TO SCALE",
+   "callout": [
+    "EARTH'S ORBIT",
+    "AROUND THE SUN"
+   ]
+  },
+  {
+   "scene": "space.earth_orbit",
+   "args": {
+    "mode": "spin",
+    "readout": "{n:,.0f} KM/H",
+    "to": 1670
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "SPIN: ~1,670",
+    "AT THE EQUATOR"
+   ],
+   "labels": [
+    {
+     "at": "equator",
+     "text": "EQUATOR",
+     "side": 1,
+     "dy": -120,
+     "delay": 0.8
+    }
+   ]
+  },
+  {
+   "scene": "space.earth_orbit",
+   "args": {
+    "mode": "galaxy",
+    "readout": "~{n:,.0f} KM/H",
+    "to": 828000
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "badge": "ROUGH ESTIMATE",
+   "callout": [
+    "AROUND THE",
+    "GALAXY: FASTER"
+   ],
+   "labels": [
+    {
+     "at": "sun",
+     "text": "OUR SUN",
+     "side": 1,
+     "dy": -100,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "space.earth_orbit",
+   "cam": "push",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "EVERYTHING MOVES",
+    "WITH YOU"
+   ]
+  },
+  {
+   "scene": "space.earth_orbit",
+   "args": {
+    "readout": "{n:,.0f} KM/H",
+    "to": 107000
+   },
+   "cam": "pull",
+   "grade": "space",
+   "tr": "whip",
+   "callout": [
+    "FASTEST",
+    "YOU'VE EVER BEEN"
+   ]
+  }
+ ],
+ "thumb_shot": 1,
+ "ambience": "space",
+ "hashtags": "#shorts #earth #space",
+ "description": "Earth orbits the Sun at about 107,000 km/h (30 km/s) and spins at about 1,670 km/h at the equator.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "earth facts",
+  "space facts",
+  "physics",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Space Place: Earth"
+ ]
+}

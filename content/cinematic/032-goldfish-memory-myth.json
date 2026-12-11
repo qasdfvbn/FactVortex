@@ -1,0 +1,114 @@
+{
+ "id": "032-goldfish-memory-myth",
+ "title": "Goldfish Don't Have 3-Second Memories",
+ "narration": "Goldfish do not have three second memories. Studies show they can remember things for months. They've been trained to push levers and swim through mazes for food. Some even learn to respond to sounds at feeding time. They can also recognize the people who feed them. Your goldfish might remember you better than you think. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "MYTH",
+  "BUSTED"
+ ],
+ "shots": [
+  {
+   "scene": "sea.goldfish",
+   "args": {
+    "stamp": "MYTH"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "callout": [
+    "3-SECOND",
+    "MEMORY?"
+   ]
+  },
+  {
+   "scene": "sea.goldfish",
+   "args": {
+    "mode": "months"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "callout": [
+    "THEY REMEMBER",
+    "FOR MONTHS"
+   ]
+  },
+  {
+   "scene": "sea.goldfish",
+   "args": {
+    "mode": "maze"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "LEVERS AND",
+    "MAZES"
+   ],
+   "labels": [
+    {
+     "at": "fish",
+     "text": "FOOD AT THE END",
+     "side": 1,
+     "dy": -100,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "sea.goldfish",
+   "args": {
+    "mode": "bell"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "SOUND MEANS",
+    "DINNER"
+   ]
+  },
+  {
+   "scene": "sea.goldfish",
+   "args": {
+    "mode": "face"
+   },
+   "cam": "pan_r",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "THEY KNOW",
+    "WHO FEEDS THEM"
+   ]
+  },
+  {
+   "scene": "sea.goldfish",
+   "args": {
+    "mode": "face"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "IT MAY",
+    "REMEMBER YOU"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "room",
+ "hashtags": "#shorts #goldfish #myths",
+ "description": "Research on goldfish learning and memory shows they can retain learned behaviours for months.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "goldfish facts",
+  "animal facts",
+  "myths",
+  "pets",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "University of Plymouth goldfish lever-training study (2003), reported by BBC News"
+ ]
+}

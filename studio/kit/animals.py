@@ -95,7 +95,7 @@ SPECIES = {
 }
 
 
-def quadruped(c, x, y, s, T, sp="wombat", walk=0.0, face=1, gaze=(0.4, 0.2), look=0.0, mouth=0.3, seed=0, a=255, cube=None):
+def quadruped(c, x, y, s, T, sp="wombat", walk=0.0, face=1, gaze=(0.4, 0.2), look=0.0, mouth=0.3, seed=0, a=255, cube=None, sleep=False):
     """Side-view stylised mammal. walk: walk-cycle speed (0 idle). face: +1 right, -1 left."""
     S = SPECIES[sp]
     col, belly = S["col"], S["belly"]
@@ -166,7 +166,10 @@ def quadruped(c, x, y, s, T, sp="wombat", walk=0.0, face=1, gaze=(0.4, 0.2), loo
         c.drawArc(skia.Rect(hr * 0.55, hr * 0.15, hr * (0.95 + sn * 0.3), hr * 0.5), 20, 120 * (0.3 + mouth), False, P((60, 30, 30), a, stroke=4))
     else:
         c.drawArc(skia.Rect(hr * 0.35, hr * 0.15, hr * 0.85, hr * 0.5), 20, 120, False, P((60, 30, 30), a, stroke=4))
-    eye(c, hr * 0.35, -hr * 0.2, hr * 0.24, T, gaze, seed=seed, iris=(50, 35, 25))
+    if sleep:
+        c.drawArc(skia.Rect(hr * 0.15, -hr * 0.35, hr * 0.55, -hr * 0.05), 10, 160, False, P((40, 30, 30), a, stroke=hr * 0.06))
+    else:
+        eye(c, hr * 0.35, -hr * 0.2, hr * 0.24, T, gaze, seed=seed, iris=(50, 35, 25))
     c.drawCircle(hr * 0.15, hr * 0.25, hr * 0.13, glow((255, 120, 130), hr * 0.08, 90))
     c.restore()
     c.restore()

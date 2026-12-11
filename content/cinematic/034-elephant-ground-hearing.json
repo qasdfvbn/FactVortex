@@ -1,0 +1,119 @@
+{
+ "id": "034-elephant-ground-hearing",
+ "title": "Elephants Can Hear With Their Feet",
+ "narration": "Elephants can hear with their feet. They make deep rumbles that travel through the ground. Other elephants feel these vibrations kilometers away. Sensitive spots in their feet and trunk pick up the signal. They may even sense distant thunderstorms this way. Nature's original phone network. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "HEAR",
+  "WITH FEET"
+ ],
+ "shots": [
+  {
+   "scene": "animals.elephant_rumble",
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "THEY HEAR",
+    "WITH THEIR FEET"
+   ],
+   "labels": [
+    {
+     "at": "elephant",
+     "text": "RUMBLE",
+     "side": 1,
+     "dy": -100,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "animals.elephant_rumble",
+   "cam": "pan_r",
+   "grade": "warm",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "DEEP RUMBLES",
+    "IN THE GROUND"
+   ]
+  },
+  {
+   "scene": "animals.elephant_rumble",
+   "args": {
+    "mode": "far"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "NOT TO SCALE",
+   "callout": [
+    "FELT",
+    "KILOMETERS AWAY"
+   ]
+  },
+  {
+   "scene": "animals.elephant_rumble",
+   "args": {
+    "mode": "foot"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "SENSORS IN",
+    "FEET + TRUNK"
+   ],
+   "labels": [
+    {
+     "at": "sensors",
+     "text": "SENSITIVE SPOTS",
+     "side": -1,
+     "dy": -160,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "animals.elephant_rumble",
+   "args": {
+    "mode": "storm"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "MAYBE EVEN",
+    "DISTANT STORMS"
+   ]
+  },
+  {
+   "scene": "animals.elephant_rumble",
+   "args": {
+    "mode": "far"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "NATURE'S",
+    "PHONE NETWORK"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "air",
+ "hashtags": "#shorts #elephant #animals",
+ "description": "Research by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "elephant facts",
+  "animal facts",
+  "nature",
+  "wildlife",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "O'Connell-Rodwell, Stanford University research on elephant seismic communication"
+ ]
+}

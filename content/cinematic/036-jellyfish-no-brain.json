@@ -1,0 +1,138 @@
+{
+ "id": "036-jellyfish-no-brain",
+ "title": "The Animal Without a Brain",
+ "narration": "This animal has no heart, no bones, and no centralized brain. Yet jellyfish have survived for hundreds of millions of years. Instead of a brain, they use networks of nerves to detect changes around them and coordinate movement. Their bodies pulse to move through the ocean. Some species can even detect light. Life doesn't always need a brain to be extraordinary. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "NO",
+  "BRAIN.",
+  "STILL"
+ ],
+ "shots": [
+  {
+   "scene": "sea.jellyfish",
+   "args": {
+    "mode": "xray"
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "callout": [
+    "NO HEART, NO BONES,",
+    "NO BRAIN"
+   ]
+  },
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "ocean",
+    "range": [
+     -600,
+     0
+    ],
+    "view": [
+     [
+      -650,
+      -400
+     ],
+     [
+      -650,
+      -380
+     ]
+    ],
+    "tick": 50,
+    "events": [
+     [
+      -500,
+      "500+ MYA",
+      null
+     ]
+    ]
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "badge": "FOSSIL ESTIMATES",
+   "callout": [
+    "HUNDREDS OF",
+    "MILLIONS OF YEARS"
+   ]
+  },
+  {
+   "scene": "sea.jellyfish",
+   "args": {
+    "mode": "nerves"
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "A NET OF",
+    "NERVES"
+   ]
+  },
+  {
+   "scene": "sea.jellyfish",
+   "args": {
+    "mode": "swim"
+   },
+   "cam": "rise",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "callout": [
+    "THEY PULSE",
+    "TO MOVE"
+   ]
+  },
+  {
+   "scene": "sea.jellyfish",
+   "args": {
+    "mode": "light"
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "SOME CAN",
+    "DETECT LIGHT"
+   ],
+   "labels": [
+    {
+     "at": "rim",
+     "text": "LIGHT SENSORS",
+     "side": -1,
+     "dy": 120,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "scene": "sea.jellyfish",
+   "args": {
+    "mode": "swarm"
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "NO BRAIN.",
+    "STILL AMAZING."
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "ocean",
+ "hashtags": "#shorts #jellyfish #ocean",
+ "description": "This animal has no heart, no bones, and no centralized brain.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "animal",
+  "without",
+  "brain",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Smithsonian Ocean: Jellyfish and Comb Jellies"
+ ]
+}

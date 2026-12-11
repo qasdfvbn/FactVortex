@@ -1,0 +1,163 @@
+{
+ "id": "031-koala-sleep",
+ "title": "Koalas Sleep Up to 20 Hours a Day",
+ "narration": "Koalas can sleep up to 20 hours a day. It's not laziness. It's their diet. They eat eucalyptus leaves, which are low in nutrients. The leaves are also tough and a bit toxic, so digesting them takes energy. So sleeping helps them save energy. The ultimate nap champion. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "20 HOURS",
+  "SLEEP"
+ ],
+ "shots": [
+  {
+   "scene": "animals.koala",
+   "args": {
+    "mode": "sleep"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "SLEEPS UP TO",
+    "20 HOURS A DAY"
+   ],
+   "labels": [
+    {
+     "at": "koala",
+     "text": "KOALA",
+     "side": 1,
+     "dy": -100,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "graphics.pie",
+   "args": {
+    "slices": [
+     [
+      0.833,
+      "SLEEP",
+      [
+       120,
+       110,
+       230
+      ]
+     ],
+     [
+      0.167,
+      "AWAKE",
+      [
+       255,
+       200,
+       60
+      ]
+     ]
+    ],
+    "center": "20 H"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "callout": [
+    "IT'S NOT",
+    "LAZINESS"
+   ]
+  },
+  {
+   "scene": "animals.koala",
+   "args": {
+    "mode": "eat"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "cut",
+   "callout": [
+    "IT'S THEIR",
+    "DIET"
+   ]
+  },
+  {
+   "scene": "animals.koala",
+   "args": {
+    "mode": "leaf",
+    "toxic": false
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "EUCALYPTUS:",
+    "LOW NUTRIENTS"
+   ]
+  },
+  {
+   "scene": "animals.koala",
+   "args": {
+    "mode": "leaf"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "cut",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "TOUGH AND",
+    "A BIT TOXIC"
+   ]
+  },
+  {
+   "scene": "animals.koala",
+   "args": {
+    "mode": "gut"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "DIGESTING",
+    "COSTS ENERGY"
+   ]
+  },
+  {
+   "scene": "animals.koala",
+   "args": {
+    "mode": "sleep"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "SLEEP SAVES",
+    "ENERGY"
+   ]
+  },
+  {
+   "scene": "animals.koala",
+   "args": {
+    "mode": "champ"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "NAP",
+    "CHAMPION"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "air",
+ "hashtags": "#shorts #koala #animals",
+ "description": "Koalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "koala facts",
+  "animal facts",
+  "australia",
+  "cute animals",
+  "nature",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Australian Koala Foundation",
+  "San Diego Zoo Wildlife Alliance: Koala"
+ ]
+}
