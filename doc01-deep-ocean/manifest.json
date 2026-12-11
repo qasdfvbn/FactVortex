@@ -1,0 +1,23 @@
+{
+ "id": "doc01-deep-ocean",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 52.6
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 32.9
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 2591.6
+  }
+ ],
+ "narration_minutes": 8.04,
+ "words": 1195,
+ "sec_per_frame": 0.179,
+ "qc": "PASS",
+ "total_seconds": 2871.0,
+ "modules_missing": []
+}

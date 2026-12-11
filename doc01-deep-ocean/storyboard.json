@@ -1,0 +1,615 @@
+{
+ "id": "doc01-deep-ocean",
+ "duration": 482.59,
+ "chapters": [
+  {
+   "num": 1,
+   "title": "The Sunlight Zone",
+   "start": 28.5,
+   "end": 31.3
+  },
+  {
+   "num": 2,
+   "title": "Entering the Twilight Zone",
+   "start": 77.17,
+   "end": 79.97
+  },
+  {
+   "num": 3,
+   "title": "Living Light",
+   "start": 128.22,
+   "end": 131.02
+  },
+  {
+   "num": 4,
+   "title": "The Midnight Zone",
+   "start": 181.19,
+   "end": 183.99
+  },
+  {
+   "num": 5,
+   "title": "Life Under Extreme Pressure",
+   "start": 239.14,
+   "end": 241.94
+  },
+  {
+   "num": 6,
+   "title": "Hydrothermal Vents",
+   "start": 301.72,
+   "end": 304.52
+  },
+  {
+   "num": 7,
+   "title": "The Deepest Ocean Trenches",
+   "start": 359.84,
+   "end": 362.64
+  },
+  {
+   "num": 8,
+   "title": "What We Still Don't Know",
+   "start": 427.92,
+   "end": 430.72
+  }
+ ],
+ "shots": [
+  {
+   "chapter": 0,
+   "start": 0.0,
+   "end": 7.646,
+   "text": "Imagine descending into an ocean where sunlight disappears, the temperature drops, and the pressure becomes almost unimaginable.",
+   "visual": "surface_descent",
+   "depth": [
+    0,
+    60
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 0,
+   "start": 7.646,
+   "end": 10.492,
+   "text": "You might expect nothing to survive here.",
+   "visual": "empty_dark",
+   "depth": [
+    700,
+    900
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 0,
+   "start": 10.492,
+   "end": 14.37,
+   "text": "But the deeper we travel, the stranger life becomes.",
+   "visual": "fish_school",
+   "depth": [
+    900,
+    1000
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 0,
+   "start": 14.37,
+   "end": 16.736,
+   "text": "Animals create their own light.",
+   "visual": "biolum",
+   "depth": [
+    1000,
+    1100
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 0,
+   "start": 16.736,
+   "end": 22.582,
+   "text": "Others have transparent bodies, enormous mouths, or extraordinary adaptations.",
+   "visual": "jelly_and_angler",
+   "depth": [
+    1100,
+    1300
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 0,
+   "start": 22.582,
+   "end": 31.3,
+   "text": "Beneath the surface of our familiar planet lies a world that still holds countless mysteries.",
+   "visual": "title",
+   "depth": [
+    1300,
+    1500
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 1,
+   "start": 31.3,
+   "end": 42.93,
+   "text": "Our journey begins at the surface, in what scientists call the sunlight zone. It reaches down to about two hundred meters, and it is the only layer of the ocean with enough light for photosynthesis.",
+   "visual": "sunlight_zone",
+   "depth": [
+    0,
+    120
+   ],
+   "module": "ready",
+   "label": "SUNLIGHT ZONE  0-200 m"
+  },
+  {
+   "chapter": 1,
+   "start": 42.93,
+   "end": 57.2,
+   "text": "Sharks, sea turtles, dolphins and most of the fish we know live in this layer. It is also where the ocean meets the sky: heat, wind and gases pass back and forth across the surface, shaping our weather and climate.",
+   "visual": "fish_school",
+   "depth": [
+    20,
+    90
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 1,
+   "start": 57.2,
+   "end": 69.574,
+   "text": "Here, microscopic drifting algae called phytoplankton capture sunlight and turn it into food. Together with other ocean photosynthesizers, they produce a large share of the oxygen in Earth's atmosphere.",
+   "visual": "phytoplankton",
+   "depth": [
+    30,
+    60
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 1,
+   "start": 69.574,
+   "end": 79.972,
+   "text": "Almost everything deeper down depends, directly or indirectly, on the energy captured in this thin, bright layer.",
+   "visual": "fish_school",
+   "depth": [
+    60,
+    180
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 2,
+   "start": 79.972,
+   "end": 92.13,
+   "text": "Below two hundred meters, the light fades into a deep blue dusk. This is the twilight zone, stretching to roughly one thousand meters. There is still a little light, but not enough for plants to grow.",
+   "visual": "descent",
+   "depth": [
+    200,
+    600
+   ],
+   "module": "ready",
+   "label": "TWILIGHT ZONE  200-1,000 m"
+  },
+  {
+   "chapter": 2,
+   "start": 92.13,
+   "end": 105.464,
+   "text": "Many animals here make one of the largest migrations on Earth. Every night, enormous numbers of small fish, shrimp and other animals rise toward the surface to feed in the dark, then sink back down before sunrise.",
+   "visual": "migration",
+   "depth": [
+    400,
+    500
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 2,
+   "start": 105.464,
+   "end": 117.358,
+   "text": "Animals here often have enormous eyes, built to catch every last particle of light. Small fish called bristlemouths live in this zone, and they are often described as the most abundant vertebrates on Earth.",
+   "visual": "big_eyes",
+   "depth": [
+    600,
+    800
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 2,
+   "start": 117.358,
+   "end": 131.02,
+   "text": "Some, like hatchetfish, have light organs on their bellies. By matching the faint light from above, they erase their own silhouettes. Scientists call this counterillumination.",
+   "visual": "counterillumination",
+   "depth": [
+    500,
+    600
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 3,
+   "start": 131.02,
+   "end": 144.81,
+   "text": "In the dark ocean, light is a language. Bioluminescence, light made by living things, is everywhere. In one survey of the water column off California, roughly three quarters of the animals observed could produce light.",
+   "visual": "biolum",
+   "depth": [
+    700,
+    900
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 3,
+   "start": 144.81,
+   "end": 156.344,
+   "text": "Animals use it to find food, to attract mates, and to escape. Some squid and shrimp release glowing clouds to confuse a predator, the way an octopus uses ink in shallow water.",
+   "visual": "biolum_cloud",
+   "depth": [
+    800,
+    900
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 3,
+   "start": 156.344,
+   "end": 166.894,
+   "text": "The female anglerfish dangles a glowing lure in front of her mouth. The light comes from bacteria living inside it, and in the darkness, curious prey swim straight toward it.",
+   "visual": "angler",
+   "depth": [
+    1200,
+    1400
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 3,
+   "start": 166.894,
+   "end": 183.988,
+   "text": "Most light in the sea is blue, because blue light travels farthest through seawater. A few dragonfish break that rule. They also produce red light, which most deep-sea animals cannot see, giving them something like a private searchlight.",
+   "visual": "dragonfish",
+   "depth": [
+    900,
+    1000
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 4,
+   "start": 183.988,
+   "end": 195.834,
+   "text": "Below one thousand meters, sunlight is gone completely. This is the midnight zone. The water is close to freezing, usually only a few degrees above zero, and food is scarce.",
+   "visual": "descent",
+   "depth": [
+    1000,
+    2500
+   ],
+   "module": "ready",
+   "label": "MIDNIGHT ZONE  1,000-4,000 m"
+  },
+  {
+   "chapter": 4,
+   "start": 195.834,
+   "end": 205.208,
+   "text": "Much of the food that reaches these depths falls from above as marine snow, a slow, steady rain of dead plankton, waste and tiny particles.",
+   "visual": "marine_snow",
+   "depth": [
+    2000,
+    2300
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 4,
+   "start": 205.208,
+   "end": 217.15,
+   "text": "Here, color plays by different rules. Many deep-sea animals are red or black. Red sunlight never reaches these depths, so in the darkness a red animal is effectively invisible.",
+   "visual": "red_animals",
+   "depth": [
+    1800,
+    2000
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 4,
+   "start": 217.15,
+   "end": 231.036,
+   "text": "Life down here is about saving energy. Many animals drift and wait instead of chasing. The vampire squid, despite its frightening name, feeds on marine snow, collecting falling particles with long sticky filaments.",
+   "visual": "vampire_squid",
+   "depth": [
+    2300,
+    2600
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 4,
+   "start": 231.036,
+   "end": 241.938,
+   "text": "When a whale dies and sinks, its body can feed a whole community of scavengers and specialists for years, sometimes for decades.",
+   "visual": "whale_fall",
+   "depth": [
+    3000,
+    3200
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 5,
+   "start": 241.938,
+   "end": 255.512,
+   "text": "Pressure is the great challenge of the deep. For every ten meters you descend, it rises by about one more atmosphere. At four thousand meters, every square centimeter carries roughly four hundred times the pressure at the surface.",
+   "visual": "pressure",
+   "depth": [
+    3500,
+    4200
+   ],
+   "module": "ready",
+   "label": "+1 atmosphere every 10 m"
+  },
+  {
+   "chapter": 5,
+   "start": 255.512,
+   "end": 266.734,
+   "text": "Researchers sometimes send ordinary foam cups down with their instruments. When they come back, the cups have shrunk to a fraction of their size, because the pressure squeezes the air out of the foam.",
+   "visual": "pressure_cup",
+   "depth": [
+    4000,
+    4000
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 5,
+   "start": 266.734,
+   "end": 279.876,
+   "text": "Human divers feel this too. Even a few meters down, the pressure on your ears is noticeable, and without special equipment, the human body cannot survive more than a tiny fraction of the depths these animals call home.",
+   "visual": "pressure",
+   "depth": [
+    100,
+    300
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 5,
+   "start": 279.876,
+   "end": 291.77,
+   "text": "Deep-sea animals have no air spaces to crush. Many are soft and watery, and their cells contain special molecules, such as TMAO, that help their proteins keep working under pressure.",
+   "visual": "jelly_close",
+   "depth": [
+    4000,
+    4300
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 5,
+   "start": 291.77,
+   "end": 304.52,
+   "text": "Some animals manage astonishing depths. Dumbo octopuses, named for their ear-like fins, have been filmed close to seven thousand meters below the surface.",
+   "visual": "dumbo",
+   "depth": [
+    6900,
+    6950
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 6,
+   "start": 304.52,
+   "end": 316.63,
+   "text": "In 1977, scientists diving in the submersible Alvin near the Galapagos found something no one expected: hot springs on the sea floor, surrounded by thriving animal communities.",
+   "visual": "vent",
+   "depth": [
+    2500,
+    2500
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 6,
+   "start": 316.63,
+   "end": 323.844,
+   "text": "Since then, vents have been found in every ocean, mostly along volcanic ridges where tectonic plates pull apart.",
+   "visual": "vent",
+   "depth": [
+    2500,
+    2500
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 6,
+   "start": 323.844,
+   "end": 333.002,
+   "text": "These hydrothermal vents release mineral-rich water that can be hotter than four hundred degrees Celsius. Under that much pressure, it does not boil.",
+   "visual": "vent_close",
+   "depth": [
+    2500,
+    2500
+   ],
+   "module": "ready",
+   "label": "VENT FLUID > 400 °C"
+  },
+  {
+   "chapter": 6,
+   "start": 333.002,
+   "end": 349.096,
+   "text": "Instead of sunlight, life here runs on chemistry. Bacteria use chemicals such as hydrogen sulfide to make food, a process called chemosynthesis. Giant tube worms have no mouth and no gut. They rely on bacteria living inside their bodies.",
+   "visual": "tubeworms",
+   "depth": [
+    2500,
+    2500
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 6,
+   "start": 349.096,
+   "end": 362.638,
+   "text": "Vents do not last forever. One can fall silent after years or decades, and its animals must reach a new one, often as tiny larvae drifting on deep currents.",
+   "visual": "vent",
+   "depth": [
+    2500,
+    2500
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 7,
+   "start": 362.638,
+   "end": 374.604,
+   "text": "Below six thousand meters lies the hadal zone, found mostly in deep ocean trenches. The deepest known point, the Challenger Deep in the Mariana Trench, is nearly eleven thousand meters down.",
+   "visual": "trench",
+   "depth": [
+    6000,
+    10900
+   ],
+   "module": "ready",
+   "label": "HADAL ZONE  6,000-11,000 m"
+  },
+  {
+   "chapter": 7,
+   "start": 374.604,
+   "end": 389.186,
+   "text": "Reaching it is extraordinarily difficult. The first crewed dive to the Challenger Deep took place in 1960, when Jacques Piccard and Don Walsh descended in the bathyscaphe Trieste. Only a small number of people have made the journey since.",
+   "visual": "trench",
+   "depth": [
+    10000,
+    10900
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 7,
+   "start": 389.186,
+   "end": 402.016,
+   "text": "There, the pressure is more than a thousand times greater than at the surface. Yet life still exists. Tiny shrimp-like amphipods scavenge on the bottom, and single-celled organisms build delicate shells.",
+   "visual": "amphipods",
+   "depth": [
+    10900,
+    10900
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 7,
+   "start": 402.016,
+   "end": 414.534,
+   "text": "Down here, food arrives slowly from far above, and every scrap is precious. Some trench animals can go a long time between meals, and they find food mostly by smell and touch rather than sight.",
+   "visual": "amphipods",
+   "depth": [
+    9000,
+    9200
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 7,
+   "start": 414.534,
+   "end": 430.716,
+   "text": "In 2022, researchers filmed a snailfish swimming more than eight thousand three hundred meters deep, the deepest fish ever recorded on camera. Scientists think fish may not be able to survive much deeper than this.",
+   "visual": "snailfish",
+   "depth": [
+    8300,
+    8340
+   ],
+   "module": "ready",
+   "label": "SNAILFISH ~8,336 m"
+  },
+  {
+   "chapter": 8,
+   "start": 430.716,
+   "end": 440.762,
+   "text": "Despite everything we have learned, most of the deep ocean has never been seen by human eyes. Only about a quarter of the sea floor has been mapped in high detail.",
+   "visual": "mapping",
+   "depth": [
+    3000,
+    3000
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 8,
+   "start": 440.762,
+   "end": 453.856,
+   "text": "Every expedition with new cameras and robotic vehicles seems to bring a surprise: animals never seen before, behaviors no one predicted, and habitats that change our ideas about where life can exist.",
+   "visual": "rov",
+   "depth": [
+    3000,
+    3200
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 8,
+   "start": 453.856,
+   "end": 467.454,
+   "text": "New species are described every year, and many deep-sea animals are known from only a handful of sightings. We still don't fully understand how these ecosystems connect, or how they will respond as our planet changes.",
+   "visual": "fish_school",
+   "depth": [
+    1500,
+    1000
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 8,
+   "start": 467.454,
+   "end": 475.244,
+   "text": "Protecting these places matters, because what happens at the surface, from warming water to pollution, eventually reaches the deep.",
+   "visual": "marine_snow",
+   "depth": [
+    1000,
+    800
+   ],
+   "module": "ready",
+   "label": null
+  },
+  {
+   "chapter": 8,
+   "start": 475.244,
+   "end": 482.59,
+   "text": "The deep ocean is the largest living space on Earth. And it is still waiting to be explored.",
+   "visual": "ascent",
+   "depth": [
+    1000,
+    0
+   ],
+   "module": "ready",
+   "label": null
+  }
+ ]
+}
