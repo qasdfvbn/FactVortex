@@ -1,0 +1,71 @@
+name: Meta publish (manual)
+
+# Manual only. Live test of ONE video on Instagram/Facebook, or a retry of failed platforms.
+# Renders the script with the normal pipeline (the original MP4, never a YouTube download);
+# YouTube is not touched unless "youtube" is in platforms. State saves to content/publish_state.json.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Script id to publish (cinematic id, e.g. 004-honey-never-spoils)"
+        required: false
+      platforms:
+        description: "instagram,facebook | instagram | facebook"
+        default: instagram,facebook
+      mode:
+        description: "dry-run (nothing published) | publish | retry"
+        type: choice
+        options: [dry-run, publish, retry]
+        default: dry-run
+      confirm:
+        description: 'Type PUBLISH for mode=publish (live post)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-video        # never at the same time as a scheduled slot (same video, same state)
+  cancel-in-progress: false
+
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+      INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+      META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Guard
+        if: inputs.mode == 'publish' && inputs.confirm != 'PUBLISH'
+        run: echo "::error::mode=publish needs confirm=PUBLISH" && exit 1
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng
+      - run: pip install -q -r requirements.txt ${{ inputs.mode != 'retry' && '-r requirements-studio.txt' || '' }}
+      - run: python -m social.publish --check
+      - name: Retry failed platforms
+        if: inputs.mode == 'retry'
+        run: python -m social.publish --retry --platforms "${{ inputs.platforms }}"
+      - name: Render + ${{ inputs.mode }}
+        if: inputs.mode != 'retry'
+        run: python -m yt.run --upload --id "${{ inputs.id }}" --platforms "${{ inputs.platforms }}" ${{ inputs.mode == 'dry-run' && '--dry-run' || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: meta-video
+          path: output/*/video.mp4
+          retention-days: 7
+      - name: Save publishing state
+        if: always() && inputs.mode != 'dry-run'
+        run: |
+          git config user.name "Fact Vortex Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/publish_state.json 2>/dev/null || exit 0
+          git commit -m "Meta publishing state (${{ inputs.mode }} ${{ inputs.id }})" || exit 0
+          git pull --rebase -q && git push

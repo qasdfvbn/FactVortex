@@ -3,6 +3,11 @@
   python -m yt.run                 # make the next video into output/<id>/
   python -m yt.run --upload        # ...and upload it (needs YT_* secrets)
   python -m yt.run --id 001-you-glow
+  python -m yt.run --upload --platforms youtube,instagram,facebook
+  python -m yt.run --dry-run       # render + check every platform, publish nothing
+
+--platforms auto (default) = YouTube + the Meta platforms switched on in publishing.json.
+Each platform is independent: a failure on one never blocks the others.
 """
 import argparse
 import json
@@ -117,6 +122,50 @@ def cinematic_next():
     return min(todo, key=lambda p: (json.loads(p.read_text()).get("priority", 1), p.name), default=None)
 
 
+def platforms(arg):
+    if arg and arg != "auto":
+        return [p.strip() for p in arg.split(",") if p.strip()]
+    flags = json.loads((ROOT / "publishing.json").read_text())
+    return ["youtube"] + [p for p in ("instagram", "facebook") if flags.get(p)]
+
+
+def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> bool:
+    """Upload the one rendered MP4 everywhere. Returns True when YouTube is done (or not asked)."""
+    from .upload import upload
+    script = json.loads(script_path.read_text())
+    vid, video = script["id"], out / "video.mp4"
+    results, yt_ok = {}, True
+    if "youtube" in plats and not dry_run:
+        try:
+            yid = upload(video, meta, out / "thumbnail.png")
+            url = f"https://youtu.be/{yid}"
+            results["youtube"] = {"status": "published", "url": url}
+        except Exception as exc:
+            yt_ok, url = False, None
+            results["youtube"] = {"status": "failed", "error": f"{exc.__class__.__name__}: {exc}"}
+            print(f"❌ [youtube] {exc.__class__.__name__}: {exc}")
+        try:
+            from social.publish import record_youtube
+            record_youtube(vid, meta["title"], url=url, error=results["youtube"].get("error"))
+        except Exception as exc:
+            print(f"[state] not saved: {exc.__class__.__name__}")
+    elif "youtube" in plats:
+        results["youtube"] = {"status": "dry-run", "note": "would upload to YouTube"}
+    meta_plats = [p for p in plats if p in ("instagram", "facebook")]
+    if meta_plats:
+        try:
+            from social.publish import after_render
+            results.update(after_render(vid, video, script, meta_plats, dry_run=dry_run))
+        except Exception as exc:  # Meta never breaks the YouTube pipeline
+            print(f"❌ [meta] {exc.__class__.__name__}")
+    try:
+        from social.publish import summary
+        summary(vid, meta["title"], results, dry_run)
+    except Exception:
+        pass
+    return yt_ok
+
+
 def make_cinematic(path: Path):
     """Cinematic engine (studio/). Returns (out_dir, meta) or None if QC failed."""
     import subprocess
@@ -132,8 +181,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--id")
+    ap.add_argument("--platforms", default="auto", help="auto | comma list of youtube,instagram,facebook")
+    ap.add_argument("--dry-run", action="store_true", help="render and check, publish nothing")
     a = ap.parse_args()
-    from .upload import upload
+    plats = platforms(a.platforms)
+    live = a.upload and not a.dry_run
+    yt_done = live and "youtube" in plats   # the script counts as done only after YouTube
     DONE.mkdir(exist_ok=True)
     # 1) cinematic Shorts (rigged animation) go first
     if a.id:  # a named id renders its cinematic version when there is one (manual tests)
@@ -148,11 +201,14 @@ def main():
             park(cin, "cinematic render or QC failed (see output/*/qc.md)")
         else:
             out, meta = res
-            if a.upload:
-                upload(out / "video.mp4", meta, out / "thumbnail.png")
-                shutil.copy(str(cin), DONE / cin.name)
-                if (QUEUE / cin.name).exists():
-                    (QUEUE / cin.name).unlink()
+            if live or a.dry_run:
+                ok = publish(out, meta, cin, plats, a.dry_run)
+                if yt_done and ok:
+                    shutil.copy(str(cin), DONE / cin.name)
+                    if (QUEUE / cin.name).exists():
+                        (QUEUE / cin.name).unlink()
+                if yt_done and not ok:
+                    raise SystemExit("YouTube upload failed (other platforms ran independently)")
             return
     # 2) illustrated Shorts from the queue
     for _ in range(3):  # if one fails QC, try the next script in the same slot
@@ -164,9 +220,12 @@ def main():
                 raise SystemExit("QC failed")
             park(path, "QC failed")
             continue
-        if a.upload:
-            upload(out / "video.mp4", meta, out / "thumbnail.png")
-            shutil.move(str(path), DONE / path.name)
+        if live or a.dry_run:
+            ok = publish(out, meta, path, plats, a.dry_run)
+            if yt_done and ok:
+                shutil.move(str(path), DONE / path.name)
+            if yt_done and not ok:
+                raise SystemExit("YouTube upload failed (other platforms ran independently)")
         return
     raise SystemExit("three scripts in a row failed QC — stopping")
 
