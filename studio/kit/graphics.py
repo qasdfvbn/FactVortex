@@ -1,7 +1,105 @@
-"""graphics scenes."""
+"""Motion-graphics scenes: deep-time timelines, counters, comparisons."""
 import math
 
 import skia
 
 from . import bg, scene
-from .base import *  # noqa
+from .base import P, clamp, ease_out, glow, lin, mix, rad, smooth, smoother, text
+from .icons import icon
+
+
+def _bg(ctx, kind):
+    if kind == "space":
+        bg.space(ctx)
+    elif kind == "warm":
+        bg.warm(ctx)
+    elif kind == "ocean":
+        bg.ocean(ctx, 0.45, floor=False)
+    else:
+        bg.studio(ctx, (20, 30, 60))
+
+
+@scene("graphics.timeline")
+def timeline(ctx):
+    """Horizontal deep-time axis. args:
+       range [a, b] (years, negative = BC / ago), events [[value, label, icon]],
+       view [[v0, v1] at start, [v0, v1] at end] (what part of the axis fills the screen),
+       span [va, vb, text] (bracket that grows between two events), unit ('MYA' | 'YEAR'), bg."""
+    a = ctx.a
+    _bg(ctx, a("bg", "studio"))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    (s0, e0), (s1, e1) = a("view", [a("range"), a("range")])
+    e = smoother(clamp(u / 0.8))
+    v0, v1 = s0 + (s1 - s0) * e, e0 + (e1 - e0) * e
+    X0, X1 = -430, 430
+
+    def X(v):
+        return X0 + (v - v0) / (v1 - v0) * (X1 - X0)
+    y = 60
+    unit = a("unit", "YEAR")
+    with ctx.layer(1.0):
+        c.drawLine(-2000, y, 2000, y, P((255, 255, 255), 90, stroke=6))
+        draw_on = smooth(u / 0.25)
+        lo, hi = a("range")
+        c.drawLine(max(-2000, X(lo)), y, min(2000, X(lo) + (X(hi) - X(lo)) * draw_on), y, P((0, 229, 255), 255, stroke=8))
+        # ticks
+        step = a("tick", 500)
+        t0 = math.ceil(min(v0, v1) / step) * step
+        v = t0
+        while v <= max(v0, v1):
+            x = X(v)
+            if -560 < x < 560:
+                c.drawLine(x, y - 14, x, y + 14, P((255, 255, 255), 120, stroke=3))
+            v += step
+        for k, ev in enumerate(a("events", [])):
+            val, label, ic = ev[0], ev[1], ev[2] if len(ev) > 2 else None
+            x = X(val)
+            if not (-700 < x < 700):
+                continue
+            pop = ease_out(clamp((u - 0.1 - k * a("stagger", 0.12)) / 0.25), 3)
+            if pop <= 0:
+                continue
+            c.drawCircle(x, y, 18 * pop, P((255, 212, 0)))
+            c.drawCircle(x, y, 30 * pop, glow((255, 212, 0), 14, 150))
+            up = k % 2 == 0 if a("alternate", True) else True
+            iy = y - 230 if up else y + 250
+            c.drawLine(x, y, x, iy + (90 if up else -90), P((255, 212, 0), 200 * pop, stroke=3))
+            if ic:
+                c.save(); c.translate(x, iy); c.scale(pop, pop)
+                icon(c, ic, 0, 0, 95, T)
+                c.restore()
+            ty = iy - 120 if up else iy + 165
+            text(c, label, x, ty, a("label_size", 52), (255, 255, 255), 255 * pop, glow_col=(0, 0, 0))
+        sp = a("span")
+        if sp:
+            va, vb, txt = sp
+            g = smooth(clamp((u - a("span_at", 0.35)) / 0.4))
+            if g > 0:
+                xa, xb = X(va), X(va) + (X(vb) - X(va)) * g
+                yy = y + 120 if not a("span_up") else y - 420
+                c.drawLine(xa, yy, xb, yy, P((255, 90, 120), 255, stroke=8))
+                for xx in (xa, xb):
+                    c.drawLine(xx, yy - 26, xx, yy + 26, P((255, 90, 120), 255, stroke=8))
+                text(c, txt, (xa + xb) / 2, yy + 90, 70, (255, 255, 255), 255 * clamp((g - 0.5) * 2), glow_col=(255, 90, 120))
+                ctx.anchor("span", (xa + xb) / 2, yy)
+
+
+@scene("graphics.counter")
+def counter(ctx):
+    """Big number counting up with an icon pulse. args: to, prefix, suffix, label, icon, bg."""
+    a = ctx.a
+    _bg(ctx, a("bg", "studio"))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        n = a("to", 100) * smooth(clamp(u / 0.7))
+        fmt = a("fmt", "{:,.0f}")
+        s = a("prefix", "") + fmt.format(n) + a("suffix", "")
+        sc = 1 + 0.04 * math.sin(T * 6) * (1 - clamp(u / 0.7))
+        c.save(); c.scale(sc, sc)
+        text(c, s, 0, 60, a("size", 170), (255, 255, 255), 255, glow_col=tuple(a("glow", (0, 229, 255))))
+        c.restore()
+        if a("label"):
+            text(c, a("label"), 0, 170, 60, (255, 212, 0), 255 * smooth(u / 0.3))
+        if a("icon"):
+            pul = 1 + 0.06 * math.sin(T * 4)
+            icon(c, a("icon"), 0, -260, 150 * pul, T)

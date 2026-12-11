@@ -28,6 +28,6 @@ animals (bee, quadruped species: wombat koala cat rat elephant sloth otter platy
 bg (studio, warm, space, sky, meadow, tomb). Stubs to fill: space, earth, sea, nature, history, graphics.
 
 ## Progress
-Cinematic done: 035 octopus (rig engine), 004 honey, 005 wombat.
-Next in publishing order: 006 sharks, 007 cleopatra, 008 neutron star, 009 sea otters, 010 cloud weight, ...
+Cinematic done: 035 octopus (rig engine), 004 honey, 005 wombat, 006 sharks, 007 cleopatra.
+Next in publishing order: 008 neutron star, 009 sea otters, 010 cloud weight, 011 butterflies, ...
 Also pending: documentaries 02–08 (only 01-deep-ocean exists), YouTube channel verification (owner) for thumbnails.

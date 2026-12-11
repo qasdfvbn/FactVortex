@@ -140,3 +140,42 @@ def tomb(ctx, torch=(-330, -260)):
             c.drawPath(blob(tx, ty - h * 0.4, 26 - k * 6, h * 0.6, 0.15, T * 8, n=14, seed=k),
                        glow([(255, 120, 30), (255, 190, 70), (255, 240, 200)][k], 6, 230))
         _dust("tomb", n=90, seed=12, kind="embers", color=(255, 200, 120), area=(1600, 2200)).draw(c, T, 0.5, drift=(6, -10))
+
+
+_OCEAN = {}
+
+
+def ocean(ctx, depth=0.3, floor=True, fg=False):
+    """Reuses the documentary ocean (god rays, caustics, snow, kelp) under the kit camera."""
+    from ..core import Camera
+    from ..ocean import Ocean
+    key = (ctx.W, ctx.H, floor)
+    if key not in _OCEAN:
+        _OCEAN[key] = (Ocean(ctx.W, ctx.H, seed=3, kelp=floor), Camera(ctx.W, ctx.H))
+    oc, cam = _OCEAN[key]
+    cam.set(*ctx.cam)
+    if fg:
+        oc.foreground(ctx.c, cam, ctx.T, depth)
+    else:
+        oc.backdrop(ctx.c, cam, ctx.T, depth, show_floor=floor)
+
+
+def surface_sea(ctx, top=(255, 170, 110), bottom=(120, 90, 160), water=(30, 90, 130), level=0, sun=(-250, -500)):
+    """Sky + sun over a gently rolling sea surface at y=level; underwater below."""
+    c, T = ctx.c, ctx.T
+    fill_bg(c, top, bottom)
+    with ctx.layer(0.15):
+        x, y = sun
+        c.drawCircle(x, y, 500, rad((x, y), 500, [(255, 230, 180, 170), (255, 200, 150, 0)]))
+        c.drawCircle(x, y, 95, P((255, 245, 220)))
+    with ctx.layer(0.5):
+        pts = [(-1500, level + 40)] + [(-1500 + 3000 * k / 60, level + 10 * math.sin(k * 0.6 + T * 1.2)) for k in range(61)] + [(1500, 2500), (-1500, 2500)]
+        c.drawPath(smooth_path(pts[1:-2], False), P((255, 255, 255), 0))
+        p = skia.Path(); p.moveTo(-1500, 2500)
+        for q in pts[1:-2]:
+            p.lineTo(*q)
+        p.lineTo(1500, 2500); p.close()
+        c.drawPath(p, lin((0, level), (0, level + 900), [mix(water, (255, 255, 255), 0.2), water, mix(water, (0, 0, 0), 0.6)]))
+        for k in range(14):  # sun glints
+            gx = x + ((k * 97 + T * 40) % 600) - 300
+            c.drawLine(gx, level + 20 + k * 9, gx + 50, level + 20 + k * 9, P((255, 240, 200), 140 * (0.5 + 0.5 * math.sin(T * 3 + k)), stroke=4))

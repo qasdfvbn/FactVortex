@@ -1,7 +1,179 @@
-"""history scenes."""
+"""History: Giza desert and pyramid construction, a stylised Egyptian queen, Moon landing,
+landmarks. Characters are generic stylisations, not portraits."""
 import math
+import random
 
 import skia
 
 from . import bg, scene
-from .base import *  # noqa
+from .base import P, blob, clamp, eye, glow, lin, mix, rad, shadow, smooth, smooth_path, text
+
+
+def desert(ctx, sunset=False):
+    if sunset:
+        bg.sky(ctx, (60, 50, 120), (255, 160, 90), sun=(260, -300, (255, 200, 120)), clouds=False,
+               hills=[((200, 130, 80), 360, 70, 0.3)], ground=((220, 160, 95), 520))
+    else:
+        bg.sky(ctx, (60, 140, 220), (240, 220, 170), sun=(-320, -620, (255, 240, 200)), clouds=False,
+               hills=[((225, 180, 120), 360, 70, 0.3)], ground=((230, 185, 120), 520))
+
+
+def pyramid(c, x, y, w, h, built=1.0, weathered=0.0, T=0.0, casing=True):
+    """Pyramid rising course by course (built 0..1). Smooth white casing when new; stepped and
+    sand-coloured when weathered."""
+    n = 18
+    rows = int(n * built + 0.999)
+    for r in range(rows):
+        frac = 1 if r < int(n * built) else (n * built) % 1
+        y0 = y - r * h / n
+        hw = w / 2 * (1 - r / n)
+        hw2 = w / 2 * (1 - (r + 1) / n)
+        p = skia.Path()
+        p.moveTo(x - hw, y0); p.lineTo(x + hw, y0); p.lineTo(x + hw2, y0 - h / n * frac); p.lineTo(x - hw2, y0 - h / n * frac); p.close()
+        new = mix((245, 235, 215), (225, 180, 115), weathered)
+        c.drawPath(p, lin((x - hw, 0), (x + hw, 0), [mix(new, (255, 255, 255), 0.1), new, mix(new, (120, 80, 40), 0.45)], [0, 0.55, 0.56]))
+        if weathered > 0.3 or not casing:
+            c.drawLine(x - hw, y0, x + hw, y0, P((140, 100, 60), 160 * weathered, stroke=3))
+    if weathered > 0:
+        r = random.Random(3)
+        for k in range(30):
+            px, py = x + r.uniform(-w * 0.35, w * 0.35), y - r.uniform(0, h * 0.5)
+            if abs(px - x) < (w / 2) * (1 - (y - py) / h):
+                c.drawCircle(px, py, r.uniform(4, 10), P((150, 110, 60), 120 * weathered))
+    if built < 1:  # blocks hauled up a ramp
+        top = int(n * built)
+        ry = y - top * h / n
+        rx = x - w / 2 * (1 - top / n)
+        c.drawLine(x - w * 0.8, y, rx, ry, P((190, 150, 100), 255, stroke=26))
+        for k in range(3):
+            f = ((T * 0.25) + k / 3) % 1
+            bx, by = x - w * 0.8 + (rx - x + w * 0.8) * f, y + (ry - y) * f
+            c.drawRect(skia.Rect(bx - 22, by - 44, bx + 22, by - 12), P((240, 225, 200)))
+
+
+def queen(c, x, y, s, T, gaze=(0.3, 0.0), a=255, smile=0.5):
+    """Stylised Egyptian queen (front view, big eyes, gold headdress with a cobra crest)."""
+    c.save(); c.translate(x, y + 4 * math.sin(T * 1.5)); c.scale(s, s)
+    skin, hair, gold = (198, 146, 104), (25, 22, 38), (240, 190, 60)
+    c.drawPath(smooth_path([(-200, -150), (0, -290), (200, -150), (230, 220), (120, 260), (-120, 260), (-230, 220)]), P(hair, a))
+    c.drawPath(smooth_path([(-150, 210), (0, 170), (150, 210), (260, 380), (-260, 380)]), lin((0, 200), (0, 380), [(255, 255, 255), (220, 220, 230)]))
+    for k in range(4):  # broad collar
+        c.drawArc(skia.Rect(-170 + k * 8, 150 + k * 22, 170 - k * 8, 290 + k * 22), 20, 140, False,
+                  P([(240, 190, 60), (40, 120, 200), (200, 60, 60), (240, 190, 60)][k], a, stroke=16))
+    c.drawRect(skia.Rect(-55, 100, 55, 190), P(mix(skin, (0, 0, 0), 0.15), a))
+    c.drawOval(skia.Rect(-150, -170, 150, 170), rad((-50, -70), 260, [mix(skin, (255, 255, 255), 0.2), skin, mix(skin, (0, 0, 0), 0.25)], [0, 0.6, 1]))
+    c.drawRect(skia.Rect(-165, -175, 165, -120), lin((0, -175), (0, -120), [(255, 220, 110), gold, (170, 120, 30)]))
+    for k in range(-4, 5):
+        c.drawLine(k * 36, -172, k * 36, -124, P((140, 90, 20), a, stroke=4))
+    c.drawPath(smooth_path([(-18, -130), (-22, -210), (0, -250), (22, -210), (18, -130)]), P(gold, a))
+    c.drawCircle(0, -230, 14, glow((80, 200, 255), 8, a))
+    for ex in (-62, 62):
+        eye(c, ex, -30, 34, T, gaze, seed=1, iris=(70, 45, 25))
+        c.drawLine(ex + (40 if ex > 0 else -40), -30, ex + (80 if ex > 0 else -80), -44, P(hair, a, stroke=9))
+        c.drawArc(skia.Rect(ex - 40, -80, ex + 40, -48), 200, 140, False, P(hair, a, stroke=8))
+    c.drawArc(skia.Rect(-35, 60, 35, 60 + 30 * smile + 6), 10, 160, False, P((150, 60, 60), a, stroke=7))
+    for ex in (-95, 95):
+        c.drawCircle(ex, 40, 26, glow((255, 120, 120), 16, 70))
+    c.restore()
+
+
+@scene("history.pyramid")
+def pyramid_scene(ctx):
+    """Giza: the Great Pyramid rising (args.build: [b0, b1], weathered, sunset, queen)."""
+    a = ctx.a
+    desert(ctx, a("sunset", False))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    b0, b1 = a("build", [1, 1])
+    built = b0 + (b1 - b0) * smooth(clamp(u / 0.85))
+    with ctx.layer(0.6):
+        for dx, s in ((-420, 0.45), (380, 0.55)):
+            pyramid(c, dx, 530, 520 * s * 1.6, 330 * s * 1.6, 1, max(0.6, a("weathered", 0)), T)
+    with ctx.layer(1.0):
+        pyramid(c, a("px", 0), 600, 900, 580, built, a("weathered", 0), T)
+        ctx.anchor("pyramid", a("px", 0), 600 - 580 * built)
+        if a("queen"):
+            queen(c, -250, 330, 0.95, T, gaze=(-0.6, -0.3))
+            ctx.anchor("queen", -250, 160)
+        r = random.Random(2)
+        for k in range(40):  # wind-blown sand
+            x = ((r.uniform(-800, 800) + T * 220 * r.uniform(0.6, 1.4)) % 1800) - 900
+            yy = r.uniform(450, 900)
+            c.drawLine(x, yy, x + 30, yy, P((255, 230, 180), 90, stroke=3))
+
+
+@scene("history.queen")
+def queen_scene(ctx):
+    a = ctx.a
+    desert(ctx, True)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(0.6):
+        pyramid(c, 330, 560, 520, 340, 1, 0.8, T)
+    with ctx.layer(1.0):
+        queen(c, -40, 80, 1.35, T, gaze=tuple(a("gaze", (0.25, 0.05))))
+        ctx.anchor("queen", 120, -260)
+        if a("year"):
+            text(c, a("year"), 0, 600, 120, (255, 230, 170), 255 * smooth(u / 0.3), glow_col=(255, 140, 40))
+
+
+def moon_ground(ctx):
+    bg.space(ctx, stars=True)
+    c, T = ctx.c, ctx.T
+    with ctx.layer(0.2):
+        c.drawCircle(300, -520, 120, rad((260, -560), 160, [(120, 180, 255), (30, 80, 170), (10, 30, 80)], [0, 0.6, 1]))
+        c.drawPath(blob(290, -540, 60, 30, 0.2, 0, n=12, seed=3), P((80, 170, 90), 200))
+        c.drawCircle(300, -520, 140, glow((120, 180, 255), 20, 90))
+    with ctx.layer(1.0):
+        pts = [(-1400 + 2800 * k / 40, 360 + 25 * math.sin(k * 0.8) + 15 * math.sin(k * 2.3)) for k in range(41)]
+        p = skia.Path(); p.moveTo(-1400, 1600)
+        for q in pts:
+            p.lineTo(*q)
+        p.lineTo(1400, 1600); p.close()
+        c.drawPath(p, lin((0, 340), (0, 1100), [(175, 175, 180), (90, 90, 100)]))
+        r = random.Random(8)
+        for k in range(14):
+            x, y, rr = r.uniform(-700, 700), r.uniform(440, 950), r.uniform(20, 70)
+            c.drawOval(skia.Rect(x - rr, y - rr * 0.3, x + rr, y + rr * 0.3), P((120, 120, 128)))
+            c.drawOval(skia.Rect(x - rr * 0.8, y - rr * 0.22, x + rr * 0.8, y + rr * 0.2), P((150, 150, 158)))
+
+
+def astronaut(c, x, y, s, T, plant=1.0, a=255):
+    c.save(); c.translate(x, y + 6 * abs(math.sin(T * 1.6))); c.scale(s, s)
+    white, grey = (240, 240, 245), (170, 170, 180)
+    c.drawRoundRect(skia.Rect(-95, -30, -60, 70), 20, 20, P(grey, a))  # backpack
+    c.drawRoundRect(skia.Rect(-60, -40, 60, 120), 40, 40, P(white, a))
+    for lx in (-35, 35):
+        c.drawRoundRect(skia.Rect(lx - 24, 100, lx + 24, 210), 20, 20, P(white, a))
+        c.drawRoundRect(skia.Rect(lx - 30, 190, lx + 30, 220), 12, 12, P(grey, a))
+    c.drawCircle(0, -95, 70, P(white, a))
+    c.drawOval(skia.Rect(-20, -140, 62, -60), lin((0, -140), (0, -60), [(255, 210, 120), (200, 120, 40)]))
+    c.drawOval(skia.Rect(0, -130, 30, -110), P((255, 255, 255), 150))
+    c.save(); c.translate(50, -10); c.rotate(-60 + 50 * plant)
+    c.drawRoundRect(skia.Rect(-18, 0, 18, 110), 18, 18, P(white, a))
+    c.restore()
+    c.restore()
+
+
+@scene("history.moon_landing")
+def moon_landing(ctx):
+    a = ctx.a
+    moon_ground(ctx)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        from .icons import icon
+        icon(c, "lander", 260, 230, 230, T)
+        plant = smooth(clamp((u - 0.2) / 0.4))
+        fx, fy = -120, 420 - 300 * plant
+        c.drawLine(fx, 420, fx, fy, P((200, 200, 210), 255, stroke=10))
+        if plant > 0.3:
+            w = 170 * smooth((plant - 0.3) / 0.7)
+            for k in range(6):
+                c.drawRect(skia.Rect(fx, fy + k * 18, fx + w, fy + k * 18 + 18), P((200, 50, 50) if k % 2 == 0 else (245, 245, 245)))
+            c.drawRect(skia.Rect(fx, fy, fx + w * 0.4, fy + 54), P((40, 60, 150)))
+        astronaut(c, -300, 180, 1.25, T, plant)
+        r = random.Random(1)
+        for k in range(8):  # slow lunar dust
+            ph = (T * 0.4 + k / 8) % 1
+            c.drawCircle(-300 + r.uniform(-60, 60), 440 - 90 * math.sin(ph * math.pi), 6, P((200, 200, 205), 160 * (1 - ph)))
+        ctx.anchor("flag", fx + 80, fy)
+        if a("year"):
+            text(c, a("year"), 0, 600, 130, (255, 255, 255), 255 * smooth(u / 0.3), glow_col=(0, 229, 255))
