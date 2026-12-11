@@ -1,6 +1,11 @@
 name: Make video
 
 on:
+  # 3 Shorts a day (UTC): ~11:40am, 4:40pm and 7:40pm US Eastern time
+  schedule:
+    - cron: "40 16 * * *"
+    - cron: "40 21 * * *"
+    - cron: "40 0 * * *"
   workflow_dispatch:
     inputs:
       upload:
@@ -14,6 +19,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: make-video
+  cancel-in-progress: false
+
 jobs:
   make:
     runs-on: ubuntu-latest
@@ -25,8 +34,8 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt
-      - name: Render${{ inputs.upload && ' and upload' || '' }}
-        run: python -m yt.run ${{ inputs.upload && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }}
+      - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
+        run: python -m yt.run ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -52,10 +61,10 @@ jobs:
             output/*/meta.json
           retention-days: 14
       - name: Mark script as published
-        if: inputs.upload
+        if: github.event_name == 'schedule' || inputs.upload
         run: |
           git config user.name "Fact Vortex Bot"
           git config user.email "actions@users.noreply.github.com"
           git add content
           git commit -m "Published $(ls -t content/done | head -1)" || exit 0
-          git push
+          git pull --rebase -q && git push

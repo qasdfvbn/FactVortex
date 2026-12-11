@@ -15,7 +15,7 @@ STYLE = ("vibrant 3D Pixar-style animated movie still, cute expressive cartoon c
          "vertical 9:16 composition, subject centered in upper half, "
          "no text, no letters, no words, no watermark, no logo")
 
-URL = "https://image.pollinations.ai/prompt/{prompt}?width=1080&height=1920&seed={seed}&nologo=true&model=flux"
+URL = "https://image.pollinations.ai/prompt/{prompt}?width=768&height=1344&seed={seed}&nologo=true&model=flux"
 
 
 def prompt_for(script: dict, beat: dict) -> str:
