@@ -100,9 +100,14 @@ def main():
     from .upload import upload
     DONE.mkdir(exist_ok=True)
     # 1) cinematic Shorts (rigged animation) go first
-    cin = None if a.id else cinematic_next()
+    if a.id:  # a named id renders its cinematic version when there is one (manual tests)
+        cin = CINEMATIC / f"{a.id}.json" if (CINEMATIC / f"{a.id}.json").exists() else None
+    else:
+        cin = cinematic_next()
     if cin:
         res = make_cinematic(cin)
+        if res is None and a.id:
+            raise SystemExit("cinematic render or QC failed")
         if res is None:  # the illustrated version of the same topic (if queued) takes the slot
             park(cin, "cinematic render or QC failed (see output/*/qc.md)")
         else:
