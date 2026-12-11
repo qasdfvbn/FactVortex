@@ -31,7 +31,9 @@ GAP = 0.35          # pause between paragraphs (s)
 
 ZONES = [(0, "SUNLIGHT ZONE"), (200, "TWILIGHT ZONE"), (1000, "MIDNIGHT ZONE"),
          (4000, "ABYSSAL ZONE"), (6000, "HADAL ZONE")]
-IMPLEMENTED = {"surface_descent", "empty_dark", "descent", "fish_school", "biolum", "biolum_cloud",
+IMPLEMENTED = {"vent", "vent_close", "tubeworms", "trench", "amphipods", "snailfish", "whale_fall",
+               "pressure", "pressure_cup", "dragonfish", "vampire_squid", "dumbo", "mapping", "rov",
+               "surface_descent", "empty_dark", "descent", "fish_school", "biolum", "biolum_cloud",
                "jelly_and_angler", "angler", "jelly_close", "title", "sunlight_zone", "phytoplankton",
                "marine_snow", "migration", "counterillumination", "ascent", "big_eyes", "red_animals"}
 
@@ -141,7 +143,7 @@ class DocDirector:
         self.cam.set(60 * math.sin(t * 0.07), m * 2.0, 1.0 + 0.05 * smooth(tl / d), 0.6 * math.sin(t * 0.05))
         floor = it["visual"] in ("whale_fall", "vent", "vent_close", "tubeworms", "amphipods", "trench")
         self.ocean.floor_y = self.cam.y + 380
-        self.ocean.backdrop(c, self.cam, t, dl, show_floor=floor)
+        self.ocean.backdrop(c, self.cam, t, dl, show_floor=False)  # deep-sea modules draw their own floor
         if m < 40:
             self._surface(c, t, m)
         c.save()
@@ -369,6 +371,10 @@ class DocDirector:
 
     def v_red_animals(self, c, t, tl, d, m):
         self.v_jelly_close(c, t, tl, d, m)
+
+
+from . import deepsea  # noqa: E402
+deepsea.attach(DocDirector)
 
 
 # ------------------------------------------------------------------ main ---

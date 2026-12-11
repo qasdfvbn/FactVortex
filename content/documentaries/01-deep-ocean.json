@@ -239,6 +239,14 @@
      ]
     },
     {
+     "text": "Human divers feel this too. Even a few meters down, the pressure on your ears is noticeable, and without special equipment, the human body cannot survive more than a tiny fraction of the depths these animals call home.",
+     "visual": "pressure",
+     "depth": [
+      100,
+      300
+     ]
+    },
+    {
      "text": "Deep-sea animals have no air spaces to crush. Many are soft and watery, and their cells contain special molecules, such as TMAO, that help their proteins keep working under pressure.",
      "visual": "jelly_close",
      "depth": [
@@ -328,6 +336,14 @@
      "depth": [
       10900,
       10900
+     ]
+    },
+    {
+     "text": "Down here, food arrives slowly from far above, and every scrap is precious. Some trench animals can go a long time between meals, and they find food mostly by smell and touch rather than sight.",
+     "visual": "amphipods",
+     "depth": [
+      9000,
+      9200
      ]
     },
     {
