@@ -24,7 +24,10 @@
     },
     "youtube": {
      "attempts": 0,
-     "status": "pending"
+     "note": "published before Meta integration",
+     "post_id": "K8MyDjdru4A",
+     "status": "published",
+     "url": "https://youtu.be/K8MyDjdru4A"
     }
    },
    "sha256": "b2d3d0c517a758d62cae01133bf45d0972841ecfc9afeaefe1c07ec19b9b99dc",

@@ -4,7 +4,7 @@ name: Meta check (dry run)
 # Short. It never publishes anything. Runs on pushes to the development branch and by hand.
 on:
   push:
-    branches: [feature/meta-publishing]
+    branches: [main, feature/meta-publishing]
     paths: ["social/**", "tests/**", "yt/run.py", ".github/workflows/meta-check.yml"]
   workflow_dispatch:
 
