@@ -1,0 +1,54 @@
+{
+ "id": "077-boomerang-nebula",
+ "title": "The Coldest Place in the Universe",
+ "thumbnail_text": [
+  "-272°C"
+ ],
+ "character": "a tiny cartoon astronaut in a thick scarf",
+ "beats": [
+  {
+   "text": "The coldest natural place we know of is a cloud of gas in space.",
+   "keyword": "COLDEST PLACE",
+   "scene": "the astronaut shivering in front of a bow-tie shaped nebula"
+  },
+  {
+   "text": "It's called the Boomerang Nebula.",
+   "keyword": "BOOMERANG NEBULA",
+   "scene": "a blue nebula shaped like a bow tie"
+  },
+  {
+   "text": "Its temperature is about one degree above absolute zero.",
+   "keyword": "1 KELVIN",
+   "scene": "a thermometer at the very bottom"
+  },
+  {
+   "text": "That's colder than the background glow of the universe itself.",
+   "keyword": "COLDER THAN SPACE",
+   "scene": "the nebula next to a faint cosmic glow"
+  },
+  {
+   "text": "Gas blasting out of a dying star expands so fast it cools itself down.",
+   "keyword": "EXPANDING GAS",
+   "scene": "gas rushing out from a central star"
+  },
+  {
+   "text": "Colder than empty space. Follow for one strange fact a day.",
+   "keyword": "-272°C",
+   "scene": "the astronaut warming hands over a tiny candle"
+  }
+ ],
+ "description": "The Boomerang Nebula is about 1 K (-272 °C), colder than the 2.7 K cosmic microwave background, because its rapidly expanding gas cools.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "space facts",
+  "nebula",
+  "coldest place",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Sahai & Nyman (1997), ApJ Letters",
+  "ALMA/NRAO: The Boomerang Nebula"
+ ]
+}

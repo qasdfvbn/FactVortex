@@ -1,0 +1,55 @@
+{
+ "id": "072-starfish-no-blood",
+ "title": "Starfish Have No Blood",
+ "thumbnail_text": [
+  "NO",
+  "BLOOD"
+ ],
+ "character": "a cheerful orange cartoon starfish",
+ "beats": [
+  {
+   "text": "Starfish have no blood.",
+   "keyword": "NO BLOOD",
+   "scene": "the starfish on a rock pool waving"
+  },
+  {
+   "text": "Instead, they pump seawater through their bodies.",
+   "keyword": "SEAWATER",
+   "scene": "water flowing through glowing channels inside the starfish"
+  },
+  {
+   "text": "This water vascular system also powers hundreds of tiny tube feet.",
+   "keyword": "TUBE FEET",
+   "scene": "close-up of tiny tube feet moving"
+  },
+  {
+   "text": "They have no brain either, just a ring of nerves.",
+   "keyword": "NO BRAIN",
+   "scene": "a glowing nerve ring in the starfish's center"
+  },
+  {
+   "text": "And they aren't fish. Scientists prefer the name sea star.",
+   "keyword": "SEA STAR",
+   "scene": "the starfish next to a fish, shaking its head"
+  },
+  {
+   "text": "An animal powered by the ocean itself. Follow for one strange fact a day.",
+   "keyword": "OCEAN POWERED",
+   "scene": "sea stars in a tide pool at sunset"
+  }
+ ],
+ "description": "Sea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "starfish",
+  "sea star",
+  "ocean",
+  "animal facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Ocean Service: Is a starfish a fish?",
+  "Smithsonian Ocean: Sea Stars"
+ ]
+}

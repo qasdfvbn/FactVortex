@@ -1,0 +1,55 @@
+{
+ "id": "073-emperor-penguin-dive",
+ "title": "Penguins Dive Deeper Than Submarines Once Did",
+ "thumbnail_text": [
+  "500+ M",
+  "DIVE"
+ ],
+ "character": "a cute cartoon emperor penguin",
+ "beats": [
+  {
+   "text": "Emperor penguins can dive more than 500 meters deep.",
+   "keyword": "500+ METERS",
+   "scene": "the penguin diving down into dark blue water"
+  },
+  {
+   "text": "Some dives last over 20 minutes.",
+   "keyword": "20+ MINUTES",
+   "scene": "a stopwatch bubble next to the diving penguin"
+  },
+  {
+   "text": "They slow their heartbeat to save oxygen.",
+   "keyword": "SLOW HEART",
+   "scene": "a glowing heart beating slowly"
+  },
+  {
+   "text": "And they store oxygen in their blood and muscles.",
+   "keyword": "OXYGEN STORE",
+   "scene": "glowing muscles and blood"
+  },
+  {
+   "text": "Their bones are solid, not hollow, which helps them sink.",
+   "keyword": "SOLID BONES",
+   "scene": "a penguin x-ray showing solid bones"
+  },
+  {
+   "text": "A bird that flies underwater. Follow for one strange fact a day.",
+   "keyword": "UNDERWATER FLIGHT",
+   "scene": "the penguin shooting upward to the ice"
+  }
+ ],
+ "description": "Emperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "penguin",
+  "emperor penguin",
+  "antarctica",
+  "bird facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Wienecke et al. (2007), Polar Biology: extreme dives by emperor penguins (564 m)",
+  "Ponganis et al. (2007): emperor penguin dive physiology"
+ ]
+}

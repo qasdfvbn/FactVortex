@@ -1,0 +1,55 @@
+{
+ "id": "065-rats-laugh",
+ "title": "Rats Laugh When You Tickle Them",
+ "thumbnail_text": [
+  "RATS",
+  "LAUGH"
+ ],
+ "character": "a cute cartoon white rat",
+ "beats": [
+  {
+   "text": "Rats laugh when they're tickled.",
+   "keyword": "THEY LAUGH",
+   "scene": "a hand gently tickling a happy rat"
+  },
+  {
+   "text": "The sound is too high for us to hear.",
+   "keyword": "ULTRASONIC",
+   "scene": "sound waves going above a human ear"
+  },
+  {
+   "text": "Scientists use special detectors to listen in.",
+   "keyword": "DETECTORS",
+   "scene": "a scientist with headphones and a bat detector"
+  },
+  {
+   "text": "Tickled rats chase the hand to get tickled again.",
+   "keyword": "AGAIN!",
+   "scene": "the rat running after the hand playfully"
+  },
+  {
+   "text": "Researcher Jaak Panksepp showed this in the late 1990s.",
+   "keyword": "1990s",
+   "scene": "a lab notebook with happy rat drawings"
+  },
+  {
+   "text": "Play and joy might be older than we think. Follow for one strange fact a day.",
+   "keyword": "ANCIENT JOY",
+   "scene": "the rat smiling"
+  }
+ ],
+ "description": "Rats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "rats",
+  "animal facts",
+  "animal behavior",
+  "science",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Panksepp & Burgdorf (2000), Behavioural Brain Research",
+  "Ishiyama & Brecht (2016), Science: neural correlates of ticklishness in rats"
+ ]
+}

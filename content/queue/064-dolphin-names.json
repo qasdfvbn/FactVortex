@@ -1,0 +1,55 @@
+{
+ "id": "064-dolphin-names",
+ "title": "Dolphins Have Names",
+ "thumbnail_text": [
+  "DOLPHIN",
+  "NAMES"
+ ],
+ "character": "a playful cartoon bottlenose dolphin",
+ "beats": [
+  {
+   "text": "Dolphins call each other by name.",
+   "keyword": "NAMES",
+   "scene": "two dolphins facing each other with sound waves"
+  },
+  {
+   "text": "Each bottlenose dolphin develops its own signature whistle.",
+   "keyword": "SIGNATURE WHISTLE",
+   "scene": "a unique colorful sound wave coming from the dolphin"
+  },
+  {
+   "text": "Others copy that whistle to get its attention.",
+   "keyword": "COPYING",
+   "scene": "a dolphin repeating the same colorful wave"
+  },
+  {
+   "text": "When researchers played a dolphin's whistle back, that dolphin answered.",
+   "keyword": "IT ANSWERED",
+   "scene": "an underwater speaker and a dolphin turning to respond"
+  },
+  {
+   "text": "They can remember each other's whistles for decades.",
+   "keyword": "20+ YEARS",
+   "scene": "an old dolphin and a young dolphin reuniting"
+  },
+  {
+   "text": "A name made of sound. Follow for one strange fact a day.",
+   "keyword": "SOUND NAMES",
+   "scene": "dolphins leaping at sunset"
+  }
+ ],
+ "description": "Bottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "dolphin",
+  "dolphins",
+  "ocean",
+  "animal facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "King & Janik (2013), PNAS: Bottlenose dolphins can use learned vocal labels",
+  "Bruck (2013), Proc. R. Soc. B: decades-long social memory in dolphins"
+ ]
+}

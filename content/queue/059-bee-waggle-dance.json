@@ -1,0 +1,55 @@
+{
+ "id": "059-bee-waggle-dance",
+ "title": "Bees Give Directions by Dancing",
+ "thumbnail_text": [
+  "WAGGLE",
+  "DANCE"
+ ],
+ "character": "a cheerful fuzzy cartoon honeybee",
+ "beats": [
+  {
+   "text": "Honeybees tell each other where food is by dancing.",
+   "keyword": "WAGGLE DANCE",
+   "scene": "the bee dancing a figure-eight on a honeycomb while other bees watch"
+  },
+  {
+   "text": "It's called the waggle dance.",
+   "keyword": "WAGGLE",
+   "scene": "the bee wiggling its body in a straight line, motion lines"
+  },
+  {
+   "text": "The angle of the dance points toward the flowers, measured from the direction of the Sun.",
+   "keyword": "ANGLE = DIRECTION",
+   "scene": "a glowing arrow from the hive to a flower field with the sun above"
+  },
+  {
+   "text": "And the longer the waggle, the farther away the food is.",
+   "keyword": "TIME = DISTANCE",
+   "scene": "a stopwatch next to the dancing bee, far meadow in the distance"
+  },
+  {
+   "text": "Karl von Frisch won a Nobel Prize in 1973 for decoding it.",
+   "keyword": "NOBEL 1973",
+   "scene": "a scientist with a gold medal watching bees"
+  },
+  {
+   "text": "A tiny map, written in movement. Follow for one strange fact a day.",
+   "keyword": "LIVING MAP",
+   "scene": "bees flying in a line to a sunny flower field"
+  }
+ ],
+ "description": "Honeybees communicate the direction and distance of food with the waggle dance, decoded by Karl von Frisch (Nobel Prize 1973).\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "bees",
+  "honeybee",
+  "animal facts",
+  "insects",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Nobel Prize in Physiology or Medicine 1973: Karl von Frisch",
+  "von Frisch, The Dance Language and Orientation of Bees (1967)"
+ ]
+}

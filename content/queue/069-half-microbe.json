@@ -1,0 +1,54 @@
+{
+ "id": "069-half-microbe",
+ "title": "You're About Half Microbe",
+ "thumbnail_text": [
+  "50%",
+  "MICROBE"
+ ],
+ "character": "a cute cartoon human cell character",
+ "beats": [
+  {
+   "text": "You might be about half microbe.",
+   "keyword": "HALF MICROBE",
+   "scene": "a person made of glowing friendly microbes"
+  },
+  {
+   "text": "Your body has roughly 30 trillion human cells.",
+   "keyword": "30 TRILLION",
+   "scene": "a counter showing 30 trillion"
+  },
+  {
+   "text": "And about 38 trillion bacteria, mostly in your gut.",
+   "keyword": "38 TRILLION",
+   "scene": "a colorful gut full of tiny bacteria"
+  },
+  {
+   "text": "Bacteria are tiny, so they weigh only around 200 grams.",
+   "keyword": "ONLY 200 G",
+   "scene": "a small bag on a scale"
+  },
+  {
+   "text": "Many help you digest food and train your immune system.",
+   "keyword": "HELPERS",
+   "scene": "bacteria working like tiny factory workers"
+  },
+  {
+   "text": "You are a walking ecosystem. Follow for one strange fact a day.",
+   "keyword": "ECOSYSTEM",
+   "scene": "a person walking with a glowing aura of microbes"
+  }
+ ],
+ "description": "A 2016 estimate puts the ratio of bacterial to human cells at roughly 1.3:1 (about 38 trillion bacteria and 30 trillion human cells).\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "human body",
+  "microbiome",
+  "bacteria",
+  "science facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Sender, Fuchs & Milo (2016), PLoS Biology: Revised estimates for the number of human and bacteria cells"
+ ]
+}

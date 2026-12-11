@@ -1,0 +1,54 @@
+{
+ "id": "061-owl-neck",
+ "title": "Owls Can't Move Their Eyes",
+ "thumbnail_text": [
+  "270°",
+  "HEAD TURN"
+ ],
+ "character": "a round fluffy cartoon owl with huge eyes",
+ "beats": [
+  {
+   "text": "Owls can't move their eyes.",
+   "keyword": "FIXED EYES",
+   "scene": "the owl on a branch at night with huge staring eyes"
+  },
+  {
+   "text": "Their eyes are tube-shaped and locked in place by bone.",
+   "keyword": "TUBE EYES",
+   "scene": "a simple diagram of a tube-shaped eye inside the owl's head"
+  },
+  {
+   "text": "So instead, they turn their heads, up to about 270 degrees.",
+   "keyword": "270°",
+   "scene": "the owl turning its head all the way around, a glowing arc"
+  },
+  {
+   "text": "Special blood vessels and extra neck bones keep the blood flowing while they twist.",
+   "keyword": "14 NECK BONES",
+   "scene": "glowing neck bones and blood vessels in the owl's neck"
+  },
+  {
+   "text": "We have seven neck bones. Owls have fourteen.",
+   "keyword": "7 vs 14",
+   "scene": "a cartoon human and the owl comparing necks"
+  },
+  {
+   "text": "Nature's built-in swivel camera. Follow for one strange fact a day.",
+   "keyword": "SWIVEL CAMERA",
+   "scene": "the owl looking backwards with a wink under the moon"
+  }
+ ],
+ "description": "Owls have tubular eyes fixed in their sockets and rotate their heads up to about 270 degrees, helped by 14 neck vertebrae and adapted blood vessels.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "owl",
+  "bird facts",
+  "animal facts",
+  "nature",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "de Kok-Mercado et al. (2013), Science: owl neck blood vessel adaptations (Johns Hopkins)"
+ ]
+}

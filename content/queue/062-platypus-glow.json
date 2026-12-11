@@ -1,0 +1,54 @@
+{
+ "id": "062-platypus-glow",
+ "title": "Platypuses Glow Under UV Light",
+ "thumbnail_text": [
+  "IT",
+  "GLOWS"
+ ],
+ "character": "a cute cartoon platypus",
+ "beats": [
+  {
+   "text": "Platypuses glow under ultraviolet light.",
+   "keyword": "IT GLOWS",
+   "scene": "the platypus glowing blue-green in the dark under a UV lamp"
+  },
+  {
+   "text": "Scientists discovered it in 2020 using museum specimens.",
+   "keyword": "2020",
+   "scene": "a museum drawer with a platypus specimen glowing"
+  },
+  {
+   "text": "Under UV, their brown fur shines blue-green.",
+   "keyword": "BLUE-GREEN",
+   "scene": "the platypus fur shining cyan"
+  },
+  {
+   "text": "Nobody knows for sure why.",
+   "keyword": "A MYSTERY",
+   "scene": "the platypus shrugging with a question mark"
+  },
+  {
+   "text": "It might help them hide from predators that see UV light.",
+   "keyword": "HIDDEN?",
+   "scene": "the platypus swimming at dusk in a river"
+  },
+  {
+   "text": "A duck-billed, egg-laying, glowing mammal. Follow for one strange fact a day.",
+   "keyword": "WEIRDEST MAMMAL",
+   "scene": "the platypus next to an egg, glowing softly"
+  }
+ ],
+ "description": "In 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "platypus",
+  "animal facts",
+  "australia",
+  "biofluorescence",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Anich et al. (2020), Mammalia: Biofluorescence in the platypus"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "074-strawberry-not-berry",
+ "title": "Strawberries Aren't Berries",
+ "thumbnail_text": [
+  "NOT A",
+  "BERRY"
+ ],
+ "character": "a cute cartoon strawberry and banana duo",
+ "beats": [
+  {
+   "text": "Strawberries aren't berries.",
+   "keyword": "NOT A BERRY",
+   "scene": "the strawberry looking shocked"
+  },
+  {
+   "text": "But bananas are.",
+   "keyword": "BANANA = BERRY",
+   "scene": "the banana wearing a berry badge"
+  },
+  {
+   "text": "In botany, a berry grows from one flower with a single ovary, with seeds inside.",
+   "keyword": "BOTANY RULE",
+   "scene": "a flower diagram turning into a berry"
+  },
+  {
+   "text": "A strawberry's seeds are on the outside. Each one is actually a tiny fruit.",
+   "keyword": "SEEDS OUTSIDE",
+   "scene": "close-up of strawberry seeds"
+  },
+  {
+   "text": "Tomatoes and grapes are berries too.",
+   "keyword": "TOMATO TOO",
+   "scene": "a tomato and grapes joining the banana"
+  },
+  {
+   "text": "Science doesn't always follow the grocery store. Follow for one strange fact a day.",
+   "keyword": "SURPRISE",
+   "scene": "fruit in a basket laughing"
+  }
+ ],
+ "description": "Botanically, bananas, tomatoes and grapes are berries; strawberries are aggregate accessory fruits whose 'seeds' are achenes.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "fruit",
+  "botany",
+  "plants",
+  "food facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica: Berry (plant reproductive body)",
+  "Britannica: Strawberry"
+ ]
+}

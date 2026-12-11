@@ -1,0 +1,54 @@
+{
+ "id": "067-olympus-mons",
+ "title": "The Tallest Volcano in the Solar System",
+ "thumbnail_text": [
+  "2.5×",
+  "EVEREST"
+ ],
+ "character": "a small cartoon astronaut",
+ "beats": [
+  {
+   "text": "The tallest volcano we know of is on Mars.",
+   "keyword": "OLYMPUS MONS",
+   "scene": "a gigantic red volcano on Mars with the astronaut tiny at its base"
+  },
+  {
+   "text": "Olympus Mons rises about 22 kilometers high.",
+   "keyword": "22 KM",
+   "scene": "a height bar next to the volcano"
+  },
+  {
+   "text": "That's about two and a half times Mount Everest.",
+   "keyword": "2.5× EVEREST",
+   "scene": "Everest standing next to Olympus Mons, much smaller"
+  },
+  {
+   "text": "It's so wide it would cover most of France.",
+   "keyword": "SIZE OF FRANCE",
+   "scene": "the volcano overlaid on a map outline"
+  },
+  {
+   "text": "Its slopes are so gentle you might not notice you're climbing.",
+   "keyword": "GENTLE SLOPES",
+   "scene": "the astronaut walking up an almost flat slope"
+  },
+  {
+   "text": "A mountain bigger than imagination. Follow for one strange fact a day.",
+   "keyword": "GIANT",
+   "scene": "the volcano under a pink Martian sky"
+  }
+ ],
+ "description": "Olympus Mons on Mars is about 22 km high (about 2.5 times Everest's height above sea level) and around 600 km wide.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "mars",
+  "space facts",
+  "volcano",
+  "olympus mons",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Olympus Mons"
+ ]
+}

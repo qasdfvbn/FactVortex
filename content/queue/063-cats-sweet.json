@@ -1,0 +1,54 @@
+{
+ "id": "063-cats-sweet",
+ "title": "Cats Can't Taste Sweet",
+ "thumbnail_text": [
+  "NO",
+  "SWEET"
+ ],
+ "character": "an elegant cartoon cat",
+ "beats": [
+  {
+   "text": "Cats can't taste sweetness.",
+   "keyword": "NO SWEET",
+   "scene": "the cat sniffing a cupcake with a puzzled face"
+  },
+  {
+   "text": "The gene for the sweet taste receptor is broken in cats.",
+   "keyword": "BROKEN GENE",
+   "scene": "a glowing DNA strand with a broken piece"
+  },
+  {
+   "text": "Lions, tigers, and other cats share the same mutation.",
+   "keyword": "ALL CATS",
+   "scene": "a lion and a tiger next to the house cat"
+  },
+  {
+   "text": "As strict meat eaters, they never needed it.",
+   "keyword": "MEAT EATERS",
+   "scene": "the cat proudly next to a fish"
+  },
+  {
+   "text": "So when your cat steals ice cream, it's probably for the fat, not the sugar.",
+   "keyword": "IT'S THE FAT",
+   "scene": "the cat licking ice cream"
+  },
+  {
+   "text": "A sweet tooth, deleted by evolution. Follow for one strange fact a day.",
+   "keyword": "DELETED",
+   "scene": "the cat napping in the sun"
+  }
+ ],
+ "description": "Domestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "cat facts",
+  "cats",
+  "animal facts",
+  "taste",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Li et al. (2005), PLoS Genetics: Pseudogenization of a sweet-receptor gene in cats"
+ ]
+}

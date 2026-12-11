@@ -1,0 +1,55 @@
+{
+ "id": "060-bamboo-growth",
+ "title": "This Plant Can Grow Almost a Meter a Day",
+ "thumbnail_text": [
+  "91 CM",
+  "A DAY"
+ ],
+ "character": "a cute cartoon panda gardener",
+ "beats": [
+  {
+   "text": "Some bamboo can grow almost a meter in a single day.",
+   "keyword": "91 CM A DAY",
+   "scene": "the panda staring up at a bamboo shoot shooting into the sky"
+  },
+  {
+   "text": "That's up to about 91 centimeters in 24 hours.",
+   "keyword": "24 HOURS",
+   "scene": "a clock spinning fast while bamboo grows"
+  },
+  {
+   "text": "You could almost watch it grow.",
+   "keyword": "WATCH IT GROW",
+   "scene": "the panda with binoculars watching a bamboo stalk"
+  },
+  {
+   "text": "Bamboo is actually a grass, not a tree.",
+   "keyword": "IT'S A GRASS",
+   "scene": "a bamboo stalk next to a giant blade of lawn grass"
+  },
+  {
+   "text": "It grows by stretching each segment, like a telescope opening.",
+   "keyword": "TELESCOPE",
+   "scene": "bamboo segments extending like a telescope"
+  },
+  {
+   "text": "The fastest-growing plant on Earth. Follow for one strange fact a day.",
+   "keyword": "FASTEST PLANT",
+   "scene": "a lush bamboo forest at sunrise with the panda smiling"
+  }
+ ],
+ "description": "Certain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "bamboo",
+  "plant facts",
+  "nature",
+  "grass",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Guinness World Records: Fastest growing plant",
+  "Farrelly, The Book of Bamboo (1984)"
+ ]
+}

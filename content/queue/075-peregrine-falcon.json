@@ -1,0 +1,55 @@
+{
+ "id": "075-peregrine-falcon",
+ "title": "The Fastest Animal on Earth",
+ "thumbnail_text": [
+  "389",
+  "KM/H"
+ ],
+ "character": "a sleek cartoon peregrine falcon",
+ "beats": [
+  {
+   "text": "The fastest animal on Earth is a bird.",
+   "keyword": "FASTEST ANIMAL",
+   "scene": "the falcon diving from the sky"
+  },
+  {
+   "text": "A peregrine falcon in a hunting dive has been clocked at about 389 kilometers per hour.",
+   "keyword": "389 KM/H",
+   "scene": "a speedometer next to the diving falcon"
+  },
+  {
+   "text": "That's faster than a Formula One car on a straight.",
+   "keyword": "FASTER THAN F1",
+   "scene": "the falcon racing past a race car"
+  },
+  {
+   "text": "It folds its wings into a teardrop shape to cut through the air.",
+   "keyword": "TEARDROP",
+   "scene": "the falcon with tucked wings, air lines"
+  },
+  {
+   "text": "Special bony tubercles in its nostrils help it breathe at that speed.",
+   "keyword": "NOSE CONES",
+   "scene": "a close-up of the falcon's nostrils"
+  },
+  {
+   "text": "A living missile. Follow for one strange fact a day.",
+   "keyword": "LIVING MISSILE",
+   "scene": "the falcon perched on a cliff at sunset"
+  }
+ ],
+ "description": "Peregrine falcons are the fastest animals; a stoop of about 389 km/h (242 mph) has been recorded.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "falcon",
+  "fastest animal",
+  "bird facts",
+  "animal facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Smithsonian National Zoo: Peregrine falcon",
+  "National Geographic: Peregrine falcon"
+ ]
+}

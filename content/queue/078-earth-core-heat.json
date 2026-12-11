@@ -1,0 +1,55 @@
+{
+ "id": "078-earth-core-heat",
+ "title": "Earth's Core Is as Hot as the Sun's Surface",
+ "thumbnail_text": [
+  "AS HOT",
+  "AS THE SUN"
+ ],
+ "character": "a cute cartoon Earth character",
+ "beats": [
+  {
+   "text": "The center of the Earth is about as hot as the surface of the Sun.",
+   "keyword": "SUN-HOT CORE",
+   "scene": "a cutaway of Earth with a glowing core next to the Sun"
+  },
+  {
+   "text": "Scientists estimate the inner core at around 5,200 degrees Celsius.",
+   "keyword": "5,200°C",
+   "scene": "a thermometer next to the core"
+  },
+  {
+   "text": "Yet the inner core is solid.",
+   "keyword": "SOLID",
+   "scene": "a glowing metal ball at the center"
+  },
+  {
+   "text": "The pressure is so immense it keeps the iron from melting.",
+   "keyword": "CRUSHING PRESSURE",
+   "scene": "arrows squeezing the inner core"
+  },
+  {
+   "text": "Around it, the liquid outer core swirls and creates our magnetic field.",
+   "keyword": "MAGNETIC FIELD",
+   "scene": "swirling liquid metal and field lines around Earth"
+  },
+  {
+   "text": "A sun-hot heart beneath your feet. Follow for one strange fact a day.",
+   "keyword": "HOT HEART",
+   "scene": "the Earth character smiling"
+  }
+ ],
+ "description": "Earth's inner core is estimated at about 5,200 °C, comparable to the Sun's surface (~5,500 °C), and stays solid because of enormous pressure.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "earth",
+  "earth's core",
+  "geology",
+  "science facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "USGS / Encyclopaedia Britannica: Earth's core",
+  "Anzellini et al. (2013), Science: melting of iron at Earth's inner core boundary"
+ ]
+}

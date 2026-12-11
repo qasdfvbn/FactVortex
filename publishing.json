@@ -1,5 +1,1 @@
-{
- "shorts": false,
- "documentaries": false,
- "note": "Scheduled publishing switches. Set to true only after the owner approves the test videos."
-}
+{"shorts": true, "documentaries": true, "note": "Scheduled publishing switches. Approved by the owner after the cinematic test videos (2026-12-11)."}

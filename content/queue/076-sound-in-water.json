@@ -1,0 +1,55 @@
+{
+ "id": "076-sound-in-water",
+ "title": "Sound Travels 4 Times Faster in Water",
+ "thumbnail_text": [
+  "4×",
+  "FASTER"
+ ],
+ "character": "a cartoon humpback whale",
+ "beats": [
+  {
+   "text": "Sound travels more than four times faster in water than in air.",
+   "keyword": "4× FASTER",
+   "scene": "sound waves racing underwater past the whale"
+  },
+  {
+   "text": "In air, about 343 meters per second.",
+   "keyword": "343 M/S",
+   "scene": "sound waves in air above the sea"
+  },
+  {
+   "text": "In seawater, around 1,500 meters per second.",
+   "keyword": "1,500 M/S",
+   "scene": "faster waves underwater"
+  },
+  {
+   "text": "That's why whale songs can travel enormous distances.",
+   "keyword": "WHALE SONG",
+   "scene": "the whale singing, waves spreading far"
+  },
+  {
+   "text": "Some low whale calls may be detected hundreds of kilometers away.",
+   "keyword": "HUNDREDS OF KM",
+   "scene": "a map of the ocean with sound rings"
+  },
+  {
+   "text": "The ocean is a giant speaker. Follow for one strange fact a day.",
+   "keyword": "GIANT SPEAKER",
+   "scene": "the whale breaching at sunset"
+  }
+ ],
+ "description": "Sound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "sound",
+  "physics",
+  "ocean",
+  "whales",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Ocean Explorer: How does sound travel in the ocean?",
+  "Discovery of Sound in the Sea (University of Rhode Island)"
+ ]
+}

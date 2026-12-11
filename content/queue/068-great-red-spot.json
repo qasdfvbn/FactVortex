@@ -1,0 +1,54 @@
+{
+ "id": "068-great-red-spot",
+ "title": "A Storm Bigger Than Earth",
+ "thumbnail_text": [
+  "BIGGER",
+  "THAN EARTH"
+ ],
+ "character": "a cartoon weather satellite",
+ "beats": [
+  {
+   "text": "Jupiter has a storm bigger than the whole Earth.",
+   "keyword": "BIGGER THAN EARTH",
+   "scene": "Jupiter with its Great Red Spot and a small Earth next to it"
+  },
+  {
+   "text": "It's called the Great Red Spot.",
+   "keyword": "GREAT RED SPOT",
+   "scene": "a swirling red storm close-up"
+  },
+  {
+   "text": "It has been observed for at least 150 years.",
+   "keyword": "150+ YEARS",
+   "scene": "an old telescope and a modern spacecraft"
+  },
+  {
+   "text": "Its winds can top 400 kilometers per hour.",
+   "keyword": "400+ KM/H",
+   "scene": "spiraling wind arrows"
+  },
+  {
+   "text": "But it's shrinking, and scientists are watching closely.",
+   "keyword": "SHRINKING",
+   "scene": "the storm getting smaller in a timeline"
+  },
+  {
+   "text": "A hurricane older than your great-grandparents. Follow for one strange fact a day.",
+   "keyword": "ANCIENT STORM",
+   "scene": "Jupiter glowing in space"
+  }
+ ],
+ "description": "Jupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "jupiter",
+  "space facts",
+  "planets",
+  "storm",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Jupiter's Great Red Spot"
+ ]
+}

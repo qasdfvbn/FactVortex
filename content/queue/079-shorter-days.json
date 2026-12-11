@@ -1,0 +1,54 @@
+{
+ "id": "079-shorter-days",
+ "title": "Days Used to Be Shorter",
+ "thumbnail_text": [
+  "22-HOUR",
+  "DAYS"
+ ],
+ "character": "a cartoon trilobite and a clock",
+ "beats": [
+  {
+   "text": "Hundreds of millions of years ago, a day on Earth was shorter.",
+   "keyword": "SHORTER DAYS",
+   "scene": "a prehistoric ocean with a fast spinning clock"
+  },
+  {
+   "text": "About 400 million years ago, a day lasted roughly 22 hours.",
+   "keyword": "22 HOURS",
+   "scene": "a 22-hour clock face"
+  },
+  {
+   "text": "We know from fossil corals that grew daily and yearly growth bands.",
+   "keyword": "CORAL CLOCKS",
+   "scene": "a fossil coral with growth rings"
+  },
+  {
+   "text": "They show about 400 days in a year back then.",
+   "keyword": "400 DAYS",
+   "scene": "a calendar with 400 pages"
+  },
+  {
+   "text": "The Moon's tides act like a brake, slowly lengthening our day.",
+   "keyword": "TIDAL BRAKE",
+   "scene": "the Moon pulling ocean tides around Earth"
+  },
+  {
+   "text": "Time itself is slowly stretching. Follow for one strange fact a day.",
+   "keyword": "STRETCHING",
+   "scene": "Earth spinning slowly under the Moon"
+  }
+ ],
+ "description": "Growth bands in Devonian corals (~400 million years ago) indicate ~400 days per year and ~22-hour days; tidal friction slows Earth's rotation.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "earth",
+  "geology",
+  "time",
+  "fossils",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Wells (1963), Nature: Coral growth and geochronometry"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "066-pando-forest",
+ "title": "One of the Largest Living Things Is a Forest",
+ "thumbnail_text": [
+  "ONE",
+  "TREE?"
+ ],
+ "character": "a friendly cartoon aspen tree",
+ "beats": [
+  {
+   "text": "This entire forest is one living thing.",
+   "keyword": "ONE ORGANISM",
+   "scene": "a golden aspen forest seen from above"
+  },
+  {
+   "text": "It's called Pando, in Utah.",
+   "keyword": "PANDO",
+   "scene": "a sign in the forest, Utah mountains"
+  },
+  {
+   "text": "About 47,000 trunks share a single root system.",
+   "keyword": "47,000 TRUNKS",
+   "scene": "glowing roots connecting all the trees underground"
+  },
+  {
+   "text": "Genetically, they're all the same individual.",
+   "keyword": "SAME DNA",
+   "scene": "identical DNA strands above each tree"
+  },
+  {
+   "text": "It weighs an estimated 6,000 tonnes.",
+   "keyword": "6,000 TONNES",
+   "scene": "the forest on a giant scale"
+  },
+  {
+   "text": "A forest that's secretly one tree. Follow for one strange fact a day.",
+   "keyword": "SECRET TREE",
+   "scene": "the aspen grove in autumn colors"
+  }
+ ],
+ "description": "Pando is a clonal quaking aspen colony in Utah: about 47,000 stems from one root system, estimated around 6,000 tonnes.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "pando",
+  "trees",
+  "nature",
+  "biggest organism",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "USDA Forest Service: Pando (Fishlake National Forest)"
+ ]
+}

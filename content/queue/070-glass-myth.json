@@ -1,0 +1,54 @@
+{
+ "id": "070-glass-myth",
+ "title": "Old Windows Don't Prove Glass Is Liquid",
+ "thumbnail_text": [
+  "MYTH",
+  "BUSTED"
+ ],
+ "character": "a cartoon stained-glass window character",
+ "beats": [
+  {
+   "text": "You may have heard that glass is a slow-flowing liquid.",
+   "keyword": "MYTH",
+   "scene": "an old church window with thick bottom panes"
+  },
+  {
+   "text": "The story says old windows are thicker at the bottom because glass flowed down.",
+   "keyword": "THICKER BOTTOM",
+   "scene": "an arrow showing glass supposedly flowing down"
+  },
+  {
+   "text": "But at room temperature, glass would take far longer than the age of the universe to sag visibly.",
+   "keyword": "BILLIONS OF YEARS",
+   "scene": "a cosmic clock spinning"
+  },
+  {
+   "text": "Old panes were just made unevenly, and installers often put the thick edge down.",
+   "keyword": "UNEVEN PANES",
+   "scene": "a medieval glassmaker spinning glass"
+  },
+  {
+   "text": "Glass is an amorphous solid: solid, but without a crystal pattern.",
+   "keyword": "AMORPHOUS SOLID",
+   "scene": "a messy atom diagram next to a neat crystal"
+  },
+  {
+   "text": "Myth busted. Follow for one strange fact a day.",
+   "keyword": "BUSTED",
+   "scene": "the window cracking a smile"
+  }
+ ],
+ "description": "Medieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "glass",
+  "myths",
+  "physics",
+  "science facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Zanotto (1998), American Journal of Physics: Do cathedral glasses flow?"
+ ]
+}
