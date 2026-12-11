@@ -47,7 +47,10 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng && pip install -q -r requirements.txt -r requirements-studio.txt
       - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
         if: steps.pick.outputs.go == 'true'
-        run: python -m studio.doc "${{ steps.pick.outputs.doc }}" ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}
+        run: |
+          eng=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('engine','ocean'))" "${{ steps.pick.outputs.doc }}")
+          mod=$([ "$eng" = kit ] && echo studio.kitdoc || echo studio.doc)
+          python -m $mod "${{ steps.pick.outputs.doc }}" ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
