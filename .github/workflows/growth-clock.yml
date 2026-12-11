@@ -1,0 +1,71 @@
+name: Growth clock (analytics)
+
+# Collects analytics snapshots (1 h, 6 h, 24 h, 48 h, 7 d per video + a daily channel snapshot)
+# from the official APIs. Like slot-clock.yml it keeps itself running (GitHub's cron never fired
+# in this repo): one job checks every hour for up to 5.5 h, then starts a fresh copy of itself.
+# Data goes ENCRYPTED to the "growth-data" branch (key: secret ANALYTICS_KEY). Read-only on the
+# platforms: this workflow never publishes or comments. Its own concurrency group: it never
+# waits for, cancels or is cancelled by the publishing workflows (slot-clock / make-video).
+on:
+  workflow_dispatch:
+    inputs:
+      once:
+        description: "Collect once and stop (no hourly loop, no restart)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: growth-clock
+  cancel-in-progress: true
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+      INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+      META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+      ANALYTICS_KEY: ${{ secrets.ANALYTICS_KEY }}
+      LOOP: ${{ github.event_name == 'workflow_dispatch' && !inputs.once && 'yes' || 'no' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-api-python-client google-auth google-auth-httplib2 cryptography
+      - name: Data branch
+        run: |
+          url="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
+          if git ls-remote --exit-code --heads "$url" growth-data >/dev/null; then
+            git clone -q --depth 1 -b growth-data "$url" data
+          else
+            mkdir data && cd data && git init -q -b growth-data && git remote add origin "$url"
+            printf '# growth-data\nEncrypted analytics for the Fact Vortex dashboard (AES-256-GCM). Written by growth-clock.yml.\n' > README.md
+          fi
+      - name: Permissions check (read-only)
+        run: python -m growth.collect --data data --check
+      - name: Collect (hourly while the job lives)
+        run: |
+          end=$(( $(date +%s) + 5*3600 + 1800 ))
+          while true; do
+            git pull -q origin "${GITHUB_REF_NAME}" 2>/dev/null || true
+            python -m growth.collect --data data || echo "::warning::collection failed this hour"
+            ( cd data && git add -A && if ! git diff --cached --quiet; then
+                git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "analytics $(date -u +%FT%H:%MZ)"
+                git push -q origin HEAD:growth-data || echo "::warning::data push failed"; fi )
+            [ "$LOOP" = yes ] && [ $(( $(date +%s) + 3600 )) -lt $end ] || break
+            sleep 3600
+          done
+      - name: Keep the clock running
+        if: (success() || failure()) && env.LOOP == 'yes' && github.ref_name == 'main'
+        run: gh workflow run growth-clock.yml -R "${{ github.repository }}"

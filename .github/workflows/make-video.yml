@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: make-video
@@ -104,3 +105,11 @@ jobs:
           git add content
           git commit -m "Published $(ls -t content/done | head -1)" || exit 0
           git pull --rebase -q && git push
+      - name: Make sure the analytics clock is running
+        if: always() && (github.event_name == 'schedule' || inputs.upload)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/growth-clock.yml/runs?status=in_progress" --jq '.total_count' 2>/dev/null || echo 1)
+          q=$(gh api "repos/${{ github.repository }}/actions/workflows/growth-clock.yml/runs?status=queued" --jq '.total_count' 2>/dev/null || echo 1)
+          if [ "$n" = 0 ] && [ "$q" = 0 ]; then gh workflow run growth-clock.yml -R "${{ github.repository }}" && echo "growth clock restarted"; fi
