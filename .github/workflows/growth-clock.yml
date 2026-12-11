@@ -4,7 +4,8 @@ name: Growth clock (analytics)
 # from the official APIs. Like slot-clock.yml it keeps itself running (GitHub's cron never fired
 # in this repo): one job checks every hour for up to 5.5 h, then starts a fresh copy of itself.
 # Data goes ENCRYPTED to the "growth-data" branch (key: secret ANALYTICS_KEY). Read-only on the
-# platforms: this workflow never publishes or comments.
+# platforms: this workflow never publishes or comments. Its own concurrency group: it never
+# waits for, cancels or is cancelled by the publishing workflows (slot-clock / make-video).
 on:
   workflow_dispatch:
     inputs:
@@ -12,9 +13,6 @@ on:
         description: "Collect once and stop (no hourly loop, no restart)"
         type: boolean
         default: false
-  push:
-    branches: [feature/growth-engine]
-    paths: ["growth/**", ".github/workflows/growth-clock.yml"]
 
 permissions:
   contents: write
