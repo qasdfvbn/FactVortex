@@ -29,6 +29,6 @@ animals (bee, quadruped species: wombat koala cat rat elephant sloth otter platy
 bg (studio, warm, space, sky, meadow, tomb). Stubs to fill: space, earth, sea, nature, history, graphics.
 
 ## Progress
-Cinematic done: 035 octopus (rig engine), 004-025.
-Next in publishing order: 026 onward (see content/queue order; skip 035, 049).
+Cinematic done: 035 octopus (rig engine), 004-030.
+Next in publishing order: 031 onward (see content/queue order; skip 035, 049).
 Also pending: documentaries 02–08 (only 01-deep-ocean exists), YouTube channel verification (owner) for thumbnails.

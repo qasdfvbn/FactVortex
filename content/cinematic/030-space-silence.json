@@ -1,0 +1,129 @@
+{
+ "id": "030-space-silence",
+ "title": "Space Is Completely Silent",
+ "narration": "If a star exploded right next to you in space, you wouldn't hear a thing. Sound needs something to travel through, like air or water. Space is almost a perfect vacuum, so sound can't travel. Astronauts talk using radios, which use radio waves. Those movie space battles with loud explosions? Totally fake. The universe is the quietest place there is. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "SPACE IS",
+  "SILENT"
+ ],
+ "shots": [
+  {
+   "scene": "space.silence",
+   "args": {
+    "mode": "boom"
+   },
+   "cam": "push",
+   "grade": "space",
+   "shake": 0.2,
+   "callout": [
+    "A STAR EXPLODES",
+    "...SILENCE"
+   ]
+  },
+  {
+   "scene": "space.silence",
+   "args": {
+    "mode": "air"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "SOUND NEEDS",
+    "AIR OR WATER"
+   ],
+   "labels": [
+    {
+     "at": "ear",
+     "text": "YOU HEAR IT",
+     "side": -1,
+     "dy": -100,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "space.silence",
+   "args": {
+    "mode": "vacuum"
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "cut",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "SPACE:",
+    "A VACUUM"
+   ]
+  },
+  {
+   "scene": "space.silence",
+   "args": {
+    "mode": "radio"
+   },
+   "cam": "pan_r",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "ASTRONAUTS",
+    "USE RADIOS"
+   ]
+  },
+  {
+   "scene": "space.silence",
+   "args": {
+    "mode": "movie"
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "whip",
+   "callout": [
+    "MOVIE SPACE",
+    "BATTLES?"
+   ]
+  },
+  {
+   "scene": "space.silence",
+   "args": {
+    "mode": "movie"
+   },
+   "cam": "crash",
+   "grade": "space",
+   "tr": "cut",
+   "callout": [
+    "TOTALLY",
+    "FAKE"
+   ]
+  },
+  {
+   "scene": "space.silence",
+   "args": {
+    "mode": "quiet"
+   },
+   "cam": "pull",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "THE QUIETEST",
+    "PLACE THERE IS"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "space",
+ "hashtags": "#shorts #space #physics",
+ "description": "Sound needs a medium to travel. In the near-vacuum of space there is almost nothing to carry sound waves.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "space facts",
+  "sound",
+  "physics",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: Sound in space"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "026-great-wall-myth",
+ "title": "You Can't See the Great Wall From Space",
+ "narration": "You can't see the Great Wall of China from space with your eyes. It's one of the most repeated myths ever. The wall is very long, but only about 6 meters wide. And it's made from materials the same color as the land around it. Astronauts, including China's first, say they couldn't spot it. What you can see? City lights at night. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "MYTH",
+  "BUSTED"
+ ],
+ "shots": [
+  {
+   "scene": "earth.orbit_view",
+   "args": {
+    "search": true
+   },
+   "cam": "push",
+   "grade": "space",
+   "callout": [
+    "GREAT WALL",
+    "FROM SPACE?"
+   ]
+  },
+  {
+   "scene": "earth.wall",
+   "args": {
+    "stamp": "MYTH"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "ONE OF THE",
+    "BIGGEST MYTHS"
+   ]
+  },
+  {
+   "scene": "earth.wall",
+   "args": {
+    "mode": "long"
+   },
+   "cam": "static",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "VERY",
+    "LONG..."
+   ]
+  },
+  {
+   "scene": "earth.wall",
+   "args": {
+    "mode": "width"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "cut",
+   "callout": [
+    "...BUT ONLY",
+    "~6 M WIDE"
+   ]
+  },
+  {
+   "scene": "earth.wall",
+   "args": {
+    "mode": "camo"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "SAME COLOR",
+    "AS THE LAND"
+   ],
+   "labels": [
+    {
+     "at": "wall",
+     "text": "THE WALL",
+     "side": 1,
+     "dy": -120,
+     "delay": 0.8
+    }
+   ]
+  },
+  {
+   "scene": "earth.orbit_view",
+   "args": {
+    "astronaut": true
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "ASTRONAUTS",
+    "COULDN'T SPOT IT"
+   ]
+  },
+  {
+   "scene": "earth.orbit_view",
+   "args": {
+    "search": true,
+    "night": true
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "SO WHAT",
+    "CAN YOU SEE?"
+   ]
+  },
+  {
+   "scene": "earth.orbit_view",
+   "args": {
+    "night": true
+   },
+   "cam": "pull",
+   "grade": "space",
+   "tr": "cut",
+   "callout": [
+    "CITY LIGHTS",
+    "AT NIGHT"
+   ],
+   "labels": [
+    {
+     "at": "city",
+     "text": "CITIES",
+     "side": 1,
+     "dy": -120,
+     "delay": 0.6
+    }
+   ]
+  }
+ ],
+ "thumb_shot": 1,
+ "ambience": "space",
+ "hashtags": "#shorts #greatwall #myths",
+ "description": "NASA notes the Great Wall is generally not visible to the naked eye from low Earth orbit; China's first astronaut Yang Liwei also said he couldn't see it.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "great wall",
+  "myths",
+  "space facts",
+  "history facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Earth Observatory: Great Wall of China"
+ ]
+}

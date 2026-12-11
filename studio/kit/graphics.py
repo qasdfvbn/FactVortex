@@ -171,5 +171,11 @@ def bars(ctx):
             c.drawRoundRect(skia.Rect(-420, y, 400, y + 90), 20, 20, P((255, 255, 255), 30))
             c.drawRoundRect(skia.Rect(-420, y, -420 + max(w, 1), y + 90), 20, 20, P(tuple(col), 240))
             c.drawRoundRect(skia.Rect(-420, y, -420 + max(w, 1), y + 90), 20, 20, glow(tuple(col), 12, 90))
-            text(c, a("fmt", "{:,.0f}").format(round(v * e)), min(330, -420 + w + 70), y + 68, 72, (255, 255, 255), 255 * e)
+            lab_v = a("fmt", "{:,.0f}").format(round(v * e))
+            from .base import font
+            tw = font("Anton-Regular.ttf", 72).measureText(lab_v)
+            if w > tw + 60:
+                text(c, lab_v, -420 + w - 25 - tw, y + 70, 72, (255, 255, 255), 255 * e, center=False)
+            else:
+                text(c, lab_v, -420 + w + 25, y + 70, 72, (255, 255, 255), 255 * e, center=False)
             ctx.anchor(f"bar{k}", -420 + w, y)

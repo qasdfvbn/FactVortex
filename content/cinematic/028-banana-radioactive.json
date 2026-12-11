@@ -1,0 +1,118 @@
+{
+ "id": "028-banana-radioactive",
+ "title": "Bananas Are Slightly Radioactive",
+ "narration": "Bananas are slightly radioactive. They contain potassium, and a tiny part of it is potassium-40. Potassium-40 naturally gives off a little radiation. But you'd need millions of bananas at once to be harmed. Your own body is a little radioactive too, for the same reason. Go ahead, eat the banana. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "RADIOACTIVE",
+  "BANANA"
+ ],
+ "shots": [
+  {
+   "scene": "things.banana",
+   "args": {
+    "meter": true
+   },
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "BANANAS ARE",
+    "RADIOACTIVE"
+   ]
+  },
+  {
+   "scene": "things.banana",
+   "args": {
+    "mode": "atom"
+   },
+   "cam": "push",
+   "grade": "micro",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "POTASSIUM",
+    "+ POTASSIUM-40"
+   ],
+   "labels": [
+    {
+     "at": "k40",
+     "text": "K-40",
+     "side": 1,
+     "dy": -100,
+     "delay": 0.6
+    }
+   ]
+  },
+  {
+   "scene": "things.banana",
+   "args": {
+    "mode": "atom"
+   },
+   "cam": "push",
+   "grade": "micro",
+   "tr": "cut",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "A LITTLE",
+    "RADIATION"
+   ]
+  },
+  {
+   "scene": "things.banana",
+   "args": {
+    "mode": "pile",
+    "glow": false
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "ROUGH ESTIMATE",
+   "callout": [
+    "YOU'D NEED",
+    "MILLIONS"
+   ]
+  },
+  {
+   "scene": "things.banana",
+   "args": {
+    "mode": "body"
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "YOU'RE A LITTLE",
+    "RADIOACTIVE TOO"
+   ]
+  },
+  {
+   "scene": "things.banana",
+   "args": {
+    "mode": "eat",
+    "glow": false
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "GO AHEAD,",
+    "EAT IT"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "room",
+ "hashtags": "#shorts #banana #science",
+ "description": "Bananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "banana facts",
+  "radiation",
+  "food facts",
+  "physics",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "US EPA: Radiation in food"
+ ]
+}

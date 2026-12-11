@@ -1,0 +1,152 @@
+{
+ "id": "027-sloth-breath",
+ "title": "Sloths Can Hold Their Breath for 40 Minutes",
+ "narration": "A sloth can hold its breath for up to 40 minutes. That's longer than a dolphin can. Sloths slow their heart rate way down to save oxygen. And yes, they're surprisingly good swimmers. On land they move slowly, but in water they're about three times faster. Slow on land, secret swimmer. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "40 MIN",
+  "BREATH"
+ ],
+ "shots": [
+  {
+   "scene": "animals.sloth",
+   "args": {
+    "mode": "dive",
+    "timer": true
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "callout": [
+    "HOLDS ITS BREATH",
+    "UP TO 40 MIN"
+   ]
+  },
+  {
+   "scene": "graphics.bars",
+   "args": {
+    "bars": [
+     [
+      "SLOTH (MAX)",
+      40,
+      [
+       160,
+       130,
+       95
+      ]
+     ],
+     [
+      "DOLPHIN (TYPICAL)",
+      10,
+      [
+       0,
+       150,
+       255
+      ]
+     ]
+    ],
+    "max": 40,
+    "fmt": "{:,.0f} MIN",
+    "bg": "ocean"
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "callout": [
+    "LONGER THAN",
+    "A DOLPHIN"
+   ]
+  },
+  {
+   "scene": "graphics.ecg",
+   "args": {
+    "bpm": 30,
+    "span": 6
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "HEART RATE",
+    "SLOWS DOWN"
+   ]
+  },
+  {
+   "scene": "animals.sloth",
+   "args": {
+    "mode": "swim"
+   },
+   "cam": "pan_r",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "callout": [
+    "SURPRISINGLY",
+    "GOOD SWIMMERS"
+   ],
+   "labels": [
+    {
+     "at": "sloth",
+     "text": "SLOTH",
+     "side": 1,
+     "dy": -100,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "animals.sloth",
+   "args": {
+    "mode": "hang"
+   },
+   "cam": "rise",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "ON LAND:",
+    "SLOW"
+   ]
+  },
+  {
+   "scene": "animals.sloth",
+   "args": {
+    "mode": "race"
+   },
+   "cam": "static",
+   "grade": "neutral",
+   "tr": "cut",
+   "callout": [
+    "IN WATER:",
+    "~3x FASTER"
+   ]
+  },
+  {
+   "scene": "animals.sloth",
+   "args": {
+    "mode": "swim"
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "SECRET",
+    "SWIMMER"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "ocean",
+ "hashtags": "#shorts #sloth #animals",
+ "description": "Sloths can slow their heart rate and hold their breath for up to around 40 minutes, and they swim well.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "sloth facts",
+  "animal facts",
+  "rainforest",
+  "nature",
+  "fun facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "World Wildlife Fund: Sloth facts",
+  "The Sloth Conservation Foundation"
+ ]
+}
