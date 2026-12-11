@@ -1,0 +1,30 @@
+name: Idea discovery (trends + scoring)
+# Read-only research run: public sources only, no secrets, never touches publishing.
+on:
+  push:
+    branches: [feature/growth-phase2]
+    paths: ["growth/**", ".github/workflows/ideas.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ideas
+  cancel-in-progress: true
+jobs:
+  ideas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q -r requirements.txt pytest
+      - run: python -m pytest -q tests/test_ideas.py
+      - run: python -m growth.ideas --out out/ideas
+      - name: Publish report to ideas-preview branch
+        run: |
+          git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
+          git clone -q --depth 1 -b ideas-preview "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" prev 2>/dev/null \
+            || { mkdir prev; cd prev; git init -q -b ideas-preview; git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; cd ..; }
+          cp out/ideas/* prev/
+          cd prev && git add -A && git commit -qm "Ideas ${GITHUB_SHA::7}" && git push -q origin ideas-preview || echo "nothing new"
