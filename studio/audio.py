@@ -66,7 +66,7 @@ def ambience(path, seconds, kind="ocean", seed=0):
     elif kind == "room":
         x = _lp(noise, 300) * 1.2
     else:  # air: band-limited wind that swells
-        x = _hp(_lp(noise, 900), 120) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 6.1 + np.array([0, 1.3])) ** 2)
+        x = _hp(_lp(noise, 900), 120) * (0.5 + 0.5 * np.sin(2 * np.pi * t[:, None] / 6.1 + np.array([0, 1.3])[None, :]) ** 2)
     return _write(path, x / (np.abs(x).max() + 1e-9) * 0.45)
 
 
