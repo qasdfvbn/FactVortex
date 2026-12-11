@@ -87,8 +87,12 @@ def register_youtube_history(db, yt):
     """Videos uploaded before the publishing state existed (matched to scripts by title)."""
     ch = yt.channel()
     ids = [v for v, _ in yt.uploads(ch["uploads"])]
-    have = {r["platforms"]["youtube"]["post_id"] for r in db["videos"].values() if "youtube" in r["platforms"]}
-    new = [i for i in ids if i not in have]
+    mine = {r["platforms"]["youtube"]["post_id"]: r["platforms"]["youtube"]
+            for r in db["videos"].values() if "youtube" in r["platforms"]}
+    undated = [i for i, pr in mine.items() if not pr.get("published_at")]
+    for yid, s in (yt.stats(undated) if undated else {}).items():   # posted before the state existed
+        mine[yid]["published_at"] = s["published_at"]
+    new = [i for i in ids if i not in mine]
     if not new:
         return 0
     by_title = {s.get("title", "").strip().lower(): (k, s) for k, s in scripts().items()}

@@ -5,7 +5,7 @@ from social.graph import Graph, MetaError
 IG_MEDIA_METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions",
                     "ig_reels_avg_watch_time", "ig_reels_video_view_total_time"]
 FB_REEL_METRICS = ["blue_reels_play_count", "fb_reels_total_plays", "fb_reels_replay_count",
-                   "post_impressions_unique", "post_video_avg_time_watched", "post_video_view_time",
+                   "post_video_avg_time_watched", "post_video_view_time",
                    "post_video_followers", "post_video_social_actions"]
 
 
