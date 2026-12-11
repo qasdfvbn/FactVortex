@@ -1,0 +1,357 @@
+{
+ "channel": [
+  {
+   "at": "2026-12-11T21:19:23Z",
+   "facebook": {
+    "fans": 0,
+    "followers": 0,
+    "unavailable": {
+     "daily": "permanent code 100: (#100) The value must be a valid insights metric"
+    }
+   },
+   "instagram": {
+    "followers": 0,
+    "media": 1,
+    "unavailable": {
+     "daily": "permission code 10: (#10) Application does not have permission for this action"
+    }
+   },
+   "youtube": {
+    "subscribers": 2,
+    "unavailable": {
+     "analytics": "token lacks https://www.googleapis.com/auth/yt-analytics.readonly"
+    },
+    "videos": 6,
+    "views": 1222
+   }
+  }
+ ],
+ "errors": [],
+ "updated": "2026-12-11T21:19:23Z",
+ "version": 1,
+ "videos": {
+  "001-you-glow": {
+   "features": {
+    "ambience": null,
+    "cinematic": false,
+    "experiment": null,
+    "hook": "You glow brightest at 4 pm,",
+    "priority": 1,
+    "scenes": [],
+    "sentences": 14,
+    "series": null,
+    "tags": [
+     "human body facts",
+     "bioluminescence",
+     "humans glow",
+     "science facts",
+     "biophotons",
+     "fun facts",
+     "facts",
+     "shorts"
+    ],
+    "title": "Your Body Glows in the Dark (1,000x Too Faint to See)",
+    "topic": "human body facts",
+    "words": 101
+   },
+   "id": "001-you-glow",
+   "platforms": {
+    "youtube": {
+     "duration": "PT35S",
+     "post_id": "vUnjfNg8NAY",
+     "published_at": "2026-12-11T00:28:31Z",
+     "snapshots": [
+      {
+       "label": "1h",
+       "missed": true
+      },
+      {
+       "age_h": 20.85,
+       "at": "2026-12-11T21:19:23Z",
+       "label": "6h",
+       "metrics": {
+        "comments": 0,
+        "duration": "PT35S",
+        "likes": 2,
+        "views": 8
+       },
+       "unavailable": {
+        "analytics": "token lacks https://www.googleapis.com/auth/yt-analytics.readonly"
+       }
+      }
+     ],
+     "url": "https://youtu.be/vUnjfNg8NAY"
+    }
+   },
+   "title": "Your Body Glows in the Dark (1,000x Too Faint to See)"
+  },
+  "002-octopus-hearts": {
+   "features": {
+    "ambience": null,
+    "cinematic": false,
+    "experiment": null,
+    "hook": "An octopus has three hearts, and its blood is blue.",
+    "priority": 1,
+    "scenes": [],
+    "sentences": 9,
+    "series": null,
+    "tags": [
+     "octopus facts",
+     "animal facts",
+     "ocean facts",
+     "marine biology",
+     "science facts",
+     "facts",
+     "shorts"
+    ],
+    "title": "An Octopus Has 3 Hearts (and Blue Blood)",
+    "topic": "octopus facts",
+    "words": 74
+   },
+   "id": "002-octopus-hearts",
+   "platforms": {
+    "youtube": {
+     "duration": "PT24S",
+     "post_id": "3USh_YCe4C8",
+     "published_at": "2026-12-11T01:03:26Z",
+     "snapshots": [
+      {
+       "label": "1h",
+       "missed": true
+      },
+      {
+       "age_h": 20.27,
+       "at": "2026-12-11T21:19:23Z",
+       "label": "6h",
+       "metrics": {
+        "comments": 1,
+        "duration": "PT24S",
+        "likes": 10,
+        "views": 916
+       },
+       "unavailable": {
+        "analytics": "token lacks https://www.googleapis.com/auth/yt-analytics.readonly"
+       }
+      }
+     ],
+     "url": "https://youtu.be/3USh_YCe4C8"
+    }
+   },
+   "title": "An Octopus Has 3 Hearts (and Blue Blood)"
+  },
+  "003-venus-day": {
+   "features": {
+    "ambience": null,
+    "cinematic": false,
+    "experiment": null,
+    "hook": "On Venus, one day lasts longer than a whole year.",
+    "priority": 1,
+    "scenes": [],
+    "sentences": 9,
+    "series": null,
+    "tags": [
+     "venus facts",
+     "space facts",
+     "planets",
+     "astronomy",
+     "science facts",
+     "facts",
+     "shorts"
+    ],
+    "title": "A Day on Venus Is Longer Than Its Year",
+    "topic": "venus facts",
+    "words": 74
+   },
+   "id": "003-venus-day",
+   "platforms": {
+    "youtube": {
+     "duration": "PT26S",
+     "post_id": "5vw0lI6gkWE",
+     "published_at": "2026-12-11T01:21:25Z",
+     "snapshots": [
+      {
+       "label": "1h",
+       "missed": true
+      },
+      {
+       "age_h": 19.97,
+       "at": "2026-12-11T21:19:23Z",
+       "label": "6h",
+       "metrics": {
+        "comments": 1,
+        "duration": "PT26S",
+        "likes": 4,
+        "views": 446
+       },
+       "unavailable": {
+        "analytics": "token lacks https://www.googleapis.com/auth/yt-analytics.readonly"
+       }
+      }
+     ],
+     "url": "https://youtu.be/5vw0lI6gkWE"
+    }
+   },
+   "title": "A Day on Venus Is Longer Than Its Year"
+  },
+  "004-honey-never-spoils": {
+   "features": {
+    "ambience": "room",
+    "cinematic": true,
+    "experiment": null,
+    "hook": "Archaeologists have found pots of honey in ancient Egyptian tombs.",
+    "priority": 1,
+    "scenes": [
+     "things.honey_pot_tomb",
+     "things.honey_jar",
+     "micro.honey_molecules",
+     "micro.bacteria_dry",
+     "micro.enzyme_peroxide",
+     "things.honey_jar",
+     "things.honey_jar",
+     "animals.bee_meadow"
+    ],
+    "sentences": 9,
+    "series": null,
+    "tags": [
+     "honey",
+     "food facts",
+     "bees",
+     "ancient egypt",
+     "science facts",
+     "facts",
+     "shorts"
+    ],
+    "title": "This Food Never Spoils",
+    "topic": "honey",
+    "words": 66
+   },
+   "id": "004-honey-never-spoils",
+   "platforms": {
+    "facebook": {
+     "post_id": "1768576187956723",
+     "published_at": "2026-12-11T20:55:51Z",
+     "snapshots": [],
+     "url": "https://www.facebook.com/reel/1768576187956723/"
+    },
+    "instagram": {
+     "post_id": "18083723045420166",
+     "published_at": "2026-12-11T20:55:12Z",
+     "snapshots": [],
+     "url": "https://www.instagram.com/reel/Dg0omS9I21H/"
+    },
+    "youtube": {
+     "post_id": "K8MyDjdru4A",
+     "published_at": null,
+     "snapshots": [],
+     "url": "https://youtu.be/K8MyDjdru4A"
+    }
+   },
+   "title": "This Food Never Spoils"
+  },
+  "005-wombat-cubes": {
+   "features": {
+    "ambience": null,
+    "cinematic": false,
+    "experiment": null,
+    "hook": "Wombats poop cubes.",
+    "priority": 1,
+    "scenes": [],
+    "sentences": 8,
+    "series": null,
+    "tags": [
+     "wombat facts",
+     "animal facts",
+     "australia",
+     "weird animals",
+     "science facts",
+     "facts",
+     "shorts"
+    ],
+    "title": "This Animal Poops Cubes",
+    "topic": "wombat facts",
+    "words": 58
+   },
+   "id": "005-wombat-cubes",
+   "platforms": {
+    "youtube": {
+     "duration": "PT22S",
+     "post_id": "CAprXcUwJww",
+     "published_at": "2026-12-11T18:53:23Z",
+     "snapshots": [
+      {
+       "age_h": 2.43,
+       "at": "2026-12-11T21:19:23Z",
+       "label": "1h",
+       "metrics": {
+        "comments": 3,
+        "duration": "PT22S",
+        "likes": 1,
+        "views": 4
+       },
+       "unavailable": {
+        "analytics": "token lacks https://www.googleapis.com/auth/yt-analytics.readonly"
+       }
+      }
+     ],
+     "url": "https://youtu.be/CAprXcUwJww"
+    }
+   },
+   "title": "This Animal Poops Cubes"
+  },
+  "035-octopus-three-hearts": {
+   "features": {
+    "ambience": null,
+    "cinematic": false,
+    "experiment": null,
+    "hook": "Imagine having three hearts instead of one.",
+    "priority": 0,
+    "scenes": [],
+    "sentences": 9,
+    "series": null,
+    "tags": [
+     "octopus",
+     "octopus facts",
+     "animal facts",
+     "ocean",
+     "marine biology",
+     "science",
+     "facts",
+     "shorts"
+    ],
+    "title": "The Animal With Three Hearts",
+    "topic": "octopus",
+    "words": 74
+   },
+   "id": "035-octopus-three-hearts",
+   "platforms": {
+    "youtube": {
+     "duration": "PT31S",
+     "post_id": "-aiYcWrbCOA",
+     "published_at": "2026-12-11T13:28:49Z",
+     "snapshots": [
+      {
+       "label": "1h",
+       "missed": true
+      },
+      {
+       "age_h": 7.84,
+       "at": "2026-12-11T21:19:23Z",
+       "label": "6h",
+       "metrics": {
+        "comments": 0,
+        "duration": "PT31S",
+        "likes": 1,
+        "views": 5
+       },
+       "unavailable": {
+        "analytics": "token lacks https://www.googleapis.com/auth/yt-analytics.readonly"
+       }
+      }
+     ],
+     "url": "https://youtu.be/-aiYcWrbCOA"
+    }
+   },
+   "title": "The Animal With Three Hearts"
+  }
+ }
+}
