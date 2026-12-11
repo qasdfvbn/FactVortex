@@ -347,3 +347,96 @@ def sun_scene(ctx):
         if a("temp"):
             n = a("temp") * smooth(clamp(u / 0.6))
             text(c, f"{n:,.0f}°C", 0, -300, 130, (255, 255, 255), 255 * smooth(u / 0.2), glow_col=(255, 120, 30))
+
+
+@scene("space.saturn_bath")
+def saturn_bath(ctx):
+    """Saturn bobbing in a cosmic bathtub (a thought experiment)."""
+    bg.space(ctx)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        lvl = 180
+        bob = 18 * math.sin(T * 1.3)
+        planet(c, 0, lvl - 60 + bob, 300, T, "saturn", tilt=-14)
+        c.save()
+        tub = skia.Path(); tub.moveTo(-560, lvl - 30); tub.lineTo(560, lvl - 30); tub.cubicTo(560, 700, -560, 700, -560, lvl - 30); tub.close()
+        c.drawPath(tub, lin((0, lvl), (0, 700), [(120, 190, 240, 200), (40, 100, 180, 230)]))
+        c.restore()
+        wv = [(-560 + 1120 * k / 40, lvl - 30 + 8 * math.sin(k * 0.6 + T * 2)) for k in range(41)]
+        c.drawPath(smooth_path(wv, False), P((220, 240, 255), 220, stroke=8))
+        c.drawRoundRect(skia.Rect(-600, lvl - 50, 600, lvl - 20), 15, 15, P((245, 245, 250)))
+        rim = skia.Path(); rim.moveTo(-600, lvl - 35); rim.cubicTo(-600, 740, 600, 740, 600, lvl - 35)
+        c.drawPath(rim, P((245, 245, 250), 255, stroke=26))
+        for sx in (-380, 380):
+            c.drawRoundRect(skia.Rect(sx - 30, 640, sx + 30, 760), 20, 20, P((220, 200, 120)))
+        for k in range(6):
+            ph = (T * 0.4 + k / 6) % 1
+            c.drawCircle(-300 + k * 120, lvl - 40 - ph * 200, 14 + 10 * ph, P((255, 255, 255), 200 * (1 - ph), stroke=3))
+        ctx.anchor("saturn", 0, lvl - 360 + bob)
+
+
+@scene("space.saturn_fill")
+def saturn_fill(ctx):
+    """Saturn as a glass globe filling with tiny Earths (volume ~760 Earths)."""
+    bg.space(ctx)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        R = 420
+        planet(c, 0, -20, R, T, "saturn", a=90)
+        n = int(760 * smooth(clamp((u - 0.05) / 0.75)))
+        r = random.Random(2)
+        c.save(); c.clipPath(skia.Path.Circle(0, -20, R), doAntiAlias=True)
+        cell = 2 * R / 28
+        k = 0
+        for j in range(28):
+            for i in range(28):
+                x, y = -R + (i + 0.5) * cell, R - 20 - (j + 0.5) * cell
+                if (x) ** 2 + (y + 20) ** 2 < (R - 6) ** 2:
+                    if k < n:
+                        c.drawCircle(x, y, cell * 0.42, rad((x - 3, y - 3), cell * 0.5, [(120, 190, 255), (30, 90, 180)]))
+                        c.drawCircle(x + 2, y, cell * 0.18, P((80, 170, 90)))
+                    k += 1
+        c.restore()
+        text(c, f"{n} EARTHS", 0, 560, 100, (255, 255, 255), 255 * smooth(u / 0.2), glow_col=(60, 120, 255))
+
+
+@scene("space.composition")
+def composition(ctx):
+    """Inside Saturn: hydrogen and helium atoms (the lightest elements)."""
+    bg.space(ctx, nebula=(150, 120, 70), nebula2=(120, 90, 50))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        r = random.Random(5)
+        for k in range(26):
+            he = k % 4 == 0
+            x, y = r.uniform(-480, 480), r.uniform(-560, 560)
+            x += 30 * math.sin(T * 0.7 + k)
+            y += 30 * math.cos(T * 0.6 + k * 2)
+            R = 70 if he else 50
+            c.drawCircle(x, y, R * 1.8, P((255, 255, 255), 40, stroke=2))
+            ang = T * 3 + k
+            for e in range(2 if he else 1):
+                c.drawCircle(x + R * 1.8 * math.cos(ang + e * math.pi), y + R * 1.8 * math.sin(ang + e * math.pi), 9, glow((120, 200, 255), 5, 255))
+            c.drawCircle(x, y, R * 0.5, rad((x - 6, y - 6), R * 0.6, [(255, 200, 150), (230, 90, 70)] if not he else [(255, 240, 160), (230, 180, 60)]))
+            text(c, "He" if he else "H", x, y + R * 0.2, int(R * 0.6), (40, 20, 20), 255)
+            if k == 1:
+                ctx.anchor("h", x, y - R)
+            if k == 0:
+                ctx.anchor("he", x, y - R)
+
+
+@scene("space.density_bars")
+def density_bars(ctx):
+    bg.space(ctx)
+    c, T, u = ctx.c, ctx.T, ctx.u
+    items = ctx.a("items", [["WATER", 1.0, [80, 160, 255]], ["SATURN", 0.69, [230, 200, 140]], ["EARTH", 5.51, [80, 170, 120]]])
+    mx = max(v for _, v, _ in items)
+    with ctx.layer(1.0):
+        for k, (lab, v, col) in enumerate(items):
+            x = -300 + k * 300
+            h = 900 * min(v, 2.0) / 2.0 * smooth(clamp((u - 0.1 - k * 0.12) / 0.4))
+            c.drawRoundRect(skia.Rect(x - 90, 520 - h, x + 90, 520), 20, 20, P(tuple(col)))
+            text(c, lab, x, 600, 54, (255, 255, 255), 255)
+            text(c, f"{v:g} g/cm³", x, 500 - h, 48, (255, 255, 255), 255 * clamp(h / 50))
+        c.drawLine(-520, 520 - 450, 520, 520 - 450, P((120, 180, 255), 200, stroke=4))
+        text(c, "FLOATS BELOW THIS LINE", 0, 520 - 470, 38, (120, 180, 255), 220, name="Montserrat.ttf")

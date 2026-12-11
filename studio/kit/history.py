@@ -266,3 +266,77 @@ def tenochtitlan(ctx):
         ctx.anchor("temple", 0, top - 140)
         if a("year"):
             text(c, a("year"), 0, -330, 120, (255, 255, 255), 255 * smooth(u / 0.3), glow_col=(60, 60, 120))
+
+
+def eiffel(c, x, base, h, T, heat=0.0, lean=0.0, a=255, snow=0.0):
+    """Lattice tower (four tapered legs, platforms, criss-cross bracing). heat tints it warm."""
+    col = mix((120, 90, 60), (255, 140, 60), heat * 0.6)
+    pt = P(col, a, stroke=7)
+    thin = P(col, a * 0.8, stroke=3)
+
+    def half(yfrac):  # half-width at a height fraction (concave profile)
+        return 300 * (1 - yfrac) ** 2.2 + 14
+
+    def X(yf, side):
+        return x + side * half(yf) + lean * yf * yf * 40
+    levels = [0, 0.12, 0.3, 0.55, 0.85, 1.0]
+    for side in (-1, 1):
+        pts = [(X(yf / 40, side), base - h * yf / 40) for yf in range(41)]
+        c.drawPath(smooth_path(pts, False), P(col, a, stroke=12))
+    for i in range(len(levels) - 1):
+        y0, y1 = levels[i], levels[i + 1]
+        for k in range(6):
+            ya = y0 + (y1 - y0) * k / 6
+            yb = y0 + (y1 - y0) * (k + 1) / 6
+            c.drawLine(X(ya, -1), base - h * ya, X(yb, 1), base - h * yb, thin)
+            c.drawLine(X(ya, 1), base - h * ya, X(yb, -1), base - h * yb, thin)
+    for yf, wpad in ((0.12, 40), (0.3, 24), (0.75, 12)):
+        y = base - h * yf
+        c.drawRect(skia.Rect(X(yf, -1) - wpad, y - 16, X(yf, 1) + wpad, y + 6), P(mix(col, (0, 0, 0), 0.2), a))
+    arch = skia.Path(); arch.moveTo(X(0, -1) + 40, base); arch.quadTo(x, base - h * 0.2, X(0, 1) - 40, base)
+    c.drawPath(arch, pt)
+    c.drawLine(X(1, 0) + lean * 40, base - h, X(1, 0) + lean * 40, base - h - 60, P(col, a, stroke=6))
+    if heat > 0:
+        c.drawPath(smooth_path([(X(yf / 20, 1), base - h * yf / 20) for yf in range(21)], False), glow((255, 120, 40), 20, 160 * heat))
+    if snow > 0:
+        for yf in (0.12, 0.3, 0.75):
+            y = base - h * yf
+            c.drawRect(skia.Rect(X(yf, -1) - 30, y - 26, X(yf, 1) + 30, y - 14), P((255, 255, 255), 255 * snow))
+    return (X(1, 0) + lean * 40, base - h - 60)
+
+
+@scene("history.eiffel")
+def eiffel_scene(ctx):
+    """args: grow (cm, exaggerated on screen), heat, lean, winter, ruler."""
+    a = ctx.a
+    winter = a("winter", False)
+    if winter:
+        bg.sky(ctx, (120, 140, 170), (210, 220, 235), clouds=True, ground=((235, 240, 250), 720))
+    else:
+        bg.sky(ctx, (60, 140, 230), (190, 225, 250), sun=(-380, -620, (255, 240, 180)), ground=((110, 150, 80), 720))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    e = smooth(clamp((u - 0.15) / 0.6))
+    heat = a("heat", 0.0) * e
+    grow = a("grow", 0) * e
+    if winter:
+        grow = -a("grow", 60) * e
+    with ctx.layer(1.0):
+        top = eiffel(c, 0, 720, 1000 + grow, T, heat=heat, lean=a("lean", 0) * e, snow=1.0 if winter else 0.0)
+        ctx.anchor("top", *top)
+        if a("ruler"):
+            ry0, ry1 = top[1] + 60, top[1] + 60 - grow
+            c.drawLine(220, 720 - 1000 - 60, 220, ry1, P((255, 212, 0), 255, stroke=8))
+            c.drawLine(190, 720 - 1000 - 60, 250, 720 - 1000 - 60, P((255, 212, 0), 255, stroke=6))
+            c.drawLine(190, ry1, 250, ry1, P((255, 212, 0), 255, stroke=6))
+            text(c, f"+{int(15 * e)} CM", 330, ry1 + 130, 64, (255, 255, 255), 255 * e, glow_col=(255, 120, 0))
+        if winter:
+            r = random.Random(3)
+            for k in range(70):
+                x = (r.uniform(-700, 700) + 20 * math.sin(T + k)) % 1400 - 700
+                y = (r.uniform(-1000, 1000) + T * 90 * r.uniform(0.5, 1.2)) % 2000 - 1000
+                c.drawCircle(x, y, r.uniform(3, 7), P((255, 255, 255), 220))
+        if a("lean"):
+            c.drawCircle(-380, -620, 90, glow((255, 200, 80), 40, 120))
+            for k in range(5):
+                ph = (T * 0.6 + k / 5) % 1
+                c.drawLine(-330 + ph * 200, -560 + ph * 300 + k * 30, -290 + ph * 200, -540 + ph * 300 + k * 30, P((255, 200, 80), 200 * (1 - ph), stroke=6))

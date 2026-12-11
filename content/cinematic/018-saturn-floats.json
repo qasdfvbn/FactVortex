@@ -1,0 +1,125 @@
+{
+ "id": "018-saturn-floats",
+ "title": "Saturn Would Float in Water",
+ "narration": "If you had a big enough bathtub, Saturn would float. It's the only planet less dense than water. Saturn is mostly hydrogen and helium, the lightest elements. It's big enough to fit about 760 Earths inside. But its average density is lower than water's. A giant planet, lighter than your bath. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "SATURN",
+  "FLOATS"
+ ],
+ "shots": [
+  {
+   "scene": "space.saturn_bath",
+   "cam": "push",
+   "grade": "space",
+   "callout": [
+    "SATURN",
+    "WOULD FLOAT"
+   ]
+  },
+  {
+   "scene": "space.density_bars",
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "LESS DENSE",
+    "THAN WATER"
+   ]
+  },
+  {
+   "scene": "space.composition",
+   "cam": "orbit",
+   "grade": "space",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "HYDROGEN +",
+    "HELIUM"
+   ],
+   "labels": [
+    {
+     "at": "h",
+     "text": "HYDROGEN",
+     "side": 1,
+     "dy": -90,
+     "delay": 0.4
+    },
+    {
+     "at": "he",
+     "text": "HELIUM",
+     "side": -1,
+     "dy": -90,
+     "delay": 0.9
+    }
+   ]
+  },
+  {
+   "scene": "space.saturn_fill",
+   "cam": "pull",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "FITS ~760",
+    "EARTHS"
+   ]
+  },
+  {
+   "scene": "space.planet",
+   "args": {
+    "kind": "saturn",
+    "r": 300,
+    "also": [
+     [
+      "earth",
+      380,
+      420,
+      40
+     ]
+    ]
+   },
+   "cam": "orbit",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "BUT LIGHTER",
+    "THAN WATER"
+   ],
+   "labels": [
+    {
+     "at": "planet",
+     "text": "0.69 g/cm³",
+     "side": 1,
+     "dy": -80,
+     "delay": 0.6,
+     "sub": "water = 1.0"
+    }
+   ]
+  },
+  {
+   "scene": "space.saturn_bath",
+   "cam": "pull",
+   "grade": "space",
+   "tr": "whip",
+   "callout": [
+    "LIGHTER THAN",
+    "YOUR BATH"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "space",
+ "hashtags": "#shorts #saturn #space",
+ "description": "Saturn's average density (about 0.69 g/cm³) is lower than water's, so in theory it would float.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "saturn facts",
+  "space facts",
+  "planets",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Saturn Facts"
+ ]
+}

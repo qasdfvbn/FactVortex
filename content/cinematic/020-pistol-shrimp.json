@@ -1,0 +1,130 @@
+{
+ "id": "020-pistol-shrimp",
+ "title": "This Shrimp's Snap Is Almost as Hot as the Sun",
+ "narration": "This tiny shrimp can snap its claw so fast, it makes a bubble almost as hot as the surface of the Sun. It's called a pistol shrimp. The snap shoots out a jet of water that creates a collapsing bubble. When it collapses, it hits about 4,700 degrees Celsius for an instant. The bang is loud enough to stun small fish. Small body, massive power. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "SHRIMP",
+  "SNAP"
+ ],
+ "shots": [
+  {
+   "scene": "sea.pistol_shrimp",
+   "args": {
+    "snap_at": 0.45
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "shake": 0.3,
+   "callout": [
+    "A SNAP ALMOST",
+    "AS HOT AS THE SUN"
+   ]
+  },
+  {
+   "scene": "sea.pistol_shrimp",
+   "args": {
+    "snap_at": 2.0,
+    "bubble": false
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "THE PISTOL",
+    "SHRIMP"
+   ],
+   "labels": [
+    {
+     "at": "claw",
+     "text": "SNAPPING CLAW",
+     "side": 1,
+     "dy": -160,
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "scene": "sea.pistol_shrimp",
+   "args": {
+    "snap_at": 0.15
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "WATER JET +",
+    "COLLAPSING BUBBLE"
+   ],
+   "labels": [
+    {
+     "at": "bubble",
+     "text": "BUBBLE",
+     "side": 1,
+     "dy": -120,
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "scene": "sea.pistol_shrimp",
+   "args": {
+    "snap_at": 0.05,
+    "temp": 4700
+   },
+   "cam": "crash",
+   "grade": "ocean",
+   "tr": "cut",
+   "shake": 0.6,
+   "callout": [
+    "INSIDE THE",
+    "BUBBLE"
+   ]
+  },
+  {
+   "scene": "sea.pistol_shrimp",
+   "args": {
+    "snap_at": 0.25,
+    "fish": true
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "shake": 0.5,
+   "callout": [
+    "STUNS",
+    "SMALL FISH"
+   ]
+  },
+  {
+   "scene": "sea.pistol_shrimp",
+   "args": {
+    "snap_at": 0.6
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "SMALL BODY",
+    "MASSIVE POWER"
+   ]
+  }
+ ],
+ "thumb_shot": 3,
+ "ambience": "ocean",
+ "hashtags": "#shorts #shrimp #ocean",
+ "description": "Pistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "pistol shrimp",
+  "animal facts",
+  "ocean facts",
+  "physics",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Lohse et al., Nature (2001)",
+  "Smithsonian Ocean: Snapping shrimp"
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "id": "016-everest-growing",
+ "title": "Mount Everest Is Still Growing",
+ "narration": "Mount Everest is still getting taller. It rises a few millimeters every year. India is slowly crashing into Asia, pushing the Himalayas upward. This collision started about 50 million years ago, and it hasn't stopped. In 2020, China and Nepal announced its new official height: 8,848.86 meters. The roof of the world is still under construction. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "EVEREST",
+  "IS GROWING"
+ ],
+ "shots": [
+  {
+   "scene": "earth.everest",
+   "cam": "rise",
+   "grade": "neutral",
+   "callout": [
+    "EVEREST IS",
+    "STILL GROWING"
+   ],
+   "labels": [
+    {
+     "at": "peak",
+     "text": "EVEREST",
+     "side": 1,
+     "dy": -60,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "earth.everest",
+   "args": {
+    "grow": 40
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "dissolve",
+   "callout": [
+    "A FEW MM",
+    "EVERY YEAR"
+   ],
+   "badge": "EXAGGERATED FOR CLARITY"
+  },
+  {
+   "scene": "earth.plates",
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "INDIA CRASHING",
+    "INTO ASIA"
+   ],
+   "labels": [
+    {
+     "at": "himalaya",
+     "text": "HIMALAYAS",
+     "side": 1,
+     "dy": -120,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "scene": "earth.plates",
+   "args": {
+    "start": 0.4,
+    "amount": 0.6,
+    "years": "~50 MILLION YEARS"
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "STARTED ~50 MYA",
+    "STILL GOING"
+   ]
+  },
+  {
+   "scene": "earth.everest",
+   "args": {
+    "survey": true,
+    "flag": true
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "callout": [
+    "2020 OFFICIAL",
+    "HEIGHT"
+   ]
+  },
+  {
+   "scene": "earth.everest",
+   "args": {
+    "grow": 25
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "STILL UNDER",
+    "CONSTRUCTION"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "air",
+ "hashtags": "#shorts #everest #geology",
+ "description": "The ongoing collision of the Indian and Eurasian plates continues to uplift the Himalayas by a few millimeters per year. Everest's official height was set at 8,848.86 m in 2020.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "mount everest",
+  "geology",
+  "earth science",
+  "himalayas",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "USGS: Understanding plate motions",
+  "BBC News (2020): Everest height announced"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "019-blue-whale-heart",
+ "title": "A Blue Whale's Heart Is the Size of a Car",
+ "narration": "A blue whale's heart is about the size of a small car. One heart, studied in 2014, weighed around 180 kilograms. When it dives, it can beat just two times per minute. At the surface, it speeds up to around 37 beats. Blue whales are the largest animals that have ever lived, bigger than any dinosaur. The biggest heart on the planet. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "HEART =",
+  "A CAR"
+ ],
+ "shots": [
+  {
+   "scene": "sea.whale",
+   "args": {
+    "x0": 500,
+    "x1": -100,
+    "L": 1500,
+    "heart": 1.0,
+    "beat": 0.6
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "callout": [
+    "HEART THE SIZE",
+    "OF A SMALL CAR"
+   ],
+   "labels": [
+    {
+     "at": "heart",
+     "text": "HEART",
+     "side": 1,
+     "dy": -160,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "sea.heart_vs_car",
+   "args": {
+    "kg": 180,
+    "beat": 0.6
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "A REAL WHALE HEART",
+    "WEIGHED IN 2014"
+   ]
+  },
+  {
+   "scene": "graphics.ecg",
+   "args": {
+    "bpm": 2,
+    "whale": false
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "callout": [
+    "DIVING:",
+    "2 BEATS/MIN"
+   ]
+  },
+  {
+   "scene": "graphics.ecg",
+   "args": {
+    "bpm": 37,
+    "whale": false
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "cut",
+   "callout": [
+    "SURFACE:",
+    "~37 BEATS"
+   ]
+  },
+  {
+   "scene": "sea.whale",
+   "args": {
+    "x0": -400,
+    "x1": 200,
+    "L": 2000,
+    "diver": true,
+    "depth": 0.3
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "LARGEST ANIMAL",
+    "EVER"
+   ],
+   "labels": [
+    {
+     "at": "diver",
+     "text": "HUMAN",
+     "side": 1,
+     "dy": 120,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "sea.whale",
+   "args": {
+    "x0": 300,
+    "x1": 0,
+    "L": 1300,
+    "heart": 1.0,
+    "beat": 0.6,
+    "depth": 0.15
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "callout": [
+    "BIGGEST HEART",
+    "ON THE PLANET"
+   ]
+  }
+ ],
+ "thumb_shot": 1,
+ "ambience": "ocean",
+ "hashtags": "#shorts #bluewhale #ocean",
+ "description": "A blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "blue whale",
+  "animal facts",
+  "ocean facts",
+  "marine biology",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Royal Ontario Museum: Blue whale heart",
+  "Goldbogen et al., PNAS (2019)"
+ ]
+}

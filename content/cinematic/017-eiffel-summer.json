@@ -1,0 +1,143 @@
+{
+ "id": "017-eiffel-summer",
+ "title": "The Eiffel Tower Grows in Summer",
+ "narration": "The Eiffel Tower gets taller every summer. It's made of iron, and iron expands when it heats up. On hot days, the tower can grow by up to 15 centimeters. The sun also heats one side more, so the top leans slightly away from it. In winter, it shrinks back down. Even landmarks breathe with the seasons. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "TALLER IN",
+  "SUMMER"
+ ],
+ "shots": [
+  {
+   "scene": "history.eiffel",
+   "args": {
+    "grow": 60,
+    "heat": 0.6
+   },
+   "cam": "rise",
+   "grade": "warm",
+   "callout": [
+    "TALLER",
+    "EVERY SUMMER"
+   ]
+  },
+  {
+   "scene": "micro.atoms_heat",
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "HOT IRON",
+    "EXPANDS"
+   ],
+   "labels": [
+    {
+     "at": "gap",
+     "text": "SPACING GROWS",
+     "side": 1,
+     "dy": -120,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "scene": "history.eiffel",
+   "args": {
+    "grow": 60,
+    "heat": 0.8,
+    "ruler": true
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "EXAGGERATED FOR CLARITY",
+   "callout": [
+    "UP TO",
+    "15 CM TALLER"
+   ]
+  },
+  {
+   "scene": "history.eiffel",
+   "args": {
+    "heat": 0.6,
+    "lean": 1.0
+   },
+   "cam": "pan_l",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "SUN HEATS",
+    "ONE SIDE"
+   ]
+  },
+  {
+   "scene": "history.eiffel",
+   "args": {
+    "heat": 0.6,
+    "lean": 1.6
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "cut",
+   "t0": 2.0,
+   "badge": "EXAGGERATED FOR CLARITY",
+   "callout": [
+    "TOP LEANS",
+    "AWAY"
+   ],
+   "labels": [
+    {
+     "at": "top",
+     "text": "TOP",
+     "side": 1,
+     "dy": -60,
+     "delay": 0.4
+    }
+   ]
+  },
+  {
+   "scene": "history.eiffel",
+   "args": {
+    "winter": true,
+    "grow": 60
+   },
+   "cam": "pull",
+   "grade": "neutral",
+   "tr": "whip",
+   "callout": [
+    "WINTER:",
+    "SHRINKS BACK"
+   ]
+  },
+  {
+   "scene": "history.eiffel",
+   "args": {
+    "grow": 30,
+    "heat": 0.3
+   },
+   "cam": "pull",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "LANDMARKS",
+    "BREATHE"
+   ]
+  }
+ ],
+ "thumb_shot": 2,
+ "ambience": "air",
+ "hashtags": "#shorts #eiffeltower #physics",
+ "description": "According to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "eiffel tower",
+  "physics",
+  "paris",
+  "fun facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "toureiffel.paris: Eiffel Tower facts"
+ ]
+}

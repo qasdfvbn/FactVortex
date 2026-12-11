@@ -190,3 +190,27 @@ def pigment(ctx):
             c.drawCircle(x, y, 9, glow((255, 120, 40), 6, 230))
         ctx.anchor("feather", fx + 60, fy - 200)
         ctx.anchor("shrimp", -380, -260)
+
+
+@scene("micro.atoms_heat")
+def atoms_heat(ctx):
+    """Iron lattice: as heat rises, atoms jiggle harder and the lattice spacing grows."""
+    c, T, u = ctx.c, ctx.T, ctx.u
+    heat = smooth(clamp((u - 0.1) / 0.6))
+    bg.fill_bg(c, mix((20, 25, 45), (70, 30, 20), heat), mix((10, 12, 25), (30, 10, 8), heat))
+    with ctx.layer(1.0):
+        gap = 150 * (1 + 0.18 * heat)
+        amp = 4 + 22 * heat
+        r = random.Random(1)
+        for i in range(-4, 5):
+            for j in range(-6, 7):
+                ph = r.uniform(0, 6.28)
+                x = i * gap + amp * math.sin(T * 13 + ph)
+                y = j * gap + amp * math.cos(T * 11 + ph * 1.7)
+                col = mix((170, 175, 190), (255, 150, 70), heat)
+                c.drawCircle(x, y, 46, rad((x - 14, y - 14), 60, [mix(col, (255, 255, 255), 0.4), col, mix(col, (0, 0, 0), 0.4)], [0, 0.5, 1]))
+                if heat > 0.3:
+                    c.drawCircle(x, y, 60, glow((255, 120, 40), 18, 90 * heat))
+        c.drawLine(-gap * 0.5, 0, gap * 0.5, 0, P((0, 229, 255), 255, stroke=6))
+        ctx.anchor("gap", 0, -10)
+        text(c, "Fe", 0, -gap * 3 - 70, 70, (255, 255, 255), 200)
