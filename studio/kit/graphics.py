@@ -127,3 +127,49 @@ def ratio(ctx):
             c.restore()
         if a("label"):
             text(c, a("label"), 0, 700, 64, (255, 255, 255), 255 * smooth((u - 0.5) / 0.2))
+
+
+@scene("graphics.pie")
+def pie(ctx):
+    """Donut chart that sweeps in. args: slices [[fraction, label, [r,g,b]]], bg, center (big text)."""
+    a = ctx.a
+    _bg(ctx, a("bg", "studio"))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    with ctx.layer(1.0):
+        R, y0 = 330, -60
+        start = -90.0
+        e = smooth(clamp(u / 0.6))
+        for k, (fr, lab, col) in enumerate(a("slices", [[0.5, "A", [0, 150, 255]], [0.5, "B", [80, 200, 90]]])):
+            sweep = 360 * fr * e
+            rect = skia.Rect(-R, y0 - R, R, y0 + R)
+            pp = P(tuple(col), 255, stroke=150, cap=skia.Paint.kButt_Cap)
+            c.drawArc(rect, start, sweep, False, pp)
+            mid = math.radians(start + 360 * fr / 2)
+            lx, ly = math.cos(mid) * R, y0 + math.sin(mid) * R + 20
+            text(c, lab, lx, ly, 56, (255, 255, 255), 255 * smooth(clamp((u - 0.4) / 0.2)))
+            ctx.anchor(f"slice{k}", math.cos(mid) * R, y0 + math.sin(mid) * R)
+            start += 360 * fr
+        if a("center"):
+            text(c, a("center"), 0, y0 + 45, 130, (255, 255, 255), 255 * e, glow_col=(0, 150, 255))
+
+
+@scene("graphics.bars")
+def bars(ctx):
+    """Horizontal bars growing to their values. args: bars [[label, value, [r,g,b]]], max, fmt, bg."""
+    a = ctx.a
+    _bg(ctx, a("bg", "studio"))
+    c, T, u = ctx.c, ctx.T, ctx.u
+    items = a("bars", [])
+    vmax = a("max", max(b[1] for b in items) if items else 1)
+    with ctx.layer(1.0):
+        n = len(items)
+        for k, (lab, v, col) in enumerate(items):
+            y = -250 + k * 300 - (n - 2) * 120
+            e = smooth(clamp((u - 0.1 - k * 0.15) / 0.4))
+            w = 820 * (v / vmax) * e
+            text(c, lab, -420, y - 40, 60, (255, 255, 255), 255, center=False)
+            c.drawRoundRect(skia.Rect(-420, y, 400, y + 90), 20, 20, P((255, 255, 255), 30))
+            c.drawRoundRect(skia.Rect(-420, y, -420 + max(w, 1), y + 90), 20, 20, P(tuple(col), 240))
+            c.drawRoundRect(skia.Rect(-420, y, -420 + max(w, 1), y + 90), 20, 20, glow(tuple(col), 12, 90))
+            text(c, a("fmt", "{:,.0f}").format(round(v * e)), min(330, -420 + w + 70), y + 68, 72, (255, 255, 255), 255 * e)
+            ctx.anchor(f"bar{k}", -420 + w, y)

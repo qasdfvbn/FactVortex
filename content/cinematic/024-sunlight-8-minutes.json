@@ -1,0 +1,109 @@
+{
+ "id": "024-sunlight-8-minutes",
+ "title": "The Sunlight You See Is 8 Minutes Old",
+ "narration": "When you look at the Sun, you're seeing the past. Sunlight takes about 8 minutes and 20 seconds to reach Earth. So if the Sun vanished right now, you wouldn't know for 8 minutes. Light from other stars is even older, sometimes thousands of years. Some of the stars you see may not even exist anymore. Every time you look up, you're time traveling. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "8 MINUTES",
+  "OLD"
+ ],
+ "shots": [
+  {
+   "scene": "space.sun",
+   "cam": "push",
+   "grade": "space",
+   "callout": [
+    "YOU'RE SEEING",
+    "THE PAST"
+   ]
+  },
+  {
+   "scene": "space.light_travel",
+   "cam": "static",
+   "grade": "space",
+   "tr": "zoom",
+   "badge": "NOT TO SCALE",
+   "callout": [
+    "8 MIN 20 S",
+    "TO REACH EARTH"
+   ]
+  },
+  {
+   "scene": "space.light_travel",
+   "args": {
+    "mode": "vanish"
+   },
+   "cam": "static",
+   "grade": "space",
+   "tr": "dissolve",
+   "badge": "THOUGHT EXPERIMENT",
+   "callout": [
+    "IF THE SUN",
+    "VANISHED..."
+   ]
+  },
+  {
+   "scene": "space.light_travel",
+   "args": {
+    "mode": "stars"
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "STARLIGHT IS",
+    "EVEN OLDER"
+   ]
+  },
+  {
+   "scene": "space.light_travel",
+   "args": {
+    "mode": "ghost"
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "SOME MAY BE",
+    "GONE ALREADY"
+   ],
+   "labels": [
+    {
+     "at": "gone",
+     "text": "OLD LIGHT",
+     "side": 1,
+     "dy": -100,
+     "delay": 2.0
+    }
+   ]
+  },
+  {
+   "scene": "space.light_travel",
+   "args": {
+    "mode": "gaze"
+   },
+   "cam": "rise",
+   "grade": "space",
+   "tr": "whip",
+   "callout": [
+    "LOOKING UP =",
+    "TIME TRAVEL"
+   ]
+  }
+ ],
+ "thumb_shot": 1,
+ "ambience": "space",
+ "hashtags": "#shorts #space #sun",
+ "description": "Sunlight takes about 8 minutes and 20 seconds to travel the roughly 150 million km from the Sun to Earth.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "sun facts",
+  "space facts",
+  "light",
+  "astronomy",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Space Place: How far away is the Sun?"
+ ]
+}

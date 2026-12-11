@@ -440,3 +440,81 @@ def density_bars(ctx):
             text(c, f"{v:g} g/cm³", x, 500 - h, 48, (255, 255, 255), 255 * clamp(h / 50))
         c.drawLine(-520, 520 - 450, 520, 520 - 450, P((120, 180, 255), 200, stroke=4))
         text(c, "FLOATS BELOW THIS LINE", 0, 520 - 470, 38, (120, 180, 255), 220, name="Montserrat.ttf")
+
+
+@scene("space.light_travel")
+def light_travel(ctx):
+    """Sunlight crossing to Earth. args: mode (travel|vanish|stars|ghost|gaze), clock (show m:ss timer)."""
+    a = ctx.a
+    c, T, u = ctx.c, ctx.T, ctx.u
+    mode = a("mode", "travel")
+    if mode == "gaze":
+        bg.sky(ctx, (5, 8, 30), (30, 35, 80), sun=None, clouds=False)
+        with ctx.layer(0.3):
+            r = random.Random(7)
+            for k in range(160):
+                x, y = r.uniform(-700, 700), r.uniform(-1000, 300)
+                tw = 0.6 + 0.4 * math.sin(T * r.uniform(1, 3) + k)
+                c.drawCircle(x, y, r.uniform(1.5, 4.5), P((255, 255, 240), 255 * tw))
+            c.drawPath(smooth_path([(-800, 250), (-500, -150), (0, -500), (500, -250), (800, 150)], False), glow((180, 160, 255), 60, 60))
+        with ctx.layer(1.0):
+            c.drawPath(smooth_path([(-700, 620), (-300, 560), (100, 600), (700, 540), (700, 1100), (-700, 1100)]), P((10, 12, 25)))
+            # stargazer silhouette sitting on a hill, head tilted up
+            x0, y0 = 80, 560
+            c.drawCircle(x0, y0 - 190, 36, P((10, 12, 25)))
+            c.drawPath(smooth_path([(x0 - 40, y0 - 150), (x0 + 40, y0 - 150), (x0 + 60, y0 - 10), (x0 - 70, y0 - 10)]), P((10, 12, 25)))
+            c.drawLine(x0 + 30, y0 - 120, x0 + 110, y0 - 40, P((10, 12, 25), stroke=26))
+            ctx.anchor("you", x0, y0 - 240)
+        return
+    bg.space(ctx)
+    if mode in ("stars", "ghost"):
+        with ctx.layer(1.0):
+            r = random.Random(11)
+            items = [(-330, -350, "8 LIGHT-YEARS"), (280, -150, "640 LIGHT-YEARS"), (-200, 200, "2,500 LIGHT-YEARS"), (300, 420, "4 LIGHT-YEARS")]
+            for k, (x, y, lab) in enumerate(items):
+                gone = mode == "ghost" and k == 1
+                fade = 1 - smooth(clamp((u - 0.45) / 0.3)) if gone else 1
+                if gone and fade < 0.6:  # the star itself is already gone; only its old light keeps arriving
+                    c.drawCircle(x, y, 60, P((255, 255, 255), 120 * (1 - fade), stroke=3))
+                    text(c, "GONE?", x, y + 120, 54, (255, 120, 120), 255 * (1 - fade))
+                star(c, x, y, 26, T + k, col=[(200, 220, 255), (255, 140, 90), (255, 230, 170), (255, 210, 120)][k], a=255 * fade, flare=False)
+                if mode == "stars":
+                    e = smooth(clamp((u - 0.1 - k * 0.12) / 0.2))
+                    text(c, lab, x, y + 90, 44, (255, 255, 255), 255 * e)
+                    for j in range(3):  # light pulses travelling toward the viewer (screen centre bottom)
+                        ph = (T * 0.4 + j / 3 + k * 0.2) % 1
+                        px, py = x + (0 - x) * ph, y + (900 - y) * ph
+                        c.drawCircle(px, py, 6 + 10 * ph, glow((255, 250, 220), 6, 200 * (1 - ph)))
+            for k in range(60):
+                x, y = r.uniform(-540, 540), r.uniform(-960, 960)
+                c.drawCircle(x, y, r.uniform(1, 3), P((255, 255, 255), 120))
+            ctx.anchor("gone", 280, -210)
+        return
+    with ctx.layer(1.0):
+        sx, sy, ex, ey = -200, -380, 200, 300
+        vanish = mode == "vanish"
+        sun_a = 255
+        if vanish:
+            sun_a = 255 * (1 - smooth(clamp((u - 0.12) / 0.08)))
+        if sun_a > 1:
+            star(c, sx, sy, 170, T, col=(255, 190, 80), a=sun_a)
+        # light front
+        prog = smooth(clamp(u / 0.85))
+        if vanish:
+            # the last light already on its way keeps arriving; darkness follows behind it
+            tail = clamp((u - 0.2) / 0.75)
+            c.drawLine(sx + (ex - sx) * tail, sy + (ey - sy) * tail, ex, ey, P((255, 230, 150), 120, stroke=18))
+            lit = 1 if tail < 0.97 else 0.15
+        else:
+            px, py = sx + (ex - sx) * prog, sy + (ey - sy) * prog
+            c.drawLine(sx, sy, px, py, P((255, 230, 150), 120, stroke=18))
+            c.drawCircle(px, py, 30, glow((255, 250, 220), 14, 255))
+            lit = 1
+        planet(c, ex, ey, 110, T, "earth", light=(-0.4, -0.7))
+        if lit < 1:
+            c.drawCircle(ex, ey, 112, P((0, 0, 10), 180))
+        ctx.anchor("earth", ex - 60, ey - 120)
+        ctx.anchor("sun", sx + 120, sy - 100)
+        if a("clock", True):
+            secs = 500 * (prog if not vanish else clamp((u - 0.2) / 0.75))
+            text(c, f"{int(secs // 60)} MIN {int(secs % 60):02d} S", 0, 620, 96, (255, 255, 255), 255, glow_col=(255, 160, 40))

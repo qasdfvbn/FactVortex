@@ -1,0 +1,138 @@
+{
+ "id": "022-phytoplankton-oxygen",
+ "title": "Half Your Oxygen Comes From the Ocean",
+ "narration": "About half the oxygen you breathe comes from the ocean. Not from fish, but from tiny drifting life called phytoplankton. They use sunlight to make energy, just like plants. And they release oxygen as a byproduct. One type, Prochlorococcus, may make more oxygen than all the rainforests combined. Take a breath and thank the ocean. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "HALF",
+  "YOUR AIR"
+ ],
+ "shots": [
+  {
+   "scene": "graphics.pie",
+   "args": {
+    "slices": [
+     [
+      0.5,
+      "OCEAN",
+      [
+       0,
+       150,
+       255
+      ]
+     ],
+     [
+      0.5,
+      "LAND",
+      [
+       80,
+       200,
+       90
+      ]
+     ]
+    ],
+    "bg": "ocean",
+    "center": "~50%"
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "badge": "ROUGH ESTIMATE",
+   "callout": [
+    "HALF YOUR OXYGEN",
+    "FROM THE OCEAN"
+   ]
+  },
+  {
+   "scene": "sea.phytoplankton",
+   "args": {
+    "macro": true
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "badge": "MICROSCOPE VIEW",
+   "callout": [
+    "PHYTO-",
+    "PLANKTON"
+   ],
+   "labels": [
+    {
+     "at": "cell",
+     "text": "TINY DRIFTING ALGAE",
+     "side": 1,
+     "dy": -160,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "sea.phytoplankton",
+   "args": {
+    "sun": true
+   },
+   "cam": "rise",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "callout": [
+    "SUNLIGHT",
+    "= ENERGY"
+   ]
+  },
+  {
+   "scene": "sea.phytoplankton",
+   "args": {
+    "o2": true,
+    "sun": true,
+    "n": 18
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "OXYGEN AS",
+    "A BYPRODUCT"
+   ]
+  },
+  {
+   "scene": "sea.prochloro",
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "zoom",
+   "badge": "SOME ESTIMATES",
+   "callout": [
+    "MORE O2 THAN",
+    "ALL RAINFORESTS?"
+   ]
+  },
+  {
+   "scene": "sea.phytoplankton",
+   "args": {
+    "o2": true,
+    "n": 30
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "THANK",
+    "THE OCEAN"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "ocean",
+ "hashtags": "#shorts #ocean #oxygen",
+ "description": "NOAA estimates that roughly half of Earth's oxygen production comes from the ocean, mostly from phytoplankton.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "ocean facts",
+  "oxygen",
+  "plankton",
+  "earth science",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Ocean Service: How much oxygen comes from the ocean?"
+ ]
+}

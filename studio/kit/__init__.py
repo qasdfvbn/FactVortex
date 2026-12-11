@@ -21,5 +21,5 @@ def scene(name):
 
 
 def load_all():
-    from . import (animals, earth, graphics, history, micro, nature, sea, space, things)  # noqa: F401
+    from . import (animals, earth, graphics, history, micro, nature, sea, space, things, wild)  # noqa: F401
     return SCENES

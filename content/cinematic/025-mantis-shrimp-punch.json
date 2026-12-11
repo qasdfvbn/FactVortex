@@ -1,0 +1,167 @@
+{
+ "id": "025-mantis-shrimp-punch",
+ "title": "This Shrimp Punches Like a Bullet",
+ "narration": "The mantis shrimp punches with the acceleration of a bullet fired from a small gun. Its club speeds up faster than almost anything in nature. Each punch creates bubbles that collapse with a second hit. It can crack snail shells, and even aquarium glass. And its eyes have 12 types of color receptors. We have three. The ocean's tiniest boxer. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "BULLET",
+  "PUNCH"
+ ],
+ "shots": [
+  {
+   "scene": "sea.mantis_shrimp",
+   "args": {
+    "punch_at": 0.4,
+    "speed": true
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "shake": 0.4,
+   "callout": [
+    "PUNCHES LIKE",
+    "A BULLET"
+   ],
+   "labels": [
+    {
+     "at": "club",
+     "text": "CLUB",
+     "side": 1,
+     "dy": -150,
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "scene": "sea.mantis_shrimp",
+   "args": {
+    "punch_at": 0.35,
+    "speed": true,
+    "bubble": false
+   },
+   "cam": "crash",
+   "grade": "ocean",
+   "tr": "whip",
+   "callout": [
+    "FASTEST",
+    "IN NATURE"
+   ]
+  },
+  {
+   "scene": "sea.mantis_shrimp",
+   "args": {
+    "punch_at": 0.15
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "BUBBLE COLLAPSE",
+    "= 2ND HIT"
+   ],
+   "labels": [
+    {
+     "at": "bubble",
+     "text": "BUBBLE",
+     "side": 1,
+     "dy": -120,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "scene": "sea.mantis_shrimp",
+   "args": {
+    "punch_at": 0.3,
+    "target": "snail"
+   },
+   "cam": "push",
+   "grade": "ocean",
+   "tr": "zoom",
+   "shake": 0.4,
+   "callout": [
+    "CRACKS SHELLS",
+    "EVEN GLASS"
+   ]
+  },
+  {
+   "scene": "sea.mantis_shrimp",
+   "args": {
+    "eye": true
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "12 TYPES OF",
+    "COLOR RECEPTORS"
+   ]
+  },
+  {
+   "scene": "graphics.bars",
+   "args": {
+    "bars": [
+     [
+      "MANTIS SHRIMP",
+      12,
+      [
+       0,
+       220,
+       160
+      ]
+     ],
+     [
+      "HUMAN",
+      3,
+      [
+       255,
+       120,
+       60
+      ]
+     ]
+    ],
+    "max": 12
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "cut",
+   "callout": [
+    "WE HAVE",
+    "THREE"
+   ]
+  },
+  {
+   "scene": "sea.mantis_shrimp",
+   "args": {
+    "punch_at": 0.5,
+    "target": "glass",
+    "x": -120
+   },
+   "cam": "pull",
+   "grade": "ocean",
+   "tr": "whip",
+   "shake": 0.3,
+   "callout": [
+    "THE OCEAN'S",
+    "TINIEST BOXER"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "ocean",
+ "hashtags": "#shorts #mantisshrimp #ocean",
+ "description": "Mantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "mantis shrimp",
+  "animal facts",
+  "ocean facts",
+  "physics",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Patek et al., Nature (2004)",
+  "Smithsonian Ocean: Mantis shrimp"
+ ]
+}

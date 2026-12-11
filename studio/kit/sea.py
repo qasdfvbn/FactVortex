@@ -315,10 +315,11 @@ def ecg(ctx):
         c.drawRoundRect(skia.Rect(-480, -360, 480, 260), 30, 30, P((0, 30, 25), 230))
         for k in range(9):
             c.drawLine(-480, -360 + k * 77, 480, -360 + k * 77, P((0, 120, 90), 60, stroke=2))
-        span = 6.0  # seconds shown
+        span = a("span", 6.0)  # seconds shown
         pts = []
-        for i in range(240):
-            t = ctx.tl - span + span * i / 239
+        NS = 600
+        for i in range(NS):
+            t = ctx.tl - span + span * i / (NS - 1)
             ph = (t * bpm / 60) % 1
             v = 0
             if ph < 0.04:
@@ -327,7 +328,7 @@ def ecg(ctx):
                 v = math.sin((ph - 0.04) / 0.03 * math.pi) * 60
             elif 0.2 < ph < 0.3:
                 v = -math.sin((ph - 0.2) / 0.1 * math.pi) * 40
-            pts.append((-460 + 920 * i / 239, -50 + v))
+            pts.append((-460 + 920 * i / (NS - 1), -50 + v))
         p = skia.Path(); p.moveTo(*pts[0])
         for q in pts[1:]:
             p.lineTo(*q)

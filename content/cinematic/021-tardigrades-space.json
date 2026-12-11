@@ -1,0 +1,135 @@
+{
+ "id": "021-tardigrades-space",
+ "title": "This Tiny Animal Survived Outer Space",
+ "narration": "This tiny animal survived the vacuum of outer space. It's called a tardigrade, or water bear, and it's smaller than a millimeter. In 2007, scientists sent them into orbit, exposed to space. Many came back and still had babies. They survive by drying out and almost shutting down, a state called a tun. Nature's toughest survivor fits on the tip of a needle. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "SURVIVED",
+  "SPACE"
+ ],
+ "shots": [
+  {
+   "scene": "micro.tardigrade",
+   "args": {
+    "bg": "space"
+   },
+   "cam": "push",
+   "grade": "space",
+   "callout": [
+    "IT SURVIVED",
+    "OUTER SPACE"
+   ],
+   "labels": [
+    {
+     "at": "bear",
+     "text": "WATER BEAR",
+     "side": 1,
+     "dy": -120,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "scene": "micro.tardigrade",
+   "args": {
+    "mode": "walk",
+    "size": true
+   },
+   "cam": "pan_r",
+   "grade": "micro",
+   "tr": "zoom",
+   "badge": "MICROSCOPE VIEW",
+   "callout": [
+    "TARDIGRADE",
+    "WATER BEAR"
+   ]
+  },
+  {
+   "scene": "space.capsule_orbit",
+   "args": {
+    "year": 2007,
+    "open": true
+   },
+   "cam": "orbit",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "SENT INTO",
+    "ORBIT"
+   ],
+   "labels": [
+    {
+     "at": "capsule",
+     "text": "EXPOSED TO SPACE",
+     "side": 1,
+     "dy": -120,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "scene": "micro.tardigrade",
+   "args": {
+    "mode": "babies"
+   },
+   "cam": "pull",
+   "grade": "micro",
+   "tr": "dissolve",
+   "callout": [
+    "CAME BACK",
+    "AND HAD BABIES"
+   ]
+  },
+  {
+   "scene": "micro.tardigrade",
+   "args": {
+    "mode": "tun"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "dissolve",
+   "badge": "SIMPLIFIED DIAGRAM",
+   "callout": [
+    "DRIES OUT",
+    "INTO A 'TUN'"
+   ],
+   "labels": [
+    {
+     "at": "bear",
+     "text": "TUN",
+     "side": 1,
+     "dy": -120,
+     "delay": 2.0
+    }
+   ]
+  },
+  {
+   "scene": "micro.tardigrade",
+   "args": {
+    "bg": "needle"
+   },
+   "cam": "pull",
+   "grade": "neutral",
+   "tr": "whip",
+   "callout": [
+    "FITS ON A",
+    "NEEDLE TIP"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "space",
+ "hashtags": "#shorts #tardigrade #science",
+ "description": "In the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "tardigrade",
+  "water bear",
+  "space facts",
+  "animal facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Jönsson et al., Current Biology (2008)"
+ ]
+}

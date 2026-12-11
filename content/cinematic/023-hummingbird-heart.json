@@ -1,0 +1,132 @@
+{
+ "id": "023-hummingbird-heart",
+ "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
+ "narration": "A hummingbird's heart can beat over 1,200 times a minute. Its wings flap up to around 80 times a second. It burns so much energy it must eat constantly. At night, it enters torpor, slowing its heartbeat to save energy. And it's the only bird that can fly backwards. Tiny bird, turbo engine. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "1,200",
+  "BPM"
+ ],
+ "shots": [
+  {
+   "scene": "animals.hummingbird",
+   "args": {
+    "mode": "hover",
+    "heart": 1.0,
+    "readout": "{n:,} BPM",
+    "to": 1200
+   },
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "HEART: 1,200+",
+    "BEATS A MINUTE"
+   ],
+   "labels": [
+    {
+     "at": "bird",
+     "text": "HEART",
+     "side": -1,
+     "dy": -140,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "scene": "animals.hummingbird",
+   "args": {
+    "mode": "wings",
+    "readout": "{n} FLAPS / SEC",
+    "to": 80
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "zoom",
+   "badge": "SLOW MOTION",
+   "callout": [
+    "WINGS: UP TO",
+    "80 PER SECOND"
+   ]
+  },
+  {
+   "scene": "animals.hummingbird",
+   "args": {
+    "mode": "feed",
+    "heart": 0.6
+   },
+   "cam": "pan_r",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "MUST EAT",
+    "CONSTANTLY"
+   ]
+  },
+  {
+   "scene": "animals.hummingbird",
+   "args": {
+    "mode": "torpor",
+    "low": 50
+   },
+   "cam": "push",
+   "grade": "deep",
+   "tr": "dissolve",
+   "callout": [
+    "NIGHT:",
+    "TORPOR"
+   ],
+   "labels": [
+    {
+     "at": "bird",
+     "text": "ENERGY SAVER",
+     "side": 1,
+     "dy": -140,
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "scene": "animals.hummingbird",
+   "args": {
+    "mode": "backward"
+   },
+   "cam": "pan_l",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "IT CAN FLY",
+    "BACKWARDS"
+   ]
+  },
+  {
+   "scene": "graphics.ecg",
+   "args": {
+    "bpm": 1200,
+    "span": 0.6
+   },
+   "cam": "push",
+   "grade": "neutral",
+   "tr": "zoom",
+   "callout": [
+    "TINY BIRD",
+    "TURBO ENGINE"
+   ]
+  }
+ ],
+ "thumb_shot": 0,
+ "ambience": "air",
+ "hashtags": "#shorts #hummingbird #birds",
+ "description": "Hummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "hummingbird",
+  "bird facts",
+  "animal facts",
+  "nature",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Smithsonian's National Zoo: Hummingbirds",
+  "Audubon: Hummingbird facts"
+ ]
+}
