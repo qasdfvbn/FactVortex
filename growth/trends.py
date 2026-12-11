@@ -7,6 +7,8 @@ Sources (all free, no key):
   * Science news RSS: NASA, ScienceDaily, phys.org (topic signals only; text is never reused)
 Every fetch failure is recorded in `errors` instead of being guessed around."""
 import json
+import time
+import urllib.error
 import re
 import urllib.parse
 import urllib.request
@@ -15,7 +17,8 @@ from datetime import date, timedelta
 
 from .catalog import CATEGORIES, classify
 
-UA = {"User-Agent": "FactVortexTrends/1.0 (science shorts research; contact via GitHub repo)"}
+UA = {"User-Agent": "FactVortexTrends/1.0 (https://github.com/qasdfvbn/FactVortex; science shorts research) python-urllib",
+      "Api-User-Agent": "FactVortexTrends/1.0 (https://github.com/qasdfvbn/FactVortex)"}
 GEOS = ("US", "GB", "CA", "AU")
 FEEDS = {
     "nasa": "https://www.nasa.gov/news-release/feed/",
@@ -31,10 +34,24 @@ class Trends:
         self._fetch = fetch or self._http
         self.errors = []
 
-    @staticmethod
-    def _http(url, timeout=20):
-        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-            return r.read()
+    _last = 0.0
+
+    @classmethod
+    def _http(cls, url, timeout=20):
+        """Polite client: at most ~1 request/second to Wikimedia, honours 429 Retry-After."""
+        for attempt in range(4):
+            if "wiki" in url:
+                wait = cls._last + 1.0 - time.time()
+                if wait > 0:
+                    time.sleep(wait)
+                cls._last = time.time()
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                    return r.read()
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or attempt == 3:
+                    raise
+                time.sleep(min(60, int(e.headers.get("Retry-After") or 0) or 5 * 2 ** attempt))
 
     def get(self, url, label):
         try:
