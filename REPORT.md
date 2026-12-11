@@ -1,57 +1,57 @@
-# Idea report — 2026-12-11T22:00Z
+# Idea report — 2026-12-11T22:03Z
 
-Ideas scored: 43 · eligible (verified + original + strong hook): 0
+Ideas scored: 43 · eligible (verified + original + strong hook): 5
 Sources reachable: google_trends, science_news, wikipedia_top
 
 ## Top eligible ideas
 
 | Score | Category | Idea | Best hook | Interest |
 |---|---|---|---|---|
+| 70 | Brain Facts | You Forget Most Dreams | This sounds fake. Most dreams are forgotten within minutes of waking up. | 639/day on Wikipedia, momentum x1.02 |
+| 69 | Strange Science Facts | Hot Water Can Freeze Faster | Hot water can freeze faster. | 364/day on Wikipedia, momentum x0.63 |
+| 66 | Scientific Mysteries | Dark Matter | Dark matter. | 1644/day on Wikipedia, momentum x1.08 |
+| 64 | Weird History | The Shortest War | This sounds fake. The Anglo-Zanzibar War of 1896 lasted under an hour. | 434/day on Wikipedia, momentum x0.95 |
+| 58 | Extreme Nature | A Lake That Turns Animals to Stone | This sounds fake. Lake Natron's water is so alkaline it can calcify dead animals. | 162/day on Wikipedia, momentum x0.94 |
 
 ## Not eligible (and why)
 
-- **Gobekli Tepe** (68): fact not verified — numbers not found in source: 11000
-- **Fish That Live 400 Years** (64): fact not verified — source text unavailable
-- **The Deepest Fish Ever Filmed** (64): fact not verified — source text unavailable
-- **You Forget Most Dreams** (62): fact not verified — only 17% of key words found in source
-- **A Day on Venus** (61): fact not verified; too close to done/003-venus-day — numbers not found in source: 243, 225
-- **Lightning Is Hotter Than the Sun** (61): fact not verified; too close to queue/013-lightning-hotter-sun — numbers not found in source: 30000
+- **Gobekli Tepe** (71): fact not verified — numbers not found in source: 11000
+- **Fish That Live 400 Years** (70): fact not verified — numbers not found in source: 400
+- **Lightning Is Hotter Than the Sun** (70): too close to queue/013-lightning-hotter-sun — 1 number(s) and 50% key words match
+- **The Deepest Fish Ever Filmed** (66): fact not verified — numbers not found in source: 2022, 2023
+- **A Day on Venus** (64): fact not verified; too close to done/003-venus-day — numbers not found in source: 243, 225
+- **Oxford Older Than the Aztecs** (61): fact not verified; too close to queue/012-oxford-aztecs — numbers not found in source: 1325
+- **Your Brain Uses 20% of Your Energy** (60): fact not verified — numbers not found in source: 2, 20
 - **Peregrine Falcon Dive** (59): fact not verified; too close to queue/075-peregrine-falcon — numbers not found in source: 320
-- **The Ocean Is Mostly Unexplored** (59): fact not verified — only 12% of key words found in source
+- **Olympus Mons** (59): too close to queue/067-olympus-mons — 1 number(s) and 71% key words match
+- **The Ocean Is Mostly Unexplored** (58): fact not verified — only 38% of key words found in source
 - **You Are Taller in the Morning** (58): fact not verified — only 0% of key words found in source
-- **Hot Water Can Freeze Faster** (58): fact not verified — source text unavailable
-- **Olympus Mons** (57): too close to queue/067-olympus-mons — 1 number(s) and 71% key words match
-- **Your Brain Uses 20% of Your Energy** (55): fact not verified — source text unavailable
-- **Oxford Older Than the Aztecs** (55): fact not verified; too close to queue/012-oxford-aztecs — source text unavailable
-- **The Boomerang Nebula** (54): fact not verified; too close to queue/077-boomerang-nebula — source text unavailable
-- **The Shortest War** (53): fact not verified — source text unavailable
-- **Dark Matter** (53): fact not verified — source text unavailable
-- **The Lungfish That Sleeps in Mud** (52): fact not verified — source text unavailable
-- **Blue Whale Calls** (51): fact not verified — only 22% of key words found in source
-- **The First Computer Bug** (51): fact not verified; no strong honest hook — only 44% of key words found in source
+- **The Lungfish That Sleeps in Mud** (56): fact not verified — only 44% of key words found in source
+- **The Boomerang Nebula** (56): fact not verified; too close to queue/077-boomerang-nebula — numbers not found in source: 1
+- **Your Brain Fills Your Blind Spot** (55): too close to queue/047-eye-blind-spot — 0 number(s) and 50% key words match
+- **Blue Whale Calls** (54): fact not verified — only 22% of key words found in source
+- **Peanuts Are Not Nuts** (54): fact not verified — only 40% of key words found in source
+- **Jupiter's Great Red Spot** (53): too close to queue/068-great-red-spot — 0 number(s) and 56% key words match
+- **Bananas Are Berries** (53): too close to queue/074-strawberry-not-berry — 0 number(s) and 83% key words match
+- **Footprints on the Moon** (52): fact not verified — only 11% of key words found in source
+- **Octopuses Taste With Their Arms** (51): fact not verified — only 11% of key words found in source
+- **Why Do We Yawn?** (50): fact not verified — only 29% of key words found in source
 - **Axolotls Regrow Limbs** (49): fact not verified; too close to queue/041-axolotl-regeneration — only 14% of key words found in source
-- **Peanuts Are Not Nuts** (49): fact not verified — source text unavailable
-- **Octopuses Taste With Their Arms** (48): fact not verified — only 11% of key words found in source
-- **The Doorway Effect** (48): fact not verified — source text unavailable
-- **A Lake That Turns Animals to Stone** (48): fact not verified — source text unavailable
-- **Why Do We Yawn?** (47): fact not verified — source text unavailable
+- **Owls Can't Move Their Eyes** (48): fact not verified; too close to queue/061-owl-neck — numbers not found in source: 270
+- **The First Computer Bug** (48): fact not verified; no strong honest hook — only 44% of key words found in source
+- **Honey Never Spoils** (48): fact not verified; too close to done/004-honey-never-spoils — only 14% of key words found in source
+- **Your Gut Has Its Own Nervous System** (47): no strong honest hook — 0 number(s) and 50% key words match
+- **The Doorway Effect** (47): fact not verified — only 0% of key words found in source
+- **Cleopatra and the Pyramids** (47): fact not verified; too close to queue/007-cleopatra-moon — only 22% of key words found in source
+- **Glass Is Not a Slow Liquid** (47): fact not verified; too close to queue/070-glass-myth — only 27% of key words found in source
 - **Wood Frogs Freeze Solid** (46): fact not verified — only 20% of key words found in source
-- **Your Brain Fills Your Blind Spot** (46): fact not verified; too close to queue/047-eye-blind-spot — source text unavailable
-- **Footprints on the Moon** (45): fact not verified — source text unavailable
-- **Glass Is Not a Slow Liquid** (45): fact not verified; too close to queue/070-glass-myth — only 27% of key words found in source
+- **The Immortal Jellyfish** (46): too close to queue/037-immortal-jellyfish — 0 number(s) and 50% key words match
+- **Stomach Acid** (46): fact not verified; too close to queue/029-stomach-acid-lining — numbers not found in source: 1.5, 3.5
+- **Woolly Mammoths and the Pyramids** (44): fact not verified — only 20% of key words found in source
 - **Crows Remember Faces** (43): fact not verified; too close to queue/038-crow-human-faces — only 25% of key words found in source
-- **Owls Can't Move Their Eyes** (43): fact not verified; too close to queue/061-owl-neck — source text unavailable
-- **Stomach Acid** (43): fact not verified; too close to queue/029-stomach-acid-lining — source text unavailable
-- **Woolly Mammoths and the Pyramids** (43): fact not verified — only 20% of key words found in source
-- **Honey Never Spoils** (43): fact not verified; too close to done/004-honey-never-spoils — source text unavailable
-- **Jupiter's Great Red Spot** (42): fact not verified; too close to queue/068-great-red-spot — source text unavailable
-- **Bananas Are Berries** (42): fact not verified; too close to queue/074-strawberry-not-berry — source text unavailable
-- **Cleopatra and the Pyramids** (39): fact not verified; too close to queue/007-cleopatra-moon — source text unavailable
-- **Diamond Rain** (38): fact not verified; too close to queue/051-diamond-rain — only 22% of key words found in source
-- **Your Bones Are Alive** (38): fact not verified; too close to queue/046-bone-remodeling — source text unavailable
-- **Your Gut Has Its Own Nervous System** (38): fact not verified; no strong honest hook — source text unavailable
-- **The Driest Place on Earth** (38): fact not verified; no strong honest hook — source text unavailable
-- **The Immortal Jellyfish** (35): fact not verified; too close to queue/037-immortal-jellyfish — source text unavailable
+- **Diamond Rain** (41): fact not verified; too close to queue/051-diamond-rain — only 22% of key words found in source
+- **The Driest Place on Earth** (41): fact not verified; no strong honest hook — only 33% of key words found in source
+- **Your Bones Are Alive** (39): fact not verified; too close to queue/046-bone-remodeling — only 33% of key words found in source
 - **Geckos Walk on Ceilings** (29): fact not verified; too close to queue/039-gecko-feet; no strong honest hook — only 8% of key words found in source
 
 ## Trending leads (need research before use)
@@ -107,36 +107,3 @@ Sources reachable: google_trends, science_news, wikipedia_top
 - 058-underground-fungal-networks (6): “Beneath a forest floor, fungal threads can connect with the roots of multiple plants.”  first sentence too long
 - 077-boomerang-nebula (9): “The coldest natural place we know of is a cloud of gas in space.” → “The coldest place in the universe.” first sentence too long
 - 078-earth-core-heat (6): “The center of the Earth is about as hot as the surface of the Sun.” → “5,200 degrees. Earth's core is as hot as the sun's surface.” first sentence too long
-
-## Source errors
-
-- extract Owl: HTTPError HTTP Error 429: Too Many Requests
-- summary Owl: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Owl: HTTPError HTTP Error 429: Too Many Requests
-- extract Turritopsis dohrnii: HTTPError HTTP Error 429: Too Many Requests
-- summary Turritopsis dohrnii: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Turritopsis dohrnii: HTTPError HTTP Error 429: Too Many Requests
-- extract Greenland shark: HTTPError HTTP Error 429: Too Many Requests
-- summary Greenland shark: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Greenland shark: HTTPError HTTP Error 429: Too Many Requests
-- extract Lungfish: HTTPError HTTP Error 429: Too Many Requests
-- summary Lungfish: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Lungfish: HTTPError HTTP Error 429: Too Many Requests
-- extract Snailfish: HTTPError HTTP Error 429: Too Many Requests
-- summary Snailfish: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Snailfish: HTTPError HTTP Error 429: Too Many Requests
-- extract Octopus: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Octopus: HTTPError HTTP Error 429: Too Many Requests
-- extract Seabed: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Seabed: HTTPError HTTP Error 429: Too Many Requests
-- extract Blue whale: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Blue whale: HTTPError HTTP Error 429: Too Many Requests
-- extract Venus: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Venus: HTTPError HTTP Error 429: Too Many Requests
-- extract Neptune: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Neptune: HTTPError HTTP Error 429: Too Many Requests
-- extract Olympus Mons: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Olympus Mons: HTTPError HTTP Error 429: Too Many Requests
-- extract Moon: HTTPError HTTP Error 429: Too Many Requests
-- summary Moon: HTTPError HTTP Error 429: Too Many Requests
-- pageviews Moon: HTTPError HTTP Error 429: Too Many Requests

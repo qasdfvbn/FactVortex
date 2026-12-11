@@ -1,6 +1,201 @@
 {
- "generated": "2026-12-11T22:00Z",
+ "generated": "2026-12-11T22:03Z",
  "ideas": [
+  {
+   "category": "brain",
+   "title": "You Forget Most Dreams",
+   "fact": "Most dreams are forgotten within minutes of waking up.",
+   "source": "Dream",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 50% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Dream",
+   "score": 70,
+   "parts": {
+    "curiosity": 11,
+    "hook": 15,
+    "visual": 6,
+    "interest": 8,
+    "shareability": 10,
+    "originality": 10,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "This sounds fake. Most dreams are forgotten within minutes of waking up.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "You forget Most dreams.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "Most dreams are forgotten within minutes of waking up.",
+     "score": 13,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "639/day on Wikipedia, momentum x1.02",
+   "similar_to": null,
+   "series": null,
+   "eligible": true,
+   "blocked_by": []
+  },
+  {
+   "category": "strange_science",
+   "title": "Hot Water Can Freeze Faster",
+   "fact": "Under some conditions hot water can freeze faster than cold, the Mpemba effect.",
+   "source": "Mpemba effect",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 80% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Mpemba_effect",
+   "score": 69,
+   "parts": {
+    "curiosity": 15,
+    "hook": 15,
+    "visual": 6,
+    "interest": 8,
+    "shareability": 10,
+    "originality": 5,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "Hot water can freeze faster.",
+     "score": 15,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "364/day on Wikipedia, momentum x0.63",
+   "similar_to": "queue/055-water-triple-point",
+   "series": "Science Facts You Were Never Taught",
+   "eligible": true,
+   "blocked_by": []
+  },
+  {
+   "category": "mysteries",
+   "title": "Dark Matter",
+   "fact": "Most of the matter in the universe seems to be invisible dark matter.",
+   "source": "Dark matter",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 67% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Dark_matter",
+   "score": 66,
+   "parts": {
+    "curiosity": 11,
+    "hook": 12,
+    "visual": 6,
+    "interest": 10,
+    "shareability": 7,
+    "originality": 10,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "Dark matter.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "1644/day on Wikipedia, momentum x1.08",
+   "similar_to": null,
+   "series": "Mysteries Scientists Are Still Solving",
+   "eligible": true,
+   "blocked_by": []
+  },
+  {
+   "category": "history",
+   "title": "The Shortest War",
+   "fact": "The Anglo-Zanzibar War of 1896 lasted under an hour.",
+   "source": "Anglo-Zanzibar War",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "1 number(s) and 71% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+   "score": 64,
+   "parts": {
+    "curiosity": 11,
+    "hook": 15,
+    "visual": 6,
+    "interest": 8,
+    "shareability": 4,
+    "originality": 10,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "This sounds fake. The Anglo-Zanzibar War of 1896 lasted under an hour.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "The Anglo-Zanzibar War of 1896 lasted under an hour.",
+     "score": 13,
+     "notes": []
+    },
+    {
+     "text": "The shortest War.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "434/day on Wikipedia, momentum x0.95",
+   "similar_to": null,
+   "series": null,
+   "eligible": true,
+   "blocked_by": []
+  },
+  {
+   "category": "extreme_nature",
+   "title": "A Lake That Turns Animals to Stone",
+   "fact": "Lake Natron's water is so alkaline it can calcify dead animals.",
+   "source": "Lake Natron",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 57% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Lake_Natron",
+   "score": 58,
+   "parts": {
+    "curiosity": 6,
+    "hook": 12,
+    "visual": 6,
+    "interest": 7,
+    "shareability": 7,
+    "originality": 10,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "This sounds fake. Lake Natron's water is so alkaline it can calcify dead animals.",
+     "score": 12,
+     "notes": []
+    },
+    {
+     "text": "A Lake that turns animals to stone.",
+     "score": 12,
+     "notes": []
+    },
+    {
+     "text": "Lake Natron's water is so alkaline it can calcify dead animals.",
+     "score": 10,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "162/day on Wikipedia, momentum x0.94",
+   "similar_to": null,
+   "series": "Strange Things About Planet Earth",
+   "eligible": true,
+   "blocked_by": []
+  },
   {
    "category": "ancient",
    "title": "Gobekli Tepe",
@@ -10,12 +205,12 @@
    "verification": "needs_review",
    "verification_note": "numbers not found in source: 11000",
    "source_url": "https://en.wikipedia.org/wiki/Göbekli_Tepe",
-   "score": 68,
+   "score": 71,
    "parts": {
     "curiosity": 20,
     "hook": 15,
     "visual": 6,
-    "interest": 7,
+    "interest": 10,
     "shareability": 7,
     "originality": 10,
     "reliability": 3
@@ -33,7 +228,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "2159/day on Wikipedia, momentum x0.96",
    "similar_to": null,
    "series": null,
    "eligible": false,
@@ -47,18 +242,18 @@
    "fact": "Greenland sharks may live for around 400 years, the longest-lived vertebrates known.",
    "source": "Greenland shark",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
+   "verification": "needs_review",
+   "verification_note": "numbers not found in source: 400",
    "source_url": "https://en.wikipedia.org/wiki/Greenland_shark",
-   "score": 64,
+   "score": 70,
    "parts": {
     "curiosity": 16,
     "hook": 18,
     "visual": 6,
-    "interest": 7,
+    "interest": 10,
     "shareability": 7,
     "originality": 10,
-    "reliability": 0
+    "reliability": 3
    },
    "hooks": [
     {
@@ -83,7 +278,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "1533/day on Wikipedia, momentum x0.79",
    "similar_to": null,
    "series": "Impossible Survival",
    "eligible": false,
@@ -92,166 +287,23 @@
    ]
   },
   {
-   "category": "ocean",
-   "title": "The Deepest Fish Ever Filmed",
-   "fact": "A snailfish was filmed at about 8,300 meters deep in 2022-2023.",
-   "source": "Snailfish",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Snailfish",
-   "score": 64,
-   "parts": {
-    "curiosity": 16,
-    "hook": 18,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 10,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "8,300 meters. The deepest fish ever filmed.",
-     "score": 18,
-     "notes": []
-    },
-    {
-     "text": "This sounds fake. A snailfish was filmed at about 8,300 meters deep in 2022-2023.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "A snailfish was filmed at about 8,300 meters deep in 2022-2023.",
-     "score": 13,
-     "notes": []
-    },
-    {
-     "text": "The deepest fish ever filmed.",
-     "score": 2,
-     "notes": [
-      "promises something the fact does not say"
-     ]
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Creatures of the Deep Ocean",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified"
-   ]
-  },
-  {
-   "category": "brain",
-   "title": "You Forget Most Dreams",
-   "fact": "Most dreams are forgotten within minutes of waking up.",
-   "source": "Dream",
-   "origin": "evergreen",
-   "verification": "needs_review",
-   "verification_note": "only 17% of key words found in source",
-   "source_url": "https://en.wikipedia.org/wiki/Dream",
-   "score": 62,
-   "parts": {
-    "curiosity": 11,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 10,
-    "originality": 10,
-    "reliability": 3
-   },
-   "hooks": [
-    {
-     "text": "This sounds fake. Most dreams are forgotten within minutes of waking up.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "You forget Most dreams.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "Most dreams are forgotten within minutes of waking up.",
-     "score": 13,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": null,
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified"
-   ]
-  },
-  {
-   "category": "space",
-   "title": "A Day on Venus",
-   "fact": "A day on Venus is longer than its year: 243 Earth days versus 225.",
-   "source": "Venus",
-   "origin": "evergreen",
-   "verification": "needs_review",
-   "verification_note": "numbers not found in source: 243, 225",
-   "source_url": "https://en.wikipedia.org/wiki/Venus",
-   "score": 61,
-   "parts": {
-    "curiosity": 20,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 10,
-    "originality": 0,
-    "reliability": 3
-   },
-   "hooks": [
-    {
-     "text": "This sounds fake. A day on Venus is longer than its year.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "A day on Venus is longer than its year.",
-     "score": 13,
-     "notes": []
-    },
-    {
-     "text": "A day on Venus.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "done/003-venus-day",
-   "series": "Space Facts That Sound Fake",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to done/003-venus-day"
-   ]
-  },
-  {
    "category": "extreme_nature",
    "title": "Lightning Is Hotter Than the Sun",
    "fact": "Lightning can heat air to about 30,000 degrees Celsius.",
    "source": "Lightning",
    "origin": "evergreen",
-   "verification": "needs_review",
-   "verification_note": "numbers not found in source: 30000",
+   "verification": "verified",
+   "verification_note": "1 number(s) and 50% key words match",
    "source_url": "https://en.wikipedia.org/wiki/Lightning",
-   "score": 61,
+   "score": 70,
    "parts": {
     "curiosity": 20,
     "hook": 18,
     "visual": 6,
-    "interest": 7,
+    "interest": 9,
     "shareability": 7,
     "originality": 0,
-    "reliability": 3
+    "reliability": 10
    },
    "hooks": [
     {
@@ -278,13 +330,193 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "737/day on Wikipedia, momentum x1.05",
    "similar_to": "queue/013-lightning-hotter-sun",
    "series": "Strange Things About Planet Earth",
    "eligible": false,
    "blocked_by": [
-    "fact not verified",
     "too close to queue/013-lightning-hotter-sun"
+   ]
+  },
+  {
+   "category": "ocean",
+   "title": "The Deepest Fish Ever Filmed",
+   "fact": "A snailfish was filmed at about 8,300 meters deep in 2022-2023.",
+   "source": "Snailfish",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "numbers not found in source: 2022, 2023",
+   "source_url": "https://en.wikipedia.org/wiki/Snailfish",
+   "score": 66,
+   "parts": {
+    "curiosity": 16,
+    "hook": 18,
+    "visual": 6,
+    "interest": 6,
+    "shareability": 7,
+    "originality": 10,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "8,300 meters. The deepest fish ever filmed.",
+     "score": 18,
+     "notes": []
+    },
+    {
+     "text": "This sounds fake. A snailfish was filmed at about 8,300 meters deep in 2022-2023.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "A snailfish was filmed at about 8,300 meters deep in 2022-2023.",
+     "score": 13,
+     "notes": []
+    },
+    {
+     "text": "The deepest fish ever filmed.",
+     "score": 2,
+     "notes": [
+      "promises something the fact does not say"
+     ]
+    }
+   ],
+   "scenes": [],
+   "interest_note": "134/day on Wikipedia, momentum x0.9",
+   "similar_to": null,
+   "series": "Creatures of the Deep Ocean",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified"
+   ]
+  },
+  {
+   "category": "space",
+   "title": "A Day on Venus",
+   "fact": "A day on Venus is longer than its year: 243 Earth days versus 225.",
+   "source": "Venus",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "numbers not found in source: 243, 225",
+   "source_url": "https://en.wikipedia.org/wiki/Venus",
+   "score": 64,
+   "parts": {
+    "curiosity": 20,
+    "hook": 15,
+    "visual": 6,
+    "interest": 10,
+    "shareability": 10,
+    "originality": 0,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "This sounds fake. A day on Venus is longer than its year.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "A day on Venus is longer than its year.",
+     "score": 13,
+     "notes": []
+    },
+    {
+     "text": "A day on Venus.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "2947/day on Wikipedia, momentum x1.01",
+   "similar_to": "done/003-venus-day",
+   "series": "Space Facts That Sound Fake",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified",
+    "too close to done/003-venus-day"
+   ]
+  },
+  {
+   "category": "history",
+   "title": "Oxford Older Than the Aztecs",
+   "fact": "Teaching at Oxford existed by 1096; Tenochtitlan was founded around 1325.",
+   "source": "University of Oxford",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "numbers not found in source: 1325",
+   "source_url": "https://en.wikipedia.org/wiki/University_of_Oxford",
+   "score": 61,
+   "parts": {
+    "curiosity": 20,
+    "hook": 15,
+    "visual": 6,
+    "interest": 10,
+    "shareability": 7,
+    "originality": 0,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "Teaching at Oxford existed by 1096.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "This sounds fake. Teaching at Oxford existed by 1096.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "Oxford older than the aztecs.",
+     "score": 2,
+     "notes": [
+      "promises something the fact does not say"
+     ]
+    }
+   ],
+   "scenes": [],
+   "interest_note": "2448/day on Wikipedia, momentum x0.84",
+   "similar_to": "queue/012-oxford-aztecs",
+   "series": null,
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified",
+    "too close to queue/012-oxford-aztecs"
+   ]
+  },
+  {
+   "category": "brain",
+   "title": "Your Brain Uses 20% of Your Energy",
+   "fact": "The brain is about 2% of body weight but uses around 20% of its energy.",
+   "source": "Human brain",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "numbers not found in source: 2, 20",
+   "source_url": "https://en.wikipedia.org/wiki/Human_brain",
+   "score": 60,
+   "parts": {
+    "curiosity": 15,
+    "hook": 15,
+    "visual": 6,
+    "interest": 9,
+    "shareability": 7,
+    "originality": 5,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "Your brain uses 20% of your energy.",
+     "score": 15,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "782/day on Wikipedia, momentum x1.14",
+   "similar_to": "queue/045-brain-energy",
+   "series": null,
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified"
    ]
   },
   {
@@ -329,20 +561,60 @@
    ]
   },
   {
+   "category": "space",
+   "title": "Olympus Mons",
+   "fact": "Olympus Mons on Mars is about 22 kilometers high, more than twice Everest.",
+   "source": "Olympus Mons",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "1 number(s) and 71% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+   "score": 59,
+   "parts": {
+    "curiosity": 15,
+    "hook": 15,
+    "visual": 6,
+    "interest": 9,
+    "shareability": 4,
+    "originality": 0,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "22 kilometers. Olympus Mons.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "Olympus Mons.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "1202/day on Wikipedia, momentum x0.96",
+   "similar_to": "queue/067-olympus-mons",
+   "series": "Space Facts That Sound Fake",
+   "eligible": false,
+   "blocked_by": [
+    "too close to queue/067-olympus-mons"
+   ]
+  },
+  {
    "category": "ocean",
    "title": "The Ocean Is Mostly Unexplored",
    "fact": "Most of the deep seafloor has never been mapped in high resolution.",
    "source": "Seabed",
    "origin": "evergreen",
    "verification": "needs_review",
-   "verification_note": "only 12% of key words found in source",
+   "verification_note": "only 38% of key words found in source",
    "source_url": "https://en.wikipedia.org/wiki/Seabed",
-   "score": 59,
+   "score": 58,
    "parts": {
     "curiosity": 11,
     "hook": 15,
     "visual": 6,
-    "interest": 7,
+    "interest": 6,
     "shareability": 7,
     "originality": 10,
     "reliability": 3
@@ -367,7 +639,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "117/day on Wikipedia, momentum x0.87",
    "similar_to": null,
    "series": "Creatures of the Deep Ocean",
    "eligible": false,
@@ -412,7 +684,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "305/day on Wikipedia, momentum x0.98",
    "similar_to": null,
    "series": "Secrets of the Human Body",
    "eligible": false,
@@ -421,161 +693,48 @@
    ]
   },
   {
-   "category": "strange_science",
-   "title": "Hot Water Can Freeze Faster",
-   "fact": "Under some conditions hot water can freeze faster than cold, the Mpemba effect.",
-   "source": "Mpemba effect",
+   "category": "survival",
+   "title": "The Lungfish That Sleeps in Mud",
+   "fact": "African lungfish can survive years buried in dried mud, breathing air.",
+   "source": "Lungfish",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Mpemba_effect",
-   "score": 58,
+   "verification": "needs_review",
+   "verification_note": "only 44% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Lungfish",
+   "score": 56,
    "parts": {
-    "curiosity": 15,
+    "curiosity": 10,
     "hook": 15,
     "visual": 6,
-    "interest": 7,
-    "shareability": 10,
-    "originality": 5,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Hot water can freeze faster.",
-     "score": 15,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/055-water-triple-point",
-   "series": "Science Facts You Were Never Taught",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified"
-   ]
-  },
-  {
-   "category": "space",
-   "title": "Olympus Mons",
-   "fact": "Olympus Mons on Mars is about 22 kilometers high, more than twice Everest.",
-   "source": "Olympus Mons",
-   "origin": "evergreen",
-   "verification": "verified",
-   "verification_note": "1 number(s) and 71% key words match",
-   "source_url": "https://en.wikipedia.org/wiki/Olympus_Mons",
-   "score": 57,
-   "parts": {
-    "curiosity": 15,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
+    "interest": 8,
     "shareability": 4,
-    "originality": 0,
-    "reliability": 10
+    "originality": 10,
+    "reliability": 3
    },
    "hooks": [
     {
-     "text": "22 kilometers. Olympus Mons.",
+     "text": "This sounds fake. African lungfish can survive years buried in dried mud, breathing air.",
      "score": 15,
      "notes": []
     },
     {
-     "text": "Olympus Mons.",
+     "text": "African lungfish can survive years buried in dried mud, breathing air.",
+     "score": 13,
+     "notes": []
+    },
+    {
+     "text": "The lungfish that sleeps in mud.",
      "score": 12,
      "notes": []
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/067-olympus-mons",
-   "series": "Space Facts That Sound Fake",
-   "eligible": false,
-   "blocked_by": [
-    "too close to queue/067-olympus-mons"
-   ]
-  },
-  {
-   "category": "brain",
-   "title": "Your Brain Uses 20% of Your Energy",
-   "fact": "The brain is about 2% of body weight but uses around 20% of its energy.",
-   "source": "Human brain",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Human_brain",
-   "score": 55,
-   "parts": {
-    "curiosity": 15,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 5,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Your brain uses 20% of your energy.",
-     "score": 15,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/045-brain-energy",
-   "series": null,
+   "interest_note": "408/day on Wikipedia, momentum x0.9",
+   "similar_to": null,
+   "series": "Impossible Survival",
    "eligible": false,
    "blocked_by": [
     "fact not verified"
-   ]
-  },
-  {
-   "category": "history",
-   "title": "Oxford Older Than the Aztecs",
-   "fact": "Teaching at Oxford existed by 1096; Tenochtitlan was founded around 1325.",
-   "source": "University of Oxford",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/University_of_Oxford",
-   "score": 55,
-   "parts": {
-    "curiosity": 20,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Teaching at Oxford existed by 1096.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "This sounds fake. Teaching at Oxford existed by 1096.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "Oxford older than the aztecs.",
-     "score": 2,
-     "notes": [
-      "promises something the fact does not say"
-     ]
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/012-oxford-aztecs",
-   "series": null,
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/012-oxford-aztecs"
    ]
   },
   {
@@ -584,18 +743,18 @@
    "fact": "The Boomerang Nebula is about 1 kelvin, the coldest known natural place.",
    "source": "Boomerang Nebula",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
+   "verification": "needs_review",
+   "verification_note": "numbers not found in source: 1",
    "source_url": "https://en.wikipedia.org/wiki/Boomerang_Nebula",
-   "score": 54,
+   "score": 56,
    "parts": {
     "curiosity": 16,
     "hook": 18,
     "visual": 6,
-    "interest": 7,
+    "interest": 6,
     "shareability": 7,
     "originality": 0,
-    "reliability": 0
+    "reliability": 3
    },
    "hooks": [
     {
@@ -620,7 +779,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "81/day on Wikipedia, momentum x0.84",
    "similar_to": "queue/077-boomerang-nebula",
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -630,128 +789,38 @@
    ]
   },
   {
-   "category": "history",
-   "title": "The Shortest War",
-   "fact": "The Anglo-Zanzibar War of 1896 lasted under an hour.",
-   "source": "Anglo-Zanzibar War",
+   "category": "psychology",
+   "title": "Your Brain Fills Your Blind Spot",
+   "fact": "Each eye has a blind spot that the brain fills in so you never notice it.",
+   "source": "Blind spot (vision)",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
-   "score": 53,
-   "parts": {
-    "curiosity": 11,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 10,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "This sounds fake. The Anglo-Zanzibar War of 1896 lasted under an hour.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "The Anglo-Zanzibar War of 1896 lasted under an hour.",
-     "score": 13,
-     "notes": []
-    },
-    {
-     "text": "The shortest War.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": null,
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified"
-   ]
-  },
-  {
-   "category": "mysteries",
-   "title": "Dark Matter",
-   "fact": "Most of the matter in the universe seems to be invisible dark matter.",
-   "source": "Dark matter",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Dark_matter",
-   "score": 53,
+   "verification": "verified",
+   "verification_note": "0 number(s) and 50% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)",
+   "score": 55,
    "parts": {
     "curiosity": 11,
     "hook": 12,
     "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 10,
-    "reliability": 0
+    "interest": 6,
+    "shareability": 10,
+    "originality": 0,
+    "reliability": 10
    },
    "hooks": [
     {
-     "text": "Dark matter.",
+     "text": "Your brain fills your blind spot.",
      "score": 12,
      "notes": []
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Mysteries Scientists Are Still Solving",
+   "interest_note": "106/day on Wikipedia, momentum x1.02",
+   "similar_to": "queue/047-eye-blind-spot",
+   "series": null,
    "eligible": false,
    "blocked_by": [
-    "fact not verified"
-   ]
-  },
-  {
-   "category": "survival",
-   "title": "The Lungfish That Sleeps in Mud",
-   "fact": "African lungfish can survive years buried in dried mud, breathing air.",
-   "source": "Lungfish",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Lungfish",
-   "score": 52,
-   "parts": {
-    "curiosity": 10,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 10,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "This sounds fake. African lungfish can survive years buried in dried mud, breathing air.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "African lungfish can survive years buried in dried mud, breathing air.",
-     "score": 13,
-     "notes": []
-    },
-    {
-     "text": "The lungfish that sleeps in mud.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Impossible Survival",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified"
+    "too close to queue/047-eye-blind-spot"
    ]
   },
   {
@@ -763,12 +832,12 @@
    "verification": "needs_review",
    "verification_note": "only 22% of key words found in source",
    "source_url": "https://en.wikipedia.org/wiki/Blue_whale",
-   "score": 51,
+   "score": 54,
    "parts": {
     "curiosity": 11,
     "hook": 15,
     "visual": 6,
-    "interest": 7,
+    "interest": 10,
     "shareability": 4,
     "originality": 5,
     "reliability": 3
@@ -786,7 +855,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "2178/day on Wikipedia, momentum x0.97",
    "similar_to": "queue/019-blue-whale-heart",
    "series": "Creatures of the Deep Ocean",
    "eligible": false,
@@ -795,27 +864,37 @@
    ]
   },
   {
-   "category": "technology",
-   "title": "The First Computer Bug",
-   "fact": "In 1947 engineers found a real moth stuck in the Harvard Mark II computer.",
-   "source": "Harvard Mark II",
+   "category": "never_knew",
+   "title": "Peanuts Are Not Nuts",
+   "fact": "Peanuts are legumes, related to beans and peas.",
+   "source": "Peanut",
    "origin": "evergreen",
    "verification": "needs_review",
-   "verification_note": "only 44% of key words found in source",
-   "source_url": "https://en.wikipedia.org/wiki/Harvard_Mark_II",
-   "score": 51,
+   "verification_note": "only 40% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Peanut",
+   "score": 54,
    "parts": {
-    "curiosity": 16,
-    "hook": 2,
+    "curiosity": 10,
+    "hook": 12,
     "visual": 6,
-    "interest": 7,
-    "shareability": 7,
+    "interest": 9,
+    "shareability": 4,
     "originality": 10,
     "reliability": 3
    },
    "hooks": [
     {
-     "text": "The first computer bug.",
+     "text": "Peanuts are legumes, related to beans and peas.",
+     "score": 12,
+     "notes": []
+    },
+    {
+     "text": "This sounds fake. Peanuts are legumes, related to beans and peas.",
+     "score": 12,
+     "notes": []
+    },
+    {
+     "text": "Peanuts are not nuts.",
      "score": 2,
      "notes": [
       "promises something the fact does not say"
@@ -823,13 +902,207 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "1114/day on Wikipedia, momentum x0.91",
    "similar_to": null,
    "series": null,
    "eligible": false,
    "blocked_by": [
-    "fact not verified",
-    "no strong honest hook"
+    "fact not verified"
+   ]
+  },
+  {
+   "category": "space",
+   "title": "Jupiter's Great Red Spot",
+   "fact": "Jupiter's Great Red Spot is a storm wider than Earth that has lasted centuries.",
+   "source": "Great Red Spot",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 56% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+   "score": 53,
+   "parts": {
+    "curiosity": 10,
+    "hook": 12,
+    "visual": 6,
+    "interest": 8,
+    "shareability": 7,
+    "originality": 0,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "Jupiter's Great Red Spot.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "541/day on Wikipedia, momentum x0.86",
+   "similar_to": "queue/068-great-red-spot",
+   "series": "Space Facts That Sound Fake",
+   "eligible": false,
+   "blocked_by": [
+    "too close to queue/068-great-red-spot"
+   ]
+  },
+  {
+   "category": "strange_science",
+   "title": "Bananas Are Berries",
+   "fact": "Botanically, bananas are berries but strawberries are not.",
+   "source": "Berry (botany)",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 83% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Berry_(botany)",
+   "score": 53,
+   "parts": {
+    "curiosity": 10,
+    "hook": 15,
+    "visual": 6,
+    "interest": 8,
+    "shareability": 4,
+    "originality": 0,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "Botanically, bananas are berries but strawberries are not.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "This sounds fake. Botanically, bananas are berries but strawberries are not.",
+     "score": 15,
+     "notes": []
+    },
+    {
+     "text": "Bananas are berries.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "462/day on Wikipedia, momentum x0.88",
+   "similar_to": "queue/074-strawberry-not-berry",
+   "series": "Science Facts You Were Never Taught",
+   "eligible": false,
+   "blocked_by": [
+    "too close to queue/074-strawberry-not-berry"
+   ]
+  },
+  {
+   "category": "space",
+   "title": "Footprints on the Moon",
+   "fact": "Footprints left on the Moon can last for millions of years because there is no wind.",
+   "source": "Moon",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "only 11% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Moon",
+   "score": 52,
+   "parts": {
+    "curiosity": 6,
+    "hook": 12,
+    "visual": 6,
+    "interest": 11,
+    "shareability": 4,
+    "originality": 10,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "Footprints on the Moon.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "5775/day on Wikipedia, momentum x0.52",
+   "similar_to": null,
+   "series": "Space Facts That Sound Fake",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified"
+   ]
+  },
+  {
+   "category": "ocean",
+   "title": "Octopuses Taste With Their Arms",
+   "fact": "Octopus suckers carry chemical receptors, so their arms can taste what they touch.",
+   "source": "Octopus",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "only 11% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Octopus",
+   "score": 51,
+   "parts": {
+    "curiosity": 6,
+    "hook": 12,
+    "visual": 6,
+    "interest": 10,
+    "shareability": 4,
+    "originality": 10,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "Octopuses taste with their arms.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "2015/day on Wikipedia, momentum x1.05",
+   "similar_to": null,
+   "series": "Creatures of the Deep Ocean",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified"
+   ]
+  },
+  {
+   "category": "mysteries",
+   "title": "Why Do We Yawn?",
+   "fact": "Scientists still debate why we yawn and why yawns are contagious.",
+   "source": "Yawn",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "only 29% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Yawn",
+   "score": 50,
+   "parts": {
+    "curiosity": 6,
+    "hook": 14,
+    "visual": 6,
+    "interest": 7,
+    "shareability": 4,
+    "originality": 10,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "Why do we yawn?.",
+     "score": 14,
+     "notes": []
+    },
+    {
+     "text": "This sounds fake. Scientists still debate why we yawn and why yawns are contagious.",
+     "score": 12,
+     "notes": []
+    },
+    {
+     "text": "Scientists still debate why we yawn and why yawns are contagious.",
+     "score": 10,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "190/day on Wikipedia, momentum x1.06",
+   "similar_to": null,
+   "series": "Mysteries Scientists Are Still Solving",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified"
    ]
   },
   {
@@ -869,37 +1142,68 @@
    ]
   },
   {
-   "category": "never_knew",
-   "title": "Peanuts Are Not Nuts",
-   "fact": "Peanuts are legumes, related to beans and peas.",
-   "source": "Peanut",
+   "category": "animals",
+   "title": "Owls Can't Move Their Eyes",
+   "fact": "Owls cannot move their eyes, so they turn their heads up to 270 degrees.",
+   "source": "Owl",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Peanut",
-   "score": 49,
+   "verification": "needs_review",
+   "verification_note": "numbers not found in source: 270",
+   "source_url": "https://en.wikipedia.org/wiki/Owl",
+   "score": 48,
    "parts": {
-    "curiosity": 10,
-    "hook": 12,
+    "curiosity": 11,
+    "hook": 15,
     "visual": 6,
-    "interest": 7,
+    "interest": 9,
     "shareability": 4,
-    "originality": 10,
-    "reliability": 0
+    "originality": 0,
+    "reliability": 3
    },
    "hooks": [
     {
-     "text": "Peanuts are legumes, related to beans and peas.",
-     "score": 12,
+     "text": "270 degrees. Owls can't move their eyes.",
+     "score": 15,
      "notes": []
     },
     {
-     "text": "This sounds fake. Peanuts are legumes, related to beans and peas.",
+     "text": "Owls can't move their eyes.",
      "score": 12,
      "notes": []
-    },
+    }
+   ],
+   "scenes": [],
+   "interest_note": "1276/day on Wikipedia, momentum x0.95",
+   "similar_to": "queue/061-owl-neck",
+   "series": "Animals That Break the Rules",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified",
+    "too close to queue/061-owl-neck"
+   ]
+  },
+  {
+   "category": "technology",
+   "title": "The First Computer Bug",
+   "fact": "In 1947 engineers found a real moth stuck in the Harvard Mark II computer.",
+   "source": "Harvard Mark II",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "only 44% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Harvard_Mark_II",
+   "score": 48,
+   "parts": {
+    "curiosity": 16,
+    "hook": 2,
+    "visual": 6,
+    "interest": 4,
+    "shareability": 7,
+    "originality": 10,
+    "reliability": 3
+   },
+   "hooks": [
     {
-     "text": "Peanuts are not nuts.",
+     "text": "The first computer bug.",
      "score": 2,
      "notes": [
       "promises something the fact does not say"
@@ -907,47 +1211,98 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "30/day on Wikipedia, momentum x0.96",
    "similar_to": null,
    "series": null,
    "eligible": false,
    "blocked_by": [
-    "fact not verified"
+    "fact not verified",
+    "no strong honest hook"
    ]
   },
   {
-   "category": "ocean",
-   "title": "Octopuses Taste With Their Arms",
-   "fact": "Octopus suckers carry chemical receptors, so their arms can taste what they touch.",
-   "source": "Octopus",
+   "category": "never_knew",
+   "title": "Honey Never Spoils",
+   "fact": "Edible honey has been found in ancient Egyptian tombs.",
+   "source": "Honey",
    "origin": "evergreen",
    "verification": "needs_review",
-   "verification_note": "only 11% of key words found in source",
-   "source_url": "https://en.wikipedia.org/wiki/Octopus",
+   "verification_note": "only 14% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Honey",
    "score": 48,
    "parts": {
-    "curiosity": 6,
+    "curiosity": 11,
     "hook": 12,
     "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 10,
+    "interest": 9,
+    "shareability": 7,
+    "originality": 0,
     "reliability": 3
    },
    "hooks": [
     {
-     "text": "Octopuses taste with their arms.",
+     "text": "This sounds fake. Edible honey has been found in ancient Egyptian tombs.",
      "score": 12,
      "notes": []
+    },
+    {
+     "text": "Edible honey has been found in ancient Egyptian tombs.",
+     "score": 10,
+     "notes": []
+    },
+    {
+     "text": "Honey never spoils.",
+     "score": 2,
+     "notes": [
+      "promises something the fact does not say"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Creatures of the Deep Ocean",
+   "interest_note": "850/day on Wikipedia, momentum x0.97",
+   "similar_to": "done/004-honey-never-spoils",
+   "series": null,
    "eligible": false,
    "blocked_by": [
-    "fact not verified"
+    "fact not verified",
+    "too close to done/004-honey-never-spoils"
+   ]
+  },
+  {
+   "category": "human_body",
+   "title": "Your Gut Has Its Own Nervous System",
+   "fact": "The gut has hundreds of millions of neurons, often called the second brain.",
+   "source": "Enteric nervous system",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 50% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Enteric_nervous_system",
+   "score": 47,
+   "parts": {
+    "curiosity": 6,
+    "hook": 2,
+    "visual": 6,
+    "interest": 6,
+    "shareability": 7,
+    "originality": 10,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "Your gut has its own nervous system.",
+     "score": 2,
+     "notes": [
+      "promises something the fact does not say"
+     ]
+    }
+   ],
+   "scenes": [],
+   "interest_note": "132/day on Wikipedia, momentum x1.01",
+   "similar_to": null,
+   "series": "Secrets of the Human Body",
+   "eligible": false,
+   "blocked_by": [
+    "no strong honest hook"
    ]
   },
   {
@@ -956,18 +1311,18 @@
    "fact": "Walking through a doorway can make you forget what you came for.",
    "source": "Doorway effect",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
+   "verification": "needs_review",
+   "verification_note": "only 0% of key words found in source",
    "source_url": "https://en.wikipedia.org/wiki/Doorway_effect",
-   "score": 48,
+   "score": 47,
    "parts": {
     "curiosity": 6,
     "hook": 12,
     "visual": 6,
-    "interest": 7,
+    "interest": 3,
     "shareability": 7,
     "originality": 10,
-    "reliability": 0
+    "reliability": 3
    },
    "hooks": [
     {
@@ -987,7 +1342,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "12/day on Wikipedia, momentum x1.07",
    "similar_to": null,
    "series": null,
    "eligible": false,
@@ -996,93 +1351,75 @@
    ]
   },
   {
-   "category": "extreme_nature",
-   "title": "A Lake That Turns Animals to Stone",
-   "fact": "Lake Natron's water is so alkaline it can calcify dead animals.",
-   "source": "Lake Natron",
+   "category": "history",
+   "title": "Cleopatra and the Pyramids",
+   "fact": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "source": "Cleopatra",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Lake_Natron",
-   "score": 48,
+   "verification": "needs_review",
+   "verification_note": "only 22% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Cleopatra",
+   "score": 47,
    "parts": {
-    "curiosity": 6,
+    "curiosity": 10,
     "hook": 12,
     "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 10,
-    "reliability": 0
+    "interest": 12,
+    "shareability": 4,
+    "originality": 0,
+    "reliability": 3
    },
    "hooks": [
     {
-     "text": "This sounds fake. Lake Natron's water is so alkaline it can calcify dead animals.",
+     "text": "Cleopatra and the pyramids.",
      "score": 12,
-     "notes": []
-    },
-    {
-     "text": "A Lake that turns animals to stone.",
-     "score": 12,
-     "notes": []
-    },
-    {
-     "text": "Lake Natron's water is so alkaline it can calcify dead animals.",
-     "score": 10,
      "notes": []
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Strange Things About Planet Earth",
+   "interest_note": "19141/day on Wikipedia, momentum x1.0",
+   "similar_to": "queue/007-cleopatra-moon",
+   "series": null,
    "eligible": false,
    "blocked_by": [
-    "fact not verified"
+    "fact not verified",
+    "too close to queue/007-cleopatra-moon"
    ]
   },
   {
-   "category": "mysteries",
-   "title": "Why Do We Yawn?",
-   "fact": "Scientists still debate why we yawn and why yawns are contagious.",
-   "source": "Yawn",
+   "category": "strange_science",
+   "title": "Glass Is Not a Slow Liquid",
+   "fact": "Old church windows are thicker at the bottom because of how glass was made, not flow.",
+   "source": "Glass",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Yawn",
+   "verification": "needs_review",
+   "verification_note": "only 27% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Glass",
    "score": 47,
    "parts": {
-    "curiosity": 6,
-    "hook": 14,
+    "curiosity": 10,
+    "hook": 15,
     "visual": 6,
-    "interest": 7,
+    "interest": 9,
     "shareability": 4,
-    "originality": 10,
-    "reliability": 0
+    "originality": 0,
+    "reliability": 3
    },
    "hooks": [
     {
-     "text": "Why do we yawn?.",
-     "score": 14,
-     "notes": []
-    },
-    {
-     "text": "This sounds fake. Scientists still debate why we yawn and why yawns are contagious.",
-     "score": 12,
-     "notes": []
-    },
-    {
-     "text": "Scientists still debate why we yawn and why yawns are contagious.",
-     "score": 10,
+     "text": "Glass is not a slow liquid.",
+     "score": 15,
      "notes": []
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Mysteries Scientists Are Still Solving",
+   "interest_note": "827/day on Wikipedia, momentum x0.92",
+   "similar_to": "queue/070-glass-myth",
+   "series": "Science Facts You Were Never Taught",
    "eligible": false,
    "blocked_by": [
-    "fact not verified"
+    "fact not verified",
+    "too close to queue/070-glass-myth"
    ]
   },
   {
@@ -1121,88 +1458,64 @@
    ]
   },
   {
-   "category": "psychology",
-   "title": "Your Brain Fills Your Blind Spot",
-   "fact": "Each eye has a blind spot that the brain fills in so you never notice it.",
-   "source": "Blind spot (vision)",
+   "category": "survival",
+   "title": "The Immortal Jellyfish",
+   "fact": "Turritopsis dohrnii can turn back into a polyp, restarting its life cycle.",
+   "source": "Turritopsis dohrnii",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 50% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
    "score": 46,
-   "parts": {
-    "curiosity": 11,
-    "hook": 12,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 10,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Your brain fills your blind spot.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/047-eye-blind-spot",
-   "series": null,
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/047-eye-blind-spot"
-   ]
-  },
-  {
-   "category": "space",
-   "title": "Footprints on the Moon",
-   "fact": "Footprints left on the Moon can last for millions of years because there is no wind.",
-   "source": "Moon",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Moon",
-   "score": 45,
    "parts": {
     "curiosity": 6,
     "hook": 12,
     "visual": 6,
-    "interest": 7,
+    "interest": 8,
     "shareability": 4,
-    "originality": 10,
-    "reliability": 0
+    "originality": 0,
+    "reliability": 10
    },
    "hooks": [
     {
-     "text": "Footprints on the Moon.",
+     "text": "This sounds fake. Turritopsis dohrnii can turn back into a polyp, restarting its life cycle.",
      "score": 12,
      "notes": []
+    },
+    {
+     "text": "Turritopsis dohrnii can turn back into a polyp, restarting its life cycle.",
+     "score": 10,
+     "notes": []
+    },
+    {
+     "text": "The immortal jellyfish.",
+     "score": 2,
+     "notes": [
+      "promises something the fact does not say"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Space Facts That Sound Fake",
+   "interest_note": "657/day on Wikipedia, momentum x0.79",
+   "similar_to": "queue/037-immortal-jellyfish",
+   "series": "Impossible Survival",
    "eligible": false,
    "blocked_by": [
-    "fact not verified"
+    "too close to queue/037-immortal-jellyfish"
    ]
   },
   {
-   "category": "strange_science",
-   "title": "Glass Is Not a Slow Liquid",
-   "fact": "Old church windows are thicker at the bottom because of how glass was made, not flow.",
-   "source": "Glass",
+   "category": "human_body",
+   "title": "Stomach Acid",
+   "fact": "Stomach acid has a pH of about 1.5 to 3.5.",
+   "source": "Gastric acid",
    "origin": "evergreen",
    "verification": "needs_review",
-   "verification_note": "only 27% of key words found in source",
-   "source_url": "https://en.wikipedia.org/wiki/Glass",
-   "score": 45,
+   "verification_note": "numbers not found in source: 1.5, 3.5",
+   "source_url": "https://en.wikipedia.org/wiki/Gastric_acid",
+   "score": 46,
    "parts": {
-    "curiosity": 10,
+    "curiosity": 11,
     "hook": 15,
     "visual": 6,
     "interest": 7,
@@ -1212,19 +1525,64 @@
    },
    "hooks": [
     {
-     "text": "Glass is not a slow liquid.",
+     "text": "This sounds fake. Stomach acid has a pH of about 1.5 to 3.5.",
      "score": 15,
+     "notes": []
+    },
+    {
+     "text": "Stomach acid has a pH of about 1.5 to 3.5.",
+     "score": 13,
+     "notes": []
+    },
+    {
+     "text": "Stomach acid.",
+     "score": 12,
      "notes": []
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/070-glass-myth",
-   "series": "Science Facts You Were Never Taught",
+   "interest_note": "236/day on Wikipedia, momentum x0.96",
+   "similar_to": "queue/029-stomach-acid-lining",
+   "series": "Secrets of the Human Body",
    "eligible": false,
    "blocked_by": [
     "fact not verified",
-    "too close to queue/070-glass-myth"
+    "too close to queue/029-stomach-acid-lining"
+   ]
+  },
+  {
+   "category": "ancient",
+   "title": "Woolly Mammoths and the Pyramids",
+   "fact": "Woolly mammoths still lived on Wrangel Island when the Great Pyramid was built.",
+   "source": "Wrangel Island",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "only 20% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Wrangel_Island",
+   "score": 44,
+   "parts": {
+    "curiosity": 6,
+    "hook": 12,
+    "visual": 6,
+    "interest": 8,
+    "shareability": 4,
+    "originality": 5,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "Woolly mammoths and the pyramids.",
+     "score": 12,
+     "notes": []
+    }
+   ],
+   "scenes": [],
+   "interest_note": "622/day on Wikipedia, momentum x1.14",
+   "similar_to": "queue/007-cleopatra-moon",
+   "series": null,
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified"
    ]
   },
   {
@@ -1274,294 +1632,6 @@
    ]
   },
   {
-   "category": "animals",
-   "title": "Owls Can't Move Their Eyes",
-   "fact": "Owls cannot move their eyes, so they turn their heads up to 270 degrees.",
-   "source": "Owl",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Owl",
-   "score": 43,
-   "parts": {
-    "curiosity": 11,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "270 degrees. Owls can't move their eyes.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "Owls can't move their eyes.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/061-owl-neck",
-   "series": "Animals That Break the Rules",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/061-owl-neck"
-   ]
-  },
-  {
-   "category": "human_body",
-   "title": "Stomach Acid",
-   "fact": "Stomach acid has a pH of about 1.5 to 3.5.",
-   "source": "Gastric acid",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Gastric_acid",
-   "score": 43,
-   "parts": {
-    "curiosity": 11,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "This sounds fake. Stomach acid has a pH of about 1.5 to 3.5.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "Stomach acid has a pH of about 1.5 to 3.5.",
-     "score": 13,
-     "notes": []
-    },
-    {
-     "text": "Stomach acid.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/029-stomach-acid-lining",
-   "series": "Secrets of the Human Body",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/029-stomach-acid-lining"
-   ]
-  },
-  {
-   "category": "ancient",
-   "title": "Woolly Mammoths and the Pyramids",
-   "fact": "Woolly mammoths still lived on Wrangel Island when the Great Pyramid was built.",
-   "source": "Wrangel Island",
-   "origin": "evergreen",
-   "verification": "needs_review",
-   "verification_note": "only 20% of key words found in source",
-   "source_url": "https://en.wikipedia.org/wiki/Wrangel_Island",
-   "score": 43,
-   "parts": {
-    "curiosity": 6,
-    "hook": 12,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 5,
-    "reliability": 3
-   },
-   "hooks": [
-    {
-     "text": "Woolly mammoths and the pyramids.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/007-cleopatra-moon",
-   "series": null,
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified"
-   ]
-  },
-  {
-   "category": "never_knew",
-   "title": "Honey Never Spoils",
-   "fact": "Edible honey has been found in ancient Egyptian tombs.",
-   "source": "Honey",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Honey",
-   "score": 43,
-   "parts": {
-    "curiosity": 11,
-    "hook": 12,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "This sounds fake. Edible honey has been found in ancient Egyptian tombs.",
-     "score": 12,
-     "notes": []
-    },
-    {
-     "text": "Edible honey has been found in ancient Egyptian tombs.",
-     "score": 10,
-     "notes": []
-    },
-    {
-     "text": "Honey never spoils.",
-     "score": 2,
-     "notes": [
-      "promises something the fact does not say"
-     ]
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "done/004-honey-never-spoils",
-   "series": null,
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to done/004-honey-never-spoils"
-   ]
-  },
-  {
-   "category": "space",
-   "title": "Jupiter's Great Red Spot",
-   "fact": "Jupiter's Great Red Spot is a storm wider than Earth that has lasted centuries.",
-   "source": "Great Red Spot",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
-   "score": 42,
-   "parts": {
-    "curiosity": 10,
-    "hook": 12,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Jupiter's Great Red Spot.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/068-great-red-spot",
-   "series": "Space Facts That Sound Fake",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/068-great-red-spot"
-   ]
-  },
-  {
-   "category": "strange_science",
-   "title": "Bananas Are Berries",
-   "fact": "Botanically, bananas are berries but strawberries are not.",
-   "source": "Berry (botany)",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Berry_(botany)",
-   "score": 42,
-   "parts": {
-    "curiosity": 10,
-    "hook": 15,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Botanically, bananas are berries but strawberries are not.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "This sounds fake. Botanically, bananas are berries but strawberries are not.",
-     "score": 15,
-     "notes": []
-    },
-    {
-     "text": "Bananas are berries.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/074-strawberry-not-berry",
-   "series": "Science Facts You Were Never Taught",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/074-strawberry-not-berry"
-   ]
-  },
-  {
-   "category": "history",
-   "title": "Cleopatra and the Pyramids",
-   "fact": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
-   "source": "Cleopatra",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Cleopatra",
-   "score": 39,
-   "parts": {
-    "curiosity": 10,
-    "hook": 12,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Cleopatra and the pyramids.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/007-cleopatra-moon",
-   "series": null,
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/007-cleopatra-moon"
-   ]
-  },
-  {
    "category": "space",
    "title": "Diamond Rain",
    "fact": "Scientists think it may rain diamonds deep inside Neptune and Uranus.",
@@ -1570,12 +1640,12 @@
    "verification": "needs_review",
    "verification_note": "only 22% of key words found in source",
    "source_url": "https://en.wikipedia.org/wiki/Neptune",
-   "score": 38,
+   "score": 41,
    "parts": {
     "curiosity": 6,
     "hook": 12,
     "visual": 6,
-    "interest": 7,
+    "interest": 10,
     "shareability": 4,
     "originality": 0,
     "reliability": 3
@@ -1598,7 +1668,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "2245/day on Wikipedia, momentum x0.97",
    "similar_to": "queue/051-diamond-rain",
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -1608,23 +1678,61 @@
    ]
   },
   {
+   "category": "extreme_nature",
+   "title": "The Driest Place on Earth",
+   "fact": "Parts of Antarctica's Dry Valleys have seen almost no rain for millions of years.",
+   "source": "McMurdo Dry Valleys",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "only 33% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys",
+   "score": 41,
+   "parts": {
+    "curiosity": 6,
+    "hook": 2,
+    "visual": 6,
+    "interest": 7,
+    "shareability": 7,
+    "originality": 10,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "The driest place on earth.",
+     "score": 2,
+     "notes": [
+      "promises something the fact does not say"
+     ]
+    }
+   ],
+   "scenes": [],
+   "interest_note": "183/day on Wikipedia, momentum x0.88",
+   "similar_to": null,
+   "series": "Strange Things About Planet Earth",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified",
+    "no strong honest hook"
+   ]
+  },
+  {
    "category": "human_body",
    "title": "Your Bones Are Alive",
    "fact": "Your skeleton is constantly rebuilt; bone tissue renews over about ten years.",
    "source": "Bone remodeling",
    "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
+   "verification": "needs_review",
+   "verification_note": "only 33% of key words found in source",
    "source_url": "https://en.wikipedia.org/wiki/Bone_remodeling",
-   "score": 38,
+   "score": 39,
    "parts": {
     "curiosity": 6,
     "hook": 12,
     "visual": 6,
-    "interest": 7,
+    "interest": 5,
     "shareability": 7,
     "originality": 0,
-    "reliability": 0
+    "reliability": 3
    },
    "hooks": [
     {
@@ -1646,137 +1754,13 @@
     }
    ],
    "scenes": [],
-   "interest_note": "no pageview data (neutral)",
+   "interest_note": "42/day on Wikipedia, momentum x1.17",
    "similar_to": "queue/046-bone-remodeling",
    "series": "Secrets of the Human Body",
    "eligible": false,
    "blocked_by": [
     "fact not verified",
     "too close to queue/046-bone-remodeling"
-   ]
-  },
-  {
-   "category": "human_body",
-   "title": "Your Gut Has Its Own Nervous System",
-   "fact": "The gut has hundreds of millions of neurons, often called the second brain.",
-   "source": "Enteric nervous system",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Enteric_nervous_system",
-   "score": 38,
-   "parts": {
-    "curiosity": 6,
-    "hook": 2,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 10,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "Your gut has its own nervous system.",
-     "score": 2,
-     "notes": [
-      "promises something the fact does not say"
-     ]
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Secrets of the Human Body",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "no strong honest hook"
-   ]
-  },
-  {
-   "category": "extreme_nature",
-   "title": "The Driest Place on Earth",
-   "fact": "Parts of Antarctica's Dry Valleys have seen almost no rain for millions of years.",
-   "source": "McMurdo Dry Valleys",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys",
-   "score": 38,
-   "parts": {
-    "curiosity": 6,
-    "hook": 2,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 7,
-    "originality": 10,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "The driest place on earth.",
-     "score": 2,
-     "notes": [
-      "promises something the fact does not say"
-     ]
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": null,
-   "series": "Strange Things About Planet Earth",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "no strong honest hook"
-   ]
-  },
-  {
-   "category": "survival",
-   "title": "The Immortal Jellyfish",
-   "fact": "Turritopsis dohrnii can turn back into a polyp, restarting its life cycle.",
-   "source": "Turritopsis dohrnii",
-   "origin": "evergreen",
-   "verification": "no_source",
-   "verification_note": "source text unavailable",
-   "source_url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
-   "score": 35,
-   "parts": {
-    "curiosity": 6,
-    "hook": 12,
-    "visual": 6,
-    "interest": 7,
-    "shareability": 4,
-    "originality": 0,
-    "reliability": 0
-   },
-   "hooks": [
-    {
-     "text": "This sounds fake. Turritopsis dohrnii can turn back into a polyp, restarting its life cycle.",
-     "score": 12,
-     "notes": []
-    },
-    {
-     "text": "Turritopsis dohrnii can turn back into a polyp, restarting its life cycle.",
-     "score": 10,
-     "notes": []
-    },
-    {
-     "text": "The immortal jellyfish.",
-     "score": 2,
-     "notes": [
-      "promises something the fact does not say"
-     ]
-    }
-   ],
-   "scenes": [],
-   "interest_note": "no pageview data (neutral)",
-   "similar_to": "queue/037-immortal-jellyfish",
-   "series": "Impossible Survival",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/037-immortal-jellyfish"
    ]
   },
   {
@@ -2234,14 +2218,6 @@
   },
   {
    "source": "google_trends",
-   "geo": "GB",
-   "query": "conor mcgregor",
-   "traffic": 200,
-   "category": "animals",
-   "context": "Max Holloway not waiting for Conor McGregor trilogy bout Max Holloway won’t wait for Conor McGregor, eyes lightweight & BMF title Max Holloway done with Conor McGregor, wants UFC or BMF title in 2027"
-  },
-  {
-   "source": "google_trends",
    "geo": "CA",
    "query": "dune, troisième partie",
    "traffic": 100,
@@ -2318,7 +2294,7 @@
    "query": "f1oversteer.com",
    "traffic": 200,
    "category": "space",
-   "context": "Lewis Hamilton told to stop getting into ‘political issues’ at Ferrari in Charles Leclerc battle Ex-F1 star issues ‘firm hand’ warning to Ferrari over rules of engagement Former Ferrari boss tells Lewis Hamilton and Charles Leclerc what really ‘decides’ who’s number one"
+   "context": "Former Ferrari boss tells Lewis Hamilton and Charles Leclerc what really ‘decides’ who’s number one Ex-F1 star issues ‘firm hand’ warning to Ferrari over rules of engagement Riccardo Patrese says Fred Vasseur was 'too soft' with Lewis Hamilton and Charles Leclerc in 2026"
   },
   {
    "source": "google_trends",
@@ -2347,7 +2323,7 @@
  ],
  "leads_by_category": {
   "strange_science": 7,
-  "animals": 18,
+  "animals": 17,
   "space": 13,
   "human_body": 14,
   "ocean": 7,
@@ -2896,109 +2872,7 @@
    "suggestion": "400 million. Days used to be shorter."
   }
  ],
- "errors": [
-  "extract Owl: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Owl: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Owl: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Turritopsis dohrnii: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Turritopsis dohrnii: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Turritopsis dohrnii: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Greenland shark: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Greenland shark: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Greenland shark: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Lungfish: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Lungfish: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Lungfish: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Snailfish: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Snailfish: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Snailfish: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Octopus: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Octopus: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Seabed: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Seabed: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Blue whale: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Blue whale: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Venus: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Venus: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Neptune: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Neptune: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Olympus Mons: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Olympus Mons: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Moon: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Moon: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Moon: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Boomerang Nebula: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Boomerang Nebula: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Boomerang Nebula: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Great Red Spot: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Great Red Spot: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Great Red Spot: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Bone remodeling: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Bone remodeling: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Bone remodeling: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Enteric nervous system: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Enteric nervous system: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Enteric nervous system: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Human height: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Human height: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Gastric acid: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Gastric acid: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Gastric acid: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Human brain: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Human brain: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Human brain: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Dream: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Dream: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Doorway effect: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Doorway effect: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Doorway effect: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Blind spot (vision): HTTPError HTTP Error 429: Too Many Requests",
-  "summary Blind spot (vision): HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Blind spot (vision): HTTPError HTTP Error 429: Too Many Requests",
-  "extract Cleopatra: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Cleopatra: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Cleopatra: HTTPError HTTP Error 429: Too Many Requests",
-  "extract University of Oxford: HTTPError HTTP Error 429: Too Many Requests",
-  "summary University of Oxford: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews University of Oxford: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Anglo-Zanzibar War: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Anglo-Zanzibar War: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Anglo-Zanzibar War: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Göbekli Tepe: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Göbekli Tepe: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Wrangel Island: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Wrangel Island: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Lightning: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Lightning: HTTPError HTTP Error 429: Too Many Requests",
-  "extract McMurdo Dry Valleys: HTTPError HTTP Error 429: Too Many Requests",
-  "summary McMurdo Dry Valleys: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews McMurdo Dry Valleys: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Lake Natron: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Lake Natron: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Lake Natron: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Glass: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Glass: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Mpemba effect: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Mpemba effect: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Mpemba effect: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Berry (botany): HTTPError HTTP Error 429: Too Many Requests",
-  "summary Berry (botany): HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Berry (botany): HTTPError HTTP Error 429: Too Many Requests",
-  "extract Harvard Mark II: HTTPError HTTP Error 429: Too Many Requests",
-  "pageviews Harvard Mark II: HTTPError HTTP Error 429: Too Many Requests",
-  "extract Yawn: HTTPError HTTP Error 429: Too Many Requests",
-  "summary Yawn: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "pageviews Yawn: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "extract Dark matter: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "summary Dark matter: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "pageviews Dark matter: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "extract Honey: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "summary Honey: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "pageviews Honey: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "extract Peanut: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "summary Peanut: HTTPError HTTP Error 429: Too many requests (f061ab2)",
-  "pageviews Peanut: HTTPError HTTP Error 429: Too many requests (f061ab2)"
- ],
+ "errors": [],
  "sources_ok": {
   "google_trends": true,
   "science_news": true,
