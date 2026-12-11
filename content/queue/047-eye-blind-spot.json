@@ -1,0 +1,45 @@
+{
+ "id": "047-eye-blind-spot",
+ "title": "Why Your Brain Has a Blind Spot",
+ "thumbnail_text": [
+  "YOU",
+  "CAN'T",
+  "SEE"
+ ],
+ "character": "a big cartoon human eye",
+ "beats": [
+  {
+   "text": "There's a small part of your visual field that you physically cannot see.",
+   "keyword": "YOU CAN'T SEE THIS",
+   "scene": "Eye cross-section; There's a small part of your visual field that you physically cannot see."
+  },
+  {
+   "text": "It's where the optic nerve leaves your eye, and there are no light-detecting cells there.",
+   "keyword": "LIGHT-DETECTING",
+   "scene": "optic nerve; It's where the optic nerve leaves your eye, and there are no light-detecting cells there."
+  },
+  {
+   "text": "Normally, your brain fills in the missing information using surrounding details and input from your other eye.",
+   "keyword": "INFORMATION",
+   "scene": "blind spot demonstration; Normally, your brain fills in the missing information using surrounding details and input from your other eye."
+  },
+  {
+   "text": "Your vision feels complete, even though part of the picture is missing. Follow for one strange fact a day.",
+   "keyword": "COMPLETE",
+   "scene": "brain filling visual gap; Your vision feels complete, even though part of the picture is missing."
+  }
+ ],
+ "description": "There's a small part of your visual field that you physically cannot see.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "your",
+  "brain",
+  "blind",
+  "spot",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "National Eye Institute: How the eyes work"
+ ]
+}

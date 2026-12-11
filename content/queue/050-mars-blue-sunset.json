@@ -1,0 +1,48 @@
+{
+ "id": "050-mars-blue-sunset",
+ "title": "Mars Has Blue Sunsets",
+ "thumbnail_text": [
+  "BLUE",
+  "SUNSET"
+ ],
+ "character": "a small rover on Mars",
+ "beats": [
+  {
+   "text": "On Earth, sunsets often turn red and orange.",
+   "keyword": "BLUE SUNSET",
+   "scene": "Martian landscape; On Earth, sunsets often turn red and orange."
+  },
+  {
+   "text": "But on Mars, the sky near the setting Sun can appear blue.",
+   "keyword": "SETTING",
+   "scene": "descending Sun; But on Mars, the sky near the setting Sun can appear blue."
+  },
+  {
+   "text": "Fine dust in the Martian atmosphere scatters light differently from Earth's atmosphere.",
+   "keyword": "DIFFERENTLY",
+   "scene": "atmospheric dust; Fine dust in the Martian atmosphere scatters light differently from Earth's atmosphere."
+  },
+  {
+   "text": "NASA rovers have photographed this strange phenomenon from the surface.",
+   "keyword": "PHOTOGRAPHED",
+   "scene": "blue light scattering; NASA rovers have photographed this strange phenomenon from the surface."
+  },
+  {
+   "text": "On another planet, even something as familiar as a sunset becomes completely alien. Follow for one strange fact a day.",
+   "keyword": "COMPLETELY",
+   "scene": "blue light scattering; On another planet, even something as familiar as a sunset becomes completely alien."
+  }
+ ],
+ "description": "On Earth, sunsets often turn red and orange.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "mars",
+  "blue",
+  "sunsets",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: Curiosity and Perseverance blue sunsets on Mars"
+ ]
+}

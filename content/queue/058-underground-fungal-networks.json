@@ -1,0 +1,50 @@
+{
+ "id": "058-underground-fungal-networks",
+ "title": "Some Trees Share Resources Underground",
+ "thumbnail_text": [
+  "HIDDEN",
+  "FOREST",
+  "NETWORK"
+ ],
+ "character": "an old oak tree with glowing roots",
+ "beats": [
+  {
+   "text": "Beneath a forest floor, fungal threads can connect with the roots of multiple plants.",
+   "keyword": "HIDDEN FOREST NETWORK",
+   "scene": "Forest camera descending underground; Beneath a forest floor, fungal threads can connect with the roots of multiple plants."
+  },
+  {
+   "text": "These partnerships are called mycorrhizae.",
+   "keyword": "PARTNERSHIPS",
+   "scene": "roots; These partnerships are called mycorrhizae."
+  },
+  {
+   "text": "Fungi can help plants obtain nutrients, while plants provide carbon compounds made through photosynthesis.",
+   "keyword": "PHOTOSYNTHESIS",
+   "scene": "growing fungal threads; Fungi can help plants obtain nutrients, while plants provide carbon compounds made through photosynthesis."
+  },
+  {
+   "text": "Researchers are still investigating how much material moves between connected plants.",
+   "keyword": "INVESTIGATING",
+   "scene": "nutrient exchange; Researchers are still investigating how much material moves between connected plants."
+  },
+  {
+   "text": "Beneath the trees, an entire hidden ecosystem is at work. Follow for one strange fact a day.",
+   "keyword": "ECOSYSTEM",
+   "scene": "nutrient exchange; Beneath the trees, an entire hidden ecosystem is at work."
+  }
+ ],
+ "description": "Beneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "some",
+  "trees",
+  "share",
+  "resources",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Karst et al. (2023), Nature Ecology & Evolution: positive citation bias and overinterpreted results in common mycorrhizal network research"
+ ]
+}

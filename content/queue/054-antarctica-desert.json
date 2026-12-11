@@ -1,0 +1,53 @@
+{
+ "id": "054-antarctica-desert",
+ "title": "Antarctica Is a Desert",
+ "thumbnail_text": [
+  "WORLD'S",
+  "BIGGEST",
+  "DESERT"
+ ],
+ "character": "a penguin standing on a vast ice sheet",
+ "beats": [
+  {
+   "text": "The largest desert on Earth isn't the Sahara.",
+   "keyword": "WORLD'S BIGGEST DESERT",
+   "scene": "Sahara transforming into Antarctica; The largest desert on Earth isn't the Sahara."
+  },
+  {
+   "text": "It's Antarctica.",
+   "keyword": "ANTARCTICA",
+   "scene": "precipitation comparison; It's Antarctica."
+  },
+  {
+   "text": "Deserts are defined by how little precipitation they receive, not how hot they are.",
+   "keyword": "PRECIPITATION",
+   "scene": "ice sheet aerial view; Deserts are defined by how little precipitation they receive, not how hot they are."
+  },
+  {
+   "text": "Much of Antarctica gets extremely little snowfall each year.",
+   "keyword": "ANTARCTICA",
+   "scene": "ice sheet aerial view; Much of Antarctica gets extremely little snowfall each year."
+  },
+  {
+   "text": "Despite containing enormous amounts of frozen water, it's one of the driest places on the planet.",
+   "keyword": "CONTAINING",
+   "scene": "ice sheet aerial view; Despite containing enormous amounts of frozen water, it's one of the driest places on the planet."
+  },
+  {
+   "text": "A desert made of ice. Follow for one strange fact a day.",
+   "keyword": "DESERT",
+   "scene": "ice sheet aerial view; A desert made of ice."
+  }
+ ],
+ "description": "The largest desert on Earth isn't the Sahara.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "antarctica",
+  "desert",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "British Antarctic Survey: Antarctic climate"
+ ]
+}

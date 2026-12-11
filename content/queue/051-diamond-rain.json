@@ -1,0 +1,44 @@
+{
+ "id": "051-diamond-rain",
+ "title": "It May Rain Diamonds on Other Planets",
+ "thumbnail_text": [
+  "DIAMOND",
+  "RAIN?"
+ ],
+ "character": "the ice giant planet Neptune",
+ "beats": [
+  {
+   "text": "Deep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.",
+   "keyword": "DIAMOND RAIN?",
+   "scene": "Ice giant cutaway; Deep inside planets like Neptune and Uranus, diamonds might form under extreme pressure."
+  },
+  {
+   "text": "Laboratory experiments suggest that carbon-rich materials can separate and produce tiny diamonds under conditions similar to those inside ice giants.",
+   "keyword": "EXPERIMENTS",
+   "scene": "compression; Laboratory experiments suggest that carbon-rich materials can separate and produce tiny diamonds under conditions similar to those inside ice giants."
+  },
+  {
+   "text": "These diamonds could sink deeper into the planets.",
+   "keyword": "DIAMONDS",
+   "scene": "carbon atoms forming crystals; These diamonds could sink deeper into the planets."
+  },
+  {
+   "text": "Scientists are still investigating the idea, but the weather inside distant worlds may be stranger than anything on Earth. Follow for one strange fact a day.",
+   "keyword": "INVESTIGATING",
+   "scene": "hypothetical diamond descent; Scientists are still investigating the idea, but the weather inside distant worlds may be stranger than anything on Earth."
+  }
+ ],
+ "description": "Deep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "rain",
+  "diamonds",
+  "other",
+  "planets",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "SLAC National Accelerator Laboratory: diamond rain experiments (Kraus et al. 2017; He et al. 2022)"
+ ]
+}

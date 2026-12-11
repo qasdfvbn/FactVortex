@@ -1,0 +1,50 @@
+{
+ "id": "038-crow-human-faces",
+ "title": "Crows Remember Human Faces",
+ "thumbnail_text": [
+  "IT",
+  "REMEMBERS",
+  "YOU"
+ ],
+ "character": "a clever glossy black crow",
+ "beats": [
+  {
+   "text": "A crow might remember your face for years.",
+   "keyword": "IT REMEMBERS YOU",
+   "scene": "Crow head tracking; A crow might remember your face for years."
+  },
+  {
+   "text": "Researchers discovered that American crows can recognize people associated with danger.",
+   "keyword": "RESEARCHERS",
+   "scene": "human silhouettes; Researchers discovered that American crows can recognize people associated with danger."
+  },
+  {
+   "text": "Even more surprising, other crows can learn about those people through social interactions.",
+   "keyword": "INTERACTIONS",
+   "scene": "memory visualization; Even more surprising, other crows can learn about those people through social interactions."
+  },
+  {
+   "text": "The information spreads beyond the birds that experienced the original threat.",
+   "keyword": "INFORMATION",
+   "scene": "flock communication; The information spreads beyond the birds that experienced the original threat."
+  },
+  {
+   "text": "So when a crow watches you, it may be doing much more than looking for food. Follow for one strange fact a day.",
+   "keyword": "WATCHES",
+   "scene": "flock communication; So when a crow watches you, it may be doing much more than looking for food."
+  }
+ ],
+ "description": "A crow might remember your face for years.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "crows",
+  "remember",
+  "human",
+  "faces",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "University of Washington: Marzluff et al., crows and human faces (2010, 2012)"
+ ]
+}

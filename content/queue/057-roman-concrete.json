@@ -1,0 +1,45 @@
+{
+ "id": "057-roman-concrete",
+ "title": "Ancient Romans Made Remarkable Concrete",
+ "thumbnail_text": [
+  "2,000",
+  "YEARS",
+  "STRONG"
+ ],
+ "character": "an ancient Roman builder",
+ "beats": [
+  {
+   "text": "Some ancient Roman concrete structures have survived for nearly two thousand years.",
+   "keyword": "2,000 YEARS STRONG",
+   "scene": "Roman architecture; Some ancient Roman concrete structures have survived for nearly two thousand years."
+  },
+  {
+   "text": "Researchers studying certain Roman concrete mixtures discovered lime-rich fragments that may help seal cracks when water enters.",
+   "keyword": "RESEARCHERS",
+   "scene": "concrete cross-section; Researchers studying certain Roman concrete mixtures discovered lime-rich fragments that may help seal cracks when water enters."
+  },
+  {
+   "text": "Modern experiments suggest this process could inspire more durable construction materials.",
+   "keyword": "CONSTRUCTION",
+   "scene": "crack formation; Modern experiments suggest this process could inspire more durable construction materials."
+  },
+  {
+   "text": "An ancient building technique may still have something to teach modern engineers. Follow for one strange fact a day.",
+   "keyword": "TECHNIQUE",
+   "scene": "mineral growth sealing cracks; An ancient building technique may still have something to teach modern engineers."
+  }
+ ],
+ "description": "Some ancient Roman concrete structures have survived for nearly two thousand years.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "ancient",
+  "romans",
+  "made",
+  "remarkable",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Seymour et al. (2023), Science Advances (MIT): hot mixing and self-healing Roman concrete"
+ ]
+}

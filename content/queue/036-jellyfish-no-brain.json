@@ -1,0 +1,54 @@
+{
+ "id": "036-jellyfish-no-brain",
+ "title": "The Animal Without a Brain",
+ "thumbnail_text": [
+  "NO",
+  "BRAIN.",
+  "STILL"
+ ],
+ "character": "a glowing translucent jellyfish",
+ "beats": [
+  {
+   "text": "This animal has no heart, no bones, and no centralized brain.",
+   "keyword": "NO BRAIN. STILL ALIVE.",
+   "scene": "Pulsating jellyfish; This animal has no heart, no bones, and no centralized brain."
+  },
+  {
+   "text": "Yet jellyfish have survived for hundreds of millions of years.",
+   "keyword": "JELLYFISH",
+   "scene": "moving tentacles; Yet jellyfish have survived for hundreds of millions of years."
+  },
+  {
+   "text": "Instead of a brain, they use networks of nerves to detect changes around them and coordinate movement.",
+   "keyword": "COORDINATE",
+   "scene": "transparent anatomy; Instead of a brain, they use networks of nerves to detect changes around them and coordinate movement."
+  },
+  {
+   "text": "Their bodies pulse to move through the ocean.",
+   "keyword": "THROUGH",
+   "scene": "glowing nerve network; Their bodies pulse to move through the ocean."
+  },
+  {
+   "text": "Some species can even detect light.",
+   "keyword": "SPECIES",
+   "scene": "light detection; Some species can even detect light."
+  },
+  {
+   "text": "Life doesn't always need a brain to be extraordinary. Follow for one strange fact a day.",
+   "keyword": "EXTRAORDINARY",
+   "scene": "light detection; Life doesn't always need a brain to be extraordinary."
+  }
+ ],
+ "description": "This animal has no heart, no bones, and no centralized brain.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "animal",
+  "without",
+  "brain",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Smithsonian Ocean: Jellyfish and Comb Jellies"
+ ]
+}

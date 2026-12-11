@@ -1,0 +1,55 @@
+{
+ "id": "043-chameleon-color",
+ "title": "The Truth About Chameleon Colors",
+ "thumbnail_text": [
+  "NOT",
+  "JUST",
+  "CAMOUFLAGE"
+ ],
+ "character": "a colorful panther chameleon",
+ "beats": [
+  {
+   "text": "Chameleons don't change color only to hide.",
+   "keyword": "NOT JUST CAMOUFLAGE",
+   "scene": "Walking chameleon; Chameleons don't change color only to hide."
+  },
+  {
+   "text": "They also use color to communicate, respond to temperature, and display their physical condition.",
+   "keyword": "COMMUNICATE",
+   "scene": "shifting colors; They also use color to communicate, respond to temperature, and display their physical condition."
+  },
+  {
+   "text": "In some species, microscopic crystals in their skin change how light is reflected.",
+   "keyword": "MICROSCOPIC",
+   "scene": "microscopic crystal lattice; In some species, microscopic crystals in their skin change how light is reflected."
+  },
+  {
+   "text": "By adjusting the spacing between those crystals, the animal can produce different colors.",
+   "keyword": "ADJUSTING",
+   "scene": "reflected wavelengths; By adjusting the spacing between those crystals, the animal can produce different colors."
+  },
+  {
+   "text": "It's not just camouflage.",
+   "keyword": "CAMOUFLAGE",
+   "scene": "reflected wavelengths; It's not just camouflage."
+  },
+  {
+   "text": "It's living optical technology. Follow for one strange fact a day.",
+   "keyword": "TECHNOLOGY",
+   "scene": "reflected wavelengths; It's living optical technology."
+  }
+ ],
+ "description": "Chameleons don't change color only to hide.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "truth",
+  "about",
+  "chameleon",
+  "colors",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Teyssier et al. (2015), Nature Communications, University of Geneva: photonic crystals in chameleons"
+ ]
+}

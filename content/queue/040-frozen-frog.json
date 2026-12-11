@@ -1,0 +1,49 @@
+{
+ "id": "040-frozen-frog",
+ "title": "The Frog That Freezes Solid",
+ "thumbnail_text": [
+  "FROZEN",
+  "ALIVE"
+ ],
+ "character": "a small brown wood frog",
+ "beats": [
+  {
+   "text": "During winter, a wood frog can survive with much of the water in its body frozen.",
+   "keyword": "FROZEN ALIVE",
+   "scene": "Snowfall; During winter, a wood frog can survive with much of the water in its body frozen."
+  },
+  {
+   "text": "Its heart stops beating, and it stops breathing.",
+   "keyword": "BREATHING",
+   "scene": "ice forming; Its heart stops beating, and it stops breathing."
+  },
+  {
+   "text": "Special substances, including glucose, help protect its cells from freezing damage.",
+   "keyword": "SUBSTANCES",
+   "scene": "protected cells; Special substances, including glucose, help protect its cells from freezing damage."
+  },
+  {
+   "text": "When temperatures rise, the ice melts, its heart starts again, and the frog returns to normal activity.",
+   "keyword": "TEMPERATURES",
+   "scene": "heartbeat stopping and restarting; When temperatures rise, the ice melts, its heart starts again, and the frog returns to normal activity."
+  },
+  {
+   "text": "For this animal, winter is an incredible biological shutdown. Follow for one strange fact a day.",
+   "keyword": "INCREDIBLE",
+   "scene": "heartbeat stopping and restarting; For this animal, winter is an incredible biological shutdown."
+  }
+ ],
+ "description": "During winter, a wood frog can survive with much of the water in its body frozen.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "frog",
+  "that",
+  "freezes",
+  "solid",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "National Park Service: Wood Frog (Denali)"
+ ]
+}

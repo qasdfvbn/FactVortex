@@ -1,0 +1,44 @@
+{
+ "id": "056-earth-magnetic-shield",
+ "title": "The Earth Has a Hidden Magnetic Shield",
+ "thumbnail_text": [
+  "INVISIBLE",
+  "SHIELD"
+ ],
+ "character": "planet Earth with glowing magnetic field lines",
+ "beats": [
+  {
+   "text": "Earth is surrounded by an invisible magnetic field that helps protect us from charged particles coming from the Sun.",
+   "keyword": "INVISIBLE SHIELD",
+   "scene": "Earth cutaway; Earth is surrounded by an invisible magnetic field that helps protect us from charged particles coming from the Sun."
+  },
+  {
+   "text": "When some of these particles interact with gases in our upper atmosphere, they produce beautiful auroras.",
+   "keyword": "ATMOSPHERE",
+   "scene": "flowing outer core; When some of these particles interact with gases in our upper atmosphere, they produce beautiful auroras."
+  },
+  {
+   "text": "The magnetic field is generated mainly by moving electrically conductive material inside Earth's outer core.",
+   "keyword": "ELECTRICALLY",
+   "scene": "magnetic field lines; The magnetic field is generated mainly by moving electrically conductive material inside Earth's outer core."
+  },
+  {
+   "text": "Our planet has a natural shield powered from within. Follow for one strange fact a day.",
+   "keyword": "NATURAL",
+   "scene": "solar particles; Our planet has a natural shield powered from within."
+  }
+ ],
+ "description": "Earth is surrounded by an invisible magnetic field that helps protect us from charged particles coming from the Sun.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "earth",
+  "hidden",
+  "magnetic",
+  "shield",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: Earth's magnetosphere"
+ ]
+}

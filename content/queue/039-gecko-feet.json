@@ -1,0 +1,53 @@
+{
+ "id": "039-gecko-feet",
+ "title": "How Geckos Walk on Ceilings",
+ "thumbnail_text": [
+  "DEFYING",
+  "GRAVITY"
+ ],
+ "character": "a bright green gecko with big eyes",
+ "beats": [
+  {
+   "text": "A gecko can run across a ceiling without glue or suction cups.",
+   "keyword": "DEFYING GRAVITY",
+   "scene": "Gecko climbing; A gecko can run across a ceiling without glue or suction cups."
+  },
+  {
+   "text": "Its secret is hidden inside its toes.",
+   "keyword": "SECRET",
+   "scene": "microscopic toe structures; Its secret is hidden inside its toes."
+  },
+  {
+   "text": "Millions of microscopic hair-like structures get extremely close to surfaces, creating tiny molecular attractions.",
+   "keyword": "MICROSCOPIC",
+   "scene": "molecular attraction; Millions of microscopic hair-like structures get extremely close to surfaces, creating tiny molecular attractions."
+  },
+  {
+   "text": "Individually, these forces are weak.",
+   "keyword": "INDIVIDUALLY",
+   "scene": "ceiling movement; Individually, these forces are weak."
+  },
+  {
+   "text": "Together, they're strong enough to support the gecko's weight.",
+   "keyword": "TOGETHER",
+   "scene": "ceiling movement; Together, they're strong enough to support the gecko's weight."
+  },
+  {
+   "text": "Nature invented an extraordinary adhesive long before humans did. Follow for one strange fact a day.",
+   "keyword": "EXTRAORDINARY",
+   "scene": "ceiling movement; Nature invented an extraordinary adhesive long before humans did."
+  }
+ ],
+ "description": "A gecko can run across a ceiling without glue or suction cups.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "geckos",
+  "walk",
+  "ceilings",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Autumn et al. (2000, 2002), Nature/PNAS: gecko setae and van der Waals adhesion"
+ ]
+}

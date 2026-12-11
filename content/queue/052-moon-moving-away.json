@@ -1,0 +1,43 @@
+{
+ "id": "052-moon-moving-away",
+ "title": "The Moon Is Moving Away",
+ "thumbnail_text": [
+  "GOODBYE",
+  "MOON"
+ ],
+ "character": "the Moon and the Earth",
+ "beats": [
+  {
+   "text": "The Moon is slowly moving away from Earth at about 3.8 centimeters every year.",
+   "keyword": "GOODBYE MOON",
+   "scene": "Earth tides; The Moon is slowly moving away from Earth at about 3.8 centimeters every year."
+  },
+  {
+   "text": "Scientists measure this using laser pulses reflected by equipment left on the lunar surface.",
+   "keyword": "SCIENTISTS",
+   "scene": "lunar orbit expanding; Scientists measure this using laser pulses reflected by equipment left on the lunar surface."
+  },
+  {
+   "text": "The movement is connected to gravitational interactions between Earth and the Moon, especially tides.",
+   "keyword": "GRAVITATIONAL",
+   "scene": "laser ranging; The movement is connected to gravitational interactions between Earth and the Moon, especially tides."
+  },
+  {
+   "text": "You won't notice the difference in your lifetime, but over millions of years, the Earth-Moon system changes dramatically. Follow for one strange fact a day.",
+   "keyword": "DRAMATICALLY",
+   "scene": "animated timeline; You won't notice the difference in your lifetime, but over millions of years, the Earth-Moon system changes dramatically."
+  }
+ ],
+ "description": "The Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "moon",
+  "moving",
+  "away",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: Lunar Laser Ranging; Apollo retroreflectors"
+ ]
+}

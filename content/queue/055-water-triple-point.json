@@ -1,0 +1,50 @@
+{
+ "id": "055-water-triple-point",
+ "title": "Water Can Boil and Freeze Together",
+ "thumbnail_text": [
+  "BOIL",
+  "AND",
+  "FREEZE"
+ ],
+ "character": "a glass chamber with ice, water and vapor",
+ "beats": [
+  {
+   "text": "Under very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.",
+   "keyword": "BOIL AND FREEZE",
+   "scene": "Transparent vacuum chamber; Under very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium."
+  },
+  {
+   "text": "Scientists call this the triple point.",
+   "keyword": "SCIENTISTS",
+   "scene": "ice crystals; Scientists call this the triple point."
+  },
+  {
+   "text": "It happens at a particular combination of temperature and pressure.",
+   "keyword": "COMBINATION",
+   "scene": "liquid bubbles; It happens at a particular combination of temperature and pressure."
+  },
+  {
+   "text": "Change those conditions, and one state becomes more stable than the others.",
+   "keyword": "CONDITIONS",
+   "scene": "animated phase diagram; Change those conditions, and one state becomes more stable than the others."
+  },
+  {
+   "text": "Something as ordinary as water can reveal some extraordinary physics. Follow for one strange fact a day.",
+   "keyword": "EXTRAORDINARY",
+   "scene": "animated phase diagram; Something as ordinary as water can reveal some extraordinary physics."
+  }
+ ],
+ "description": "Under very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "water",
+  "boil",
+  "freeze",
+  "together",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NIST: triple point of water (0.01 °C, 611.657 Pa)"
+ ]
+}

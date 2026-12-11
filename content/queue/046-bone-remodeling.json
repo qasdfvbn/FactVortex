@@ -1,0 +1,49 @@
+{
+ "id": "046-bone-remodeling",
+ "title": "Your Bones Are Constantly Rebuilding",
+ "thumbnail_text": [
+  "LIVING",
+  "SKELETON"
+ ],
+ "character": "a friendly cartoon skeleton",
+ "beats": [
+  {
+   "text": "Your skeleton isn't a permanent structure.",
+   "keyword": "LIVING SKELETON",
+   "scene": "Human skeleton; Your skeleton isn't a permanent structure."
+  },
+  {
+   "text": "It's alive and constantly rebuilding itself.",
+   "keyword": "CONSTANTLY",
+   "scene": "microscopic bone structure; It's alive and constantly rebuilding itself."
+  },
+  {
+   "text": "Specialized cells called osteoclasts remove old bone, while osteoblasts build new bone in its place.",
+   "keyword": "SPECIALIZED",
+   "scene": "animated bone-remodeling cells; Specialized cells called osteoclasts remove old bone, while osteoblasts build new bone in its place."
+  },
+  {
+   "text": "This process helps repair microscopic damage and adapt your skeleton to physical stress.",
+   "keyword": "MICROSCOPIC",
+   "scene": "animated bone-remodeling cells; This process helps repair microscopic damage and adapt your skeleton to physical stress."
+  },
+  {
+   "text": "The bones supporting you today are continually changing, even when you're standing completely still. Follow for one strange fact a day.",
+   "keyword": "CONTINUALLY",
+   "scene": "animated bone-remodeling cells; The bones supporting you today are continually changing, even when you're standing completely still."
+  }
+ ],
+ "description": "Your skeleton isn't a permanent structure.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "your",
+  "bones",
+  "constantly",
+  "rebuilding",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NIH National Institute of Arthritis and Musculoskeletal and Skin Diseases: bone remodeling"
+ ]
+}

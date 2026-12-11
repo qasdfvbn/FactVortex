@@ -1,0 +1,50 @@
+{
+ "id": "053-time-dilation",
+ "title": "Time Moves Differently in Space",
+ "thumbnail_text": [
+  "TIME",
+  "IS",
+  "NOT"
+ ],
+ "character": "a GPS satellite orbiting Earth with a glowing clock",
+ "beats": [
+  {
+   "text": "Time doesn't pass at exactly the same rate everywhere.",
+   "keyword": "TIME IS NOT CONSTANT",
+   "scene": "Earth and satellites; Time doesn't pass at exactly the same rate everywhere."
+  },
+  {
+   "text": "According to Einstein's relativity, motion and gravity affect how quickly clocks tick.",
+   "keyword": "RELATIVITY",
+   "scene": "synchronized clocks diverging; According to Einstein's relativity, motion and gravity affect how quickly clocks tick."
+  },
+  {
+   "text": "GPS satellites experience both effects, and their clocks must be corrected to keep navigation accurate.",
+   "keyword": "SATELLITES",
+   "scene": "spacetime visualization; GPS satellites experience both effects, and their clocks must be corrected to keep navigation accurate."
+  },
+  {
+   "text": "Without relativity, the technology guiding your everyday journeys would gradually become unreliable.",
+   "keyword": "RELATIVITY",
+   "scene": "spacetime visualization; Without relativity, the technology guiding your everyday journeys would gradually become unreliable."
+  },
+  {
+   "text": "Time is stranger than it seems. Follow for one strange fact a day.",
+   "keyword": "STRANGER",
+   "scene": "spacetime visualization; Time is stranger than it seems."
+  }
+ ],
+ "description": "Time doesn't pass at exactly the same rate everywhere.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "time",
+  "moves",
+  "differently",
+  "space",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NIST: time and relativity; Ashby (2003), Living Reviews in Relativity: Relativity in GPS"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "048-dna-length",
+ "title": "Your DNA Is Surprisingly Long",
+ "thumbnail_text": [
+  "2",
+  "METERS",
+  "INSIDE"
+ ],
+ "character": "a glowing DNA double helix",
+ "beats": [
+  {
+   "text": "Inside most of your body's nucleated cells is roughly two meters of DNA.",
+   "keyword": "2 METERS INSIDE A CELL",
+   "scene": "Cell zoom; Inside most of your body's nucleated cells is roughly two meters of DNA."
+  },
+  {
+   "text": "But the nucleus holding it is only a few micrometers across.",
+   "keyword": "MICROMETERS",
+   "scene": "nucleus; But the nucleus holding it is only a few micrometers across."
+  },
+  {
+   "text": "DNA fits because it wraps around proteins and folds into highly organized structures.",
+   "keyword": "STRUCTURES",
+   "scene": "chromosome unfolding; DNA fits because it wraps around proteins and folds into highly organized structures."
+  },
+  {
+   "text": "It's an extraordinary system for packing biological information into a microscopic space.",
+   "keyword": "EXTRAORDINARY",
+   "scene": "DNA wrapping around histones; It's an extraordinary system for packing biological information into a microscopic space."
+  },
+  {
+   "text": "Your cells are tiny, but the instructions inside them are enormous. Follow for one strange fact a day.",
+   "keyword": "INSTRUCTIONS",
+   "scene": "DNA wrapping around histones; Your cells are tiny, but the instructions inside them are enormous."
+  }
+ ],
+ "description": "Inside most of your body's nucleated cells is roughly two meters of DNA.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "your",
+  "surprisingly",
+  "long",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "National Human Genome Research Institute: Chromatin; Histone"
+ ]
+}

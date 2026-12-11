@@ -1,0 +1,49 @@
+{
+ "id": "041-axolotl-regeneration",
+ "title": "Axolotls Can Regrow Body Parts",
+ "thumbnail_text": [
+  "REGROWS",
+  "LIMBS"
+ ],
+ "character": "a smiling pink axolotl with feathery gills",
+ "beats": [
+  {
+   "text": "Imagine losing an arm and growing it back.",
+   "keyword": "REGROWS LIMBS",
+   "scene": "Axolotl swimming; Imagine losing an arm and growing it back."
+  },
+  {
+   "text": "Axolotls can regenerate entire limbs, including bones, muscles, nerves, and skin.",
+   "keyword": "REGENERATE",
+   "scene": "non-graphic limb regeneration; Axolotls can regenerate entire limbs, including bones, muscles, nerves, and skin."
+  },
+  {
+   "text": "After an injury, cells gather near the damaged area and form a structure called a blastema.",
+   "keyword": "STRUCTURE",
+   "scene": "cell growth; After an injury, cells gather near the damaged area and form a structure called a blastema."
+  },
+  {
+   "text": "These cells help rebuild the missing limb.",
+   "keyword": "REBUILD",
+   "scene": "reconstructed limb; These cells help rebuild the missing limb."
+  },
+  {
+   "text": "Scientists study axolotls because their remarkable biology could reveal new secrets about healing. Follow for one strange fact a day.",
+   "keyword": "SCIENTISTS",
+   "scene": "reconstructed limb; Scientists study axolotls because their remarkable biology could reveal new secrets about healing."
+  }
+ ],
+ "description": "Imagine losing an arm and growing it back.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "axolotls",
+  "regrow",
+  "body",
+  "parts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "National Institutes of Health: axolotl limb regeneration research"
+ ]
+}

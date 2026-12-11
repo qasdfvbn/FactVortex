@@ -1,0 +1,49 @@
+{
+ "id": "042-electric-eel",
+ "title": "A Fish That Makes Its Own Electricity",
+ "thumbnail_text": [
+  "LIVING",
+  "BATTERY"
+ ],
+ "character": "a long dark electric eel crackling with blue sparks",
+ "beats": [
+  {
+   "text": "An electric eel is basically a swimming battery.",
+   "keyword": "LIVING BATTERY",
+   "scene": "Electric eel swimming; An electric eel is basically a swimming battery."
+  },
+  {
+   "text": "Specialized cells called electrocytes work together to generate powerful electrical discharges.",
+   "keyword": "ELECTROCYTES",
+   "scene": "electrocytes activating; Specialized cells called electrocytes work together to generate powerful electrical discharges."
+  },
+  {
+   "text": "Some species can produce more than 800 volts.",
+   "keyword": "800 VOLTS",
+   "scene": "electrical field spreading through water; Some species can produce more than 800 volts."
+  },
+  {
+   "text": "The electricity helps them hunt, defend themselves, and sense their surroundings.",
+   "keyword": "SURROUNDINGS",
+   "scene": "electrical field spreading through water; The electricity helps them hunt, defend themselves, and sense their surroundings."
+  },
+  {
+   "text": "Thousands of tiny biological batteries working together inside one extraordinary animal. Follow for one strange fact a day.",
+   "keyword": "EXTRAORDINARY",
+   "scene": "electrical field spreading through water; Thousands of tiny biological batteries working together inside one extraordinary animal."
+  }
+ ],
+ "description": "An electric eel is basically a swimming battery.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "fish",
+  "that",
+  "makes",
+  "electricity",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "de Santana et al. (2019), Nature Communications: Electrophorus voltai, 860 V; Smithsonian National Zoo"
+ ]
+}

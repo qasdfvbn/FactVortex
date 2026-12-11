@@ -1,0 +1,50 @@
+{
+ "id": "045-brain-energy",
+ "title": "Your Brain Runs on 20 Watts",
+ "thumbnail_text": [
+  "ONLY",
+  "20",
+  "WATTS"
+ ],
+ "character": "a glowing friendly cartoon human brain",
+ "beats": [
+  {
+   "text": "Your brain performs an incredible amount of work using roughly 20 watts of power.",
+   "keyword": "ONLY 20 WATTS",
+   "scene": "Transparent head; Your brain performs an incredible amount of work using roughly 20 watts of power."
+  },
+  {
+   "text": "That's comparable to a small light bulb.",
+   "keyword": "COMPARABLE",
+   "scene": "neurons firing; That's comparable to a small light bulb."
+  },
+  {
+   "text": "Billions of neurons communicate through electrical and chemical signals, allowing you to think, move, remember, and dream.",
+   "keyword": "COMMUNICATE",
+   "scene": "light bulb comparison; Billions of neurons communicate through electrical and chemical signals, allowing you to think, move, remember, and dream."
+  },
+  {
+   "text": "Yet the brain consumes a surprisingly large share of your body's resting energy.",
+   "keyword": "SURPRISINGLY",
+   "scene": "energy flow; Yet the brain consumes a surprisingly large share of your body's resting energy."
+  },
+  {
+   "text": "You're carrying one of nature's most remarkable information-processing systems inside your skull. Follow for one strange fact a day.",
+   "keyword": "INFORMATION-PROCESSING",
+   "scene": "energy flow; You're carrying one of nature's most remarkable information-processing systems inside your skull."
+  }
+ ],
+ "description": "Your brain performs an incredible amount of work using roughly 20 watts of power.\n\nFollow Fact Vortex for one strange fact a day. 🌀",
+ "tags": [
+  "your",
+  "brain",
+  "runs",
+  "watts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Raichle & Gusnard (2002), PNAS: appraising the brain's energy budget (~20% of resting energy, ~20 W)"
+ ]
+}

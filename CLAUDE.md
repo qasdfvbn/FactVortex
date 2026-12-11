@@ -7,3 +7,10 @@
   Their Python tools are run from their own folder, e.g.
   `python3 .claude/skills/yt-script/hookscore.py --hook "..."`.
 - Never put secrets in files; YouTube keys live in GitHub Secrets.
+
+## Cinematic studio (studio/)
+- Engine overview, tool evaluation and limits: ENGINE.md
+- Cinematic Shorts: `python -m studio.make_short content/cinematic/<id>.json`
+- Documentaries: `python -m studio.doc content/documentaries/<file>.json [--seconds 60]`
+- 25 production skills: .claude/skills/<name>/SKILL.md (tests: .claude/skills/*/test.sh)
+- Scheduled publishing is controlled by publishing.json (false until the owner approves test videos).
