@@ -179,15 +179,17 @@ def make_sources(log=print):
         src["youtube"] = youtube
     else:
         log("[youtube] YT_ANALYTICS_* secrets missing: skipped")
-    if os.environ.get("META_ACCESS_TOKEN"):
+    # Analytics reads Meta with its own token (META_ANALYTICS_TOKEN); the publishing token
+    # META_ACCESS_TOKEN is never used here, so revoking one never breaks the other.
+    if os.environ.get("META_ANALYTICS_TOKEN"):
         from .meta_source import Facebook, Instagram
-        g = Graph()
+        g = Graph(token=os.environ["META_ANALYTICS_TOKEN"])
         ig, fb = Instagram(g, os.environ.get("INSTAGRAM_ACCOUNT_ID", "")), Facebook(g, os.environ.get("FACEBOOK_PAGE_ID", ""))
         clients.update(instagram=ig, facebook=fb)
         src["instagram"] = lambda pr, rec: ig.media(pr["post_id"])
         src["facebook"] = lambda pr, rec: fb.reel(pr["post_id"])
     else:
-        log("[meta] META_ACCESS_TOKEN missing: skipped")
+        log("[meta] META_ANALYTICS_TOKEN missing: skipped")
     return src, clients
 
 
@@ -268,7 +270,14 @@ def check(clients, db, out=print):
     if "instagram" in clients:
         g = clients["instagram"].g
         try:
-            sc = set(g.token_info()["scopes"])
+            ti = g.token_info()
+            sc = set(ti["scopes"])
+            exp = ti.get("expires_at")
+            row("Meta", "analytics token (META_ANALYTICS_TOKEN)", ti["valid"],
+                f"valid={ti['valid']}, type={ti.get('type')}, page matches="
+                f"{str(ti.get('profile_id')) == os.environ.get('FACEBOOK_PAGE_ID', '')}, expires="
+                + (datetime.fromtimestamp(exp, timezone.utc).strftime('%Y-%m-%d') if exp else "no fixed expiry reported (can still be revoked)")
+                + (f", error={ti['error']}" if ti.get("error") else ""))
         except MetaError as e:
             sc = set()
             row("Meta", "token", False, e.short())
@@ -291,7 +300,7 @@ def check(clients, db, out=print):
                     row(plat.title(), "per-video metrics unavailable", False,
                         "; ".join(f"{k}: {v}" for k, v in list(miss.items())[:12]))
     else:
-        row("Meta", "secrets", False, "META_ACCESS_TOKEN missing")
+        row("Meta", "secrets", False, "META_ANALYTICS_TOKEN missing")
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if path:
         with open(path, "a") as f:
