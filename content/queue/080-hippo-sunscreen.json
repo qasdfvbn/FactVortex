@@ -1,0 +1,56 @@
+{
+ "id": "080-hippo-sunscreen",
+ "title": "Hippos Make Their Own Sunscreen",
+ "thumbnail_text": [
+  "RED",
+  "SWEAT"
+ ],
+ "beats": [
+  {
+   "text": "Hippos sweat red, and it protects them from the sun.",
+   "keyword": "RED SWEAT"
+  },
+  {
+   "text": "It looks like blood, but it's a thick oily fluid from glands in their skin.",
+   "keyword": "NOT BLOOD"
+  },
+  {
+   "text": "Here's the twist: it contains two pigments, one red and one orange.",
+   "keyword": "TWO PIGMENTS"
+  },
+  {
+   "text": "Japanese chemists found they absorb ultraviolet light, a natural sunscreen.",
+   "keyword": "SUNSCREEN"
+  },
+  {
+   "text": "The red pigment also slowed the growth of bacteria in their tests.",
+   "keyword": "ANTIBIOTIC"
+  },
+  {
+   "text": "A three tonne animal that brings its own sunblock. Follow for one real fact a day.",
+   "keyword": "BUILT-IN SPF"
+  }
+ ],
+ "description": "Hippo skin secretes a red-orange fluid. Saikawa et al. (Nature, 2004) identified the pigments hipposudoric acid (red) and norhipposudoric acid (orange); both absorb UV light and the red one inhibited bacteria. Adult hippos weigh about 1.5-3 tonnes.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "hippo",
+  "animal facts",
+  "africa",
+  "nature",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Saikawa et al. (2004) Nature 429: 363, 'The red sweat of the hippopotamus'",
+  "Smithsonian National Zoo: Hippopotamus"
+ ],
+ "media": [
+  "Hippopotamus amphibius",
+  "hippo in water",
+  "hippo yawning",
+  "hippo river",
+  "hippopotamus herd",
+  "hippo close up"
+ ]
+}

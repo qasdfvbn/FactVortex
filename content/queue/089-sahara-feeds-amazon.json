@@ -1,0 +1,56 @@
+{
+ "id": "089-sahara-feeds-amazon",
+ "title": "The Sahara Desert Fertilises the Amazon",
+ "thumbnail_text": [
+  "DUST",
+  "= FERTILISER"
+ ],
+ "beats": [
+  {
+   "text": "The world's biggest desert feeds the world's biggest rainforest.",
+   "keyword": "DUST BRIDGE"
+  },
+  {
+   "text": "Winds lift Saharan dust and carry it across the Atlantic.",
+   "keyword": "ACROSS THE OCEAN"
+  },
+  {
+   "text": "NASA's CALIPSO satellite estimated about 27.7 million tonnes reach the Amazon each year.",
+   "keyword": "27.7 MILLION T"
+  },
+  {
+   "text": "But the dust isn't just dirt: it carries phosphorus, a nutrient the rainforest is short of.",
+   "keyword": "PHOSPHORUS"
+  },
+  {
+   "text": "About 22,000 tonnes a year, roughly what the Amazon loses to rain and floods.",
+   "keyword": "22,000 T"
+  },
+  {
+   "text": "One desert, keeping a forest alive. Follow for one real fact a day.",
+   "keyword": "CONNECTED PLANET"
+  }
+ ],
+ "description": "NASA: Yu et al. (Geophysical Research Letters, 2015) used CALIPSO lidar data to estimate about 182 million tonnes of Saharan dust cross the Atlantic each year, about 27.7 million tonnes settling on the Amazon basin and supplying about 22,000 tonnes of phosphorus, comparable to losses from rain and flooding.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "sahara",
+  "amazon",
+  "earth science",
+  "nature",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Yu et al. (2015) Geophysical Research Letters 42: 1984-1991",
+  "NASA: NASA Satellite Reveals How Much Saharan Dust Feeds Amazon's Plants"
+ ],
+ "media": [
+  "Sahara desert dunes",
+  "sand dunes wind",
+  "nasa:Saharan dust Atlantic",
+  "Amazon rainforest aerial",
+  "rainforest canopy",
+  "Amazon river aerial"
+ ]
+}
