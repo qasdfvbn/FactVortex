@@ -17,18 +17,20 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 200
+    env:
+      DOC: content/documentaries/03-space-facts-sound-fake.json   # the documentary under test
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng && pip install -q -r requirements.txt -r requirements-studio.txt
-      - run: python -m studio.kitdoc content/documentaries/02-animals-break-rules.json
+      - run: python -m studio.kitdoc "$DOC"
       - name: Frames + QC report (branch doc-previews)
         if: always()
         run: |
-          d=output/doc02-animals-break-rules; mkdir -p /tmp/pv
-          cp $d/qc.md $d/manifest.json $d/chapters.txt $d/meta.json $d/thumbnail.png /tmp/pv/ 2>/dev/null || true
+          d=output/$(python3 -c "import json,os;print(json.load(open(os.environ['DOC']))['id'])"); mkdir -p /tmp/pv
+          cp $d/qc.md $d/manifest.json $d/voice.words.json $d/chapters.txt $d/meta.json $d/thumbnail.png /tmp/pv/ 2>/dev/null || true
           v=$d/video.mp4; [ -f $v ] && { dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $v); echo "$dur" > /tmp/pv/duration.txt
             for f in $(seq 0.03 0.047 0.99); do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i $v -frames:v 1 -vf scale=480:-2 /tmp/pv/f_$f.jpg; done; }
           cd /tmp/pv && git init -q -b doc-previews && git add -A
