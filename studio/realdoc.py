@@ -90,10 +90,13 @@ class Footage:
         if q in self.pools:
             return self.pools[q]
         kind, term = "photo", q
-        for pre in ("video:", "nasavideo:", "nasa:"):
+        for pre in ("subj:", "video:", "nasavideo:", "nasa:"):
             if q.startswith(pre):
                 kind, term = pre[:-1], q[len(pre):].strip()
-        if kind in ("nasavideo", "nasa"):
+        if kind == "subj":
+            # any real clip of the same animal (videos only: the shot's own query supplies photos)
+            pool = rm.pixabay(term, limit=30)
+        elif kind in ("nasavideo", "nasa"):
             # space: NASA's own footage first, then NASA stills
             pool = rm.nasa(term, video=True) + rm.nasa(term)
         else:
@@ -104,12 +107,24 @@ class Footage:
         self.pools[q] = pool
         return pool
 
+    @staticmethod
+    def subject(q):
+        """'subj:<animal>' key for a plain/video query; None for space (NASA) queries."""
+        if q.startswith(("nasa:", "nasavideo:")):
+            return None
+        if q.startswith("subj:"):
+            return q
+        term = q[6:].strip() if q.startswith("video:") else q
+        s = rm.subject_of(term)
+        return f"subj:{s}" if s else None
+
     def _spare(self, q, need):
-        # a long real clip covers several (non-adjacent) shots, each from a fresh stretch of it
-        for seg in self.spare.get(q, []):
-            path, dur, off = seg
-            if path != self.prev and dur - off >= need + FADE:
-                seg[2] = off + need + FADE + 0.5
+        # a long real clip covers up to 3 (never adjacent) shots about the same subject, each from
+        # a fresh stretch of it, so the film stays moving without visibly repeating
+        for seg in self.spare.get(self.subject(q) or q, []):
+            path, dur, off, uses = seg
+            if path != self.prev and uses < 3 and dur - off >= need + FADE:
+                seg[2], seg[3] = off + need + FADE + 0.5, uses + 1
                 self.prev = path
                 return {"path": path, "kind": "video", "duration": dur, "start": off}
         return None
@@ -140,7 +155,7 @@ class Footage:
                 d = c.get("duration") or 0
                 start = min(d * 0.1, max(0.0, d - need - FADE))
                 if d - (start + need + FADE) >= 3:
-                    self.spare.setdefault(q, []).append([str(dest), d, start + need + FADE + 0.5])
+                    self.spare.setdefault(self.subject(q) or q, []).append([str(dest), d, start + need + FADE + 0.5, 1])
             self.prev = str(dest)
             return {"path": str(dest), "kind": c.get("kind", "photo"), "duration": c.get("duration"), "start": start}
         return self._spare(q, need) if video_only else None
@@ -152,7 +167,10 @@ class Footage:
             # the shot's own subject (moving footage, then a still of it) before the rest of the
             # paragraph/chapter's subjects, so the picture always matches the words spoken over it
             others = [q for q in dict.fromkeys(tries) if q != sh["query"]]
-            order = [(sh["query"], True), (sh["query"], False)] + [(q, True) for q in others] + [(q, False) for q in others]
+            own = sh["query"]
+            subj = [self.subject(own)] if self.subject(own) else []
+            order = ([(own, True)] + [(q, True) for q in subj] + [(own, False)] +
+                     [(q, True) for q in others] + [(q, False) for q in others])
             got = None
             for q, video_only in order:
                 got = self.take(q, i, sh["end"] - sh["start"], video_only)

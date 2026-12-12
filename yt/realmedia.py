@@ -299,6 +299,40 @@ def _pixabay_search(q, portrait=False):
     return hits
 
 
+def _subject_core(words):
+    subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), words[0] if words else "")
+    # species precision: "emperor penguin" needs both words (no king penguins, no emperor angelfish),
+    # "peregrine falcon" both (no kestrels or eagles); "jellyfish underwater" just the animal
+    core = [w for w in words if w not in STOP and len(w) > 2][:2]
+    if len(core) == 2 and core[1] in GENERIC:
+        core = core[:1]
+    return subj, core
+
+
+SPECIES = {"great white shark": "white shark", "white shark": "white shark", "tiger shark": "tiger shark",
+           "hammerhead": "hammerhead shark", "whale shark": "whale shark", "humpback": "humpback whale",
+           "sperm whale": "sperm whale", "blue whale": "blue whale", "killer whale": "orca", "leopard seal": "leopard seal",
+           "elephant seal": "elephant seal", "fur seal": "fur seal", "emperor penguin": "emperor penguin",
+           "king penguin": "king penguin", "peregrine": "peregrine falcon", "bottlenose": "bottlenose dolphin",
+           "wild dog": "african wild dog", "painted dog": "african wild dog", "snow leopard": "snow leopard",
+           "polar bear": "polar bear", "brown bear": "brown bear", "grizzly": "grizzly bear", "giant squid": "giant squid",
+           "manta": "manta ray", "sea otter": "sea otter", "sea turtle": "sea turtle", "green turtle": "sea turtle"}
+
+
+def subject_of(term):
+    """The animal/subject a query is about ("lions feeding" -> "lions", "Lycaon pictus pack" ->
+    "african wild dog"): shots fall back to other real clips of the same subject before a photo."""
+    t = term.lower()
+    for k, v in SPECIES.items():          # a two-word species keeps both words (no tiger shark for a white shark)
+        if k in t:
+            return v
+    for k, v in LATIN.items():            # a scientific name means exactly that species
+        if k in t:
+            return v
+    subj, _ = _subject_core(_pixabay_query(term).split())
+    return subj
+
+
 def pixabay(term, portrait=False, limit=12):
     """Real (non-animated) Pixabay video clips for a query, HD/4K, subject-checked against tags.
     Pixabay content licence: free for commercial use, no attribution required (credited anyway)."""
@@ -310,12 +344,7 @@ def pixabay(term, portrait=False, limit=12):
         hits = _pixabay_search(" ".join(words[:n]), portrait)
         if len(hits) >= 3 or n == 1:
             break
-    subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), words[0] if words else "")
-    # species precision: "emperor penguin" needs both words (no king penguins, no emperor angelfish),
-    # "peregrine falcon" both (no kestrels or eagles); "jellyfish underwater" just the animal
-    core = [w for w in words if w not in STOP and len(w) > 2][:2]
-    if len(core) == 2 and core[1] in GENERIC:
-        core = core[:1]
+    subj, core = _subject_core(words)
     out, why = [], {}
 
     def rej(r):
@@ -654,45 +683,77 @@ def make_scenes(script, folder: Path):
     # namesakes (a castle on Greece's Mount Olympus for "Olympus Mons")
     space = (sum(q.startswith("nasa:") for q in queries) * 2 >= len(queries)
              or bool({"space", "space facts", "astronomy", "planets", "solar system"} & set(script.get("tags", []))))
-    # round-robin across queries so consecutive shots differ, each query's best results first
-    rounds = 0
-    while len(picked) < need and rounds < 4:
-        progress = False
-        for q in queries:
-            if len(picked) >= need:
-                break
-            if q not in pools:
-                # real moving footage first (NASA for space, Pixabay HD/4K film for nature), then photos
-                if q.startswith("nasa:"):
-                    pools[q] = nasa(q[5:].strip(), video=True) + nasa(q[5:].strip())
-                elif space or SPACE.search(q):
-                    pools[q] = nasa(q, video=True) + commons(q)
-                else:
-                    pools[q] = pixabay(q, portrait=True) + commons(q)
-                print(f"[media] '{q}': {len(pools[q])} usable ({sum(c.get('kind') == 'video' for c in pools[q])} video)")
-            while pools[q]:
-                c = pools[q].pop(0)
-                if c["url"] in used:
-                    continue
-                used.add(c["url"])
-                if c.get("kind") == "video":
-                    dest = folder / f"shot_{len(picked):02d}.mp4"
-                    ok = download_video(c, dest, min_seconds=4.0)
-                    if ok:
-                        d = c.get("duration") or 0
-                        dest.with_name(dest.name + ".json").write_text(json.dumps(
-                            {"cx": crop_x(c.get("probe")), "start": round(min(d * 0.1, max(0.0, d - 6)), 2)}))
-                else:
-                    dest = folder / f"shot_{len(picked):02d}.jpg"
-                    ok = _download(c, dest)
+    def pool(q):
+        if q not in pools:
+            # real moving footage first (NASA for space, Pixabay HD/4K film for nature), then photos;
+            # other real clips of the same animal come before any photo
+            if q.startswith("nasa:"):
+                pools[q] = nasa(q[5:].strip(), video=True) + nasa(q[5:].strip())
+            elif space or SPACE.search(q):
+                pools[q] = nasa(q, video=True) + commons(q)
+            else:
+                own = pixabay(q, portrait=True)
+                subj = subject_of(q)
+                more = [c for c in (pixabay(subj, portrait=True, limit=20) if subj and subj != _pixabay_query(q) else [])
+                        if c["url"] not in {o["url"] for o in own}]
+                pools[q] = own + more + commons(q)
+            print(f"[media] '{q}': {len(pools[q])} usable ({sum(c.get('kind') == 'video' for c in pools[q])} video)")
+        return pools[q]
+
+    picks = []      # (n-th pick of its query, query index, path, credit)
+    taken = {}
+
+    def take(qi, q, want_video):
+        for c in list(pool(q)):
+            if c["url"] in used:
+                pool(q).remove(c)
+                continue
+            if (c.get("kind") == "video") != want_video:
+                continue
+            pool(q).remove(c)
+            used.add(c["url"])
+            n = len(picks)
+            if want_video:
+                dest = folder / f"shot_{n:02d}.mp4"
+                ok = download_video(c, dest, min_seconds=4.0)
                 if ok:
-                    picked.append(dest)
-                    credits.append(dict(c, query=q, file=dest.name))
-                    progress = True
+                    d = c.get("duration") or 0
+                    dest.with_name(dest.name + ".json").write_text(json.dumps(
+                        {"cx": crop_x(c.get("probe")), "start": round(min(d * 0.1, max(0.0, d - 6)), 2)}))
+            else:
+                dest = folder / f"shot_{n:02d}.jpg"
+                ok = _download(c, dest)
+            if ok:
+                picks.append((taken.get(qi, 0), qi, dest, dict(c, query=q, file=dest.name)))
+                taken[qi] = taken.get(qi, 0) + 1
+                return True
+        return False
+
+    # pass 1: real video, round-robin across queries; pass 2: photos for what is still missing
+    for want_video in (True, False):
+        for _ in range(6):
+            progress = False
+            for qi, q in enumerate(queries):
+                if len(picks) >= need:
                     break
-        rounds += 1
-        if not progress:
+                progress |= take(qi, q, want_video)
+            if not progress or len(picks) >= need:
+                break
+    # still short: a second, later stretch of a long clip (never placed next to its first use)
+    for n0, qi, dest, cr in list(picks):
+        if len(picks) >= need:
             break
+        if dest.suffix == ".mp4" and (cr.get("duration") or 0) >= 12:
+            alt = dest.with_name(dest.stem + "b.mp4")
+            if not alt.exists():
+                alt.symlink_to(dest.name)
+            meta = json.loads(dest.with_name(dest.name + ".json").read_text())
+            meta["start"] = round(meta.get("start", 0) + (cr["duration"] - meta.get("start", 0)) / 2, 2)
+            alt.with_name(alt.name + ".json").write_text(json.dumps(meta))
+            picks.append((99, qi, alt, None))
+    picks.sort(key=lambda x: (x[0], x[1]))       # query order within each round, as the script runs
+    picked = [p[2] for p in picks]
+    credits = [p[3] for p in picks if p[3]]
     if len(picked) < max(4, len(counts) - 1):
         print(f"[media] only {len(picked)}/{need} shots; not enough for a real-media Short")
         return None, credits
