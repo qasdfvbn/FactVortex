@@ -39,6 +39,13 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
   clock starts a missed production window. Cause of the 12 Dec delay: production started only at
   20:10, so the film could not be public at 23:10.
 - 2026-12-12 Actions on Node 24 (merged 9c5ce1a; dry run 49020394945 without warnings).
+- 2026-12-12 Savanna documentary published on time-of-run: https://youtu.be/X-HKS5LLkxg (public,
+  QC PASS, 89.9% video shots; public at 20:34 UTC because production started at 20:10 under the
+  old schedule).
+- 2026-12-12 Shorts test 2 (49022648183, after the subject-word fix): 10/10 QC PASS, 60/93 video
+  shots (owl 9/9, Earth's core 11/11, Great Red Spot 7/7, magnetic shield 9/10, dolphins 7/8,
+  bamboo 7/9); no wrong-animal, food or museum shots in the frame review. Low video share where
+  free accurate footage is rare (axolotl, starfish, falcon): accurate photos are used instead.
 - 2026-12-12 Documentary 06 test 49016772865: QC PASS, 504 s, natural voice, 55.6% video; found
   museum jaws, food footage, soap bubbles, a bird feeder -> fixed on feature/shorts-real.
 
