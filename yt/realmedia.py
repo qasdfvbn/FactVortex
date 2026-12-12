@@ -413,6 +413,16 @@ def subject_of(term):
     return subj
 
 
+def blocked_clips():
+    """Clip ids rejected after a visual review (wrong subject in frame, burned-in logos...), never used again.
+    content/footage_blocklist.json: {"pixabay": {"<id>": "reason"}, "urls": {"<url>": "reason"}}."""
+    try:
+        b = json.loads((ROOT / "content" / "footage_blocklist.json").read_text())
+    except (OSError, ValueError):
+        return set(), set()
+    return {str(k) for k in b.get("pixabay", {})}, set(b.get("urls", {}))
+
+
 def pixabay(term, portrait=False, limit=12):
     """Real (non-animated) Pixabay video clips for a query, HD/4K, subject-checked against tags.
     Pixabay content licence: free for commercial use, no attribution required (credited anyway)."""
@@ -426,12 +436,16 @@ def pixabay(term, portrait=False, limit=12):
             break
     subj, core = _subject_core(words)
     out, why = [], {}
+    block_ids, _ = blocked_clips()
 
     def rej(r):
         why[r] = why.get(r, 0) + 1
 
     for h in hits:
         tags = h.get("tags", "")
+        if str(h.get("id", "")) in block_ids:
+            rej("reviewed-out")
+            continue
         if h.get("type", "film") != "film":
             rej("type:" + str(h.get("type")))
             continue
@@ -569,6 +583,8 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
     """Fetch a clip, check it decodes (>= 720p, long enough) and that sample frames are clean real
     footage (no readable text/watermarks, not flat cartoon graphics)."""
     import subprocess
+    if c.get("url") in blocked_clips()[1] or c.get("page") in blocked_clips()[1]:
+        return False
     raw = dest.with_suffix(".src")
     if not _stream(c["url"], raw, cap=150e6) and not (c.get("orig") and _stream(c["orig"], raw, cap=150e6)):
         return False
@@ -854,6 +870,8 @@ def _looks_bad(im) -> str:
 
 
 def _download(c, dest: Path, landscape=False) -> bool:
+    if c.get("url") in blocked_clips()[1] or c.get("page") in blocked_clips()[1]:
+        return False
     data = _get(c["url"])
     if not data or data[:3] != b"\xff\xd8\xff":
         return False
