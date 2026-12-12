@@ -41,7 +41,9 @@ BAD_CATS = re.compile(r"(Terra X|ZDF|Statues|Sculptures|Hunting trophies|Biodive
 EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
                    r"meeting|speaks|speech|lecture|exhibit|audience|students|workshop|mockup|model of)\b", re.I)
 ZOO = re.compile(r"(\bzoos?\b|zoolog|tierpark|tiergarten|dierenpark|captiv|enclosure|safari park|wildlife park|"
-                 r"\bpark zoo|menagerie|circus|\bpet\b)", re.I)
+                 r"\bpark zoo|menagerie|circus|\bpet\b|disney|animal kingdom|feeding the|hand[- ]?fed|petting|"
+                 r"\bstreets?\b|\bst\b|avenue|avenida|\broads?\b|highway|\bcity\b|downtown|traffic|scooter|\bcars?\b|"
+                 r"\bbus\b|building|zebra crossings?|pedestrian|market|statues?|sculptures?|monuments?)", re.I)
 NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lion dance|lion statue", re.I),
             "crocodile": re.compile(r"monitor|varanus|caiman|alligator", re.I),
             "leopard": re.compile(r"snow leopard|leopard seal|leopard gecko|clouded leopard|leopard shark|tank|leopard [12]|panzer|bundeswehr", re.I),
