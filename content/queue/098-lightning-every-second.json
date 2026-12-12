@@ -1,0 +1,53 @@
+{
+ "id": "098-lightning-every-second",
+ "title": "Lightning Flashes About 44 Times Every Second",
+ "thumbnail_text": [
+  "44 TIMES",
+  "A SECOND"
+ ],
+ "beats": [
+  {
+   "text": "Right now, lightning is flashing about forty four times every second.",
+   "keyword": "44 PER SECOND"
+  },
+  {
+   "text": "That adds up to around one point four billion flashes a year, counted by satellites.",
+   "keyword": "1.4 BILLION"
+  },
+  {
+   "text": "Most of them happen over land, especially in the tropics.",
+   "keyword": "MOSTLY LAND"
+  },
+  {
+   "text": "But the stormiest spot is Lake Maracaibo in Venezuela, with lightning on about three hundred nights a year.",
+   "keyword": "300 NIGHTS"
+  },
+  {
+   "text": "And lightning does strike twice: the Empire State Building is hit around twenty times a year. Follow for one strange fact a day.",
+   "keyword": "STRIKES TWICE"
+  }
+ ],
+ "description": "NASA satellite sensors (OTD/LIS) measured about 44 ± 5 lightning flashes per second worldwide, about 1.4 billion per year, mostly over land. Albrecht et al. (2016) identified Lake Maracaibo, Venezuela, as the top hotspot, with lightning on about 297 nights a year. The Empire State Building is struck about 20-25 times per year (NOAA).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "lightning",
+  "weather",
+  "extreme nature",
+  "earth",
+  "science facts",
+  "nature",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Global Hydrometeorology Resource Center: Lightning Imaging Sensor / Optical Transient Detector climatology",
+  "Albrecht et al. (2016) Where are the lightning hotspots on Earth?, Bulletin of the American Meteorological Society 97",
+  "NOAA National Severe Storms Laboratory: lightning basics"
+ ],
+ "media": [
+  "lightning storm",
+  "thunderstorm",
+  "lightning strike",
+  "lightning night",
+  "storm clouds",
+  "lightning"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "104-red-blood-cells",
+ "title": "Your Body Makes Millions of Blood Cells Every Second",
+ "thumbnail_text": [
+  "2 MILLION",
+  "PER SECOND"
+ ],
+ "beats": [
+  {
+   "text": "Your body makes over two million new red blood cells every second.",
+   "keyword": "2 MILLION / SEC"
+  },
+  {
+   "text": "They're made in your bone marrow, mostly in your hips, spine, ribs and skull.",
+   "keyword": "BONE MARROW"
+  },
+  {
+   "text": "Each one lives about one hundred and twenty days, then it's recycled by your spleen and liver.",
+   "keyword": "120 DAYS"
+  },
+  {
+   "text": "Here's the wild part: a red blood cell has no nucleus, so there's more room to carry oxygen.",
+   "keyword": "NO NUCLEUS"
+  },
+  {
+   "text": "In its short life, one cell travels around your body roughly a hundred and fifty thousand times. Follow for one strange fact a day.",
+   "keyword": "150,000 LAPS"
+  }
+ ],
+ "description": "Adults produce roughly 2-2.5 million red blood cells per second (about 200 billion per day) in red bone marrow, mainly in flat bones such as the pelvis, vertebrae, ribs and skull. Red blood cells live about 120 days, have no nucleus and are removed by macrophages in the spleen and liver; estimates suggest a cell completes around 150,000-170,000 circuits.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "blood",
+  "biology",
+  "health",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Sender, Fuchs & Milo (2016) Revised estimates for the number of human and bacteria cells in the body, PLoS Biology 14",
+  "Higgins (2015) Red blood cell population dynamics, Clinics in Laboratory Medicine 35",
+  "Encyclopaedia Britannica: Red blood cell"
+ ],
+ "media": [
+  "red blood cells microscope",
+  "blood cells",
+  "heart beating anatomy",
+  "microscope lab",
+  "blood flow",
+  "human anatomy"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "103-iss-16-sunrises",
+ "title": "Astronauts See 16 Sunrises Every Day",
+ "thumbnail_text": [
+  "16",
+  "SUNRISES"
+ ],
+ "beats": [
+  {
+   "text": "Astronauts on the International Space Station see about sixteen sunrises every day.",
+   "keyword": "16 SUNRISES"
+  },
+  {
+   "text": "The station races around Earth at about twenty eight thousand kilometres per hour.",
+   "keyword": "28,000 KM/H"
+  },
+  {
+   "text": "That's fast enough to circle the whole planet in about ninety minutes.",
+   "keyword": "90 MINUTES"
+  },
+  {
+   "text": "But that means day and night flip every forty five minutes, so crews live on a fixed clock.",
+   "keyword": "45 MIN NIGHTS"
+  },
+  {
+   "text": "They use the time of London, Greenwich Mean Time, to keep their bodies on schedule. Follow for one strange fact a day.",
+   "keyword": "GMT"
+  }
+ ],
+ "description": "NASA: the ISS orbits Earth about every 90 minutes at roughly 28,000 km/h (17,500 mph), so crews see about 16 sunrises and 16 sunsets per day. The station runs on Coordinated Universal Time (GMT).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space station",
+  "iss",
+  "astronauts",
+  "space",
+  "nasa",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: International Space Station facts and figures (nasa.gov)",
+  "NASA: A day in the life aboard the International Space Station"
+ ],
+ "media": [
+  "nasa:ISS sunrise",
+  "nasa:Earth from International Space Station",
+  "nasa:International Space Station orbit",
+  "earth from space",
+  "nasa:astronauts ISS",
+  "sunrise earth orbit"
+ ]
+}

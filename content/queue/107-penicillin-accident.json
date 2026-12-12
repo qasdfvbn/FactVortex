@@ -1,0 +1,53 @@
+{
+ "id": "107-penicillin-accident",
+ "title": "The Accident That Saved Millions of Lives",
+ "thumbnail_text": [
+  "A LUCKY",
+  "ACCIDENT"
+ ],
+ "beats": [
+  {
+   "text": "One of medicine's greatest discoveries started with a messy lab bench.",
+   "keyword": "MESSY LAB"
+  },
+  {
+   "text": "In nineteen twenty eight, Alexander Fleming came back from holiday to find mould growing on a dish of bacteria.",
+   "keyword": "1928"
+  },
+  {
+   "text": "But around the mould, the bacteria had died.",
+   "keyword": "BACTERIA DIED"
+  },
+  {
+   "text": "That mould made penicillin, the first antibiotic.",
+   "keyword": "PENICILLIN"
+  },
+  {
+   "text": "Mass-produced in the nineteen forties, antibiotics have since saved many millions of lives. Follow for one strange fact a day.",
+   "keyword": "MILLIONS SAVED"
+  }
+ ],
+ "description": "In September 1928, Alexander Fleming returned to his laboratory at St Mary's Hospital, London, and noticed that a Penicillium mould contaminating a Staphylococcus culture had killed the surrounding bacteria. Florey, Chain and colleagues developed penicillin as a drug; mass production began in the 1940s. Fleming, Florey and Chain shared the 1945 Nobel Prize.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "penicillin",
+  "antibiotics",
+  "medicine",
+  "science history",
+  "discoveries",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "American Chemical Society: Discovery and Development of Penicillin (National Historic Chemical Landmark)",
+  "The Nobel Prize in Physiology or Medicine 1945 (nobelprize.org)",
+  "Encyclopaedia Britannica: Penicillin; Alexander Fleming"
+ ],
+ "media": [
+  "petri dish bacteria",
+  "mould growing",
+  "laboratory microscope",
+  "science lab",
+  "bacteria microscope",
+  "medicine pills"
+ ]
+}
