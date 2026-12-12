@@ -192,13 +192,20 @@ def heartbeat_events(shots, rate=0.9):
     return ev
 
 
+VOICE_CHAIN = ("highpass=f=75,equalizer=f=250:t=q:w=1.2:g=-2.5,equalizer=f=3200:t=q:w=1.0:g=3,"
+               "acompressor=threshold=0.1:ratio=2.5:attack=8:release=120:makeup=1.4")
+# the beds lose their rumble and step aside in the band the words live in (1-4 kHz)
+BED_CHAIN = "highpass=f=110,equalizer=f=2400:t=q:w=1.2:g=-5"
+DUCK = "sidechaincompress=threshold=0.015:ratio=10:attack=15:release=400"
+
+
 def mix(voice: Path, music: Path, amb: Path, sfx_dir: Path, events, out: Path,
-        music_gain=0.32, amb_gain=0.28):
-    """voice + ducked music + ambience + timed sfx -> AAC, -14 LUFS."""
+        music_gain=0.32, amb_gain=0.14):
+    """voice (cleaned) + music and ambience ducked under it + timed sfx -> AAC, -14 LUFS."""
     inputs = ["-i", str(voice), "-i", str(music), "-i", str(amb)]
-    fl = [f"[1:a]volume={music_gain}[m]", f"[2:a]volume={amb_gain}[amb]",
-          "[0:a]asplit=2[v][vk]",
-          "[m][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[md]"]
+    fl = [f"[0:a]{VOICE_CHAIN},asplit=3[v][vk][vk2]",
+          f"[1:a]volume={music_gain},{BED_CHAIN}[m]", f"[2:a]volume={amb_gain},{BED_CHAIN}[a]",
+          f"[m][vk]{DUCK}[md]", f"[a][vk2]{DUCK}[amb]"]
     labels = ["[v]", "[md]", "[amb]"]
     for k, (at, name, vol) in enumerate(events, start=3):
         inputs += ["-i", str(sfx_dir / f"{name}.wav")]
