@@ -1,0 +1,25 @@
+name: Growth analysis (read-only)
+# Decrypts the analytics db in the runner and prints aggregated timing tables. Writes nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [feature/timing-real]
+    paths: ["growth/timing.py", ".github/workflows/growth-analyze.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: growth-analyze
+  cancel-in-progress: true
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ANALYTICS_KEY: ${{ secrets.ANALYTICS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q cryptography
+      - run: git clone -q --depth 1 -b growth-data "https://github.com/${{ github.repository }}" data
+      - run: python -m growth.timing --data data
