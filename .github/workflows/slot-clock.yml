@@ -6,6 +6,8 @@ name: Slot clock
 # A push of this file (re)starts the chain (no extra Short; a catch-up Short only on request).
 # Documentaries are produced ahead of their release time (documentary_lead_minutes, default 240):
 # the render + QC + upload happen early and YouTube makes the film public exactly at the slot.
+# Documentary Shorts (content/doc_shorts/schedule.json) are extra slots: three per film, ~6, 18
+# and 36 h after it, kept clear of the regular slots by studio/doc2shorts.py.
 # The cron below only restarts the chain if it ever stops (one copy runs at a time).
 
 on:
@@ -76,6 +78,19 @@ jobs:
               if is_doc:  # every N days from the anchor date, else the listed weekdays
                   rel = dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc)
                   slots.append((rel - dt.timedelta(minutes=lead), "documentary", rel))
+          # documentary Shorts (content/doc_shorts/schedule.json, written when a film is published):
+          # extra slots, started doc_shorts.lead_minutes before their release; published ones are skipped
+          import os.path
+          try:
+              dlead = int(sc.get("doc_shorts", {}).get("lead_minutes", 50))
+              for e in json.load(open("content/doc_shorts/schedule.json")):
+                  if os.path.exists(f"content/done/{e['id']}.json") or not os.path.exists(e["script"]):
+                      continue
+                  rel = dt.datetime.fromisoformat(e["at"].replace("Z", "+00:00"))
+                  if now - dt.timedelta(hours=2) < rel < now + dt.timedelta(days=3):
+                      slots.append((rel - dt.timedelta(minutes=dlead), "docshort", rel, e["script"]))
+          except Exception:
+              pass                               # no documentary Shorts planned
           # a restart inside a production window (start passed, release still ahead) must not lose the
           # slot: start it now if no run was started for it yet (and there is still time to make it)
           import os, subprocess
@@ -87,12 +102,12 @@ jobs:
                   return int(r.stdout.strip() or 1) > 0
               except Exception:
                   return True                    # unsure: never risk a duplicate
-          for st_, k_, rel_ in sorted(slots):
-              margin = dt.timedelta(minutes=15 if k_ == "short" else 60)
+          for st_, k_, rel_, *x_ in sorted(slots):
+              margin = dt.timedelta(minutes=60 if k_ == "documentary" else 15)
               if st_ <= now < rel_ - margin:
-                  wf = "make-video.yml" if k_ == "short" else "make-documentary.yml"
+                  wf = "make-documentary.yml" if k_ == "documentary" else "make-video.yml"
                   if not started(wf, st_ - dt.timedelta(minutes=2)):
-                      slots.append((now + dt.timedelta(seconds=61), k_, rel_))
+                      slots.append((now + dt.timedelta(seconds=61), k_, rel_, *x_))
           t, kind, *rel = min((s for s in slots if s[0] > now + dt.timedelta(seconds=60)), key=lambda s: (s[0], s[1] != "short"))
           wait = (t - now).total_seconds()
           limit = 5 * 3600
@@ -104,6 +119,8 @@ jobs:
               print(f"kind={kind}")
               if rel:
                   print("release=" + rel[0].strftime("%Y-%m-%dT%H:%M:%SZ"))
+              if len(rel) > 1:
+                  print("script=" + rel[1])
           EOF
       - name: Start the slot
         run: |
@@ -112,6 +129,9 @@ jobs:
           git pull -q || true
           if [ "$kind" = short ] && on shorts; then
             gh workflow run make-video.yml -R "$REPO" -f upload=true -f slot_at="${{ steps.wait.outputs.release }}"
+          fi
+          if [ "$kind" = docshort ] && on shorts; then
+            gh workflow run make-video.yml -R "$REPO" -f upload=true -f script="${{ steps.wait.outputs.script }}" -f slot_at="${{ steps.wait.outputs.release }}"
           fi
           if [ "$kind" = documentary ] && on documentaries; then
             gh workflow run make-documentary.yml -R "$REPO" -f upload=true -f publish_at="${{ steps.wait.outputs.release }}"

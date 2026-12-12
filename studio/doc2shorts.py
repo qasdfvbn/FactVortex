@@ -1,0 +1,487 @@
+"""Documentary to Shorts engine: three different vertical Shorts from every published documentary.
+
+  python -m studio.doc2shorts plan --doc 04-savanna-predators [--release 2026-12-12T20:34:00Z]
+
+Short 1, "moment": the strongest action sequence of the film (a chase, an ambush, a kill).
+Short 2, "fact":   the most surprising scientific finding, with the scenes that show it.
+Short 3, "teaser": a trailer for the full film, one striking line per chapter.
+
+Each Short is written as a normal real-footage Short script (beats with keywords and footage
+searches), so it is rendered by the same engine as the daily Shorts: original source files at the
+best available resolution (never the finished documentary with its burned-in subtitles), subject
+tracking and auto reframing to 9:16, the documentary's grading, captions and Andrew's voice, QC.
+Selection reads the documentary's narration, callouts and footage plan; the narration lines are
+the film's own fact-checked sentences, only re-ordered so the strongest line comes first. The
+last beat invites viewers to the full documentary; the description links to it where links work.
+
+The three Shorts are extra to the five daily Shorts. Their release times (about 6, 18 and 36 hours
+after the documentary) are moved to the nearest time that keeps clear of the regular Short slots
+and of the documentary production window; the slot clock starts them like any other slot.
+Settings: "doc_shorts" in schedule.json."""
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS, DONE = ROOT / "content/documentaries", ROOT / "content/done"
+OUT = ROOT / "content/doc_shorts"
+
+ACTION = re.compile(r"\b(chas\w*|charg\w*|sprint\w*|rush\w*|ambush\w*|stalk\w*|pounc\w*|kill\w*|hunt\w*|attack\w*|"
+                    r"leap\w*|strik\w*|bite|bit|grip\w*|drag\w*|explosiv\w*|fight\w*|stol\w*|steal\w*|haul\w*|"
+                    r"mob\w*|kick\w*|crack\w*|accelerat\w*|speed|fast\w*|creep\w*|surround\w*|flee\w*|escap\w*)\b", re.I)
+SURPRISE = re.compile(r"\b(surpris\w*|revealed|found|discover\w*|even|only|never|unique|strongest|fastest|largest|"
+                      r"longest|most|record\w*|actually|secret|vote|measured|million\w*|thousand\w*)\b", re.I)
+SOMBRE = re.compile(r"\b(endangered|sadly|extinct\w*|disappear\w*|uncertain|decline\w*|threat\w*)\b", re.I)
+FINDING = re.compile(r"\b(scientists|researchers|study|studies|revealed|discovered|surpris\w*|found that|vote\w*|"
+                     r"unique|fingerprint|actually)\b", re.I)          # a research finding: the best "fact" material
+NUMBER = re.compile(r"\d|\b(two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|forty|fifty|hundred|"
+                    r"thousand|million|quarter|third|half|dozen)\b", re.I)
+PRONOUN = re.compile(r"^(they|it|its|their|this|these|those|he|she|his|her|them)\b", re.I)
+CONNECTIVE = re.compile(r"^(and|but|so|yet|even then|then|also|still|today|sadly)\s*,?\s+", re.I)
+SINGULAR_START = re.compile(r"^(it|its)\b", re.I)
+LOOSE = re.compile(r"\b(it|its|they|their|them|this|these|those|he|she|his|her)\b", re.I)   # needs context
+TRAIL = {"a", "an", "the", "and", "or", "of", "in", "on", "to", "by", "for", "at", "as", "than", "with", "any",
+         "its", "their", "more", "most", "from", "that", "which"}
+
+CTAS = {
+    "moment": ["Watch the full documentary on Fact Vortex.",
+               "The full adventure awaits on Fact Vortex.",
+               "Discover the full story on our YouTube channel."],
+    "fact": ["Think that's incredible? Watch the full documentary.",
+             "Discover the full story on our YouTube channel.",
+             "Watch the complete film on Fact Vortex."],
+    "teaser": ["Don't miss the full documentary on our YouTube channel.",
+               "Watch the complete film on Fact Vortex.",
+               "Watch the full documentary on Fact Vortex."],
+}
+KINDS = ("moment", "fact", "teaser")
+DEFAULTS = {"enabled": True, "offsets_hours": [6, 18, 36], "min_gap_minutes": 75, "lead_minutes": 50,
+            "min_words": 50, "max_words": 92}
+
+
+def settings():
+    try:
+        sc = json.loads((ROOT / "schedule.json").read_text())
+    except Exception:
+        sc = {}
+    return {**DEFAULTS, **(sc.get("doc_shorts") or {})}, sc
+
+
+# ------------------------------------------------------------------ text helpers ---
+def sentences(text):
+    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
+
+
+def nwords(text):
+    return len(text.split())
+
+
+def subject(chapter_title, plural=True):
+    """'The Wild Dog' -> 'Wild dogs' (plural) / 'The wild dog' (singular)."""
+    t = re.sub(r"^the\s+", "", chapter_title.strip(), flags=re.I)
+    t = t[0].upper() + t[1:].lower() if t else t
+    if not plural:
+        return "The " + t.lower()
+    return t if t.endswith("s") else t + "s"
+
+
+def stand_alone(sentence, chapter_title):
+    """A sentence that can open a Short on its own: connective words dropped, a leading pronoun
+    replaced by the chapter's subject ('They even vote.' -> 'Wild dogs even vote.')."""
+    s = CONNECTIVE.sub("", sentence).strip()
+    s = s[0].upper() + s[1:] if s else s
+    m = PRONOUN.match(s)
+    named = bool(re.match(r"^the\s+\w+(\s+\w+)?$", (chapter_title or "").strip(), re.I))
+    if m and not named:
+        return None                        # chapter is not a creature/object ("Why Predators Matter")
+    if m and chapter_title:
+        w = m.group(1).lower()
+        if w in ("they", "them"):
+            s = subject(chapter_title) + s[m.end():]
+        elif w in ("it",):
+            s = subject(chapter_title, plural=False) + s[m.end():]
+        elif w in ("its", "their"):
+            s = subject(chapter_title, plural=w == "their") + "'" + ("" if w == "their" else "s") + s[m.end():]
+        else:
+            return None                    # "This", "These"...: needs the previous sentence
+    return s
+
+
+def loose(line):
+    """True when a line leans on an earlier sentence (a pronoun after its first word)."""
+    return bool(LOOSE.search(" ".join(line.split()[1:])))
+
+
+def about(line, chapter_title):
+    """True when a line names its chapter's subject (so it makes sense on its own)."""
+    words = [w for w in re.findall(r"[a-z]+", chapter_title.lower()) if len(w) > 3 and w not in TRAIL]
+    if not words:
+        return True
+    low = line.lower()
+    return any(w[:5] in low for w in words)
+
+
+def keyword(callout, fallback=""):
+    """On-screen keyword (<= 18 characters) from a paragraph callout."""
+    if not callout:
+        return fallback
+    joined = " ".join(callout).strip()
+    if len(joined) <= 18:
+        return joined
+    digit = [c for c in callout if re.search(r"\d", c)]
+    pick = digit[0] if digit else max(callout, key=len)
+    return pick if len(pick) <= 18 else pick[:18].rsplit(" ", 1)[0]
+
+
+def queries(paragraph):
+    return [re.sub(r"^video:\s*", "", q).strip() for q in paragraph.get("media", []) if q.strip()]
+
+
+def title_case(text):
+    small = {"a", "an", "the", "and", "or", "of", "in", "on", "to", "by", "for", "at", "as", "than"}
+    ws = text.rstrip(".!?").split()
+    return " ".join(w if (w.isupper() and len(w) > 1) or any(ch.isdigit() for ch in w)
+                    else (w.lower() if i and w.lower() in small else w[0].upper() + w[1:])
+                    for i, w in enumerate(ws))
+
+
+def short_line(sentence, limit=60):
+    """A title from a narration line: its first clause, at most `limit` characters, never ending
+    on a small word."""
+    t = sentence.rstrip(".!?")
+    if len(t) > limit:
+        first = re.split(r",\s+|:\s+|;\s+", t)[0]
+        t = first if nwords(first) >= 3 else t
+    ws = t.split()
+    while len(" ".join(ws)) > limit:
+        ws.pop()
+    while ws and ws[-1].lower() in TRAIL:
+        ws.pop()
+    return title_case(" ".join(ws))
+
+
+def pick_cta(doc_id, kind):
+    opts = CTAS[kind]
+    return opts[int(hashlib.sha256(f"{doc_id}:{kind}".encode()).hexdigest(), 16) % len(opts)]
+
+
+# ------------------------------------------------------------------ selection ---
+def paragraphs(doc):
+    out = []
+    for ci, ch in enumerate(doc["chapters"]):
+        for pi, p in enumerate(ch["paragraphs"]):
+            t = p["text"]
+            out.append({"ci": ci, "pi": pi, "chapter": ch["title"], "text": t, "p": p,
+                        "fallback": [q for q in ch.get("fallback", []) if isinstance(q, str)],
+                        "action": len(ACTION.findall(t)) / max(1, nwords(t)) * 100,
+                        "surprise": (len(SURPRISE.findall(t)) + 1.5 * len(NUMBER.findall(t)) +
+                                     2.5 * len(FINDING.findall(t))) / max(1, nwords(t)) * 100})
+    return out
+
+
+def _hook(cands, chapter, score):
+    """Best opening line: short (<= 14 words), stands alone, highest score."""
+    best = None
+    for s in cands:
+        h = stand_alone(s, chapter)
+        if not h or nwords(h) > 14 or nwords(h) < 3 or loose(h) or not about(h, chapter):
+            continue
+        sc = score(h) - 0.05 * nwords(h)
+        if best is None or sc > best[0]:
+            best = (sc, h, s)
+    return best
+
+
+def _fit(beats, lo, hi):
+    """Drop middle beats (never the hook or the last line) until the narration fits."""
+    while sum(nwords(b["text"]) for b in beats) > hi and len(beats) > 3:
+        beats.pop(-2)
+    return beats
+
+
+def _beat(text, para, kw=""):
+    return {"text": text, "keyword": kw, "_media": (queries(para["p"]) or para["fallback"]) if para else []}
+
+
+def plan_moment(doc, paras, cfg):
+    """Short 1: the strongest action run (1-3 paragraphs of one chapter)."""
+    best = None
+    for i, a in enumerate(paras):
+        if a["ci"] == 0 or a["ci"] == len(doc["chapters"]) - 1:
+            continue                           # intro / conclusion are not scenes
+        run = []
+        for b in paras[i:i + 3]:
+            if b["ci"] != a["ci"]:
+                break
+            run.append(b)
+            words = sum(nwords(x["text"]) for x in run)
+            sc = sum(x["action"] * nwords(x["text"]) for x in run) / words
+            if cfg["min_words"] - 4 <= words <= cfg["max_words"] + 25 and (best is None or sc > best[0]):
+                best = (sc, list(run))
+    if not best:
+        return None
+    run = best[1]
+    sents = [(s, x) for x in run for s in sentences(x["text"])]
+    hook = _hook([s for s, _ in sents], run[0]["chapter"], lambda h: len(ACTION.findall(h)) * 2 + len(SURPRISE.findall(h)))
+    beats, used = [], set()
+    if hook:
+        para = next(x for s, x in sents if s == hook[2])
+        beats.append(_beat(hook[1], para, keyword(para["p"].get("callout"))))
+        used.add(hook[2])
+    shown = {b["keyword"] for b in beats}
+    for k, (s, x) in enumerate(sents):
+        if s in used:
+            continue
+        if not beats:                          # the run's first line must stand alone too
+            s = stand_alone(s, x["chapter"]) or s
+        kw = keyword(x["p"].get("callout")) if s == sentences(x["text"])[0] else ""
+        kw = "" if kw in shown else kw
+        shown.add(kw)
+        beats.append(_beat(s, x, kw))
+    return {"kind": "moment", "beats": beats, "chapters": sorted({x["ci"] for x in run}), "paras": run}
+
+
+def plan_fact(doc, paras, cfg, avoid_chapters=()):
+    """Short 2: the most surprising finding (plus the next paragraph for context if short)."""
+    last = len(doc["chapters"]) - 1
+    cands = [p for p in paras if p["ci"] not in avoid_chapters and 0 < p["ci"] < last]
+    for p in sorted(cands, key=lambda p: -p["surprise"]):
+        hook = _hook(sentences(p["text"]), p["chapter"],
+                     lambda h: len(SURPRISE.findall(h)) * 2 + len(NUMBER.findall(h)) * 2)
+        if not hook:
+            continue
+        beats = [_beat(hook[1], p, keyword(p["p"].get("callout")))]
+        rest = [s for s in sentences(p["text"]) if s != hook[2]]
+        idx = paras.index(p)
+        nxt = paras[idx + 1] if idx + 1 < len(paras) and paras[idx + 1]["ci"] == p["ci"] else None
+        prv = paras[idx - 1] if idx > 0 and paras[idx - 1]["ci"] == p["ci"] else None
+        body = [(s, p) for s in rest]
+        words = nwords(hook[1]) + sum(nwords(s) for s, _ in body)
+        if words < cfg["min_words"] - 8 and nxt and not PRONOUN.match(sentences(nxt["text"])[0]):
+            body += [(s, nxt) for s in sentences(nxt["text"])]
+            words += nwords(nxt["text"])
+        if words < cfg["min_words"] - 8 and prv and not PRONOUN.match(sentences(prv["text"])[0]):
+            body += [(s, prv) for s in sentences(prv["text"])]
+        for s, x in body:
+            beats.append(_beat(s, x, keyword(x["p"].get("callout")) if x is not p and s == sentences(x["text"])[0] else ""))
+        return {"kind": "fact", "beats": beats, "chapters": [p["ci"]], "paras": [p]}
+    return None
+
+
+def plan_teaser(doc, paras, cfg, avoid=()):
+    """Short 3: a trailer. Hook from the opening callout, one striking line per chapter, the title."""
+    intro = [p for p in paras if p["ci"] == 0]
+    hook_para = next((p for p in intro if p["p"].get("callout")), intro[0] if intro else paras[0])
+    co = hook_para["p"].get("callout")
+    if co and all(len(c.split()) >= 2 and not re.search(r"[\d%]", c) for c in co):
+        hook = " ".join(c.strip().capitalize() + "." for c in co)
+    else:
+        hook = next((s for s in sentences(hook_para["text"]) if nwords(s) <= 12), sentences(hook_para["text"])[0])
+    beats = [_beat(hook, hook_para, keyword(co, ""))]
+    lines = []
+    last = len(doc["chapters"]) - 1
+    for ci in range(1, last):
+        best = None
+        for p in [p for p in paras if p["ci"] == ci]:
+            for s in sentences(p["text"]):
+                if s in avoid:
+                    continue
+                h = stand_alone(s, p["chapter"])
+                if not h or not 5 <= nwords(h) <= 14 or loose(h) or not about(h, p["chapter"]):
+                    continue
+                sc = len(ACTION.findall(h)) * 1.5 + len(SURPRISE.findall(h)) + len(NUMBER.findall(h)) - 0.04 * nwords(h)
+                if best is None or sc > best[0]:
+                    best = (sc, h, p)
+        if best:
+            lines.append(best)
+    lines = sorted(sorted(lines, key=lambda b: -b[0])[:5], key=lambda b: b[2]["ci"])
+    for _, h, p in lines:
+        beats.append(_beat(h, p, keyword(p["p"].get("callout"))))
+    short_title = doc["title"].split(":")[0].strip()
+    beats.append(_beat(f"This is {short_title}.", hook_para,
+                       short_title.upper() if len(short_title) <= 18 else "NOW ON FACT VORTEX"))
+    return {"kind": "teaser", "beats": beats, "chapters": sorted({p["ci"] for _, _, p in lines}), "paras": []}
+
+
+# ------------------------------------------------------------------ scripts ---
+def to_script(doc, plan, n, video_id=None):
+    cfg, _ = settings()
+    kind = plan["kind"]
+    beats = [dict(b) for b in plan["beats"]]
+    cta = pick_cta(doc["id"], kind)
+    beats = _fit(beats, cfg["min_words"], cfg["max_words"] - nwords(cta))
+    if "?" in cta and SOMBRE.search(beats[-1]["text"]):      # no "incredible?" after sad news
+        cta = "Watch the complete film on Fact Vortex."
+    beats.append({"text": cta, "keyword": "FULL DOCUMENTARY",
+                  "_media": beats[0]["_media"]})            # ends on the opening scene: seamless loop
+    # footage searches in narration order, one per shot (the engine takes them round-robin)
+    from yt.realmedia import WORDS_PER_SHOT
+    media = []
+    for b in beats:
+        k = max(1, min(3, round(nwords(b["text"]) / WORDS_PER_SHOT)))
+        qs = b.pop("_media") or media[-1:]
+        if not qs:
+            raise ValueError("documentary has no footage plan (real-footage documentaries only)")
+        for j in range(k):
+            media.append(qs[(len(media) + j) % len(qs)] if len(qs) > 1 else qs[0])
+    hook = beats[0]["text"]
+    short_title = doc["title"].split(":")[0].strip()
+    if kind == "teaser":
+        title = f"{short_title} | Documentary Teaser"
+    else:
+        title = short_line(hook)
+    url = f"https://youtu.be/{video_id}" if video_id else None
+    sid = f"d{doc['id'][:2]}-{n}-{kind}-{re.sub(r'^[0-9]+-', '', doc['id'])}"
+    narr = " ".join(b["text"] for b in beats).lower()
+    named = [t for t in doc.get("tags", []) if "documentary" not in t.lower() and (t.lower().rstrip("s") in narr or re.search(r"\b" + re.escape(t.lower().split()[-1].rstrip("s")), narr))]
+    tags = list(dict.fromkeys(named + [t for t in doc.get("tags", [])][:10] + ["documentary", "shorts"]))
+    hashtags = " ".join(dict.fromkeys(["#" + re.sub(r"[^0-9A-Za-z]", "", t.title()) for t in tags[:4]] +
+                                      ["#Documentary", "#FactVortex", "#Shorts"]))
+    body = beats[1:-1]
+    fact = next((b["text"] for b in body if FINDING.search(b["text"])), None) or \
+        next((b["text"] for b in body if NUMBER.search(b["text"])), body[0]["text"] if body else "")
+    opener = {"moment": f"{hook} A scene from our documentary {short_title}.",
+              "fact": f"{hook} Here is what scientists found.",
+              "teaser": f"{doc['description'].split('. ')[0].rstrip('.')}."}[kind]
+    desc = f"{opener}\n\n{fact}\n\n{hashtags}"
+    kw = [k for b in beats if (k := b.get("keyword")) and k != "FULL DOCUMENTARY"]
+    thumb = (kw[0] if kw else short_title.upper()).split()
+    return {
+        "id": sid,
+        "title": title,
+        "thumbnail_text": [" ".join(thumb[:2]), " ".join(thumb[2:4])] if len(thumb) > 2 else [" ".join(thumb), ""],
+        "beats": beats,
+        "description": desc,
+        "tags": tags,
+        "sources": doc.get("sources", [])[:6],
+        "media": media,
+        "documentary": {"id": doc["id"], "title": doc["title"], "short_title": short_title,
+                        "youtube_id": video_id, "url": url},
+        "doc_short": {"kind": kind, "n": n, "chapters": plan["chapters"]},
+        "format": "doc-short",
+    }
+
+
+def plan(doc):
+    cfg, _ = settings()
+    paras = paragraphs(doc)
+    s1 = plan_moment(doc, paras, cfg)
+    s2 = plan_fact(doc, paras, cfg, avoid_chapters=s1["chapters"] if s1 else ())
+    used = {s for p in (s1, s2) if p for b in p["beats"] for s in [b["text"]]}
+    used |= {s for p in (s1, s2) if p for x in p["paras"] for s in sentences(x["text"])}
+    s3 = plan_teaser(doc, paras, cfg, avoid=used)
+    return [p for p in (s1, s2, s3) if p]
+
+
+# ------------------------------------------------------------------ schedule ---
+def _parse(t):
+    t = dt.datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
+def busy_times(sc, around):
+    """Regular Short slots and documentary production windows near `around` (UTC datetimes)."""
+    shorts = [tuple(map(int, x.split(":"))) for x in sc.get("shorts_utc", ["00:40", "02:40", "15:40", "18:40", "22:40"])]
+    doc = tuple(map(int, sc.get("documentary_utc", "20:10").split(":")))
+    every = int(sc.get("documentary_every_days", 2))
+    anchor = dt.date.fromisoformat(sc.get("documentary_anchor", "2026-12-12"))
+    lead = int(sc.get("documentary_lead_minutes", 240))
+    points, windows = [], []
+    for d in range(-1, 4):
+        day = (around + dt.timedelta(days=d)).date()
+        for h, m in shorts:
+            points.append(dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc))
+        if every > 0 and day >= anchor and (day - anchor).days % every == 0:
+            rel = dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc)
+            windows.append((rel - dt.timedelta(minutes=lead + 30), rel - dt.timedelta(minutes=lead - 90)))
+    return points, windows
+
+
+def release_times(release, sc=None, cfg=None, now=None):
+    """Release time of each Short: ~offset hours after the film, moved to the nearest free time
+    (>= min_gap_minutes from every regular Short slot and from each other, outside documentary
+    production, and late enough to render first)."""
+    cfg = cfg or settings()[0]
+    sc = sc if sc is not None else settings()[1]
+    release = _parse(release)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    gap = dt.timedelta(minutes=cfg["min_gap_minutes"])
+    earliest = now + dt.timedelta(minutes=cfg["lead_minutes"] + 20)
+    out = []
+    for h in cfg["offsets_hours"]:
+        target = release + dt.timedelta(hours=h)
+        target = target.replace(second=0, microsecond=0)
+        points, windows = busy_times(sc, target)
+        best = None
+        for step in range(0, 12 * 12):            # +-12 h in 5-minute steps, nearest first
+            for sign in (1, -1):
+                c = target + sign * dt.timedelta(minutes=5 * step)
+                c = c - dt.timedelta(minutes=c.minute % 5)
+                if c < earliest or c < target - dt.timedelta(hours=1):
+                    continue
+                if any(abs(c - p) < gap for p in points + out):
+                    continue
+                if any(a - dt.timedelta(minutes=cfg["lead_minutes"]) <= c <= b for a, b in windows):
+                    continue
+                best = c
+                break
+            if best:
+                break
+        out.append(best or target)
+    return out
+
+
+def write(doc_id, release, video_id=None, now=None):
+    cfg, sc = settings()
+    doc = json.loads((DOCS / f"{doc_id}.json").read_text())
+    if video_id is None:
+        rec = DONE / f"{doc_id}.json"
+        if rec.exists():
+            video_id = json.loads(rec.read_text()).get("youtube_id")
+    plans = plan(doc)
+    times = release_times(release, sc, cfg, now)
+    folder = OUT / doc_id
+    folder.mkdir(parents=True, exist_ok=True)
+    sched_path = OUT / "schedule.json"
+    sched = json.loads(sched_path.read_text()) if sched_path.exists() else []
+    written = []
+    for n, (p, at) in enumerate(zip(plans, times), start=1):
+        s = to_script(doc, p, n, video_id)
+        path = folder / f"{s['id']}.json"
+        if (DONE / path.name).exists():
+            print(f"[doc-shorts] {s['id']}: already published, kept as is")
+            continue
+        s["publish_at"] = at.strftime("%Y-%m-%dT%H:%M:%SZ")
+        path.write_text(json.dumps(s, indent=1, ensure_ascii=False) + "\n")
+        sched = [e for e in sched if e["id"] != s["id"]]
+        sched.append({"id": s["id"], "script": str(path.relative_to(ROOT)), "at": s["publish_at"],
+                      "doc": doc_id, "kind": p["kind"]})
+        written.append(s)
+        words = sum(nwords(b["text"]) for b in s["beats"])
+        print(f"[doc-shorts] {n} {p['kind']:7s} {s['publish_at']}  {words} words  “{s['title']}”")
+    sched.sort(key=lambda e: e["at"])
+    sched_path.write_text(json.dumps(sched, indent=1) + "\n")
+    return written
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("plan")
+    p.add_argument("--doc", required=True)
+    p.add_argument("--release", help="documentary release time, UTC ISO (default: now)")
+    p.add_argument("--video-id")
+    a = ap.parse_args()
+    cfg, _ = settings()
+    if not cfg.get("enabled", True):
+        print("[doc-shorts] disabled in schedule.json")
+        return
+    rel = a.release or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    write(a.doc, rel, a.video_id)
+
+
+if __name__ == "__main__":
+    main()

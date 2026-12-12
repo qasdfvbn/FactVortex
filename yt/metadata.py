@@ -58,10 +58,32 @@ def build(script: dict, channel: str = "Fact Vortex") -> dict:
         desc += "\n\n" + " ".join(hs)
     if "#shorts" not in desc.lower():
         desc += " #shorts"
-    rel = related_documentary(script)
+    rel = None if script.get("documentary") else related_documentary(script)
     if rel:
         desc = f"Full documentary: {rel[0]} → {rel[1]}\n\n" + desc
     sources = script.get("sources", [])
     if sources and not any(s in desc for s in sources):
         desc += "\n\nSources:\n" + "\n".join(sources)
     return {"title": title, "description": desc[:MAX_DESC], "tags": tags}
+
+
+def documentary_cta(script: dict) -> str:
+    """Closing lines of a documentary Short's description: the film's name, and its real YouTube
+    link when the film is published (never a made-up link)."""
+    d = script.get("documentary") or {}
+    if not d.get("title"):
+        return ""
+    lines = [f"🎬 Watch the full documentary: {d.get('short_title') or d['title']}."]
+    if d.get("url"):
+        lines.append(f"▶️ {d['url']}")
+    else:
+        lines.append("▶️ Visit Fact Vortex on YouTube to experience the complete story.")
+    return "\n".join(lines)
+
+
+def finish_description(script: dict, desc: str) -> str:
+    """Documentary Shorts end with the call to watch the full film (after sources and credits)."""
+    cta = documentary_cta(script)
+    if not cta:
+        return desc[:MAX_DESC]
+    return desc[:MAX_DESC - len(cta) - 2].rstrip() + "\n\n" + cta

@@ -1,0 +1,99 @@
+{
+ "id": "d04-3-teaser-savanna-predators",
+ "title": "Kings of the Savanna | Documentary Teaser",
+ "thumbnail_text": [
+  "SIX STRATEGIES",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Six hunters. Six strategies.",
+   "keyword": "SIX STRATEGIES"
+  },
+  {
+   "text": "Despite the male's famous mane, most of the hunting is done by the lionesses.",
+   "keyword": ""
+  },
+  {
+   "text": "Lions and hyenas regularly steal cheetah kills.",
+   "keyword": "KILLS OFTEN STOLEN"
+  },
+  {
+   "text": "The leopard is also astonishingly strong.",
+   "keyword": "CARRIES PREY"
+  },
+  {
+   "text": "Wild dogs are famous for being among the most successful hunters in Africa.",
+   "keyword": "MANY SHORT CHASES"
+  },
+  {
+   "text": "Crocodilians have the strongest bite ever measured in a living animal.",
+   "keyword": "STRONGEST BITE"
+  },
+  {
+   "text": "This is Kings of the Savanna.",
+   "keyword": "NOW ON FACT VORTEX"
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Lions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way.\n\nDespite the male's famous mane, most of the hunting is done by the lionesses.\n\n#Savanna #Lion #Cheetah #Leopard #Documentary #FactVortex #Shorts",
+ "tags": [
+  "savanna",
+  "lion",
+  "cheetah",
+  "leopard",
+  "hyena",
+  "african wild dog",
+  "africa",
+  "animals",
+  "predators",
+  "nile crocodile",
+  "wildlife documentary",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "IUCN Red List: Panthera leo, Acinonyx jubatus, Panthera pardus, Crocuta crocuta, Lycaon pictus (iucnredlist.org)",
+  "Wilson et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498",
+  "Hubel et al. (2016) Energy cost and return for hunting in African wild dogs and cheetahs, Nature Communications 7",
+  "Walker et al. (2017) Sneeze to leave: African wild dogs use variable quorum thresholds, Proc. R. Soc. B 284",
+  "Kruuk, H. (1972) The Spotted Hyena: A Study of Predation and Social Behavior, University of Chicago Press",
+  "Erickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7"
+ ],
+ "media": [
+  "zebra herd",
+  "lioness",
+  "lioness hunting",
+  "cheetah resting",
+  "leopard in tree",
+  "wild dogs hunting",
+  "Lycaon pictus Botswana",
+  "Nile crocodile teeth",
+  "Crocodylus niloticus jaws",
+  "zebra herd",
+  "wildebeest herd Serengeti"
+ ],
+ "documentary": {
+  "id": "04-savanna-predators",
+  "title": "Kings of the Savanna: How Africa's Predators Really Hunt",
+  "short_title": "Kings of the Savanna",
+  "youtube_id": "X-HKS5LLkxg",
+  "url": "https://youtu.be/X-HKS5LLkxg"
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-14T08:30:00Z"
+}

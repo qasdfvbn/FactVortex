@@ -1,0 +1,80 @@
+{
+ "id": "d04-1-moment-savanna-predators",
+ "title": "The Leopard Hunts Alone",
+ "thumbnail_text": [
+  "PURE STEALTH",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "The leopard hunts alone, mostly at night, creeping close enough to pounce.",
+   "keyword": "PURE STEALTH"
+  },
+  {
+   "text": "If the cheetah is speed, the leopard is stealth.",
+   "keyword": ""
+  },
+  {
+   "text": "Its spotted coat, made of rosettes, breaks up its outline in grass and dappled shade.",
+   "keyword": ""
+  },
+  {
+   "text": "Many animals never see it until it is far too late.",
+   "keyword": ""
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "The leopard hunts alone, mostly at night, creeping close enough to pounce. A scene from our documentary Kings of the Savanna.\n\nIf the cheetah is speed, the leopard is stealth.\n\n#Cheetah #Leopard #Animals #Savanna #Documentary #FactVortex #Shorts",
+ "tags": [
+  "cheetah",
+  "leopard",
+  "animals",
+  "savanna",
+  "predators",
+  "lion",
+  "hyena",
+  "african wild dog",
+  "nile crocodile",
+  "wildlife documentary",
+  "africa",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "IUCN Red List: Panthera leo, Acinonyx jubatus, Panthera pardus, Crocuta crocuta, Lycaon pictus (iucnredlist.org)",
+  "Wilson et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498",
+  "Hubel et al. (2016) Energy cost and return for hunting in African wild dogs and cheetahs, Nature Communications 7",
+  "Walker et al. (2017) Sneeze to leave: African wild dogs use variable quorum thresholds, Proc. R. Soc. B 284",
+  "Kruuk, H. (1972) The Spotted Hyena: A Study of Predation and Social Behavior, University of Chicago Press",
+  "Erickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7"
+ ],
+ "media": [
+  "leopard stalking",
+  "leopard night",
+  "leopard night",
+  "leopard rosettes",
+  "leopard portrait",
+  "leopard portrait",
+  "leopard grass camouflage",
+  "leopard"
+ ],
+ "documentary": {
+  "id": "04-savanna-predators",
+  "title": "Kings of the Savanna: How Africa's Predators Really Hunt",
+  "short_title": "Kings of the Savanna",
+  "youtube_id": "X-HKS5LLkxg",
+  "url": "https://youtu.be/X-HKS5LLkxg"
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   3
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-13T03:55:00Z"
+}

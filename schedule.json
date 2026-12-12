@@ -13,7 +13,7 @@
  ],
  "auto": true,
  "explore_slot": "02:40",
- "note": "Times in UTC. growth/timing.py may move the weakest slot (one change per week, needs 25+ videos measured at 24h). Edit by hand to override; set auto=false to freeze. Production starts ahead of each slot (shorts_lead_minutes / documentary_lead_minutes): Shorts are rendered and QC-checked, then published at the slot; documentaries are uploaded private with a YouTube publishAt release at the slot.",
+ "note": "Times in UTC. growth/timing.py may move the weakest slot (one change per week, needs 25+ videos measured at 24h). Edit by hand to override; set auto=false to freeze. Production starts ahead of each slot (shorts_lead_minutes / documentary_lead_minutes): Shorts are rendered and QC-checked, then published at the slot; documentaries are uploaded private with a YouTube publishAt release at the slot. doc_shorts: three extra Shorts from each published documentary (moment, fact, teaser), released about 6, 18 and 36 hours after the film at the nearest time clear of the regular slots (min_gap_minutes); set enabled=false to stop.",
  "changes": [
   {
    "at": "2026-12-12T11:30Z",
@@ -31,5 +31,17 @@
  "documentary_every_days": 2,
  "documentary_anchor": "2026-12-12",
  "documentary_lead_minutes": 240,
- "shorts_lead_minutes": 40
+ "shorts_lead_minutes": 40,
+ "doc_shorts": {
+  "enabled": true,
+  "offsets_hours": [
+   6,
+   18,
+   36
+  ],
+  "min_gap_minutes": 75,
+  "lead_minutes": 50,
+  "min_words": 50,
+  "max_words": 92
+ }
 }

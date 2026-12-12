@@ -1,0 +1,85 @@
+{
+ "id": "d04-2-fact-savanna-predators",
+ "title": "Wild Dogs Even Vote",
+ "thumbnail_text": [
+  "BY SNEEZING",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Wild dogs even vote.",
+   "keyword": "BY SNEEZING"
+  },
+  {
+   "text": "Before a hunt, pack members sneeze.",
+   "keyword": ""
+  },
+  {
+   "text": "Scientists found that when enough of the pack sneezes, the group gets up and goes, and a dominant dog needs fewer sneezes to start the hunt.",
+   "keyword": ""
+  },
+  {
+   "text": "Sadly, the painted wolf is endangered.",
+   "keyword": "FEW THOUSAND LEFT"
+  },
+  {
+   "text": "Only a few thousand remain in the wild, and they need huge areas of land to survive.",
+   "keyword": ""
+  },
+  {
+   "text": "Think that's incredible? Watch the full documentary.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Wild dogs even vote. Here is what scientists found.\n\nScientists found that when enough of the pack sneezes, the group gets up and goes, and a dominant dog needs fewer sneezes to start the hunt.\n\n#AfricanWildDog #Savanna #Predators #Lion #Documentary #FactVortex #Shorts",
+ "tags": [
+  "african wild dog",
+  "savanna",
+  "predators",
+  "lion",
+  "cheetah",
+  "leopard",
+  "hyena",
+  "nile crocodile",
+  "wildlife documentary",
+  "africa",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "IUCN Red List: Panthera leo, Acinonyx jubatus, Panthera pardus, Crocuta crocuta, Lycaon pictus (iucnredlist.org)",
+  "Wilson et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498",
+  "Hubel et al. (2016) Energy cost and return for hunting in African wild dogs and cheetahs, Nature Communications 7",
+  "Walker et al. (2017) Sneeze to leave: African wild dogs use variable quorum thresholds, Proc. R. Soc. B 284",
+  "Kruuk, H. (1972) The Spotted Hyena: A Study of Predation and Social Behavior, University of Chicago Press",
+  "Erickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7"
+ ],
+ "media": [
+  "African wild dogs resting",
+  "wild dog greeting",
+  "Lycaon pictus group",
+  "wild dog greeting",
+  "African wild dogs resting",
+  "wild dog sunset",
+  "African wild dog Kruger",
+  "wild dog sunset",
+  "Lycaon pictus endangered",
+  "African wild dogs resting"
+ ],
+ "documentary": {
+  "id": "04-savanna-predators",
+  "title": "Kings of the Savanna: How Africa's Predators Really Hunt",
+  "short_title": "Kings of the Savanna",
+  "youtube_id": "X-HKS5LLkxg",
+  "url": "https://youtu.be/X-HKS5LLkxg"
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   5
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-13T14:25:00Z"
+}

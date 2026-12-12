@@ -1,0 +1,23 @@
+[
+ {
+  "id": "d04-1-moment-savanna-predators",
+  "script": "content/doc_shorts/04-savanna-predators/d04-1-moment-savanna-predators.json",
+  "at": "2026-12-13T03:55:00Z",
+  "doc": "04-savanna-predators",
+  "kind": "moment"
+ },
+ {
+  "id": "d04-2-fact-savanna-predators",
+  "script": "content/doc_shorts/04-savanna-predators/d04-2-fact-savanna-predators.json",
+  "at": "2026-12-13T14:25:00Z",
+  "doc": "04-savanna-predators",
+  "kind": "fact"
+ },
+ {
+  "id": "d04-3-teaser-savanna-predators",
+  "script": "content/doc_shorts/04-savanna-predators/d04-3-teaser-savanna-predators.json",
+  "at": "2026-12-14T08:30:00Z",
+  "doc": "04-savanna-predators",
+  "kind": "teaser"
+ }
+]
