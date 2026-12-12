@@ -232,7 +232,7 @@ class Renderer:
         self.shade = Image.new("RGBA", (self.W, self.H), (0, 0, 0, 0))
         self.shade.putalpha(shade.resize((self.W, self.H)))
         self.chunks = caption_chunks(words)
-        self.f_cap = brand.font("anton", 118)  # static font: strokes render cleanly
+        self.f_cap = brand.font("anton", 104)  # static font: strokes render cleanly
         self.f_key = brand.font("anton", 210)
         self.f_small = brand.font("montserrat", 34, "Bold")
         self.f_mark = brand.font("anton", 40)
@@ -364,14 +364,15 @@ class Renderer:
         return imp
 
     def _fact_card(self, img, kw, since, k):
-        """Science overlay, clearly distinct from the footage: a dark glass card with a cyan rule
-        and a small FACT label that slides in; a number in the keyword counts up."""
+        """Science callout in the documentary style: upper-case text with a soft dark glow, top
+        left, that slides in, and a cyan rule that grows under it. A number counts up to its value
+        and is shown in yellow. Clearly an overlay, never mistaken for the footage."""
         import re as _re
         W, H = self.W, self.H
-        u = min(1.0, since / 0.35)
+        u = min(1.0, since / 0.4)
         ease = 1 - (1 - u) ** 3
         m = _re.search(r"\d[\d,.]*", kw)
-        shown = kw
+        shown = kw.upper()
         if m and since < 0.9:                       # count up to the stated number
             raw = m.group(0)
             try:
@@ -379,30 +380,37 @@ class Renderer:
                 frac = min(1.0, since / 0.9)
                 cur = val * (1 - (1 - frac) ** 3)
                 txt = (f"{cur:,.0f}" if "," in raw else f"{cur:.0f}") if "." not in raw else f"{cur:.{len(raw.split('.')[1])}f}"
-                shown = kw[:m.start()] + txt + kw[m.end():]
+                shown = (kw[:m.start()] + txt + kw[m.end():]).upper()
             except ValueError:
                 pass
-        f = self.f_key.font_variant(size=96)
+        f = self.f_key.font_variant(size=88)
         tmp = ImageDraw.Draw(img)
-        while tmp.textlength(kw, font=f) > W * 0.74 and f.size > 56:
-            f = f.font_variant(size=f.size - 6)
-        tw = tmp.textlength(kw, font=f)
-        cw_, ch_ = int(tw + 110), int(f.size * 1.25 + 70)
-        card = Image.new("RGBA", (cw_, ch_), (0, 0, 0, 0))
-        cd = ImageDraw.Draw(card)
-        cd.rounded_rectangle([0, 0, cw_ - 1, ch_ - 1], radius=26, fill=(8, 14, 28, 175),
-                             outline=(255, 255, 255, 60), width=2)
-        cd.rectangle([0, 22, 9, ch_ - 22], fill=CYAN + (255,))
-        cd.text((40, 18), "FACT", font=self.f_small.font_variant(size=26), fill=CYAN + (255,))
-        col = YELLOW if m else WHITE
-        cd.text((40, 52), shown, font=f, fill=col + (255,) if len(col) == 3 else col)
-        x = int((W - cw_) / 2 - (1 - ease) * 120)
-        a = card
+        while tmp.textlength(kw.upper(), font=f) > W * 0.80 and f.size > 52:
+            f = f.font_variant(size=f.size - 4)
+        tw = tmp.textlength(kw.upper(), font=f)
+        key = ("callout", shown, f.size)
+        sprite = self._kw_cache.get(key)
+        if sprite is None:
+            pad = 40
+            sw, sh = int(tw + 2 * pad + 40), int(f.size * 1.3 + 2 * pad + 20)
+            glow = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
+            ImageDraw.Draw(glow).text((pad, pad), shown, font=f, fill=(0, 0, 0, 210))
+            glow = glow.filter(ImageFilter.GaussianBlur(12))
+            col = YELLOW if m else WHITE
+            ImageDraw.Draw(glow).text((pad, pad), shown, font=f, fill=col + (255,))
+            sprite = (glow, pad)
+            self._kw_cache[key] = sprite
+        glow, pad = sprite
         if ease < 1:
-            al = a.getchannel("A").point(lambda v: int(v * ease))
-            a = a.copy()
-            a.putalpha(al)
-        img.alpha_composite(a, (max(0, x), int(H * 0.115)))
+            g = glow.copy()
+            g.putalpha(g.getchannel("A").point(lambda v: int(v * ease)))
+        else:
+            g = glow
+        x0, y0 = 70, int(H * 0.115)
+        img.alpha_composite(g, (int(x0 - pad - (1 - ease) * 60), y0 - pad))
+        rule_y = y0 + int(f.size * 1.18)
+        ImageDraw.Draw(img).rectangle([x0, rule_y, x0 + int(min(tw, 320) * ease), rule_y + 7],
+                                      fill=CYAN + (230,))
 
     def _punch(self, img, amount):
         """Zoom into the centre by `amount` (0.05 = 5%)."""
@@ -414,8 +422,7 @@ class Renderer:
 
     def _cinematic(self, img, k0, j, t, since0):
         """Editing for real footage, like a short documentary:
-        - hard cuts between shots of one beat (the footage moves by itself);
-        - on a new beat, a short dissolve and a gentle 5% push-in that settles in 0.35 s;
+        - a soft 0.3 s dissolve on every cut, the same editing language as the documentaries;
         - the opening frame starts 10% in and settles, so the first second already moves;
         - the last half second dissolves into the opening frame, so the Short loops seamlessly."""
         if t < 0.7:
@@ -423,12 +430,15 @@ class Renderer:
             img = self._punch(img, 0.10 * (1 - u * u * (3 - 2 * u)))
             if self._first is None and t < 0.5 / self.fps:
                 self._first = img.copy()
-        elif j == 0 and k0 > 0 and since0 < 0.35:
-            u = since0 / 0.35
-            img = self._punch(img, 0.05 * (1 - u * u * (3 - 2 * u)))
-            if since0 < 0.16 and self.scenes[k0 - 1] is not None:
+        elif since0 < 0.3:                           # soft dissolve on every cut, as in the documentaries
+            prev = None
+            if j > 0:
+                prev = self._scene_frame(k0, t, j - 1)
+            elif k0 > 0 and self.scenes[k0 - 1] is not None:
                 prev = self._scene_frame(k0 - 1, t, len(self.scenes[k0 - 1]) - 1)
-                img = Image.blend(prev, img, since0 / 0.16)
+            if prev is not None:
+                u = since0 / 0.3
+                img = Image.blend(prev, img, u * u * (3 - 2 * u))
         end = self.duration + 0.6
         if self._first is not None and t > end - 0.5:
             img = Image.blend(img, self._first, min(1.0, (t - (end - 0.5)) / 0.5))
@@ -476,7 +486,7 @@ class Renderer:
             total = sum(widths) + space * (len(parts) - 1)
             fcap = self.f_cap
             if total > W * 0.9:
-                fcap = self.f_cap.font_variant(size=int(118 * W * 0.9 / total))
+                fcap = self.f_cap.font_variant(size=int(104 * W * 0.9 / total))
                 widths = [d.textlength(p, font=fcap) for p in parts]
                 space = d.textlength(" ", font=fcap)
                 total = sum(widths) + space * (len(parts) - 1)
@@ -484,15 +494,9 @@ class Renderer:
             y = H * (0.74 if scene_mode else 0.70)
             for i, p, w in zip(chunk, parts, widths):
                 active = i == wi
-                if self.photo and active:          # modern karaoke: the spoken word on a brand box
-                    pad = 18
-                    d.rounded_rectangle([x - pad, y - fcap.size * 0.62, x + w + pad, y + fcap.size * 0.58],
-                                        radius=22, fill=CYAN + (235,))
-                    d.text((x, y), p, font=fcap, fill=NIGHT, anchor="lm")
-                else:
-                    fill = YELLOW if (active or (self.photo and self._important(i))) else WHITE
-                    d.text((x, y), p, font=fcap, fill=fill, anchor="lm",
-                           stroke_width=9, stroke_fill=(0, 0, 0))
+                fill = YELLOW if active else WHITE
+                d.text((x, y), p, font=fcap, fill=fill, anchor="lm",
+                       stroke_width=9, stroke_fill=(0, 0, 0))
                 x += w + space
 
         # progress bar + watermark
