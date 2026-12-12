@@ -261,6 +261,8 @@ class RealDoc:
         if a <= 0 or not lines:
             return
         for i, (ln, f, col) in enumerate(zip(lines[:2], (self.fc1, self.fc2), ((255, 255, 255), (255, 212, 0)))):
+            if not ln.strip():
+                continue
             e = ease_out(clamp((since - 0.4 - i * 0.12) / 0.4), 2)
             x, y = 90 - 40 * (1 - e), 150 + i * 78
             blob = skia.TextBlob(ln.upper(), f)
