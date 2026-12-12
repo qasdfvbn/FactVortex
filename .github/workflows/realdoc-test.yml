@@ -18,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: realdoc-test
+  group: realdoc-test-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
