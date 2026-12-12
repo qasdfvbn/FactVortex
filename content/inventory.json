@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:01Z",
+ "generated": "2026-12-12T22:03Z",
  "days": 30,
  "items": [
   {
@@ -1532,11 +1532,13 @@
   {
    "at": "2027-01-03T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "14-dinosaurs-what-fossils-reveal",
+   "title": "Dinosaurs: What the Fossils Really Reveal",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.5,
+   "sources": 13
   },
   {
    "at": "2027-01-03T22:40:00Z",
@@ -1564,6 +1566,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
+   "title": "Young Tyrannosaurs Grew Fast",
+   "category": "Dinosaurs",
+   "status": "Planned",
+   "doc": "14-dinosaurs-what-fossils-reveal",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2027-01-04T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d14-2-fact-dinosaurs-what-fossils-reveal",
+   "title": "In 1996, a Fossil From China Changed How We Picture Dinosaurs",
+   "category": "Dinosaurs",
+   "status": "Planned",
+   "doc": "14-dinosaurs-what-fossils-reveal",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-04T15:40:00Z",
@@ -1609,6 +1633,17 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-05T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
+   "title": "Dinosaurs | Documentary Teaser",
+   "category": "Dinosaurs",
+   "status": "Planned",
+   "doc": "14-dinosaurs-what-fossils-reveal",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-05T15:40:00Z",
@@ -1939,19 +1974,19 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 30
+   "doc-short": 33
   },
   "status": {
-   "doc-short: Planned": 30,
-   "documentary: Missing": 5,
-   "documentary: Script Ready": 10,
+   "doc-short: Planned": 33,
+   "documentary: Missing": 4,
+   "documentary: Script Ready": 11,
    "short: Missing": 53,
    "short: Script Ready": 97
   },
   "short_scripts_in_stock": 97,
-  "documentary_scripts_in_stock": 10,
+  "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 53,
-  "documentary_scripts_needed": 5,
+  "documentary_scripts_needed": 4,
   "first_gap": "2027-01-01 02:40 UTC",
   "categories": {
    "Strange Science Facts": 29,
@@ -1960,14 +1995,14 @@
    "Extreme Nature": 14,
    "Human Body": 8,
    "Ocean and Deep Sea": 11,
-   "Dinosaurs": 1
+   "Dinosaurs": 5
   }
  },
  "resources": {
-  "shorts": 180,
+  "shorts": 183,
   "documentaries": 15,
-  "runner_hours": 69.5,
-  "artifact_gb": 11.4,
+  "runner_hours": 70.2,
+  "artifact_gb": 11.5,
   "youtube_uploads_per_day_max": 6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

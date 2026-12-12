@@ -80,8 +80,17 @@ def settings():
 
 
 # ------------------------------------------------------------------ text helpers ---
+ABBREV = re.compile(r"(?:\b[A-Z]|\b(?:Dr|Mr|Mrs|Ms|St|Mt|vs|etc|U\.S|e\.g|i\.e))\.$")
+
+
 def sentences(text):
-    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
+    out = []
+    for s in re.split(r"(?<=[.!?])\s+", text.strip()):
+        if out and ABBREV.search(out[-1]):         # "T. rex", "Mt. Everest", "U.S. states"
+            out[-1] += " " + s
+        elif s.strip():
+            out.append(s.strip())
+    return out
 
 
 def nwords(text):
@@ -447,6 +456,22 @@ def plan_teaser(doc, paras, cfg, avoid=()):
     beats = [_beat(hook, hook_para, keyword(co, ""))]
     lines = []
     last = len(doc["chapters"]) - 1
+    for max_w in (14, 18, 22):
+        lines = _teaser_lines(paras, last, avoid, max_w)
+        if nwords(hook) + sum(nwords(h) for _, h, _ in lines[:5]) + 6 >= cfg["min_words"]:
+            break
+    lines = sorted(sorted(lines, key=lambda b: -b[0])[:5], key=lambda b: b[2]["ci"])
+    for _, h, p in lines:
+        beats.append(_beat(h, p, keyword(p["p"].get("callout"))))
+    short_title = doc["title"].split(":")[0].strip()
+    beats.append(_beat(f"This is {short_title}.", hook_para,
+                       short_title.upper() if len(short_title) <= 18 else "NOW ON FACT VORTEX"))
+    return {"kind": "teaser", "beats": beats, "chapters": sorted({p["ci"] for _, _, p in lines}), "paras": []}
+
+
+def _teaser_lines(paras, last, avoid, max_w):
+    """One striking stand-alone line per chapter (its best opening sentence)."""
+    lines = []
     for ci in range(1, last):
         best = None
         for p in [p for p in paras if p["ci"] == ci]:
@@ -454,7 +479,7 @@ def plan_teaser(doc, paras, cfg, avoid=()):
                 if s in avoid:
                     continue
                 h = stand_alone(s, p["chapter"])
-                if not h or not 5 <= nwords(h) <= 14 or loose(h) or LEAN.search(h):
+                if not h or not 5 <= nwords(h) <= max_w or loose(h) or LEAN.search(h):
                     continue
                 if not enough_footage([p], 3):
                     continue
@@ -465,13 +490,7 @@ def plan_teaser(doc, paras, cfg, avoid=()):
                     best = (sc, h, p)
         if best:
             lines.append(best)
-    lines = sorted(sorted(lines, key=lambda b: -b[0])[:5], key=lambda b: b[2]["ci"])
-    for _, h, p in lines:
-        beats.append(_beat(h, p, keyword(p["p"].get("callout"))))
-    short_title = doc["title"].split(":")[0].strip()
-    beats.append(_beat(f"This is {short_title}.", hook_para,
-                       short_title.upper() if len(short_title) <= 18 else "NOW ON FACT VORTEX"))
-    return {"kind": "teaser", "beats": beats, "chapters": sorted({p["ci"] for _, _, p in lines}), "paras": []}
+    return lines
 
 
 # ------------------------------------------------------------------ scripts ---

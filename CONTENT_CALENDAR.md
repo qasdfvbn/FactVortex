@@ -1,19 +1,19 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-12T22:01Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-12T22:03Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **97**; Short slots without a script: **53**
-- Documentary scripts in stock: **10**; documentary slots without a script: **5**
+- Documentary scripts in stock: **11**; documentary slots without a script: **4**
 - First empty slot: 2027-01-01 02:40 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Planned | 30 |
-| documentary | Missing | 5 |
-| documentary | Script Ready | 10 |
+| doc-short | Planned | 33 |
+| documentary | Missing | 4 |
+| documentary | Script Ready | 11 |
 | short | Missing | 53 |
 | short | Script Ready | 97 |
 
@@ -25,11 +25,11 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 - Extreme Nature: 14
 - Ocean and Deep Sea: 11
 - Human Body: 8
-- Dinosaurs: 1
+- Dinosaurs: 5
 
 ## Resources (free limits)
 
-- 180 Shorts + 15 documentaries ≈ 69.5 runner hours, ≈ 11.4 GB of artifacts if all were pre-rendered at once
+- 183 Shorts + 15 documentaries ≈ 70.2 runner hours, ≈ 11.5 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.
@@ -190,15 +190,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Sun 03 Jan | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 03 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Sun 03 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Sun 03 Jan | 23:10 | 20:10 | **Documentary** | Dinosaurs: What the Fossils Really Reveal | Script Ready | YouTube |
 | Mon 04 Jan | 01:40 | 22:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 06:55 | 03:55 | Doc Short | Young Tyrannosaurs Grew Fast (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Mon 04 Jan | 17:10 | 14:10 | Doc Short | In 1996, a Fossil From China Changed How We Picture Dinosaurs (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 04 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 01:40 | 22:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 11:10 | 08:10 | Doc Short | Dinosaurs – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 05 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
