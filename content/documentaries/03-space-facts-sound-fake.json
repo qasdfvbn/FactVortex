@@ -1,0 +1,1471 @@
+{
+ "id": "doc03-space-facts-sound-fake",
+ "engine": "kit",
+ "series": "Space Facts That Sound Fake",
+ "title": "Space Facts That Sound Fake (But Are Real)",
+ "thumbnail_text": [
+  "SOUNDS FAKE",
+  "IS REAL"
+ ],
+ "thumb": [
+  2,
+  0
+ ],
+ "description": "A day on Venus is longer than its year. Saturn would float in water. A teaspoon of neutron star weighs about a billion tons. The light you see is old, space is silent, and footprints on the Moon could last millions of years. A documentary about the space facts that sound the most fake, and the real science behind them.\n\nChapters are listed below. Animations are illustrative; scales and diagrams are simplified.",
+ "tags": [
+  "space facts",
+  "astronomy",
+  "venus",
+  "saturn",
+  "neutron star",
+  "olympus mons",
+  "milky way",
+  "science documentary",
+  "facts"
+ ],
+ "sources": [
+  "NASA Science, Venus facts: rotation ~243 Earth days (retrograde), orbit ~225 days, surface ~465-475 °C, pressure ~90x Earth",
+  "NASA Science, Saturn facts: mean density 0.687 g/cm³ (less than water), mostly hydrogen and helium; ~760 Earths by volume",
+  "NASA Science: Saturn's main rings ~ hundreds of thousands of km wide, typically ~10 m thick",
+  "NASA Imagine the Universe, neutron stars: ~20 km across, >1 solar mass; a teaspoon would weigh ~1 billion tons",
+  "Hessels et al. (2006), Science: PSR J1748-2446ad spins 716 times per second",
+  "NASA: sunlight takes about 8 minutes 20 seconds to reach Earth; Andromeda ~2.5 million light years",
+  "NASA Chandra (2003): Perseus cluster black hole sound waves ~57 octaves below middle C",
+  "NASA: lunar footprints could last millions of years (no wind or water; micrometeorite erosion)",
+  "NASA Lunar Laser Ranging: the Moon recedes ~3.8 cm per year",
+  "NASA / USGS: Olympus Mons ~22 km high (MOLA), ~600 km wide",
+  "NASA: Venera 13 operated ~127 minutes on the surface of Venus",
+  "NASA Science, Saturn facts: one day ~10.7 hours; oblate shape",
+  "LIGO/Virgo GW170817 (2017): neutron star merger, kilonova producing heavy elements (Abbott et al. 2017, PRL/ApJL)",
+  "NASA: Proxima Centauri ~4.2 light years; Moon ~1.3 light seconds",
+  "NASA LRO (2011-2012): Apollo landing sites, tracks and equipment imaged from orbit",
+  "NASA: Valles Marineris ~4,000 km long; NPS: Grand Canyon 277 miles (446 km)",
+  "NASA/Hubble (2012): Milky Way-Andromeda merger in ~4-5 billion years; stars unlikely to collide",
+  "NASA/ESA SOHO: helioseismology, solar oscillations from internal sound waves",
+  "NASA Science, Mars facts: one day (sol) ~24 h 37-40 min",
+  "NASA: Milky Way has 100-400 billion stars; the Sun orbits the galactic centre at ~230 km/s, once every ~230 million years"
+ ],
+ "chapters": [
+  {
+   "title": "Facts That Sound Fake",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "A day that lasts longer than a year. A planet that would float in water. A spoonful of star that weighs a billion tons.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "venus",
+        "sun": true
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "LONGER THAN",
+        "A YEAR"
+       ]
+      },
+      {
+       "scene": "space.saturn_bath",
+       "cam": "push",
+       "grade": "space",
+       "tr": "whip",
+       "callout": [
+        "IT WOULD",
+        "FLOAT"
+       ]
+      },
+      {
+       "scene": "space.spoon",
+       "args": {
+        "counter": true
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "A BILLION TONS",
+        "PER SPOON"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "They sound like jokes, or bad science fiction. But every one of them is real, measured by telescopes, spacecraft and very patient scientists.",
+     "shots": [
+      {
+       "scene": "space.galaxy",
+       "cam": "pull",
+       "grade": "space",
+       "callout": [
+        "ALL OF IT",
+        "IS REAL"
+       ]
+      },
+      {
+       "scene": "earth.orbit_view",
+       "cam": "push",
+       "grade": "space",
+       "tr": "dissolve",
+       "callout": [
+        "MEASURED",
+        "FROM SPACE"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "This is a tour of the solar system and beyond, through the facts that sound the most fake, and the real reasons they are true.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "earth",
+        "also": [
+         [
+          "moon",
+          330,
+          -260,
+          70
+         ]
+        ]
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "callout": [
+        "A TOUR OF",
+        "THE COSMOS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Some of these facts were worked out with pencil and paper long before anyone could check them. Others completely surprised the scientists who found them.",
+     "shots": [
+      {
+       "scene": "space.capsule_orbit",
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "PREDICTED,",
+        "THEN MEASURED"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Day Longer Than a Year",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "Start with our neighbour, Venus. It takes about 225 Earth days to travel once around the Sun. That is its year.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "venus"
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "VENUS",
+        "OUR NEIGHBOUR"
+       ]
+      },
+      {
+       "scene": "space.earth_orbit",
+       "args": {
+        "mode": "orbit"
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "ONE YEAR:",
+        "225 DAYS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "But Venus spins so slowly that one turn on its axis takes about 243 Earth days. So a single day on Venus is longer than its whole year.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "venus",
+        "spin": 0.02
+       },
+       "cam": "static",
+       "grade": "space",
+       "callout": [
+        "ONE SPIN:",
+        "243 DAYS"
+       ]
+      },
+      {
+       "scene": "graphics.bars",
+       "args": {
+        "bg": "space",
+        "bars": [
+         [
+          "DAY",
+          243,
+          [
+           255,
+           200,
+           120
+          ]
+         ],
+         [
+          "YEAR",
+          225,
+          [
+           120,
+           180,
+           255
+          ]
+         ]
+        ],
+        "fmt": "{:,.0f} days"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "DAY BEATS",
+        "YEAR"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "It also spins backwards compared with most planets. If you could stand on Venus, the Sun would rise in the west and set in the east.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "venus",
+        "spin": -0.1,
+        "sun": true
+       },
+       "cam": "pan_l",
+       "grade": "space",
+       "callout": [
+        "IT SPINS",
+        "BACKWARDS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Standing there would be a bad idea. The thick carbon dioxide air traps heat, so the surface stays above 450 degrees Celsius, hot enough to melt lead.",
+     "shots": [
+      {
+       "scene": "space.sun",
+       "args": {
+        "r": 420
+       },
+       "cam": "push",
+       "grade": "warm",
+       "callout": [
+        "TRAPPED",
+        "HEAT"
+       ]
+      },
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "warm",
+        "to": 450,
+        "suffix": "°C",
+        "label": "SURFACE"
+       },
+       "cam": "push",
+       "grade": "warm",
+       "tr": "zoom",
+       "callout": [
+        "HOTTER THAN",
+        "AN OVEN"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "And the air pressure at the surface is about ninety times what you feel on Earth, like being almost a kilometer under the sea.",
+     "shots": [
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "space",
+        "to": 90,
+        "suffix": "×",
+        "label": "EARTH'S AIR PRESSURE"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "CRUSHING",
+        "AIR"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Venus is almost the same size as Earth, so it is sometimes called Earth's twin. But thick clouds of sulfuric acid hide its surface, and the Soviet Venera landers that reached it survived for only about two hours at most before the heat and pressure destroyed them.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "venus",
+        "r": 360,
+        "also": [
+         [
+          "earth",
+          -420,
+          -260,
+          90
+         ]
+        ]
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "EARTH'S",
+        "TWIN?"
+       ]
+      },
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "warm",
+        "to": 127,
+        "suffix": " min",
+        "label": "LONGEST SURVIVAL"
+       },
+       "cam": "push",
+       "grade": "warm",
+       "tr": "zoom",
+       "callout": [
+        "VENERA 13:",
+        "127 MINUTES"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Planet That Would Float",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "Saturn is the second biggest planet. Around seven hundred and sixty Earths could fit inside it.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "saturn",
+        "r": 300
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "SATURN",
+        "THE GIANT"
+       ]
+      },
+      {
+       "scene": "space.saturn_fill",
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "~760",
+        "EARTHS INSIDE"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Yet it is mostly hydrogen and helium, the two lightest elements in the universe.",
+     "shots": [
+      {
+       "scene": "space.composition",
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "HYDROGEN",
+        "+ HELIUM"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "On average, Saturn is less dense than water. If you had a bathtub big enough, which nobody ever will, Saturn would float.",
+     "shots": [
+      {
+       "scene": "space.density_bars",
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "LESS DENSE",
+        "THAN WATER"
+       ]
+      },
+      {
+       "scene": "space.saturn_bath",
+       "cam": "push",
+       "grade": "space",
+       "tr": "whip",
+       "callout": [
+        "A THOUGHT",
+        "EXPERIMENT"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Its famous rings are just as strange. They are hundreds of thousands of kilometers wide, but in most places only about ten meters thick.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "saturn",
+        "r": 260
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "callout": [
+        "WIDE BUT",
+        "PAPER-THIN"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Saturn also spins fast. A day there lasts only about ten and a half hours, and that quick spin makes the planet bulge, so it is clearly wider at the equator than from pole to pole.",
+     "shots": [
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "space",
+        "to": 10.7,
+        "fmt": "{:.1f}",
+        "suffix": " h",
+        "label": "ONE DAY ON SATURN"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "A SHORT",
+        "DAY"
+       ]
+      },
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "saturn",
+        "r": 330,
+        "spin": 0.6
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "IT BULGES",
+        "AT THE MIDDLE"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Billion Tons in a Teaspoon",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "When a giant star runs out of fuel, its core collapses in less than a second, and the outer layers explode as a supernova.",
+     "shots": [
+      {
+       "scene": "space.supernova",
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "A STAR",
+        "COLLAPSES"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "What can be left behind is a neutron star: more mass than our Sun, squeezed into a ball about twenty kilometers across, the size of a city.",
+     "shots": [
+      {
+       "scene": "space.mass_balance",
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "MORE MASS",
+        "THAN THE SUN"
+       ]
+      },
+      {
+       "scene": "space.city_scale",
+       "cam": "push",
+       "grade": "space",
+       "tr": "dissolve",
+       "callout": [
+        "~20 KM",
+        "ACROSS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The atoms inside are crushed so tightly that a single teaspoon of this matter would weigh about a billion tons on Earth.",
+     "shots": [
+      {
+       "scene": "space.atoms_crush",
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "ATOMS",
+        "CRUSHED"
+       ]
+      },
+      {
+       "scene": "space.spoon",
+       "args": {
+        "counter": true
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "ONE TEASPOON",
+        "1 BILLION TONS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Some neutron stars spin incredibly fast. The fastest one we know turns about seven hundred times every second, sweeping beams of radio waves across space like a lighthouse.",
+     "shots": [
+      {
+       "scene": "space.pulsar",
+       "args": {
+        "counter": true,
+        "spin": 9.0
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "716 TURNS",
+        "PER SECOND"
+       ]
+      },
+      {
+       "scene": "space.pulsar",
+       "cam": "pull",
+       "grade": "space",
+       "tr": "whip",
+       "callout": [
+        "A COSMIC",
+        "LIGHTHOUSE"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Gravity there is so extreme that light bends around the star. If you could look at one, you would see part of its back side as well as its front.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "neutron",
+        "r": 200
+       },
+       "cam": "static",
+       "grade": "space",
+       "callout": [
+        "LIGHT",
+        "BENDS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "When two neutron stars collide, they shake space itself. In 2017, detectors on Earth caught those gravitational waves, and telescopes then watched the blast forge heavy elements like gold.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "neutron",
+        "r": 150,
+        "also": [
+         [
+          "neutron",
+          260,
+          0,
+          150
+         ]
+        ]
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "callout": [
+        "TWO NEUTRON",
+        "STARS COLLIDE"
+       ]
+      },
+      {
+       "scene": "space.supernova",
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "FORGING",
+        "GOLD"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "You Are Looking at the Past",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "Light is the fastest thing there is, but it still takes time to travel. Sunlight needs about eight minutes and twenty seconds to reach us.",
+     "shots": [
+      {
+       "scene": "space.light_travel",
+       "args": {
+        "mode": "travel",
+        "clock": true
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "8 MIN 20 S",
+        "FROM THE SUN"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "So you never see the Sun as it is now. You see it as it was a few minutes ago. If it suddenly vanished, we would not notice for eight minutes.",
+     "shots": [
+      {
+       "scene": "space.light_travel",
+       "args": {
+        "mode": "vanish",
+        "clock": true
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "SEEING THE",
+        "PAST"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The farther you look, the older the light. The Andromeda galaxy is about two and a half million light years away.",
+     "shots": [
+      {
+       "scene": "space.galaxy",
+       "cam": "pull",
+       "grade": "space",
+       "callout": [
+        "ANDROMEDA",
+        "2.5M LIGHT YEARS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The light from it that reaches your eyes tonight left Andromeda before our own species existed. Every night sky is a museum of old light.",
+     "shots": [
+      {
+       "scene": "space.light_travel",
+       "args": {
+        "mode": "stars"
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "dissolve",
+       "callout": [
+        "OLDER THAN",
+        "HUMANITY"
+       ]
+      },
+      {
+       "scene": "space.light_travel",
+       "args": {
+        "mode": "gaze"
+       },
+       "cam": "static",
+       "grade": "space",
+       "callout": [
+        "A MUSEUM OF",
+        "OLD LIGHT"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Even moonlight is about one point three seconds old. And the light from Proxima Centauri, the nearest star after the Sun, has been travelling for more than four years.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "earth",
+        "r": 200,
+        "also": [
+         [
+          "moon",
+          400,
+          -150,
+          60
+         ]
+        ]
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "MOONLIGHT:",
+        "1.3 SECONDS"
+       ]
+      },
+      {
+       "scene": "space.light_travel",
+       "args": {
+        "mode": "ghost"
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "dissolve",
+       "callout": [
+        "NEAREST STAR:",
+        "4+ YEARS"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Silence of Space",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "In movies, explosions in space roar. In reality, you would hear nothing at all.",
+     "shots": [
+      {
+       "scene": "space.silence",
+       "args": {
+        "mode": "movie"
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "MOVIE",
+        "EXPLOSIONS"
+       ]
+      },
+      {
+       "scene": "space.silence",
+       "args": {
+        "mode": "quiet"
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "cut",
+       "callout": [
+        "REAL SPACE:",
+        "SILENCE"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Sound is a wave that travels through matter, like air or water. Space is almost a perfect vacuum, so there is nothing to carry it.",
+     "shots": [
+      {
+       "scene": "space.silence",
+       "args": {
+        "mode": "air"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "SOUND NEEDS",
+        "MATTER"
+       ]
+      },
+      {
+       "scene": "space.silence",
+       "args": {
+        "mode": "vacuum"
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "NOTHING",
+        "TO CARRY IT"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "That is why astronauts talk by radio. Radio waves are light, and light needs no air.",
+     "shots": [
+      {
+       "scene": "space.silence",
+       "args": {
+        "mode": "radio"
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "ASTRONAUTS",
+        "USE RADIO"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Space is not completely empty, though. In the Perseus galaxy cluster, a giant black hole sends pressure waves through hot gas, a note about fifty seven octaves below middle C. Far too deep for any ear.",
+     "shots": [
+      {
+       "scene": "space.galaxy",
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "A NOTE 57",
+        "OCTAVES DOWN"
+       ]
+      },
+      {
+       "scene": "space.silence",
+       "args": {
+        "mode": "boom"
+       },
+       "cam": "push",
+       "grade": "space",
+       "tr": "dissolve",
+       "callout": [
+        "TOO DEEP",
+        "TO HEAR"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Even the Sun rings like a bell. Sound waves trapped inside it make its surface rise and fall, and by measuring those tiny movements from far away, scientists can work out what the inside of the Sun is like. The field is called helioseismology.",
+     "shots": [
+      {
+       "scene": "space.sun",
+       "args": {
+        "r": 520
+       },
+       "cam": "push",
+       "grade": "warm",
+       "callout": [
+        "THE SUN",
+        "RINGS"
+       ]
+      },
+      {
+       "scene": "space.sun",
+       "args": {
+        "r": 380
+       },
+       "cam": "pull",
+       "grade": "warm",
+       "tr": "zoom",
+       "callout": [
+        "LISTENING",
+        "INSIDE IT"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Footprints That Never Fade",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "In 1969, astronauts left the first human footprints on the Moon.",
+     "shots": [
+      {
+       "scene": "history.moon_landing",
+       "args": {
+        "year": "1969",
+        "flag": true
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "1969",
+        "FIRST STEPS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "On Earth, wind and rain would erase them in days. The Moon has no air and no weather, so those prints could stay sharp for millions of years.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "moon",
+        "r": 320
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "NO AIR",
+        "NO WIND"
+       ]
+      },
+      {
+       "scene": "history.moon_landing",
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "MILLIONS",
+        "OF YEARS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Only tiny meteorites slowly wear the surface down, a process far slower than any weather on Earth.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "moon",
+        "r": 280
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "callout": [
+        "SLOW",
+        "EROSION"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "And the Moon itself is drifting. Lasers bounced off mirrors left by astronauts show it moves about 3.8 centimeters farther from Earth every year, about as fast as your fingernails grow.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "earth",
+        "r": 220,
+        "also": [
+         [
+          "moon",
+          380,
+          -200,
+          60
+         ]
+        ]
+       },
+       "cam": "pull",
+       "grade": "space",
+       "callout": [
+        "3.8 CM",
+        "EVERY YEAR"
+       ]
+      },
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "space",
+        "to": 3.8,
+        "fmt": "{:.1f}",
+        "suffix": " cm",
+        "label": "PER YEAR"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "DRIFTING",
+        "AWAY"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Twelve people walked on the Moon between 1969 and 1972. Their tracks, rover trails and equipment are still there, and NASA's Lunar Reconnaissance Orbiter has photographed them from orbit.",
+     "shots": [
+      {
+       "scene": "history.moon_landing",
+       "args": {
+        "flag": true
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "12 MOONWALKERS",
+        "1969-1972"
+       ]
+      },
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "moon",
+        "r": 300
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "STILL",
+        "THERE"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Mountain Bigger Than Everest",
+   "ambience": "air",
+   "paragraphs": [
+    {
+     "text": "Mount Everest rises about 8.8 kilometers above sea level. It is the highest mountain on Earth.",
+     "shots": [
+      {
+       "scene": "earth.everest",
+       "args": {
+        "survey": true
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "EVEREST",
+        "8.8 KM"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "On Mars there is a volcano called Olympus Mons. It is about twenty two kilometers high, roughly two and a half times taller than Everest.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "mars",
+        "r": 320
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "OLYMPUS MONS",
+        "ON MARS"
+       ]
+      },
+      {
+       "scene": "graphics.bars",
+       "args": {
+        "bg": "space",
+        "bars": [
+         [
+          "OLYMPUS MONS",
+          22,
+          [
+           230,
+           120,
+           80
+          ]
+         ],
+         [
+          "EVEREST",
+          8.8,
+          [
+           150,
+           190,
+           255
+          ]
+         ]
+        ],
+        "fmt": "{:,.1f} km"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "2.5 TIMES",
+        "EVEREST"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Its base is about six hundred kilometers wide. Standing on its gentle slopes, you could not even see the summit, because the curve of Mars would hide it.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "mars",
+        "r": 380
+       },
+       "cam": "pan_r",
+       "grade": "space",
+       "callout": [
+        "~600 KM",
+        "WIDE"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "It grew so big because Mars has weaker gravity and no moving plates, so lava kept piling up in the same place for millions of years.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "mars"
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "callout": [
+        "WEAK GRAVITY",
+        "NO PLATES"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Mars also has the biggest canyon in the solar system, Valles Marineris. It is about four thousand kilometers long, almost ten times longer than the Grand Canyon.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "mars",
+        "r": 360
+       },
+       "cam": "pan_l",
+       "grade": "space",
+       "callout": [
+        "VALLES",
+        "MARINERIS"
+       ]
+      },
+      {
+       "scene": "graphics.bars",
+       "args": {
+        "bg": "space",
+        "bars": [
+         [
+          "VALLES MARINERIS",
+          4000,
+          [
+           230,
+           120,
+           80
+          ]
+         ],
+         [
+          "GRAND CANYON",
+          446,
+          [
+           255,
+           190,
+           120
+          ]
+         ]
+        ],
+        "fmt": "{:,.0f} km"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "~10× THE",
+        "GRAND CANYON"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "And yet, in one way Mars feels familiar. A day there lasts about twenty four hours and forty minutes, only a little longer than a day on Earth. Future explorers would barely need to reset their clocks.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "mars",
+        "r": 330,
+        "spin": 0.3
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "A FAMILIAR",
+        "DAY"
+       ]
+      },
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "space",
+        "to": 24.6,
+        "fmt": "{:.1f}",
+        "suffix": " h",
+        "label": "ABOUT 24 H 40 MIN"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "ONE DAY",
+        "ON MARS"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riding Through the Galaxy",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "Our Sun is one of somewhere between one hundred and four hundred billion stars in the Milky Way.",
+     "shots": [
+      {
+       "scene": "space.galaxy",
+       "cam": "pull",
+       "grade": "space",
+       "callout": [
+        "100-400 BILLION",
+        "STARS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "And it is not standing still. The whole solar system is racing around the centre of the galaxy at about two hundred and thirty kilometers every second.",
+     "shots": [
+      {
+       "scene": "space.earth_orbit",
+       "args": {
+        "mode": "galaxy"
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "~230 KM",
+        "EVERY SECOND"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Strangely, nobody has ever photographed the Milky Way from the outside. Every picture of its spiral shape is an artist's drawing or a photo of another galaxy, because no spacecraft has travelled even a tiny fraction of the distance needed to look back at it.",
+     "shots": [
+      {
+       "scene": "earth.orbit_view",
+       "args": {
+        "search": true
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "NO PHOTO",
+        "FROM OUTSIDE"
+       ]
+      },
+      {
+       "scene": "space.galaxy",
+       "args": {
+        "tilt": 0.45
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "AN ARTIST'S",
+        "DRAWING"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Even at that speed, one lap takes about two hundred and thirty million years. Scientists call it a galactic year.",
+     "shots": [
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "space",
+        "to": 230,
+        "suffix": " MILLION",
+        "label": "YEARS PER LAP"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "ONE",
+        "GALACTIC YEAR"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The last time the Sun was in this part of its orbit, the earliest dinosaurs were just appearing on Earth.",
+     "shots": [
+      {
+       "scene": "graphics.counter",
+       "args": {
+        "bg": "space",
+        "to": 230,
+        "suffix": " MYR AGO",
+        "label": "LAST TIME WE WERE HERE",
+        "icon": "dino"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "callout": [
+        "WHEN DINOSAURS",
+        "APPEARED"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The Milky Way is moving too. It is heading towards the Andromeda galaxy, and in about four to five billion years the two will begin to merge.",
+     "shots": [
+      {
+       "scene": "space.galaxy",
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "ANDROMEDA",
+        "IS COMING"
+       ]
+      },
+      {
+       "scene": "space.galaxy",
+       "args": {
+        "tilt": 0.3
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "MERGING IN",
+        "~4.5 BILLION YEARS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Even then, stars are so far apart that almost none of them will crash into each other. The galaxies will pass through one another like two clouds of dust.",
+     "shots": [
+      {
+       "scene": "space.galaxy",
+       "args": {
+        "tilt": 0.8
+       },
+       "cam": "pull",
+       "grade": "space",
+       "callout": [
+        "ALMOST NO",
+        "COLLISIONS"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stranger Than Fiction",
+   "ambience": "space",
+   "paragraphs": [
+    {
+     "text": "A day longer than a year. A planet lighter than water. A spoonful of star heavier than a mountain. Light older than humanity, a silent universe, and footprints that may outlast us all.",
+     "shots": [
+      {
+       "scene": "space.planet",
+       "args": {
+        "kind": "venus",
+        "sun": true
+       },
+       "cam": "push",
+       "grade": "space",
+       "callout": [
+        "DAY > YEAR"
+       ]
+      },
+      {
+       "scene": "space.saturn_bath",
+       "cam": "push",
+       "grade": "space",
+       "tr": "whip",
+       "callout": [
+        "LIGHTER",
+        "THAN WATER"
+       ]
+      },
+      {
+       "scene": "space.spoon",
+       "cam": "push",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "HEAVIER THAN",
+        "A MOUNTAIN"
+       ]
+      },
+      {
+       "scene": "history.moon_landing",
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "dissolve",
+       "callout": [
+        "FOOTPRINTS",
+        "THAT LAST"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The universe does not have to make sense to us. But with careful measurements, it slowly does. Follow for more space facts that sound fake, but are real.",
+     "shots": [
+      {
+       "scene": "space.galaxy",
+       "cam": "pull",
+       "grade": "space",
+       "callout": [
+        "STRANGER",
+        "THAN FICTION"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
