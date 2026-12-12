@@ -43,7 +43,7 @@ ROOT = Path(__file__).resolve().parent.parent
 W, H, FPS = 1920, 1080, 30
 MAX_SHOT = 6.5      # s: longer shots are split into several pictures
 FADE = 0.6          # s: dissolve between shots
-DOC_MIN_S, DOC_MAX_S = 475, 615   # full documentaries must run ~8-10 minutes (QC fails outside, so nothing uploads)
+DOC_MIN_S, DOC_MAX_S = 480, 600   # full documentaries must run 8-10 minutes (QC fails outside, so nothing uploads)
 MARGIN = 1.14       # photo pre-scale for the Ken Burns move
 
 

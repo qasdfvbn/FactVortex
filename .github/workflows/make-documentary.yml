@@ -60,6 +60,21 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # real HD/4K stock video (never logged)
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}   # optional: real stock video; skipped when absent
+      - name: Full video, thumbnail, description, sources and QC report (artifact, 30 days)
+        if: always() && steps.pick.outputs.go == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentary-${{ github.run_id }}
+          path: |
+            output/*/video.mp4
+            output/*/thumbnail.png
+            output/*/meta.json
+            output/*/qc.md
+            output/*/credits.json
+            output/*/manifest.json
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn
       - name: Publish previews (branch "cinematic-previews")
         if: always() && steps.pick.outputs.go == 'true'
         run: |

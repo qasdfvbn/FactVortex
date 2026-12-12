@@ -59,6 +59,8 @@ jobs:
             ${{ steps.vid.outputs.dir }}/thumbnail.png
             ${{ steps.vid.outputs.dir }}/qc.md
             ${{ steps.vid.outputs.dir }}/meta.json
+            ${{ steps.vid.outputs.dir }}/credits.json
+            ${{ steps.vid.outputs.dir }}/manifest.json
           retention-days: 30
           compression-level: 0
           if-no-files-found: warn
