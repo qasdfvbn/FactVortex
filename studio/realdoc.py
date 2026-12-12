@@ -200,6 +200,35 @@ class Footage:
         return missing
 
 
+def cold_open(shots, span=5.0):
+    """The first ~5 seconds become a fast teaser: three of the film's strongest real clips (one per
+    chapter, from a later stretch than the one used in that chapter) under the opening title."""
+    first = [s for s in shots if s["start"] < span]
+    if not first:
+        return
+    end = first[-1]["end"]
+    picks, seen = [], set()
+    for s in shots:
+        m = s["media"]
+        if s["chapter"] < 1 or s["chapter"] in seen or not m or m["kind"] != "video":
+            continue
+        d, st = m.get("duration") or 0, m.get("start") or 0
+        alt = st + (s["end"] - s["start"]) + 1.0             # a stretch after the one the chapter shows
+        if d - alt < 3:
+            continue
+        picks.append({"start": 0, "end": 0, "query": s["query"], "chapter": 0, "callout": None,
+                      "media": dict(m, start=alt)})
+        seen.add(s["chapter"])
+        if len(picks) == 3:
+            break
+    if len(picks) < 2:
+        return
+    step = end / len(picks)
+    for k, p in enumerate(picks):
+        p["start"], p["end"] = round(k * step, 3), round((k + 1) * step, 3)
+    shots[:len(first)] = picks
+
+
 # ------------------------------------------------------------------- director ---
 class Clip:
     """Sequential frame reader for one video shot (looped if shorter than the shot)."""
@@ -437,6 +466,7 @@ def main():
     t0 = time.time()
     fx = Footage(out / "footage")
     missing = fx.fill(shots, doc)
+    cold_open(shots)
     vids = sum(1 for s in shots if s["media"] and s["media"]["kind"] == "video")
     vsec = sum(s["end"] - s["start"] for s in shots if s["media"] and s["media"]["kind"] == "video")
     tsec = sum(s["end"] - s["start"] for s in shots) or 1
