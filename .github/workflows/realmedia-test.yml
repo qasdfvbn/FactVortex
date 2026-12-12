@@ -60,7 +60,7 @@ jobs:
           print(f"video shots {v}, photo shots {ph}, video share {100 * v / max(1, v + ph):.0f}%")
           PY
           for f in $(seq 0.02 0.06 0.99); do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i $v -frames:v 1 -vf scale=360:-2 $p/f_$f.jpg; done
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: short-${{ matrix.id }}
@@ -68,7 +68,7 @@ jobs:
           retention-days: 30
           compression-level: 0
           if-no-files-found: warn
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: preview-${{ matrix.id }}
@@ -80,7 +80,7 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           pattern: preview-*
           merge-multiple: true

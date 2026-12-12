@@ -3,7 +3,7 @@ name: Real-footage documentary test render (no upload)
 # Full render + QC of a real-footage documentary on a development branch. Never uploads.
 on:
   push:
-    branches: [feature/space-doc]
+    branches: [feature/shorts-real]
     paths: ["studio/realdoc.py", "yt/realmedia.py", "content/documentaries/**", ".github/workflows/realdoc-test.yml"]
   workflow_dispatch:
     inputs:
