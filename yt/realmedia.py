@@ -532,7 +532,7 @@ def crop_info(probe):
         im = Image.open(probe).convert("RGB")
         _focus_x.peak = 0.0
         x = _focus_x(im) / im.width
-        return {"cx": x, "fit": _focus_x.peak < 1.35}
+        return {"cx": x, "fit": _focus_x.peak < 1.6}
     except Exception:
         return {"cx": None, "fit": True}
 
@@ -733,7 +733,8 @@ def make_scenes(script, folder: Path):
                 if ok:
                     d = c.get("duration") or 0
                     dest.with_name(dest.name + ".json").write_text(json.dumps(
-                        dict(crop_info(c.get("probe")), start=round(min(d * 0.1, max(0.0, d - 6)), 2))))
+                        # start around the checked middle frame, where the subject was seen
+                        dict(crop_info(c.get("probe")), start=round(max(0.0, min(d / 2 - 1.5, d - 5)), 2))))
             else:
                 dest = folder / f"shot_{n:02d}.jpg"
                 ok = _download(c, dest)
@@ -762,7 +763,8 @@ def make_scenes(script, folder: Path):
             if not alt.exists():
                 alt.symlink_to(dest.name)
             meta = json.loads(dest.with_name(dest.name + ".json").read_text())
-            meta["start"] = round(meta.get("start", 0) + (cr["duration"] - meta.get("start", 0)) / 2, 2)
+            meta["start"] = round(max(0.0, meta.get("start", 0) - 5) if meta.get("start", 0) >= 6
+                                  else min(cr["duration"] - 4, meta.get("start", 0) + 5), 2)
             alt.with_name(alt.name + ".json").write_text(json.dumps(meta))
             picks.append((99, qi, alt, None))
     picks.sort(key=lambda x: (x[0], x[1]))       # query order within each round, as the script runs
