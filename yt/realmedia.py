@@ -1,0 +1,468 @@
+"""Real photographs for a Short, free and properly licensed.
+
+Sources (no API key, no cost):
+  * NASA Image and Video Library (images-api.nasa.gov): NASA media is generally not
+    copyrighted; the credit line given by NASA is kept.
+  * Wikimedia Commons: only Public domain, CC0 and CC BY (no ShareAlike, no NC/ND), so the
+    finished video carries no share-alike obligation. Author + licence go in the description.
+
+Queries come from content/media_plan.json (hand-written per Short, one per shot), so the
+pictures match the subject instead of guessing from generic keywords. A beat with many words
+gets two shots, which gives the 2-3 s cut rhythm of real footage-based Shorts.
+"""
+import html
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PLAN = ROOT / "content" / "media_plan.json"
+UA = "FactVortex/1.0 (https://github.com/qasdfvbn/FactVortex; educational science shorts)"
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+NASA = "https://images-api.nasa.gov/search"
+
+OK_LICENSE = re.compile(r"^(public domain|pd[\s-]|pd$|cc0|cc[\s-]by[\s-]\d|cc[\s-]by \d|attribution$)", re.I)
+BAD_LICENSE = re.compile(r"\b(sa|nc|nd|share ?alike|gfdl)\b", re.I)
+BAD_TITLE = re.compile(r"\b(maps?|diagrams?|charts?|graphs?|logos?|drawings?|illustrations?|sketch(es)?|stamps?|"
+                       r"coins?|posters?|paintings?|engravings?|plates?|svg|icons?|screenshots?|text|scheme|"
+                       r"schema|labels?|labell?ed|annotated|infographics?|cartoons?|clipart|book|page|"
+                       r"lithograph|watercolou?r|art|museum|specimen|preserved|stuffed|taxidermy|"
+                       r"figure|fig|panel|poster|slide|rambles|naturalist|journal|magazine|radar|false[- ]colou?r|"
+                       r"topograph\w*|elevation|altimetr\w*|anaglyph|3-?d|stereo|mola|shaded relief|"
+                       r"patient|ct|mri|scan|radiograph|surgery|autopsy|cadaver|vat|preservative|corpse|"
+                       r"infographic|comparison|artist'?s? (concept|impression|rendering)|illustration|"
+                       r"statues?|sculptures?|monument|bronze|skull|skeleton|hunter|trophy|zdf|terra x|still from|"
+                       r"etching|woodcut|vintage|antique print|postcard|stamp)\b|10\.\d{4}", re.I)
+BAD_CATS = re.compile(r"(Terra X|ZDF|Statues|Sculptures|Hunting trophies|Biodiversity Heritage Library|illustrations?\b|figures?\b|diagrams?\b|maps?\b|scans?\b|"
+                      r"books?\b|plates?\b|drawings?\b|paintings?\b|text\b|Frontiers|PLOS|journal|taxidermy|specimens)", re.I)
+EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
+                   r"meeting|speaks|speech|lecture|exhibit|audience|students|workshop|mockup|model of)\b", re.I)
+ZOO = re.compile(r"(\bzoos?\b|zoolog|tierpark|tiergarten|dierenpark|captiv|enclosure|safari park|wildlife park|"
+                 r"\bpark zoo|menagerie|circus|\bpet\b|disney|animal kingdom|feeding the|hand[- ]?fed|petting|"
+                 r"\bstreets?\b|\bst\b|avenue|avenida|\broads?\b|highway|\bcity\b|downtown|traffic|scooter|\bcars?\b|"
+                 r"\bbus\b|building|zebra crossings?|pedestrian|market|statues?|sculptures?|monuments?)", re.I)
+NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lion dance|lion statue", re.I),
+            "crocodile": re.compile(r"monitor|varanus|caiman|alligator", re.I),
+            "leopard": re.compile(r"snow leopard|leopard seal|leopard gecko|clouded leopard|leopard shark|tank|leopard [12]|panzer|bundeswehr", re.I),
+            "buffalo": re.compile(r"buffalo,? (new york|ny)|bills|downtown|street|city|university|bison", re.I),
+            "impala": re.compile(r"chevrolet|chevy|\bcar\b|impala hotel", re.I),
+            "jaguar": re.compile(r"\bcar\b|\bxj|\bf-type|jaguar cars", re.I),
+            "cheetah": re.compile(r"car\b|aircraft|robot", re.I)}
+STOP = {"from", "with", "space", "nasa", "photo", "close", "view", "the", "and", "flight", "portrait"}
+
+
+SUBJ_STOP = STOP | {"great", "african", "nile", "spotted", "male", "female", "adult", "wild", "young", "baby",
+                    "video", "giant", "common", "black", "white", "golden", "little", "big"}
+
+
+def relevant(query, *texts, strict=False) -> bool:
+    """The query's subject word (its first meaningful word) appears in the title/description/
+    categories, plus at least one other meaningful word if strict (videos)."""
+    hay = " ".join(t or "" for t in texts).lower()
+    squash = re.sub(r"[^a-z0-9]", "", hay)
+    words = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 2]
+    toks = [w for w in words if len(w) > 3 and w not in STOP]
+    subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), None)
+    def has(w):
+        stems = {w, w[:-1] if w.endswith("s") else w, w[:-2] if w.endswith("es") else w}
+        return any(x in hay or x in squash for x in stems)
+    if subj and not has(subj):
+        return False
+    if strict and len(toks) > 1 and sum(has(w) for w in toks) < 2:
+        return False
+    return not toks or any(has(w) for w in toks)
+MIN_SIDE = 1000          # shorter side, px
+SHOTS_LONG_BEAT = 12     # words: beats at least this long get two shots
+
+
+def _get(url, tries=4):
+    for k in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Api-User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except Exception as exc:
+            code = getattr(exc, "code", None)
+            print(f"[media] {urllib.parse.urlsplit(url).netloc} attempt {k + 1}: {exc.__class__.__name__} {code or ''}")
+            if code in (400, 403, 404):
+                return None
+            time.sleep(3 * (k + 1) * (4 if code == 429 else 1))
+    return None
+
+
+def _clean(s, n=80):
+    s = re.sub(r"<[^>]+>", "", html.unescape(s or "")).strip()
+    s = re.sub(r"\s+", " ", s)
+    return s[:n]
+
+
+def license_ok(short: str) -> bool:
+    s = (short or "").strip()
+    return bool(OK_LICENSE.search(s)) and not BAD_LICENSE.search(s.replace("CC BY", "").replace("cc-by", ""))
+
+
+def commons(query, limit=25, landscape=False, video=False):
+    """Candidate photos (or videos) for a query, best-ranked first, already licence/size filtered."""
+    params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+              "gsrsearch": f"{query} filetype:{'video' if video else 'bitmap'}", "gsrlimit": limit, "prop": "imageinfo",
+              "iiprop": "url|size|mime|extmetadata",
+              "iiextmetadatafilter": "LicenseShortName|Artist|Credit|LicenseUrl|Categories"}
+    if not video:
+        params["iiurlwidth" if landscape else "iiurlheight"] = 2560 if landscape else 2400
+    if landscape and not video:
+        params["iiprop"] += "|commonmetadata"   # camera EXIF: documentaries use real photographs only
+    raw = _get(COMMONS + "?" + urllib.parse.urlencode(params))
+    time.sleep(1)  # polite: one request a second
+    if not raw:
+        return []
+    pages = (json.loads(raw).get("query") or {}).get("pages") or {}
+    out = []
+    for p in sorted(pages.values(), key=lambda p: p.get("index", 99)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata") or {}
+        lic = (md.get("LicenseShortName") or {}).get("value", "")
+        title = p.get("title", "")
+        cats = (md.get("Categories") or {}).get("value", "")
+        w, h = ii.get("width", 0), ii.get("height", 0)
+        if video:
+            if not str(ii.get("mime", "")).startswith(("video/", "application/ogg")) or h < 700 or ii.get("size", 0) > 300e6:
+                continue
+        elif ii.get("mime") != "image/jpeg" or min(w, h) < MIN_SIDE:
+            continue
+        elif landscape and (w < 1600 or w / max(1, h) < 1.2 and w < 2400):
+            continue
+        if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats):
+            continue
+        if not relevant(query, title, cats, strict=video):
+            continue
+        if landscape and not video:
+            cm = {m.get("name"): m.get("value") for m in (ii.get("commonmetadata") or []) if isinstance(m, dict)}
+            if not (cm.get("Make") or cm.get("Model")):
+                continue
+        if any(k in query.lower() and rx.search(title) and not rx.search(query) for k, rx in NEGATIVE.items()):
+            continue
+        if landscape and ZOO.search(title + " " + cats):   # documentaries: wild animals only
+            continue
+        out.append({"url": ii["url"] if video else (ii.get("thumburl") or ii["url"]), "page": ii.get("descriptionurl", ""),
+                    "kind": "video" if video else "photo",
+                    "title": title.replace("File:", ""), "author": _clean((md.get("Artist") or {}).get("value")) or "unknown",
+                    "license": lic, "source": "Wikimedia Commons"})
+    return out
+
+
+def nasa(query, limit=12, video=False):
+    raw = _get(NASA + "?" + urllib.parse.urlencode({"q": query, "media_type": "video" if video else "image",
+                                                    "page_size": limit}))
+    if not raw:
+        return []
+    out = []
+    for it in (json.loads(raw).get("collection") or {}).get("items", [])[:limit]:
+        d = (it.get("data") or [{}])[0]
+        title, desc = d.get("title", ""), d.get("description", "")
+        if BAD_TITLE.search(title):
+            continue
+        if re.match(r"^(KSC|JSC|GRC|HQ|AFRC|LRC|LaRC|MSFC|ARC|GSFC|JPL|S\d{2})[-_ ]?\d{2,}", title) or EVENT.search(title + " " + desc[:400]):
+            continue
+        if not relevant(query, title, desc, " ".join(d.get("keywords") or [])):
+            continue
+        man = _get(it.get("href", ""))
+        if not man:
+            continue
+        files = json.loads(man)
+        if video:
+            pick = next((f for f in files if f.endswith("~large.mp4")), None) or next((f for f in files if f.endswith("~orig.mp4")), None)
+        else:
+            pick = next((f for f in files if f.endswith("~large.jpg")), None) or next((f for f in files if f.endswith("~orig.jpg")), None)
+        if not pick:
+            continue
+        credit = d.get("secondary_creator") or d.get("photographer") or ("NASA" + (f"/{d['center']}" if d.get("center") else ""))
+        out.append({"url": pick.replace("http://", "https://"), "page": f"https://images.nasa.gov/details/{d.get('nasa_id', '')}",
+                    "title": _clean(d.get("title"), 90), "author": _clean(credit), "license": "NASA media (public domain)",
+                    "source": "NASA", "kind": "video" if video else "photo"})
+    return out
+
+
+def pexels(query, limit=15):
+    """Pexels stock video (free licence, no attribution required; credited anyway). Needs the
+    optional PEXELS_API_KEY secret; without it this source is simply skipped."""
+    import os
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return []
+    url = "https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
+        {"query": query, "orientation": "landscape", "size": "large", "per_page": limit})
+    try:
+        req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            data = json.loads(r.read())
+    except Exception as exc:
+        print(f"[media] pexels: {exc.__class__.__name__} {getattr(exc, 'code', '')}")
+        return []
+    out = []
+    for v in data.get("videos", []):
+        files = [f for f in v.get("video_files", []) if f.get("file_type") == "video/mp4" and (f.get("height") or 0) >= 1080]
+        if not files or v.get("duration", 0) < 4:
+            continue
+        f = min(files, key=lambda f: abs((f.get("width") or 0) - 1920))
+        who = (v.get("user") or {}).get("name", "Pexels")
+        out.append({"url": f["link"], "page": v.get("url", ""), "title": query, "author": _clean(who),
+                    "license": "Pexels licence", "source": "Pexels", "kind": "video"})
+    return out
+
+
+def _focus_crop_land(im):
+    """Crop a tall photo to 16:9 around its most salient row band."""
+    import numpy as np
+    from PIL import ImageFilter
+    w, h = im.size
+    ch = int(w * 9 / 16)
+    if ch >= h:
+        return im
+    sh = 160
+    small = im.resize((max(1, int(w * sh / h)), sh))
+    a = np.asarray(small).astype(np.float32)
+    bg = np.asarray(small.filter(ImageFilter.GaussianBlur(25))).astype(np.float32)
+    sal = np.abs(a - a.reshape(-1, 3).mean(0)).sum(2) * 0.5 + np.abs(a - bg).sum(2)
+    row = sal.sum(1)
+    win = max(1, int(ch * sh / h))
+    y0 = int(np.argmax(np.convolve(row, np.ones(win), "valid")) * h / sh)
+    y0 = min(max(0, y0), h - ch)
+    return im.crop((0, y0, w, y0 + ch))
+
+
+def download_video(c, dest: Path, min_seconds=3.0) -> bool:
+    """Fetch a clip, check it decodes (>= 720p, long enough) and its first frame is a clean real shot."""
+    import subprocess
+    data = _get(c["url"], tries=3)
+    if not data or len(data) < 50000:
+        return False
+    raw = dest.with_suffix(".src")
+    raw.write_bytes(data)
+    try:
+        pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                        "stream=width,height:format=duration", "-of", "json", str(raw)],
+                                       capture_output=True, text=True, timeout=60).stdout or "{}")
+        st = (pr.get("streams") or [{}])[0]
+        dur = float((pr.get("format") or {}).get("duration") or 0)
+        if (st.get("height") or 0) < 700 or dur < min_seconds:
+            print(f"[media] skip clip {c['title'][:40]}: {st.get('height')}p {dur:.1f}s")
+            raw.unlink()
+            return False
+        frame = dest.with_suffix(".probe.jpg")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{min(1.0, dur / 3):.2f}", "-i", str(raw), "-frames:v", "1",
+                        str(frame)], timeout=60)
+        from PIL import Image
+        why = _looks_bad(Image.open(frame).convert("RGB")) if frame.exists() else "no frame"
+        frame.unlink(missing_ok=True)
+        if why:
+            print(f"[media] skip clip {c['title'][:40]}: {why}")
+            raw.unlink()
+            return False
+        raw.rename(dest)
+        c["duration"] = dur
+        return True
+    except Exception as exc:
+        print(f"[media] skip clip {c['title'][:40]}: {exc.__class__.__name__}")
+        raw.unlink(missing_ok=True)
+        return False
+
+
+def _focus_crop(im):
+    """Crop a landscape photo to portrait around its most salient column band (the subject)."""
+    import numpy as np
+    from PIL import ImageFilter
+    w, h = im.size
+    cw = int(h * 9 / 16)
+    if cw >= w:
+        return im
+    sw = 160
+    small = im.resize((sw, max(1, int(h * sw / w))))
+    a = np.asarray(small).astype(np.float32)
+    bg = np.asarray(small.filter(ImageFilter.GaussianBlur(25))).astype(np.float32)
+    sal = np.abs(a - a.reshape(-1, 3).mean(0)).sum(2) * 0.5 + np.abs(a - bg).sum(2)
+    g = np.asarray(small.convert("L").filter(ImageFilter.FIND_EDGES)).astype(np.float32)
+    sal = sal + g * 1.5
+    ysm = np.linspace(0.6, 1.0, sal.shape[0])[:, None]   # lower rows slightly less important (captions sit there)
+    col = (sal * ysm).sum(0)
+    win = max(1, int(cw * sw / w))
+    sums = np.convolve(col, np.ones(win), "valid")
+    x0 = int(np.argmax(sums) * w / sw)
+    x0 = min(max(0, x0), w - cw)
+    return im.crop((x0, 0, x0 + cw, h))
+
+
+def _has_text(im) -> bool:
+    """OCR check (tesseract, when installed): labelled figures, infographics and screenshots
+    carry several clearly readable words; real photos almost never do."""
+    import shutil
+    import subprocess
+    import tempfile
+    if not shutil.which("tesseract"):
+        return False
+    with tempfile.NamedTemporaryFile(suffix=".png") as f:
+        sm = im.copy()
+        sm.thumbnail((1600, 1600))
+        sm.convert("L").save(f.name)
+        try:
+            tsv = subprocess.run(["tesseract", f.name, "stdout", "--psm", "11", "tsv"], capture_output=True,
+                                 text=True, timeout=60).stdout
+        except Exception:
+            return False
+    words = panels = 0
+    for line in tsv.splitlines()[1:]:
+        c = line.split("\t")
+        if len(c) == 12 and c[11].strip():
+            try:
+                conf = float(c[10])
+            except ValueError:
+                continue
+            tok = c[11].strip()
+            if conf >= 85 and re.fullmatch(r"\(?[A-Za-z]{1,3}\)|[A-Za-z]\)", tok):
+                panels += 1          # (A) (ii) b) : figure panel labels
+            elif conf >= 85 and len(re.sub(r"[^A-Za-z0-9]", "", tok)) >= 3:
+                words += 1
+    return words >= 3 or panels >= 2
+
+
+def _saturation(im) -> float:
+    import numpy as np
+    a = np.asarray(im.resize((120, max(1, int(im.height * 120 / im.width))))).astype(np.int16)
+    return float((a.max(2) - a.min(2)).mean())
+
+
+def _looks_bad(im) -> str:
+    """Pixel checks: padded grayscale strips (raw orbital swaths) and near-empty frames."""
+    import numpy as np
+    a = np.asarray(im.resize((200, max(1, int(im.height * 200 / im.width))))).astype(np.int16)
+    black = (a.max(2) <= 12)
+    sat = (a.max(2) - a.min(2)).mean()
+    if (a.min(2) >= 235).mean() > 0.3:
+        return "white background (mosaic/scan)"
+    if black.mean() > 0.15 and sat < 6:
+        ys, xs = np.where(~black)
+        if len(xs):
+            bw, bh = xs.max() - xs.min() + 1, ys.max() - ys.min() + 1
+            fill = (~black).sum() / (bw * bh)
+            if not (0.75 < bw / bh < 1.33 and fill > 0.7):   # a round body (Moon, planet) is fine
+                return "padded grayscale strip"
+    if a.std() < 12:
+        return "flat"
+    if _has_text(im):
+        return "readable text (figure/infographic/screenshot)"
+    return ""
+
+
+def _download(c, dest: Path, landscape=False) -> bool:
+    data = _get(c["url"])
+    if not data or data[:3] != b"\xff\xd8\xff":
+        return False
+    try:
+        from PIL import Image
+        import io
+        Image.MAX_IMAGE_PIXELS = 400_000_000  # large NASA/Commons originals are legitimate
+        im = Image.open(io.BytesIO(data))
+        if min(im.size) < MIN_SIDE * 0.9 or im.mode not in ("RGB", "L", "CMYK"):
+            return False
+        im = im.convert("RGB")
+        why = _looks_bad(im)
+        if not why and c.get("source") == "Wikimedia Commons" and _saturation(im) < 14:
+            why = "monochrome (old print / scan)"
+        if why:
+            print(f"[media] skip {c['title'][:50]}: {why}")
+            return False
+        if landscape and im.width < 1600:
+            return False
+        (_focus_crop_land(im) if landscape else _focus_crop(im)).save(dest, quality=93)
+    except Exception as exc:
+        print(f"[media] skip {c['title'][:50]}: {exc.__class__.__name__}")
+        return False
+    return True
+
+
+def shots_for(script) -> list:
+    """Number of shots per beat."""
+    return [2 if len(b["text"].split()) >= SHOTS_LONG_BEAT else 1 for b in script["beats"]]
+
+
+def plan_for(script):
+    plan = json.loads(PLAN.read_text()) if PLAN.exists() else {}
+    return plan.get(script["id"]) or script.get("media")
+
+
+def make_scenes(script, folder: Path):
+    """Returns (per-beat list of image paths, credits). Falls back to [] for a beat if nothing found."""
+    queries = plan_for(script)
+    if not queries:
+        return None, []
+    folder.mkdir(parents=True, exist_ok=True)
+    counts = shots_for(script)
+    need = sum(counts)
+    pools, used, picked, credits = {}, set(), [], []
+    # round-robin across queries so consecutive shots differ, each query's best results first
+    rounds = 0
+    while len(picked) < need and rounds < 4:
+        progress = False
+        for q in queries:
+            if len(picked) >= need:
+                break
+            if q not in pools:
+                pools[q] = nasa(q[5:].strip()) if q.startswith("nasa:") else commons(q)
+                print(f"[media] '{q}': {len(pools[q])} usable")
+            while pools[q]:
+                c = pools[q].pop(0)
+                if c["url"] in used:
+                    continue
+                used.add(c["url"])
+                dest = folder / f"shot_{len(picked):02d}.jpg"
+                if _download(c, dest):
+                    picked.append(dest)
+                    credits.append(dict(c, query=q, file=dest.name))
+                    progress = True
+                    break
+        rounds += 1
+        if not progress:
+            break
+    if len(picked) < max(4, len(counts) - 1):
+        print(f"[media] only {len(picked)}/{need} photos; not enough for a real-media Short")
+        return None, credits
+    # not enough unique photos: drop second shots first, then reuse (never back to back)
+    while sum(counts) > len(picked) and 2 in counts:
+        counts[len(counts) - 1 - counts[::-1].index(2)] = 1
+    out, i = [], 0
+    for n in counts:
+        shots = []
+        for _ in range(n):
+            shots.append(picked[i % len(picked)])
+            i += 1
+        out.append(shots)
+    (folder / "credits.json").write_text(json.dumps(credits, indent=1, ensure_ascii=False))
+    return out, credits
+
+
+def credit_lines(credits) -> str:
+    seen, lines = set(), []
+    for c in credits:
+        if c["page"] in seen:
+            continue
+        seen.add(c["page"])
+        lines.append(f"• {c['title'][:70]} by {c['author'][:60]} ({c['license']}, {c['source']}) {c['page']}")
+    return "Images:\n" + "\n".join(lines) if lines else ""
+
+
+def short_credits(credits, limit=900) -> str:
+    """One compact line for Instagram/Facebook captions (author + licence + where)."""
+    seen, parts = set(), []
+    for c in credits:
+        if c["page"] in seen:
+            continue
+        seen.add(c["page"])
+        who = "NASA" if c["source"] == "NASA" and c["author"].startswith("NASA") else c["author"][:40]
+        lic = "public domain" if c["source"] == "NASA" else c["license"]
+        parts.append(f"{who} ({lic})")
+    parts = list(dict.fromkeys(parts))
+    srcs = " & ".join(sorted({c["source"] for c in credits}))
+    line = f"Photos via {srcs}: " + "; ".join(parts)
+    return line if len(line) <= limit else line[:limit].rsplit(";", 1)[0] + "; full credits on YouTube"

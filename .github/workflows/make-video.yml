@@ -52,7 +52,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr
       - run: pip install -q -r requirements.txt -r requirements-studio.txt
       - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
         run: python -m yt.run ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }} --platforms "${{ inputs.platforms || 'auto' }}" ${{ inputs.dry_run && '--dry-run' || '' }}

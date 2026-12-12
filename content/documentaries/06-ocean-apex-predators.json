@@ -1,0 +1,497 @@
+{
+ "id": "06-ocean-apex-predators",
+ "engine": "real",
+ "series": "wild-predators",
+ "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep",
+ "thumbnail_text": [
+  "OCEAN'S TOP",
+  "PREDATORS"
+ ],
+ "thumb": [
+  2,
+  0
+ ],
+ "description": "Great white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible. Using real footage and photos, this documentary explores how they find their prey, how they hunt, and why the oceans need them.",
+ "tags": [
+  "ocean",
+  "predators",
+  "great white shark",
+  "orca",
+  "killer whale",
+  "shark",
+  "leopard seal",
+  "sperm whale",
+  "marine biology",
+  "ocean documentary",
+  "wildlife documentary",
+  "animals",
+  "science"
+ ],
+ "sources": [
+  "NOAA Fisheries: great white shark, killer whale, sperm whale species pages (fisheries.noaa.gov)",
+  "Smithsonian Ocean: sharks and rays, killer whales (ocean.si.edu)",
+  "IUCN Red List: Carcharodon carcharias, Orcinus orca, Hydrurga leptonyx, Physeter macrocephalus",
+  "Kalmijn, A. J. (1971) The electric sense of sharks and rays, Journal of Experimental Biology 55",
+  "Jorgensen et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9",
+  "Pitman & Durban (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales, Marine Mammal Science 28",
+  "Kubodera & Mori (2005) First-ever observations of a live giant squid in the wild, Proc. R. Soc. B 272",
+  "Watwood et al. (2006) Deep-diving foraging behaviour of sperm whales, Journal of Animal Ecology 75"
+ ],
+ "chapters": [
+  {
+   "title": "The Hunting Grounds",
+   "ambience": "ocean",
+   "fallback": [
+    "underwater ocean sunlight",
+    "ocean waves",
+    "coral reef"
+   ],
+   "paragraphs": [
+    {
+     "text": "The ocean covers more than seventy percent of our planet. Below the surface lies the largest hunting ground on Earth.",
+     "media": [
+      "video:ocean underwater",
+      "underwater sunlight rays",
+      "video:ocean waves aerial"
+     ],
+     "callout": [
+      "70%",
+      "OF THE PLANET"
+     ]
+    },
+    {
+     "text": "Here, prey can come from any direction: from below, from above, out of the dark. And the predators at the top of this food web have evolved some of the most extraordinary senses and strategies in nature.",
+     "media": [
+      "video:shark underwater",
+      "Orcinus orca",
+      "Carcharodon carcharias"
+     ]
+    },
+    {
+     "text": "This is how the ocean's apex predators really hunt.",
+     "media": [
+      "video:shark swimming",
+      "great white shark Guadalupe"
+     ],
+     "callout": [
+      "APEX",
+      "PREDATORS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Great White",
+   "ambience": "ocean",
+   "fallback": [
+    "Carcharodon carcharias",
+    "great white shark",
+    "white shark"
+   ],
+   "paragraphs": [
+    {
+     "text": "The great white shark can grow to around six metres long. It has hunted the oceans in a similar form for millions of years.",
+     "media": [
+      "Carcharodon carcharias",
+      "great white shark Guadalupe",
+      "white shark Neptune Islands"
+     ],
+     "callout": [
+      "UP TO ~6 M",
+      "LONG"
+     ]
+    },
+    {
+     "text": "Its senses are astonishing. Sharks can detect tiny amounts of blood in the water, feel vibrations through a line of sensors along their bodies, and sense the weak electric fields produced by the muscles of living animals.",
+     "media": [
+      "great white shark close up",
+      "shark ampullae of Lorenzini",
+      "great white shark teeth"
+     ],
+     "callout": [
+      "IT SENSES",
+      "ELECTRICITY"
+     ]
+    },
+    {
+     "text": "Those electric sensors, called the ampullae of Lorenzini, are tiny jelly-filled pores on the snout. They let a shark find prey hidden under sand, or guide its final strike when it can barely see.",
+     "media": [
+      "shark snout pores",
+      "Carcharodon carcharias head",
+      "shark underwater close"
+     ]
+    },
+    {
+     "text": "Off South Africa and California, great whites hunt seals by attacking from below at high speed. Sometimes the impact launches both shark and seal right out of the water.",
+     "media": [
+      "great white shark breaching",
+      "Cape fur seals",
+      "video:seals swimming"
+     ],
+     "callout": [
+      "ATTACK",
+      "FROM BELOW"
+     ]
+    },
+    {
+     "text": "A shark loses and replaces thousands of teeth over its lifetime, with new rows constantly moving forward like a conveyor belt.",
+     "media": [
+      "shark jaw teeth",
+      "great white shark jaws",
+      "shark teeth rows"
+     ],
+     "callout": [
+      "THOUSANDS",
+      "OF TEETH"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Orca",
+   "ambience": "ocean",
+   "fallback": [
+    "Orcinus orca",
+    "killer whale",
+    "orca pod"
+   ],
+   "paragraphs": [
+    {
+     "text": "If any animal rules the ocean, it is the orca, also called the killer whale. Despite the name, it is actually the largest member of the dolphin family.",
+     "media": [
+      "Orcinus orca breaching",
+      "video:orca",
+      "killer whale pod"
+     ],
+     "callout": [
+      "THE LARGEST",
+      "DOLPHIN"
+     ]
+    },
+    {
+     "text": "Orcas live in tight family groups led by older females, and each population has its own calls, its own diet and its own hunting traditions, passed down through generations. Scientists describe it as culture.",
+     "media": [
+      "orca pod",
+      "killer whale family",
+      "Orcinus orca Norway"
+     ],
+     "callout": [
+      "HUNTING",
+      "CULTURE"
+     ]
+    },
+    {
+     "text": "In Antarctica, some orcas work together to make waves. Swimming side by side, they create a wave that washes seals off floating ice.",
+     "media": [
+      "orca Antarctica",
+      "killer whales pack ice",
+      "Weddell seal ice floe"
+     ],
+     "callout": [
+      "THEY MAKE",
+      "WAVES"
+     ]
+    },
+    {
+     "text": "Other groups have learned to hunt great white sharks. Off California, researchers found that when orcas appeared, the great whites fled the area and stayed away for months.",
+     "media": [
+      "Orcinus orca hunting",
+      "killer whale dorsal fin",
+      "great white shark"
+     ],
+     "callout": [
+      "WHITE SHARKS",
+      "FLEE ORCAS"
+     ]
+    },
+    {
+     "text": "No animal hunts orcas. They are true apex predators, at the very top of the ocean food web.",
+     "media": [
+      "orca jumping",
+      "video:killer whale",
+      "Orcinus orca spyhopping"
+     ],
+     "callout": [
+      "NO NATURAL",
+      "PREDATORS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Leopard Seal",
+   "ambience": "ocean",
+   "fallback": [
+    "Hydrurga leptonyx",
+    "leopard seal",
+    "Antarctic penguins"
+   ],
+   "paragraphs": [
+    {
+     "text": "In the icy waters of Antarctica, another hunter waits. The leopard seal has a long, almost reptile-like head and a huge gape full of sharp teeth.",
+     "media": [
+      "Hydrurga leptonyx",
+      "leopard seal ice",
+      "leopard seal head"
+     ],
+     "callout": [
+      "THE LEOPARD",
+      "SEAL"
+     ]
+    },
+    {
+     "text": "It patrols the edges of the ice, where penguins enter and leave the water. Penguins hesitate at the edge for a reason.",
+     "media": [
+      "Adelie penguins ice edge",
+      "penguins jumping water",
+      "gentoo penguins"
+     ]
+    },
+    {
+     "text": "Yet the leopard seal is surprisingly flexible. Its back teeth interlock like a sieve, letting it filter tiny krill from the water, the same food eaten by the great whales.",
+     "media": [
+      "leopard seal teeth",
+      "Antarctic krill",
+      "leopard seal swimming"
+     ],
+     "callout": [
+      "IT ALSO",
+      "EATS KRILL"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hammerheads and Tiger Sharks",
+   "ambience": "ocean",
+   "fallback": [
+    "Sphyrna lewini",
+    "hammerhead shark",
+    "tiger shark"
+   ],
+   "paragraphs": [
+    {
+     "text": "Not every shark hunts like a great white. The hammerhead's strange, wide head spreads its electric sensors across a broader area, like a metal detector sweeping the sea floor.",
+     "media": [
+      "Sphyrna lewini",
+      "hammerhead shark",
+      "great hammerhead Sphyrna mokarran"
+     ],
+     "callout": [
+      "A LIVING",
+      "METAL DETECTOR"
+     ]
+    },
+    {
+     "text": "Great hammerheads use it to find stingrays buried in the sand, and then pin them down with their heads.",
+     "media": [
+      "great hammerhead shark Bahamas",
+      "stingray sand",
+      "southern stingray"
+     ]
+    },
+    {
+     "text": "Scalloped hammerheads gather by the hundreds around seamounts and islands like Cocos and Galapagos during the day, then spread out to hunt alone at night.",
+     "media": [
+      "scalloped hammerhead school",
+      "hammerhead sharks Galapagos",
+      "Cocos Island hammerheads"
+     ],
+     "callout": [
+      "SCHOOLS OF",
+      "HUNDREDS"
+     ]
+    },
+    {
+     "text": "The tiger shark is the opposite: an opportunist that eats almost anything, from fish and turtles to seabirds. Scientists have found everything from license plates to tyres in tiger shark stomachs.",
+     "media": [
+      "Galeocerdo cuvier",
+      "tiger shark Bahamas",
+      "tiger shark underwater"
+     ],
+     "callout": [
+      "EATS",
+      "ALMOST ANYTHING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hunting With Bubbles",
+   "ambience": "ocean",
+   "fallback": [
+    "humpback whale",
+    "Megaptera novaeangliae",
+    "humpback whale feeding"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some of the ocean's most impressive hunters eat very small prey. Humpback whales have invented one of the most remarkable hunting techniques in nature: the bubble net.",
+     "media": [
+      "Megaptera novaeangliae",
+      "humpback whale breaching",
+      "video:humpback whale"
+     ],
+     "callout": [
+      "THE BUBBLE",
+      "NET"
+     ]
+    },
+    {
+     "text": "A group of humpbacks dives beneath a school of fish and swims upward in a spiral, blowing bubbles. The rising bubbles form a curtain that traps the fish in a tight ball.",
+     "media": [
+      "humpback whale bubble net",
+      "bubble net feeding Alaska",
+      "herring school"
+     ],
+     "callout": [
+      "A CURTAIN",
+      "OF BUBBLES"
+     ]
+    },
+    {
+     "text": "Then the whales surge up through the middle with their mouths wide open, swallowing thousands of fish in a single gulp.",
+     "media": [
+      "humpback whales lunge feeding",
+      "humpback whale feeding Alaska",
+      "humpback whale mouth"
+     ]
+    },
+    {
+     "text": "Different groups use different calls and techniques, and young whales appear to learn them from adults. Like orcas, humpbacks show how much of hunting in the ocean is learned, not just instinct.",
+     "media": [
+      "humpback whale mother calf",
+      "humpback whale tail",
+      "humpback whale underwater"
+     ],
+     "callout": [
+      "LEARNED,",
+      "NOT JUST INSTINCT"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Into the Deep",
+   "ambience": "ocean",
+   "fallback": [
+    "Physeter macrocephalus",
+    "sperm whale",
+    "deep sea"
+   ],
+   "paragraphs": [
+    {
+     "text": "The deepest hunter of all is the sperm whale. It has the largest brain of any animal that has ever lived.",
+     "media": [
+      "Physeter macrocephalus",
+      "sperm whale underwater",
+      "video:sperm whale"
+     ],
+     "callout": [
+      "THE LARGEST",
+      "BRAIN ON EARTH"
+     ]
+    },
+    {
+     "text": "Sperm whales regularly dive more than a thousand metres into total darkness, holding their breath for an hour or more.",
+     "media": [
+      "sperm whale diving",
+      "sperm whale tail fluke",
+      "sperm whale surface"
+     ],
+     "callout": [
+      "1,000+ M",
+      "DIVES"
+     ]
+    },
+    {
+     "text": "Down there, they hunt by sound. Each whale sends out powerful clicks, among the loudest sounds made by any animal, and listens for the echoes bouncing off squid.",
+     "media": [
+      "sperm whale pod",
+      "sperm whale calf",
+      "Physeter macrocephalus mother calf"
+     ],
+     "callout": [
+      "HUNTING",
+      "BY SOUND"
+     ]
+    },
+    {
+     "text": "Their prey includes the giant squid, a creature so elusive that it was first filmed alive in its natural habitat only in the twenty first century.",
+     "media": [
+      "giant squid Architeuthis",
+      "Architeuthis",
+      "squid deep sea"
+     ],
+     "callout": [
+      "THE GIANT",
+      "SQUID"
+     ]
+    },
+    {
+     "text": "Many sperm whales carry circular scars from squid suckers, evidence of battles no human has ever seen.",
+     "media": [
+      "sperm whale skin scars",
+      "sperm whale head",
+      "sperm whale Dominica"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Why the Ocean Needs Them",
+   "ambience": "ocean",
+   "fallback": [
+    "coral reef fish",
+    "kelp forest",
+    "ocean sunset"
+   ],
+   "paragraphs": [
+    {
+     "text": "Apex predators do more than eat. By hunting the weak and the sick and changing where prey feed, they help keep entire ecosystems in balance, from coral reefs to kelp forests.",
+     "media": [
+      "coral reef sharks",
+      "kelp forest",
+      "video:coral reef fish"
+     ],
+     "callout": [
+      "KEEPERS OF",
+      "BALANCE"
+     ]
+    },
+    {
+     "text": "But many are in trouble. Overfishing, bycatch, pollution and the shark fin trade have caused steep declines in many shark populations around the world.",
+     "media": [
+      "shark fishing bycatch",
+      "blue shark",
+      "oceanic whitetip shark"
+     ],
+     "callout": [
+      "SHARKS IN",
+      "DECLINE"
+     ]
+    },
+    {
+     "text": "Protecting them protects the oceans that feed billions of people and produce much of the oxygen we breathe.",
+     "media": [
+      "marine protected area",
+      "video:ocean underwater fish",
+      "sea turtle reef"
+     ]
+    },
+    {
+     "text": "Sharks with electric senses, whales that hunt by sound, orcas with culture. The ocean's top predators are not monsters. They are some of the most remarkable animals on our planet.",
+     "media": [
+      "great white shark",
+      "Orcinus orca",
+      "video:ocean sunset"
+     ],
+     "callout": [
+      "REMARKABLE",
+      "NOT MONSTERS"
+     ]
+    }
+   ]
+  }
+ ]
+}
