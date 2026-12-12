@@ -100,6 +100,40 @@
    },
    "sha256": "53c23778bfc146b7669c7608975199cc2101af692c98f5a2e37bda1a09ab0f9f",
    "title": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids"
+  },
+  "008-neutron-star-spoon": {
+   "created": "2026-12-12T12:44:58Z",
+   "id": "008-neutron-star-spoon",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Teaspoon of This Star Weighs a Billion Tons\n\nA neutron star is the collapsed core left after a massive star explodes as a supernova. It holds roughly 1.4 to 2 times the Sun's mass in a sphere about 20 km across, so a teaspoon of its matter would weigh around a billion tons on Earth. Under that pressure, protons and electrons combine into neutrons.\n\nHad you heard this before? Which neutron star fact should we cover next?\n\n#NeutronStar #SpaceFacts #Astronomy",
+     "last_attempt": "2026-12-12T12:45:37Z",
+     "post_id": "1887534129247185",
+     "status": "published",
+     "updated": "2026-12-12T12:46:18Z",
+     "url": "https://www.facebook.com/reel/1887534129247185/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Teaspoon of This Star Weighs a Billion Tons 🤯\n\nA neutron star is the collapsed core left after a massive star explodes as a supernova. It holds roughly 1.4 to 2 times the Sun's mass in a sphere about 20 km across, so a teaspoon of its matter would weigh around a billion tons on Earth.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#NeutronStar #SpaceFacts #Astronomy #Pulsar #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-12T12:44:59Z",
+     "post_id": "18100950788680561",
+     "status": "published",
+     "updated": "2026-12-12T12:45:37Z",
+     "url": "https://www.instagram.com/reel/Dg2VYEppd8T/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-12T12:44:58Z",
+     "post_id": "80SHQyE_nSI",
+     "status": "published",
+     "updated": "2026-12-12T12:44:58Z",
+     "url": "https://youtu.be/80SHQyE_nSI"
+    }
+   },
+   "sha256": "0a07576d3352e9ab3809de4b878389aa05366c9eae3febaab05c9f1c377ee2de",
+   "title": "A Teaspoon of This Star Weighs a Billion Tons"
   }
  }
 }
