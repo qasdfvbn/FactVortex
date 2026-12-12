@@ -135,6 +135,40 @@
    "sha256": "0a07576d3352e9ab3809de4b878389aa05366c9eae3febaab05c9f1c377ee2de",
    "title": "A Teaspoon of This Star Weighs a Billion Tons"
   },
+  "009-sea-otters-hands": {
+   "created": "2026-12-12T18:42:44Z",
+   "id": "009-sea-otters-hands",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Why Sea Otters Hold Hands\n\nSea otters often rest in groups called rafts and may hold paws or wrap themselves in kelp to avoid drifting apart. Their fur is the densest of any mammal.\n\nHad you heard this before? Which sea otter fact should we cover next?\n\n#SeaOtter #AnimalFacts #CuteAnimals",
+     "last_attempt": "2026-12-12T18:43:21Z",
+     "post_id": "4629785200634470",
+     "status": "published",
+     "updated": "2026-12-12T18:43:56Z",
+     "url": "https://www.facebook.com/reel/4629785200634470/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Why Sea Otters Hold Hands 🤯\n\nSea otters often rest in groups called rafts and may hold paws or wrap themselves in kelp to avoid drifting apart. Their fur is the densest of any mammal.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SeaOtter #AnimalFacts #CuteAnimals #OceanFacts #Nature #ScienceFacts",
+     "last_attempt": "2026-12-12T18:42:45Z",
+     "post_id": "18145532035623517",
+     "status": "published",
+     "updated": "2026-12-12T18:43:21Z",
+     "url": "https://www.instagram.com/reel/Dg2-UQes6Pi/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-12T18:42:44Z",
+     "post_id": "i2NEkVC8Kg8",
+     "status": "published",
+     "updated": "2026-12-12T18:42:44Z",
+     "url": "https://youtu.be/i2NEkVC8Kg8"
+    }
+   },
+   "sha256": "4634790876786f1cf004c80c01e17555712313b0ce9bd7b062c489268b857986",
+   "title": "Why Sea Otters Hold Hands"
+  },
   "037-immortal-jellyfish": {
    "created": "2026-12-12T15:42:33Z",
    "id": "037-immortal-jellyfish",
