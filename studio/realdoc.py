@@ -133,17 +133,21 @@ class Footage:
         """Moving footage first: a fresh clip, then an unused stretch of a clip already downloaded
         for the same query; photos only when video_only is False."""
         pool = self._pool(q)
+        tries = 0
         for c in list(pool):
             if c["url"] in self.used:
                 pool.remove(c)
                 continue
             if video_only and c.get("kind") != "video":
                 continue
+            if c.get("kind") == "video" and tries >= 4:   # each failed clip is a full download: cap it
+                continue
             pool.remove(c)
             self.used.add(c["url"])
             if c.get("kind") == "video":
                 dest = self.folder / f"shot_{idx:03d}.vid"
                 ok = rm.download_video(c, dest)
+                tries += 0 if ok else 1
             else:
                 dest = self.folder / f"shot_{idx:03d}.jpg"
                 ok = rm._download(c, dest, landscape=True)
@@ -153,7 +157,8 @@ class Footage:
             start = None
             if c.get("kind") == "video":
                 d = c.get("duration") or 0
-                start = min(d * 0.1, max(0.0, d - need - FADE))
+                # around the brightest verified moment (NASA clips often open on black or titles)
+                start = max(0.0, min(d * c.get("best_at", 0.1) - need / 2, d - need - FADE))
                 if d - (start + need + FADE) >= 3:
                     self.spare.setdefault(self.subject(q) or q, []).append([str(dest), d, start + need + FADE + 0.5, 1])
             self.prev = str(dest)
@@ -193,6 +198,35 @@ class Footage:
                 merged[-1]["end"] = sh["end"]
         shots[:] = merged
         return missing
+
+
+def cold_open(shots, span=5.0):
+    """The first ~5 seconds become a fast teaser: three of the film's strongest real clips (one per
+    chapter, from a later stretch than the one used in that chapter) under the opening title."""
+    first = [s for s in shots if s["start"] < span]
+    if not first:
+        return
+    end = first[-1]["end"]
+    picks, seen = [], set()
+    for s in shots:
+        m = s["media"]
+        if s["chapter"] < 1 or s["chapter"] in seen or not m or m["kind"] != "video":
+            continue
+        d, st = m.get("duration") or 0, m.get("start") or 0
+        alt = st + (s["end"] - s["start"]) + 1.0             # a stretch after the one the chapter shows
+        if d - alt < 3:
+            continue
+        picks.append({"start": 0, "end": 0, "query": s["query"], "chapter": 0, "callout": None,
+                      "media": dict(m, start=alt)})
+        seen.add(s["chapter"])
+        if len(picks) == 3:
+            break
+    if len(picks) < 2:
+        return
+    step = end / len(picks)
+    for k, p in enumerate(picks):
+        p["start"], p["end"] = round(k * step, 3), round((k + 1) * step, 3)
+    shots[:len(first)] = picks
 
 
 # ------------------------------------------------------------------- director ---
@@ -432,6 +466,7 @@ def main():
     t0 = time.time()
     fx = Footage(out / "footage")
     missing = fx.fill(shots, doc)
+    cold_open(shots)
     vids = sum(1 for s in shots if s["media"] and s["media"]["kind"] == "video")
     vsec = sum(s["end"] - s["start"] for s in shots if s["media"] and s["media"]["kind"] == "video")
     tsec = sum(s["end"] - s["start"] for s in shots) or 1

@@ -454,6 +454,9 @@ def _stream(url, dest: Path, cap=220e6) -> bool:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Api-User-Agent": UA})
             with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as f:
+                size = int(r.headers.get("Content-Length") or 0)
+                if size > cap:             # decided from the header: no time spent on a file we would drop
+                    raise ValueError(f"file too large ({size / 1e6:.0f} MB)")
                 n = 0
                 while True:
                     b = r.read(1 << 20)
@@ -497,12 +500,19 @@ def _frame_stats(path):
     return flat > 0.8 and colours < 40
 
 
+def _dark_fraction(im):
+    """Share of near-black pixels (what ffmpeg's blackdetect counts as black)."""
+    import numpy as np
+    a = np.asarray(im.convert("L").resize((320, 180)))
+    return float((a < 16).mean())
+
+
 def download_video(c, dest: Path, min_seconds=3.0) -> bool:
     """Fetch a clip, check it decodes (>= 720p, long enough) and that sample frames are clean real
     footage (no readable text/watermarks, not flat cartoon graphics)."""
     import subprocess
     raw = dest.with_suffix(".src")
-    if not _stream(c["url"], raw):
+    if not _stream(c["url"], raw, cap=150e6):
         return False
     try:
         pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
@@ -515,7 +525,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
             raw.unlink()
             return False
         from PIL import Image
-        why = ""
+        why, dark = "", {}
         for i, at in enumerate((0.2, 0.5, 0.8)):
             frame = dest.with_suffix(f".probe{i}.jpg")
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * at:.2f}", "-i", str(raw), "-frames:v", "1",
@@ -524,6 +534,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 why = "no frame"
                 break
             im = Image.open(frame).convert("RGB")
+            dark[at] = _dark_fraction(im)
             why = _looks_bad(im) or ("flat graphics (cartoon/animation)" if _frame_stats(frame) else "")
             if i == 1 and not why:
                 c["probe"] = str(frame)       # middle frame kept for the subject-aware crop
@@ -531,12 +542,16 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 frame.unlink(missing_ok=True)
             if why:
                 break
+        if not why and min(dark.values()) > 0.95:
+            why = "almost entirely black"
         if why:
             print(f"[media] skip clip {c['title'][:40]}: {why}")
             raw.unlink()
             Path(c.pop("probe", "") or "/nonexistent").unlink(missing_ok=True)
             return False
         raw.rename(dest)
+        # brightest checked moment: shots start around it (no black lead-ins or empty starfields)
+        c["best_at"] = min(dark, key=lambda k: (dark[k] > 0.85, abs(k - 0.5)))
         c["duration"] = dur
         c["width"], c["height"] = st.get("width"), st.get("height")
         return True
@@ -683,6 +698,9 @@ def _download(c, dest: Path, landscape=False) -> bool:
             print(f"[media] skip {c['title'][:50]}: {why}")
             return False
         if landscape and im.width < 1600:
+            return False
+        if landscape and _dark_fraction(im) > 0.93:   # a speck on black reads as a black frame on screen
+            print(f"[media] skip {c['title'][:50]}: almost entirely black")
             return False
         (_focus_crop_land(im) if landscape else _focus_crop(im)).save(dest, quality=93)
     except Exception as exc:
