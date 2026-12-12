@@ -236,6 +236,7 @@ LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus
 PLACES = re.compile(r"\b(serengeti|masai|maasai|mara|kruger|botswana|namibia|ngorongoro|kenya|tanzania|"
                     r"guadalupe|bahamas|galapagos|cocos|alaska|dominica|norway|antarctica|uganda|zambia)\b", re.I)
 _last_call = [0.0]
+_warned = [False]
 
 
 def _pixabay_query(term):
@@ -249,8 +250,11 @@ def _pixabay_query(term):
 def _pixabay_search(q, portrait=False):
     import hashlib
     import os
-    key = os.environ.get("PIXABAY_API_KEY")
+    key = os.environ.get("PIXABAY_API_KEY", "").strip()
     if not key or not q:
+        if not _warned[0]:
+            print("[media] pixabay: PIXABAY_API_KEY not set, skipping real video")
+            _warned[0] = True
         return []
     CACHE.mkdir(parents=True, exist_ok=True)
     cf = CACHE / (hashlib.sha1(f"{q}|{portrait}".encode()).hexdigest() + ".json")
@@ -267,7 +271,9 @@ def _pixabay_search(q, portrait=False):
         try:
             req = urllib.request.Request(PIXABAY + "?" + urllib.parse.urlencode(params), headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=60) as r:
-                hits = json.loads(r.read()).get("hits", [])
+                body = json.loads(r.read())
+            hits = body.get("hits", [])
+            print(f"[media] pixabay '{q}': {len(hits)} hits (of {body.get('totalHits', 0)})")
             break
         except Exception as exc:   # never print the URL: it carries the key
             code = getattr(exc, "code", None)
@@ -291,23 +297,37 @@ def pixabay(term, portrait=False, limit=12):
         if len(hits) >= 3 or n == 1:
             break
     subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), words[0] if words else "")
-    out = []
+    out, why = [], {}
+
+    def rej(r):
+        why[r] = why.get(r, 0) + 1
+
     for h in hits:
         tags = h.get("tags", "")
-        if h.get("type", "film") != "film" or BAD_TAGS.search(tags):
+        if h.get("type", "film") != "film":
+            rej("type:" + str(h.get("type")))
+            continue
+        m = BAD_TAGS.search(tags)
+        if m:
+            rej("tag:" + m.group(0).lower())
             continue
         if any(h.get(k) for k in ("isAiGenerated", "is_ai_generated", "ai_generated", "isGRated")):
+            rej("ai")
             continue
         if subj and not relevant(subj, tags):
+            rej("subject")
             continue
         neg = next((rx for k, rx in NEGATIVE.items() if k in q), None)
         if neg and neg.search(tags):
+            rej("negative")
             continue
         if (h.get("duration") or 0) < 4:
+            rej("short")
             continue
         vs = h.get("videos") or {}
         cands = [v for v in vs.values() if v.get("url") and (v.get("height") or 0) >= 1080]
         if not cands:
+            rej("<1080p")
             continue
         # 4K when the file is a reasonable size (portrait Shorts crop a lot, so they gain most), else 1080p
         cap = 120e6 if portrait else 90e6
@@ -323,6 +343,8 @@ def pixabay(term, portrait=False, limit=12):
                     "duration_hint": h.get("duration")})
         if len(out) >= limit:
             break
+    if hits:
+        print(f"[media] pixabay '{q}': kept {len(out)}/{len(hits)} (subject '{subj}'; rejected {why})")
     return out
 
 
