@@ -11,16 +11,16 @@
    "keyword": "SIX STRATEGIES"
   },
   {
-   "text": "Despite the male's famous mane, most of the hunting is done by the lionesses.",
-   "keyword": ""
+   "text": "The lion is the only truly social cat.",
+   "keyword": "SOCIAL CAT"
   },
   {
    "text": "Lions and hyenas regularly steal cheetah kills.",
    "keyword": "KILLS OFTEN STOLEN"
   },
   {
-   "text": "The leopard is also astonishingly strong.",
-   "keyword": "CARRIES PREY"
+   "text": "The leopard hunts alone, mostly at night, creeping close enough to pounce.",
+   "keyword": "PURE STEALTH"
   },
   {
    "text": "Wild dogs are famous for being among the most successful hunters in Africa.",
@@ -39,7 +39,7 @@
    "keyword": "FULL DOCUMENTARY"
   }
  ],
- "description": "Lions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way.\n\nDespite the male's famous mane, most of the hunting is done by the lionesses.\n\n#Savanna #Lion #Cheetah #Leopard #Documentary #FactVortex #Shorts",
+ "description": "Lions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way.\n\nThe lion is the only truly social cat.\n\n#Savanna #Lion #Cheetah #Leopard #Documentary #FactVortex #Shorts",
  "tags": [
   "savanna",
   "lion",
@@ -65,10 +65,10 @@
  ],
  "media": [
   "zebra herd",
-  "lioness",
-  "lioness hunting",
-  "cheetah resting",
-  "leopard in tree",
+  "lion pride",
+  "cheetah eating",
+  "leopard stalking",
+  "leopard night",
   "wild dogs hunting",
   "Lycaon pictus Botswana",
   "Nile crocodile teeth",
@@ -95,5 +95,6 @@
   ]
  },
  "format": "doc-short",
- "publish_at": "2026-12-14T08:30:00Z"
+ "publish_at": "2026-12-14T08:30:00Z",
+ "platforms": "instagram,facebook"
 }

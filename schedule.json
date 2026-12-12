@@ -41,7 +41,7 @@
   ],
   "min_gap_minutes": 75,
   "lead_minutes": 50,
-  "min_words": 50,
-  "max_words": 92
+  "min_words": 58,
+  "max_words": 100
  }
 }

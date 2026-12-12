@@ -58,7 +58,7 @@ CTAS = {
                "Watch the full documentary on Fact Vortex."],
 }
 KINDS = ("moment", "fact", "teaser")
-DEFAULTS = {"enabled": True, "offsets_hours": [6, 18, 36], "min_gap_minutes": 75, "lead_minutes": 50,
+DEFAULTS = {"youtube_daily_uploads": 6, "enabled": True, "offsets_hours": [6, 18, 36], "min_gap_minutes": 75, "lead_minutes": 50,
             "min_words": 50, "max_words": 92}
 
 
@@ -112,7 +112,8 @@ def stand_alone(sentence, chapter_title):
 
 def loose(line):
     """True when a line leans on an earlier sentence (a pronoun after its first word)."""
-    return bool(LOOSE.search(" ".join(line.split()[1:])))
+    rest = " ".join(line.split()[1:])
+    return bool(LOOSE.search(rest) or re.search(r"\b(also|even more|too|either|another)\b", line, re.I))
 
 
 def about(line, chapter_title):
@@ -168,6 +169,36 @@ def pick_cta(doc_id, kind):
     return opts[int(hashlib.sha256(f"{doc_id}:{kind}".encode()).hexdigest(), 16) % len(opts)]
 
 
+# ------------------------------------------------------------------ footage ---
+_SUPPLY = {}
+
+
+def video_supply(qs):
+    """Distinct real video clips the Shorts engine can find for these searches (Pixabay, same
+    filters as the render), or None when no API key is set (selection then ignores footage)."""
+    import os
+    if not os.environ.get("PIXABAY_API_KEY") or not qs:
+        return None
+    key = tuple(sorted(set(qs)))
+    if key not in _SUPPLY:
+        urls = set()
+        try:
+            from yt.realmedia import pixabay
+            for q in key:
+                urls |= {c["url"] for c in pixabay(q, portrait=True, limit=20) if c.get("kind") == "video"}
+        except Exception as exc:
+            print(f"[doc-shorts] footage check skipped ({exc.__class__.__name__})")
+            return None
+        _SUPPLY[key] = len(urls)
+        print(f"[doc-shorts] footage {len(urls):2d} clips for {', '.join(key)[:90]}")
+    return _SUPPLY[key]
+
+
+def enough_footage(paras, need):
+    n = video_supply([q for p in paras for q in (queries(p["p"]) or p["fallback"])])
+    return n is None or n >= need
+
+
 # ------------------------------------------------------------------ selection ---
 def paragraphs(doc):
     out = []
@@ -208,7 +239,7 @@ def _beat(text, para, kw=""):
 
 def plan_moment(doc, paras, cfg):
     """Short 1: the strongest action run (1-3 paragraphs of one chapter)."""
-    best = None
+    runs = []
     for i, a in enumerate(paras):
         if a["ci"] == 0 or a["ci"] == len(doc["chapters"]) - 1:
             continue                           # intro / conclusion are not scenes
@@ -218,14 +249,17 @@ def plan_moment(doc, paras, cfg):
                 break
             run.append(b)
             words = sum(nwords(x["text"]) for x in run)
-            sc = sum(x["action"] * nwords(x["text"]) for x in run) / words
-            if cfg["min_words"] - 4 <= words <= cfg["max_words"] + 25 and (best is None or sc > best[0]):
-                best = (sc, list(run))
-    if not best:
+            sc = sum(x["action"] * nwords(x["text"]) for x in run) / words - 0.04 * abs(words - 72)
+            if cfg["min_words"] - 4 <= words <= cfg["max_words"] + 25:
+                runs.append((sc, list(run)))
+    score = lambda h: len(ACTION.findall(h)) * 2 + len(SURPRISE.findall(h))
+    for sc, run in sorted(runs, key=lambda r: -r[0]):
+        sents = [(s, x) for x in run for s in sentences(x["text"])]
+        hook = _hook([s for s, _ in sents], run[0]["chapter"], score)
+        if hook and enough_footage(run, 6):     # a strong stand-alone opening and real footage
+            break
+    else:
         return None
-    run = best[1]
-    sents = [(s, x) for x in run for s in sentences(x["text"])]
-    hook = _hook([s for s, _ in sents], run[0]["chapter"], lambda h: len(ACTION.findall(h)) * 2 + len(SURPRISE.findall(h)))
     beats, used = [], set()
     if hook:
         para = next(x for s, x in sents if s == hook[2])
@@ -249,6 +283,8 @@ def plan_fact(doc, paras, cfg, avoid_chapters=()):
     last = len(doc["chapters"]) - 1
     cands = [p for p in paras if p["ci"] not in avoid_chapters and 0 < p["ci"] < last]
     for p in sorted(cands, key=lambda p: -p["surprise"]):
+        if not enough_footage([p], 5):
+            continue                           # the finding must be shown in real moving footage
         hook = _hook(sentences(p["text"]), p["chapter"],
                      lambda h: len(SURPRISE.findall(h)) * 2 + len(NUMBER.findall(h)) * 2)
         if not hook:
@@ -292,6 +328,8 @@ def plan_teaser(doc, paras, cfg, avoid=()):
                 h = stand_alone(s, p["chapter"])
                 if not h or not 5 <= nwords(h) <= 14 or loose(h) or not about(h, p["chapter"]):
                     continue
+                if not enough_footage([p], 3):
+                    continue
                 sc = len(ACTION.findall(h)) * 1.5 + len(SURPRISE.findall(h)) + len(NUMBER.findall(h)) - 0.04 * nwords(h)
                 if best is None or sc > best[0]:
                     best = (sc, h, p)
@@ -331,6 +369,9 @@ def to_script(doc, plan, n, video_id=None):
     short_title = doc["title"].split(":")[0].strip()
     if kind == "teaser":
         title = f"{short_title} | Documentary Teaser"
+    elif kind == "moment" and plan.get("paras") and re.match(r"^the\s+\w+(\s+\w+)?$", plan["paras"][0]["chapter"], re.I) \
+            and re.search(r"\bhunt", " ".join(b["text"] for b in beats), re.I):
+        title = title_case(f"How {subject(plan['paras'][0]['chapter'])} Really Hunt")
     else:
         title = short_line(hook)
     url = f"https://youtu.be/{video_id}" if video_id else None
@@ -434,6 +475,31 @@ def release_times(release, sc=None, cfg=None, now=None):
     return out
 
 
+def quota_day(t):
+    """YouTube's daily API quota resets at midnight Pacific time (08:00 UTC; 07:00 in summer:
+    the earlier hour is used so a count never spills into the wrong day)."""
+    return (_parse(t) - dt.timedelta(hours=8)).date()
+
+
+def youtube_uploads(day, sc, sched, skip_id=None):
+    """Planned YouTube uploads on one quota day: regular Shorts, the documentary (uploaded
+    documentary_lead_minutes before its release) and documentary Shorts already given YouTube."""
+    start = dt.datetime(day.year, day.month, day.day, 8, tzinfo=dt.timezone.utc)
+    points, _ = busy_times(sc, start + dt.timedelta(hours=12))
+    n = sum(1 for p in points if quota_day(p) == day)
+    doc = tuple(map(int, sc.get("documentary_utc", "20:10").split(":")))
+    every = int(sc.get("documentary_every_days", 2))
+    anchor = dt.date.fromisoformat(sc.get("documentary_anchor", "2026-12-12"))
+    lead = int(sc.get("documentary_lead_minutes", 240))
+    for d in (day - dt.timedelta(days=1), day, day + dt.timedelta(days=1)):
+        if every > 0 and d >= anchor and (d - anchor).days % every == 0:
+            up = dt.datetime(d.year, d.month, d.day, doc[0], doc[1], tzinfo=dt.timezone.utc) - dt.timedelta(minutes=lead)
+            n += quota_day(up) == day
+    n += sum(1 for e in sched if e.get("id") != skip_id and "youtube" in e.get("platforms", "youtube")
+             and quota_day(e["at"]) == day)
+    return n
+
+
 def write(doc_id, release, video_id=None, now=None):
     cfg, sc = settings()
     doc = json.loads((DOCS / f"{doc_id}.json").read_text())
@@ -455,13 +521,19 @@ def write(doc_id, release, video_id=None, now=None):
             print(f"[doc-shorts] {s['id']}: already published, kept as is")
             continue
         s["publish_at"] = at.strftime("%Y-%m-%dT%H:%M:%SZ")
-        path.write_text(json.dumps(s, indent=1, ensure_ascii=False) + "\n")
+        # YouTube allows about six uploads a day on the default API quota (10,000 units, 1,600 per
+        # upload): the regular Shorts and the films keep their uploads; a documentary Short goes to
+        # YouTube only when its quota day has room, and to Instagram and Facebook in any case
         sched = [e for e in sched if e["id"] != s["id"]]
+        room = youtube_uploads(quota_day(at), sc, sched, s["id"]) < int(cfg.get("youtube_daily_uploads", 6))
+        plats = "youtube,instagram,facebook" if room else "instagram,facebook"
+        s["platforms"] = plats
+        path.write_text(json.dumps(s, indent=1, ensure_ascii=False) + "\n")
         sched.append({"id": s["id"], "script": str(path.relative_to(ROOT)), "at": s["publish_at"],
-                      "doc": doc_id, "kind": p["kind"]})
+                      "doc": doc_id, "kind": p["kind"], "platforms": plats})
         written.append(s)
         words = sum(nwords(b["text"]) for b in s["beats"])
-        print(f"[doc-shorts] {n} {p['kind']:7s} {s['publish_at']}  {words} words  “{s['title']}”")
+        print(f"[doc-shorts] {n} {p['kind']:7s} {s['publish_at']}  {words} words  {plats:26s} “{s['title']}”")
     sched.sort(key=lambda e: e["at"])
     sched_path.write_text(json.dumps(sched, indent=1) + "\n")
     return written

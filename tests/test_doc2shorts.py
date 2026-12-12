@@ -40,7 +40,7 @@ def test_narration_comes_from_the_film():
     for s in scripts():
         for b in s["beats"][1:-1]:
             if not b["text"].startswith("This is "):
-                assert b["text"].lower().rstrip(".") in text or b["text"][:20].lower() in text, b["text"]
+                assert b["text"].lower().rstrip(".")[-30:] in text, b["text"]
 
 
 def test_pronoun_hooks_get_their_subject():
@@ -91,3 +91,13 @@ def test_other_real_documentaries_plan_cleanly():
             continue
         ss = scripts(doc)
         assert len(ss) == 3, f.name
+
+
+def test_youtube_quota_day_keeps_room_for_regular_uploads():
+    sc = json.loads((ROOT / "schedule.json").read_text())
+    day = d.quota_day("2026-12-13T03:55:00Z")              # 19:55 Pacific on 12 Dec
+    assert day == dt.date(2026, 12, 12)
+    assert d.youtube_uploads(day, sc, []) == 6              # 5 Shorts + the 12 Dec documentary
+    assert d.youtube_uploads(dt.date(2026, 12, 13), sc, []) == 5
+    sched = [{"id": "x", "at": "2026-12-13T14:25:00Z", "platforms": "youtube,instagram,facebook"}]
+    assert d.youtube_uploads(dt.date(2026, 12, 13), sc, sched) == 6

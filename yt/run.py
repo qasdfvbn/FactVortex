@@ -328,7 +328,7 @@ def run_script(path: Path, plats, live, yt_done, dry_run):
         raise SystemExit("QC failed: not publishing")
     if live or dry_run:
         done = publish(out, meta, path, plats, dry_run)
-        if yt_done and done:
+        if live and done:              # YouTube done (or not asked for this Short): never again
             shutil.copy(str(path), DONE / path.name)
             stamp_done(DONE / path.name, script.get("format", "real"))
         if yt_done and not done:

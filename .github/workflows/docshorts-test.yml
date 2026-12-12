@@ -13,6 +13,16 @@ on:
       doc:
         description: "Documentary id (its Shorts must be planned in content/doc_shorts/<id>/)"
         default: "04-savanna-predators"
+      replan:
+        description: "Plan the three Shorts again first (with the footage check) and commit them"
+        type: boolean
+        default: false
+      release:
+        description: "With replan: the film's release time, UTC ISO"
+        required: false
+      video_id:
+        description: "With replan: the film's YouTube id"
+        required: false
 
 permissions:
   contents: write
@@ -27,10 +37,25 @@ jobs:
     outputs:
       ids: ${{ steps.l.outputs.ids }}
       doc: ${{ steps.l.outputs.doc }}
+      sha: ${{ steps.l.outputs.sha }}
     steps:
       - uses: actions/checkout@v5
+      - if: inputs.replan
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Plan again with the footage check
+        if: inputs.replan
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          pip install -q -r requirements.txt
+          python -m studio.doc2shorts plan --doc "${{ inputs.doc }}" --release "${{ inputs.release }}" ${{ inputs.video_id && format('--video-id {0}', inputs.video_id) || '' }}
+          git config user.name "Fact Vortex Bot"; git config user.email "actions@users.noreply.github.com"
+          git add content/doc_shorts && git commit -qm "Documentary Shorts planned with the footage check: ${{ inputs.doc }}" && git push -q || echo "plan unchanged"
       - id: l
         run: |
+          echo "sha=$(git rev-parse HEAD)" >> $GITHUB_OUTPUT
           doc="${{ inputs.doc || '04-savanna-predators' }}"
           echo "ids=$(ls content/doc_shorts/$doc/*.json | xargs -n1 basename | sed 's/\.json$//' | jq -R . | jq -sc .)" >> $GITHUB_OUTPUT
           echo "doc=$doc" >> $GITHUB_OUTPUT
@@ -45,6 +70,8 @@ jobs:
         id: ${{ fromJSON(needs.list.outputs.ids) }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ needs.list.outputs.sha }}
       - uses: actions/cache@v5
         with:
           path: .cache/pixabay

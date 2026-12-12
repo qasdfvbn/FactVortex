@@ -88,7 +88,8 @@ jobs:
                       continue
                   rel = dt.datetime.fromisoformat(e["at"].replace("Z", "+00:00"))
                   if now - dt.timedelta(hours=2) < rel < now + dt.timedelta(days=3):
-                      slots.append((rel - dt.timedelta(minutes=dlead), "docshort", rel, e["script"]))
+                      slots.append((rel - dt.timedelta(minutes=dlead), "docshort", rel, e["script"],
+                                    e.get("platforms", "youtube,instagram,facebook")))
           except Exception:
               pass                               # no documentary Shorts planned
           # a restart inside a production window (start passed, release still ahead) must not lose the
@@ -121,6 +122,8 @@ jobs:
                   print("release=" + rel[0].strftime("%Y-%m-%dT%H:%M:%SZ"))
               if len(rel) > 1:
                   print("script=" + rel[1])
+              if len(rel) > 2:
+                  print("platforms=" + rel[2])
           EOF
       - name: Start the slot
         run: |
@@ -131,7 +134,7 @@ jobs:
             gh workflow run make-video.yml -R "$REPO" -f upload=true -f slot_at="${{ steps.wait.outputs.release }}"
           fi
           if [ "$kind" = docshort ] && on shorts; then
-            gh workflow run make-video.yml -R "$REPO" -f upload=true -f script="${{ steps.wait.outputs.script }}" -f slot_at="${{ steps.wait.outputs.release }}"
+            gh workflow run make-video.yml -R "$REPO" -f upload=true -f script="${{ steps.wait.outputs.script }}" -f platforms="${{ steps.wait.outputs.platforms }}" -f slot_at="${{ steps.wait.outputs.release }}"
           fi
           if [ "$kind" = documentary ] && on documentaries; then
             gh workflow run make-documentary.yml -R "$REPO" -f upload=true -f publish_at="${{ steps.wait.outputs.release }}"
