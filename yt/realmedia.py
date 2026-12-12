@@ -164,6 +164,10 @@ def nasa(query, limit=12, video=False):
         title, desc = d.get("title", ""), d.get("description", "")
         if BAD_TITLE.search(title):
             continue
+        if video and re.search(r"\b(animation|animated|visuali[sz]ation|simulation|rendering|concept|cgi|"
+                               r"briefing|conference|interview|talk|update|explained|hangout|webinar)\b",
+                               title + " " + desc[:300], re.I):
+            continue
         if re.match(r"^(KSC|JSC|GRC|HQ|AFRC|LRC|LaRC|MSFC|ARC|GSFC|JPL|S\d{2})[-_ ]?\d{2,}", title) or EVENT.search(title + " " + desc[:400]):
             continue
         if not relevant(query, title, desc, " ".join(d.get("keywords") or [])):
@@ -213,6 +217,115 @@ def pexels(query, limit=15):
     return out
 
 
+# ------------------------------------------------------------------ Pixabay ---
+PIXABAY = "https://pixabay.com/api/videos/"
+CACHE = ROOT / ".cache" / "pixabay"          # search results kept 24 h (Pixabay API rule)
+BAD_TAGS = re.compile(r"\b(animation|animated|cartoon|anime|3d|render(ing)?|cgi|ai|ai[- ]generated|generated|"
+                      r"artificial intelligence|midjourney|stable diffusion|illustration|motion graphics?|"
+                      r"loop(able)?|vj|abstract|background|particles?|fractal|digital|virtual|game|toy|plush|"
+                      r"zoo|captivity|enclosure|cage|aquarium|circus|statue|sculpture|drawing|painting)\b", re.I)
+LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus": "leopard",
+         "crocuta crocuta": "hyena", "lycaon pictus": "wild dog", "crocodylus niloticus": "crocodile",
+         "syncerus caffer": "buffalo", "orcinus orca": "orca", "carcharodon carcharias": "white shark",
+         "hydrurga leptonyx": "leopard seal", "physeter macrocephalus": "sperm whale",
+         "megaptera novaeangliae": "humpback whale", "sphyrna": "hammerhead shark", "galeocerdo cuvier": "tiger shark",
+         "falco peregrinus": "falcon", "tursiops truncatus": "dolphin", "aurelia aurita": "jellyfish",
+         "ambystoma mexicanum": "axolotl", "apis mellifera": "bee", "bubo bubo": "owl", "tyto alba": "barn owl",
+         "aptenodytes forsteri": "emperor penguin", "ornithorhynchus anatinus": "platypus", "corvus": "crow",
+         "furcifer pardalis": "chameleon", "rattus norvegicus": "rat", "felis catus": "cat"}
+PLACES = re.compile(r"\b(serengeti|masai|maasai|mara|kruger|botswana|namibia|ngorongoro|kenya|tanzania|"
+                    r"guadalupe|bahamas|galapagos|cocos|alaska|dominica|norway|antarctica|uganda|zambia)\b", re.I)
+_last_call = [0.0]
+
+
+def _pixabay_query(term):
+    t = term.lower()
+    for k, v in LATIN.items():
+        t = t.replace(k, v)
+    t = PLACES.sub(" ", t)
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9' ]", " ", t)).strip()
+
+
+def _pixabay_search(q, portrait=False):
+    import hashlib
+    import os
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key or not q:
+        return []
+    CACHE.mkdir(parents=True, exist_ok=True)
+    cf = CACHE / (hashlib.sha1(f"{q}|{portrait}".encode()).hexdigest() + ".json")
+    if cf.exists() and time.time() - cf.stat().st_mtime < 24 * 3600:
+        return json.loads(cf.read_text())
+    wait = 0.7 - (time.time() - _last_call[0])      # <= 100 requests a minute
+    if wait > 0:
+        time.sleep(wait)
+    params = {"key": key, "q": q[:100], "video_type": "film", "safesearch": "true", "per_page": 30,
+              "order": "popular", "min_width": 1280}
+    hits = []
+    for k in range(3):
+        _last_call[0] = time.time()
+        try:
+            req = urllib.request.Request(PIXABAY + "?" + urllib.parse.urlencode(params), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                hits = json.loads(r.read()).get("hits", [])
+            break
+        except Exception as exc:   # never print the URL: it carries the key
+            code = getattr(exc, "code", None)
+            print(f"[media] pixabay attempt {k + 1}: {exc.__class__.__name__} {code or ''}")
+            if code in (400, 401, 403):
+                return []
+            time.sleep(10 * (k + 1) if code == 429 else 3)
+    cf.write_text(json.dumps(hits))
+    return hits
+
+
+def pixabay(term, portrait=False, limit=12):
+    """Real (non-animated) Pixabay video clips for a query, HD/4K, subject-checked against tags.
+    Pixabay content licence: free for commercial use, no attribution required (credited anyway)."""
+    q = _pixabay_query(term)
+    words = q.split()
+    hits = []
+    # full query first, then shorter ones (subject first) while results are thin
+    for n in range(len(words), 0, -1):
+        hits = _pixabay_search(" ".join(words[:n]), portrait)
+        if len(hits) >= 3 or n == 1:
+            break
+    subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), words[0] if words else "")
+    out = []
+    for h in hits:
+        tags = h.get("tags", "")
+        if h.get("type", "film") != "film" or BAD_TAGS.search(tags):
+            continue
+        if any(h.get(k) for k in ("isAiGenerated", "is_ai_generated", "ai_generated", "isGRated")):
+            continue
+        if subj and not relevant(subj, tags):
+            continue
+        neg = next((rx for k, rx in NEGATIVE.items() if k in q), None)
+        if neg and neg.search(tags):
+            continue
+        if (h.get("duration") or 0) < 4:
+            continue
+        vs = h.get("videos") or {}
+        cands = [v for v in vs.values() if v.get("url") and (v.get("height") or 0) >= 1080]
+        if not cands:
+            continue
+        # 4K when the file is a reasonable size (portrait Shorts crop a lot, so they gain most), else 1080p
+        cap = 120e6 if portrait else 90e6
+        big = [v for v in cands if (v.get("height") or 0) >= 2000 and 0 < (v.get("size") or 0) <= cap]
+        hd = [v for v in cands if (v.get("height") or 0) < 2000]
+        pick = (big or hd or [min(cands, key=lambda v: v.get("size") or 1e12)])[0] if portrait else \
+               (hd or big or [min(cands, key=lambda v: v.get("size") or 1e12)])[0]
+        if (pick.get("size") or 0) > 200e6:
+            continue
+        out.append({"url": pick["url"], "page": h.get("pageURL", ""), "title": tags[:90] or q,
+                    "author": _clean(h.get("user") or "Pixabay"), "license": "Pixabay Content License",
+                    "source": "Pixabay", "kind": "video", "height": pick.get("height"),
+                    "duration_hint": h.get("duration")})
+        if len(out) >= limit:
+            break
+    return out
+
+
 def _focus_crop_land(im):
     """Crop a tall photo to 16:9 around its most salient row band."""
     import numpy as np
@@ -233,14 +346,47 @@ def _focus_crop_land(im):
     return im.crop((0, y0, w, y0 + ch))
 
 
+def _stream(url, dest: Path, cap=220e6) -> bool:
+    for k in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Api-User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as f:
+                n = 0
+                while True:
+                    b = r.read(1 << 20)
+                    if not b:
+                        break
+                    n += len(b)
+                    if n > cap:
+                        raise ValueError("file too large")
+                    f.write(b)
+            return True
+        except Exception as exc:
+            print(f"[media] download attempt {k + 1}: {exc.__class__.__name__} {getattr(exc, 'code', '') or ''}")
+            dest.unlink(missing_ok=True)
+            if isinstance(exc, ValueError):
+                return False
+            time.sleep(3 * (k + 1))
+    return False
+
+
+def _frame_stats(path):
+    """Cartoon / flat-graphics check: share of pixels with zero local gradient. Camera footage has
+    sensor noise and texture (real savanna/ocean frames measure <= 0.3); flat-filled animation ~0.9."""
+    import numpy as np
+    from PIL import Image
+    a = np.asarray(Image.open(path).convert("L").resize((640, 360))).astype(np.int16)
+    g = np.abs(np.diff(a, axis=1))[:-1, :] + np.abs(np.diff(a, axis=0))[:, :-1]
+    return float((g == 0).mean())
+
+
 def download_video(c, dest: Path, min_seconds=3.0) -> bool:
-    """Fetch a clip, check it decodes (>= 720p, long enough) and its first frame is a clean real shot."""
+    """Fetch a clip, check it decodes (>= 720p, long enough) and that sample frames are clean real
+    footage (no readable text/watermarks, not flat cartoon graphics)."""
     import subprocess
-    data = _get(c["url"], tries=3)
-    if not data or len(data) < 50000:
-        return False
     raw = dest.with_suffix(".src")
-    raw.write_bytes(data)
+    if not _stream(c["url"], raw):
+        return False
     try:
         pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                                         "stream=width,height:format=duration", "-of", "json", str(raw)],
@@ -251,18 +397,31 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
             print(f"[media] skip clip {c['title'][:40]}: {st.get('height')}p {dur:.1f}s")
             raw.unlink()
             return False
-        frame = dest.with_suffix(".probe.jpg")
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{min(1.0, dur / 3):.2f}", "-i", str(raw), "-frames:v", "1",
-                        str(frame)], timeout=60)
         from PIL import Image
-        why = _looks_bad(Image.open(frame).convert("RGB")) if frame.exists() else "no frame"
-        frame.unlink(missing_ok=True)
+        why = ""
+        for i, at in enumerate((0.2, 0.5, 0.8)):
+            frame = dest.with_suffix(f".probe{i}.jpg")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * at:.2f}", "-i", str(raw), "-frames:v", "1",
+                            "-vf", "scale=1280:-2", str(frame)], timeout=60)
+            if not frame.exists():
+                why = "no frame"
+                break
+            im = Image.open(frame).convert("RGB")
+            why = _looks_bad(im) or ("flat graphics (cartoon/animation)" if _frame_stats(frame) > 0.55 else "")
+            if i == 1 and not why:
+                c["probe"] = str(frame)       # middle frame kept for the subject-aware crop
+            else:
+                frame.unlink(missing_ok=True)
+            if why:
+                break
         if why:
             print(f"[media] skip clip {c['title'][:40]}: {why}")
             raw.unlink()
+            Path(c.pop("probe", "") or "/nonexistent").unlink(missing_ok=True)
             return False
         raw.rename(dest)
         c["duration"] = dur
+        c["width"], c["height"] = st.get("width"), st.get("height")
         return True
     except Exception as exc:
         print(f"[media] skip clip {c['title'][:40]}: {exc.__class__.__name__}")
@@ -270,14 +429,34 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
         return False
 
 
+def crop_x(probe):
+    """Left edge (fraction of the width) of the most salient portrait band of a clip's middle frame."""
+    try:
+        from PIL import Image
+        im = Image.open(probe).convert("RGB")
+        return _focus_x(im) / im.width
+    except Exception:
+        return None
+
+
 def _focus_crop(im):
     """Crop a landscape photo to portrait around its most salient column band (the subject)."""
+    w, h = im.size
+    cw = int(h * 9 / 16)
+    if cw >= w:
+        return im
+    x0 = _focus_x(im)
+    return im.crop((x0, 0, x0 + cw, h))
+
+
+def _focus_x(im):
+    """Left edge (px) of the most salient 9:16 column band."""
     import numpy as np
     from PIL import ImageFilter
     w, h = im.size
     cw = int(h * 9 / 16)
     if cw >= w:
-        return im
+        return 0
     sw = 160
     small = im.resize((sw, max(1, int(h * sw / w))))
     a = np.asarray(small).astype(np.float32)
@@ -290,8 +469,7 @@ def _focus_crop(im):
     win = max(1, int(cw * sw / w))
     sums = np.convolve(col, np.ones(win), "valid")
     x0 = int(np.argmax(sums) * w / sw)
-    x0 = min(max(0, x0), w - cw)
-    return im.crop((x0, 0, x0 + cw, h))
+    return min(max(0, x0), w - cw)
 
 
 def _has_text(im) -> bool:
