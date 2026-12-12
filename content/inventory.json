@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:58Z",
+ "generated": "2026-12-12T21:59Z",
  "days": 30,
  "items": [
   {
@@ -1257,11 +1257,13 @@
   {
    "at": "2026-12-30T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "12-great-migrations",
+   "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.6,
+   "sources": 14
   },
   {
    "at": "2026-12-30T22:40:00Z",
@@ -1292,6 +1294,28 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2026-12-31T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d12-1-moment-great-migrations",
+   "title": "Wildebeest Are Chasing Fresh Grass",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "12-great-migrations",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-31T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d12-2-fact-great-migrations",
+   "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "12-great-migrations",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-31T15:40:00Z",
@@ -1341,6 +1365,17 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-01T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d12-3-teaser-great-migrations",
+   "title": "The Great Migrations | Documentary Teaser",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "12-great-migrations",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-01T15:40:00Z",
@@ -1869,23 +1904,23 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 24
+   "doc-short": 27
   },
   "status": {
-   "doc-short: Planned": 24,
-   "documentary: Missing": 7,
-   "documentary: Script Ready": 8,
+   "doc-short: Planned": 27,
+   "documentary: Missing": 6,
+   "documentary: Script Ready": 9,
    "short: Missing": 53,
    "short: Script Ready": 97
   },
   "short_scripts_in_stock": 97,
-  "documentary_scripts_in_stock": 8,
+  "documentary_scripts_in_stock": 9,
   "short_scripts_needed": 53,
-  "documentary_scripts_needed": 7,
-  "first_gap": "2026-12-30 20:10 UTC",
+  "documentary_scripts_needed": 6,
+  "first_gap": "2027-01-01 02:40 UTC",
   "categories": {
    "Strange Science Facts": 29,
-   "Wildlife and Animals": 48,
+   "Wildlife and Animals": 52,
    "Space and Astronomy": 18,
    "Extreme Nature": 14,
    "Human Body": 8,
@@ -1894,10 +1929,10 @@
   }
  },
  "resources": {
-  "shorts": 174,
+  "shorts": 177,
   "documentaries": 15,
-  "runner_hours": 68.1,
-  "artifact_gb": 11.3,
+  "runner_hours": 68.8,
+  "artifact_gb": 11.4,
   "youtube_uploads_per_day_max": 6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

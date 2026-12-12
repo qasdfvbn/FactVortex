@@ -45,7 +45,7 @@ SINGULAR_START = re.compile(r"^(it|its)\b", re.I)
 LOOSE = re.compile(r"\b(it|its|they|their|them|this|these|those|he|she|his|her)\b", re.I)   # needs context
 # openings that lean on what came before ("The strangest part is that...", "The same thing happened...")
 LEAN = re.compile(r"^(the|this|that)\s+(strangest|strange|real|other|same|next|final|last|second|third)\b|"
-                  r"^(and|but|so|yet|that|this|these|those)\b|\b(part|thing) is that\b|\b(how|why|this|that)[.?!]?$|"
+                  r"^(and|but|so|yet|that|this|these|those|even)\b|\b(part|thing) is that\b|\b(how|why|this|that)[.?!]?$|"
                   r"\b(their|its) (secret|trick|answer)\b|\bthat (century|year|day|time|night|summer)\b|\bnot even\b", re.I)
 GENERIC_TAGS = {"animals", "animal", "wildlife", "nature", "science", "earth", "facts", "shorts", "space", "ocean",
                 "extreme nature", "animal facts", "animal survival", "natural phenomena"}
@@ -98,7 +98,8 @@ def subject(chapter_title, plural=True):
 
 
 IRREGULAR = {"ox": "oxen", "reindeer": "reindeer", "deer": "deer", "fish": "fish", "sheep": "sheep", "moose": "moose",
-             "mouse": "mice", "goose": "geese", "wolf": "wolves", "octopus": "octopuses", "squid": "squid"}
+             "mouse": "mice", "goose": "geese", "wolf": "wolves", "octopus": "octopuses", "squid": "squid",
+             "wildebeest": "wildebeest", "bison": "bison", "salmon": "salmon", "caribou": "caribou", "cuttlefish": "cuttlefish"}
 
 
 def plural_of(noun):
@@ -161,7 +162,7 @@ def loose(line):
     """True when a line leans on an earlier sentence (a pronoun after its first word)."""
     rest = " ".join(line.split()[1:])
     # possessives ("Some animals change their coats") point back inside the same sentence: fine
-    return bool(LOOSE_SUBJ.search(rest) or re.search(r"\b(also|even more|too|either|another)\b", line, re.I))
+    return bool(LOOSE_SUBJ.search(rest) or re.search(r"\b(also|even more|even further|further|too|either|another)\b", line, re.I))
 
 
 def about(line, chapter_title):
@@ -441,7 +442,7 @@ def plan_teaser(doc, paras, cfg, avoid=()):
         hook = " ".join(c.strip().capitalize() + "." for c in co)
     else:                                  # the film's first short, stand-alone line
         opening = [s for p in (intro or [hook_para]) for s in sentences(p["text"])]
-        hook = next((s for s in opening if 4 <= nwords(s) <= 12 and not loose(s) and not LEAN.search(s)), opening[0])
+        hook = next((s for s in opening if 4 <= nwords(s) <= 14 and not loose(s) and not LEAN.search(s)), opening[0])
     beats = [_beat(hook, hook_para, keyword(co, ""))]
     lines = []
     last = len(doc["chapters"]) - 1

@@ -1,0 +1,698 @@
+{
+ "id": "12-great-migrations",
+ "engine": "real",
+ "series": "wildlife",
+ "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+ "thumbnail_text": [
+  "EPIC",
+  "JOURNEYS"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "Millions of wildebeest crossing crocodile rivers, butterflies flying thousands of kilometres to a forest they have never seen, a bird that flies for eleven days without landing. This documentary uses real footage to follow the greatest animal migrations on Earth and the science of how animals find their way.",
+ "tags": [
+  "animal migration",
+  "migration",
+  "wildebeest",
+  "serengeti",
+  "monarch butterfly",
+  "red crabs",
+  "salmon",
+  "humpback whale",
+  "bar-tailed godwit",
+  "wildlife",
+  "animals",
+  "nature documentary",
+  "science documentary",
+  "science"
+ ],
+ "sources": [
+  "Tanzania National Parks / Serengeti Wildebeest Migration; Hopcraft et al. (2015) Why are wildebeest the most abundant herbivore in the Serengeti ecosystem?, Serengeti IV (University of Chicago Press)",
+  "Encyclopaedia Britannica: wildebeest, monarch butterfly, salmon, European eel",
+  "U.S. Forest Service and Monarch Joint Venture: monarch butterfly migration; Reppert & de Roode (2018) Demystifying monarch butterfly migration, Current Biology 28",
+  "Parks Australia: Christmas Island red crab migration (parksaustralia.gov.au)",
+  "Dittman & Quinn (1996) Homing in Pacific salmon: mechanisms and ecological basis, Journal of Experimental Biology 199",
+  "Guinness World Records / Global Flyway Network (2022): bar-tailed godwit 234684, 13,560 km non-stop flight, Alaska to Tasmania",
+  "Stevick et al. (2011) A quarter of a world away: female humpback whale moves 10,000 km between breeding areas, Biology Letters 7",
+  "Wright et al. (2022) First direct evidence of adult European eels migrating to their breeding place in the Sargasso Sea, Scientific Reports 12",
+  "NOAA Ocean Exploration: diel vertical migration, the largest migration on Earth",
+  "Emlen (1967) Migratory orientation in the indigo bunting, The Auk 84; Mouritsen (2018) Long-distance navigation and magnetoreception in migratory animals, Nature 558",
+  "Anderson (2009) Do dragonflies migrate across the western Indian Ocean?, Journal of Tropical Ecology 25; Hobson et al. (2012) Isotopic evidence for globe skimmer migration, PLoS ONE 7",
+  "Joly et al. (2019) Longest terrestrial migrations and movements around the world, Scientific Reports 9; NOAA Fisheries: gray whale",
+  "Cornell Lab of Ornithology, All About Birds: ruby-throated hummingbird; Hedenström et al. (2016) Annual 10-month aerial life phase in the common swift, Current Biology 26",
+  "Wilcove & Wikelski (2008) Going, going, gone: is animal migration disappearing?, PLoS Biology 6"
+ ],
+ "chapters": [
+  {
+   "title": "Born to Travel",
+   "ambience": "savanna",
+   "fallback": [
+    "animal migration",
+    "wildebeest herd",
+    "birds flock"
+   ],
+   "paragraphs": [
+    {
+     "text": "Every year, billions of animals set out on journeys across continents and oceans. They walk, swim and fly thousands of kilometres, often through danger, to find food, water or a safe place to raise their young.",
+     "media": [
+      "video:wildebeest migration",
+      "video:birds migrating",
+      "video:flock of birds sky"
+     ],
+     "callout": [
+      "BILLIONS",
+      "ON THE MOVE"
+     ]
+    },
+    {
+     "text": "Many of them have never made the journey before, and no one shows them the way. Yet they arrive, year after year, at the same places.",
+     "media": [
+      "video:geese flying",
+      "video:birds formation",
+      "video:herd walking"
+     ],
+     "callout": [
+      "NO MAP,",
+      "NO GUIDE"
+     ]
+    },
+    {
+     "text": "Some journeys take a single night. Others take a lifetime, or even several generations, to complete. Along the way, migrating animals carry nutrients, seeds and life itself across the planet.",
+     "media": [
+      "video:birds flying sunset",
+      "video:butterflies flying",
+      "video:whale swimming"
+     ],
+     "callout": [
+      "A LIFETIME",
+      "ON THE MOVE"
+     ]
+    },
+    {
+     "text": "These are the great migrations: the most epic journeys in the animal kingdom.",
+     "media": [
+      "video:wildebeest herd",
+      "video:migration aerial",
+      "video:flock sunset"
+     ],
+     "callout": [
+      "THE GREAT",
+      "MIGRATIONS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Wildebeest",
+   "ambience": "savanna",
+   "fallback": [
+    "wildebeest",
+    "serengeti",
+    "zebra herd"
+   ],
+   "paragraphs": [
+    {
+     "text": "In East Africa, more than a million wildebeest, joined by hundreds of thousands of zebras and gazelles, follow the rains in a giant loop through Tanzania's Serengeti and Kenya's Masai Mara.",
+     "media": [
+      "video:wildebeest migration",
+      "video:serengeti",
+      "video:wildebeest zebra"
+     ],
+     "callout": [
+      "1 MILLION+",
+      "WILDEBEEST"
+     ]
+    },
+    {
+     "text": "They are chasing fresh grass. The herds seem to sense distant rainfall and move towards the green growth that follows it.",
+     "media": [
+      "video:wildebeest grazing",
+      "video:serengeti grass",
+      "video:rain savanna"
+     ],
+     "callout": [
+      "FOLLOWING",
+      "THE RAIN"
+     ]
+    },
+    {
+     "text": "Early in the year, the herds gather on the southern plains, where about half a million calves are born within just a few weeks. A newborn calf can stand within minutes and run with the herd soon after.",
+     "media": [
+      "video:wildebeest calf",
+      "video:wildebeest herd plains",
+      "wildebeest calf"
+     ],
+     "callout": [
+      "~500,000",
+      "CALVES"
+     ]
+    },
+    {
+     "text": "The most dangerous moment comes at the rivers. To reach new pastures, the herds must cross the Mara River, where strong currents and giant crocodiles wait.",
+     "media": [
+      "video:Mara River crossing",
+      "video:wildebeest river crossing",
+      "video:crocodile river"
+     ],
+     "callout": [
+      "THE RIVER",
+      "CROSSING"
+     ]
+    },
+    {
+     "text": "From the air, the columns of animals can stretch for kilometres. Lions, hyenas and cheetahs follow them, because wherever the herds go, there is food.",
+     "media": [
+      "video:wildebeest aerial",
+      "video:wildebeest column",
+      "video:lion savanna"
+     ],
+     "callout": [
+      "COLUMNS",
+      "KILOMETRES LONG"
+     ]
+    },
+    {
+     "text": "Thousands of animals pile up on the bank until one leaps, and then the rest follow in a rush of splashing bodies. Many do not make it, but their loss feeds the river and everything that lives in it.",
+     "media": [
+      "video:wildebeest jump river",
+      "video:wildebeest crossing",
+      "video:river wildebeest"
+     ],
+     "callout": [
+      "ONE LEAP",
+      "AND THEY GO"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Butterfly Marathon",
+   "ambience": "forest",
+   "fallback": [
+    "monarch butterfly",
+    "butterflies",
+    "butterfly flowers"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some of the most surprising travellers weigh less than a gram. Every autumn, monarch butterflies from Canada and the eastern United States fly south, some of them more than four thousand kilometres.",
+     "media": [
+      "video:monarch butterfly",
+      "monarch butterfly",
+      "video:butterfly flying"
+     ],
+     "callout": [
+      "UNDER",
+      "ONE GRAM"
+     ]
+    },
+    {
+     "text": "Their destination is a small area of mountain forest in central Mexico. There, millions of monarchs cluster together on fir trees, covering the branches in orange.",
+     "media": [
+      "video:monarch butterflies trees",
+      "monarch butterfly sanctuary",
+      "video:butterflies cluster"
+     ],
+     "callout": [
+      "MILLIONS",
+      "IN ONE FOREST"
+     ]
+    },
+    {
+     "text": "The amazing part is that none of them has ever been there before. The butterflies that fly south are the great-grandchildren of the ones that left Mexico the previous spring.",
+     "media": [
+      "video:monarch butterfly flower",
+      "video:butterfly wings",
+      "monarch caterpillar"
+     ],
+     "callout": [
+      "NEVER",
+      "BEEN THERE"
+     ]
+    },
+    {
+     "text": "To find the way, they use the Sun as a compass, correcting for its movement across the sky with an internal clock in their antennae.",
+     "media": [
+      "video:butterfly sun",
+      "video:monarch close up",
+      "video:sun sky"
+     ],
+     "callout": [
+      "A SUN",
+      "COMPASS"
+     ]
+    },
+    {
+     "text": "Insects can travel even further over generations. Dragonflies called globe skimmers appear to cross the Indian Ocean between India and East Africa, a round trip of up to about eighteen thousand kilometres completed by several generations.",
+     "media": [
+      "video:dragonfly flying",
+      "video:dragonfly",
+      "video:ocean horizon"
+     ],
+     "callout": [
+      "18,000 KM",
+      "DRAGONFLIES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Caribou Trek",
+   "ambience": "air",
+   "fallback": [
+    "caribou herd",
+    "tundra",
+    "reindeer"
+   ],
+   "paragraphs": [
+    {
+     "text": "In the far north of Alaska and Canada, caribou make some of the longest land migrations on Earth. Some herds travel more than a thousand kilometres each year between their winter forests and their summer calving grounds.",
+     "media": [
+      "video:caribou herd",
+      "video:tundra",
+      "caribou migration"
+     ],
+     "callout": [
+      "1,000+ KM",
+      "ON FOOT"
+     ]
+    },
+    {
+     "text": "They cross wide rivers and mountain passes, and on the open tundra they gather in herds of tens of thousands, which helps protect their calves from wolves and bears.",
+     "media": [
+      "video:caribou river",
+      "video:caribou tundra",
+      "video:wolf tundra"
+     ],
+     "callout": [
+      "SAFETY IN",
+      "NUMBERS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Red Tide of Christmas Island",
+   "ambience": "forest",
+   "fallback": [
+    "red crab",
+    "crabs beach",
+    "Christmas Island"
+   ],
+   "paragraphs": [
+    {
+     "text": "On Christmas Island in the Indian Ocean, the forest floor turns red. When the wet season begins, tens of millions of red crabs leave the forest and march towards the sea.",
+     "media": [
+      "video:red crabs",
+      "Christmas Island red crab",
+      "video:crabs walking"
+     ],
+     "callout": [
+      "TENS OF",
+      "MILLIONS"
+     ]
+    },
+    {
+     "text": "They cross roads, gardens and cliffs. Islanders close roads, and special tunnels and bridges have been built so the crabs can pass safely.",
+     "media": [
+      "video:crabs road",
+      "red crab bridge",
+      "video:red crab"
+     ],
+     "callout": [
+      "CRAB",
+      "BRIDGES"
+     ]
+    },
+    {
+     "text": "At the coast, the females release their eggs into the sea at the turn of the tide, timed with the phase of the moon. A month later, the young crabs, each smaller than a fingernail, swarm out of the water and climb back up into the forest.",
+     "media": [
+      "video:crabs beach",
+      "video:waves rocks",
+      "video:baby crabs"
+     ],
+     "callout": [
+      "TIMED BY",
+      "THE MOON"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Home by Smell",
+   "ambience": "river",
+   "fallback": [
+    "salmon",
+    "salmon jumping",
+    "river rapids"
+   ],
+   "paragraphs": [
+    {
+     "text": "Salmon begin life in rivers and streams, then swim out to the ocean, where they may spend years and travel thousands of kilometres.",
+     "media": [
+      "video:salmon underwater",
+      "video:river stream",
+      "salmon"
+     ],
+     "callout": [
+      "RIVER",
+      "TO OCEAN"
+     ]
+    },
+    {
+     "text": "When they are ready to breed, they return, not just to the right river, but often to the very stream where they hatched.",
+     "media": [
+      "video:salmon swimming upstream",
+      "video:salmon run",
+      "salmon river"
+     ],
+     "callout": [
+      "THE SAME",
+      "STREAM"
+     ]
+    },
+    {
+     "text": "Near the coast, they are thought to use Earth's magnetic field. Once they reach fresh water, they follow their noses: young salmon remember the unique smell of their home stream, and adults can recognise it years later.",
+     "media": [
+      "video:salmon river",
+      "video:mountain stream",
+      "salmon close up"
+     ],
+     "callout": [
+      "A MEMORY",
+      "OF SMELL"
+     ]
+    },
+    {
+     "text": "The journey upstream is brutal. Salmon leap waterfalls and rapids, and bears wait at the falls to catch them in mid-air.",
+     "media": [
+      "video:salmon jumping",
+      "video:bear catching salmon",
+      "video:waterfall salmon"
+     ],
+     "callout": [
+      "LEAPING",
+      "WATERFALLS"
+     ]
+    },
+    {
+     "text": "Pacific salmon die after spawning, and their bodies feed the forest. Nutrients from the sea, carried inland by salmon and the bears that eat them, help the trees along the river grow.",
+     "media": [
+      "video:forest river",
+      "video:bear salmon",
+      "video:autumn river"
+     ],
+     "callout": [
+      "THE OCEAN",
+      "FEEDS THE FOREST"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ocean Wanderers",
+   "ambience": "ocean",
+   "fallback": [
+    "humpback whale",
+    "whale breach",
+    "ocean"
+   ],
+   "paragraphs": [
+    {
+     "text": "Humpback whales feed in cold polar waters in summer, then swim thousands of kilometres to warm tropical seas to give birth.",
+     "media": [
+      "video:humpback whale",
+      "video:whale breaching",
+      "humpback whale"
+     ],
+     "callout": [
+      "POLES TO",
+      "TROPICS"
+     ]
+    },
+    {
+     "text": "Grey whales make one of the longest regular migrations of any mammal, travelling between their Arctic feeding grounds and the warm lagoons of Mexico, a round trip of around sixteen to twenty thousand kilometres.",
+     "media": [
+      "video:grey whale",
+      "video:whale spout",
+      "gray whale"
+     ],
+     "callout": [
+      "UP TO 20,000 KM",
+      "ROUND TRIP"
+     ]
+    },
+    {
+     "text": "One female was photographed off Brazil and again near Madagascar, nearly ten thousand kilometres away, one of the longest journeys recorded for a mammal.",
+     "media": [
+      "video:whale underwater",
+      "video:humpback mother calf",
+      "video:whale tail"
+     ],
+     "callout": [
+      "~10,000 KM"
+     ]
+    },
+    {
+     "text": "For centuries, Europeans wondered where eels came from, because no one ever found their eggs. The answer lay far out in the Atlantic. In 2022, scientists tracked adult European eels swimming towards the Sargasso Sea, thousands of kilometres from the rivers where they had lived.",
+     "media": [
+      "video:eel",
+      "video:eel underwater",
+      "video:atlantic ocean"
+     ],
+     "callout": [
+      "THE EEL",
+      "MYSTERY"
+     ]
+    },
+    {
+     "text": "But the largest migration on Earth happens every night, and most people have never heard of it. As darkness falls, countless tiny animals rise from the deep ocean towards the surface to feed, then sink back down before dawn.",
+     "media": [
+      "video:plankton",
+      "video:deep ocean",
+      "video:ocean night"
+     ],
+     "callout": [
+      "EVERY",
+      "NIGHT"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Champions of the Sky",
+   "ambience": "air",
+   "fallback": [
+    "godwit",
+    "shorebirds flock",
+    "birds migration"
+   ],
+   "paragraphs": [
+    {
+     "text": "Birds make some of the most astonishing journeys of all. In 2022, a young bar-tailed godwit flew from Alaska to Tasmania without stopping.",
+     "media": [
+      "video:godwit",
+      "bar-tailed godwit",
+      "video:shorebird flying"
+     ],
+     "callout": [
+      "NON-STOP",
+      "ALASKA TO TASMANIA"
+     ]
+    },
+    {
+     "text": "It covered about thirteen and a half thousand kilometres in eleven days, flying day and night over the open Pacific, without eating, drinking or resting.",
+     "media": [
+      "video:bird over ocean",
+      "video:shorebirds flock",
+      "video:pacific ocean"
+     ],
+     "callout": [
+      "13,560 KM",
+      "11 DAYS"
+     ]
+    },
+    {
+     "text": "Before the journey, godwits double their weight with fat, and some of their organs shrink to make room for fuel.",
+     "media": [
+      "video:godwit feeding",
+      "video:shorebirds mudflat",
+      "godwit"
+     ],
+     "callout": [
+      "DOUBLE",
+      "THEIR WEIGHT"
+     ]
+    },
+    {
+     "text": "Even tiny birds make huge leaps. Ruby-throated hummingbirds, weighing about three grams, can cross the Gulf of Mexico in a single non-stop flight of around eight hundred kilometres.",
+     "media": [
+      "video:hummingbird",
+      "video:hummingbird flying",
+      "ruby-throated hummingbird"
+     ],
+     "callout": [
+      "3 GRAMS,",
+      "800 KM"
+     ]
+    },
+    {
+     "text": "Swifts go even further in a different way. Some young common swifts may stay in the air for nearly two years before they first land to breed, eating and even sleeping on the wing.",
+     "media": [
+      "video:swift bird",
+      "video:swifts flying",
+      "common swift"
+     ],
+     "callout": [
+      "TWO YEARS",
+      "IN THE AIR"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How Do They Find the Way?",
+   "ambience": "air",
+   "fallback": [
+    "night sky stars",
+    "compass",
+    "birds flying"
+   ],
+   "paragraphs": [
+    {
+     "text": "How animals navigate is one of the great puzzles of biology. Scientists have discovered they use a whole toolkit of senses.",
+     "media": [
+      "video:birds flying",
+      "video:flock sky",
+      "video:night sky"
+     ],
+     "callout": [
+      "A NAVIGATION",
+      "TOOLKIT"
+     ]
+    },
+    {
+     "text": "Many birds use the Sun by day and the stars by night. In a famous experiment, young indigo buntings raised under a planetarium sky learned to orient themselves by the stars that turned around the pole.",
+     "media": [
+      "video:night sky stars",
+      "video:star trails",
+      "indigo bunting"
+     ],
+     "callout": [
+      "STEERING BY",
+      "THE STARS"
+     ]
+    },
+    {
+     "text": "Sea turtles, salmon and many birds can also sense Earth's magnetic field, which works like an invisible map and compass.",
+     "media": [
+      "video:sea turtle swimming",
+      "video:earth from space",
+      "video:birds migration"
+     ],
+     "callout": [
+      "A MAGNETIC",
+      "MAP"
+     ]
+    },
+    {
+     "text": "Others use smell, sound and landmarks such as coastlines and mountains. Most animals probably combine several of these, switching between them as they travel.",
+     "media": [
+      "video:coastline aerial",
+      "video:mountains aerial",
+      "video:birds coast"
+     ],
+     "callout": [
+      "MANY SENSES",
+      "COMBINED"
+     ]
+    },
+    {
+     "text": "Homing pigeons are so good at it that people have used them to carry messages for thousands of years. Released hundreds of kilometres from home, even in places they have never seen, they fly straight back.",
+     "media": [
+      "video:pigeons flying",
+      "video:homing pigeon",
+      "pigeon"
+     ],
+     "callout": [
+      "ALWAYS",
+      "HOME"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Journeys at Risk",
+   "ambience": "savanna",
+   "fallback": [
+    "herd",
+    "birds",
+    "landscape"
+   ],
+   "paragraphs": [
+    {
+     "text": "Migrating animals depend on many places, not just one: breeding grounds, feeding grounds and every stopover in between. If one link is lost, the whole journey can fail.",
+     "media": [
+      "video:wetland birds",
+      "video:herd landscape",
+      "video:river delta aerial"
+     ],
+     "callout": [
+      "EVERY LINK",
+      "MATTERS"
+     ]
+    },
+    {
+     "text": "Fences, roads, dams, and the loss of forests and wetlands are blocking ancient routes. Scientists warn that many great migrations have already shrunk or disappeared.",
+     "media": [
+      "video:highway aerial",
+      "video:dam",
+      "video:fence"
+     ],
+     "callout": [
+      "ROUTES",
+      "BLOCKED"
+     ]
+    },
+    {
+     "text": "Light pollution is a growing problem too. Bright city lights at night can confuse birds that migrate in the dark, drawing them off course.",
+     "media": [
+      "video:city lights night",
+      "video:city night aerial",
+      "video:birds night"
+     ],
+     "callout": [
+      "LOST IN",
+      "THE LIGHTS"
+     ]
+    },
+    {
+     "text": "But wildlife bridges, protected corridors and international agreements are helping animals keep moving, because migrating animals do not recognise borders.",
+     "media": [
+      "video:wildlife bridge",
+      "video:herd crossing",
+      "video:birds sunset"
+     ],
+     "callout": [
+      "NO",
+      "BORDERS"
+     ]
+    },
+    {
+     "text": "The great migrations have been shaping our planet for millions of years. Protecting them means protecting the journeys that keep the living world connected.",
+     "media": [
+      "video:wildebeest migration",
+      "video:flock sunset",
+      "video:whale tail"
+     ],
+     "callout": [
+      "A CONNECTED",
+      "PLANET"
+     ]
+    }
+   ]
+  }
+ ]
+}
