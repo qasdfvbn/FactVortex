@@ -1,0 +1,1714 @@
+{
+ "generated": "2026-12-12T21:30Z",
+ "days": 30,
+ "items": [
+  {
+   "at": "2026-12-12T22:40:00Z",
+   "kind": "short",
+   "id": "010-cloud-weight",
+   "title": "A Cloud Weighs More Than 100 Elephants",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-13T00:40:00Z",
+   "kind": "short",
+   "id": "011-butterflies-taste-feet",
+   "title": "Butterflies Taste With Their Feet",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-13T02:40:00Z",
+   "kind": "short",
+   "id": "012-oxford-aztecs",
+   "title": "Oxford University Is Older Than the Aztecs",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-13T15:40:00Z",
+   "kind": "short",
+   "id": "013-lightning-hotter-sun",
+   "title": "Lightning Is Hotter Than the Sun",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-13T18:40:00Z",
+   "kind": "short",
+   "id": "014-trees-vs-stars",
+   "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-13T22:40:00Z",
+   "kind": "short",
+   "id": "015-flamingo-flamboyance",
+   "title": "A Group of Flamingos Is Called a Flamboyance",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-14T00:40:00Z",
+   "kind": "short",
+   "id": "016-everest-growing",
+   "title": "Mount Everest Is Still Growing",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-14T02:40:00Z",
+   "kind": "short",
+   "id": "017-eiffel-summer",
+   "title": "The Eiffel Tower Grows in Summer",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-14T15:40:00Z",
+   "kind": "short",
+   "id": "018-saturn-floats",
+   "title": "Saturn Would Float in Water",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-14T18:40:00Z",
+   "kind": "short",
+   "id": "019-blue-whale-heart",
+   "title": "A Blue Whale's Heart Is the Size of a Car",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-14T20:10:00Z",
+   "kind": "documentary",
+   "id": "04-savanna-predators",
+   "title": "Kings of the Savanna: How Africa's Predators Really Hunt",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.6,
+   "sources": 9
+  },
+  {
+   "at": "2026-12-14T22:40:00Z",
+   "kind": "short",
+   "id": "020-pistol-shrimp",
+   "title": "This Shrimp's Snap Is Almost as Hot as the Sun",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-15T00:40:00Z",
+   "kind": "short",
+   "id": "021-tardigrades-space",
+   "title": "This Tiny Animal Survived Outer Space",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-15T02:40:00Z",
+   "kind": "short",
+   "id": "022-phytoplankton-oxygen",
+   "title": "Half Your Oxygen Comes From the Ocean",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-15T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d04-1-moment-savanna-predators",
+   "title": "How Lions Really Hunt",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "04-savanna-predators",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-15T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d04-2-fact-savanna-predators",
+   "title": "Wild Dogs Even Vote",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "04-savanna-predators",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-15T15:40:00Z",
+   "kind": "short",
+   "id": "023-hummingbird-heart",
+   "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-15T18:40:00Z",
+   "kind": "short",
+   "id": "024-sunlight-8-minutes",
+   "title": "The Sunlight You See Is 8 Minutes Old",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-15T22:40:00Z",
+   "kind": "short",
+   "id": "025-mantis-shrimp-punch",
+   "title": "This Shrimp Punches Like a Bullet",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-16T00:40:00Z",
+   "kind": "short",
+   "id": "026-great-wall-myth",
+   "title": "You Can't See the Great Wall From Space",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-16T02:40:00Z",
+   "kind": "short",
+   "id": "027-sloth-breath",
+   "title": "Sloths Can Hold Their Breath for 40 Minutes",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-16T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d04-3-teaser-savanna-predators",
+   "title": "Kings of the Savanna | Documentary Teaser",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "04-savanna-predators",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-16T15:40:00Z",
+   "kind": "short",
+   "id": "028-banana-radioactive",
+   "title": "Bananas Are Slightly Radioactive",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-16T18:40:00Z",
+   "kind": "short",
+   "id": "029-stomach-acid-lining",
+   "title": "Your Stomach Makes a New Lining Every Few Days",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-16T20:10:00Z",
+   "kind": "documentary",
+   "id": "05-planets-real-footage",
+   "title": "A Journey Through the Solar System in Real NASA Images",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 9.4,
+   "sources": 10
+  },
+  {
+   "at": "2026-12-16T22:40:00Z",
+   "kind": "short",
+   "id": "030-space-silence",
+   "title": "Space Is Completely Silent",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-17T00:40:00Z",
+   "kind": "short",
+   "id": "031-koala-sleep",
+   "title": "Koalas Sleep Up to 20 Hours a Day",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-17T02:40:00Z",
+   "kind": "short",
+   "id": "032-goldfish-memory-myth",
+   "title": "Goldfish Don't Have 3-Second Memories",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-17T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d05-1-moment-planets-real-footage",
+   "title": "Beyond the Asteroid Belt Lies Jupiter, the Giant",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-17T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d05-2-fact-planets-real-footage",
+   "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-17T15:40:00Z",
+   "kind": "short",
+   "id": "033-earth-speed",
+   "title": "You're Moving 107,000 km/h Right Now",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-17T18:40:00Z",
+   "kind": "short",
+   "id": "034-elephant-ground-hearing",
+   "title": "Elephants Can Hear With Their Feet",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-17T22:40:00Z",
+   "kind": "short",
+   "id": "036-jellyfish-no-brain",
+   "title": "The Animal Without a Brain",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-18T00:40:00Z",
+   "kind": "short",
+   "id": "038-crow-human-faces",
+   "title": "Crows Remember Human Faces",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-18T02:40:00Z",
+   "kind": "short",
+   "id": "039-gecko-feet",
+   "title": "How Geckos Walk on Ceilings",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-18T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d05-3-teaser-planets-real-footage",
+   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-18T15:40:00Z",
+   "kind": "short",
+   "id": "040-frozen-frog",
+   "title": "The Frog That Freezes Solid",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-18T18:40:00Z",
+   "kind": "short",
+   "id": "041-axolotl-regeneration",
+   "title": "Axolotls Can Regrow Body Parts",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-18T20:10:00Z",
+   "kind": "documentary",
+   "id": "06-ocean-apex-predators",
+   "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 9.1,
+   "sources": 12
+  },
+  {
+   "at": "2026-12-18T22:40:00Z",
+   "kind": "short",
+   "id": "042-electric-eel",
+   "title": "A Fish That Makes Its Own Electricity",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-19T00:40:00Z",
+   "kind": "short",
+   "id": "043-chameleon-color",
+   "title": "The Truth About Chameleon Colors",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-19T02:40:00Z",
+   "kind": "short",
+   "id": "044-lyrebird-mimic",
+   "title": "The Bird That Mimics Machines",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-19T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d06-1-moment-ocean-apex-predators",
+   "title": "How Orcas Really Hunt",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "06-ocean-apex-predators",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-19T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d06-2-fact-ocean-apex-predators",
+   "title": "The Leopard Seal Is One of the Largest Seals in Antarctica",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "06-ocean-apex-predators",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-19T15:40:00Z",
+   "kind": "short",
+   "id": "045-brain-energy",
+   "title": "Your Brain Runs on 20 Watts",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-19T18:40:00Z",
+   "kind": "short",
+   "id": "046-bone-remodeling",
+   "title": "Your Bones Are Constantly Rebuilding",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-19T22:40:00Z",
+   "kind": "short",
+   "id": "047-eye-blind-spot",
+   "title": "Why Your Brain Has a Blind Spot",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-20T00:40:00Z",
+   "kind": "short",
+   "id": "048-dna-length",
+   "title": "Your DNA Is Surprisingly Long",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-20T02:40:00Z",
+   "kind": "short",
+   "id": "050-mars-blue-sunset",
+   "title": "Mars Has Blue Sunsets",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-20T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d06-3-teaser-ocean-apex-predators",
+   "title": "Apex Predators of the Ocean | Documentary Teaser",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "06-ocean-apex-predators",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-20T15:40:00Z",
+   "kind": "short",
+   "id": "051-diamond-rain",
+   "title": "It May Rain Diamonds on Other Planets",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-20T18:40:00Z",
+   "kind": "short",
+   "id": "052-moon-moving-away",
+   "title": "The Moon Is Moving Away",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-20T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2026-12-20T22:40:00Z",
+   "kind": "short",
+   "id": "053-time-dilation",
+   "title": "Time Moves Differently in Space",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-21T00:40:00Z",
+   "kind": "short",
+   "id": "054-antarctica-desert",
+   "title": "Antarctica Is a Desert",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-21T02:40:00Z",
+   "kind": "short",
+   "id": "055-water-triple-point",
+   "title": "Water Can Boil and Freeze Together",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-21T15:40:00Z",
+   "kind": "short",
+   "id": "056-earth-magnetic-shield",
+   "title": "The Earth Has a Hidden Magnetic Shield",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-21T18:40:00Z",
+   "kind": "short",
+   "id": "057-roman-concrete",
+   "title": "Ancient Romans Made Remarkable Concrete",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-21T22:40:00Z",
+   "kind": "short",
+   "id": "058-underground-fungal-networks",
+   "title": "Some Trees Share Resources Underground",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-22T00:40:00Z",
+   "kind": "short",
+   "id": "059-bee-waggle-dance",
+   "title": "Bees Give Directions by Dancing",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-22T02:40:00Z",
+   "kind": "short",
+   "id": "060-bamboo-growth",
+   "title": "This Plant Can Grow Almost a Meter a Day",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-22T15:40:00Z",
+   "kind": "short",
+   "id": "061-owl-neck",
+   "title": "Owls Can't Move Their Eyes",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-22T18:40:00Z",
+   "kind": "short",
+   "id": "062-platypus-glow",
+   "title": "Platypuses Glow Under UV Light",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-22T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2026-12-22T22:40:00Z",
+   "kind": "short",
+   "id": "063-cats-sweet",
+   "title": "Cats Can't Taste Sweet",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-23T00:40:00Z",
+   "kind": "short",
+   "id": "064-dolphin-names",
+   "title": "Dolphins Have Names",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-23T02:40:00Z",
+   "kind": "short",
+   "id": "065-rats-laugh",
+   "title": "Rats Laugh When You Tickle Them",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-23T15:40:00Z",
+   "kind": "short",
+   "id": "066-pando-forest",
+   "title": "One of the Largest Living Things Is a Forest",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-23T18:40:00Z",
+   "kind": "short",
+   "id": "067-olympus-mons",
+   "title": "The Tallest Volcano in the Solar System",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-23T22:40:00Z",
+   "kind": "short",
+   "id": "068-great-red-spot",
+   "title": "A Storm Bigger Than Earth",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-24T00:40:00Z",
+   "kind": "short",
+   "id": "069-half-microbe",
+   "title": "You're About Half Microbe",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-24T02:40:00Z",
+   "kind": "short",
+   "id": "070-glass-myth",
+   "title": "Old Windows Don't Prove Glass Is Liquid",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-24T15:40:00Z",
+   "kind": "short",
+   "id": "071-bats-flight",
+   "title": "The Only Mammals That Truly Fly",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-24T18:40:00Z",
+   "kind": "short",
+   "id": "072-starfish-no-blood",
+   "title": "Starfish Have No Blood",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-24T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2026-12-24T22:40:00Z",
+   "kind": "short",
+   "id": "073-emperor-penguin-dive",
+   "title": "Penguins Dive Deeper Than Submarines Once Did",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-25T00:40:00Z",
+   "kind": "short",
+   "id": "074-strawberry-not-berry",
+   "title": "Strawberries Aren't Berries",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-25T02:40:00Z",
+   "kind": "short",
+   "id": "075-peregrine-falcon",
+   "title": "The Fastest Animal on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-25T15:40:00Z",
+   "kind": "short",
+   "id": "076-sound-in-water",
+   "title": "Sound Travels 4 Times Faster in Water",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-25T18:40:00Z",
+   "kind": "short",
+   "id": "077-boomerang-nebula",
+   "title": "The Coldest Place in the Universe",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-25T22:40:00Z",
+   "kind": "short",
+   "id": "078-earth-core-heat",
+   "title": "Earth's Core Is as Hot as the Sun's Surface",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-26T00:40:00Z",
+   "kind": "short",
+   "id": "079-shorter-days",
+   "title": "Days Used to Be Shorter",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-26T02:40:00Z",
+   "kind": "short",
+   "id": "080-hippo-sunscreen",
+   "title": "Hippos Make Their Own Sunscreen",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-26T15:40:00Z",
+   "kind": "short",
+   "id": "081-orca-dialects",
+   "title": "Orca Families Speak Their Own Dialects",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-26T18:40:00Z",
+   "kind": "short",
+   "id": "082-turtle-magnetic-map",
+   "title": "Sea Turtles Navigate With Earth's Magnetic Field",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-26T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2026-12-26T22:40:00Z",
+   "kind": "short",
+   "id": "083-arctic-tern-migration",
+   "title": "The Bird That Flies to the Moon and Back",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-27T00:40:00Z",
+   "kind": "short",
+   "id": "084-humpback-bubble-net",
+   "title": "Humpback Whales Hunt With Nets Made of Bubbles",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-27T02:40:00Z",
+   "kind": "short",
+   "id": "085-europa-ocean",
+   "title": "This Moon May Hold More Water Than Earth",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
+  },
+  {
+   "at": "2026-12-27T15:40:00Z",
+   "kind": "short",
+   "id": "086-birds-are-dinosaurs",
+   "title": "Birds Are Living Dinosaurs",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-27T18:40:00Z",
+   "kind": "short",
+   "id": "087-aurora-colours",
+   "title": "Why Auroras Glow Green and Red",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-27T22:40:00Z",
+   "kind": "short",
+   "id": "088-glowing-waves",
+   "title": "Why Some Beaches Glow Blue at Night",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-28T00:40:00Z",
+   "kind": "short",
+   "id": "089-sahara-feeds-amazon",
+   "title": "The Sahara Desert Fertilises the Amazon",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-28T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-28T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-28T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-28T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2026-12-28T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-29T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-29T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-29T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-29T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-29T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-30T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-30T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-30T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-30T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-30T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2026-12-30T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-31T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-31T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-31T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-31T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-31T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-01T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-01T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-01T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-01T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-01T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-01T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-02T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-02T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-02T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-02T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-02T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-03T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-03T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-03T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-03T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-03T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-03T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-05T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-05T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-05T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-05T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-05T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-05T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-06T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-06T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-06T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-06T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-06T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-07T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-07T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-07T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-07T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-07T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-07T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-08T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-08T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-08T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-08T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-08T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-09T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-09T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-09T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-09T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-09T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-09T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-10T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-10T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-10T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-10T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-10T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-11T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-11T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-11T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-11T18:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-11T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
+  }
+ ],
+ "summary": {
+  "slots": {
+   "short": 150,
+   "documentary": 15,
+   "doc-short": 9
+  },
+  "status": {
+   "doc-short: Planned": 9,
+   "documentary: Missing": 12,
+   "documentary: Script Ready": 3,
+   "short: Missing": 73,
+   "short: Script Ready": 77
+  },
+  "short_scripts_in_stock": 77,
+  "documentary_scripts_in_stock": 3,
+  "short_scripts_needed": 73,
+  "documentary_scripts_needed": 12,
+  "first_gap": "2026-12-20 20:10 UTC",
+  "categories": {
+   "Strange Science Facts": 28,
+   "Wildlife and Animals": 30,
+   "Space and Astronomy": 16,
+   "Extreme Nature": 4,
+   "Human Body": 6,
+   "Ocean and Deep Sea": 5
+  }
+ },
+ "resources": {
+  "shorts": 159,
+  "documentaries": 15,
+  "runner_hours": 64.6,
+  "artifact_gb": 10.9,
+  "youtube_uploads_per_day_max": 6,
+  "notes": [
+   "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
+   "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
+   "YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.",
+   "Pixabay API: 100 requests/minute (24 h cache); NASA and Wikimedia: free, no key.",
+   "Instagram: 50 API posts per 24 h; Facebook Reels: no practical limit at this volume."
+  ]
+ }
+}

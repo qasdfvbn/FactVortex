@@ -140,5 +140,6 @@ jobs:
           if python3 -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if d.get('engine')=='real' and d.get('youtube_id') else 1)" "content/done/$id.json" 2>/dev/null; then
             python -m studio.doc2shorts plan --doc "$id" --release "${PUBLISH_AT:-$(date -u +%Y-%m-%dT%H:%M:%SZ)}" || echo "documentary Shorts not planned (the film itself is published)"
           fi
-          git add content docs/credits 2>/dev/null || git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
+          python -m growth.inventory || echo "inventory not rebuilt"
+          git add content CONTENT_CALENDAR.md docs/credits 2>/dev/null || git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
           git pull --rebase -q && git push
