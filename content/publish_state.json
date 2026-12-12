@@ -134,6 +134,40 @@
    },
    "sha256": "0a07576d3352e9ab3809de4b878389aa05366c9eae3febaab05c9f1c377ee2de",
    "title": "A Teaspoon of This Star Weighs a Billion Tons"
+  },
+  "037-immortal-jellyfish": {
+   "created": "2026-12-12T15:42:33Z",
+   "id": "037-immortal-jellyfish",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Jellyfish That Reverses Aging\n\nWhat if growing old wasn't permanent? A tiny jellyfish called Turritopsis dohrnii can reverse part of its life cycle.\n\nHad you heard this before? Which jellyfish fact should we cover next?\n\n#Jellyfish #That #Reverses\n\nPhotos via Wikimedia Commons: HighlandFacts (CC BY 4.0); MartinThoma (CC0); Revital9 (CC0); Felicia Seichter (CC BY 4.0); Jeremy Bishop tidesinourveins (CC0); Jackhill (CC0); Jan Ebr (CC BY 4.0)",
+     "last_attempt": "2026-12-12T15:43:04Z",
+     "post_id": "1445786570877501",
+     "status": "published",
+     "updated": "2026-12-12T15:43:35Z",
+     "url": "https://www.facebook.com/reel/1445786570877501/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Jellyfish That Reverses Aging 🤯\n\nWhat if growing old wasn't permanent? A tiny jellyfish called Turritopsis dohrnii can reverse part of its life cycle.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Jellyfish #That #Reverses #Aging #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: HighlandFacts (CC BY 4.0); MartinThoma (CC0); Revital9 (CC0); Felicia Seichter (CC BY 4.0); Jeremy Bishop tidesinourveins (CC0); Jackhill (CC0); Jan Ebr (CC BY 4.0)",
+     "last_attempt": "2026-12-12T15:42:33Z",
+     "post_id": "18124825604058749",
+     "status": "published",
+     "updated": "2026-12-12T15:43:04Z",
+     "url": "https://www.instagram.com/reel/Dg2psRLBQQy/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-12T15:42:33Z",
+     "post_id": "JC5iqLKeHwE",
+     "status": "published",
+     "updated": "2026-12-12T15:42:33Z",
+     "url": "https://youtu.be/JC5iqLKeHwE"
+    }
+   },
+   "sha256": "3416b8d2dbedf3ea6dc79e3e8fc42559ba4282d4615e8fb35a1597f4186918c8",
+   "title": "The Jellyfish That Reverses Aging"
   }
  }
 }
