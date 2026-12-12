@@ -37,6 +37,7 @@ jobs:
       INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
       META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
       ANALYTICS_KEY: ${{ secrets.ANALYTICS_KEY }}
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}            # optional, read-only: public comments
       LOOP: ${{ github.event_name == 'workflow_dispatch' && !inputs.once && 'yes' || 'no' }}
     steps:
       - uses: actions/checkout@v4

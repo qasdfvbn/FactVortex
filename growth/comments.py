@@ -41,8 +41,25 @@ def suggest(kind, video):
     return None
 
 
+_public = None
+
+
+def _yt_public(yt):
+    """Public comments are read with a plain API key (YT_API_KEY, read-only) when one is set:
+    the analytics OAuth token only has youtube.readonly, which commentThreads does not accept."""
+    global _public
+    import os
+    key = os.environ.get("YT_API_KEY")
+    if not key:
+        return yt.data
+    if _public is None:
+        from googleapiclient.discovery import build
+        _public = build("youtube", "v3", developerKey=key, cache_discovery=False)
+    return _public
+
+
 def youtube_comments(yt, video_id, max_results=50):
-    r = yt.data.commentThreads().list(part="snippet", videoId=video_id, maxResults=max_results,
+    r = _yt_public(yt).commentThreads().list(part="snippet", videoId=video_id, maxResults=max_results,
                                       order="time", textFormat="plainText").execute()
     out = []
     for it in r.get("items", []):
@@ -77,7 +94,14 @@ def update(db, clients, scripts, log=print, per_run=15):
                 else:
                     got = meta_comments(clients[p].g, pr["post_id"], p)
             except Exception as exc:
-                errors[p] = f"{exc.__class__.__name__}: {str(exc)[:160]}"
+                msg = str(exc)
+                if p == "youtube" and "403" in msg:
+                    msg = "403: needs a read-only YT_API_KEY secret (youtube.readonly cannot list comments)" \
+                        if "insufficient" in msg.lower() or not __import__("os").environ.get("YT_API_KEY") else "403 (comments disabled on this video?)"
+                elif p == "facebook" and "#200" in msg:
+                    msg = "missing permission pages_read_user_content"
+                from social.graph import redact   # API errors can echo the request URL (key=...)
+                errors[p] = redact(msg)[:200]
                 continue
             done += 1
             for c in got:
