@@ -1,0 +1,72 @@
+[
+ {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Great_red_spot_juno_20170712.jpg/1920px-Great_red_spot_juno_20170712.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_red_spot_juno_20170712.jpg",
+  "title": "Great red spot juno 20170712.jpg",
+  "author": "NASA / SwRI / MSSS / Gerald Eichstädt / Seán Doran",
+  "license": "Public domain",
+  "source": "Wikimedia Commons",
+  "query": "Great Red Spot Juno",
+  "file": "shot_00.jpg"
+ },
+ {
+  "url": "https://images-assets.nasa.gov/image/PIA21770/PIA21770~orig.jpg",
+  "page": "https://images.nasa.gov/details/PIA21770",
+  "title": "Juno and the Great Red Spot (Illustration)",
+  "author": "NASA/JPL-Caltech/SwRI/MSSS/Christopher Go",
+  "license": "NASA media (public domain)",
+  "source": "NASA",
+  "query": "nasa:Great Red Spot Juno",
+  "file": "shot_01.jpg"
+ },
+ {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/PIA21972_Jupiter_Blues.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:PIA21972_Jupiter_Blues.jpg",
+  "title": "PIA21972 Jupiter Blues.jpg",
+  "author": "NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichstadt/Sean Doran",
+  "license": "Public domain",
+  "source": "Wikimedia Commons",
+  "query": "Jupiter Juno",
+  "file": "shot_02.jpg"
+ },
+ {
+  "url": "https://images-assets.nasa.gov/image/PIA01257/PIA01257~orig.jpg",
+  "page": "https://images.nasa.gov/details/PIA01257",
+  "title": "Hubble Images Reveal Jupiter Auroras",
+  "author": "JPL/NASA/STScI",
+  "license": "NASA media (public domain)",
+  "source": "NASA",
+  "query": "nasa:Jupiter Hubble",
+  "file": "shot_03.jpg"
+ },
+ {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Portrait_of_Jupiter_from_Cassini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jupiter_from_Cassini.jpg",
+  "title": "Portrait of Jupiter from Cassini.jpg",
+  "author": "NASA/JPL/Space Science Institute",
+  "license": "Public domain",
+  "source": "Wikimedia Commons",
+  "query": "Jupiter Cassini",
+  "file": "shot_04.jpg"
+ },
+ {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Jupiter%27s_Great_Red_Spot_-_Juno_Perijove_7_-_July_11_2017_%2838549194056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "page": "https://commons.wikimedia.org/wiki/File:Jupiter%27s_Great_Red_Spot_-_Juno_Perijove_7_-_July_11_2017_(38549194056).jpg",
+  "title": "Jupiter's Great Red Spot - Juno Perijove 7 - July 11 2017 (38549194056).jpg",
+  "author": "Kevin Gill from Los Angeles, CA, United States",
+  "license": "CC BY 2.0",
+  "source": "Wikimedia Commons",
+  "query": "Great Red Spot Juno",
+  "file": "shot_05.jpg"
+ },
+ {
+  "url": "https://images-assets.nasa.gov/image/PIA21775/PIA21775~orig.jpg",
+  "page": "https://images.nasa.gov/details/PIA21775",
+  "title": "Jupiter's Great Red Spot in True Color",
+  "author": "NASA/JPL",
+  "license": "NASA media (public domain)",
+  "source": "NASA",
+  "query": "nasa:Great Red Spot Juno",
+  "file": "shot_06.jpg"
+ }
+]
