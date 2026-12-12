@@ -76,6 +76,18 @@
      ]
     },
     {
+     "text": "Deep in its core, at around fifteen million degrees Celsius, hydrogen is fused into helium. That reaction has been running for about four point six billion years, and the Sun is only roughly halfway through its life.",
+     "media": [
+      "nasavideo:Sun ultraviolet",
+      "nasa:Sun SDO 304",
+      "nasa:solar surface"
+     ],
+     "callout": [
+      "15 MILLION °C",
+      "AT THE CORE"
+     ]
+    },
+    {
      "text": "NASA's Solar Dynamics Observatory watches it constantly. In ultraviolet light, its surface erupts with loops and flares of magnetised plasma, some of them larger than the Earth many times over.",
      "media": [
       "nasavideo:solar flare SDO",
@@ -114,6 +126,18 @@
      "callout": [
       "ICE ON",
       "MERCURY"
+     ]
+    },
+    {
+     "text": "A year on Mercury lasts just eighty eight Earth days. With almost no atmosphere to hold on to heat, its days climb to about four hundred and thirty degrees Celsius, while its nights fall to around minus one hundred and eighty.",
+     "media": [
+      "nasa:Mercury MESSENGER color",
+      "nasa:Mercury limb",
+      "nasa:Mercury transit"
+     ],
+     "callout": [
+      "430°C BY DAY",
+      "-180°C BY NIGHT"
      ]
     },
     {
@@ -194,6 +218,18 @@
      ]
     },
     {
+     "text": "The Moon spins exactly once for every trip around the Earth, so it always shows us the same face. Its gravity pulls on our oceans, raising the tides that rise and fall along every coastline.",
+     "media": [
+      "nasa:Moon Lunar Reconnaissance Orbiter",
+      "nasa:full moon",
+      "nasa:Moon far side"
+     ],
+     "callout": [
+      "ALWAYS THE",
+      "SAME FACE"
+     ]
+    },
+    {
      "text": "They left behind mirrors that scientists still bounce lasers off today. Those measurements show the Moon is drifting away from us by about three point eight centimetres every year.",
      "media": [
       "nasa:Apollo 11 retroreflector",
@@ -226,6 +262,18 @@
      "callout": [
       "RED",
       "BECAUSE OF RUST"
+     ]
+    },
+    {
+     "text": "Its atmosphere is less than one percent as thick as ours, yet a day on Mars feels familiar. It lasts about twenty four hours and thirty nine minutes, and the planet is circled by two small, potato shaped moons, Phobos and Deimos.",
+     "media": [
+      "nasa:Phobos",
+      "nasa:Deimos",
+      "nasa:Mars atmosphere limb"
+     ],
+     "callout": [
+      "A DAY OF",
+      "24H 39MIN"
      ]
     },
     {
@@ -359,6 +407,18 @@
      ]
     },
     {
+     "text": "For all its size, Jupiter spins faster than any other planet. A day there lasts just under ten hours, and that rapid spin stretches its clouds into the bands we can see even through a small telescope.",
+     "media": [
+      "nasa:Jupiter bands",
+      "nasa:Jupiter Juno",
+      "nasavideo:Jupiter rotation"
+     ],
+     "callout": [
+      "A DAY OF",
+      "UNDER 10 HOURS"
+     ]
+    },
+    {
      "text": "NASA's Juno spacecraft has been swooping low over its clouds since 2016, capturing swirling storms and cyclones clustered around its poles.",
      "media": [
       "nasa:Jupiter Juno",
@@ -390,6 +450,18 @@
      "callout": [
       "AN OCEAN",
       "UNDER THE ICE"
+     ]
+    },
+    {
+     "text": "Its moon Ganymede is the largest moon in the solar system, bigger than the planet Mercury. And Io is the most volcanic world we know, with hundreds of active volcanoes. In 2024, NASA launched the Europa Clipper spacecraft to study Europa's hidden ocean up close.",
+     "media": [
+      "nasa:Ganymede Juno",
+      "nasa:Io volcano Galileo",
+      "nasa:Europa Clipper"
+     ],
+     "callout": [
+      "BIGGER THAN",
+      "MERCURY"
      ]
     }
    ]
@@ -438,6 +510,18 @@
      ]
     },
     {
+     "text": "At its north pole, a six sided jet stream called the hexagon swirls endlessly, each of its sides wider than the Earth. Saturn also has more than two hundred known moons, more than any other planet.",
+     "media": [
+      "nasa:Saturn hexagon",
+      "nasa:Saturn north pole hexagon",
+      "nasa:Saturn moons"
+     ],
+     "callout": [
+      "THE",
+      "HEXAGON"
+     ]
+    },
+    {
      "text": "Its moon Enceladus shoots jets of water from cracks near its south pole, and Cassini flew right through them. Another moon, Titan, has lakes and rivers, not of water, but of liquid methane.",
      "media": [
       "nasa:Enceladus plumes",
@@ -473,6 +557,18 @@
       "THE GRAND",
       "FINALE"
      ]
+    },
+    {
+     "text": "NASA plans to return to Titan with Dragonfly, a rotorcraft that will fly from place to place through its dense air, searching for the chemistry that comes before life.",
+     "media": [
+      "nasa:Dragonfly Titan",
+      "nasa:Titan surface",
+      "nasa:Titan Cassini"
+     ],
+     "callout": [
+      "DRAGONFLY",
+      "TO TITAN"
+     ]
     }
    ]
   },
@@ -494,6 +590,18 @@
      "callout": [
       "ONLY ONE",
       "VISIT EACH"
+     ]
+    },
+    {
+     "text": "Uranus was the first planet discovered with a telescope, by William Herschel in 1781. Neptune was found in 1846 by mathematics: astronomers predicted where it had to be from tiny tugs on the orbit of Uranus, and then they looked.",
+     "media": [
+      "nasa:Uranus Voyager",
+      "nasa:Neptune Voyager",
+      "nasa:Neptune Hubble"
+     ],
+     "callout": [
+      "FOUND BY",
+      "MATHEMATICS"
      ]
     },
     {
@@ -530,6 +638,18 @@
       "TRITON",
       "ORBITS BACKWARDS"
      ]
+    },
+    {
+     "text": "Out here the Sun is just a bright star. A single year on Neptune lasts about one hundred and sixty five Earth years, so since it was discovered, it has gone around the Sun only once.",
+     "media": [
+      "nasa:Neptune Voyager 2",
+      "nasa:Neptune Triton",
+      "nasa:Neptune rings"
+     ],
+     "callout": [
+      "ONE YEAR =",
+      "165 EARTH YEARS"
+     ]
     }
    ]
   },
@@ -554,6 +674,18 @@
      ]
     },
     {
+     "text": "Pluto lies in the Kuiper Belt, a vast ring of icy bodies beyond Neptune. In 2019, New Horizons flew past one of them, Arrokoth, a small snowman shaped world that is the most distant object ever explored up close.",
+     "media": [
+      "nasa:Arrokoth New Horizons",
+      "nasa:Kuiper Belt",
+      "nasa:Charon New Horizons"
+     ],
+     "callout": [
+      "THE MOST DISTANT",
+      "FLYBY EVER"
+     ]
+    },
+    {
      "text": "Further still, Voyager 1 has crossed into interstellar space. Looking back from billions of kilometres away, it photographed Earth as a tiny pale blue dot.",
      "media": [
       "nasa:Voyager 1",
@@ -563,6 +695,18 @@
      "callout": [
       "THE PALE",
       "BLUE DOT"
+     ]
+    },
+    {
+     "text": "Launched in 1977, Voyager 1 is now more than twenty four billion kilometres from home. Its radio signals, travelling at the speed of light, take about a full day to reach us.",
+     "media": [
+      "nasa:Voyager 1",
+      "nasa:Voyager spacecraft",
+      "nasa:Deep Space Network"
+     ],
+     "callout": [
+      "24+ BILLION KM",
+      "FROM EARTH"
      ]
     },
     {
