@@ -262,6 +262,116 @@
    ]
   },
   {
+   "title": "Hammerheads and Tiger Sharks",
+   "ambience": "ocean",
+   "fallback": [
+    "Sphyrna lewini",
+    "hammerhead shark",
+    "tiger shark"
+   ],
+   "paragraphs": [
+    {
+     "text": "Not every shark hunts like a great white. The hammerhead's strange, wide head spreads its electric sensors across a broader area, like a metal detector sweeping the sea floor.",
+     "media": [
+      "Sphyrna lewini",
+      "hammerhead shark",
+      "great hammerhead Sphyrna mokarran"
+     ],
+     "callout": [
+      "A LIVING",
+      "METAL DETECTOR"
+     ]
+    },
+    {
+     "text": "Great hammerheads use it to find stingrays buried in the sand, and then pin them down with their heads.",
+     "media": [
+      "great hammerhead shark Bahamas",
+      "stingray sand",
+      "southern stingray"
+     ]
+    },
+    {
+     "text": "Scalloped hammerheads gather by the hundreds around seamounts and islands like Cocos and Galapagos during the day, then spread out to hunt alone at night.",
+     "media": [
+      "scalloped hammerhead school",
+      "hammerhead sharks Galapagos",
+      "Cocos Island hammerheads"
+     ],
+     "callout": [
+      "SCHOOLS OF",
+      "HUNDREDS"
+     ]
+    },
+    {
+     "text": "The tiger shark is the opposite: an opportunist that eats almost anything, from fish and turtles to seabirds. Scientists have found everything from license plates to tyres in tiger shark stomachs.",
+     "media": [
+      "Galeocerdo cuvier",
+      "tiger shark Bahamas",
+      "tiger shark underwater"
+     ],
+     "callout": [
+      "EATS",
+      "ALMOST ANYTHING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hunting With Bubbles",
+   "ambience": "ocean",
+   "fallback": [
+    "humpback whale",
+    "Megaptera novaeangliae",
+    "humpback whale feeding"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some of the ocean's most impressive hunters eat very small prey. Humpback whales have invented one of the most remarkable hunting techniques in nature: the bubble net.",
+     "media": [
+      "Megaptera novaeangliae",
+      "humpback whale breaching",
+      "video:humpback whale"
+     ],
+     "callout": [
+      "THE BUBBLE",
+      "NET"
+     ]
+    },
+    {
+     "text": "A group of humpbacks dives beneath a school of fish and swims upward in a spiral, blowing bubbles. The rising bubbles form a curtain that traps the fish in a tight ball.",
+     "media": [
+      "humpback whale bubble net",
+      "bubble net feeding Alaska",
+      "herring school"
+     ],
+     "callout": [
+      "A CURTAIN",
+      "OF BUBBLES"
+     ]
+    },
+    {
+     "text": "Then the whales surge up through the middle with their mouths wide open, swallowing thousands of fish in a single gulp.",
+     "media": [
+      "humpback whales lunge feeding",
+      "humpback whale feeding Alaska",
+      "humpback whale mouth"
+     ]
+    },
+    {
+     "text": "Different groups use different calls and techniques, and young whales appear to learn them from adults. Like orcas, humpbacks show how much of hunting in the ocean is learned, not just instinct.",
+     "media": [
+      "humpback whale mother calf",
+      "humpback whale tail",
+      "humpback whale underwater"
+     ],
+     "callout": [
+      "LEARNED,",
+      "NOT JUST INSTINCT"
+     ]
+    }
+   ]
+  },
+  {
    "title": "Into the Deep",
    "ambience": "ocean",
    "fallback": [

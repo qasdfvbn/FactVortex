@@ -264,6 +264,76 @@
       "BLUE",
       "SUNSETS"
      ]
+    },
+    {
+     "text": "Perseverance even carried a small helicopter called Ingenuity. In 2021 it became the first aircraft to make a powered, controlled flight on another planet, and it went on to fly dozens of times.",
+     "media": [
+      "nasa:Ingenuity helicopter",
+      "nasa:Ingenuity Mars",
+      "nasa:Perseverance Ingenuity"
+     ],
+     "callout": [
+      "FIRST FLIGHT",
+      "ON ANOTHER PLANET"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Asteroid Belt",
+   "ambience": "space",
+   "fallback": [
+    "nasa:asteroid",
+    "nasa:Vesta Dawn",
+    "nasa:Ceres Dawn"
+   ],
+   "paragraphs": [
+    {
+     "text": "Between Mars and Jupiter lies the asteroid belt, millions of rocky fragments left over from the birth of the planets. Despite what science fiction shows, the asteroids are so spread out that spacecraft fly through without any danger of collision.",
+     "media": [
+      "nasa:asteroid belt",
+      "nasa:Vesta Dawn",
+      "nasa:asteroid Ida Galileo"
+     ],
+     "callout": [
+      "MOSTLY",
+      "EMPTY SPACE"
+     ]
+    },
+    {
+     "text": "Put together, all the asteroids in the belt would weigh only a few percent of our Moon.",
+     "media": [
+      "nasa:Ceres Dawn",
+      "nasa:Vesta"
+     ],
+     "callout": [
+      "A FEW %",
+      "OF THE MOON"
+     ]
+    },
+    {
+     "text": "NASA's Dawn mission orbited the two largest, Vesta and the dwarf planet Ceres. On Ceres it found bright spots made of salts, left behind by briny water that rose from below the surface.",
+     "media": [
+      "nasa:Ceres bright spots Occator",
+      "nasa:Ceres Dawn",
+      "nasa:Vesta Dawn crater"
+     ],
+     "callout": [
+      "SALT ON",
+      "CERES"
+     ]
+    },
+    {
+     "text": "And in 2023, the OSIRIS-REx mission delivered a sample of the asteroid Bennu to Earth, rock and dust older than the planets themselves.",
+     "media": [
+      "nasa:Bennu OSIRIS-REx",
+      "nasa:OSIRIS-REx sample",
+      "nasa:OSIRIS-REx capsule"
+     ],
+     "callout": [
+      "A PIECE OF",
+      "AN ASTEROID"
+     ]
     }
    ]
   },
@@ -378,6 +448,30 @@
      "callout": [
       "METHANE",
       "LAKES ON TITAN"
+     ]
+    },
+    {
+     "text": "In 2005, the Huygens probe, carried by Cassini, parachuted through Titan's thick orange haze and landed on its surface. It is still the most distant landing ever made.",
+     "media": [
+      "nasa:Huygens Titan surface",
+      "nasa:Titan haze",
+      "nasa:Huygens probe"
+     ],
+     "callout": [
+      "THE MOST DISTANT",
+      "LANDING EVER"
+     ]
+    },
+    {
+     "text": "At the end of its mission, Cassini was deliberately steered into Saturn's atmosphere, so it could never contaminate the moons that might hold life.",
+     "media": [
+      "nasa:Cassini Grand Finale",
+      "nasa:Cassini spacecraft",
+      "nasa:Saturn north pole hexagon"
+     ],
+     "callout": [
+      "THE GRAND",
+      "FINALE"
      ]
     }
    ]

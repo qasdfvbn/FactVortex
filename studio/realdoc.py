@@ -430,7 +430,10 @@ def main():
     pars = [x for x in items if x["chapter"] == ci] or items
     it = pars[min(pi, len(pars) - 1)]
     k = next((i for i, s in enumerate(shots) if s["start"] >= it["start"] - 0.01), 0)
-    sh = shots[min(k, len(shots) - 1)]
+    # prefer a photo (sharpest, best composed) from that paragraph onward, in the same chapter
+    cand = [s for s in shots[k:] if s["chapter"] == shots[min(k, len(shots) - 1)]["chapter"]
+            and s["media"] and s["media"]["kind"] == "photo"]
+    sh = cand[0] if cand else shots[min(k, len(shots) - 1)]
     tt = min(sh["start"] + 1.0, secs - 0.1)
     d2 = RealDoc(doc, shots, [], [], total)
     fr = d2._shot_frame(shots.index(sh), tt)

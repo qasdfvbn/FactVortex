@@ -33,20 +33,42 @@ BAD_TITLE = re.compile(r"\b(maps?|diagrams?|charts?|graphs?|logos?|drawings?|ill
                        r"figure|fig|panel|poster|slide|rambles|naturalist|journal|magazine|radar|false[- ]colou?r|"
                        r"topograph\w*|elevation|altimetr\w*|anaglyph|3-?d|stereo|mola|shaded relief|"
                        r"patient|ct|mri|scan|radiograph|surgery|autopsy|cadaver|vat|preservative|corpse|"
-                       r"infographic|comparison|artist'?s? (concept|impression|rendering)|illustration)\b|10\.\d{4}", re.I)
-BAD_CATS = re.compile(r"(Biodiversity Heritage Library|illustrations?\b|figures?\b|diagrams?\b|maps?\b|scans?\b|"
+                       r"infographic|comparison|artist'?s? (concept|impression|rendering)|illustration|"
+                       r"statues?|sculptures?|monument|bronze|skull|skeleton|hunter|trophy|zdf|terra x|still from|"
+                       r"etching|woodcut|vintage|antique print|postcard|stamp)\b|10\.\d{4}", re.I)
+BAD_CATS = re.compile(r"(Terra X|ZDF|Statues|Sculptures|Hunting trophies|Biodiversity Heritage Library|illustrations?\b|figures?\b|diagrams?\b|maps?\b|scans?\b|"
                       r"books?\b|plates?\b|drawings?\b|paintings?\b|text\b|Frontiers|PLOS|journal|taxidermy|specimens)", re.I)
 EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
                    r"meeting|speaks|speech|lecture|exhibit|audience|students|workshop|mockup|model of)\b", re.I)
+ZOO = re.compile(r"(\bzoos?\b|zoolog|tierpark|tiergarten|dierenpark|captiv|enclosure|safari park|wildlife park|"
+                 r"\bpark zoo|menagerie|circus|\bpet\b)", re.I)
+NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lion dance|lion statue", re.I),
+            "crocodile": re.compile(r"monitor|varanus|caiman|alligator", re.I),
+            "leopard": re.compile(r"snow leopard|leopard seal|leopard gecko|clouded leopard|leopard shark", re.I),
+            "cheetah": re.compile(r"car\b|aircraft|robot", re.I)}
 STOP = {"from", "with", "space", "nasa", "photo", "close", "view", "the", "and", "flight", "portrait"}
 
 
-def relevant(query, *texts) -> bool:
-    """At least one meaningful query word appears in the title/description/categories."""
+SUBJ_STOP = STOP | {"great", "african", "nile", "spotted", "male", "female", "adult", "wild", "young", "baby",
+                    "video", "giant", "common", "black", "white", "golden", "little", "big"}
+
+
+def relevant(query, *texts, strict=False) -> bool:
+    """The query's subject word (its first meaningful word) appears in the title/description/
+    categories, plus at least one other meaningful word if strict (videos)."""
     hay = " ".join(t or "" for t in texts).lower()
     squash = re.sub(r"[^a-z0-9]", "", hay)
-    toks = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 3 and w not in STOP]
-    return not toks or any(w in hay or w in squash for w in toks)
+    words = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 2]
+    toks = [w for w in words if len(w) > 3 and w not in STOP]
+    subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), None)
+    def has(w):
+        stems = {w, w[:-1] if w.endswith("s") else w, w[:-2] if w.endswith("es") else w}
+        return any(x in hay or x in squash for x in stems)
+    if subj and not has(subj):
+        return False
+    if strict and len(toks) > 1 and sum(has(w) for w in toks) < 2:
+        return False
+    return not toks or any(has(w) for w in toks)
 MIN_SIDE = 1000          # shorter side, px
 SHOTS_LONG_BEAT = 12     # words: beats at least this long get two shots
 
@@ -85,6 +107,8 @@ def commons(query, limit=25, landscape=False, video=False):
               "iiextmetadatafilter": "LicenseShortName|Artist|Credit|LicenseUrl|Categories"}
     if not video:
         params["iiurlwidth" if landscape else "iiurlheight"] = 2560 if landscape else 2400
+    if landscape and not video:
+        params["iiprop"] += "|commonmetadata"   # camera EXIF: documentaries use real photographs only
     raw = _get(COMMONS + "?" + urllib.parse.urlencode(params))
     time.sleep(1)  # polite: one request a second
     if not raw:
@@ -107,7 +131,15 @@ def commons(query, limit=25, landscape=False, video=False):
             continue
         if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats):
             continue
-        if not relevant(query, title, cats):
+        if not relevant(query, title, cats, strict=video):
+            continue
+        if landscape and not video:
+            cm = {m.get("name"): m.get("value") for m in (ii.get("commonmetadata") or []) if isinstance(m, dict)}
+            if not (cm.get("Make") or cm.get("Model")):
+                continue
+        if any(k in query.lower() and rx.search(title) and not rx.search(query) for k, rx in NEGATIVE.items()):
+            continue
+        if landscape and ZOO.search(title + " " + cats):   # documentaries: wild animals only
             continue
         out.append({"url": ii["url"] if video else (ii.get("thumburl") or ii["url"]), "page": ii.get("descriptionurl", ""),
                     "kind": "video" if video else "photo",
@@ -290,6 +322,12 @@ def _has_text(im) -> bool:
     return words >= 3 or panels >= 2
 
 
+def _saturation(im) -> float:
+    import numpy as np
+    a = np.asarray(im.resize((120, max(1, int(im.height * 120 / im.width))))).astype(np.int16)
+    return float((a.max(2) - a.min(2)).mean())
+
+
 def _looks_bad(im) -> str:
     """Pixel checks: padded grayscale strips (raw orbital swaths) and near-empty frames."""
     import numpy as np
@@ -325,6 +363,8 @@ def _download(c, dest: Path, landscape=False) -> bool:
             return False
         im = im.convert("RGB")
         why = _looks_bad(im)
+        if not why and c.get("source") == "Wikimedia Commons" and _saturation(im) < 14:
+            why = "monochrome (old print / scan)"
         if why:
             print(f"[media] skip {c['title'][:50]}: {why}")
             return False
