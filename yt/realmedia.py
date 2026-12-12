@@ -157,7 +157,18 @@ def commons(query, limit=25, landscape=False, video=False):
             continue
         if not species_ok(query, title + " " + cats):
             continue
-        out.append({"url": ii["url"] if video else (ii.get("thumburl") or ii["url"]), "page": ii.get("descriptionurl", ""),
+        if video and landscape and w / max(1, h) < 1.3:
+            continue
+        if video and re.search(r"\b(animation|animated|visuali[sz]ation|simulation|rendering|render|concept|cgi|"
+                               r"artist|illustration|model|3d|blender|game|gameplay|timelapse of map|tutorial)\b",
+                               title + " " + cats, re.I):
+            continue
+        url = ii.get("thumburl") or ii["url"]
+        if video:   # Commons' own transcode (smaller, plays everywhere); the original is the fallback
+            name = ii["url"].rsplit("/", 1)[-1]
+            url = (ii["url"].replace("/wikipedia/commons/", "/wikipedia/commons/transcoded/", 1)
+                   + f"/{name}.{'1080p' if h >= 1080 else '720p'}.vp9.webm")
+        out.append({"url": url, "orig": ii["url"] if video else None, "page": ii.get("descriptionurl", ""),
                     "kind": "video" if video else "photo",
                     "title": title.replace("File:", ""), "author": _clean((md.get("Artist") or {}).get("value")) or "unknown",
                     "license": lic, "source": "Wikimedia Commons"})
@@ -512,7 +523,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
     footage (no readable text/watermarks, not flat cartoon graphics)."""
     import subprocess
     raw = dest.with_suffix(".src")
-    if not _stream(c["url"], raw, cap=150e6):
+    if not _stream(c["url"], raw, cap=150e6) and not (c.get("orig") and _stream(c["orig"], raw, cap=150e6)):
         return False
     try:
         pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
@@ -863,13 +874,13 @@ def make_scenes(script, folder: Path):
             if q.startswith("nasa:"):
                 pools[q] = nasa(q[5:].strip(), video=True) + nasa(q[5:].strip())
             elif space or SPACE.search(q):
-                pools[q] = nasa(q, video=True) + commons(q)
+                pools[q] = nasa(q, video=True) + commons(q, limit=15, video=True) + commons(q)
             else:
                 own = pixabay(q, portrait=True)
                 subj = subject_of(q)
                 more = [c for c in (pixabay(subj, portrait=True, limit=20) if subj and subj != _pixabay_query(q) else [])
                         if c["url"] not in {o["url"] for o in own}]
-                pools[q] = own + more + commons(q)
+                pools[q] = own + more + commons(q, limit=15, video=True) + commons(q)
             print(f"[media] '{q}': {len(pools[q])} usable ({sum(c.get('kind') == 'video' for c in pools[q])} video)")
         return pools[q]
 

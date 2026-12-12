@@ -102,7 +102,7 @@ class Footage:
         else:
             # animals / nature / oceans: real Pixabay film clips (HD/4K) first, Commons camera photos
             # as the fallback (Commons video proved unreliable: cities, zoos, unrelated clips)
-            pool = rm.pixabay(term) + rm.commons(term, landscape=True)
+            pool = rm.pixabay(term) + rm.commons(term, limit=15, landscape=True, video=True) + rm.commons(term, landscape=True)
         print(f"[footage] '{q}': {len(pool)} candidates ({sum(c.get('kind') == 'video' for c in pool)} video)", flush=True)
         self.pools[q] = pool
         return pool
