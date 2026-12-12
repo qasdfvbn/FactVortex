@@ -39,14 +39,14 @@ jobs:
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['documentaries']).lower())")
           doc="${{ inputs.doc }}"
           if [ -z "$doc" ]; then
-            # real-footage documentaries first, then any other unpublished one
+            # the next unpublished real-footage documentary, in file order
             for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || \
               { python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('engine')=='real' else 1)" "$f" && { doc=$f; break; }; }; done
-            [ -n "$doc" ] || for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || { doc=$f; break; }; done
+            # only real-footage films are published automatically (never the older animated engines)
           fi
           go=true
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$on" != "true" ]; then go=false; echo "Documentary publishing paused (publishing.json)"; fi
-          if [ -z "$doc" ]; then go=false; echo "No unpublished documentary"; fi
+          if [ -z "$doc" ]; then go=false; echo "No unpublished real-footage documentary"; fi
           # one documentary per release: an earlier successful upload run for the same day means
           # this run is a duplicate (a restarted clock, a manual click): never publish twice
           if [ "$go" = true ] && [ -z "${{ inputs.doc }}" ] && { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.upload }}" = "true" ]; }; then
