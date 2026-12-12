@@ -91,7 +91,8 @@ class Footage:
             if q.startswith(pre):
                 kind, term = pre[:-1], q[len(pre):].strip()
         if kind == "video":
-            pool = rm.pexels(term) + rm.commons(term, landscape=True, video=True) + rm.commons(term, landscape=True)
+            # Commons video proved unreliable (cities, zoos, unrelated clips): Pexels video, else photos
+            pool = rm.pexels(term) + rm.commons(term, landscape=True)
         elif kind == "nasavideo":
             pool = rm.nasa(term, video=True) + rm.nasa(term)
         elif kind == "nasa":

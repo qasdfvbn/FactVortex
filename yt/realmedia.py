@@ -44,7 +44,10 @@ ZOO = re.compile(r"(\bzoos?\b|zoolog|tierpark|tiergarten|dierenpark|captiv|enclo
                  r"\bpark zoo|menagerie|circus|\bpet\b)", re.I)
 NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lion dance|lion statue", re.I),
             "crocodile": re.compile(r"monitor|varanus|caiman|alligator", re.I),
-            "leopard": re.compile(r"snow leopard|leopard seal|leopard gecko|clouded leopard|leopard shark", re.I),
+            "leopard": re.compile(r"snow leopard|leopard seal|leopard gecko|clouded leopard|leopard shark|tank|leopard [12]|panzer|bundeswehr", re.I),
+            "buffalo": re.compile(r"buffalo,? (new york|ny)|bills|downtown|street|city|university|bison", re.I),
+            "impala": re.compile(r"chevrolet|chevy|\bcar\b|impala hotel", re.I),
+            "jaguar": re.compile(r"\bcar\b|\bxj|\bf-type|jaguar cars", re.I),
             "cheetah": re.compile(r"car\b|aircraft|robot", re.I)}
 STOP = {"from", "with", "space", "nasa", "photo", "close", "view", "the", "and", "flight", "portrait"}
 
