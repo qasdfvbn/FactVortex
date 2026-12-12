@@ -15,7 +15,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 
-from .catalog import CATEGORIES, classify
+from .catalog import CATEGORIES, NOT_SCIENCE, classify
 
 UA = {"User-Agent": "FactVortexTrends/1.0 (https://github.com/qasdfvbn/FactVortex; science shorts research) python-urllib",
       "Api-User-Agent": "FactVortexTrends/1.0 (https://github.com/qasdfvbn/FactVortex)"}
@@ -133,11 +133,20 @@ class Trends:
             name = a["article"]
             if name.startswith(skip):
                 continue
-            cat = classify(name.replace("_", " "))
+            if NOT_SCIENCE.search(name.replace("_", " ")):
+                continue
+            out.append({"source": "wikipedia_top", "article": name.replace("_", " "), "views": a["views"]})
+        # keep only articles whose own Wikipedia description is about science/nature/history
+        keep = []
+        for a in out[:60]:
+            d = self.summary(a["article"]) or {}
+            desc = d.get("description") or ""
+            if not desc or NOT_SCIENCE.search(desc) or re.search(r"\b(born|died)\b|\(\d{4}", desc):
+                continue
+            cat = classify(f"{a['article']} {desc}")
             if cat:
-                out.append({"source": "wikipedia_top", "article": name.replace("_", " "),
-                            "views": a["views"], "category": cat})
-        return out
+                keep.append({**a, "description": desc, "category": cat})
+        return keep
 
     def summary(self, article):
         t = urllib.parse.quote(article.replace(" ", "_"), safe="")
@@ -145,7 +154,7 @@ class Trends:
         if not raw:
             return None
         d = json.loads(raw)
-        return {"title": d.get("title"), "extract": d.get("extract", ""),
+        return {"title": d.get("title"), "extract": d.get("extract", ""), "description": d.get("description", ""),
                 "url": d.get("content_urls", {}).get("desktop", {}).get("page")}
 
     def extract(self, article, chars=6000):

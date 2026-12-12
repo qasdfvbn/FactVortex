@@ -93,7 +93,7 @@ def make_hooks(title, fact):
     hooks = []
     if s:
         hooks += [s + ".", f"This sounds fake. {s}."]
-    m = re.search(r"(\d[\d,]*(?:\.\d+)?)\s*" + UNITS + r"\b", fact)
+    m = re.search(r"(\d[\d,]*(?:\.\d+)?)\s*" + UNITS + r"\b", re.split(r"(?<=[.!?])\s", fact)[0])
     if m:
         hooks.append(f"{m.group(1)} {m.group(2)}. {title}.")
     hooks.append(f"{title}.")
@@ -121,6 +121,8 @@ def score_hook(hook, fact):
         return {"score": 0, "notes": ["cut-off sentence"]}
     if overlap < 0.4:
         return {"score": 2, "notes": ["promises something the fact does not say"]}
+    if len(hook.split()) < 4:
+        return {"score": 4, "notes": ["too short to make a promise"]}
     sc = 8
     sc += 4 if nfirst <= 8 else (2 if nfirst <= 12 else -2)
     if nfirst > 12:

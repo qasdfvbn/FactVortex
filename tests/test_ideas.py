@@ -19,6 +19,15 @@ def fake_fetch(url):
     if "w/api.php" in url:
         return json.dumps({"query": {"pages": {"1": {"extract":
             "The peregrine falcon reaches over 320 km/h (200 mph) in its hunting dive, the fastest animal."}}}}).encode()
+    if "/top/" in url:
+        return json.dumps({"items": [{"articles": [{"article": a, "views": 9000} for a in
+                ("Main_Page", "Anthony_Joshua", "Survivor_51", "Mariana_Trench", "Comet")]}]}).encode()
+    if "page/summary/Survivor" in url:
+        return json.dumps({"title": "Survivor 51", "description": "Season of American reality television series"}).encode()
+    if "page/summary/Mariana" in url:
+        return json.dumps({"title": "Mariana Trench", "description": "Deepest oceanic trench on Earth"}).encode()
+    if "page/summary/Comet" in url:
+        return json.dumps({"title": "Comet", "description": "Icy small Solar System body"}).encode()
     raise OSError("blocked in test")
 
 
@@ -70,6 +79,16 @@ def test_run_with_fake_sources(tmp_path):
     assert r["queue_hook_audit"] and "Idea report" in ideas.report(r)
 
 
+def test_wikipedia_top_keeps_only_science():
+    top = Trends(fetch=fake_fetch).top_articles()
+    assert [a["article"] for a in top] == ["Mariana Trench", "Comet"] and top[0]["category"] == "ocean"
+
+
+def test_short_hook_penalised():
+    assert ideas.score_hook("Dark matter.", "Most matter is invisible dark matter.")["score"] < 10
+
+
 def test_classify():
+    assert classify("Anthony Joshua") is None
     assert classify("Deep-sea octopus found") == "ocean"
     assert classify("stock market") is None
