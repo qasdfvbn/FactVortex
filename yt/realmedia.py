@@ -223,18 +223,27 @@ CACHE = ROOT / ".cache" / "pixabay"          # search results kept 24 h (Pixabay
 BAD_TAGS = re.compile(r"\b(animation|animated|cartoon|anime|3d|render(ing)?|cgi|ai|ai[- ]generated|generated|"
                       r"artificial intelligence|midjourney|stable diffusion|illustration|motion graphics?|"
                       r"loop(able)?|vj|abstract|background|particles?|fractal|digital|virtual|game|toy|plush|"
-                      r"zoo|captivity|captive|falconry|enclosure|cage|aquarium|circus|statue|sculpture|drawing|painting)\b", re.I)
+                      r"zoo|captivity|captive|falconry|enclosure|cage|aquarium|exhibit|visitors?|hoop|training|tricks?|"
+                      r"performance|show|dolphinarium|marine park|sea ?world|pool|circus|statue|sculpture|drawing|painting)\b", re.I)
 LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus": "leopard",
          "crocuta crocuta": "hyena", "lycaon pictus": "wild dog", "crocodylus niloticus": "crocodile",
          "syncerus caffer": "buffalo", "orcinus orca": "orca", "carcharodon carcharias": "white shark",
          "hydrurga leptonyx": "leopard seal", "physeter macrocephalus": "sperm whale",
          "megaptera novaeangliae": "humpback whale", "sphyrna": "hammerhead shark", "galeocerdo cuvier": "tiger shark",
-         "falco peregrinus": "falcon", "tursiops truncatus": "dolphin", "aurelia aurita": "jellyfish",
+         "falco peregrinus": "peregrine falcon", "tursiops truncatus": "bottlenose dolphin", "aurelia aurita": "jellyfish",
          "ambystoma mexicanum": "axolotl", "apis mellifera": "bee", "bubo bubo": "owl", "tyto alba": "barn owl",
          "aptenodytes forsteri": "emperor penguin", "ornithorhynchus anatinus": "platypus", "corvus": "crow",
          "furcifer pardalis": "chameleon", "rattus norvegicus": "rat", "felis catus": "cat"}
 PLACES = re.compile(r"\b(serengeti|masai|maasai|mara|kruger|botswana|namibia|ngorongoro|kenya|tanzania|"
                     r"guadalupe|bahamas|galapagos|cocos|alaska|dominica|norway|antarctica|uganda|zambia)\b", re.I)
+GENERIC = {"underwater", "flying", "flight", "hunting", "swimming", "close", "closeup", "macro", "ocean", "sea",
+           "water", "aerial", "slow", "motion", "pride", "herd", "pack", "pod", "school", "group", "family", "cub",
+           "cubs", "baby", "mother", "calf", "running", "eating", "drinking", "sleeping", "walking", "attack", "chase",
+           "portrait", "face", "eye", "eyes", "head", "tail", "wings", "nest", "savanna", "grass", "river", "wild",
+           "wildlife", "nature", "landscape", "sunset", "night", "jumping", "breaching", "feeding", "dive", "diving",
+           "colony", "teeth", "jaws", "snow", "ice", "forest", "reef", "kill", "prey", "anatum", "chick", "chicks",
+           "glowing", "glow", "dancing", "dance", "flowers", "flower", "hive", "honeycomb", "skin", "fin", "fins"}
+TANK_OK = {"jellyfish", "fish", "octopus", "coral", "seahorse", "shrimp", "squid", "anemone", "starfish", "eel", "axolotl"}
 _last_call = [0.0]
 _warned = [False]
 
@@ -297,6 +306,11 @@ def pixabay(term, portrait=False, limit=12):
         if len(hits) >= 3 or n == 1:
             break
     subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), words[0] if words else "")
+    # species precision: "emperor penguin" needs both words (no king penguins, no emperor angelfish),
+    # "peregrine falcon" both (no kestrels or eagles); "jellyfish underwater" just the animal
+    core = [w for w in words if w not in STOP and len(w) > 2][:2]
+    if len(core) == 2 and core[1] in GENERIC:
+        core = core[:1]
     out, why = [], {}
 
     def rej(r):
@@ -308,7 +322,7 @@ def pixabay(term, portrait=False, limit=12):
             rej("type:" + str(h.get("type")))
             continue
         m = BAD_TAGS.search(tags)
-        if m and portrait and m.group(0).lower() == "aquarium":
+        if m and portrait and m.group(0).lower() == "aquarium" and subj in TANK_OK:
             m = None          # Shorts: a real filmed jellyfish/fish tank is fine; documentaries stay wild-only
         if m:
             rej("tag:" + m.group(0).lower())
@@ -319,7 +333,8 @@ def pixabay(term, portrait=False, limit=12):
             continue
         # Pixabay orders tags by relevance: the subject must be one of the first three, so a clip of
         # an eagle that merely lists "falcon" further down is not used for a falcon
-        if subj and not relevant(subj, ", ".join(t.strip() for t in tags.split(",")[:3])):
+        head = ", ".join(t.strip() for t in tags.split(",")[:4])
+        if (subj and not relevant(subj, head)) or not all(relevant(w, head) for w in core):
             rej("subject")
             continue
         neg = next((rx for k, rx in NEGATIVE.items() if k in q), None)
@@ -349,7 +364,7 @@ def pixabay(term, portrait=False, limit=12):
         if len(out) >= limit:
             break
     if hits:
-        print(f"[media] pixabay '{q}': kept {len(out)}/{len(hits)} (subject '{subj}'; rejected {why})")
+        print(f"[media] pixabay '{q}': kept {len(out)}/{len(hits)} (subject '{' '.join(core) or subj}'; rejected {why})")
     return out
 
 
