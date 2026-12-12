@@ -66,8 +66,8 @@
     {
      "text": "Here, prey can come from any direction: from below, from above, out of the dark. And the predators at the top of this food web have evolved some of the most extraordinary senses and strategies in nature.",
      "media": [
-      "video:shark underwater",
-      "Orcinus orca",
+      "video:great white shark",
+      "video:orca",
       "Carcharodon carcharias"
      ]
     },
@@ -86,7 +86,7 @@
     {
      "text": "This is how the ocean's apex predators really hunt.",
      "media": [
-      "video:shark swimming",
+      "video:great white shark",
       "great white shark Guadalupe"
      ],
      "callout": [
@@ -132,9 +132,9 @@
     {
      "text": "Its senses are astonishing. Sharks can detect tiny amounts of blood in the water, feel vibrations through a line of sensors along their bodies, and sense the weak electric fields produced by the muscles of living animals.",
      "media": [
+      "video:great white shark",
       "great white shark close up",
-      "shark ampullae of Lorenzini",
-      "great white shark teeth"
+      "Carcharodon carcharias head"
      ],
      "callout": [
       "IT SENSES",
@@ -144,9 +144,9 @@
     {
      "text": "Those electric sensors, called the ampullae of Lorenzini, are tiny jelly-filled pores on the snout. They let a shark find prey hidden under sand, or guide its final strike when it can barely see.",
      "media": [
-      "shark snout pores",
       "Carcharodon carcharias head",
-      "shark underwater close"
+      "video:great white shark",
+      "great white shark close up"
      ]
     },
     {
@@ -164,9 +164,9 @@
     {
      "text": "A shark loses and replaces thousands of teeth over its lifetime, with new rows constantly moving forward like a conveyor belt.",
      "media": [
-      "shark jaw teeth",
-      "great white shark jaws",
-      "shark teeth rows"
+      "video:great white shark",
+      "great white shark mouth open",
+      "Carcharodon carcharias"
      ],
      "callout": [
       "THOUSANDS",
@@ -176,9 +176,9 @@
     {
      "text": "They are also great travellers. One tagged female swam from South Africa to Australia and back in less than nine months, a round trip of around twenty thousand kilometres.",
      "media": [
-      "video:shark open ocean",
+      "video:great white shark",
       "great white shark swimming",
-      "white shark"
+      "Carcharodon carcharias"
      ],
      "callout": [
       "20,000 KM",
@@ -271,9 +271,9 @@
     {
      "text": "No animal hunts orcas. They are true apex predators, at the very top of the ocean food web.",
      "media": [
-      "orca jumping",
-      "video:killer whale",
-      "Orcinus orca spyhopping"
+      "video:orca",
+      "Orcinus orca spyhopping",
+      "Orcinus orca breaching"
      ],
      "callout": [
       "NO NATURAL",
@@ -288,7 +288,7 @@
    "fallback": [
     "Hydrurga leptonyx",
     "leopard seal",
-    "Antarctic penguins"
+    "video:antarctic ice"
    ],
    "paragraphs": [
     {
@@ -318,9 +318,9 @@
     {
      "text": "It patrols the edges of the ice, where penguins enter and leave the water. Penguins hesitate at the edge for a reason.",
      "media": [
+      "video:adelie penguin",
       "Adelie penguins ice edge",
-      "penguins jumping water",
-      "gentoo penguins"
+      "gentoo penguins Antarctica"
      ]
     },
     {
@@ -416,8 +416,8 @@
    "title": "Speed in the Open Sea",
    "ambience": "ocean",
    "fallback": [
-    "video:sailfish",
     "video:tuna school",
+    "video:fish school",
     "video:dolphins underwater"
    ],
    "paragraphs": [
@@ -432,9 +432,9 @@
     {
      "text": "Sailfish hunt sardines in groups. Researchers filming them found that they take turns to attack, slashing their long bills through the school to injure fish before picking them off.",
      "media": [
-      "video:sailfish",
-      "sailfish",
-      "sardine bait ball"
+      "video:sardine school",
+      "sardine bait ball",
+      "video:sailfish"
      ],
      "callout": [
       "TAKING",
@@ -538,9 +538,9 @@
    "title": "Into the Deep",
    "ambience": "ocean",
    "fallback": [
+    "video:sperm whale",
     "Physeter macrocephalus",
-    "sperm whale",
-    "deep sea"
+    "video:deep sea"
    ],
    "paragraphs": [
     {
@@ -582,9 +582,9 @@
     {
      "text": "In the deep, where sunlight never reaches, many hunters make their own light. The female anglerfish dangles a glowing lure in front of her mouth, lit by bacteria living inside it, and waits for curious prey to come close.",
      "media": [
-      "anglerfish",
-      "deep sea fish",
-      "video:deep sea"
+      "video:deep sea",
+      "video:bioluminescence",
+      "video:deep sea fish"
      ],
      "callout": [
       "THEY MAKE",
@@ -594,9 +594,9 @@
     {
      "text": "Their prey includes the giant squid, a creature so elusive that it was first filmed alive in its natural habitat only in the twenty first century.",
      "media": [
-      "giant squid Architeuthis",
-      "Architeuthis",
-      "squid deep sea"
+      "video:sperm whale",
+      "video:squid",
+      "Physeter macrocephalus"
      ],
      "callout": [
       "THE GIANT",
@@ -606,9 +606,9 @@
     {
      "text": "The giant squid has some of the largest eyes in the animal kingdom, up to about the size of a dinner plate, perhaps to spot the faint glow of an approaching sperm whale.",
      "media": [
-      "giant squid Architeuthis",
-      "squid",
-      "video:squid"
+      "video:squid",
+      "video:squid underwater",
+      "video:deep sea"
      ],
      "callout": [
       "EYES THE SIZE",
@@ -649,9 +649,9 @@
     {
      "text": "But many are in trouble. Overfishing, bycatch, pollution and the shark fin trade have caused steep declines in many shark populations around the world.",
      "media": [
-      "shark fishing bycatch",
-      "blue shark",
-      "oceanic whitetip shark"
+      "video:blue shark",
+      "oceanic whitetip shark",
+      "blue shark"
      ],
      "callout": [
       "SHARKS IN",
@@ -661,8 +661,8 @@
     {
      "text": "Today, more than a third of all shark and ray species are threatened with extinction, mostly because of overfishing.",
      "media": [
-      "shark",
       "video:shark",
+      "video:reef shark",
       "blue shark"
      ],
      "callout": [

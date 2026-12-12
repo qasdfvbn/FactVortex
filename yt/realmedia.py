@@ -41,7 +41,9 @@ BAD_CATS = re.compile(r"(Terra X|ZDF|Statues|Sculptures|Hunting trophies|Biodive
 EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
                    r"meeting|speaks|speech|lecture|exhibit|audience|students|workshop|mockup|model of)\b", re.I)
 ZOO = re.compile(r"(\bzoos?\b|zoolog|tierpark|tiergarten|dierenpark|captiv|enclosure|safari park|wildlife park|"
-                 r"\bpark zoo|menagerie|circus|sanctuary|rehabilitat|working with wildlife|breeding cent|wildlife cent|\bpet\b|disney|animal kingdom|feeding the|hand[- ]?fed|petting|"
+                 r"\bpark zoo|menagerie|circus|sea ?world|marineland|loro parque|aquarium|oceanarium|burning man|shark island|"
+                 r"harbou?r|iziko|jaws of|fisherm[ae]n|fishing|caught|\bcatch\b|market|dried|wind ?surf\w*|surf(er|ing)|"
+                 r"kite|tourists?|sanctuary|rehabilitat|working with wildlife|breeding cent|wildlife cent|\bpet\b|disney|animal kingdom|feeding the|hand[- ]?fed|petting|"
                  r"\bstreets?\b|\bst\b|avenue|avenida|\broads?\b|highway|\bcity\b|downtown|traffic|scooter|\bcars?\b|"
                  r"\bbus\b|building|zebra crossings?|pedestrian|market|statues?|sculptures?|monuments?)", re.I)
 NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lion dance|lion statue|tiger|lynx|lemur|puma|cougar", re.I),
@@ -151,6 +153,10 @@ def commons(query, limit=25, landscape=False, video=False):
             continue
         if landscape and ZOO.search(title + " " + cats):   # documentaries: wild animals only
             continue
+        if SHOW.search(title + " " + cats):                 # no marine-park shows anywhere
+            continue
+        if not species_ok(query, title + " " + cats):
+            continue
         out.append({"url": ii["url"] if video else (ii.get("thumburl") or ii["url"]), "page": ii.get("descriptionurl", ""),
                     "kind": "video" if video else "photo",
                     "title": title.replace("File:", ""), "author": _clean((md.get("Artist") or {}).get("value")) or "unknown",
@@ -229,7 +235,8 @@ BAD_TAGS = re.compile(r"\b(animation|animated|cartoon|anime|3d|render(ing)?|cgi|
                       r"artificial intelligence|midjourney|stable diffusion|illustration|motion graphics?|"
                       r"loop(able)?|vj|abstract|background|particles?|fractal|digital|virtual|game|toy|plush|"
                       r"zoo|captivity|captive|falconry|enclosure|cage|aquarium|exhibit|visitors?|hoop|training|tricks?|"
-                      r"performance|show|dolphinarium|marine park|sea ?world|pool|circus|statue|sculpture|drawing|painting)\b", re.I)
+                      r"performance|show|dolphinarium|marine park|sea ?world|pool|fishing|fisherm[ae]n|caught|angling|"
+                      r"surf(er|ing)|wind ?surf\w*|kite ?surf\w*|tourists?|circus|statue|sculpture|drawing|painting)\b", re.I)
 LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus": "leopard",
          "crocuta crocuta": "hyena", "lycaon pictus": "african wild dog", "crocodylus niloticus": "crocodile",
          "syncerus caffer": "buffalo", "orcinus orca": "orca", "carcharodon carcharias": "white shark",
@@ -317,6 +324,21 @@ SPECIES = {"great white shark": "white shark", "white shark": "white shark", "ti
            "wild dog": "african wild dog", "painted dog": "african wild dog", "snow leopard": "snow leopard",
            "polar bear": "polar bear", "brown bear": "brown bear", "grizzly": "grizzly bear", "giant squid": "giant squid",
            "manta": "manta ray", "sea otter": "sea otter", "sea turtle": "sea turtle", "green turtle": "sea turtle"}
+
+
+SHOW = re.compile(r"sea ?world|marineland|loro parque|dolphinarium|circus|\bshow\b", re.I)
+
+
+def species_ok(query, hay):
+    """A two-word species ("tiger shark", "white shark", "emperor penguin") must be named as such
+    (or by its scientific name): no sand tiger shark for a great white, no reef shark at Tiger Beach."""
+    sp = subject_of(query)
+    if " " not in sp:
+        return True
+    h = hay.lower()
+    if sp in h or sp.replace(" ", "") in h.replace(" ", ""):
+        return True
+    return any(k in h for k, v in LATIN.items() if v == sp)
 
 
 def subject_of(term):
