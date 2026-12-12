@@ -1,0 +1,53 @@
+name: Real-photo Short test render (no upload)
+
+# Renders queue Shorts with real licensed photos (NASA / Wikimedia Commons) on a development
+# branch. Never uploads: dry-run only. Frames, credits and QC go to branch real-previews.
+on:
+  push:
+    branches: [feature/real-media]
+    paths: ["yt/**", "content/media_plan.json", ".github/workflows/realmedia-test.yml"]
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "space-separated queue ids"
+        default: "037-immortal-jellyfish 067-olympus-mons 075-peregrine-falcon"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: realmedia-test
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      IDS: ${{ inputs.ids || '037-immortal-jellyfish 067-olympus-mons 075-peregrine-falcon' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng && pip install -q -r requirements.txt -r requirements-studio.txt
+      - name: Render (dry run, nothing published)
+        run: |
+          for id in $IDS; do
+            python -m yt.run --id "$id" --dry-run --platforms youtube || echo "::warning::$id failed"
+          done
+      - name: Previews (branch real-previews)
+        if: always()
+        run: |
+          mkdir -p /tmp/pv
+          for id in $IDS; do
+            d=output/$id; p=/tmp/pv/$id; mkdir -p $p
+            cp $d/meta.json $d/qc.md $d/photos/credits.json $p/ 2>/dev/null || true
+            v=$d/video.mp4; [ -f $v ] || continue
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $v); echo "$dur" > $p/duration.txt
+            for f in $(seq 0.04 0.08 0.99); do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i $v -frames:v 1 -vf scale=540:-2 $p/f_$f.jpg; done
+            ls $d/photos/*.jpg 2>/dev/null | while read j; do convert "$j" -resize 400x400 "$p/src_$(basename $j)" 2>/dev/null || cp "$j" $p/; done
+          done
+          cd /tmp/pv && git init -q -b real-previews && git add -A
+          git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "real-media preview ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" real-previews

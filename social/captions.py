@@ -34,7 +34,9 @@ def instagram(script) -> str:
     body = _first_sentences(script.get("description") or script.get("narration", ""))
     tags = hashtags(script, 6, ("#ScienceFacts", "#DidYouKnow"))
     cta = f"Follow {HANDLE} for one mind-blowing fact every day. Save this one for later."
-    return f"{hook} 🤯\n\n{body}\n\n{cta}\n\n{' '.join(tags)}"[:IG_MAX]
+    cred = f"\n\n{script['_photo_credits']}" if script.get("_photo_credits") else ""
+    head = f"{hook} 🤯\n\n{body}\n\n{cta}\n\n{' '.join(tags)}"
+    return (head[:IG_MAX - len(cred)] + cred)[:IG_MAX]
 
 
 def facebook(script) -> str:
@@ -42,7 +44,8 @@ def facebook(script) -> str:
     body = _first_sentences(script.get("description") or script.get("narration", ""), 3, 400)
     q = script.get("question") or f"Had you heard this before? Which {topic(script)} fact should we cover next?"
     tags = hashtags(script, 3, ("#ScienceFacts",))
-    return f"{title}\n\n{body}\n\n{q}\n\n{' '.join(tags)}"[:FB_MAX]
+    cred = f"\n\n{script['_photo_credits']}" if script.get("_photo_credits") else ""
+    return (f"{title}\n\n{body}\n\n{q}\n\n{' '.join(tags)}" + cred)[:FB_MAX]
 
 
 def youtube(meta) -> dict:

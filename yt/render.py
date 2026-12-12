@@ -60,6 +60,20 @@ def caption_chunks(words, max_words=3):
     return chunks
 
 
+def grade_photo(img):
+    """Gentle filmic look for real photos: lifted contrast, slightly warm highlights, vignette."""
+    import numpy as np
+    a = np.asarray(img).astype(np.float32) / 255.0
+    a = a * a * (3 - 2 * a) * 0.35 + a * 0.65           # soft S-curve
+    a[..., 0] *= 1.03
+    a[..., 2] *= 0.98
+    h, w = a.shape[:2]
+    yy, xx = np.mgrid[0:h, 0:w]
+    r = ((xx - w / 2) / (w / 2)) ** 2 + ((yy - h * 0.45) / (h / 2)) ** 2
+    a *= (1 - 0.28 * np.clip(r - 0.35, 0, 1))[..., None]
+    return Image.fromarray((np.clip(a, 0, 1) * 255).astype("uint8"))
+
+
 # --------------------------------------------------------------- drawing ----
 class Renderer:
     def __init__(self, cfg, script, words, duration, palette_idx=0, scenes=None):
@@ -76,22 +90,13 @@ class Renderer:
         ends = [b["start"] for b in self.beats[1:]] + [duration + 0.6]
         for b, e in zip(self.beats, ends):
             b["end"] = e
-        # scene illustrations, pre-scaled with 20% margin for the Ken Burns move
+        # scene images (one or more shots per beat), pre-scaled with 20% margin for the Ken Burns move
+        self.photo = bool(script.get("_real_media"))
         self.scenes = []
-        for path in (scenes or [None] * len(self.beats)):
-            img = None
-            if path:
-                try:
-                    src = Image.open(path).convert("RGB")
-                    bw, bh = int(self.W * 1.2), int(self.H * 1.2)
-                    sc = max(bw / src.width, bh / src.height)
-                    src = src.resize((int(src.width * sc) + 1, int(src.height * sc) + 1),
-                                     Image.LANCZOS)
-                    l, t = (src.width - bw) // 2, (src.height - bh) // 2
-                    img = src.crop((l, t, l + bw, t + bh))
-                except Exception:
-                    img = None
-            self.scenes.append(img)
+        for item in (scenes or [None] * len(self.beats)):
+            paths = item if isinstance(item, (list, tuple)) else [item]
+            imgs = [im for im in (self._load_scene(p) for p in paths if p) if im is not None]
+            self.scenes.append(imgs or None)
         self.has_scenes = any(self.scenes)
         shade = Image.new("L", (1, self.H))
         for y in range(self.H):
@@ -109,6 +114,20 @@ class Renderer:
         rnd = random.Random(script.get("id", "x"))
         self.particles = [(rnd.uniform(0, self.W), rnd.uniform(0, self.H),
                            rnd.uniform(1, 3.5), rnd.uniform(10, 45)) for _ in range(90)]
+
+    def _load_scene(self, path):
+        try:
+            src = Image.open(path).convert("RGB")
+        except Exception:
+            return None
+        bw, bh = int(self.W * 1.2), int(self.H * 1.2)
+        sc = max(bw / src.width, bh / src.height)
+        src = src.resize((int(src.width * sc) + 1, int(src.height * sc) + 1), Image.LANCZOS)
+        l, t = (src.width - bw) // 2, (src.height - bh) // 2
+        img = src.crop((l, t, l + bw, t + bh))
+        if self.photo:
+            img = grade_photo(img)
+        return img
 
     def _background(self, inner, outer):
         return brand.radial_background(self.W, self.H, inner=inner, outer=outer,
@@ -128,16 +147,31 @@ class Renderer:
                 cur = k
         return cur
 
-    def _scene_frame(self, k, t):
-        """Ken Burns move inside the beat: alternate zoom-in / zoom-out and pan direction."""
+    def _shot(self, k, t):
+        """(beat k shot index, shot start, shot end) at time t."""
         b = self.beats[k]
-        u = min(1.0, max(0.0, (t - b["start"]) / max(0.5, b["end"] - b["start"])))
+        n = len(self.scenes[k])
+        span = (b["end"] - b["start"]) / n
+        j = min(n - 1, max(0, int((t - b["start"]) / max(0.01, span))))
+        return j, b["start"] + j * span, b["start"] + (j + 1) * span
+
+    def _scene_frame(self, k, t, j=None):
+        """Ken Burns move inside the shot: alternate zoom-in / zoom-out and pan direction."""
+        if j is None:
+            j, s0, s1 = self._shot(k, t)
+        else:
+            b = self.beats[k]
+            span = (b["end"] - b["start"]) / len(self.scenes[k])
+            s0, s1 = b["start"] + j * span, b["start"] + (j + 1) * span
+        u = min(1.0, max(0.0, (t - s0) / max(0.5, s1 - s0)))
         u = u * u * (3 - 2 * u)  # smoothstep
-        zin = k % 2 == 0
-        s = 1.0 + 0.16 * ((1 - u) if zin else u)  # crop factor 1.16 -> 1.0 (zoom in)
-        src = self.scenes[k]
+        idx = k * 2 + j
+        zin = idx % 2 == 0
+        amp = 0.12 if self.photo else 0.16
+        s = 1.0 + amp * ((1 - u) if zin else u)  # crop factor 1+amp -> 1.0 (zoom in)
+        src = self.scenes[k][j]
         cw, ch = src.width / 1.2 * s, src.height / 1.2 * s
-        dx = (src.width - cw) * (0.5 + (0.35 if k % 4 < 2 else -0.35) * (u - 0.5))
+        dx = (src.width - cw) * (0.5 + (0.35 if idx % 4 < 2 else -0.35) * (u - 0.5))
         dy = (src.height - ch) * (0.5 + 0.25 * (0.5 - u))
         return src.resize((self.W, self.H), Image.BILINEAR,
                           box=(dx, dy, dx + cw, dy + ch)).convert("RGBA")
@@ -146,14 +180,21 @@ class Renderer:
         W, H = self.W, self.H
         k0 = self._beat_at(t)
         if self.has_scenes and self.scenes[k0] is not None:
-            img = self._scene_frame(k0, t)
-            since0 = t - self.beats[k0]["start"]
-            # crossfade from the previous scene
-            if k0 > 0 and since0 < 0.3 and self.scenes[k0 - 1] is not None:
-                prev = self._scene_frame(k0 - 1, t)
-                img = Image.blend(prev, img, since0 / 0.3)
+            j, s0, _ = self._shot(k0, t)
+            img = self._scene_frame(k0, t, j)
+            since0 = t - s0
+            fade = 0.4 if self.photo else 0.3
+            # crossfade from the previous shot (same beat) or the previous beat's last shot
+            prev = None
+            if since0 < fade:
+                if j > 0:
+                    prev = self._scene_frame(k0, t, j - 1)
+                elif k0 > 0 and self.scenes[k0 - 1] is not None:
+                    prev = self._scene_frame(k0 - 1, t, len(self.scenes[k0 - 1]) - 1)
+            if prev is not None:
+                img = Image.blend(prev, img, since0 / fade)
             img.alpha_composite(self.shade)
-            if k0 > 0 and since0 < 0.12:  # quick flash on the cut
+            if not self.photo and k0 > 0 and j == 0 and since0 < 0.12:  # quick flash on the cut
                 img = Image.blend(img, Image.new("RGBA", (W, H), (255, 255, 255, 255)),
                                   0.35 * (1 - since0 / 0.12))
             d = ImageDraw.Draw(img)
@@ -166,8 +207,6 @@ class Renderer:
             d.ellipse([x - r, yy - r, x + r, yy + r], fill=(255, 255, 255, 120))
         # rotating vortex, gently breathing
         k = self._beat_at(t)
-        beat = self.beats[k]
-        since = t - beat["start"]
         scale = 1.0 + 0.04 * math.sin(t * 1.3)
         vx = self.vortex_frames[int(t * 22 / 2) % len(self.vortex_frames)]
         s = int(1300 * scale)

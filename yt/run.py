@@ -16,7 +16,7 @@ import os
 import shutil
 from pathlib import Path
 
-from . import metadata, sound, tts, visuals
+from . import metadata, realmedia, sound, tts, visuals
 from .render import mix_audio, render_video
 from .thumbnail import make_thumbnail
 
@@ -117,11 +117,20 @@ def make(path: Path):
     starts = [b["start"] for b in map_beats(script["beats"], words)]
     mix_audio(out / "voice.mp3", out / "sfx" / "bed.wav", sfx, starts, out / "mix.m4a")
 
-    scenes = visuals.make_scenes(script, out / "scenes")
+    scenes, credits = (None, [])
+    if realmedia.plan_for(script):
+        scenes, credits = realmedia.make_scenes(script, out / "photos")
+        if scenes:
+            script["_real_media"] = True
+            print(f"[media] real photos: {sum(map(len, scenes))} shots, {len(credits)} credited")
+    if not scenes:
+        scenes = visuals.make_scenes(script, out / "scenes")
     palette = sum(map(ord, script["id"]))
     render_video(cfg, script, words, dur, out / "mix.m4a", out / "video.mp4", palette, scenes)
     make_thumbnail(script.get("thumbnail_text", ["FACT"]), out / "thumbnail.png")
     meta = metadata.build(script)
+    if script.get("_real_media") and credits:
+        meta["description"] = (meta["description"] + "\n\n" + realmedia.credit_lines(credits))[:4900]
     (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
     print("[done]", out / "video.mp4")
     return out, meta
@@ -170,6 +179,9 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
     from .upload import upload
     script = json.loads(script_path.read_text())
     vid, video = script["id"], out / "video.mp4"
+    cred = out / "photos" / "credits.json"
+    if cred.exists():
+        script["_photo_credits"] = realmedia.short_credits(json.loads(cred.read_text()))
     results, yt_ok = {}, True
     if "youtube" in plats and not dry_run:
         try:
