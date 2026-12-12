@@ -1,0 +1,25 @@
+{
+ "shorts_utc": [
+  "00:40",
+  "02:40",
+  "15:40",
+  "18:40",
+  "22:40"
+ ],
+ "documentary_utc": "15:10",
+ "documentary_days": [
+  3,
+  6
+ ],
+ "auto": true,
+ "explore_slot": "02:40",
+ "note": "Times in UTC. growth/timing.py may move the weakest slot (one change per week, needs 25+ videos measured at 24h). Edit by hand to override; set auto=false to freeze.",
+ "changes": [
+  {
+   "at": "2026-12-12T11:30Z",
+   "from": "12:40,21:40",
+   "to": "02:40,22:40",
+   "why": "first data: the 3 videos published at 00:40 UTC (7:40 PM US Eastern) got 193-916 YouTube views at 6h; the 5 published at other slots got 3-8. Two weak daytime slots move into the US evening window; 15:40 and 18:40 stay as daytime controls. Preliminary (8 videos), re-checked weekly."
+  }
+ ]
+}

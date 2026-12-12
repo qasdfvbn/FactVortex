@@ -36,6 +36,8 @@ jobs:
       REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # always the latest schedule.json
       - name: Catch-up Short
         if: github.event_name == 'push' || inputs.catchup
         run: |
@@ -46,15 +48,23 @@ jobs:
         id: wait
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
-          import datetime as dt, time
+          import datetime as dt, json, time
           now = dt.datetime.now(dt.timezone.utc)
+          # publishing times live in schedule.json (UTC); defaults if the file is missing or broken
+          try:
+              sc = json.load(open("schedule.json"))
+              shorts = [tuple(map(int, x.split(":"))) for x in sc["shorts_utc"]]
+              doc = tuple(map(int, sc.get("documentary_utc", "15:10").split(":")))
+              doc_days = sc.get("documentary_days", [3, 6])
+          except Exception:
+              shorts, doc, doc_days = [(0, 40), (12, 40), (15, 40), (18, 40), (21, 40)], (15, 10), [3, 6]
           slots = []
           for d in range(0, 3):
               day = (now + dt.timedelta(days=d)).date()
-              for h in (0, 12, 15, 18, 21):
-                  slots.append((dt.datetime(day.year, day.month, day.day, h, 40, tzinfo=dt.timezone.utc), "short"))
-              if day.weekday() in (3, 6):  # Thursday, Sunday
-                  slots.append((dt.datetime(day.year, day.month, day.day, 15, 10, tzinfo=dt.timezone.utc), "documentary"))
+              for h, m in shorts:
+                  slots.append((dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc), "short"))
+              if day.weekday() in doc_days:  # Thursday, Sunday by default
+                  slots.append((dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc), "documentary"))
           t, kind = min((s for s in slots if s[0] > now + dt.timedelta(seconds=60)), key=lambda s: s[0])
           wait = (t - now).total_seconds()
           limit = 5 * 3600

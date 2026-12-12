@@ -65,6 +65,13 @@ jobs:
             ( cd data && git add -A && if ! git diff --cached --quiet; then
                 git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "analytics $(date -u +%FT%H:%MZ)"
                 git push -q origin HEAD:growth-data || echo "::warning::data push failed"; fi )
+            if [ "${GITHUB_REF_NAME}" = main ] && python3 -c "import json,sys;sys.exit(0 if json.load(open('schedule.json')).get('auto') else 1)" 2>/dev/null; then
+              python -m growth.timing --data data --apply | grep "\[timing\]" || true
+              if ! git diff --quiet -- schedule.json; then
+                git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "Schedule: weekly timing optimisation" -- schedule.json
+                git pull -q --rebase origin main && git push -q origin HEAD:main || echo "::warning::schedule push failed"
+              fi
+            fi
             [ "$LOOP" = yes ] && [ $(( $(date +%s) + 3600 )) -lt $end ] || break
             sleep 3600
           done

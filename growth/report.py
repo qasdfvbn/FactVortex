@@ -170,6 +170,13 @@ def publish_errors(state_path=ROOT / "content/publish_state.json"):
     return {"platform_failures": out, "failed_scripts": failed}
 
 
+def _slots():
+    try:
+        return sorted(json.loads((ROOT / "schedule.json").read_text())["shorts_utc"])
+    except Exception:
+        return SLOTS_UTC
+
+
 def content_plan(days=7, now=None):
     """Upcoming slots filled in queue order (the real publisher order), documentaries, and
     research ideas. The plan reads the queue; it never reorders or edits it."""
@@ -180,7 +187,7 @@ def content_plan(days=7, now=None):
     slots, qi = [], 0
     for d in range(days):
         day = (now + timedelta(days=d)).date()
-        for s in SLOTS_UTC:
+        for s in _slots():
             hh, mm = map(int, s.split(":"))
             when = datetime(day.year, day.month, day.day, hh, mm, tzinfo=timezone.utc)
             if when <= now:
