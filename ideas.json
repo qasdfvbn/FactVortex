@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:12Z",
+ "generated": "2026-12-12T10:49Z",
  "ideas": [
   {
    "category": "brain",
@@ -1362,12 +1362,12 @@
    ],
    "scenes": [],
    "interest_note": "19136/day on Wikipedia, momentum x1.0",
-   "similar_to": "queue/007-cleopatra-moon",
+   "similar_to": "done/007-cleopatra-moon",
    "series": null,
    "eligible": false,
    "blocked_by": [
     "fact not verified",
-    "too close to queue/007-cleopatra-moon"
+    "too close to done/007-cleopatra-moon"
    ]
   },
   {
@@ -1564,7 +1564,7 @@
    ],
    "scenes": [],
    "interest_note": "619/day on Wikipedia, momentum x1.12",
-   "similar_to": "queue/007-cleopatra-moon",
+   "similar_to": "done/007-cleopatra-moon",
    "series": null,
    "eligible": false,
    "blocked_by": [
@@ -2069,25 +2069,49 @@
   },
   {
    "source": "physorg",
-   "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
-   "link": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
-   "category": "survival"
+   "title": "Wisdom, believed to be the world's oldest wild bird, spotted by biologist on Hawaiian island",
+   "link": "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html",
+   "category": "animals"
   },
   {
    "source": "google_trends",
    "geo": "US",
-   "query": "technology news",
-   "traffic": 500,
+   "query": "broadcom stock",
+   "traffic": 100,
    "category": "technology",
-   "context": "The market is starting to separate the AI winners from the losers Nscale Pauses Work on Anthropic Data Center After Cash Crunch Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing"
+   "context": "Broadcom's mystery AI chip customer could be SpaceX, analysts say Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise"
+  },
+  {
+   "source": "google_trends",
+   "geo": "US",
+   "query": "jen affleck",
+   "traffic": 100,
+   "category": "space",
+   "context": "Mormon Wives’ Jen Affleck Welcomes Baby No. 4 amid Divorce from Ex Zac (Exclusive) Jen Affleck's Ex Zac Affleck Shares Message to Baby Girl on Life Being \"Different\" Amid Divorce ‘Mormon Wives’ star gives birth to 4th child amid divorce from husband"
+  },
+  {
+   "source": "google_trends",
+   "geo": "US",
+   "query": "amazing race 2026",
+   "traffic": 100,
+   "category": "mysteries",
+   "context": "'The Amazing Race': Conner & Garrett Explain Puzzle Disaster Who Won ‘The Amazing Race’ 2026? Season 39 Winners Revealed During Season Finale! (Spoilers) Who Won 'The Amazing Race 39'? A Shocking Final Mistake Leads to a Come-From-Behind Victory (Spoilers)"
   },
   {
    "source": "google_trends",
    "geo": "GB",
-   "query": "mark labbett defends paul sinha",
+   "query": "j. p. mcmanus",
    "traffic": 100,
-   "category": "space",
-   "context": "The Chase icon defends co-star from fans’ complaints amid ‘medical condition’ The Chase's Mark Labbett hits back at viewers for criticising Paul Sinha's 'slow' answers amid his Parkinson's battle The Chase star explains why colleague ‘runs out of steam’ on the show"
+   "category": "brain",
+   "context": "JP McManus retains right to live in house on Martinstown Stud estate for life after wife transfers ownership to son JP McManus retains right to live in house on Martinstown Stud estate for life after wife transfers ownership to son 'I had tears in my eyes from two out' - meet the 13-strong syndicate"
+  },
+  {
+   "source": "google_trends",
+   "geo": "GB",
+   "query": "bbl",
+   "traffic": 100,
+   "category": "history",
+   "context": "Big Bash meets big business in the land of Whistle Podu Big Bash first for Marsh, Lynn as league makes history in Chennai The BBL comes to Chennai, where Australian cricket has found itself before"
   },
   {
    "source": "google_trends",
@@ -2108,54 +2132,29 @@
   {
    "source": "google_trends",
    "geo": "AU",
-   "query": "icc cwc qualifiers playoff",
-   "traffic": 200,
-   "category": "space",
-   "context": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - 15th Match - Uganda vs Kuwait and 16th Match - UAE vs Italy - 13th December 2026 ITA 112 vs NAM 271/4 (Jonty Webb 6(21) ) | Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, b"
-  },
-  {
-   "source": "google_trends",
-   "geo": "AU",
-   "query": "south africa vs india",
-   "traffic": 200,
-   "category": "mysteries",
-   "context": "Harmanpreet and a Test century that was worth the wait Balance, nuance, mystery and a lot to play for South Africa fight after India take massive lead"
-  },
-  {
-   "source": "google_trends",
-   "geo": "AU",
-   "query": "central coast mariners vs brisbane roar standings",
-   "traffic": 2000,
-   "category": "space",
-   "context": "Roar extend unbeaten start amid more Mariners misery Roar star warns of Mariners ambush Tom Aldred | Post-Match Interview | Central Coast Mariners v Brisbane Roar | A-League Men | 13 Dec 2026"
+   "query": "jane seymour",
+   "traffic": 100,
+   "category": "psychology",
+   "context": "Jane Seymour Shares Heartfelt Message About ‘Dr. Quinn’ Costar Joe Lando on His 65th Birthday Jane Seymour Shares Sweet Memory with Fifi the Dog on the Set of “Dr. Quinn, Medicine Woman” 31 Years Later"
   }
  ],
  "leads_by_category": {
   "strange_science": 10,
-  "animals": 2,
-  "space": 13,
+  "animals": 3,
+  "space": 11,
   "human_body": 6,
   "ocean": 3,
-  "psychology": 2,
-  "brain": 1,
-  "history": 0,
+  "psychology": 3,
+  "brain": 2,
+  "history": 1,
   "technology": 5,
   "ancient": 1,
   "extreme_nature": 1,
   "mysteries": 1,
-  "survival": 2,
+  "survival": 1,
   "never_knew": 0
  },
  "queue_hook_audit": [
-  {
-   "id": "007-cleopatra-moon",
-   "hook": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
-   "score": 9,
-   "notes": [
-    "first sentence too long"
-   ],
-   "suggestion": "Cleopatra lived closer to the Moon landing than the pyramids."
-  },
   {
    "id": "008-neutron-star-spoon",
    "hook": "A single teaspoon of a neutron star would weigh about a billion tons.",

@@ -1,4 +1,4 @@
-# Idea report — 2026-12-12T09:12Z
+# Idea report — 2026-12-12T10:49Z
 
 Ideas scored: 43 · eligible (verified + original + strong hook): 4
 Sources reachable: google_trends, science_news, wikipedia
@@ -41,7 +41,7 @@ Sources reachable: google_trends, science_news, wikipedia
 - **Honey Never Spoils** (48): fact not verified; too close to done/004-honey-never-spoils — only 14% of key words found in source
 - **Your Gut Has Its Own Nervous System** (47): no strong honest hook — 0 number(s) and 50% key words match
 - **The Doorway Effect** (47): fact not verified — only 0% of key words found in source
-- **Cleopatra and the Pyramids** (47): fact not verified; too close to queue/007-cleopatra-moon — only 22% of key words found in source
+- **Cleopatra and the Pyramids** (47): fact not verified; too close to done/007-cleopatra-moon — only 22% of key words found in source
 - **Glass Is Not a Slow Liquid** (47): fact not verified; too close to queue/070-glass-myth — only 27% of key words found in source
 - **Wood Frogs Freeze Solid** (46): fact not verified — only 20% of key words found in source
 - **The Immortal Jellyfish** (46): too close to queue/037-immortal-jellyfish — 0 number(s) and 50% key words match
@@ -87,9 +87,8 @@ Sources reachable: google_trends, science_news, wikipedia
 - [sciencedaily] Nuclear fusion breakthrough could help unlock the power of the Sun on Earth → strange_science
 - [sciencedaily] The Sun contains 55% more silver than we thought, solving a cosmic mystery → space
 
-## Queue hook audit: 19 weak of 71
+## Queue hook audit: 18 weak of 70
 
-- 007-cleopatra-moon (9): “Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.” → “Cleopatra lived closer to the Moon landing than the pyramids.” first sentence too long
 - 008-neutron-star-spoon (6): “A single teaspoon of a neutron star would weigh about a billion tons.” → “A teaspoon of this star weighs a billion tons.” first sentence too long
 - 013-lightning-hotter-sun (9): “A bolt of lightning is about five times hotter than the surface of the Sun.” → “Lightning is hotter than the Sun.” first sentence too long
 - 020-pistol-shrimp (6): “This tiny shrimp can snap its claw so fast, it makes a bubble almost as hot as the surface of the Sun.” → “This shrimp's snap is almost as hot as the Sun.” first sentence too long
