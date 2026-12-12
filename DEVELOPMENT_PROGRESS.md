@@ -1,0 +1,56 @@
+# DEVELOPMENT_PROGRESS — FactVortex
+
+The running record of tasks, progress, problems and tests. A new session reads this first and
+continues from "Next". Times are UTC. Never put secrets, tokens or private analytics in this file
+(the repository is public).
+
+## Live publishing (must keep working)
+- `slot-clock.yml` reads `schedule.json` from main: Shorts 00:40, 02:40, 15:40, 18:40, 22:40;
+  a documentary at 20:10 every 2 days from 2026-12-12 (`make-documentary.yml -f upload=true`).
+- `publishing.json`: all flags on (YouTube, Instagram, Facebook Shorts; YouTube documentaries).
+- Duplicate protection: `content/done/`, `is_repeat()` topic check, per-platform publish state.
+- Rollback: every change lands on main as a `--no-ff` merge commit; `git revert -m 1 <merge>`
+  undoes one feature without touching the rest.
+
+## Engines
+| Part | File | State |
+|---|---|---|
+| Real-footage Shorts | `yt/realmedia.py` (sources, accuracy filters, tracking), `yt/render.py` (editing, grade, captions) | default for every Short since 2026-12-12 |
+| Real-footage documentaries | `studio/realdoc.py` | live; QC gate 480-600 s, upload refused on QC fail or robotic voice |
+| Sound | `studio/audio.py` (`VOICE_CHAIN`, `BED_CHAIN`, `DUCK`) | voice cleaned; music + ambience ducked |
+| Animated Shorts | `studio/` kit engine, `yt/visuals.py` | emergency fallback only |
+| QC | `studio/qc.py`, `yt/run.py quality_gate` | black frames, duration, loudness, voice engine |
+
+## Done (with test evidence)
+- 2026-12-12 Pixabay video source + accuracy filters (species words, tag position, negative
+  terms, captivity/show filters). Savanna documentary: QC PASS, 89.9% video shots (run 49012618640).
+- 2026-12-12 Documentary length gate 480-600 s, full-video artifacts (30 days), daily pre-test
+  of the next documentary (`doc-pretest.yml`, 09:17).
+- 2026-12-12 Narration safeguards: edge-tts retries; a robotic (espeak) narration is never published.
+- 2026-12-12 Clear narration mix: speech-band voice-to-background 12 -> 28 dB, below 300 Hz
+  0-8 -> 19 dB (measured on a test mix). Merged 3a43723.
+- 2026-12-12 Every Short uses the real-footage engine (next real script on failure; the animated
+  engine only as an emergency fallback). Merged 3a43723.
+
+## In progress
+- Shorts engine v2 (`feature/shorts-real`): subject tracking + auto reframing, slow motion,
+  cut every ~2.4 s, strongest shot first, push-in transitions, loop ending, colour correction,
+  fact cards with count-up, karaoke captions with highlights. 10-Short test: run 49020277641.
+- Documentary cold open (3 later-chapter clips in the first 5 s): on `feature/space-doc`.
+- Documentary 05 (planets) fixes: no near-black clips, Content-Length size check (NASA speed):
+  run 49016740377. Documentary 06 (ocean) accuracy fixes: run 49016772865.
+- Actions on Node 24 (`chore/actions-node24`): dry-run test 49020394945.
+
+## Next
+1. Script engine: hook / open loop / rehook / payoff / CTA structure checks for new scripts.
+2. Content inventory: 100 Short ideas, 70 ready Short scripts, 15 documentary ideas,
+   8 documentary scripts (14 days of publishing in stock).
+3. Trend discovery from official, free sources only; growth engine from the platforms' official
+   analytics (same-age comparisons, minimum sample sizes).
+4. Thumbnails/SEO, Shorts -> related documentary links (supported platform features only).
+5. Private admin dashboard (not on public GitHub Pages).
+
+## Known problems
+- Some portrait dolphin/bird shots can still show mostly water/sky when the subject is tiny.
+- Space Shorts have few real NASA videos for some topics (photos are used instead: accuracy first).
+- GitHub job logs are unavailable until a job completes.

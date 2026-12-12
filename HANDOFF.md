@@ -1,5 +1,8 @@
 # HANDOFF — where the work stands (read this first in a new session)
 
+> Current state, tasks and test results: see **DEVELOPMENT_PROGRESS.md** (kept up to date).
+> The sections below are older notes; the schedule is in `schedule.json`.
+
 ## Live automation (GitHub Actions, no Claude session needed)
 - `publishing.json`: shorts=true, documentaries=true (owner approved 2026-12-11).
 - `make-video.yml`: 5 Shorts/day at 12:40, 15:40, 18:40, 21:40, 00:40 UTC.
