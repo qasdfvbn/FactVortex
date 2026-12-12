@@ -14,9 +14,13 @@ on:
         description: "Upload to YouTube (only if QC passes)"
         type: boolean
         default: false
+      publish_at:
+        description: "Public release time, UTC ISO (e.g. 2026-12-14T20:10:00Z): uploaded private and scheduled; blank = public now"
+        required: false
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: make-video   # shares the slot with Shorts so uploads never overlap
@@ -26,8 +30,10 @@ jobs:
   make:
     runs-on: ubuntu-latest
     timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: pick
         run: |
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['documentaries']).lower())")
@@ -41,28 +47,66 @@ jobs:
           go=true
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$on" != "true" ]; then go=false; echo "Documentary publishing paused (publishing.json)"; fi
           if [ -z "$doc" ]; then go=false; echo "No unpublished documentary"; fi
+          # one documentary per release: an earlier successful upload run for the same day means
+          # this run is a duplicate (a restarted clock, a manual click): never publish twice
+          if [ "$go" = true ] && [ -z "${{ inputs.doc }}" ] && { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.upload }}" = "true" ]; }; then
+            day=$(date -u +%F); [ -n "${{ inputs.publish_at }}" ] && day=$(echo "${{ inputs.publish_at }}" | cut -c1-10)
+            prev=$(gh api "repos/${{ github.repository }}/actions/workflows/make-documentary.yml/runs?per_page=20" \
+              --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.conclusion == \"success\" or .status == \"in_progress\" or .status == \"queued\") | select((.display_title + \" \" + .created_at) | contains(\"$day\"))] | length" 2>/dev/null || echo 0)
+            if [ "${prev:-0}" != "0" ]; then go=false; echo "A documentary run for $day already exists: skipping (no duplicate)"; fi
+          fi
           echo "doc=$doc" >> $GITHUB_OUTPUT; echo "go=$go" >> $GITHUB_OUTPUT
       - if: steps.pick.outputs.go == 'true'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - if: steps.pick.outputs.go == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
+      - name: Find a ready, QC-passed render (today's pre-test, same code and script)
+        id: ready
+        if: steps.pick.outputs.go == 'true'
+        run: |
+          id=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "${{ steps.pick.outputs.doc }}")
+          echo "id=$id" >> $GITHUB_OUTPUT
+          since=$(date -u -d '-30 hours' +%Y-%m-%dT%H:%M:%SZ)
+          for run in $(gh api "repos/${{ github.repository }}/actions/workflows/doc-pretest.yml/runs?status=success&branch=main&per_page=5&created=>=$since" --jq '.workflow_runs[].id'); do
+            sha=$(gh api repos/${{ github.repository }}/actions/runs/$run --jq .head_sha)
+            # any change to the engines, the script or the dependencies since that render: render again
+            changed=$(gh api "repos/${{ github.repository }}/compare/$sha...${{ github.sha }}" --jq '[.files[]?.filename | select(startswith("studio/") or startswith("yt/") or startswith("requirements") or . == "${{ steps.pick.outputs.doc }}")] | length' 2>/dev/null || echo 1)
+            art=$(gh api "repos/${{ github.repository }}/actions/runs/$run/artifacts" --jq "[.artifacts[] | select(.name == \"$id-full-video\" and (.expired | not))] | length" 2>/dev/null || echo 0)
+            if [ "$changed" = 0 ] && [ "$art" != 0 ]; then echo "run=$run" >> $GITHUB_OUTPUT; echo "ready copy: pre-test run $run"; break; fi
+          done
+      - if: steps.ready.outputs.run != ''
+        uses: actions/download-artifact@v7
+        continue-on-error: true
+        with:
+          name: ${{ steps.ready.outputs.id }}-full-video
+          run-id: ${{ steps.ready.outputs.run }}
+          github-token: ${{ github.token }}
+          path: ready/${{ steps.ready.outputs.id }}
       - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
         if: steps.pick.outputs.go == 'true'
         run: |
           eng=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('engine','ocean'))" "${{ steps.pick.outputs.doc }}")
+          up="${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}"
+          if [ -n "$up" ] && [ "$eng" = real ] && [ -d "ready/${{ steps.ready.outputs.id }}" ]; then
+            # publish the pre-rendered copy; exit code 3 = not usable (nothing uploaded) -> render below
+            rc=0; python -m studio.publish_ready "${{ steps.pick.outputs.doc }}" "ready/${{ steps.ready.outputs.id }}" || rc=$?
+            if [ $rc = 0 ]; then mkdir -p output && cp -r "ready/${{ steps.ready.outputs.id }}" output/; exit 0; fi
+            [ $rc = 3 ] || exit $rc
+          fi
           mod=$([ "$eng" = kit ] && echo studio.kitdoc || { [ "$eng" = real ] && echo studio.realdoc || echo studio.doc; })
-          python -m $mod "${{ steps.pick.outputs.doc }}" ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}
+          python -m $mod "${{ steps.pick.outputs.doc }}" $up
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # real HD/4K stock video (never logged)
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}   # optional: real stock video; skipped when absent
       - name: Full video, thumbnail, description, sources and QC report (artifact, 30 days)
         if: always() && steps.pick.outputs.go == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: documentary-${{ github.run_id }}
           path: |

@@ -30,13 +30,13 @@ jobs:
       matrix:
         id: ${{ fromJSON(inputs.ids || '["075-peregrine-falcon","064-dolphin-names","041-axolotl-regeneration","061-owl-neck","072-starfish-no-blood","076-sound-in-water","068-great-red-spot","056-earth-magnetic-shield","078-earth-core-heat","060-bamboo-growth"]') }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/cache@v4
+      - uses: actions/checkout@v5
+      - uses: actions/cache@v5
         with:
           path: .cache/pixabay
           key: pixabay-${{ matrix.id }}-${{ github.run_id }}
           restore-keys: pixabay-
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt

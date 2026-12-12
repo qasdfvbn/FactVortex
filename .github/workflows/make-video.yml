@@ -22,6 +22,9 @@ on:
         description: "Render and check every platform, publish nothing"
         type: boolean
         default: false
+      slot_at:
+        description: "Publish time, UTC ISO: render + QC now, publish at this time (blank = publish when ready)"
+        required: false
 
 permissions:
   contents: write
@@ -37,7 +40,7 @@ jobs:
     outputs:
       go: ${{ steps.g.outputs.go }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: g
         run: |
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['shorts']).lower())")
@@ -46,15 +49,15 @@ jobs:
     needs: gate
     if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/cache@v4
+      - uses: actions/checkout@v5
+      - uses: actions/cache@v5
         with:
           path: .cache/pixabay
           key: pixabay-${{ github.run_id }}
           restore-keys: pixabay-
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr
@@ -71,6 +74,7 @@ jobs:
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
           META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
           GH_TOKEN: ${{ github.token }}
+          SLOT_AT: ${{ inputs.slot_at }}
       - name: Retry failed Instagram/Facebook posts (stored original MP4, failed platform only)
         if: always() && (github.event_name == 'schedule' || inputs.upload) && !inputs.dry_run
         run: |
@@ -95,7 +99,7 @@ jobs:
           cd /tmp/pv && git init -q -b previews && git add -A
           git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "preview $(basename $(dirname $v))"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" previews
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: video
           path: |

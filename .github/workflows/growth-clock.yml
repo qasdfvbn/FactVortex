@@ -40,8 +40,8 @@ jobs:
       YT_API_KEY: ${{ secrets.YT_API_KEY }}            # optional, read-only: public comments
       LOOP: ${{ github.event_name == 'workflow_dispatch' && !inputs.once && 'yes' || 'no' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -q google-api-python-client google-auth google-auth-httplib2 cryptography

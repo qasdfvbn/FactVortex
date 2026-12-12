@@ -209,6 +209,31 @@ def platforms(arg):
     return ["youtube"] + [p for p in ("instagram", "facebook") if flags.get(p)]
 
 
+def wait_for_slot(now=None, sleep=time.sleep):
+    """Shorts are produced and checked ahead of their slot (the clock starts them early with
+    SLOT_AT = the slot time, UTC ISO); the finished, QC-passed video waits here and is published
+    on every platform at the slot. Without SLOT_AT, or when the slot has passed, publish at once.
+    Returns the seconds waited."""
+    import datetime as dt
+    when = os.environ.get("SLOT_AT", "").strip()
+    if not when:
+        return 0.0
+    try:
+        t = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+    except ValueError:
+        return 0.0
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=dt.timezone.utc)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    wait = (t - now).total_seconds()
+    if wait <= 0:
+        return 0.0
+    wait = min(wait, 3 * 3600)
+    print(f"[slot] ready ahead of time: publishing at {t:%H:%M} UTC (waiting {wait / 60:.0f} min)", flush=True)
+    sleep(wait)
+    return wait
+
+
 def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> bool:
     """Upload the one rendered MP4 everywhere. Returns True when YouTube is done (or not asked)."""
     from .upload import upload
@@ -222,6 +247,8 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
     if not dry_run and eng.exists() and eng.read_text().strip() != "edge-tts":
         # robotic fallback narration is never published; the script stays queued for the next slot
         raise SystemExit("narration fell back to the robotic voice (edge-tts unreachable): not publishing")
+    if not dry_run:
+        wait_for_slot()
     if "youtube" in plats and not dry_run:
         try:
             yid = upload(video, meta, out / "thumbnail.png")
