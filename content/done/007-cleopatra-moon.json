@@ -1,0 +1,249 @@
+{
+ "id": "007-cleopatra-moon",
+ "title": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids",
+ "narration": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid. The Great Pyramid was built around 2560 BC. Cleopatra died in 30 BC. That's about 2,500 years later. The Moon landing was in 1969, about 2,000 years after her. To Cleopatra, the pyramids were already ancient ruins. History is way longer than it feels. Follow for one strange fact a day.",
+ "thumbnail_text": [
+  "CLEOPATRA",
+  "VS PYRAMIDS"
+ ],
+ "thumb_shot": 2,
+ "ambience": "air",
+ "shots": [
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "warm",
+    "range": [
+     -2600,
+     2000
+    ],
+    "view": [
+     [
+      -3500,
+      2900
+     ],
+     [
+      -3500,
+      2900
+     ]
+    ],
+    "tick": 500,
+    "stagger": 0.2,
+    "label_size": 46,
+    "events": [
+     [
+      -2560,
+      "PYRAMID",
+      "pyramid"
+     ],
+     [
+      -30,
+      "CLEOPATRA",
+      "cleopatra"
+     ],
+     [
+      1969,
+      "MOON LANDING",
+      "lander"
+     ]
+    ]
+   },
+   "cam": "push",
+   "grade": "warm",
+   "callout": [
+    "CLOSER TO",
+    "THE MOON LANDING"
+   ]
+  },
+  {
+   "scene": "history.pyramid",
+   "args": {
+    "build": [
+     0.25,
+     1.0
+    ]
+   },
+   "cam": "rise",
+   "grade": "warm",
+   "tr": "zoom",
+   "callout": [
+    "GREAT PYRAMID",
+    "~2560 BC"
+   ],
+   "labels": [
+    {
+     "at": "pyramid",
+     "text": "GIZA",
+     "side": 1,
+     "dy": -80,
+     "delay": 2.0
+    }
+   ]
+  },
+  {
+   "scene": "history.queen",
+   "args": {
+    "year": "30 BC"
+   },
+   "cam": "push",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "CLEOPATRA",
+    "DIES 30 BC"
+   ]
+  },
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "warm",
+    "range": [
+     -2600,
+     2000
+    ],
+    "view": [
+     [
+      -3500,
+      2900
+     ],
+     [
+      -3500,
+      2900
+     ]
+    ],
+    "tick": 500,
+    "stagger": 0.0,
+    "label_size": 46,
+    "events": [
+     [
+      -2560,
+      "PYRAMID",
+      "pyramid"
+     ],
+     [
+      -30,
+      "CLEOPATRA",
+      "cleopatra"
+     ],
+     [
+      1969,
+      "MOON LANDING",
+      "lander"
+     ]
+    ],
+    "span": [
+     -2560,
+     -30,
+     "~2,500 YEARS"
+    ],
+    "span_at": 0.1,
+    "alternate": false
+   },
+   "cam": "static",
+   "grade": "warm",
+   "tr": "dissolve",
+   "callout": [
+    "2,500 YEARS",
+    "LATER"
+   ]
+  },
+  {
+   "scene": "history.moon_landing",
+   "args": {
+    "year": "1969"
+   },
+   "cam": "push",
+   "grade": "space",
+   "tr": "zoom",
+   "callout": [
+    "MOON LANDING",
+    "~2,000 YRS LATER"
+   ]
+  },
+  {
+   "scene": "history.pyramid",
+   "args": {
+    "weathered": 0.9,
+    "queen": true,
+    "sunset": true,
+    "px": 160
+   },
+   "cam": "pan_r",
+   "grade": "warm",
+   "tr": "whip",
+   "callout": [
+    "ALREADY",
+    "ANCIENT RUINS"
+   ]
+  },
+  {
+   "scene": "graphics.timeline",
+   "args": {
+    "bg": "space",
+    "range": [
+     -2600,
+     2026
+    ],
+    "view": [
+     [
+      -2700,
+      2100
+     ],
+     [
+      -6000,
+      2400
+     ]
+    ],
+    "tick": 1000,
+    "stagger": 0.0,
+    "label_size": 44,
+    "events": [
+     [
+      -2560,
+      "PYRAMID",
+      "pyramid"
+     ],
+     [
+      -30,
+      "CLEOPATRA",
+      "cleopatra"
+     ],
+     [
+      1969,
+      "MOON",
+      "lander"
+     ],
+     [
+      2026,
+      "YOU",
+      "you"
+     ]
+    ],
+    "alternate": true
+   },
+   "cam": "pull",
+   "grade": "space",
+   "tr": "dissolve",
+   "callout": [
+    "HISTORY IS",
+    "LONGER THAN IT FEELS"
+   ]
+  }
+ ],
+ "description": "The Great Pyramid of Giza was completed around 2560 BC. Cleopatra VII died in 30 BC, roughly 2,500 years later, while Apollo 11 landed on the Moon in 1969, about 2,000 years after her death.\n\nCharacters are stylised illustrations; diagrams are simplified.",
+ "tags": [
+  "history",
+  "cleopatra",
+  "pyramids",
+  "moon landing",
+  "ancient egypt",
+  "facts",
+  "shorts"
+ ],
+ "hashtags": "#shorts #history #egypt",
+ "sources": [
+  "Encyclopaedia Britannica: Great Pyramid of Giza",
+  "Encyclopaedia Britannica: Cleopatra",
+  "NASA: Apollo 11 mission overview"
+ ]
+}

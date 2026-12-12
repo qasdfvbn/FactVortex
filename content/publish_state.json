@@ -66,6 +66,40 @@
    },
    "sha256": "5c6bedcedcecad51eefcae0bdb8c93447d1d3a85ce83e9dbc5afaedc0c18ca46",
    "title": "Sharks Are Older Than Trees"
+  },
+  "007-cleopatra-moon": {
+   "created": "2026-12-12T00:44:35Z",
+   "id": "007-cleopatra-moon",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids\n\nThe Great Pyramid of Giza was completed around 2560 BC. Cleopatra VII died in 30 BC, roughly 2,500 years later, while Apollo 11 landed on the Moon in 1969, about 2,000 years after her death.\n\nHad you heard this before? Which history fact should we cover next?\n\n#History #Cleopatra #Pyramids",
+     "last_attempt": "2026-12-12T00:45:11Z",
+     "post_id": "1479845780225967",
+     "status": "published",
+     "updated": "2026-12-12T00:45:42Z",
+     "url": "https://www.facebook.com/reel/1479845780225967/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids 🤯\n\nThe Great Pyramid of Giza was completed around 2560 BC. Cleopatra VII died in 30 BC, roughly 2,500 years later, while Apollo 11 landed on the Moon in 1969, about 2,000 years after her death.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#History #Cleopatra #Pyramids #MoonLanding #AncientEgypt #ScienceFacts",
+     "last_attempt": "2026-12-12T00:44:35Z",
+     "post_id": "18652565839017783",
+     "status": "published",
+     "updated": "2026-12-12T00:45:11Z",
+     "url": "https://www.instagram.com/reel/Dg1C7uhNNJ3/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-12T00:44:35Z",
+     "post_id": "wEFymAYSK_U",
+     "status": "published",
+     "updated": "2026-12-12T00:44:35Z",
+     "url": "https://youtu.be/wEFymAYSK_U"
+    }
+   },
+   "sha256": "53c23778bfc146b7669c7608975199cc2101af692c98f5a2e37bda1a09ab0f9f",
+   "title": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids"
   }
  }
 }
