@@ -68,9 +68,41 @@ def next_script(script_id=None):
     return files[0]
 
 
+def growth_prepare(script):
+    """Growth engine hooks before rendering: varied call to action + content QC report.
+    Any error here falls back to the script unchanged, so publishing never depends on it."""
+    try:
+        from growth import cta, content_qc
+        script, variant = cta.apply(script)
+        if variant:
+            print(f"[cta] variant {variant}: {cta.choose(script)[1]}")
+        rep = content_qc.check(script)
+        for i in rep["issues"]:
+            print(f"[content-qc] {i['level']}: {i['check']} — {i['detail']}")
+        return script, rep
+    except Exception as exc:
+        print(f"[growth] skipped ({exc.__class__.__name__}: {exc})")
+        return script, {"ok": True, "issues": []}
+
+
+def stamp_done(done_path: Path):
+    """Record the CTA variant on the published script (for the learning engine)."""
+    try:
+        from growth import cta
+        s = json.loads(done_path.read_text())
+        _, variant = cta.apply(s)
+        if variant and s.get("cta_variant") != variant:
+            s["cta_variant"] = variant
+            done_path.write_text(json.dumps(s, indent=1, ensure_ascii=False))
+    except Exception as exc:
+        print(f"[cta] stamp skipped ({exc.__class__.__name__})")
+
+
 def make(path: Path):
     cfg = json.loads((ROOT / "config.json").read_text())
-    script = json.loads(path.read_text())
+    script, rep = growth_prepare(json.loads(path.read_text()))
+    if not rep["ok"]:
+        raise ContentRejected("; ".join(i["detail"] for i in rep["issues"] if i["level"] == "fail"))
     out = OUT / script["id"]
     out.mkdir(parents=True, exist_ok=True)
 
@@ -93,6 +125,10 @@ def make(path: Path):
     (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
     print("[done]", out / "video.mp4")
     return out, meta
+
+
+class ContentRejected(Exception):
+    """Content QC hard failure (no sources, clickbait, greeting hook): never published."""
 
 
 def quality_gate(out: Path, words=None) -> bool:
@@ -170,8 +206,15 @@ def make_cinematic(path: Path):
     """Cinematic engine (studio/). Returns (out_dir, meta) or None if QC failed."""
     import subprocess
     import sys
-    r = subprocess.run([sys.executable, "-m", "studio.make_short", str(path)], cwd=ROOT)
-    out = OUT / json.loads(path.read_text())["id"]
+    script, rep = growth_prepare(json.loads(path.read_text()))
+    if not rep["ok"]:
+        print("[content-qc] rejected:", "; ".join(i["detail"] for i in rep["issues"] if i["level"] == "fail"))
+        return None
+    out = OUT / script["id"]
+    out.mkdir(parents=True, exist_ok=True)
+    run_path = out / "script.json"          # the rendered copy (with the chosen CTA)
+    run_path.write_text(json.dumps(script, indent=1, ensure_ascii=False))
+    r = subprocess.run([sys.executable, "-m", "studio.make_short", str(run_path)], cwd=ROOT)
     if r.returncode != 0:
         return None
     return out, json.loads((out / "meta.json").read_text())
@@ -205,6 +248,7 @@ def main():
                 ok = publish(out, meta, cin, plats, a.dry_run)
                 if yt_done and ok:
                     shutil.copy(str(cin), DONE / cin.name)
+                    stamp_done(DONE / cin.name)
                     if (QUEUE / cin.name).exists():
                         (QUEUE / cin.name).unlink()
                 if yt_done and not ok:
@@ -213,7 +257,13 @@ def main():
     # 2) illustrated Shorts from the queue
     for _ in range(3):  # if one fails QC, try the next script in the same slot
         path = next_script(a.id)
-        out, meta = make(path)
+        try:
+            out, meta = make(path)
+        except ContentRejected as exc:
+            if a.id:
+                raise SystemExit(f"content QC failed: {exc}")
+            park(path, f"content QC failed: {exc}")
+            continue
         words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
         if not quality_gate(out, words):
             if a.id:
@@ -224,6 +274,7 @@ def main():
             ok = publish(out, meta, path, plats, a.dry_run)
             if yt_done and ok:
                 shutil.move(str(path), DONE / path.name)
+                stamp_done(DONE / path.name)
             if yt_done and not ok:
                 raise SystemExit("YouTube upload failed (other platforms ran independently)")
         return

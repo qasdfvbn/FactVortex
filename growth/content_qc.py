@@ -1,0 +1,89 @@
+"""Content Quality Control before rendering/publishing (the media itself is checked afterwards by
+studio/qc.py: resolution, loudness, black/frozen frames, caption sync ...).
+
+Hard failures (the script is not published): no sources, clickbait/misleading wording,
+greeting/channel name as the hook, topic already published.
+Warnings (reported, publishing continues): numbers not backed by the description's source
+notes, weak hook, long on-screen text that may be cropped, repeated CTA, title not delivered."""
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+from .ideas import CLICKBAIT, GREETING, numbers, score_hook, words
+
+ROOT = Path(__file__).resolve().parent.parent
+RELIABLE_HINTS = ("nasa", "noaa", "nih", "usgs", "esa", "smithsonian", "nature", "science", "britannica",
+                  "national geographic", "museum", "university", "journal", "proceedings", "pnas", "cell",
+                  "royal society", "who", "cdc", "wikipedia", "bbc", "et al", "(19", "(20", "doi")
+CTA = re.compile(r"\b(follow|subscribe)\b[^.]*\.?$", re.I)
+
+
+def check(script, queue_ctas=None):
+    beats = script.get("beats") or []
+    if not beats and isinstance(script.get("narration"), str):   # cinematic scripts: sentences as beats
+        beats = [{"text": t} for t in re.split(r"(?<=[.!?])\s+", script["narration"].strip()) if t]
+    narr = " ".join(b.get("text", "") for b in beats)
+    sources = script.get("sources") or []
+    issues = []
+
+    def add(level, name, detail):
+        issues.append({"level": level, "check": name, "detail": detail})
+
+    if not sources:
+        add("fail", "sources", "no sources listed")
+    elif not any(h in " ".join(map(str, sources)).lower() for h in RELIABLE_HINTS):
+        add("warn", "sources", "no recognisable reliable source (journal, agency, museum, encyclopedia)")
+    # titles and hooks must not oversell; in the narration an honest "nobody knows why" is fine
+    for field, text in (("title", script.get("title", "")), ("hook", beats[0].get("text", "") if beats else "")):
+        if CLICKBAIT.search(text):
+            add("fail", "misleading", f"clickbait wording in {field}: “{CLICKBAIT.search(text).group(0)}”")
+    if beats:
+        hook = beats[0].get("text", "")
+        if GREETING.search(hook):
+            add("fail", "hook", "hook starts with a greeting / channel name")
+        hs = score_hook(hook, narr)["score"]
+        if 0 < hs < 10:
+            add("warn", "hook", f"weak hook ({hs}/20): “{hook}”")
+    backed = numbers(script.get("description", "") + " " + " ".join(map(str, sources)))
+    loose = [n for n in numbers(narr) if n >= 10 and not any(abs(n - b) <= 0.05 * n for b in backed)]
+    if loose:
+        add("warn", "facts", "numbers not repeated in the source notes: " + ", ".join(f"{n:g}" for n in loose[:5]))
+    for line in script.get("thumbnail_text") or []:
+        if len(line) > 14:
+            add("warn", "cropped_text", f"thumbnail line may be cropped: “{line}”")
+    for b in beats:
+        if len(b.get("keyword", "")) > 18:
+            add("warn", "cropped_text", f"on-screen keyword long: “{b['keyword']}”")
+    tw = words(script.get("title", ""))
+    if tw and len(tw & words(narr)) / len(tw) < 0.5:
+        add("warn", "payoff", "the narration does not clearly deliver the title's promise")
+    cta = CTA.search(beats[-1]["text"]).group(0).strip() if beats and CTA.search(beats[-1]["text"]) else None
+    if cta and queue_ctas and queue_ctas[cta.lower()] > 3:
+        add("warn", "cta", f"same call to action used {queue_ctas[cta.lower()]} times: “{cta}”")
+    return {"id": script.get("id"), "ok": not any(i["level"] == "fail" for i in issues), "issues": issues}
+
+
+def queue_ctas(folder="queue"):
+    c = Counter()
+    for f in (ROOT / "content" / folder).glob("*.json"):
+        j = json.loads(f.read_text())
+        b = j.get("beats") or [{"text": t} for t in re.split(r"(?<=[.!?])\s+", j.get("narration", "")) if t]
+        m = CTA.search(b[-1]["text"]) if b else None
+        if m:
+            c[m.group(0).strip().lower()] += 1
+    return c
+
+
+def audit(folder="queue"):
+    ctas = queue_ctas(folder)
+    return [check(json.loads(f.read_text()), ctas) for f in sorted((ROOT / "content" / folder).glob("*.json"))]
+
+
+if __name__ == "__main__":
+    res = audit()
+    fails = [r for r in res if not r["ok"]]
+    warns = Counter(i["check"] for r in res for i in r["issues"] if i["level"] == "warn")
+    print(f"[content-qc] {len(res)} scripts: {len(fails)} fail, warnings {dict(warns)}")
+    for r in fails:
+        print("  FAIL", r["id"], "; ".join(i["detail"] for i in r["issues"] if i["level"] == "fail"))

@@ -60,7 +60,7 @@ def features(s):
             "words": len(narr.split()), "sentences": len(sents), "cinematic": bool(s.get("shots")),
             "scenes": [sh.get("scene") for sh in s.get("shots", [])][:12], "ambience": s.get("ambience"),
             "priority": s.get("priority", 1), "series": s.get("series"), "experiment": s.get("experiment"),
-            "topic": s.get("topic") or (s.get("tags") or [""])[0]}
+            "topic": s.get("topic") or (s.get("tags") or [""])[0], "cta": s.get("cta_variant")}
 
 
 def register(db, state_path=ROOT / "content/publish_state.json"):
@@ -200,7 +200,7 @@ def channel_snapshot(clients, now):
         try:
             c = yt.channel()
             c.pop("uploads", None); c.pop("id", None)
-            an, miss = yt.channel_analytics((now - timedelta(days=28)).date().isoformat())
+            an, miss = yt.channel_analytics((now - timedelta(days=90)).date().isoformat())
             snap["youtube"] = {**c, **an, "unavailable": miss}
         except Exception as exc:
             snap["youtube"] = {"unavailable": {"error": redact(exc)[:300]}}
@@ -331,16 +331,50 @@ def main():
         except Exception as exc:
             print(f"[youtube] history: {redact(exc)[:200]}")
     if a.check:
-        check(clients, db)
+        db["last_check"] = {"at": iso(now), "rows": [list(r) for r in check(clients, db)]}
         store.save(db)
         return
     n = collect(db, sources, now)
     if channel_due(db, now):
         db["channel"].append(channel_snapshot(clients, now))
         n += 1
+    if store.encrypted:   # comments are personal data: only ever kept encrypted
+        try:
+            from .comments import update
+            update(db, clients, scripts())
+        except Exception as exc:
+            print(f"[comments] skipped: {redact(exc)[:200]}")
     db["updated"] = iso(now)
     store.save(db)
     print(f"[analytics] {n} snapshots saved ({'encrypted' if store.encrypted else 'public counters only'})")
+    if store.encrypted:
+        write_reports(store, db, now)
+
+
+def write_reports(store, db, now):
+    """Daily report once a day, weekly report on Mondays; both kept (encrypted) in the db and
+    in dashboard.enc, which docs/dashboard.html decrypts in the browser with ANALYTICS_KEY."""
+    from . import report
+    from .store import encrypt
+    try:
+        d = report.build(db, now)
+        reps = db.setdefault("reports", [])
+        today = now.date().isoformat()
+        kinds = ["daily"] + (["weekly"] if now.weekday() == 0 else [])
+        for kind in kinds:
+            if not any(r["date"] == today and r["kind"] == kind for r in reps):
+                reps.append({"date": today, "kind": kind, "text": report.arabic(d, weekly=kind == "weekly")})
+                print(f"[report] {kind} report for {today} written (encrypted)")
+        # the latest daily report always reflects the newest numbers of the day
+        for r in reps:
+            if r["date"] == today and r["kind"] == "daily":
+                r["text"] = report.arabic(d)
+        d["reports"] = [r for r in reps if r["kind"] == "weekly"][-8:] + [r for r in reps if r["kind"] == "daily"][-14:]
+        d["weekly_preview"] = report.arabic(d, weekly=True)
+        store.save(db)
+        (store.dir / "dashboard.enc").write_text(json.dumps(encrypt(d, store.passphrase)))
+    except Exception as exc:  # reports must never stop data collection
+        print(f"[report] skipped: {redact(exc)[:200]}")
 
 
 if __name__ == "__main__":

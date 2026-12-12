@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fact Vortex — لوحة النمو</title>
+<style>
+  :root { --bg:#0b0d1a; --card:#151a2e; --line:#252c48; --text:#e9ecf8; --mute:#9aa3c7; --acc:#ffd400; --ok:#2fd18b; --warn:#ff9f43; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Segoe UI", Tahoma, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { padding:20px 24px; border-bottom:1px solid var(--line); display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; flex:1; }
+  main { padding:20px 24px; max-width:1200px; margin:auto; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card h2 { font-size:15px; margin:0 0 10px; color:var(--mute); font-weight:600; }
+  .big { font-size:30px; font-weight:700; font-variant-numeric: tabular-nums; }
+  .sub { color:var(--mute); font-size:13px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:right; padding:6px 8px; border-bottom:1px solid var(--line); font-variant-numeric: tabular-nums; }
+  th { color:var(--mute); font-weight:600; }
+  section { margin:22px 0; }
+  section > h2 { font-size:17px; margin:0 0 10px; }
+  input, button, select { font:inherit; padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:#0f1324; color:var(--text); }
+  button { background:var(--acc); color:#111; border:0; font-weight:700; cursor:pointer; }
+  .report { white-space:pre-wrap; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; font-size:14px; }
+  .ok { color:var(--ok); } .warn { color:var(--warn); }
+  .bar { height:8px; background:#0f1324; border-radius:4px; overflow:hidden; margin-top:6px; }
+  .bar > i { display:block; height:100%; background:var(--acc); }
+  #lock { max-width:440px; margin:60px auto; }
+  a { color:#7fb3ff; }
+</style>
+</head>
+<body>
+<header><h1>Fact Vortex — لوحة النمو</h1><span class="sub" id="gen"></span></header>
+<main>
+  <div id="lock" class="card">
+    <h2>البيانات مشفّرة</h2>
+    <p class="sub">أدخل عبارة ANALYTICS_KEY لفك التشفير داخل متصفحك فقط. لا تُرسل العبارة إلى أي مكان ولا تُحفظ.</p>
+    <form id="f"><input id="pw" type="password" autocomplete="off" style="width:100%" placeholder="ANALYTICS_KEY"><br><br>
+    <button>فتح اللوحة</button> <span id="msg" class="sub"></span></form>
+  </div>
+  <div id="app" hidden></div>
+</main>
+<script>
+const SRC = "https://raw.githubusercontent.com/qasdfvbn/FactVortex/growth-data/dashboard.enc";
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const esc = s => String(s ?? "—").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num = v => v == null ? "—" : (typeof v === "number" ? v.toLocaleString("en-US") : esc(v));
+const NAMES = {youtube:"يوتيوب", instagram:"إنستغرام", facebook:"فيسبوك"};
+
+async function decrypt(blob, pass) {
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass), "PBKDF2", false, ["deriveKey"]);
+  const key = await crypto.subtle.deriveKey({name:"PBKDF2", hash:"SHA-256", salt:b64(blob.salt), iterations:blob.iter},
+                                            base, {name:"AES-GCM", length:256}, false, ["decrypt"]);
+  const pt = await crypto.subtle.decrypt({name:"AES-GCM", iv:b64(blob.iv)}, key, b64(blob.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+
+document.getElementById("f").onsubmit = async e => {
+  e.preventDefault();
+  const msg = document.getElementById("msg"); msg.textContent = "جارٍ فك التشفير…";
+  try {
+    const blob = await (await fetch(SRC + "?t=" + Date.now(), {cache:"no-store"})).json();
+    const d = await decrypt(blob, document.getElementById("pw").value);
+    document.getElementById("pw").value = "";
+    document.getElementById("lock").hidden = true;
+    render(d);
+  } catch (err) { msg.textContent = "تعذّر الفتح: العبارة غير صحيحة أو لا توجد بيانات بعد."; }
+};
+
+function table(head, rows) {
+  return `<table><tr>${head.map(h => `<th>${h}</th>`).join("")}</tr>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</table>`;
+}
+
+function render(d) {
+  document.getElementById("gen").innerHTML = "آخر تحديث: <bdi dir=\"ltr\">" + esc(d.generated) + "</bdi>";
+  const app = document.getElementById("app"); app.hidden = false;
+  let h = `<div class="grid">`;
+  for (const p of ["youtube","instagram","facebook"]) {
+    const t = d.totals[p] || {}, f = d.followers[p] || {};
+    h += `<div class="card"><h2>${NAMES[p]}</h2><div class="big">${num(t.views)}</div><div class="sub">مشاهدات (${t.videos||0} فيديو مُقاس)</div>
+      <div class="sub">المتابعون: <b>${num(f.now)}</b> ${f.d1!=null?`(اليوم ${f.d1>=0?"+":""}${f.d1})`:""} ${f.d7!=null?`(أسبوع ${f.d7>=0?"+":""}${f.d7})`:""}</div>
+      <div class="sub">إعجابات ${num(t.likes)} · تعليقات ${num(t.comments)}${p==="instagram"?` · مشاركات ${num(t.shares)} · حفظ ${num(t.saves)}`:""}</div>
+      <div class="sub">متوسط مدة المشاهدة: ${num(t.avg_watch_s)} ث</div></div>`;
+  }
+  const m = d.monetization;
+  if (m) h += `<div class="card"><h2>تحقيق الدخل (يوتيوب)</h2><div class="big">${num(m.subscribers)} <span class="sub">من 1000 مشترك</span></div>
+      <div class="bar"><i style="width:${Math.min(100,m.subs_pct)}%"></i></div>
+      <div class="sub">آخر ${m.window_days} يومًا: ${num(m.views_window)} مشاهدة · ${num(m.watch_hours_window)} ساعة (تشمل Shorts)</div></div>`;
+  h += `</div>`;
+  const vrow = r => [`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>`, NAMES[r.platform], num(r.views), num(r.watch_s), num(r.avg_pct), esc(r.age_label)];
+  h += `<section><h2>الأفضل أداءً (لكل منصة)</h2>${d.top.length ? table(["الفيديو","المنصة","المشاهدات","متوسط المشاهدة (ث)","% المشاهدة","عمر القياس"], d.top.map(vrow)) : '<p class="sub">لا بيانات بعد</p>'}</section>`;
+  h += `<section><h2>الأضعف لكل منصة (بعد 48 ساعة على الأقل)</h2>${d.weak.length ? table(["الفيديو","المنصة","المشاهدات","متوسط المشاهدة (ث)","% المشاهدة","عمر القياس"], d.weak.map(vrow)) : '<p class="sub">لا بيانات كافية بعد</p>'}</section>`;
+  for (const [k, label] of [["topics","المواضيع"],["series","السلاسل"]]) {
+    const c = d[k];
+    h += `<section><h2>${label} — مشاهدات يوتيوب عند 24 ساعة</h2>${c.enough ? "" : `<p class="warn">عينة غير كافية للحكم (${c.n} فيديو). لا قرارات بعد.</p>`}
+      ${c.groups.length ? table(["المجموعة","عدد الفيديوهات","المتوسط","الوسيط","الدرجة المعدّلة"], c.groups.map(g => [esc(g.group), g.n + (g.enough?"":" ⚠️"), num(g.avg), num(g.median), num(g.score)])) : ""}</section>`;
+  }
+  h += `<section><h2>مواعيد النشر</h2><p>${esc(d.schedule.recommend || d.schedule.why)}</p>
+    ${d.schedule.groups.length ? table(["الموعد (UTC)","فيديوهات","متوسط 24 ساعة"], d.schedule.groups.map(g => [esc(g.group), g.n, num(g.avg)])) : ""}</section>`;
+  if (d.countries.length) h += `<section><h2>أهم الدول (يوتيوب)</h2>${table(["الدولة","المشاهدات"], d.countries.map(c => [esc(c.country), num(c.views)]))}</section>`;
+  const p = d.plan;
+  h += `<section><h2>خطة الأسبوع</h2><p class="sub">في الطابور ${p.queue_left} سكربت · وثائقيات غير منشورة ${p.docs_left} · مواعيد فارغة ${p.empty_slots}</p>
+    ${table(["الموعد","المحتوى"], p.slots.slice(0, 40).map(s => [esc(s.when), s.script ? esc(s.script) : '<span class="warn">فارغ</span>']))}</section>`;
+  const cm = d.comments || [];
+  h += `<section><h2>التعليقات — ردود مقترحة بانتظار موافقتك</h2><p class="sub">لا يُنشر أي رد تلقائيًا. انسخ الرد المناسب وانشره بنفسك بعد مراجعته.</p>
+    ${cm.length ? table(["المنصة","الفيديو","التعليق","النوع","الرد المقترح"], cm.map(c => [NAMES[c.platform]||esc(c.platform), esc(c.video), esc(c.text), esc(c.kind), esc(c.suggestion)])) : '<p class="sub">لا تعليقات جديدة</p>'}</section>`;
+  const e = d.errors, ck = d.checks || {rows:[]};
+  h += `<section><h2>الأخطاء والصلاحيات</h2><p>إخفاقات نشر: ${e.platform_failures.length} · سكربتات فاشلة: ${e.failed_scripts.length} · ${esc(d.costs)}</p>
+    ${ck.rows.length ? table(["المنصة","الفحص","الحالة","التفاصيل"], ck.rows.map(r => [esc(r[0]), esc(r[1]), r[2] ? '<span class="ok">✔</span>' : '<span class="warn">⚠</span>', esc(String(r[3]).slice(0,160))])) : ""}
+    <p class="sub">آخر فحص: ${esc(ck.at)}</p></section>`;
+  const reps = (d.reports || []).slice().reverse();
+  h += `<section><h2>التقارير</h2><select id="rs">${reps.map((r,i) => `<option value="${i}">${r.kind==="weekly"?"أسبوعي":"يومي"} — ${esc(r.date)}</option>`).join("")}<option value="w">معاينة التقرير الأسبوعي الآن</option></select>
+    <div class="report" id="rep"></div></section>`;
+  app.innerHTML = h;
+  const show = v => document.getElementById("rep").textContent = v === "w" ? d.weekly_preview : (reps[v] || {}).text || "";
+  document.getElementById("rs").onchange = e => show(e.target.value);
+  show(reps.length ? "0" : "w");
+}
+</script>
+</body>
+</html>
