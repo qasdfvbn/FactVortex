@@ -441,7 +441,8 @@ def plan_teaser(doc, paras, cfg, avoid=()):
             and co[0].split()[0].lower() == co[1].split()[0].lower():
         hook = " ".join(c.strip().capitalize() + "." for c in co)
     else:                                  # the film's first short, stand-alone line
-        opening = [s for p in (intro or [hook_para]) for s in sentences(p["text"])]
+        firsts = [sentences(p["text"])[0] for p in (intro or [hook_para])]
+        opening = firsts + [s for p in (intro or [hook_para]) for s in sentences(p["text"]) if s not in firsts]
         hook = next((s for s in opening if 4 <= nwords(s) <= 14 and not loose(s) and not LEAN.search(s)), opening[0])
     beats = [_beat(hook, hook_para, keyword(co, ""))]
     lines = []
