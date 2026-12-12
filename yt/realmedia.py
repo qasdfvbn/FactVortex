@@ -29,7 +29,21 @@ BAD_LICENSE = re.compile(r"\b(sa|nc|nd|share ?alike|gfdl)\b", re.I)
 BAD_TITLE = re.compile(r"\b(maps?|diagrams?|charts?|graphs?|logos?|drawings?|illustrations?|sketch(es)?|stamps?|"
                        r"coins?|posters?|paintings?|engravings?|plates?|svg|icons?|screenshots?|text|scheme|"
                        r"schema|labels?|labell?ed|annotated|infographics?|cartoons?|clipart|book|page|"
-                       r"lithograph|watercolou?r|art|museum|specimen|preserved|stuffed|taxidermy)\b", re.I)
+                       r"lithograph|watercolou?r|art|museum|specimen|preserved|stuffed|taxidermy|"
+                       r"figure|fig|panel|poster|slide|rambles|naturalist|journal|magazine)\b|10\.\d{4}", re.I)
+BAD_CATS = re.compile(r"(Biodiversity Heritage Library|illustrations?\b|figures?\b|diagrams?\b|maps?\b|scans?\b|"
+                      r"books?\b|plates?\b|drawings?\b|paintings?\b|text\b|Frontiers|PLOS|journal|taxidermy|specimens)", re.I)
+EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
+                   r"meeting|speaks|speech|lecture|exhibit|audience|students|workshop|mockup|model of)\b", re.I)
+STOP = {"from", "with", "space", "nasa", "photo", "close", "view", "the", "and", "flight", "portrait"}
+
+
+def relevant(query, *texts) -> bool:
+    """At least one meaningful query word appears in the title/description/categories."""
+    hay = " ".join(t or "" for t in texts).lower()
+    squash = re.sub(r"[^a-z0-9]", "", hay)
+    toks = [w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 3 and w not in STOP]
+    return not toks or any(w in hay or w in squash for w in toks)
 MIN_SIDE = 1000          # shorter side, px
 SHOTS_LONG_BEAT = 12     # words: beats at least this long get two shots
 
@@ -80,7 +94,9 @@ def commons(query, limit=25):
         cats = (md.get("Categories") or {}).get("value", "")
         if ii.get("mime") != "image/jpeg" or min(ii.get("width", 0), ii.get("height", 0)) < MIN_SIDE:
             continue
-        if not license_ok(lic) or BAD_TITLE.search(title) or re.search(r"(maps|diagrams|illustrations|drawings)\b", cats, re.I):
+        if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats):
+            continue
+        if not relevant(query, title, cats):
             continue
         out.append({"url": ii.get("thumburl") or ii["url"], "page": ii.get("descriptionurl", ""),
                     "title": title.replace("File:", ""), "author": _clean((md.get("Artist") or {}).get("value")) or "unknown",
@@ -95,6 +111,11 @@ def nasa(query, limit=12):
     out = []
     for it in (json.loads(raw).get("collection") or {}).get("items", [])[:limit]:
         d = (it.get("data") or [{}])[0]
+        title, desc = d.get("title", ""), d.get("description", "")
+        if re.match(r"^(KSC|JSC|GRC|HQ|AFRC|LRC|LaRC|MSFC|ARC|GSFC|JPL|S\d{2})[-_ ]?\d{2,}", title) or EVENT.search(title + " " + desc[:400]):
+            continue
+        if not relevant(query, title, desc, " ".join(d.get("keywords") or [])):
+            continue
         man = _get(it.get("href", ""))
         if not man:
             continue
@@ -109,6 +130,47 @@ def nasa(query, limit=12):
     return out
 
 
+def _focus_crop(im):
+    """Crop a landscape photo to portrait around its most salient column band (the subject)."""
+    import numpy as np
+    from PIL import ImageFilter
+    w, h = im.size
+    cw = int(h * 9 / 16)
+    if cw >= w:
+        return im
+    sw = 160
+    small = im.resize((sw, max(1, int(h * sw / w))))
+    a = np.asarray(small).astype(np.float32)
+    bg = np.asarray(small.filter(ImageFilter.GaussianBlur(25))).astype(np.float32)
+    sal = np.abs(a - a.reshape(-1, 3).mean(0)).sum(2) * 0.5 + np.abs(a - bg).sum(2)
+    g = np.asarray(small.convert("L").filter(ImageFilter.FIND_EDGES)).astype(np.float32)
+    sal = sal + g * 1.5
+    ysm = np.linspace(0.6, 1.0, sal.shape[0])[:, None]   # lower rows slightly less important (captions sit there)
+    col = (sal * ysm).sum(0)
+    win = max(1, int(cw * sw / w))
+    sums = np.convolve(col, np.ones(win), "valid")
+    x0 = int(np.argmax(sums) * w / sw)
+    x0 = min(max(0, x0), w - cw)
+    return im.crop((x0, 0, x0 + cw, h))
+
+
+def _looks_bad(im) -> str:
+    """Pixel checks: padded grayscale strips (raw orbital swaths) and near-empty frames."""
+    import numpy as np
+    a = np.asarray(im.resize((200, max(1, int(im.height * 200 / im.width))))).astype(np.int16)
+    black = (a.max(2) <= 6)
+    sat = (a.max(2) - a.min(2)).mean()
+    if black.mean() > 0.2 and sat < 8:
+        ys, xs = np.where(~black)
+        if len(xs):
+            fill = (~black).sum() / ((xs.max() - xs.min() + 1) * (ys.max() - ys.min() + 1))
+            if fill < 0.62:
+                return "padded strip"
+    if a.std() < 12:
+        return "flat"
+    return ""
+
+
 def _download(c, dest: Path) -> bool:
     data = _get(c["url"])
     if not data or data[:3] != b"\xff\xd8\xff":
@@ -119,8 +181,14 @@ def _download(c, dest: Path) -> bool:
         im = Image.open(io.BytesIO(data))
         if min(im.size) < MIN_SIDE * 0.9 or im.mode not in ("RGB", "L", "CMYK"):
             return False
-        im.convert("RGB").save(dest, quality=93)
-    except Exception:
+        im = im.convert("RGB")
+        why = _looks_bad(im)
+        if why:
+            print(f"[media] skip {c['title'][:50]}: {why}")
+            return False
+        _focus_crop(im).save(dest, quality=93)
+    except Exception as exc:
+        print(f"[media] skip {c['title'][:50]}: {exc.__class__.__name__}")
         return False
     return True
 
@@ -168,14 +236,19 @@ def make_scenes(script, folder: Path):
         rounds += 1
         if not progress:
             break
-    if len(picked) < max(3, need // 2):
+    if len(picked) < max(4, len(counts) - 1):
         print(f"[media] only {len(picked)}/{need} photos; not enough for a real-media Short")
         return None, credits
-    # spread what we have across the beats (repeat from the start if short)
+    # not enough unique photos: drop second shots first, then reuse (never back to back)
+    while sum(counts) > len(picked) and 2 in counts:
+        counts[len(counts) - 1 - counts[::-1].index(2)] = 1
     out, i = [], 0
     for n in counts:
-        out.append([picked[(i + j) % len(picked)] for j in range(n)])
-        i += n
+        shots = []
+        for _ in range(n):
+            shots.append(picked[i % len(picked)])
+            i += 1
+        out.append(shots)
     (folder / "credits.json").write_text(json.dumps(credits, indent=1, ensure_ascii=False))
     return out, credits
 
