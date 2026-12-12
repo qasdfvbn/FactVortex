@@ -98,11 +98,17 @@ class VideoShot:
         cx = meta.get("cx")
         self.cx = float(cx) if cx is not None else 0.5 - W / H * 9 / 32
         self.start = float(meta.get("start", 0.0))
+        self.fit = bool(meta.get("fit", False))
         self.proc, self.n, self.img = None, -1, None
 
     def _open(self):
         W, H = self.W, self.H
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:'max(0,min(iw-{W},iw*{self.cx:.4f}))':0,fps={self.fps}")
+        if self.fit:   # whole frame, slightly enlarged, over a blurred full-bleed copy of itself
+            vf = (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                  f"boxblur=24:2,eq=brightness=-0.08[bg];[b]scale={int(W * 1.18)}:-2:flags=lanczos,"
+                  f"crop='min(iw,{W})':ih[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2-{H // 20},fps={self.fps}")
+        else:
+            vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:'max(0,min(iw-{W},iw*{self.cx:.4f}))':0,fps={self.fps}")
         self.proc = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{self.start:.2f}",
                                       "-i", self.path, "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                                      stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)

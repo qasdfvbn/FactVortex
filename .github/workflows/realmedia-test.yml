@@ -4,7 +4,7 @@ name: Real-photo Short test render (no upload)
 # branch. Never uploads: dry-run only. Frames, credits and QC go to branch real-previews.
 on:
   push:
-    branches: [feature/pixabay-shorts]
+    branches: [feature/video-ratio]
     paths: ["yt/**", "content/media_plan.json", ".github/workflows/realmedia-test.yml"]
   workflow_dispatch:
     inputs:

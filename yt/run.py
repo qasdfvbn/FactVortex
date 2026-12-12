@@ -218,6 +218,10 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
     if cred.exists():
         script["_photo_credits"] = realmedia.short_credits(json.loads(cred.read_text()))
     results, yt_ok = {}, True
+    eng = out / "voice.engine"
+    if not dry_run and eng.exists() and eng.read_text().strip() != "edge-tts":
+        # robotic fallback narration is never published; the script stays queued for the next slot
+        raise SystemExit("narration fell back to the robotic voice (edge-tts unreachable): not publishing")
     if "youtube" in plats and not dry_run:
         try:
             yid = upload(video, meta, out / "thumbnail.png")

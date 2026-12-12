@@ -5,6 +5,7 @@ Fallback: espeak-ng (offline, robotic) with estimated word timings, so the
 pipeline can still be tested on machines that cannot reach the edge-tts server.
 """
 import asyncio
+import time
 import json
 import re
 import shutil
@@ -78,20 +79,35 @@ def attach_punctuation(words, text):
     return words
 
 
+_EDGE_DOWN = [False]
+
+
 def synthesize(text: str, audio_path: Path, voice: str, rate: str = "+0%"):
     """Write narration to audio_path (mp3); return (words, duration, engine)."""
     audio_path = Path(audio_path)
     engine = "edge-tts"
     try:
-        words = asyncio.run(_edge(text, voice, rate, audio_path))
-        if not words or audio_path.stat().st_size == 0:
-            raise RuntimeError("edge-tts returned no audio")
+        # the neural voice is retried with back-off: a dropped connection is usually momentary
+        waits = (0,) if _EDGE_DOWN[0] else (0, 3, 8, 20, 45)   # once it is clearly down, don't keep waiting
+        for k, wait in enumerate(waits):
+            time.sleep(wait)
+            try:
+                words = asyncio.run(_edge(text, voice, rate, audio_path))
+                if not words or audio_path.stat().st_size == 0:
+                    raise RuntimeError("edge-tts returned no audio")
+                break
+            except Exception as exc:
+                print(f"[tts] edge-tts attempt {k + 1} failed ({exc.__class__.__name__})")
+                if k == len(waits) - 1:
+                    _EDGE_DOWN[0] = True
+                    raise
     except Exception as exc:  # network blocked, service change, ...
         if not shutil.which("espeak-ng"):
             raise
         print(f"[tts] edge-tts failed ({exc.__class__.__name__}); using espeak-ng fallback")
         engine = "espeak-ng"
         words = _espeak(text, audio_path)
+    audio_path.with_suffix(".engine").write_text(engine)   # publishers refuse the robotic fallback
     words = attach_punctuation(words, text)
     duration = _probe_duration(audio_path)
     audio_path.with_suffix(".words.json").write_text(json.dumps(words, indent=1))
