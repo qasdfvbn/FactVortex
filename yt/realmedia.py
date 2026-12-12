@@ -41,16 +41,19 @@ BAD_CATS = re.compile(r"(Terra X|ZDF|Statues|Sculptures|Hunting trophies|Biodive
 EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
                    r"meeting|speaks|speech|lecture|exhibit|audience|students|workshop|mockup|model of)\b", re.I)
 ZOO = re.compile(r"(\bzoos?\b|zoolog|tierpark|tiergarten|dierenpark|captiv|enclosure|safari park|wildlife park|"
-                 r"\bpark zoo|menagerie|circus|\bpet\b|disney|animal kingdom|feeding the|hand[- ]?fed|petting|"
+                 r"\bpark zoo|menagerie|circus|sanctuary|rehabilitat|working with wildlife|breeding cent|wildlife cent|\bpet\b|disney|animal kingdom|feeding the|hand[- ]?fed|petting|"
                  r"\bstreets?\b|\bst\b|avenue|avenida|\broads?\b|highway|\bcity\b|downtown|traffic|scooter|\bcars?\b|"
                  r"\bbus\b|building|zebra crossings?|pedestrian|market|statues?|sculptures?|monuments?)", re.I)
-NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lion dance|lion statue", re.I),
+NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lion dance|lion statue|tiger|lynx|lemur|puma|cougar", re.I),
+            "dog": re.compile(r"\brose\b|flower|blossom|petal|shrub|domestic|\bpet\b|puppy|leash", re.I),
+            "acacia": re.compile(r"flower|blossom|bloom|honey", re.I),
+            "hyena": re.compile(r"tiger|lynx|lemur|striped hyena", re.I),
+            "cheetah": re.compile(r"\bcar\b|aircraft|robot|tiger|lynx", re.I),
             "crocodile": re.compile(r"monitor|varanus|caiman|alligator", re.I),
-            "leopard": re.compile(r"snow leopard|leopard seal|leopard gecko|clouded leopard|leopard shark|tank|leopard [12]|panzer|bundeswehr", re.I),
+            "leopard": re.compile(r"snow leopard|leopard seal|leopard gecko|clouded leopard|leopard shark|leopard (slug|frog|butterfly|moth|tortoise|cat)|\bslug\b|butterfly|\bfrog\b|tiger|lynx|lemur|tank|leopard [12]|panzer|bundeswehr", re.I),
             "buffalo": re.compile(r"buffalo,? (new york|ny)|bills|downtown|street|city|university|bison", re.I),
             "impala": re.compile(r"chevrolet|chevy|\bcar\b|impala hotel", re.I),
             "jaguar": re.compile(r"\bcar\b|\bxj|\bf-type|jaguar cars", re.I),
-            "cheetah": re.compile(r"car\b|aircraft|robot", re.I),
             "bee": re.compile(r"bee-?eaters?|beetles?|\bbeef\b", re.I),
             "penguin": re.compile(r"king penguin|angelfish|emperor fish", re.I)}
 STOP = {"from", "with", "space", "nasa", "photo", "close", "view", "the", "and", "flight", "portrait"}
@@ -228,7 +231,7 @@ BAD_TAGS = re.compile(r"\b(animation|animated|cartoon|anime|3d|render(ing)?|cgi|
                       r"zoo|captivity|captive|falconry|enclosure|cage|aquarium|exhibit|visitors?|hoop|training|tricks?|"
                       r"performance|show|dolphinarium|marine park|sea ?world|pool|circus|statue|sculpture|drawing|painting)\b", re.I)
 LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus": "leopard",
-         "crocuta crocuta": "hyena", "lycaon pictus": "wild dog", "crocodylus niloticus": "crocodile",
+         "crocuta crocuta": "hyena", "lycaon pictus": "african wild dog", "crocodylus niloticus": "crocodile",
          "syncerus caffer": "buffalo", "orcinus orca": "orca", "carcharodon carcharias": "white shark",
          "hydrurga leptonyx": "leopard seal", "physeter macrocephalus": "sperm whale",
          "megaptera novaeangliae": "humpback whale", "sphyrna": "hammerhead shark", "galeocerdo cuvier": "tiger shark",
@@ -335,8 +338,13 @@ def pixabay(term, portrait=False, limit=12):
             continue
         # Pixabay orders tags by relevance: the subject must be one of the first three, so a clip of
         # an eagle that merely lists "falcon" further down is not used for a falcon
-        head = ", ".join(t.strip() for t in tags.split(",")[:4])
-        if (subj and not relevant(subj, head)) or not all(relevant(w, head) for w in core):
+        tl = [t.strip() for t in tags.split(",")]
+        head = ", ".join(tl[:4])
+        # the clip's main subject (Pixabay's first tags) must be the animal itself: rules out
+        # "slug, leopard slug", "butterfly, leopard butterfly", "leopard, cheetah, lion, tiger" for lions
+        noun = (core or [subj])[-1]
+        if (subj and not relevant(subj, head)) or not all(relevant(w, head) for w in core) \
+                or (noun and not relevant(noun, ", ".join(tl[:2]))):
             rej("subject")
             continue
         neg = next((rx for k, rx in NEGATIVE.items() if k in q), None)
