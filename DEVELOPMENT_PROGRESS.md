@@ -32,10 +32,22 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
 - 2026-12-12 Every Short uses the real-footage engine (next real script on failure; the animated
   engine only as an emergency fallback). Merged 3a43723.
 
+- 2026-12-12 Produce ahead, publish on time (merged f2a6cd9): documentaries start 240 min before
+  release and are uploaded private with YouTube publishAt (public 20:10 UTC = 23:10 Jordan);
+  Shorts start 40 min early, pass QC, then publish at the slot on all platforms; a QC-passed
+  pre-test render is reused instead of rendering again; one documentary per day; a restarted
+  clock starts a missed production window. Cause of the 12 Dec delay: production started only at
+  20:10, so the film could not be public at 23:10.
+- 2026-12-12 Actions on Node 24 (merged 9c5ce1a; dry run 49020394945 without warnings).
+- 2026-12-12 Documentary 06 test 49016772865: QC PASS, 504 s, natural voice, 55.6% video; found
+  museum jaws, food footage, soap bubbles, a bird feeder -> fixed on feature/shorts-real.
+
 ## In progress
 - Shorts engine v2 (`feature/shorts-real`): subject tracking + auto reframing, slow motion,
   cut every ~2.4 s, strongest shot first, push-in transitions, loop ending, colour correction,
-  fact cards with count-up, karaoke captions with highlights. 10-Short test: run 49020277641.
+  fact cards with count-up, karaoke captions with highlights. 10-Short test 49020277641: all QC
+  PASS, natural voice, 52/93 video shots; wrong-animal clips found (subject-word bug) -> fixed;
+  Commons video added; second test 49022648183, documentary 05 test 49022648179.
 - Documentary cold open (3 later-chapter clips in the first 5 s): on `feature/space-doc`.
 - Documentary 05 (planets) fixes: no near-black clips, Content-Length size check (NASA speed):
   run 49016740377. Documentary 06 (ocean) accuracy fixes: run 49016772865.
