@@ -268,8 +268,10 @@ def run(t=None, live=True):
             "ideas": ideas, "leads": leads,
             "leads_by_category": {k: len(v) for k, v in by_category(leads).items()},
             "queue_hook_audit": audit_queue(), "errors": t.errors,
-            "sources_ok": {"google_trends": bool(trends["google"]), "science_news": bool(trends["news"]),
-                           "wikipedia_top": bool(trends["wiki_top"])}}
+            # reachable = the request worked (a source can be reachable and still give no science topic)
+            "sources_ok": {"google_trends": live and not any(e.startswith("google-trends") for e in t.errors),
+                           "science_news": live and not any(e.startswith("feed") for e in t.errors),
+                           "wikipedia": live and not any(e.startswith(("pageviews", "summary", "extract")) for e in t.errors)}}
 
 
 def report(r):
