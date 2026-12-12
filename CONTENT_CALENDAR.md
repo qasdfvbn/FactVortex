@@ -1,19 +1,19 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-12T22:00Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-12T22:01Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **97**; Short slots without a script: **53**
-- Documentary scripts in stock: **9**; documentary slots without a script: **6**
+- Documentary scripts in stock: **10**; documentary slots without a script: **5**
 - First empty slot: 2027-01-01 02:40 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Planned | 27 |
-| documentary | Missing | 6 |
-| documentary | Script Ready | 9 |
+| doc-short | Planned | 30 |
+| documentary | Missing | 5 |
+| documentary | Script Ready | 10 |
 | short | Missing | 53 |
 | short | Script Ready | 97 |
 
@@ -21,7 +21,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 - Wildlife and Animals: 52
 - Strange Science Facts: 29
-- Space and Astronomy: 18
+- Space and Astronomy: 22
 - Extreme Nature: 14
 - Ocean and Deep Sea: 11
 - Human Body: 8
@@ -29,7 +29,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 ## Resources (free limits)
 
-- 177 Shorts + 15 documentaries ≈ 68.8 runner hours, ≈ 11.4 GB of artifacts if all were pre-rendered at once
+- 180 Shorts + 15 documentaries ≈ 69.5 runner hours, ≈ 11.4 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.
@@ -176,15 +176,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Fri 01 Jan | 11:10 | 08:10 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Fri 01 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Fri 01 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Fri 01 Jan | 23:10 | 20:10 | **Documentary** | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | Script Ready | YouTube |
 | Sat 02 Jan | 01:40 | 22:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Sat 02 Jan | 06:55 | 03:55 | Doc Short | Between 1969 and 1972, Twelve Astronauts Walked on the Moon (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Sat 02 Jan | 17:10 | 14:10 | Doc Short | The Moon Has Almost No Atmosphere (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sat 02 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 01:40 | 22:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Sun 03 Jan | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 03 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |

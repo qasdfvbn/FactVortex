@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:00Z",
+ "generated": "2026-12-12T22:01Z",
  "days": 30,
  "items": [
   {
@@ -1398,11 +1398,13 @@
   {
    "at": "2027-01-01T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "13-the-moon",
+   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.5,
+   "sources": 12
   },
   {
    "at": "2027-01-01T22:40:00Z",
@@ -1430,6 +1432,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-02T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d13-1-moment-the-moon",
+   "title": "Between 1969 and 1972, Twelve Astronauts Walked on the Moon",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "13-the-moon",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2027-01-02T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d13-2-fact-the-moon",
+   "title": "The Moon Has Almost No Atmosphere",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "13-the-moon",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-02T15:40:00Z",
@@ -1475,6 +1499,17 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-03T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d13-3-teaser-the-moon",
+   "title": "The Moon | Documentary Teaser",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "13-the-moon",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-03T15:40:00Z",
@@ -1904,24 +1939,24 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 27
+   "doc-short": 30
   },
   "status": {
-   "doc-short: Planned": 27,
-   "documentary: Missing": 6,
-   "documentary: Script Ready": 9,
+   "doc-short: Planned": 30,
+   "documentary: Missing": 5,
+   "documentary: Script Ready": 10,
    "short: Missing": 53,
    "short: Script Ready": 97
   },
   "short_scripts_in_stock": 97,
-  "documentary_scripts_in_stock": 9,
+  "documentary_scripts_in_stock": 10,
   "short_scripts_needed": 53,
-  "documentary_scripts_needed": 6,
+  "documentary_scripts_needed": 5,
   "first_gap": "2027-01-01 02:40 UTC",
   "categories": {
    "Strange Science Facts": 29,
    "Wildlife and Animals": 52,
-   "Space and Astronomy": 18,
+   "Space and Astronomy": 22,
    "Extreme Nature": 14,
    "Human Body": 8,
    "Ocean and Deep Sea": 11,
@@ -1929,9 +1964,9 @@
   }
  },
  "resources": {
-  "shorts": 177,
+  "shorts": 180,
   "documentaries": 15,
-  "runner_hours": 68.8,
+  "runner_hours": 69.5,
   "artifact_gb": 11.4,
   "youtube_uploads_per_day_max": 6,
   "notes": [

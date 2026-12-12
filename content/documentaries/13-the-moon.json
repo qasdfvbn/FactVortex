@@ -1,0 +1,685 @@
+{
+ "id": "13-the-moon",
+ "engine": "real",
+ "series": "space",
+ "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+ "thumbnail_text": [
+  "OUR",
+  "MOON"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "How did the Moon form? Why do we always see the same side? What did the Apollo astronauts find, and why are nations racing back to its south pole? This documentary uses real NASA images and footage to reveal the secrets of the world closest to our own.",
+ "tags": [
+  "moon",
+  "the moon",
+  "apollo",
+  "apollo 11",
+  "nasa",
+  "space",
+  "astronomy",
+  "lunar",
+  "far side of the moon",
+  "artemis",
+  "space exploration",
+  "science documentary",
+  "space documentary",
+  "science"
+ ],
+ "sources": [
+  "NASA Science: Moon facts, formation, temperature, water, moonquakes (science.nasa.gov/moon)",
+  "NASA: Apollo program, Apollo 11 mission overview, lunar sample collection (nasa.gov)",
+  "Canup & Asphaug (2001) Origin of the Moon in a giant impact near the end of the Earth's formation, Nature 412",
+  "NASA Lunar Reconnaissance Orbiter (LRO) and LCROSS (2009) water ice results; Colaprete et al. (2010) Detection of water in the LCROSS ejecta plume, Science 330",
+  "Honniball et al. (2021) Molecular water detected on the sunlit Moon by SOFIA, Nature Astronomy 5",
+  "Luna 3 (1959) first images of the lunar far side; CNSA Chang'e 4 (2019) first far-side landing; Chang'e 6 (2024) first far-side sample return",
+  "ISRO: Chandrayaan-3 landing near the lunar south pole, 23 August 2023 (isro.gov.in)",
+  "NASA: Apollo Passive Seismic Experiment, shallow moonquakes; Watters et al. (2019) Shallow seismic activity and young thrust faults on the Moon, Nature Geoscience 12",
+  "NASA: South Pole-Aitken basin; lunar maria; why the eclipsed Moon turns red",
+  "Laskar, Joutel & Robutel (1993) Stabilization of the Earth's obliquity by the Moon, Nature 361",
+  "NASA Artemis program overview (nasa.gov/artemis); NASA: Apollo 8 Earthrise; Saturn V",
+  "ESA: building a lunar base with 3D printing and sintered regolith (esa.int)"
+ ],
+ "chapters": [
+  {
+   "title": "Our Companion in the Sky",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Moon",
+    "full moon",
+    "moon night sky"
+   ],
+   "paragraphs": [
+    {
+     "text": "For as long as humans have looked up, the Moon has been there. It lights the night, marks the months and pulls the oceans back and forth.",
+     "media": [
+      "video:full moon",
+      "video:moon rising",
+      "nasa:full Moon"
+     ],
+     "callout": [
+      "OUR",
+      "COMPANION"
+     ]
+    },
+    {
+     "text": "It is the only other world that people have ever walked on, and yet it still holds many secrets.",
+     "media": [
+      "nasa:Apollo astronaut Moon",
+      "nasa:Moon surface",
+      "video:moon night sky"
+     ],
+     "callout": [
+      "THE ONLY OTHER",
+      "WORLD WE WALKED ON"
+     ]
+    },
+    {
+     "text": "It is about three hundred and eighty four thousand kilometres away, a journey that took the Apollo astronauts about three days.",
+     "media": [
+      "nasa:Earth and Moon",
+      "nasa:Apollo spacecraft",
+      "video:moon telescope"
+     ],
+     "callout": [
+      "384,000 KM",
+      "AWAY"
+     ]
+    },
+    {
+     "text": "Using real images from NASA and space agencies around the world, this is the story of our closest neighbour: where it came from, what we found there, and why we are going back.",
+     "media": [
+      "nasa:Earthrise Apollo 8",
+      "nasa:Moon from orbit",
+      "video:moon timelapse"
+     ],
+     "callout": [
+      "THE STORY",
+      "OF THE MOON"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Born From a Collision",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Moon",
+    "nasa:Earth from space",
+    "moon craters"
+   ],
+   "paragraphs": [
+    {
+     "text": "The Moon is about three thousand five hundred kilometres across, a little over a quarter the width of Earth. That makes it unusually large compared with the planet it orbits.",
+     "media": [
+      "nasa:Moon and Earth",
+      "nasa:Earth and Moon from space",
+      "nasa:full Moon"
+     ],
+     "callout": [
+      "~1/4 THE WIDTH",
+      "OF EARTH"
+     ]
+    },
+    {
+     "text": "Most scientists think it formed about four and a half billion years ago, in a colossal crash. A young planet about the size of Mars slammed into the early Earth.",
+     "media": [
+      "nasa:planet collision illustration",
+      "nasa:early Earth",
+      "video:space"
+     ],
+     "callout": [
+      "A GIANT",
+      "IMPACT"
+     ]
+    },
+    {
+     "text": "The impact blasted molten rock into orbit, and over time that debris came together to form the Moon. Rocks brought back by the Apollo astronauts are strikingly similar to rocks on Earth, which supports this idea.",
+     "media": [
+      "nasa:Apollo Moon rock",
+      "nasa:lunar sample",
+      "nasa:Moon surface"
+     ],
+     "callout": [
+      "MADE FROM",
+      "EARTH"
+     ]
+    },
+    {
+     "text": "For hundreds of millions of years afterwards, the young Moon was battered by asteroids, and huge eruptions of lava flooded its lowlands.",
+     "media": [
+      "nasa:Moon craters",
+      "nasa:lunar lava plains",
+      "nasa:Moon surface"
+     ],
+     "callout": [
+      "BATTERED",
+      "AND FLOODED"
+     ]
+    },
+    {
+     "text": "When it formed, the Moon was much closer to Earth than it is today. It would have looked enormous in the sky, and it has been slowly drifting away ever since.",
+     "media": [
+      "video:moon rising",
+      "nasa:Moon",
+      "video:big moon"
+     ],
+     "callout": [
+      "DRIFTING",
+      "AWAY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Face We Always See",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Moon near side",
+    "nasa:far side of the Moon",
+    "full moon"
+   ],
+   "paragraphs": [
+    {
+     "text": "No matter where you are on Earth, you always see the same side of the Moon. That is because it spins exactly once each time it goes around us, a state called tidal locking.",
+     "media": [
+      "nasa:Moon near side",
+      "video:full moon",
+      "nasa:Moon rotation"
+     ],
+     "callout": [
+      "ALWAYS THE",
+      "SAME FACE"
+     ]
+    },
+    {
+     "text": "Tidal locking is common in our solar system. Most large moons, including the four great moons of Jupiter, always show the same face to their planet.",
+     "media": [
+      "nasa:Jupiter moons",
+      "nasa:Io",
+      "nasa:Europa"
+     ],
+     "callout": [
+      "COMMON IN",
+      "THE SOLAR SYSTEM"
+     ]
+    },
+    {
+     "text": "For all of human history, the far side was a mystery. Then, in 1959, the Soviet spacecraft Luna 3 sent back the first blurry pictures of it.",
+     "media": [
+      "nasa:far side of the Moon",
+      "nasa:Moon far side LRO",
+      "Luna 3 far side"
+     ],
+     "callout": [
+      "LUNA 3",
+      "1959"
+     ]
+    },
+    {
+     "text": "The far side turned out to look very different: covered in craters, with very few of the dark plains we see on the near side. Scientists think the crust there is thicker.",
+     "media": [
+      "nasa:far side of the Moon",
+      "nasa:Moon craters",
+      "nasa:lunar highlands"
+     ],
+     "callout": [
+      "A DIFFERENT",
+      "WORLD"
+     ]
+    },
+    {
+     "text": "It is often called the dark side, but it is not dark at all. It gets just as much sunlight as the near side. In 2019, China's Chang'e 4 became the first spacecraft to land there, and in 2024, Chang'e 6 brought back the first rocks from the far side.",
+     "media": [
+      "nasa:Moon far side sunlight",
+      "Chang'e 4 rover",
+      "nasa:Moon surface"
+     ],
+     "callout": [
+      "NOT",
+      "DARK"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Scarred Surface",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Moon craters",
+    "nasa:lunar maria",
+    "moon telescope"
+   ],
+   "paragraphs": [
+    {
+     "text": "Look at the Moon through binoculars, and you can see its scars. Without wind, rain or moving continents to wipe them away, craters from billions of years of impacts are still there.",
+     "media": [
+      "video:moon telescope",
+      "nasa:Moon craters",
+      "nasa:Tycho crater"
+     ],
+     "callout": [
+      "BILLIONS OF YEARS",
+      "OF SCARS"
+     ]
+    },
+    {
+     "text": "The largest, the South Pole-Aitken basin, is about two and a half thousand kilometres wide, one of the biggest known impact craters in the solar system.",
+     "media": [
+      "nasa:South Pole-Aitken basin",
+      "nasa:Moon south pole",
+      "nasa:lunar crater"
+     ],
+     "callout": [
+      "2,500 KM",
+      "CRATER"
+     ]
+    },
+    {
+     "text": "Some craters are surrounded by bright rays of rock splashed out for hundreds of kilometres. At full moon, the rays around the crater Tycho can be seen from Earth with binoculars.",
+     "media": [
+      "nasa:Tycho crater",
+      "nasa:crater rays",
+      "video:full moon"
+     ],
+     "callout": [
+      "TYCHO",
+      "RAYS"
+     ]
+    },
+    {
+     "text": "The dark patches that make the face of the man in the Moon are plains of ancient lava. Early astronomers thought they were seas and called them maria, the Latin word for seas. The Sea of Tranquility, where Apollo 11 landed, has never held a drop of water.",
+     "media": [
+      "nasa:lunar maria",
+      "nasa:Sea of Tranquility",
+      "video:full moon close"
+     ],
+     "callout": [
+      "SEAS",
+      "OF LAVA"
+     ]
+    },
+    {
+     "text": "The Moon is not completely quiet either. Instruments left by the Apollo astronauts recorded moonquakes, and some shallow ones were strong enough to rattle the ground for more than ten minutes.",
+     "media": [
+      "nasa:Apollo seismometer",
+      "nasa:Moon surface",
+      "nasa:lunar landscape"
+     ],
+     "callout": [
+      "MOON",
+      "QUAKES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "One Giant Leap",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Apollo 11",
+    "nasa:Saturn V launch",
+    "nasa:Apollo astronaut"
+   ],
+   "paragraphs": [
+    {
+     "text": "On the twentieth of July 1969, the world watched as the Apollo 11 lunar module landed on the Moon.",
+     "media": [
+      "nasa:Apollo 11 lunar module",
+      "nasavideo:Apollo 11",
+      "nasa:Saturn V launch"
+     ],
+     "callout": [
+      "20 JULY",
+      "1969"
+     ]
+    },
+    {
+     "text": "They were launched by the Saturn V, one of the most powerful rockets ever flown. It stood about one hundred and ten metres tall, taller than the Statue of Liberty.",
+     "media": [
+      "nasa:Saturn V launch",
+      "nasavideo:Saturn V launch",
+      "nasa:Saturn V"
+     ],
+     "callout": [
+      "110 M",
+      "SATURN V"
+     ]
+    },
+    {
+     "text": "Neil Armstrong stepped onto the surface and said: that's one small step for man, one giant leap for mankind. Buzz Aldrin soon joined him, while Michael Collins circled overhead.",
+     "media": [
+      "nasa:Apollo 11 Aldrin",
+      "nasa:Apollo 11 footprint",
+      "nasavideo:Apollo 11 moonwalk"
+     ],
+     "callout": [
+      "ONE GIANT",
+      "LEAP"
+     ]
+    },
+    {
+     "text": "Between 1969 and 1972, twelve astronauts walked on the Moon. They drove electric rovers, set up experiments and brought back about three hundred and eighty kilograms of rock and soil.",
+     "media": [
+      "nasa:Apollo lunar rover",
+      "nasa:Apollo 17",
+      "nasa:Apollo astronaut flag"
+     ],
+     "callout": [
+      "12",
+      "MOONWALKERS"
+     ]
+    },
+    {
+     "text": "With no wind to blow them away, their footprints could stay there for millions of years.",
+     "media": [
+      "nasa:Apollo footprint",
+      "nasa:boot print Moon",
+      "nasa:Moon surface"
+     ],
+     "callout": [
+      "FOOTPRINTS",
+      "FOR MILLIONS OF YEARS"
+     ]
+    },
+    {
+     "text": "Seven months before the first landing, the crew of Apollo 8 became the first people to orbit the Moon. On Christmas Eve 1968, they photographed the Earth rising over the lunar horizon, an image known as Earthrise.",
+     "media": [
+      "nasa:Earthrise Apollo 8",
+      "nasa:Apollo 8",
+      "nasa:Earth from Moon"
+     ],
+     "callout": [
+      "EARTHRISE",
+      "1968"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A World of Extremes",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Moon surface",
+    "nasa:astronaut Moon",
+    "nasa:Moon landscape"
+   ],
+   "paragraphs": [
+    {
+     "text": "The Moon has almost no atmosphere. Without air to hold heat, temperatures swing from about one hundred and twenty degrees Celsius in sunlight to about minus one hundred and thirty at night.",
+     "media": [
+      "nasa:Moon surface sunlight",
+      "nasa:lunar landscape",
+      "nasa:Moon terminator"
+     ],
+     "callout": [
+      "+120°C TO",
+      "-130°C"
+     ]
+    },
+    {
+     "text": "Its gravity is about one sixth of Earth's. That is why astronauts bounced and hopped across the surface, and why a person who weighs sixty kilograms on Earth would weigh the equivalent of just ten on the Moon.",
+     "media": [
+      "nasavideo:astronaut hopping Moon",
+      "nasa:Apollo astronaut jumping",
+      "nasa:Apollo 16"
+     ],
+     "callout": [
+      "1/6",
+      "GRAVITY"
+     ]
+    },
+    {
+     "text": "A day on the Moon, from one sunrise to the next, lasts about twenty nine and a half Earth days.",
+     "media": [
+      "nasa:lunar sunrise",
+      "nasa:Moon terminator",
+      "nasa:Moon phases"
+     ],
+     "callout": [
+      "1 DAY =",
+      "29.5 EARTH DAYS"
+     ]
+    },
+    {
+     "text": "The ground is covered in regolith, a fine, sharp dust made by billions of years of tiny meteorite impacts. It clung to the astronauts' suits and smelled, they said, like spent gunpowder.",
+     "media": [
+      "nasa:lunar regolith",
+      "nasa:Apollo dusty suit",
+      "nasa:Moon soil"
+     ],
+     "callout": [
+      "MOON DUST",
+      "SMELLS LIKE GUNPOWDER"
+     ]
+    },
+    {
+     "text": "And there is no sound. With no air to carry it, the Moon is completely silent.",
+     "media": [
+      "nasa:Moon landscape",
+      "nasa:Earthrise",
+      "nasa:lunar horizon"
+     ],
+     "callout": [
+      "TOTAL",
+      "SILENCE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How the Moon Shapes Earth",
+   "ambience": "ocean",
+   "fallback": [
+    "ocean tides",
+    "full moon ocean",
+    "waves"
+   ],
+   "paragraphs": [
+    {
+     "text": "The Moon's gravity tugs on Earth's oceans, raising bulges of water on both sides of the planet. As Earth turns, coasts pass through those bulges, and we see the tides rise and fall.",
+     "media": [
+      "video:ocean tide",
+      "video:tide timelapse",
+      "video:moon over ocean"
+     ],
+     "callout": [
+      "THE",
+      "TIDES"
+     ]
+    },
+    {
+     "text": "Tides shape coastlines and create rich habitats between the high and low water marks, where countless creatures live.",
+     "media": [
+      "video:tide pool",
+      "video:low tide beach",
+      "video:coast waves"
+     ],
+     "callout": [
+      "LIFE BETWEEN",
+      "THE TIDES"
+     ]
+    },
+    {
+     "text": "Many living things keep time by the Moon. Corals spawn, crabs migrate and some insects find their way by moonlight.",
+     "media": [
+      "video:moonlight sea",
+      "video:crabs beach",
+      "video:moth night"
+     ],
+     "callout": [
+      "LIVING BY",
+      "THE MOON"
+     ]
+    },
+    {
+     "text": "The Moon may also help steady our planet. Its pull helps keep the tilt of Earth's axis stable, which keeps our seasons from swinging wildly over long periods of time.",
+     "media": [
+      "nasa:Earth from space",
+      "video:seasons timelapse",
+      "nasa:Earth and Moon"
+     ],
+     "callout": [
+      "A STEADY",
+      "PLANET"
+     ]
+    },
+    {
+     "text": "During a total lunar eclipse, Earth passes directly between the Sun and the Moon. Instead of disappearing, the Moon turns a deep red, because our atmosphere bends red sunlight around the Earth and onto its surface.",
+     "media": [
+      "video:lunar eclipse",
+      "video:blood moon",
+      "nasa:lunar eclipse"
+     ],
+     "callout": [
+      "BLOOD",
+      "MOON"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ice in the Shadows",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Moon south pole",
+    "nasa:lunar crater shadow",
+    "nasa:LRO"
+   ],
+   "paragraphs": [
+    {
+     "text": "For a long time, scientists believed the Moon was bone dry. Then new missions changed the story.",
+     "media": [
+      "nasa:Moon south pole",
+      "nasa:Lunar Reconnaissance Orbiter",
+      "nasa:Moon"
+     ],
+     "callout": [
+      "BONE DRY?"
+     ]
+    },
+    {
+     "text": "Near the poles, some craters are so deep that sunlight never reaches their floors. They are among the coldest places known in the solar system.",
+     "media": [
+      "nasa:permanently shadowed crater",
+      "nasa:Shackleton crater",
+      "nasa:Moon south pole"
+     ],
+     "callout": [
+      "NEVER",
+      "SEEN SUNLIGHT"
+     ]
+    },
+    {
+     "text": "Ice in these craters may have been preserved for billions of years, a frozen record of the comets and asteroids that have struck the Moon.",
+     "media": [
+      "nasa:Moon crater shadow",
+      "nasa:comet",
+      "nasa:Moon south pole"
+     ],
+     "callout": [
+      "A FROZEN",
+      "RECORD"
+     ]
+    },
+    {
+     "text": "In 2009, NASA crashed a rocket stage into one of these craters and studied the plume it threw up. It contained water. Since then, other observations have even found traces of water on the sunlit surface.",
+     "media": [
+      "nasa:LCROSS",
+      "nasa:LCROSS impact",
+      "nasa:Moon crater"
+     ],
+     "callout": [
+      "WATER",
+      "FOUND"
+     ]
+    },
+    {
+     "text": "In 2023, India's Chandrayaan-3 became the first spacecraft to land near the Moon's south pole, the region where that ice is thought to be hiding.",
+     "media": [
+      "Chandrayaan-3",
+      "nasa:Moon south pole",
+      "nasa:lunar surface"
+     ],
+     "callout": [
+      "CHANDRAYAAN-3",
+      "2023"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Going Back",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Artemis",
+    "nasa:SLS launch",
+    "nasa:Moon"
+   ],
+   "paragraphs": [
+    {
+     "text": "Now the Moon is the focus of a new space race. Several nations and private companies are sending landers, and NASA's Artemis program is preparing to land astronauts near the south pole.",
+     "media": [
+      "nasa:Artemis",
+      "nasa:SLS rocket launch",
+      "nasa:Orion spacecraft Moon"
+     ],
+     "callout": [
+      "A NEW",
+      "SPACE RACE"
+     ]
+    },
+    {
+     "text": "The ice in the shadowed craters could one day give explorers drinking water, oxygen to breathe and even hydrogen for rocket fuel.",
+     "media": [
+      "nasa:Moon south pole",
+      "nasa:astronaut Moon",
+      "nasa:lunar base concept"
+     ],
+     "callout": [
+      "WATER,",
+      "AIR, FUEL"
+     ]
+    },
+    {
+     "text": "Engineers are even testing ways to build with moon dust, turning regolith into bricks with concentrated sunlight or 3D printers.",
+     "media": [
+      "nasa:lunar regolith",
+      "video:3d printer",
+      "nasa:lunar base concept"
+     ],
+     "callout": [
+      "BRICKS FROM",
+      "MOON DUST"
+     ]
+    },
+    {
+     "text": "From there, the Moon could become a stepping stone for longer journeys, perhaps one day to Mars.",
+     "media": [
+      "nasa:Orion Moon Earth",
+      "nasa:Mars",
+      "nasa:Earthrise"
+     ],
+     "callout": [
+      "A STEPPING",
+      "STONE"
+     ]
+    },
+    {
+     "text": "So the next time you see the Moon rising over the horizon, remember: you are looking at a world born from a collision, scarred by billions of years of impacts, and still waiting for us to return.",
+     "media": [
+      "video:moon rising",
+      "video:full moon night",
+      "nasa:full Moon"
+     ],
+     "callout": [
+      "WAITING",
+      "FOR US"
+     ]
+    }
+   ]
+  }
+ ]
+}
