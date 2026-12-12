@@ -50,7 +50,9 @@ NEGATIVE = {"lion": re.compile(r"sea ?lions?|lionfish|lion'?s mane|ant ?lion|lio
             "buffalo": re.compile(r"buffalo,? (new york|ny)|bills|downtown|street|city|university|bison", re.I),
             "impala": re.compile(r"chevrolet|chevy|\bcar\b|impala hotel", re.I),
             "jaguar": re.compile(r"\bcar\b|\bxj|\bf-type|jaguar cars", re.I),
-            "cheetah": re.compile(r"car\b|aircraft|robot", re.I)}
+            "cheetah": re.compile(r"car\b|aircraft|robot", re.I),
+            "bee": re.compile(r"bee-?eaters?|beetles?|\bbeef\b", re.I),
+            "penguin": re.compile(r"king penguin|angelfish|emperor fish", re.I)}
 STOP = {"from", "with", "space", "nasa", "photo", "close", "view", "the", "and", "flight", "portrait"}
 
 
