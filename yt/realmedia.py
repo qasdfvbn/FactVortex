@@ -26,6 +26,9 @@ NASA = "https://images-api.nasa.gov/search"
 
 OK_LICENSE = re.compile(r"^(public domain|pd[\s-]|pd$|cc0|cc[\s-]by[\s-]\d|cc[\s-]by \d|attribution$)", re.I)
 BAD_LICENSE = re.compile(r"\b(sa|nc|nd|share ?alike|gfdl)\b", re.I)
+# museum specimen photos: a catalogue number "(AM MA120955-1)" or a taxonomic authority "(Linnaeus, 1758)"
+SPECIMEN = re.compile(r"\((?:AM|NHM|NHMUK|USNM|MCZ|FMNH|ROM|NMNH|MNHN|ZMB|RMNH|MVZ|CAS|LACM|YPM|AMNH)[ _:-]?[A-Z]*[ _:-]?\d+|"
+                      r"\([A-Z][a-zé]+(?: (?:&|and|et) [A-Z][a-z]+)?,? 1[789]\d\d\)")
 BAD_TITLE = re.compile(r"\b(maps?|diagrams?|charts?|graphs?|logos?|drawings?|illustrations?|sketch(es)?|stamps?|"
                        r"coins?|posters?|paintings?|engravings?|plates?|svg|icons?|screenshots?|text|scheme|"
                        r"schema|labels?|labell?ed|annotated|infographics?|cartoons?|clipart|book|page|"
@@ -141,7 +144,7 @@ def commons(query, limit=25, landscape=False, video=False):
             continue
         elif landscape and (w < 1600 or w / max(1, h) < 1.2 and w < 2400):
             continue
-        if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats):
+        if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats) or SPECIMEN.search(title):
             continue
         if not relevant(query, title, cats, strict=video):
             continue
@@ -247,7 +250,10 @@ BAD_TAGS = re.compile(r"\b(animation|animated|cartoon|anime|3d|render(ing)?|cgi|
                       r"loop(able)?|vj|abstract|background|particles?|fractal|digital|virtual|game|toy|plush|"
                       r"zoo|captivity|captive|falconry|enclosure|cage|aquarium|exhibit|visitors?|hoop|training|tricks?|"
                       r"performance|show|dolphinarium|marine park|sea ?world|pool|fishing|fisherm[ae]n|caught|angling|"
-                      r"surf(er|ing)|wind ?surf\w*|kite ?surf\w*|tourists?|circus|statue|sculpture|drawing|painting)\b", re.I)
+                      r"surf(er|ing)|wind ?surf\w*|kite ?surf\w*|tourists?|circus|statue|sculpture|drawing|painting|"
+                      r"food|seafood|cooking|cooked|kitchen|chef|recipe|ingredients?|grill(ed|ing)?|barbecue|bbq|skewers?|"
+                      r"fried|boiling|saucepan|cutting board|knife|sashimi|sushi|dish|meal|cuisine|restaurant|pickled|"
+                      r"rollmop|canned|fillet|frozen food|soap bubbles?|bird feeder|birdseed)\b", re.I)
 LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus": "leopard",
          "crocuta crocuta": "hyena", "lycaon pictus": "african wild dog", "crocodylus niloticus": "crocodile",
          "syncerus caffer": "buffalo", "orcinus orca": "orca", "carcharodon carcharias": "white shark",
@@ -317,7 +323,44 @@ def _pixabay_search(q, portrait=False):
     return hits
 
 
+PARTS = {"feet", "foot", "tube", "toe", "toes", "pads", "claw", "claws", "beak", "bill", "leg", "legs", "neck", "nose",
+         "mouth", "gills", "gill", "shell", "scales", "feathers", "feather", "fur", "paw", "paws", "horn", "horns",
+         "tusk", "tusks", "tongue", "teeth", "tooth", "jaw", "whiskers", "spines", "tentacles", "suckers", "body",
+         "tide", "pool", "pools", "rock", "rocks", "shore", "beach", "coast", "sand", "seabed", "bottom", "surface",
+         "flow", "eruption", "comb", "grove", "crater", "field", "plains", "close", "up", "timelapse", "time", "lapse", "footage", "shot", "view", "4k", "hd"}
+
+
+ANIMALS = set("""owl owls falcon falcons hawk eagle eagles kestrel tern terns gull gulls albatross penguin penguins
+flamingo flamingos hummingbird hummingbirds crow crows raven parrot parrots heron ostrich emu cassowary pigeon
+duck grebe lyrebird woodpecker vulture shark sharks whale whales dolphin dolphins orca orcas seal seals sealion
+walrus otter otters turtle turtles tortoise crocodile crocodiles alligator lizard gecko chameleon iguana snake
+python cobra frog frogs toad axolotl salamander newt fish starfish seastar jellyfish octopus squid cuttlefish crab
+lobster shrimp krill coral urchin ray manta eel seahorse lion lions lioness tiger leopard cheetah jaguar puma
+lynx hyena hyenas dog dogs wolf wolves fox elephant elephants giraffe giraffes zebra zebras hippo hippopotamus
+rhino rhinoceros buffalo wildebeest gazelle antelope impala deer moose bear bears panda koala kangaroo wombat
+sloth sloths monkey gorilla chimpanzee orangutan bat bats rat rats mouse squirrel beaver platypus camel horse
+butterfly butterflies moth bee bees wasp ant ants beetle spider tardigrade worm snail""".split())
+
+
 def _subject_core(words):
+    """(subject word, words that must all be in the tags).
+
+    When the query names an animal, the animal is the subject: "great horned owl" -> owl (not
+    "horned": no horned rhinos, poppies or grebes); the naming word right before it is kept for
+    species precision ("horned owl", "emperor penguin", but just "elephant" for "african elephant").
+    Otherwise the first meaningful word is the subject, with the second for precision."""
+    joined = " ".join(words)
+    for key, val in SPECIES.items():      # compound names: "tiger shark", "leopard seal", "white shark"
+        if re.search(rf"\b{re.escape(key)}s?\b", joined):
+            vw = val.split()
+            return vw[-1], [w for w in vw if w not in ("african", "great", "common")] or vw[-1:]
+    for k, w in enumerate(words):
+        if w in ANIMALS:
+            core = [w]
+            prev = words[k - 1] if k else ""
+            if prev and prev not in STOP and prev not in SUBJ_STOP and prev not in GENERIC and len(prev) > 2:
+                core = [prev, w]
+            return w, core
     subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), words[0] if words else "")
     # species precision: "emperor penguin" needs both words (no king penguins, no emperor angelfish),
     # "peregrine falcon" both (no kestrels or eagles); "jellyfish underwater" just the animal
@@ -334,7 +377,11 @@ SPECIES = {"great white shark": "white shark", "white shark": "white shark", "ti
            "king penguin": "king penguin", "peregrine": "peregrine falcon", "bottlenose": "bottlenose dolphin",
            "wild dog": "african wild dog", "painted dog": "african wild dog", "snow leopard": "snow leopard",
            "polar bear": "polar bear", "brown bear": "brown bear", "grizzly": "grizzly bear", "giant squid": "giant squid",
-           "manta": "manta ray", "sea otter": "sea otter", "sea turtle": "sea turtle", "green turtle": "sea turtle"}
+           "manta": "manta ray", "sea otter": "sea otter", "sea turtle": "sea turtle", "green turtle": "sea turtle",
+           "sea star": "starfish", "seastar": "starfish", "bubble net": "humpback whale", "sea lion": "sea lion",
+           "water bear": "tardigrade", "reef shark": "reef shark", "blue shark": "blue shark",
+           "whitetip": "whitetip shark", "lemon shark": "lemon shark", "bull shark": "bull shark",
+           "electric eel": "electric eel", "mantis shrimp": "mantis shrimp", "pistol shrimp": "pistol shrimp"}
 
 
 SHOW = re.compile(r"sea ?world|marineland|loro parque|dolphinarium|circus|\bshow\b", re.I)
@@ -698,7 +745,7 @@ def track(path, start, length, aspect=9 / 16, fps=4.0):
         path_.append(x)
     clarity = float(np.median(peaks))
     track_ = [[round(k / fps, 2), round(min(max(0.0, px), sw - win) / sw, 4)] for k, px in enumerate(path_)]
-    return {"track": track_, "fit": clarity < 1.2, "clarity": round(clarity, 2)}
+    return {"track": track_, "fit": clarity < 1.08, "clarity": round(clarity, 2)}
 
 
 def crop_x(probe):
