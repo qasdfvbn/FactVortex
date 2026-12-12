@@ -1,7 +1,7 @@
-# Idea report — 2026-12-12T09:02Z
+# Idea report — 2026-12-12T09:12Z
 
 Ideas scored: 43 · eligible (verified + original + strong hook): 4
-Sources reachable: google_trends, science_news
+Sources reachable: google_trends, science_news, wikipedia
 
 ## Top eligible ideas
 

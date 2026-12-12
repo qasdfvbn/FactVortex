@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T09:02Z",
+ "generated": "2026-12-12T09:12Z",
  "ideas": [
   {
    "category": "brain",
@@ -2079,7 +2079,7 @@
    "query": "technology news",
    "traffic": 500,
    "category": "technology",
-   "context": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates My open letter to Congress about AI | Bill Gates Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare"
+   "context": "The market is starting to separate the AI winners from the losers Nscale Pauses Work on Anthropic Data Center After Cash Crunch Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing"
   },
   {
    "source": "google_trends",
@@ -2091,25 +2091,9 @@
   },
   {
    "source": "google_trends",
-   "geo": "GB",
-   "query": "best picture oscar winners",
-   "traffic": 100,
-   "category": "history",
-   "context": "Oscars 2027 Best Actor Predictions: Nominees, Contenders, & Winner Oscars 2026: Oscar Best Actor Nominees Odds on Kalshi, With Malkovich, Scott and Damon Near Locks Will John Malkovich or Andrew Scott Win the Best Actor Academy Award? Trends, History and Predictions"
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "ivar stenberg",
-   "traffic": 200,
-   "category": "ocean",
-   "context": "Will Ivar Stenberg Score a Goal vs. the Los Angeles Kings on December 11? NHL Goal Scorer Parlay for Saturday (Dec 12th): NHL Predictions Celebrini, Stenberg each extends point streak to nine, Sharks defeat Kings"
-  },
-  {
-   "source": "google_trends",
    "geo": "CA",
    "query": "macklin celebrini",
-   "traffic": 1000,
+   "traffic": 500,
    "category": "ocean",
    "context": "‘Really dirty play’: Celebrini calls out Kings’ Anderson for hit on Smith Sharks’ Macklin Celebrini angry about ‘really dirty’ L.A. Kings hit on teammate Benches empty, over a dozen players get involved in Sharks/Kings brawl"
   },
@@ -2124,21 +2108,37 @@
   {
    "source": "google_trends",
    "geo": "AU",
+   "query": "icc cwc qualifiers playoff",
+   "traffic": 200,
+   "category": "space",
+   "context": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - 15th Match - Uganda vs Kuwait and 16th Match - UAE vs Italy - 13th December 2026 ITA 112 vs NAM 271/4 (Jonty Webb 6(21) ) | Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, b"
+  },
+  {
+   "source": "google_trends",
+   "geo": "AU",
    "query": "south africa vs india",
-   "traffic": 100,
+   "traffic": 200,
    "category": "mysteries",
    "context": "Harmanpreet and a Test century that was worth the wait Balance, nuance, mystery and a lot to play for South Africa fight after India take massive lead"
+  },
+  {
+   "source": "google_trends",
+   "geo": "AU",
+   "query": "central coast mariners vs brisbane roar standings",
+   "traffic": 2000,
+   "category": "space",
+   "context": "Roar extend unbeaten start amid more Mariners misery Roar star warns of Mariners ambush Tom Aldred | Post-Match Interview | Central Coast Mariners v Brisbane Roar | A-League Men | 13 Dec 2026"
   }
  ],
  "leads_by_category": {
   "strange_science": 10,
   "animals": 2,
-  "space": 11,
+  "space": 13,
   "human_body": 6,
-  "ocean": 4,
+  "ocean": 3,
   "psychology": 2,
   "brain": 1,
-  "history": 1,
+  "history": 0,
   "technology": 5,
   "ancient": 1,
   "extreme_nature": 1,
@@ -2687,6 +2687,6 @@
  "sources_ok": {
   "google_trends": true,
   "science_news": true,
-  "wikipedia_top": false
+  "wikipedia": true
  }
 }
