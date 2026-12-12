@@ -556,10 +556,11 @@ def main():
         if man.get("voice_fallback_paragraphs"):
             raise SystemExit(f"{man['voice_fallback_paragraphs']} paragraph(s) used the robotic fallback voice: not uploading")
         from yt.upload import upload
-        upload(out / name, meta, out / "thumbnail.png")
+        vid = upload(out / name, meta, out / "thumbnail.png")
         done = ROOT / "content" / "done"
         done.mkdir(exist_ok=True)
-        (done / Path(a.doc).name).write_text(Path(a.doc).read_text())
+        rec = dict(json.loads(Path(a.doc).read_text()), youtube_id=vid)   # Shorts link to it
+        (done / Path(a.doc).name).write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
     print(json.dumps({"qc": rep["summary"], "minutes": man["narration_minutes"], "footage": man["footage"],
                       "total_s": man["total_seconds"]}))
 
