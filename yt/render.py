@@ -366,12 +366,14 @@ def render_video(cfg, script, words, duration, audio_path: Path, out_path: Path,
 def mix_audio(voice: Path, bed: Path, sfx_dir: Path, beat_starts, out: Path, bed_gain=0.12):
     """voice + music bed + whoosh on every beat change, loudness-normalised to -14 LUFS."""
     inputs = ["-i", str(voice), "-i", str(bed)]
-    filters = ["[1:a]volume=%.3f[bed]" % bed_gain]
-    labels = ["[0:a]", "[bed]"]
+    from studio.audio import BED_CHAIN, DUCK, VOICE_CHAIN
+    filters = [f"[0:a]{VOICE_CHAIN},asplit=2[v][vk]",
+               f"[1:a]volume={bed_gain:.3f},{BED_CHAIN}[b0]", f"[b0][vk]{DUCK}[bed]"]
+    labels = ["[v]", "[bed]"]
     for k, s in enumerate(beat_starts[1:], start=2):
         inputs += ["-i", str(sfx_dir / "whoosh.wav")]
         ms = max(0, int((s - 0.2) * 1000))
-        filters.append(f"[{k}:a]adelay={ms}|{ms},volume=0.5[s{k}]")
+        filters.append(f"[{k}:a]adelay={ms}|{ms},volume=0.35[s{k}]")
         labels.append(f"[s{k}]")
     filters.append("".join(labels) + f"amix=inputs={len(labels)}:duration=first:normalize=0,"
                    "loudnorm=I=-14:TP=-1.5:LRA=11[out]")

@@ -183,10 +183,10 @@ def last_format():
     return fmt
 
 
-def real_next():
-    """Next queue script that has a real-photo media plan (and no cinematic version)."""
+def real_next(skip=()):
+    """Next queue script that has a real-footage media plan."""
     for f in sorted(QUEUE.glob("*.json")):
-        if (CINEMATIC / f.name).exists() or is_repeat(f):
+        if f.name in skip or is_repeat(f):
             continue
         if realmedia.plan_for(json.loads(f.read_text())):
             return f
@@ -282,28 +282,38 @@ def main():
     live = a.upload and not a.dry_run
     yt_done = live and "youtube" in plats   # the script counts as done only after YouTube
     DONE.mkdir(exist_ok=True)
-    # 0) real-photo Shorts alternate with cinematic ones (one each, by the last published format)
-    if not a.id and os.environ.get("REAL_MEDIA", "1") != "0" and last_format() != "real":
-        path = real_next()
-        if path:
-            try:
-                out, meta = make(path, require_real=True)
-                words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
-                if quality_gate(out, words):
-                    if live or a.dry_run:
-                        ok = publish(out, meta, path, plats, a.dry_run)
-                        if yt_done and ok:
-                            shutil.move(str(path), DONE / path.name)
-                            stamp_done(DONE / path.name, "real")
-                        if yt_done and not ok:
-                            raise SystemExit("YouTube upload failed (other platforms ran independently)")
-                    return
-                park(path, "QC failed (real-photo render)")
-                print(f"[real] {path.stem}: QC failed, slot goes to a cinematic Short")
-            except ContentRejected as exc:
-                park(path, f"content QC failed: {exc}")
-            except RealMediaUnavailable:
-                print(f"[real] {path.stem}: not enough licensed photos, slot goes to a cinematic Short")
+    # 0) every Short is a real-footage mini documentary. A script that cannot be made (no accurate
+    #    footage, QC fail) is parked and the next real script is tried; the animated engine is only an
+    #    emergency fallback so a slot is never left empty.
+    tried, skip = 0, set()
+    while not a.id and os.environ.get("REAL_MEDIA", "1") != "0" and tried < 3:
+        path = real_next(skip)
+        if not path:
+            break
+        tried += 1
+        skip.add(path.name)
+        try:
+            out, meta = make(path, require_real=True)
+            words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
+            if quality_gate(out, words):
+                if live or a.dry_run:
+                    ok = publish(out, meta, path, plats, a.dry_run)
+                    if yt_done and ok:
+                        shutil.move(str(path), DONE / path.name)
+                        stamp_done(DONE / path.name, "real")
+                    if yt_done and not ok:
+                        raise SystemExit("YouTube upload failed (other platforms ran independently)")
+                return
+            park(path, "QC failed (real-footage render)")
+            print(f"[real] {path.stem}: QC failed, trying the next real script")
+        except ContentRejected as exc:
+            park(path, f"content QC failed: {exc}")
+        except RealMediaUnavailable:
+            print(f"[real] {path.stem}: not enough accurate footage, trying the next real script")
+        if a.dry_run:
+            break
+    if not a.id and tried:
+        print("[real] no real-footage Short could be made: emergency fallback to the animated engine")
     # 1) cinematic Shorts (rigged animation) go first
     if a.id:  # a named id renders its cinematic version when there is one (manual tests)
         cin = CINEMATIC / f"{a.id}.json" if (CINEMATIC / f"{a.id}.json").exists() else None
