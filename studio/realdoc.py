@@ -133,17 +133,21 @@ class Footage:
         """Moving footage first: a fresh clip, then an unused stretch of a clip already downloaded
         for the same query; photos only when video_only is False."""
         pool = self._pool(q)
+        tries = 0
         for c in list(pool):
             if c["url"] in self.used:
                 pool.remove(c)
                 continue
             if video_only and c.get("kind") != "video":
                 continue
+            if c.get("kind") == "video" and tries >= 4:   # each failed clip is a full download: cap it
+                continue
             pool.remove(c)
             self.used.add(c["url"])
             if c.get("kind") == "video":
                 dest = self.folder / f"shot_{idx:03d}.vid"
                 ok = rm.download_video(c, dest)
+                tries += 0 if ok else 1
             else:
                 dest = self.folder / f"shot_{idx:03d}.jpg"
                 ok = rm._download(c, dest, landscape=True)
@@ -153,7 +157,8 @@ class Footage:
             start = None
             if c.get("kind") == "video":
                 d = c.get("duration") or 0
-                start = min(d * 0.1, max(0.0, d - need - FADE))
+                # around the brightest verified moment (NASA clips often open on black or titles)
+                start = max(0.0, min(d * c.get("best_at", 0.1) - need / 2, d - need - FADE))
                 if d - (start + need + FADE) >= 3:
                     self.spare.setdefault(self.subject(q) or q, []).append([str(dest), d, start + need + FADE + 0.5, 1])
             self.prev = str(dest)
