@@ -1,19 +1,19 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-12T21:54Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-12T21:56Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **97**; Short slots without a script: **53**
-- Documentary scripts in stock: **6**; documentary slots without a script: **9**
-- First empty slot: 2026-12-26 20:10 UTC
+- Documentary scripts in stock: **7**; documentary slots without a script: **8**
+- First empty slot: 2026-12-28 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Planned | 18 |
-| documentary | Missing | 9 |
-| documentary | Script Ready | 6 |
+| doc-short | Planned | 21 |
+| documentary | Missing | 8 |
+| documentary | Script Ready | 7 |
 | short | Missing | 53 |
 | short | Script Ready | 97 |
 
@@ -22,14 +22,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 - Wildlife and Animals: 48
 - Strange Science Facts: 29
 - Space and Astronomy: 18
+- Ocean and Deep Sea: 11
 - Extreme Nature: 10
 - Human Body: 8
-- Ocean and Deep Sea: 7
 - Dinosaurs: 1
 
 ## Resources (free limits)
 
-- 168 Shorts + 15 documentaries ≈ 66.7 runner hours, ≈ 11.1 GB of artifacts if all were pre-rendered at once
+- 171 Shorts + 15 documentaries ≈ 67.4 runner hours, ≈ 11.2 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.
@@ -134,15 +134,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Sat 26 Dec | 11:10 | 08:10 | Doc Short | Masters of Disguise – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sat 26 Dec | 18:40 | 15:40 | Short | Orca Families Speak Their Own Dialects | Script Ready | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 21:40 | 18:40 | Short | Sea Turtles Navigate With Earth's Magnetic Field | Script Ready | YouTube, Instagram, Facebook |
-| Sat 26 Dec | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Sat 26 Dec | 23:10 | 20:10 | **Documentary** | Cities Under the Sea: The Hidden Life of Coral Reefs | Script Ready | YouTube |
 | Sun 27 Dec | 01:40 | 22:40 | Short | The Bird That Flies to the Moon and Back | Script Ready | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 03:40 | 00:40 | Short | Humpback Whales Hunt With Nets Made of Bubbles | Script Ready | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 05:40 | 02:40 | Short | This Moon May Hold More Water Than Earth | Script Ready | YouTube, Instagram, Facebook |
+| Sun 27 Dec | 06:55 | 03:55 | Doc Short | Some Hunters Team Up Across Species (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Sun 27 Dec | 17:10 | 14:10 | Doc Short | Back-to-back Heatwaves Bleached Large Parts of the Great Barrier Reef (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 27 Dec | 18:40 | 15:40 | Short | Birds Are Living Dinosaurs | Script Ready | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 21:40 | 18:40 | Short | Why Auroras Glow Green and Red | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 01:40 | 22:40 | Short | Why Some Beaches Glow Blue at Night | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 03:40 | 00:40 | Short | The Sahara Desert Fertilises the Amazon | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 05:40 | 02:40 | Short | The Fish That Shoots Insects Out of the Air | Script Ready | YouTube, Instagram, Facebook |
+| Mon 28 Dec | 11:10 | 08:10 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 28 Dec | 18:40 | 15:40 | Short | A Camel's Hump Is Full of Fat, Not Water | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 21:40 | 18:40 | Short | Sea Otters Have the Densest Fur of Any Animal | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |

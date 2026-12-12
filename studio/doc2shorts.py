@@ -376,13 +376,15 @@ def plan_moment(doc, paras, cfg):
         para = next(x for s, x in sents if s == hook[2])
         beats.append(_beat(hook[1], para, keyword(para["p"].get("callout"))))
         used.add(hook[2])
-        if para is not run[0]:                 # the hook's paragraph first, in its own order
+        if para is not run[0]:                 # the hook's paragraph first, then the story onwards
             ps = sentences(para["text"])
+            k = run.index(para)
+            ok = lambda x: not (PRONOUN.match(CONNECTIVE.sub("", sentences(x["text"])[0]))
+                                and not stand_alone(sentences(x["text"])[0], x["chapter"]))
             sents = [(s, para) for s in ps[ps.index(hook[2]) + 1:]] + \
-                    [(s, x) for x in run if x is not para
-                     and not (PRONOUN.match(CONNECTIVE.sub("", sentences(x["text"])[0]))
-                              and not stand_alone(sentences(x["text"])[0], x["chapter"]))
-                     for s in sentences(x["text"])]
+                    [(s, x) for x in run[k + 1:] for s in sentences(x["text"])]
+            if nwords(hook[1]) + sum(nwords(s) for s, _ in sents) < cfg["min_words"]:
+                sents += [(s, x) for x in run[:k] if ok(x) for s in sentences(x["text"])]
     shown = {b["keyword"] for b in beats}
     for k, (s, x) in enumerate(sents):
         if s in used:

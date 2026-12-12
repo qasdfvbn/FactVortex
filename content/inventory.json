@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:54Z",
+ "generated": "2026-12-12T21:56Z",
  "days": 30,
  "items": [
   {
@@ -969,11 +969,13 @@
   {
    "at": "2026-12-26T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "10-coral-reefs-cities-under-the-sea",
+   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.2,
+   "sources": 13
   },
   {
    "at": "2026-12-26T22:40:00Z",
@@ -1004,6 +1006,28 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2026-12-27T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
+   "title": "Some Hunters Team Up Across Species",
+   "category": "Ocean and Deep Sea",
+   "status": "Planned",
+   "doc": "10-coral-reefs-cities-under-the-sea",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-27T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d10-2-fact-coral-reefs-cities-under-the-sea",
+   "title": "Back-to-back Heatwaves Bleached Large Parts of the Great Barrier Reef",
+   "category": "Ocean and Deep Sea",
+   "status": "Planned",
+   "doc": "10-coral-reefs-cities-under-the-sea",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-27T15:40:00Z",
@@ -1054,6 +1078,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2026-12-28T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
+   "title": "Cities Under the Sea | Documentary Teaser",
+   "category": "Ocean and Deep Sea",
+   "status": "Planned",
+   "doc": "10-coral-reefs-cities-under-the-sea",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-28T15:40:00Z",
@@ -1799,35 +1834,35 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 18
+   "doc-short": 21
   },
   "status": {
-   "doc-short: Planned": 18,
-   "documentary: Missing": 9,
-   "documentary: Script Ready": 6,
+   "doc-short: Planned": 21,
+   "documentary: Missing": 8,
+   "documentary: Script Ready": 7,
    "short: Missing": 53,
    "short: Script Ready": 97
   },
   "short_scripts_in_stock": 97,
-  "documentary_scripts_in_stock": 6,
+  "documentary_scripts_in_stock": 7,
   "short_scripts_needed": 53,
-  "documentary_scripts_needed": 9,
-  "first_gap": "2026-12-26 20:10 UTC",
+  "documentary_scripts_needed": 8,
+  "first_gap": "2026-12-28 20:10 UTC",
   "categories": {
    "Strange Science Facts": 29,
    "Wildlife and Animals": 48,
    "Space and Astronomy": 18,
    "Extreme Nature": 10,
    "Human Body": 8,
-   "Ocean and Deep Sea": 7,
+   "Ocean and Deep Sea": 11,
    "Dinosaurs": 1
   }
  },
  "resources": {
-  "shorts": 168,
+  "shorts": 171,
   "documentaries": 15,
-  "runner_hours": 66.7,
-  "artifact_gb": 11.1,
+  "runner_hours": 67.4,
+  "artifact_gb": 11.2,
   "youtube_uploads_per_day_max": 6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

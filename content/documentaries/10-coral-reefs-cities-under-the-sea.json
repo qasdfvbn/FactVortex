@@ -1,0 +1,649 @@
+{
+ "id": "10-coral-reefs-cities-under-the-sea",
+ "engine": "real",
+ "series": "ocean",
+ "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
+ "thumbnail_text": [
+  "CITIES UNDER",
+  "THE SEA"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "Coral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species. This documentary uses real underwater footage to explore how reefs are built, the partnerships and hunters that live there, and what scientists are doing to save them.",
+ "tags": [
+  "coral reef",
+  "coral reefs",
+  "ocean",
+  "marine life",
+  "clownfish",
+  "parrotfish",
+  "cleaner wrasse",
+  "reef shark",
+  "sea turtle",
+  "great barrier reef",
+  "underwater",
+  "ocean documentary",
+  "nature documentary",
+  "science documentary",
+  "science"
+ ],
+ "sources": [
+  "NOAA Ocean Service and NOAA Coral Reef Conservation Program: coral reef facts, zooxanthellae, bleaching (oceanservice.noaa.gov, coralreef.noaa.gov)",
+  "NOAA (2024) NOAA confirms 4th global coral bleaching event (noaa.gov, 15 April 2024)",
+  "Great Barrier Reef Marine Park Authority: coral spawning, reef facts (gbrmpa.gov.au)",
+  "Smithsonian Ocean: corals, parrotfish, giant clams (ocean.si.edu)",
+  "Kohda et al. (2019) If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?, PLoS Biology 17",
+  "Bshary et al. (2006) Interspecific communicative and coordinated hunting between groupers and giant moray eels in the Red Sea, PLoS Biology 4",
+  "Sampaio et al. (2024) Multidimensional social influence drives leadership and composition-dependent success in octopus-fish hunting groups, Nature Ecology & Evolution 8",
+  "Ferrario et al. (2014) The effectiveness of coral reefs for coastal hazard risk reduction and adaptation, Nature Communications 5",
+  "Perry et al. (2015) Linking reef ecology to island building: parrotfish identified as major producers of island-building sediment in the Maldives, Geology 43",
+  "Hughes et al. (2017) Global warming and recurrent mass bleaching of corals, Nature 543",
+  "Simpson et al. (2005) Homeward sound, Science 308; Gordon et al. (2019) Acoustic enrichment can enhance fish community development on degraded coral reef habitat, Nature Communications 10",
+  "Souter et al. (2021) Status of Coral Reefs of the World: 2020, Global Coral Reef Monitoring Network (GCRMN) / ICRI",
+  "Encyclopaedia Britannica: clownfish, sea anemone, giant clam, moray eel"
+ ],
+ "chapters": [
+  {
+   "title": "Rainforests of the Sea",
+   "ambience": "ocean",
+   "fallback": [
+    "coral reef",
+    "reef fish",
+    "underwater reef"
+   ],
+   "paragraphs": [
+    {
+     "text": "Beneath the surface of warm, shallow seas lie some of the busiest places on Earth. Coral reefs cover far less than one percent of the ocean floor.",
+     "media": [
+      "video:coral reef",
+      "video:coral reef aerial",
+      "reef underwater"
+     ],
+     "callout": [
+      "LESS THAN 1%",
+      "OF THE SEA FLOOR"
+     ]
+    },
+    {
+     "text": "Yet they are home to about a quarter of all marine species. Fish of every colour, turtles, sharks, octopuses and countless creatures too small to see all crowd together here.",
+     "media": [
+      "video:reef fish",
+      "video:colorful fish",
+      "video:coral fish school"
+     ],
+     "callout": [
+      "~25% OF",
+      "MARINE LIFE"
+     ]
+    },
+    {
+     "text": "That is why reefs are often called the rainforests of the sea. Like a great city, every corner is taken, and every resident has a job to do.",
+     "media": [
+      "video:coral reef fish",
+      "video:coral garden",
+      "video:reef underwater"
+     ],
+     "callout": [
+      "RAINFORESTS",
+      "OF THE SEA"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Builders",
+   "ambience": "ocean",
+   "fallback": [
+    "coral polyps",
+    "hard coral",
+    "coral close up"
+   ],
+   "paragraphs": [
+    {
+     "text": "It is easy to think of coral as rock or as a plant. In fact, corals are animals, related to jellyfish and sea anemones.",
+     "media": [
+      "video:coral polyps",
+      "video:coral close up",
+      "coral polyp"
+     ],
+     "callout": [
+      "CORALS ARE",
+      "ANIMALS"
+     ]
+    },
+    {
+     "text": "Each coral is a colony of tiny animals called polyps. Every polyp has a ring of tentacles around its mouth, and at night many reach out to catch drifting plankton.",
+     "media": [
+      "video:coral polyps feeding",
+      "video:coral tentacles",
+      "coral polyps night"
+     ],
+     "callout": [
+      "TINY",
+      "POLYPS"
+     ]
+    },
+    {
+     "text": "But most of their food comes from partners living inside them. Microscopic algae in the coral's tissues use sunlight to make sugars, and they can supply up to ninety percent of the coral's energy.",
+     "media": [
+      "video:coral sunlight",
+      "video:sun rays underwater",
+      "zooxanthellae"
+     ],
+     "callout": [
+      "UP TO 90%",
+      "OF ITS ENERGY"
+     ]
+    },
+    {
+     "text": "Those algae also give many corals their colour. In return, the coral gives the algae shelter and nutrients. It is a partnership that has built reefs for millions of years.",
+     "media": [
+      "video:colorful coral",
+      "video:coral reef color",
+      "coral colors"
+     ],
+     "callout": [
+      "A PERFECT",
+      "PARTNERSHIP"
+     ]
+    },
+    {
+     "text": "Polyps take minerals from seawater to build hard skeletons of limestone. As generations grow on top of one another, the skeletons pile up, and slowly, over thousands of years, a reef is born.",
+     "media": [
+      "video:hard coral",
+      "video:brain coral",
+      "video:coral reef wide"
+     ],
+     "callout": [
+      "BUILT OVER",
+      "THOUSANDS OF YEARS"
+     ]
+    },
+    {
+     "text": "Reefs grow slowly. Many corals add only a few millimetres to a few centimetres a year, so a large reef is the work of countless generations.",
+     "media": [
+      "video:coral growth",
+      "video:staghorn coral",
+      "coral reef"
+     ],
+     "callout": [
+      "MILLIMETRES",
+      "A YEAR"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Night of the Spawning",
+   "ambience": "ocean",
+   "fallback": [
+    "coral spawning",
+    "night ocean",
+    "full moon sea"
+   ],
+   "paragraphs": [
+    {
+     "text": "Once a year on Australia's Great Barrier Reef, something extraordinary happens. A few nights after a full moon in late spring, many corals release their eggs and sperm at almost the same moment.",
+     "media": [
+      "video:coral spawning",
+      "coral spawning",
+      "video:full moon ocean"
+     ],
+     "callout": [
+      "ONE NIGHT",
+      "A YEAR"
+     ]
+    },
+    {
+     "text": "Millions of tiny pink and white bundles rise through the dark water like an upside-down snowstorm.",
+     "media": [
+      "video:coral spawning night",
+      "coral spawning bundles",
+      "video:night dive"
+     ],
+     "callout": [
+      "UPSIDE-DOWN",
+      "SNOWSTORM"
+     ]
+    },
+    {
+     "text": "Releasing them together gives eggs and sperm from different colonies the best chance to meet, and floods the water with so many that predators cannot eat them all. Corals have no eyes, yet they keep time with the water temperature, the moon and the setting sun.",
+     "media": [
+      "video:ocean night",
+      "video:moonlight sea",
+      "coral reef night"
+     ],
+     "callout": [
+      "NO EYES,",
+      "PERFECT TIMING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Partners and Cleaners",
+   "ambience": "ocean",
+   "fallback": [
+    "clownfish anemone",
+    "cleaner wrasse",
+    "reef fish"
+   ],
+   "paragraphs": [
+    {
+     "text": "On a reef, survival often depends on teamwork. Clownfish live among the stinging tentacles of sea anemones, which would kill most other small fish.",
+     "media": [
+      "video:clownfish",
+      "video:clownfish anemone",
+      "clownfish"
+     ],
+     "callout": [
+      "LIVING AMONG",
+      "STINGERS"
+     ]
+    },
+    {
+     "text": "A layer of mucus on the clownfish's skin protects it from the stings. The anemone gives the clownfish a safe home, and the clownfish chases away fish that would nibble the anemone.",
+     "media": [
+      "video:clownfish anemone close",
+      "video:sea anemone",
+      "clownfish swimming"
+     ],
+     "callout": [
+      "SAFE",
+      "HOME"
+     ]
+    },
+    {
+     "text": "Reefs also have cleaning stations. Small cleaner wrasses pick dead skin and parasites off much bigger fish, and even swim into the mouths of predators that could swallow them whole.",
+     "media": [
+      "video:cleaner wrasse",
+      "video:cleaning station fish",
+      "cleaner fish"
+     ],
+     "callout": [
+      "CLEANING",
+      "STATIONS"
+     ]
+    },
+    {
+     "text": "Big fish line up and wait their turn, and some cleaners are visited thousands of times a day. Scientists have even found that cleaner wrasses can recognise their own reflection in a mirror, a test once thought to be passed only by a few clever mammals and birds.",
+     "media": [
+      "video:cleaner wrasse grouper",
+      "video:reef fish close",
+      "cleaner wrasse"
+     ],
+     "callout": [
+      "PASSES THE",
+      "MIRROR TEST"
+     ]
+    },
+    {
+     "text": "Some shrimp run cleaning stations too. They wave their long white antennae to advertise, and fish that would normally eat them hold still to be cleaned.",
+     "media": [
+      "video:cleaner shrimp",
+      "cleaner shrimp",
+      "video:shrimp reef"
+     ],
+     "callout": [
+      "CLEANER",
+      "SHRIMP"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Sand Makers",
+   "ambience": "ocean",
+   "fallback": [
+    "parrotfish",
+    "white sand beach",
+    "parrotfish eating"
+   ],
+   "paragraphs": [
+    {
+     "text": "Listen closely on a reef and you may hear crunching. It is the sound of parrotfish biting coral with their beak-like teeth.",
+     "media": [
+      "video:parrotfish",
+      "video:parrotfish eating",
+      "parrotfish"
+     ],
+     "callout": [
+      "CRUNCH"
+     ]
+    },
+    {
+     "text": "They scrape algae off coral and rock, swallowing bits of limestone along the way. Special teeth in their throat grind it down, and what comes out the other end is fine white sand.",
+     "media": [
+      "video:parrotfish feeding",
+      "video:parrotfish coral",
+      "parrotfish teeth"
+     ],
+     "callout": [
+      "FISH",
+      "MAKE SAND"
+     ]
+    },
+    {
+     "text": "A single large parrotfish can produce hundreds of kilograms of sand every year. In the Maldives, scientists found that parrotfish make most of the sand that builds up the islands' reef beaches.",
+     "media": [
+      "video:white sand beach",
+      "video:Maldives aerial",
+      "video:tropical beach"
+     ],
+     "callout": [
+      "HUNDREDS OF KG",
+      "OF SAND A YEAR"
+     ]
+    },
+    {
+     "text": "And by eating algae, parrotfish keep it from smothering the coral. At night, some even wrap themselves in a bubble of mucus, which may hide their scent from predators while they sleep.",
+     "media": [
+      "video:parrotfish night",
+      "video:parrotfish sleeping",
+      "parrotfish"
+     ],
+     "callout": [
+      "A MUCUS",
+      "SLEEPING BAG"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hunters of the Reef",
+   "ambience": "ocean",
+   "fallback": [
+    "reef shark",
+    "moray eel",
+    "grouper"
+   ],
+   "paragraphs": [
+    {
+     "text": "Where there is so much life, there are hunters. Whitetip reef sharks rest in caves during the day, then hunt through the coral at night, squeezing into cracks to catch fish hiding inside.",
+     "media": [
+      "video:reef shark",
+      "video:whitetip reef shark",
+      "reef shark night"
+     ],
+     "callout": [
+      "NIGHT",
+      "HUNTERS"
+     ]
+    },
+    {
+     "text": "Some hunters team up across species. In the Red Sea, groupers have been seen visiting giant moray eels and shaking their heads to invite them on a hunt.",
+     "media": [
+      "video:grouper",
+      "video:moray eel",
+      "giant moray"
+     ],
+     "callout": [
+      "A HUNTING",
+      "INVITATION"
+     ]
+    },
+    {
+     "text": "The eel slides into the cracks of the reef, while the grouper waits outside. Fish that escape one hunter are caught by the other.",
+     "media": [
+      "video:moray eel reef",
+      "video:grouper hunting",
+      "moray eel"
+     ],
+     "callout": [
+      "TEAMWORK"
+     ]
+    },
+    {
+     "text": "Octopuses hunt with fish too. In 2024, researchers filming in the Red Sea reported that goatfish seem to explore and find prey, while the octopus decides where the group goes, sometimes punching fish that do not help.",
+     "media": [
+      "video:octopus reef",
+      "video:goatfish",
+      "video:octopus hunting"
+     ],
+     "callout": [
+      "THE OCTOPUS",
+      "LEADS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Night Reef",
+   "ambience": "ocean",
+   "fallback": [
+    "coral reef night",
+    "night dive",
+    "fluorescent coral"
+   ],
+   "paragraphs": [
+    {
+     "text": "When the sun sets, the reef changes shift. Daytime fish tuck themselves into cracks in the coral, and a whole new cast comes out: lobsters, crabs, eels and shrimp that hide by day.",
+     "media": [
+      "video:night dive reef",
+      "video:lobster reef",
+      "video:crab night"
+     ],
+     "callout": [
+      "THE NIGHT",
+      "SHIFT"
+     ]
+    },
+    {
+     "text": "Under blue light, many corals glow in bright greens, reds and oranges. This fluorescence comes from special proteins in their tissues, and scientists think it may help corals cope with strong sunlight or even attract food.",
+     "media": [
+      "video:fluorescent coral",
+      "fluorescent coral",
+      "video:glowing coral"
+     ],
+     "callout": [
+      "GLOWING",
+      "CORALS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Giants and Wanderers",
+   "ambience": "ocean",
+   "fallback": [
+    "sea turtle",
+    "giant clam",
+    "manta ray"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some reef residents are giants. The giant clam can grow more than a metre across and weigh over two hundred kilograms. Like corals, it farms algae in its colourful lips.",
+     "media": [
+      "video:giant clam",
+      "giant clam",
+      "video:clam reef"
+     ],
+     "callout": [
+      "OVER",
+      "200 KG"
+     ]
+    },
+    {
+     "text": "Sea turtles glide between the corals. Hawksbill turtles feed on sponges, which few other animals can eat, and by grazing them they leave more room for corals to grow.",
+     "media": [
+      "video:hawksbill turtle",
+      "video:sea turtle reef",
+      "hawksbill sea turtle"
+     ],
+     "callout": [
+      "SPONGE",
+      "EATERS"
+     ]
+    },
+    {
+     "text": "Manta rays visit reefs to be cleaned, hovering over cleaning stations while small fish pick parasites from their skin. With wings that can span several metres, they are among the gentlest giants of the sea.",
+     "media": [
+      "video:manta ray",
+      "video:manta ray reef",
+      "manta ray"
+     ],
+     "callout": [
+      "GENTLE",
+      "GIANTS"
+     ]
+    },
+    {
+     "text": "Many reef fish begin life as tiny larvae drifting in the open ocean for weeks. To find their way back, they appear to listen: the crackle of snapping shrimp and the calls of fish tell them where a reef is.",
+     "media": [
+      "video:fish larvae",
+      "video:blue ocean",
+      "video:reef fish small"
+     ],
+     "callout": [
+      "FOLLOWING",
+      "THE SOUND"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Reef in Trouble",
+   "ambience": "ocean",
+   "fallback": [
+    "coral bleaching",
+    "white coral",
+    "dead coral"
+   ],
+   "paragraphs": [
+    {
+     "text": "Coral reefs are in danger. When the water stays too warm for too long, corals become stressed and expel the algae living inside them.",
+     "media": [
+      "video:coral bleaching",
+      "coral bleaching",
+      "video:white coral"
+     ],
+     "callout": [
+      "CORAL",
+      "BLEACHING"
+     ]
+    },
+    {
+     "text": "Without their algae, the corals turn ghostly white. This is called bleaching. Bleached corals are not dead yet, but if the heat continues, they starve.",
+     "media": [
+      "video:bleached coral",
+      "video:dead coral",
+      "bleached coral reef"
+     ],
+     "callout": [
+      "GHOSTLY",
+      "WHITE"
+     ]
+    },
+    {
+     "text": "Pollution, overfishing and coastal building add to the pressure. A global survey estimated that the world lost about fourteen percent of its coral between 2009 and 2018.",
+     "media": [
+      "video:polluted ocean",
+      "video:fishing net",
+      "video:coast city"
+     ],
+     "callout": [
+      "14% OF CORAL",
+      "LOST"
+     ]
+    },
+    {
+     "text": "In 2016 and 2017, back-to-back heatwaves bleached large parts of the Great Barrier Reef. In 2024, NOAA confirmed the fourth global coral bleaching event, with heat stress reaching reefs across every ocean basin.",
+     "media": [
+      "video:Great Barrier Reef",
+      "video:coral reef aerial",
+      "Great Barrier Reef bleaching"
+     ],
+     "callout": [
+      "4TH GLOBAL",
+      "BLEACHING EVENT"
+     ]
+    },
+    {
+     "text": "This matters for people too. Healthy reefs feed hundreds of millions of people, and they act as natural sea walls. One study found that reefs can absorb up to ninety seven percent of the energy of incoming waves.",
+     "media": [
+      "video:waves breaking reef",
+      "video:fishing boat",
+      "video:coast waves"
+     ],
+     "callout": [
+      "UP TO 97%",
+      "OF WAVE ENERGY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hope for the Reefs",
+   "ambience": "ocean",
+   "fallback": [
+    "coral nursery",
+    "coral restoration",
+    "healthy reef"
+   ],
+   "paragraphs": [
+    {
+     "text": "Scientists and divers are fighting back. In underwater nurseries, they grow fragments of coral on frames and lines, then plant them back onto damaged reefs.",
+     "media": [
+      "video:coral nursery",
+      "coral restoration",
+      "video:diver coral"
+     ],
+     "callout": [
+      "CORAL",
+      "NURSERIES"
+     ]
+    },
+    {
+     "text": "Researchers are also searching for corals that survive heat better, and protecting reefs from overfishing and pollution so they can recover more quickly after a heatwave.",
+     "media": [
+      "video:diver reef",
+      "video:healthy coral reef",
+      "video:coral reef fish"
+     ],
+     "callout": [
+      "BUILDING",
+      "RESILIENCE"
+     ]
+    },
+    {
+     "text": "In some places, scientists even play recordings of healthy reef sounds through underwater speakers, to lure young fish back to damaged reefs.",
+     "media": [
+      "video:underwater speaker",
+      "video:diver reef",
+      "video:fish reef"
+     ],
+     "callout": [
+      "SOUNDS",
+      "OF A HEALTHY REEF"
+     ]
+    },
+    {
+     "text": "Where reefs are given a chance, they can recover. Fish return, corals grow back, and the city under the sea comes alive again.",
+     "media": [
+      "video:coral reef",
+      "video:reef fish school",
+      "video:sea turtle swimming"
+     ],
+     "callout": [
+      "THEY CAN",
+      "RECOVER"
+     ]
+    },
+    {
+     "text": "Coral reefs took thousands of years to build. What happens to them next depends on the choices we make today.",
+     "media": [
+      "video:coral reef sunlight",
+      "video:underwater sun rays",
+      "video:coral reef wide"
+     ],
+     "callout": [
+      "THE CHOICE",
+      "IS OURS"
+     ]
+    }
+   ]
+  }
+ ]
+}
