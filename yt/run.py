@@ -126,7 +126,8 @@ def make(path: Path, require_real: bool = False):
         scenes, credits = realmedia.make_scenes(script, out / "photos")
         if scenes:
             script["_real_media"] = True
-            print(f"[media] real photos: {sum(map(len, scenes))} shots, {len(credits)} credited")
+            nv = sum(str(x).endswith(".mp4") for sh in scenes for x in sh)
+            print(f"[media] real footage: {sum(map(len, scenes))} shots ({nv} video clips), {len(credits)} credited")
     if not scenes and require_real:
         raise RealMediaUnavailable(script["id"])
     if not scenes:

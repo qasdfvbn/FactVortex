@@ -82,6 +82,8 @@ class Footage:
         self.folder = folder
         folder.mkdir(parents=True, exist_ok=True)
         self.pools, self.used, self.credits = {}, set(), []
+        self.spare = {}   # query -> [[path, duration, next_offset]]: unused stretches of long clips
+        self.prev = None  # file of the previous shot (never cut from a clip to the same clip)
 
     def _pool(self, q):
         if q in self.pools:
@@ -90,25 +92,38 @@ class Footage:
         for pre in ("video:", "nasavideo:", "nasa:"):
             if q.startswith(pre):
                 kind, term = pre[:-1], q[len(pre):].strip()
-        if kind == "video":
-            # Commons video proved unreliable (cities, zoos, unrelated clips): Pexels video, else photos
-            pool = rm.pexels(term) + rm.commons(term, landscape=True)
-        elif kind == "nasavideo":
+        if kind in ("nasavideo", "nasa"):
+            # space: NASA's own footage first, then NASA stills
             pool = rm.nasa(term, video=True) + rm.nasa(term)
-        elif kind == "nasa":
-            pool = rm.nasa(term)
         else:
-            pool = rm.commons(term, landscape=True)
+            # animals / nature / oceans: real Pixabay film clips (HD/4K) first, Commons camera photos
+            # as the fallback (Commons video proved unreliable: cities, zoos, unrelated clips)
+            pool = rm.pixabay(term) + rm.commons(term, landscape=True)
         print(f"[footage] '{q}': {len(pool)} candidates ({sum(c.get('kind') == 'video' for c in pool)} video)", flush=True)
         self.pools[q] = pool
         return pool
 
-    def take(self, q, idx):
+    def _spare(self, q, need):
+        # a long real clip covers several (non-adjacent) shots, each from a fresh stretch of it
+        for seg in self.spare.get(q, []):
+            path, dur, off = seg
+            if path != self.prev and dur - off >= need + FADE:
+                seg[2] = off + need + FADE + 0.5
+                self.prev = path
+                return {"path": path, "kind": "video", "duration": dur, "start": off}
+        return None
+
+    def take(self, q, idx, need=5.0, video_only=False):
+        """Moving footage first: a fresh clip, then an unused stretch of a clip already downloaded
+        for the same query; photos only when video_only is False."""
         pool = self._pool(q)
-        while pool:
-            c = pool.pop(0)
+        for c in list(pool):
             if c["url"] in self.used:
+                pool.remove(c)
                 continue
+            if video_only and c.get("kind") != "video":
+                continue
+            pool.remove(c)
             self.used.add(c["url"])
             if c.get("kind") == "video":
                 dest = self.folder / f"shot_{idx:03d}.vid"
@@ -116,18 +131,30 @@ class Footage:
             else:
                 dest = self.folder / f"shot_{idx:03d}.jpg"
                 ok = rm._download(c, dest, landscape=True)
-            if ok:
-                self.credits.append(dict(c, query=q, file=dest.name))
-                return {"path": str(dest), "kind": c.get("kind", "photo"), "duration": c.get("duration")}
-        return None
+            if not ok:
+                continue
+            self.credits.append(dict(c, query=q, file=dest.name))
+            start = None
+            if c.get("kind") == "video":
+                d = c.get("duration") or 0
+                start = min(d * 0.1, max(0.0, d - need - FADE))
+                if d - (start + need + FADE) >= 3:
+                    self.spare.setdefault(q, []).append([str(dest), d, start + need + FADE + 0.5])
+            self.prev = str(dest)
+            return {"path": str(dest), "kind": c.get("kind", "photo"), "duration": c.get("duration"), "start": start}
+        return self._spare(q, need) if video_only else None
 
     def fill(self, shots, doc):
         for i, sh in enumerate(shots):
             ch = doc["chapters"][sh["chapter"]]
             tries = [sh["query"]] + [p for par in ch["paragraphs"] for p in par.get("media", [])] + ch.get("fallback", [])
+            # the shot's own subject (moving footage, then a still of it) before the rest of the
+            # paragraph/chapter's subjects, so the picture always matches the words spoken over it
+            others = [q for q in dict.fromkeys(tries) if q != sh["query"]]
+            order = [(sh["query"], True), (sh["query"], False)] + [(q, True) for q in others] + [(q, False) for q in others]
             got = None
-            for q in dict.fromkeys(tries):
-                got = self.take(q, i)
+            for q, video_only in order:
+                got = self.take(q, i, sh["end"] - sh["start"], video_only)
                 if got:
                     break
             sh["media"] = got
@@ -212,7 +239,8 @@ class RealDoc:
             if key not in self.clips:
                 dur = sh["end"] - sh["start"] + FADE
                 src = m.get("duration") or dur
-                start = max(0.0, min(src * 0.15, src - dur)) if src > dur else 0.0
+                start = m["start"] if m.get("start") is not None else (
+                    max(0.0, min(src * 0.15, src - dur)) if src > dur else 0.0)
                 self.clips[key] = Clip(m["path"], start, dur)
                 for old in [x for x in self.clips if x[0] < k - 1]:
                     self.clips.pop(old).close()
@@ -384,7 +412,13 @@ def main():
     fx = Footage(out / "footage")
     missing = fx.fill(shots, doc)
     vids = sum(1 for s in shots if s["media"] and s["media"]["kind"] == "video")
-    man["footage"] = {"shots": len(shots), "video_shots": vids, "unique": len(fx.credits), "missing": missing}
+    vsec = sum(s["end"] - s["start"] for s in shots if s["media"] and s["media"]["kind"] == "video")
+    tsec = sum(s["end"] - s["start"] for s in shots) or 1
+    man["footage"] = {"shots": len(shots), "video_shots": vids, "photo_shots": len(shots) - vids,
+                      "video_pct_shots": round(100 * vids / max(1, len(shots)), 1),
+                      "video_pct_screen_time": round(100 * vsec / tsec, 1),
+                      "unique": len(fx.credits), "missing": missing,
+                      "sources": dict(__import__("collections").Counter(c.get("source", "?") for c in fx.credits))}
     man["stages"].append({"stage": "footage", "seconds": round(time.time() - t0, 1)})
     print(f"[footage] {len(shots)} shots, {vids} video, {len(fx.credits)} unique, {missing} reused", flush=True)
     if not fx.credits:

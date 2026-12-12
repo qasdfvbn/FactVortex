@@ -35,7 +35,11 @@
   "Jorgensen et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9",
   "Pitman & Durban (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales, Marine Mammal Science 28",
   "Kubodera & Mori (2005) First-ever observations of a live giant squid in the wild, Proc. R. Soc. B 272",
-  "Watwood et al. (2006) Deep-diving foraging behaviour of sperm whales, Journal of Animal Ecology 75"
+  "Watwood et al. (2006) Deep-diving foraging behaviour of sperm whales, Journal of Animal Ecology 75",
+  "Bonfil et al. (2005) Transoceanic migration, spatial dynamics, and population linkages of white sharks, Science 310",
+  "Domenici et al. (2014) How sailfish use their bills to capture schooling prey, Proc. R. Soc. B 281",
+  "Dulvy et al. (2021) Overfishing drives over one-third of all sharks and rays toward a global extinction crisis, Current Biology 31",
+  "NOAA Fisheries: Atlantic bluefin tuna, tiger shark species pages"
  ],
  "chapters": [
   {
@@ -65,6 +69,18 @@
       "video:shark underwater",
       "Orcinus orca",
       "Carcharodon carcharias"
+     ]
+    },
+    {
+     "text": "Sunlight fades quickly with depth. Below about two hundred metres there is too little light for plants to grow, and below a thousand metres the water is completely dark. Every layer, from the bright surface to the black depths, has its own hunters.",
+     "media": [
+      "video:underwater sunlight",
+      "video:deep blue ocean",
+      "underwater light rays"
+     ],
+     "callout": [
+      "BELOW 1,000 M",
+      "TOTAL DARKNESS"
      ]
     },
     {
@@ -99,6 +115,18 @@
      "callout": [
       "UP TO ~6 M",
       "LONG"
+     ]
+    },
+    {
+     "text": "Unlike most fish, the great white keeps its muscles, eyes and brain warmer than the water around it. That heat gives it the power for sudden bursts of speed, even in cold seas.",
+     "media": [
+      "video:great white shark",
+      "great white shark underwater",
+      "Carcharodon carcharias"
+     ],
+     "callout": [
+      "WARMER THAN",
+      "THE WATER"
      ]
     },
     {
@@ -144,6 +172,18 @@
       "THOUSANDS",
       "OF TEETH"
      ]
+    },
+    {
+     "text": "They are also great travellers. One tagged female swam from South Africa to Australia and back in less than nine months, a round trip of around twenty thousand kilometres.",
+     "media": [
+      "video:shark open ocean",
+      "great white shark swimming",
+      "white shark"
+     ],
+     "callout": [
+      "20,000 KM",
+      "ROUND TRIP"
+     ]
     }
    ]
   },
@@ -162,6 +202,18 @@
       "Orcinus orca breaching",
       "video:orca",
       "killer whale pod"
+     ],
+     "callout": [
+      "THE LARGEST",
+      "DOLPHIN"
+     ]
+    },
+    {
+     "text": "It is the largest member of the dolphin family. Males can grow to around eight metres long and weigh several tonnes, with a tall dorsal fin that can stand nearly two metres high.",
+     "media": [
+      "video:orca",
+      "killer whale dorsal fin",
+      "Orcinus orca"
      ],
      "callout": [
       "THE LARGEST",
@@ -205,6 +257,18 @@
      ]
     },
     {
+     "text": "In Patagonia, some orcas even charge onto the beach on purpose to snatch sea lion pups from the shallows, then wriggle back into the sea. Adults have been seen guiding young orcas as they practise this risky technique.",
+     "media": [
+      "orca beach Patagonia",
+      "sea lion pups beach",
+      "video:orca hunting"
+     ],
+     "callout": [
+      "HUNTING",
+      "ON THE BEACH"
+     ]
+    },
+    {
      "text": "No animal hunts orcas. They are true apex predators, at the very top of the ocean food web.",
      "media": [
       "orca jumping",
@@ -237,6 +301,18 @@
      "callout": [
       "THE LEOPARD",
       "SEAL"
+     ]
+    },
+    {
+     "text": "It is one of the largest seals in Antarctica. Females, which are bigger than males, can reach about three and a half metres long, with jaws that open astonishingly wide.",
+     "media": [
+      "leopard seal",
+      "video:leopard seal",
+      "Hydrurga leptonyx"
+     ],
+     "callout": [
+      "UP TO",
+      "3.5 METRES"
      ]
     },
     {
@@ -283,6 +359,14 @@
      ]
     },
     {
+     "text": "Its wide set eyes give it something else too: excellent vision both above and below, so it can watch its surroundings as it sweeps over the sea floor.",
+     "media": [
+      "video:hammerhead shark",
+      "hammerhead shark head",
+      "Sphyrna"
+     ]
+    },
+    {
      "text": "Great hammerheads use it to find stingrays buried in the sand, and then pin them down with their heads.",
      "media": [
       "great hammerhead shark Bahamas",
@@ -313,6 +397,73 @@
       "EATS",
       "ALMOST ANYTHING"
      ]
+    },
+    {
+     "text": "Young tiger sharks are marked with dark stripes that fade as they grow. And they know where to be: around the islands of northwest Hawaii, they arrive each summer just as young albatrosses take their first flights, catching the birds that fall into the sea.",
+     "media": [
+      "video:tiger shark",
+      "tiger shark",
+      "Laysan albatross"
+     ],
+     "callout": [
+      "RIGHT PLACE,",
+      "RIGHT TIME"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Speed in the Open Sea",
+   "ambience": "ocean",
+   "fallback": [
+    "video:sailfish",
+    "video:tuna school",
+    "video:dolphins underwater"
+   ],
+   "paragraphs": [
+    {
+     "text": "Out in the open ocean there is nowhere to hide, and hunting becomes a matter of speed and teamwork.",
+     "media": [
+      "video:ocean open water",
+      "video:fish school",
+      "sardine school"
+     ]
+    },
+    {
+     "text": "Sailfish hunt sardines in groups. Researchers filming them found that they take turns to attack, slashing their long bills through the school to injure fish before picking them off.",
+     "media": [
+      "video:sailfish",
+      "sailfish",
+      "sardine bait ball"
+     ],
+     "callout": [
+      "TAKING",
+      "TURNS"
+     ]
+    },
+    {
+     "text": "Atlantic bluefin tuna are built like torpedoes. They can weigh more than six hundred kilograms, keep their bodies warm like the great white, and cross entire oceans on their migrations.",
+     "media": [
+      "video:tuna",
+      "bluefin tuna",
+      "video:tuna school"
+     ],
+     "callout": [
+      "600+ KG",
+      "OF MUSCLE"
+     ]
+    },
+    {
+     "text": "Dolphins have their own tricks. In the shallows of Florida, bottlenose dolphins beat their tails to stir up a ring of mud around a school of fish. The trapped fish leap out of the water, straight into the dolphins' waiting mouths.",
+     "media": [
+      "video:dolphins",
+      "bottlenose dolphin",
+      "video:dolphins underwater"
+     ],
+     "callout": [
+      "MUD RING",
+      "FEEDING"
+     ]
     }
    ]
   },
@@ -335,6 +486,18 @@
      "callout": [
       "THE BUBBLE",
       "NET"
+     ]
+    },
+    {
+     "text": "Each year, many humpbacks travel thousands of kilometres between cold feeding grounds near the poles and the warm tropical waters where they give birth.",
+     "media": [
+      "video:humpback whale",
+      "humpback whale",
+      "humpback whale underwater"
+     ],
+     "callout": [
+      "THOUSANDS",
+      "OF KILOMETRES"
      ]
     },
     {
@@ -417,6 +580,18 @@
      ]
     },
     {
+     "text": "In the deep, where sunlight never reaches, many hunters make their own light. The female anglerfish dangles a glowing lure in front of her mouth, lit by bacteria living inside it, and waits for curious prey to come close.",
+     "media": [
+      "anglerfish",
+      "deep sea fish",
+      "video:deep sea"
+     ],
+     "callout": [
+      "THEY MAKE",
+      "THEIR OWN LIGHT"
+     ]
+    },
+    {
      "text": "Their prey includes the giant squid, a creature so elusive that it was first filmed alive in its natural habitat only in the twenty first century.",
      "media": [
       "giant squid Architeuthis",
@@ -426,6 +601,18 @@
      "callout": [
       "THE GIANT",
       "SQUID"
+     ]
+    },
+    {
+     "text": "The giant squid has some of the largest eyes in the animal kingdom, up to about the size of a dinner plate, perhaps to spot the faint glow of an approaching sperm whale.",
+     "media": [
+      "giant squid Architeuthis",
+      "squid",
+      "video:squid"
+     ],
+     "callout": [
+      "EYES THE SIZE",
+      "OF A PLATE"
      ]
     },
     {
@@ -469,6 +656,18 @@
      "callout": [
       "SHARKS IN",
       "DECLINE"
+     ]
+    },
+    {
+     "text": "Today, more than a third of all shark and ray species are threatened with extinction, mostly because of overfishing.",
+     "media": [
+      "shark",
+      "video:shark",
+      "blue shark"
+     ],
+     "callout": [
+      "1 IN 3",
+      "THREATENED"
      ]
     },
     {

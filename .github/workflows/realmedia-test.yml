@@ -4,7 +4,7 @@ name: Real-photo Short test render (no upload)
 # branch. Never uploads: dry-run only. Frames, credits and QC go to branch real-previews.
 on:
   push:
-    branches: [feature/real-media]
+    branches: [feature/pixabay-shorts]
     paths: ["yt/**", "content/media_plan.json", ".github/workflows/realmedia-test.yml"]
   workflow_dispatch:
     inputs:
@@ -24,14 +24,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      IDS: ${{ inputs.ids || '037-immortal-jellyfish 067-olympus-mons 075-peregrine-falcon' }}
+      IDS: ${{ inputs.ids || '067-olympus-mons 075-peregrine-falcon 064-dolphin-names 073-emperor-penguin-dive 059-bee-waggle-dance' }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: .cache/pixabay
+          key: pixabay-${{ github.run_id }}
+          restore-keys: pixabay-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
       - name: Render (dry run, nothing published)
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           for id in $IDS; do
             python -m yt.run --id "$id" --dry-run --platforms youtube || echo "::warning::$id failed"
