@@ -169,6 +169,40 @@
    "sha256": "4634790876786f1cf004c80c01e17555712313b0ce9bd7b062c489268b857986",
    "title": "Why Sea Otters Hold Hands"
   },
+  "036-jellyfish-no-brain": {
+   "created": "2026-12-12T22:40:04Z",
+   "id": "036-jellyfish-no-brain",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Animal Without a Brain\n\nThis animal has no heart, no bones, and no centralized brain.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animal #Without #Brain\n\nPhotos via Pixabay: ChristianBodhi (Pixabay Content License); RoyBuri (Pixabay Content License); lucdecleir (Pixabay Content License); MagyarokMauritiuson (Pixabay Content License); LisaRedfern (Pixabay Content License); nathan-osman (Pixabay Content License)",
+     "last_attempt": "2026-12-12T22:40:33Z",
+     "post_id": "1154696794146900",
+     "status": "published",
+     "updated": "2026-12-12T22:41:03Z",
+     "url": "https://www.facebook.com/reel/1154696794146900/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Animal Without a Brain 🤯\n\nThis animal has no heart, no bones, and no centralized brain.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animal #Without #Brain #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: ChristianBodhi (Pixabay Content License); RoyBuri (Pixabay Content License); lucdecleir (Pixabay Content License); MagyarokMauritiuson (Pixabay Content License); LisaRedfern (Pixabay Content License); nathan-osman (Pixabay Content License)",
+     "last_attempt": "2026-12-12T22:40:04Z",
+     "post_id": "18117428336522907",
+     "status": "published",
+     "updated": "2026-12-12T22:40:33Z",
+     "url": "https://www.instagram.com/reel/Dg3ZePduLOP/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-12T22:40:04Z",
+     "post_id": "Osh_asx83jA",
+     "status": "published",
+     "updated": "2026-12-12T22:40:04Z",
+     "url": "https://youtu.be/Osh_asx83jA"
+    }
+   },
+   "sha256": "1441aee604c3c34ab26d8bad881d3021f487f8af392e8c3d19057c41d086aa71",
+   "title": "The Animal Without a Brain"
+  },
   "037-immortal-jellyfish": {
    "created": "2026-12-12T15:42:33Z",
    "id": "037-immortal-jellyfish",
