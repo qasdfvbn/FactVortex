@@ -89,7 +89,11 @@ def check(path: Path, expect=(1080, 1920), dur_range=(30, 50), fps=30, script_wo
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", "16000",
                             str(wav)], check=True)
             m = WhisperModel("tiny.en", device="cpu", compute_type="int8")
-            segs, _ = m.transcribe(str(wav), word_timestamps=True)
+            # decode the wav ourselves: newer PyAV dropped an argument faster-whisper passes
+            import wave
+            with wave.open(str(wav)) as wf:
+                pcm = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32) / 32768
+            segs, _ = m.transcribe(pcm, word_timestamps=True)
             heard = [w for s in segs for w in s.words]
             norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
             offs, j = [], 0

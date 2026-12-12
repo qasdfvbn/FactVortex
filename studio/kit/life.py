@@ -222,8 +222,8 @@ def elephant_rumble(ctx):
     ground = 180
     with ctx.layer(1.0):
         # ground cross-section
-        c.drawRect(skia.Rect(-800, ground, 800, 1200), lin((0, ground), (0, 1100), [(170, 120, 70), (110, 70, 40), (70, 45, 30)]))
-        c.drawRect(skia.Rect(-800, ground - 10, 800, ground + 14), P((190, 160, 90)))
+        c.drawRect(skia.Rect(-1800, ground, 1800, 1200), lin((0, ground), (0, 1100), [(170, 120, 70), (110, 70, 40), (70, 45, 30)]))
+        c.drawRect(skia.Rect(-1800, ground - 10, 1800, ground + 14), P((190, 160, 90)))
 
         def waves(x0, n=4, col=(255, 230, 120), spd=0.5, reach=900):
             for k in range(n):

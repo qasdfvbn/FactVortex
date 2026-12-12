@@ -231,8 +231,8 @@ def gecko_scene(ctx):
     if mode == "ceiling":
         fill_bg(c, (60, 50, 70), (30, 25, 35))
         with ctx.layer(1.0):
-            c.drawRect(skia.Rect(-700, -1000, 700, -260), lin((0, -1000), (0, -260), [(230, 225, 215), (200, 195, 185)]))
-            c.drawRect(skia.Rect(-700, -270, 700, -250), P((170, 165, 155)))
+            c.drawRect(skia.Rect(-1800, -1000, 1800, -260), lin((0, -1000), (0, -260), [(230, 225, 215), (200, 195, 185)]))
+            c.drawRect(skia.Rect(-1800, -270, 1800, -250), P((170, 165, 155)))
             c.drawLine(300, -250, 300, -60, P((60, 60, 60), 255, stroke=4))  # lamp
             c.drawCircle(300, -30, 40, glow((255, 230, 160), 25, 255))
             x = -380 + 600 * u
@@ -256,7 +256,7 @@ def gecko_scene(ctx):
     bg.studio(ctx, (10, 25, 40), accent=(0, 229, 255))
     with ctx.layer(1.0):
         wall = -420
-        c.drawRect(skia.Rect(-700, -1100, 700, wall), lin((0, -900), (0, wall), [(120, 130, 150), (170, 180, 200)]))
+        c.drawRect(skia.Rect(-1800, -1100, 1800, wall), lin((0, -900), (0, wall), [(120, 130, 150), (170, 180, 200)]))
         r = random.Random(3)
         n = 1 if mode == "weak" else (40 if mode == "setae" else 60)
         for k in range(n):
