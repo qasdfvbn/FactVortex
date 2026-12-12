@@ -308,10 +308,13 @@ def pixabay(term, portrait=False, limit=12):
             rej("type:" + str(h.get("type")))
             continue
         m = BAD_TAGS.search(tags)
+        if m and portrait and m.group(0).lower() == "aquarium":
+            m = None          # Shorts: a real filmed jellyfish/fish tank is fine; documentaries stay wild-only
         if m:
             rej("tag:" + m.group(0).lower())
             continue
-        if any(h.get(k) for k in ("isAiGenerated", "is_ai_generated", "ai_generated", "isGRated")):
+        # isGRated means "suitable for all ages" (keep); only an explicit AI flag rejects
+        if any(h.get(k) is True for k in ("isAiGenerated", "is_ai_generated", "ai_generated", "aiGenerated")):
             rej("ai")
             continue
         if subj and not relevant(subj, tags):
