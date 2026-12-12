@@ -15,8 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_GROUP, MIN_TOTAL, EXPLORE, SHRINK = 5, 20, 0.2, 5
-SLOTS_UTC = ["00:40", "12:40", "15:40", "18:40", "21:40"]
-DOC_SLOTS = "الخميس والأحد 15:10 UTC"
+SLOTS_UTC = ["00:40", "02:40", "15:40", "18:40", "22:40"]   # fallback; schedule.json wins
+DOC_SLOTS = "كل يومين 20:10 UTC"
 NAMES = {"youtube": "يوتيوب", "instagram": "إنستغرام", "facebook": "فيسبوك"}
 YPP = {"subs": 1000, "watch_hours": 4000, "shorts_views_90d": 10_000_000,
        "lower_subs": 500, "lower_watch_hours": 3000, "lower_shorts_views_90d": 3_000_000}
