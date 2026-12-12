@@ -67,6 +67,9 @@ def upload(video: Path, meta: dict, thumbnail: Path | None = None) -> str:
             "containsSyntheticMedia": cfg["contains_synthetic_media"],
         },
     }
+    meta = dict(meta)
+    if not meta.get("publish_at") and os.environ.get("PUBLISH_AT"):
+        meta["publish_at"] = release_time(os.environ["PUBLISH_AT"])
     if meta.get("publish_at"):  # scheduled release (requires privacy=private)
         body["status"]["privacyStatus"] = "private"
         body["status"]["publishAt"] = meta["publish_at"]
@@ -84,6 +87,8 @@ def upload(video: Path, meta: dict, thumbnail: Path | None = None) -> str:
         print(f"   title: {info[0]['snippet']['title']}")
         print(f"   uploadStatus={st.get('uploadStatus')} privacy={st.get('privacyStatus')}"
               f" madeForKids={st.get('madeForKids')}")
+        if st.get("publishAt"):
+            print(f"   scheduled: becomes public at {st['publishAt']} (UTC)")
     out = os.environ.get("GITHUB_STEP_SUMMARY")
     if out:
         with open(out, "a") as f:
@@ -95,6 +100,23 @@ def upload(video: Path, meta: dict, thumbnail: Path | None = None) -> str:
             reason = getattr(exc, "reason", "") or exc.__class__.__name__
             print(f"   (thumbnail not set: {reason} — verify the channel at youtube.com/verify)")
     return vid
+
+
+def release_time(when, now=None):
+    """Scheduled public release for a video produced ahead of its slot: YouTube keeps it private
+    and makes it public at `when` (UTC ISO time). Returns None, meaning publish now, when that
+    time is less than 15 minutes away or already past (a late render is not held back)."""
+    import datetime as dt
+    try:
+        t = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=dt.timezone.utc)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if t - now < dt.timedelta(minutes=15):
+        return None
+    return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
 def main():
