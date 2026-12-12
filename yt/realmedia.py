@@ -77,12 +77,14 @@ def license_ok(short: str) -> bool:
     return bool(OK_LICENSE.search(s)) and not BAD_LICENSE.search(s.replace("CC BY", "").replace("cc-by", ""))
 
 
-def commons(query, limit=25):
-    """Candidate photos for a query, best-ranked first, already licence/size filtered."""
+def commons(query, limit=25, landscape=False, video=False):
+    """Candidate photos (or videos) for a query, best-ranked first, already licence/size filtered."""
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-              "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": limit, "prop": "imageinfo",
-              "iiprop": "url|size|mime|extmetadata", "iiurlheight": 2400,
+              "gsrsearch": f"{query} filetype:{'video' if video else 'bitmap'}", "gsrlimit": limit, "prop": "imageinfo",
+              "iiprop": "url|size|mime|extmetadata",
               "iiextmetadatafilter": "LicenseShortName|Artist|Credit|LicenseUrl|Categories"}
+    if not video:
+        params["iiurlwidth" if landscape else "iiurlheight"] = 2560 if landscape else 2400
     raw = _get(COMMONS + "?" + urllib.parse.urlencode(params))
     time.sleep(1)  # polite: one request a second
     if not raw:
@@ -95,20 +97,28 @@ def commons(query, limit=25):
         lic = (md.get("LicenseShortName") or {}).get("value", "")
         title = p.get("title", "")
         cats = (md.get("Categories") or {}).get("value", "")
-        if ii.get("mime") != "image/jpeg" or min(ii.get("width", 0), ii.get("height", 0)) < MIN_SIDE:
+        w, h = ii.get("width", 0), ii.get("height", 0)
+        if video:
+            if not str(ii.get("mime", "")).startswith(("video/", "application/ogg")) or h < 700 or ii.get("size", 0) > 300e6:
+                continue
+        elif ii.get("mime") != "image/jpeg" or min(w, h) < MIN_SIDE:
+            continue
+        elif landscape and (w < 1600 or w / max(1, h) < 1.2 and w < 2400):
             continue
         if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats):
             continue
         if not relevant(query, title, cats):
             continue
-        out.append({"url": ii.get("thumburl") or ii["url"], "page": ii.get("descriptionurl", ""),
+        out.append({"url": ii["url"] if video else (ii.get("thumburl") or ii["url"]), "page": ii.get("descriptionurl", ""),
+                    "kind": "video" if video else "photo",
                     "title": title.replace("File:", ""), "author": _clean((md.get("Artist") or {}).get("value")) or "unknown",
                     "license": lic, "source": "Wikimedia Commons"})
     return out
 
 
-def nasa(query, limit=12):
-    raw = _get(NASA + "?" + urllib.parse.urlencode({"q": query, "media_type": "image", "page_size": limit}))
+def nasa(query, limit=12, video=False):
+    raw = _get(NASA + "?" + urllib.parse.urlencode({"q": query, "media_type": "video" if video else "image",
+                                                    "page_size": limit}))
     if not raw:
         return []
     out = []
@@ -125,14 +135,102 @@ def nasa(query, limit=12):
         if not man:
             continue
         files = json.loads(man)
-        pick = next((f for f in files if f.endswith("~large.jpg")), None) or next((f for f in files if f.endswith("~orig.jpg")), None)
+        if video:
+            pick = next((f for f in files if f.endswith("~large.mp4")), None) or next((f for f in files if f.endswith("~orig.mp4")), None)
+        else:
+            pick = next((f for f in files if f.endswith("~large.jpg")), None) or next((f for f in files if f.endswith("~orig.jpg")), None)
         if not pick:
             continue
         credit = d.get("secondary_creator") or d.get("photographer") or ("NASA" + (f"/{d['center']}" if d.get("center") else ""))
         out.append({"url": pick.replace("http://", "https://"), "page": f"https://images.nasa.gov/details/{d.get('nasa_id', '')}",
                     "title": _clean(d.get("title"), 90), "author": _clean(credit), "license": "NASA media (public domain)",
-                    "source": "NASA"})
+                    "source": "NASA", "kind": "video" if video else "photo"})
     return out
+
+
+def pexels(query, limit=15):
+    """Pexels stock video (free licence, no attribution required; credited anyway). Needs the
+    optional PEXELS_API_KEY secret; without it this source is simply skipped."""
+    import os
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return []
+    url = "https://api.pexels.com/videos/search?" + urllib.parse.urlencode(
+        {"query": query, "orientation": "landscape", "size": "large", "per_page": limit})
+    try:
+        req = urllib.request.Request(url, headers={"Authorization": key, "User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            data = json.loads(r.read())
+    except Exception as exc:
+        print(f"[media] pexels: {exc.__class__.__name__} {getattr(exc, 'code', '')}")
+        return []
+    out = []
+    for v in data.get("videos", []):
+        files = [f for f in v.get("video_files", []) if f.get("file_type") == "video/mp4" and (f.get("height") or 0) >= 1080]
+        if not files or v.get("duration", 0) < 4:
+            continue
+        f = min(files, key=lambda f: abs((f.get("width") or 0) - 1920))
+        who = (v.get("user") or {}).get("name", "Pexels")
+        out.append({"url": f["link"], "page": v.get("url", ""), "title": query, "author": _clean(who),
+                    "license": "Pexels licence", "source": "Pexels", "kind": "video"})
+    return out
+
+
+def _focus_crop_land(im):
+    """Crop a tall photo to 16:9 around its most salient row band."""
+    import numpy as np
+    from PIL import ImageFilter
+    w, h = im.size
+    ch = int(w * 9 / 16)
+    if ch >= h:
+        return im
+    sh = 160
+    small = im.resize((max(1, int(w * sh / h)), sh))
+    a = np.asarray(small).astype(np.float32)
+    bg = np.asarray(small.filter(ImageFilter.GaussianBlur(25))).astype(np.float32)
+    sal = np.abs(a - a.reshape(-1, 3).mean(0)).sum(2) * 0.5 + np.abs(a - bg).sum(2)
+    row = sal.sum(1)
+    win = max(1, int(ch * sh / h))
+    y0 = int(np.argmax(np.convolve(row, np.ones(win), "valid")) * h / sh)
+    y0 = min(max(0, y0), h - ch)
+    return im.crop((0, y0, w, y0 + ch))
+
+
+def download_video(c, dest: Path, min_seconds=3.0) -> bool:
+    """Fetch a clip, check it decodes (>= 720p, long enough) and its first frame is a clean real shot."""
+    import subprocess
+    data = _get(c["url"], tries=3)
+    if not data or len(data) < 50000:
+        return False
+    raw = dest.with_suffix(".src")
+    raw.write_bytes(data)
+    try:
+        pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                        "stream=width,height:format=duration", "-of", "json", str(raw)],
+                                       capture_output=True, text=True, timeout=60).stdout or "{}")
+        st = (pr.get("streams") or [{}])[0]
+        dur = float((pr.get("format") or {}).get("duration") or 0)
+        if (st.get("height") or 0) < 700 or dur < min_seconds:
+            print(f"[media] skip clip {c['title'][:40]}: {st.get('height')}p {dur:.1f}s")
+            raw.unlink()
+            return False
+        frame = dest.with_suffix(".probe.jpg")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{min(1.0, dur / 3):.2f}", "-i", str(raw), "-frames:v", "1",
+                        str(frame)], timeout=60)
+        from PIL import Image
+        why = _looks_bad(Image.open(frame).convert("RGB")) if frame.exists() else "no frame"
+        frame.unlink(missing_ok=True)
+        if why:
+            print(f"[media] skip clip {c['title'][:40]}: {why}")
+            raw.unlink()
+            return False
+        raw.rename(dest)
+        c["duration"] = dur
+        return True
+    except Exception as exc:
+        print(f"[media] skip clip {c['title'][:40]}: {exc.__class__.__name__}")
+        raw.unlink(missing_ok=True)
+        return False
 
 
 def _focus_crop(im):
@@ -214,7 +312,7 @@ def _looks_bad(im) -> str:
     return ""
 
 
-def _download(c, dest: Path) -> bool:
+def _download(c, dest: Path, landscape=False) -> bool:
     data = _get(c["url"])
     if not data or data[:3] != b"\xff\xd8\xff":
         return False
@@ -230,7 +328,9 @@ def _download(c, dest: Path) -> bool:
         if why:
             print(f"[media] skip {c['title'][:50]}: {why}")
             return False
-        _focus_crop(im).save(dest, quality=93)
+        if landscape and im.width < 1600:
+            return False
+        (_focus_crop_land(im) if landscape else _focus_crop(im)).save(dest, quality=93)
     except Exception as exc:
         print(f"[media] skip {c['title'][:50]}: {exc.__class__.__name__}")
         return False

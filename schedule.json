@@ -6,7 +6,7 @@
   "18:40",
   "22:40"
  ],
- "documentary_utc": "15:10",
+ "documentary_utc": "20:10",
  "documentary_days": [
   3,
   6
@@ -20,6 +20,14 @@
    "from": "12:40,21:40",
    "to": "02:40,22:40",
    "why": "first data: the 3 videos published at 00:40 UTC (7:40 PM US Eastern) got 193-916 YouTube views at 6h; the 5 published at other slots got 3-8. Two weak daytime slots move into the US evening window; 15:40 and 18:40 stay as daytime controls. Preliminary (8 videos), re-checked weekly."
+  },
+  {
+   "at": "2026-12-12T12:30Z",
+   "from": "documentaries Thu+Sun 15:10",
+   "to": "every 2 days from 2026-12-12 at 20:10 UTC",
+   "why": "owner request: a long real-footage documentary every two days, starting today"
   }
- ]
+ ],
+ "documentary_every_days": 2,
+ "documentary_anchor": "2026-12-12"
 }

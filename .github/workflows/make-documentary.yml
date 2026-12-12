@@ -33,7 +33,10 @@ jobs:
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['documentaries']).lower())")
           doc="${{ inputs.doc }}"
           if [ -z "$doc" ]; then
-            for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || { doc=$f; break; }; done
+            # real-footage documentaries first, then any other unpublished one
+            for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || \
+              { python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('engine')=='real' else 1)" "$f" && { doc=$f; break; }; }; done
+            [ -n "$doc" ] || for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || { doc=$f; break; }; done
           fi
           go=true
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$on" != "true" ]; then go=false; echo "Documentary publishing paused (publishing.json)"; fi
@@ -44,17 +47,18 @@ jobs:
         with:
           python-version: "3.12"
       - if: steps.pick.outputs.go == 'true'
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng && pip install -q -r requirements.txt -r requirements-studio.txt
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
       - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
         if: steps.pick.outputs.go == 'true'
         run: |
           eng=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('engine','ocean'))" "${{ steps.pick.outputs.doc }}")
-          mod=$([ "$eng" = kit ] && echo studio.kitdoc || echo studio.doc)
+          mod=$([ "$eng" = kit ] && echo studio.kitdoc || { [ "$eng" = real ] && echo studio.realdoc || echo studio.doc; })
           python -m $mod "${{ steps.pick.outputs.doc }}" ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}   # optional: real stock video; skipped when absent
       - name: Publish previews (branch "cinematic-previews")
         if: always() && steps.pick.outputs.go == 'true'
         run: |
@@ -69,5 +73,5 @@ jobs:
         if: steps.pick.outputs.go == 'true' && (github.event_name == 'schedule' || inputs.upload)
         run: |
           git config user.name "Fact Vortex Bot"; git config user.email "actions@users.noreply.github.com"
-          git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
+          git add content docs/credits 2>/dev/null || git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
           git pull --rebase -q && git push
