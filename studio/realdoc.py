@@ -43,6 +43,7 @@ ROOT = Path(__file__).resolve().parent.parent
 W, H, FPS = 1920, 1080, 30
 MAX_SHOT = 6.5      # s: longer shots are split into several pictures
 FADE = 0.6          # s: dissolve between shots
+DOC_MIN_S, DOC_MAX_S = 475, 615   # full documentaries must run ~8-10 minutes (QC fails outside, so nothing uploads)
 MARGIN = 1.14       # photo pre-scale for the Ken Burns move
 
 
@@ -457,7 +458,7 @@ def main():
         raise SystemExit("ffmpeg failed")
     man["stages"].append({"stage": "render+encode", "seconds": round(time.time() - t0, 1)})
 
-    ok, rep = qc.check(out / name, (W, H), (300, 1500) if not a.seconds else (1, 999), FPS,
+    ok, rep = qc.check(out / name, (W, H), (DOC_MIN_S, DOC_MAX_S) if not a.seconds else (1, 999), FPS,
                        words=[w for w in words if w["end"] < secs], out_dir=out)
     man["qc"] = rep["summary"]
     man["total_seconds"] = round(time.time() - T0, 1)

@@ -1,0 +1,74 @@
+name: Documentary pre-publish test (no upload)
+
+# Every day, a full render + QC of the next documentary in line, well before its slot, so a
+# problem (footage, length outside 8-10 min, caption sync) is found in time. Never uploads.
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: realdoc-test
+  cancel-in-progress: false
+
+jobs:
+  pretest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - id: pick
+        run: |
+          doc=""
+          for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || \
+            { python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('engine')=='real' else 1)" "$f" && { doc=$f; break; }; }; done
+          echo "doc=$doc" >> $GITHUB_OUTPUT; echo "next documentary: ${doc:-none}"
+      - if: steps.pick.outputs.doc != ''
+        uses: actions/cache@v4
+        with:
+          path: .cache/pixabay
+          key: pixabay-${{ github.run_id }}
+          restore-keys: pixabay-
+      - if: steps.pick.outputs.doc != ''
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.pick.outputs.doc != ''
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
+      - if: steps.pick.outputs.doc != ''
+        run: python -m studio.realdoc "${{ steps.pick.outputs.doc }}"
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      - name: Locate the full video
+        if: always()
+        id: vid
+        run: |
+          d=output/$(python3 -c "import json;print(json.load(open('${{ steps.pick.outputs.doc }}'))['id'])")
+          echo "id=$(basename $d)" >> $GITHUB_OUTPUT
+          echo "dir=$d" >> $GITHUB_OUTPUT
+      - name: Full video as a downloadable artifact (MP4 1920x1080, narration + music + burned-in subtitles)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.vid.outputs.id }}-full-video
+          path: |
+            ${{ steps.vid.outputs.dir }}/video.mp4
+            ${{ steps.vid.outputs.dir }}/thumbnail.png
+            ${{ steps.vid.outputs.dir }}/qc.md
+            ${{ steps.vid.outputs.dir }}/meta.json
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn
+      - name: Frames + QC report (branch realdoc-previews)
+        if: always() && steps.pick.outputs.doc != ''
+        run: |
+          d=output/$(python3 -c "import json;print(json.load(open('${{ steps.pick.outputs.doc }}'))['id'])"); mkdir -p /tmp/pv
+          cp $d/qc.md $d/manifest.json $d/meta.json $d/thumbnail.png $d/credits.json /tmp/pv/ 2>/dev/null || true
+          v=$(ls $d/video.mp4 2>/dev/null | head -1); [ -n "$v" ] && { dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $v); echo "$dur" > /tmp/pv/duration.txt
+            for f in $(seq 0.01 0.0165 0.99); do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i $v -frames:v 1 -vf scale=480:-2 /tmp/pv/f_$f.jpg; done; }
+          cd /tmp/pv && git init -q -b realdoc-previews && git add -A
+          git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "pretest ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" realdoc-previews
