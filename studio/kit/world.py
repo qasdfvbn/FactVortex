@@ -55,7 +55,7 @@ def great_wall(ctx):
     with ctx.layer(1.0):
         if mode == "width":
             # close-up of the walkway with a person for scale
-            c.drawRect(skia.Rect(-700, 220, 700, 1200), P(mix(land, (0, 0, 0), 0.2)))
+            c.drawRect(skia.Rect(-1800, 220, 1800, 1200), P(mix(land, (0, 0, 0), 0.2)))
             p = skia.Path(); p.moveTo(-60, -150); p.lineTo(60, -150); p.lineTo(420, 900); p.lineTo(-420, 900); p.close()
             c.drawPath(p, lin((0, -150), (0, 900), [(170, 160, 140), (130, 120, 100)]))
             for k in range(14):  # paving lines
@@ -174,11 +174,11 @@ def sloth_scene(ctx):
         # split screen: top land (slow), bottom water (fast)
         with ctx.layer(1.0):
             fill_bg(c, (110, 170, 230), (30, 90, 140))
-            c.drawRect(skia.Rect(-700, -200, 700, -20), P((120, 160, 80)))
+            c.drawRect(skia.Rect(-1800, -200, 1800, -20), P((120, 160, 80)))
             x1 = -380 + 200 * u
             quadruped(c, x1, -180, 0.8, T * 0.5, sp="sloth", walk=0.3)
             text(c, "LAND", -380, -420, 70, (255, 255, 255), 255)
-            c.drawRect(skia.Rect(-700, 40, 700, 1000), lin((0, 40), (0, 1000), [(40, 140, 190), (10, 50, 90)]))
+            c.drawRect(skia.Rect(-1800, 40, 1800, 1000), lin((0, 40), (0, 1000), [(40, 140, 190), (10, 50, 90)]))
             x2 = -380 + 600 * u
             quadruped(c, x2, 230 + 8 * math.sin(T * 3), 0.8, T * 1.5, sp="sloth", walk=2.0)
             for k in range(6):
@@ -207,7 +207,7 @@ def sloth_scene(ctx):
     with ctx.layer(1.0):
         x = -200 + 300 * u
         quadruped(c, x, 40 + 10 * math.sin(T * 2), 1.2, T * 1.2, sp="sloth", walk=1.6)
-        c.drawRect(skia.Rect(-700, 40, 700, 1100), lin((0, 40), (0, 900), [(40, 140, 170, 200), (10, 60, 90, 240)]))
+        c.drawRect(skia.Rect(-1800, 40, 1800, 1100), lin((0, 40), (0, 900), [(40, 140, 170, 200), (10, 60, 90, 240)]))
         for k in range(8):
             ph = (T * 0.8 + k / 8) % 1
             c.drawArc(skia.Rect(x - 200 - 300 * ph, 20, x + 200 + 300 * ph, 70), 180, 180, False, P((255, 255, 255), 150 * (1 - ph), stroke=4))
@@ -320,7 +320,7 @@ def stomach_scene(ctx):
     with ctx.layer(1.0):
         # acid pool (top), mucus gel, cell lining (bottom)
         acid_y, mucus_y = -120 if mode != "acid" else 200, 160
-        c.drawRect(skia.Rect(-700, -1100, 700, acid_y + 40), lin((0, -900), (0, acid_y), [(60, 70, 20), (150, 180, 40)]))
+        c.drawRect(skia.Rect(-1800, -1100, 1800, acid_y + 40), lin((0, -900), (0, acid_y), [(60, 70, 20), (150, 180, 40)]))
         r = random.Random(5)
         for k in range(40):
             ph = (T * 0.4 + r.random()) % 1

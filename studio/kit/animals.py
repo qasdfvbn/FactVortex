@@ -297,7 +297,7 @@ def intestine(ctx):
         for q in reversed(bot):
             lumen.lineTo(*q)
         lumen.close()
-        c.drawRect(skia.Rect(-700, -R - 90, 700, R + 90), lin((0, -R - 90), (0, R + 90), [(170, 60, 80), (120, 30, 50), (170, 60, 80)]))
+        c.drawRect(skia.Rect(-1800, -R - 90, 1800, R + 90), lin((0, -R - 90), (0, R + 90), [(170, 60, 80), (120, 30, 50), (170, 60, 80)]))
         c.drawPath(lumen, rad((0, 0), 600, [(70, 20, 35), (40, 10, 20)]))
         for i in range(segs):
             xa = -560 + 1120 * i / segs

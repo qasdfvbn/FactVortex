@@ -8,6 +8,8 @@ import skia
 from ..core import clamp, ease_out, font, glow_paint, mix, rgba, smooth, smoother  # noqa: F401
 
 W0, H0 = 1080, 1920
+LANDSCAPE_ZOOM = 1.25  # 16:9 documentaries: scene units visible ~ x ±1365, y ±770
+LANDSCAPE_DY = 50      # ...centred 50 units low, so scene text near the bottom stays in frame
 
 
 class Ctx:
@@ -43,12 +45,12 @@ class _Layer:
         c.save()
         cx, cy, z, roll = self.ctx.cam
         c.translate(self.ctx.W / 2, self.ctx.H / 2)
-        k = self.ctx.W / W0
+        k = self.ctx.W / W0 if self.ctx.H > self.ctx.W else self.ctx.H / H0 * LANDSCAPE_ZOOM
         zz = k * (1 + (z - 1) * self.p)
         c.scale(zz, zz)
         if roll:
             c.rotate(roll * self.p)
-        c.translate(-cx * self.p, -cy * self.p)
+        c.translate(-cx * self.p, -cy * self.p - (LANDSCAPE_DY if self.ctx.W > self.ctx.H else 0))
         return c
 
     def __exit__(self, *a):

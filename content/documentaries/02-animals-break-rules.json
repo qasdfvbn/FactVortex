@@ -1,0 +1,1405 @@
+{
+ "id": "doc02-animals-break-rules",
+ "engine": "kit",
+ "series": "Animals That Break the Rules",
+ "title": "Animals That Break the Rules: Nature's Most Impossible Survivors",
+ "thumbnail_text": [
+  "NATURE'S",
+  "RULE BREAKERS"
+ ],
+ "thumb": [
+  1,
+  0
+ ],
+ "description": "A tiny animal that survived outer space. A shrimp whose snap makes a bubble almost as hot as the Sun's surface. A bird with a heart beating more than 1,200 times a minute. A heart the size of a small car, and sharks that are older than trees. A documentary about the animals that seem to break the rules of biology, and the real science of how they do it.\n\nAnimations are illustrative; diagrams are simplified.",
+ "tags": [
+  "animal facts",
+  "amazing animals",
+  "tardigrade",
+  "mantis shrimp",
+  "pistol shrimp",
+  "hummingbird",
+  "blue whale",
+  "greenland shark",
+  "science documentary",
+  "nature documentary"
+ ],
+ "sources": [
+  "Jönsson et al. (2008), Current Biology: tardigrades survive exposure to space in low Earth orbit",
+  "Hashimoto et al. (2016), Nature Communications: tardigrade Dsup protein protects DNA",
+  "Seki & Toyoshima (1998), Nature: tardigrades survive 600 MPa pressure",
+  "World Wildlife Fund and The Sloth Conservation Foundation: sloth biology",
+  "Australian Koala Foundation; San Diego Zoo Wildlife Alliance: koalas",
+  "Smithsonian's National Zoo; Audubon: hummingbirds",
+  "Lohse et al. (2001), Nature: snapping shrimp cavitation; Smithsonian Ocean: snapping shrimp",
+  "Patek et al. (2004), Nature: mantis shrimp strike mechanics; Chiou et al. (2008), Current Biology: circular polarization vision",
+  "Smithsonian Ocean: jellyfish and comb jellies",
+  "Royal Ontario Museum: blue whale heart; Goldbogen et al. (2019), PNAS: blue whale heart rate",
+  "Savoca et al. (2021), Nature: baleen whale prey consumption",
+  "O'Connell-Rodwell, Stanford University: elephant seismic communication",
+  "Natural History Museum (London): sharks, 450 million years of evolution; Stein et al. (2007), Nature: the first trees",
+  "Nielsen et al. (2016), Science: Greenland shark lifespan"
+ ],
+ "chapters": [
+  {
+   "title": "Rule Breakers",
+   "ambience": "air",
+   "paragraphs": [
+    {
+     "text": "In 2007, scientists sent a group of tiny animals into orbit and exposed them to open space. No air. No pressure. Harsh radiation from the Sun. When the animals came home, many of them were still alive, and some went on to have babies.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "bg": "space"
+       },
+       "grade": "space",
+       "cam": "push",
+       "callout": [
+        "IT SURVIVED",
+        "OUTER SPACE"
+       ]
+      },
+      {
+       "scene": "space.capsule_orbit",
+       "args": {
+        "year": 2007,
+        "open": true
+       },
+       "cam": "orbit",
+       "grade": "space",
+       "tr": "zoom",
+       "callout": [
+        "SENT INTO",
+        "ORBIT"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Biology has rules. Animals need water, oxygen and food. Big hearts beat slowly, small hearts beat fast, and nothing survives the vacuum of space. And yet, all over our planet, there are animals that seem to ignore those rules completely.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "walk",
+        "size": true
+       },
+       "cam": "pan_r",
+       "grade": "micro",
+       "badge": "MICROSCOPE VIEW",
+       "callout": [
+        "NATURE HAS",
+        "RULES"
+       ]
+      },
+      {
+       "scene": "sea.mantis_shrimp",
+       "args": {
+        "punch_at": 0.5,
+        "speed": true
+       },
+       "grade": "ocean",
+       "tr": "whip",
+       "shake": 0.3,
+       "cam": "push",
+       "callout": [
+        "SOME ANIMALS",
+        "BREAK THEM"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "In this documentary, we'll meet the toughest, fastest, strangest and oldest of them, and find out how they actually do it. Because every impossible trick in nature has a real explanation.",
+     "shots": [
+      {
+       "scene": "sea.shark",
+       "args": {
+        "x0": -520,
+        "x1": 120,
+        "y": -40,
+        "L": 820,
+        "depth": 0.3
+       },
+       "grade": "ocean",
+       "tr": "dissolve",
+       "cam": "push",
+       "callout": [
+        "THE REAL SCIENCE",
+        "BEHIND THE TRICKS"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Water Bear",
+   "ambience": "room",
+   "paragraphs": [
+    {
+     "text": "Those space travelers were tardigrades, also called water bears. Most are smaller than a millimeter. They have eight stubby legs with tiny claws, and they live almost everywhere: in moss, in soil, in the deep sea, even in Antarctica.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "walk",
+        "size": true
+       },
+       "cam": "pan_r",
+       "grade": "micro",
+       "badge": "MICROSCOPE VIEW",
+       "callout": [
+        "TARDIGRADE",
+        "THE WATER BEAR"
+       ]
+      },
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "bg": "needle"
+       },
+       "cam": "pull",
+       "grade": "neutral",
+       "tr": "whip",
+       "callout": [
+        "FITS ON A",
+        "NEEDLE TIP"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Scientists have described more than a thousand species of tardigrades, and they have been around for hundreds of millions of years. You could probably find one in a clump of moss outside your door.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "walk"
+       },
+       "cam": "pan_l",
+       "grade": "micro",
+       "badge": "MICROSCOPE VIEW",
+       "callout": [
+        "MORE THAN 1,000",
+        "SPECIES"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Their secret is a trick called the tun. When its home dries out, a tardigrade pulls in its legs, curls into a tiny barrel and loses almost all of its water. Its metabolism drops so low that it is barely measurable. In this state it can wait for years.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "tun"
+       },
+       "grade": "warm",
+       "tr": "dissolve",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "DRIES OUT",
+        "INTO A 'TUN'"
+       ]
+      },
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "tun"
+       },
+       "cam": "pull",
+       "grade": "deep",
+       "tr": "zoom",
+       "callout": [
+        "METABOLISM",
+        "ALMOST STOPS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "In the lab, tardigrades in the tun state have survived pressures several times greater than at the bottom of the deepest ocean. One species even makes a special protein, named Dsup, which in lab tests helped protect DNA from damage, including damage from X-rays.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "tun"
+       },
+       "grade": "ocean",
+       "tr": "zoom",
+       "cam": "push",
+       "callout": [
+        "5x THE PRESSURE OF",
+        "THE DEEPEST OCEAN"
+       ]
+      },
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "revive"
+       },
+       "grade": "micro",
+       "tr": "dissolve",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "A PROTEIN THAT",
+        "PROTECTS ITS DNA"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Add a drop of water, and the barrel slowly unfolds. Within hours, the water bear is walking again, as if nothing happened. It doesn't defeat the rules of life. It simply pauses them.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "revive"
+       },
+       "grade": "micro",
+       "tr": "dissolve",
+       "cam": "push",
+       "callout": [
+        "ADD WATER",
+        "IT WAKES UP"
+       ]
+      },
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "babies"
+       },
+       "cam": "pull",
+       "grade": "micro",
+       "tr": "whip",
+       "callout": [
+        "LIFE ON",
+        "PAUSE"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Masters of Slow",
+   "ambience": "air",
+   "paragraphs": [
+    {
+     "text": "Some animals break the rules by doing less. A sloth has one of the slowest metabolisms of any mammal. A single meal of leaves can take days, sometimes weeks, to pass through its stomach.",
+     "shots": [
+      {
+       "scene": "animals.sloth",
+       "args": {
+        "mode": "hang"
+       },
+       "cam": "rise",
+       "grade": "warm",
+       "callout": [
+        "THE ART OF",
+        "DOING LESS"
+       ]
+      },
+      {
+       "scene": "animals.sloth",
+       "args": {
+        "mode": "hang"
+       },
+       "cam": "pull",
+       "grade": "neutral",
+       "tr": "zoom",
+       "callout": [
+        "DIGESTION:",
+        "DAYS TO WEEKS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Slow on land, but surprisingly good in water. Sloths are capable swimmers, and by slowing their heart rate they can hold their breath for up to forty minutes, longer than a dolphin usually stays under.",
+     "shots": [
+      {
+       "scene": "animals.sloth",
+       "args": {
+        "mode": "swim"
+       },
+       "cam": "pan_r",
+       "grade": "ocean",
+       "tr": "dissolve",
+       "callout": [
+        "SURPRISINGLY",
+        "GOOD SWIMMERS"
+       ]
+      },
+      {
+       "scene": "animals.sloth",
+       "args": {
+        "mode": "dive",
+        "timer": true
+       },
+       "grade": "ocean",
+       "tr": "zoom",
+       "cam": "push",
+       "callout": [
+        "HOLDS ITS BREATH",
+        "UP TO 40 MIN"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "A sloth's fur is so slow-moving that it becomes a tiny ecosystem. Green algae grow in it, giving many sloths a greenish tint that helps them blend into the trees.",
+     "shots": [
+      {
+       "scene": "animals.sloth",
+       "args": {
+        "mode": "hang"
+       },
+       "cam": "push",
+       "grade": "neutral",
+       "tr": "dissolve",
+       "callout": [
+        "ALGAE GROWS",
+        "IN ITS FUR"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "In Australia, the koala plays a similar game. It eats eucalyptus leaves, which are tough, low in nutrients and slightly toxic. Digesting them takes so much energy that koalas sleep up to twenty hours a day.",
+     "shots": [
+      {
+       "scene": "animals.koala",
+       "args": {
+        "mode": "leaf"
+       },
+       "grade": "neutral",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "EUCALYPTUS:",
+        "TOUGH + TOXIC"
+       ]
+      },
+      {
+       "scene": "animals.koala",
+       "args": {
+        "mode": "sleep"
+       },
+       "grade": "warm",
+       "tr": "dissolve",
+       "cam": "push",
+       "callout": [
+        "SLEEPS UP TO",
+        "20 HOURS A DAY"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Their gut is built for the job, with a long pouch called the caecum, full of microbes that help break the leaves down. Slow isn't lazy. For these animals, slow is a survival strategy.",
+     "shots": [
+      {
+       "scene": "animals.koala",
+       "args": {
+        "mode": "gut"
+       },
+       "cam": "pull",
+       "grade": "warm",
+       "tr": "zoom",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "callout": [
+        "A GUT BUILT",
+        "FOR LEAVES"
+       ]
+      },
+      {
+       "scene": "animals.koala",
+       "args": {
+        "mode": "champ"
+       },
+       "cam": "pull",
+       "grade": "warm",
+       "tr": "whip",
+       "callout": [
+        "SLOW IS A",
+        "STRATEGY"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Turbo Bird",
+   "ambience": "air",
+   "paragraphs": [
+    {
+     "text": "At the other extreme lives the hummingbird. Its heart can beat more than twelve hundred times a minute, about twenty beats every second.",
+     "shots": [
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "hover",
+        "heart": 1.0,
+        "readout": "{n:,} BPM",
+        "to": 1200
+       },
+       "grade": "warm",
+       "cam": "push",
+       "callout": [
+        "HEART: 1,200+",
+        "BEATS A MINUTE"
+       ]
+      },
+      {
+       "scene": "graphics.ecg",
+       "args": {
+        "bpm": 1200,
+        "span": 0.6
+       },
+       "grade": "neutral",
+       "tr": "zoom",
+       "cam": "push",
+       "callout": [
+        "20 BEATS",
+        "EVERY SECOND"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Its wings can flap up to around eighty times per second, and it is one of the very few birds that can fly backwards. All that power burns fuel fast, so a hummingbird has to visit flowers again and again, all day long.",
+     "shots": [
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "wings",
+        "readout": "{n} FLAPS / SEC",
+        "to": 80
+       },
+       "grade": "warm",
+       "tr": "zoom",
+       "badge": "SLOW MOTION",
+       "cam": "push",
+       "callout": [
+        "WINGS: UP TO",
+        "80 PER SECOND"
+       ]
+      },
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "backward"
+       },
+       "cam": "pan_l",
+       "grade": "warm",
+       "tr": "whip",
+       "callout": [
+        "IT CAN FLY",
+        "BACKWARDS"
+       ]
+      },
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "feed",
+        "heart": 0.6
+       },
+       "cam": "pan_r",
+       "grade": "warm",
+       "tr": "dissolve",
+       "callout": [
+        "MUST EAT",
+        "CONSTANTLY"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "So how does it survive the night, when it can't eat? It enters a deep sleep called torpor. Its body temperature drops, its heartbeat slows dramatically, and it saves the energy it needs to see the morning.",
+     "shots": [
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "torpor",
+        "low": 50
+       },
+       "grade": "deep",
+       "tr": "dissolve",
+       "cam": "push",
+       "callout": [
+        "NIGHT:",
+        "TORPOR"
+       ]
+      },
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "hover"
+       },
+       "cam": "pull",
+       "grade": "warm",
+       "tr": "dissolve",
+       "callout": [
+        "READY FOR",
+        "MORNING"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The smallest bird on Earth is a hummingbird too. The bee hummingbird of Cuba weighs about two grams, less than a small coin, and is only around five or six centimeters long.",
+     "shots": [
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "feed"
+       },
+       "cam": "push",
+       "grade": "warm",
+       "tr": "zoom",
+       "callout": [
+        "BEE HUMMINGBIRD:",
+        "~2 GRAMS"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Weapons of the Reef",
+   "ambience": "ocean",
+   "paragraphs": [
+    {
+     "text": "Under the sea, size doesn't decide who's strongest. The pistol shrimp is only a few centimeters long, but it has one oversized claw that snaps shut so fast it shoots out a jet of water.",
+     "shots": [
+      {
+       "scene": "sea.pistol_shrimp",
+       "args": {
+        "snap_at": 2.0,
+        "bubble": false
+       },
+       "grade": "ocean",
+       "cam": "push",
+       "callout": [
+        "THE PISTOL",
+        "SHRIMP"
+       ]
+      },
+      {
+       "scene": "sea.pistol_shrimp",
+       "args": {
+        "snap_at": 0.15
+       },
+       "grade": "ocean",
+       "tr": "dissolve",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "WATER JET +",
+        "COLLAPSING BUBBLE"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The jet creates a bubble that collapses violently. For a tiny instant, the inside of that bubble reaches about four thousand seven hundred degrees Celsius, almost as hot as the surface of the Sun. The bang is loud enough to stun small fish.",
+     "shots": [
+      {
+       "scene": "sea.pistol_shrimp",
+       "args": {
+        "snap_at": 0.05,
+        "temp": 4700
+       },
+       "cam": "crash",
+       "grade": "ocean",
+       "tr": "cut",
+       "shake": 0.6,
+       "callout": [
+        "INSIDE THE",
+        "BUBBLE"
+       ]
+      },
+      {
+       "scene": "sea.pistol_shrimp",
+       "args": {
+        "snap_at": 0.25,
+        "fish": true
+       },
+       "grade": "ocean",
+       "tr": "dissolve",
+       "shake": 0.5,
+       "cam": "push",
+       "callout": [
+        "STUNS",
+        "SMALL FISH"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Pistol shrimp often live in huge colonies, and together their snaps create a constant crackling noise. During the Second World War, this sound was loud enough to confuse the sonar of submarines.",
+     "shots": [
+      {
+       "scene": "sea.pistol_shrimp",
+       "args": {
+        "snap_at": 0.6
+       },
+       "cam": "pull",
+       "grade": "ocean",
+       "tr": "whip",
+       "callout": [
+        "A REEF THAT",
+        "CRACKLES"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Its neighbor, the mantis shrimp, is a boxer. Its club-like arm accelerates about as fast as a bullet leaving a small gun. The strike is so quick that it also creates collapsing bubbles, so every punch hits twice.",
+     "shots": [
+      {
+       "scene": "sea.mantis_shrimp",
+       "args": {
+        "punch_at": 0.4,
+        "speed": true
+       },
+       "grade": "ocean",
+       "shake": 0.4,
+       "cam": "push",
+       "callout": [
+        "PUNCHES LIKE",
+        "A BULLET"
+       ]
+      },
+      {
+       "scene": "sea.mantis_shrimp",
+       "args": {
+        "punch_at": 0.15
+       },
+       "grade": "ocean",
+       "tr": "dissolve",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "BUBBLE COLLAPSE",
+        "= 2ND HIT"
+       ]
+      },
+      {
+       "scene": "sea.mantis_shrimp",
+       "args": {
+        "punch_at": 0.3,
+        "target": "snail"
+       },
+       "grade": "ocean",
+       "tr": "zoom",
+       "shake": 0.4,
+       "cam": "push",
+       "callout": [
+        "CRACKS",
+        "SNAIL SHELLS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "And its eyes are just as extreme. We see color with three types of receptors. A mantis shrimp has twelve, and it can even detect forms of polarized light that are invisible to us.",
+     "shots": [
+      {
+       "scene": "sea.mantis_shrimp",
+       "args": {
+        "eye": true
+       },
+       "grade": "neutral",
+       "tr": "zoom",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "12 TYPES OF",
+        "COLOR RECEPTORS"
+       ]
+      },
+      {
+       "scene": "graphics.bars",
+       "args": {
+        "bars": [
+         [
+          "MANTIS SHRIMP",
+          12,
+          [
+           0,
+           220,
+           160
+          ]
+         ],
+         [
+          "HUMAN",
+          3,
+          [
+           255,
+           120,
+           60
+          ]
+         ]
+        ],
+        "max": 12
+       },
+       "grade": "neutral",
+       "tr": "cut",
+       "cam": "push",
+       "callout": [
+        "WE HAVE",
+        "THREE"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Life Without a Brain",
+   "ambience": "ocean",
+   "paragraphs": [
+    {
+     "text": "Now imagine an animal with no heart, no bones and no brain. Jellyfish have none of them, and yet their ancestors were drifting through the oceans more than five hundred million years ago, long before the first dinosaurs.",
+     "shots": [
+      {
+       "scene": "sea.jellyfish",
+       "args": {
+        "mode": "xray"
+       },
+       "grade": "ocean",
+       "cam": "push",
+       "callout": [
+        "NO HEART, NO BONES,",
+        "NO BRAIN"
+       ]
+      },
+      {
+       "scene": "graphics.timeline",
+       "args": {
+        "bg": "ocean",
+        "range": [
+         -600,
+         0
+        ],
+        "view": [
+         [
+          -650,
+          -400
+         ],
+         [
+          -650,
+          -380
+         ]
+        ],
+        "tick": 50,
+        "events": [
+         [
+          -500,
+          "500+ MYA",
+          null
+         ]
+        ]
+       },
+       "grade": "ocean",
+       "tr": "zoom",
+       "badge": "FOSSIL ESTIMATES",
+       "cam": "push",
+       "callout": [
+        "HUNDREDS OF",
+        "MILLIONS OF YEARS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Instead of a brain, a jellyfish has a net of nerves spread through its body. It senses touch, gravity and, in many species, light. Its bell squeezes and relaxes in rhythm, pushing it through the water.",
+     "shots": [
+      {
+       "scene": "sea.jellyfish",
+       "args": {
+        "mode": "nerves"
+       },
+       "grade": "ocean",
+       "tr": "zoom",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "A NET OF",
+        "NERVES"
+       ]
+      },
+      {
+       "scene": "sea.jellyfish",
+       "args": {
+        "mode": "swim"
+       },
+       "cam": "rise",
+       "grade": "ocean",
+       "tr": "dissolve",
+       "callout": [
+        "THEY PULSE",
+        "TO MOVE"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Some jellyfish relatives, the box jellies, even have clusters of eyes, twenty four in total. No brain, but a body that works. Sometimes simple is enough to last half a billion years.",
+     "shots": [
+      {
+       "scene": "sea.jellyfish",
+       "args": {
+        "mode": "light"
+       },
+       "grade": "ocean",
+       "tr": "dissolve",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "SOME CAN",
+        "DETECT LIGHT"
+       ]
+      },
+      {
+       "scene": "sea.jellyfish",
+       "args": {
+        "mode": "swarm"
+       },
+       "cam": "pull",
+       "grade": "ocean",
+       "tr": "whip",
+       "callout": [
+        "NO BRAIN.",
+        "STILL HERE."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Biggest Heart",
+   "ambience": "ocean",
+   "paragraphs": [
+    {
+     "text": "The blue whale is the largest animal that has ever lived, bigger than any dinosaur we know of. It can grow to about thirty meters long.",
+     "shots": [
+      {
+       "scene": "sea.whale",
+       "args": {
+        "x0": -400,
+        "x1": 200,
+        "L": 2000,
+        "diver": true,
+        "depth": 0.3
+       },
+       "cam": "pull",
+       "grade": "ocean",
+       "callout": [
+        "LARGEST ANIMAL",
+        "EVER"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "To power that body, it needs an enormous heart. One blue whale heart, studied in 2014, weighed around one hundred eighty kilograms, about the size of a small car.",
+     "shots": [
+      {
+       "scene": "sea.whale",
+       "args": {
+        "x0": 500,
+        "x1": -100,
+        "L": 1500,
+        "heart": 1.0,
+        "beat": 0.6
+       },
+       "cam": "pull",
+       "grade": "ocean",
+       "tr": "dissolve",
+       "callout": [
+        "HEART THE SIZE",
+        "OF A SMALL CAR"
+       ]
+      },
+      {
+       "scene": "sea.heart_vs_car",
+       "args": {
+        "kg": 180,
+        "beat": 0.6
+       },
+       "grade": "warm",
+       "tr": "zoom",
+       "cam": "push",
+       "callout": [
+        "A REAL WHALE HEART",
+        "WEIGHED IN 2014"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "When scientists attached a sensor to a feeding blue whale, they found that during a dive its heart can slow to just two beats per minute. Back at the surface, it races to around thirty seven.",
+     "shots": [
+      {
+       "scene": "graphics.ecg",
+       "args": {
+        "bpm": 2,
+        "whale": false
+       },
+       "grade": "ocean",
+       "tr": "zoom",
+       "cam": "push",
+       "callout": [
+        "DIVING:",
+        "2 BEATS/MIN"
+       ]
+      },
+      {
+       "scene": "graphics.ecg",
+       "args": {
+        "bpm": 37,
+        "whale": false
+       },
+       "grade": "ocean",
+       "tr": "cut",
+       "cam": "push",
+       "callout": [
+        "SURFACE:",
+        "~37 BEATS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "And it eats on the same scale: a large blue whale can swallow around sixteen tonnes of tiny krill in a single day during the feeding season.",
+     "shots": [
+      {
+       "scene": "sea.whale",
+       "args": {
+        "x0": 300,
+        "x1": 0,
+        "L": 1300,
+        "depth": 0.15
+       },
+       "grade": "ocean",
+       "tr": "dissolve",
+       "cam": "push",
+       "callout": [
+        "~16 TONNES",
+        "OF KRILL A DAY"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Blue whales are also among the loudest animals on the planet. Their deep calls can travel for hundreds of kilometers through the ocean, letting whales stay in contact across vast distances.",
+     "shots": [
+      {
+       "scene": "sea.whale",
+       "args": {
+        "x0": -300,
+        "x1": 300,
+        "L": 1700,
+        "depth": 0.35
+       },
+       "cam": "pan_r",
+       "grade": "ocean",
+       "tr": "dissolve",
+       "callout": [
+        "CALLS HEARD",
+        "100s OF KM AWAY"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Listening Through the Ground",
+   "ambience": "air",
+   "paragraphs": [
+    {
+     "text": "Elephants communicate with sounds so deep that we can barely hear them. These low rumbles travel through the air, and also through the ground itself.",
+     "shots": [
+      {
+       "scene": "animals.elephant_rumble",
+       "cam": "pan_r",
+       "grade": "warm",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "callout": [
+        "DEEP RUMBLES",
+        "IN THE GROUND"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Other elephants can pick up these vibrations kilometers away, using sensitive spots in their feet and trunks. Researchers think they may even sense distant thunderstorms this way, and follow the rain.",
+     "shots": [
+      {
+       "scene": "animals.elephant_rumble",
+       "args": {
+        "mode": "far"
+       },
+       "cam": "pull",
+       "grade": "warm",
+       "tr": "zoom",
+       "badge": "NOT TO SCALE",
+       "callout": [
+        "FELT",
+        "KILOMETERS AWAY"
+       ]
+      },
+      {
+       "scene": "animals.elephant_rumble",
+       "args": {
+        "mode": "foot"
+       },
+       "grade": "warm",
+       "tr": "zoom",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "cam": "push",
+       "callout": [
+        "SENSORS IN",
+        "FEET + TRUNK"
+       ]
+      },
+      {
+       "scene": "animals.elephant_rumble",
+       "args": {
+        "mode": "storm"
+       },
+       "grade": "warm",
+       "tr": "dissolve",
+       "cam": "push",
+       "callout": [
+        "MAYBE EVEN",
+        "DISTANT STORMS"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "A herd spread across the savanna can stay in touch without ever seeing each other. Nature built a phone network long before we did.",
+     "shots": [
+      {
+       "scene": "nature.elephant_herd",
+       "cam": "pull",
+       "grade": "warm",
+       "tr": "whip",
+       "callout": [
+        "NATURE'S",
+        "PHONE NETWORK"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Older Than Trees",
+   "ambience": "ocean",
+   "paragraphs": [
+    {
+     "text": "Our last rule breakers are the great survivors. Sharks appeared about four hundred fifty million years ago. The first real trees came roughly sixty million years later.",
+     "shots": [
+      {
+       "scene": "sea.shark",
+       "args": {
+        "x0": -520,
+        "x1": 120,
+        "y": -40,
+        "L": 820,
+        "depth": 0.3
+       },
+       "grade": "ocean",
+       "cam": "push",
+       "callout": [
+        "OLDER THAN",
+        "TREES"
+       ]
+      },
+      {
+       "scene": "graphics.timeline",
+       "args": {
+        "bg": "ocean",
+        "range": [
+         -470,
+         0
+        ],
+        "view": [
+         [
+          -520,
+          -330
+         ],
+         [
+          -520,
+          -330
+         ]
+        ],
+        "tick": 20,
+        "stagger": 0.0,
+        "events": [
+         [
+          -450,
+          "SHARKS",
+          "shark"
+         ],
+         [
+          -390,
+          "TREES",
+          "tree"
+         ]
+        ],
+        "span": [
+         -450,
+         -390,
+         "~60 MILLION YRS"
+        ],
+        "span_at": 0.3,
+        "alternate": false
+       },
+       "cam": "static",
+       "grade": "ocean",
+       "tr": "zoom",
+       "callout": [
+        "SHARKS FIRST,",
+        "THEN TREES"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Since then, sharks have lived through five mass extinctions, including the one that ended the dinosaurs. They were here before dinosaurs, and before flowers.",
+     "shots": [
+      {
+       "scene": "sea.extinctions",
+       "grade": "ocean",
+       "tr": "zoom",
+       "shake": 1,
+       "cam": "push",
+       "callout": [
+        "5 MASS",
+        "EXTINCTIONS"
+       ]
+      },
+      {
+       "scene": "graphics.timeline",
+       "args": {
+        "bg": "ocean",
+        "range": [
+         -470,
+         0
+        ],
+        "view": [
+         [
+          -520,
+          -330
+         ],
+         [
+          -480,
+          -10
+         ]
+        ],
+        "tick": 50,
+        "stagger": 0.18,
+        "events": [
+         [
+          -450,
+          "SHARKS",
+          "shark"
+         ],
+         [
+          -390,
+          "TREES",
+          "tree"
+         ],
+         [
+          -230,
+          "DINOSAURS",
+          "dino"
+         ],
+         [
+          -130,
+          "FLOWERS",
+          "flower"
+         ]
+        ],
+        "label_size": 44
+       },
+       "cam": "pull",
+       "grade": "ocean",
+       "tr": "dissolve",
+       "callout": [
+        "HERE BEFORE",
+        "ALL OF THEM"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Some individual sharks are survivors too. Greenland sharks grow incredibly slowly in the cold Arctic water, and a 2016 study estimated that some of them live at least two hundred seventy years, possibly much longer.",
+     "shots": [
+      {
+       "scene": "sea.shark",
+       "args": {
+        "x0": 420,
+        "x1": 60,
+        "y": -60,
+        "L": 980,
+        "depth": 0.55
+       },
+       "grade": "deep",
+       "tr": "dissolve",
+       "cam": "push",
+       "callout": [
+        "GREENLAND SHARK:",
+        "270+ YEARS"
+       ]
+      },
+      {
+       "scene": "graphics.bars",
+       "args": {
+        "bars": [
+         [
+          "GREENLAND SHARK",
+          272,
+          [
+           90,
+           160,
+           200
+          ]
+         ],
+         [
+          "HUMAN (RECORD)",
+          122,
+          [
+           255,
+           120,
+           60
+          ]
+         ]
+        ],
+        "max": 272,
+        "fmt": "{:,.0f} YRS",
+        "bg": "ocean"
+       },
+       "grade": "ocean",
+       "tr": "zoom",
+       "cam": "push",
+       "callout": [
+        "THE LONGEST-LIVED",
+        "VERTEBRATE KNOWN"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Sharks also have a sense we don't. Tiny jelly-filled pores on their snouts, called the ampullae of Lorenzini, detect the weak electric fields made by the muscles of hidden prey.",
+     "shots": [
+      {
+       "scene": "sea.shark",
+       "args": {
+        "x0": 300,
+        "x1": -60,
+        "y": -20,
+        "L": 1100,
+        "depth": 0.3
+       },
+       "cam": "push",
+       "grade": "ocean",
+       "tr": "zoom",
+       "badge": "SIMPLIFIED DIAGRAM",
+       "callout": [
+        "THEY SENSE",
+        "ELECTRICITY"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How They Do It",
+   "ambience": "air",
+   "paragraphs": [
+    {
+     "text": "A water bear that pauses life. A sloth and a koala that win by going slow. A bird with a turbo heart, shrimp with weapons made of water, an animal without a brain, a heart the size of a car, elephants listening through the ground, and sharks older than trees.",
+     "shots": [
+      {
+       "scene": "micro.tardigrade",
+       "args": {
+        "mode": "revive"
+       },
+       "grade": "micro",
+       "cam": "push",
+       "callout": [
+        "PAUSE",
+        "LIFE"
+       ]
+      },
+      {
+       "scene": "animals.hummingbird",
+       "args": {
+        "mode": "hover"
+       },
+       "grade": "warm",
+       "tr": "whip",
+       "cam": "push",
+       "callout": [
+        "TURBO",
+        "HEART"
+       ]
+      },
+      {
+       "scene": "sea.pistol_shrimp",
+       "args": {
+        "snap_at": 0.4
+       },
+       "grade": "ocean",
+       "tr": "whip",
+       "shake": 0.3,
+       "cam": "push",
+       "callout": [
+        "WEAPONS MADE",
+        "OF WATER"
+       ]
+      }
+     ]
+    },
+    {
+     "text": "None of them really break the rules of biology. They found solutions we didn't imagine, shaped by millions of years of evolution. Follow Fact Vortex for more of the strange science that hides in plain sight.",
+     "shots": [
+      {
+       "scene": "sea.shark",
+       "args": {
+        "x0": 420,
+        "x1": 60,
+        "y": -60,
+        "L": 980,
+        "depth": 0.35
+       },
+       "cam": "crash",
+       "grade": "ocean",
+       "tr": "whip",
+       "callout": [
+        "NATURE'S",
+        "RULE BREAKERS"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

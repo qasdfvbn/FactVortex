@@ -268,7 +268,7 @@ def spoon(ctx):
             y = -60 + 520 * clamp((u - 0.25) / 0.2) ** 2
         floor = 470
         if not crush or u < 0.45:
-            c.drawRect(skia.Rect(-700, floor, 700, 1200), lin((0, floor), (0, 1200), [(70, 70, 90), (30, 30, 45)]))
+            c.drawRect(skia.Rect(-1800, floor, 1800, 1200), lin((0, floor), (0, 1200), [(70, 70, 90), (30, 30, 45)]))
         else:
             q = smooth(clamp((u - 0.45) / 0.3))
             rr = random.Random(2)
