@@ -1,0 +1,637 @@
+{
+ "id": "07-arctic-survivors",
+ "engine": "real",
+ "series": "extreme-survival",
+ "title": "Frozen Kingdom: How Animals Survive the Arctic",
+ "thumbnail_text": [
+  "FROZEN",
+  "KINGDOM"
+ ],
+ "thumb": [
+  1,
+  0
+ ],
+ "description": "Polar bears, arctic foxes, musk oxen, reindeer and walruses live where winter lasts most of the year and the sun can disappear for weeks. This documentary shows, in real footage, the tricks that let them survive the cold, the dark and the melting ice.",
+ "tags": [
+  "arctic",
+  "polar bear",
+  "arctic fox",
+  "reindeer",
+  "musk ox",
+  "walrus",
+  "arctic tern",
+  "snowy owl",
+  "animal survival",
+  "wildlife documentary",
+  "nature documentary",
+  "animals",
+  "science"
+ ],
+ "sources": [
+  "IUCN Red List: Ursus maritimus, Vulpes lagopus, Odobenus rosmarus, Ovibos moschatus, Rangifer tarandus",
+  "Polar Bears International and WWF Arctic species pages (polarbearsinternational.org, arcticwwf.org)",
+  "Scholander et al. (1950) Body insulation of some arctic and tropical mammals and birds, Biological Bulletin 99",
+  "Stokkan et al. (2013) Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer, Proc. R. Soc. B 280",
+  "Egevang et al. (2010) Tracking of Arctic terns reveals longest animal migration, PNAS 107",
+  "Durner et al. (2011) Consequences of long-distance swimming and travel over deep-water pack ice for a female polar bear, Polar Biology 34",
+  "Barnes (1989) Freeze avoidance in a mammal: body temperatures below 0 °C in an Arctic hibernator, Science 244",
+  "Nielsen et al. (2016) Eye lens radiocarbon reveals centuries of longevity in the Greenland shark, Science 353",
+  "Nweeia et al. (2014) Sensory ability in the narwhal tooth organ system, The Anatomical Record 297",
+  "Larson et al. (2014) Wood frog adaptations to overwintering in Alaska, Journal of Comparative Physiology B 184",
+  "Krebs (2011) Of lemmings and snowshoe hares: the ecology of northern Canada, Proc. R. Soc. B 278",
+  "NOAA Arctic Report Card (arctic.noaa.gov)"
+ ],
+ "chapters": [
+  {
+   "title": "The Frozen Kingdom",
+   "ambience": "air",
+   "fallback": [
+    "arctic landscape",
+    "iceberg",
+    "snow tundra"
+   ],
+   "paragraphs": [
+    {
+     "text": "At the top of the world, winter can last most of the year. For weeks the sun does not rise at all, and temperatures can fall below minus forty degrees.",
+     "media": [
+      "video:arctic landscape",
+      "video:iceberg",
+      "snow tundra"
+     ],
+     "callout": [
+      "BELOW",
+      "MINUS 40°C"
+     ]
+    },
+    {
+     "text": "The sea freezes into a shifting crust of ice. The land is buried under snow. Food is scarce, and every calorie counts.",
+     "media": [
+      "video:sea ice",
+      "video:snow storm",
+      "frozen sea"
+     ]
+    },
+    {
+     "text": "And yet the Arctic is full of life. Bears, foxes, oxen, deer, whales and birds have all found ways to live here. Each one solves the same problem differently: how to stay warm, stay fed and stay alive.",
+     "media": [
+      "video:polar bear",
+      "video:arctic fox",
+      "video:reindeer herd"
+     ],
+     "callout": [
+      "ONE PROBLEM",
+      "MANY ANSWERS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Polar Bear",
+   "ambience": "air",
+   "fallback": [
+    "Ursus maritimus",
+    "polar bear",
+    "polar bear ice"
+   ],
+   "paragraphs": [
+    {
+     "text": "The polar bear is the largest land carnivore on Earth. A big male can weigh more than six hundred kilograms.",
+     "media": [
+      "video:polar bear walking",
+      "Ursus maritimus",
+      "video:polar bear"
+     ],
+     "callout": [
+      "LARGEST LAND",
+      "CARNIVORE"
+     ]
+    },
+    {
+     "text": "Its fur is not actually white. Each hair is transparent and hollow, and it only looks white because it scatters light. Underneath, the bear's skin is black, and a layer of fat up to about ten centimetres thick keeps the heat in.",
+     "media": [
+      "video:polar bear fur",
+      "polar bear close up",
+      "video:polar bear snow"
+     ],
+     "callout": [
+      "FUR ISN'T",
+      "WHITE"
+     ]
+    },
+    {
+     "text": "Polar bears live on the sea ice and hunt seals. A bear can wait for hours beside a seal's breathing hole, perfectly still, until a seal comes up for air.",
+     "media": [
+      "video:polar bear ice",
+      "video:seal ice",
+      "polar bear hunting"
+     ]
+    },
+    {
+     "text": "Their sense of smell is extraordinary. Polar bears are thought to detect seals more than a kilometre away, and even under a layer of snow.",
+     "media": [
+      "video:polar bear sniffing",
+      "polar bear nose",
+      "video:polar bear walking snow"
+     ],
+     "callout": [
+      "SMELL",
+      "OVER 1 KM"
+     ]
+    },
+    {
+     "text": "They are also powerful swimmers. Scientists tracking one female with a GPS collar found that she swam for more than nine days without a break, covering almost seven hundred kilometres.",
+     "media": [
+      "video:polar bear swimming",
+      "polar bear water",
+      "video:polar bear sea"
+     ],
+     "callout": [
+      "9 DAYS",
+      "SWIMMING"
+     ]
+    },
+    {
+     "text": "Mothers give birth in snow dens in the middle of winter. The cubs weigh only about half a kilogram at birth, and while they grow, the mother may go for months without eating at all.",
+     "media": [
+      "video:polar bear cubs",
+      "polar bear mother cubs",
+      "video:polar bear family"
+     ],
+     "callout": [
+      "CUBS BORN",
+      "IN THE DARK"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Arctic Fox",
+   "ambience": "air",
+   "fallback": [
+    "Vulpes lagopus",
+    "arctic fox",
+    "arctic fox snow"
+   ],
+   "paragraphs": [
+    {
+     "text": "The arctic fox is a fraction of the bear's size, but it may be even better built for the cold.",
+     "media": [
+      "video:arctic fox",
+      "Vulpes lagopus",
+      "video:arctic fox snow"
+     ]
+    },
+    {
+     "text": "Its winter coat is one of the warmest of any mammal. In a classic study, arctic foxes did not need to raise their metabolism to stay warm until the air fell to around minus forty degrees.",
+     "media": [
+      "video:arctic fox winter",
+      "arctic fox fur",
+      "video:white fox"
+     ],
+     "callout": [
+      "WARM",
+      "AT -40°C"
+     ]
+    },
+    {
+     "text": "Short legs, a short muzzle and small rounded ears lose less heat. In winter the fox curls up and wraps its bushy tail over its face like a blanket.",
+     "media": [
+      "video:arctic fox sleeping",
+      "arctic fox curled",
+      "video:arctic fox tail"
+     ]
+    },
+    {
+     "text": "And it hunts by ear. The fox listens for lemmings moving under the snow, then leaps high and dives head first to pin its prey through the crust.",
+     "media": [
+      "video:arctic fox hunting",
+      "video:fox jumping snow",
+      "fox mousing"
+     ],
+     "callout": [
+      "HUNTS",
+      "BY SOUND"
+     ]
+    },
+    {
+     "text": "Its coat changes with the seasons. Most arctic foxes are white in winter and brown or grey in summer, so they stay hidden all year round.",
+     "media": [
+      "video:arctic fox summer",
+      "arctic fox brown",
+      "video:arctic fox"
+     ],
+     "callout": [
+      "A COAT FOR",
+      "EVERY SEASON"
+     ]
+    },
+    {
+     "text": "When food runs out, some foxes follow polar bears far out onto the sea ice, feeding on the leftovers of their seal kills.",
+     "media": [
+      "video:arctic fox ice",
+      "arctic fox sea ice",
+      "video:arctic fox walking"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Musk Ox",
+   "ambience": "air",
+   "fallback": [
+    "Ovibos moschatus",
+    "musk ox",
+    "muskox herd"
+   ],
+   "paragraphs": [
+    {
+     "text": "The musk ox is a survivor from the Ice Age. It once lived alongside woolly mammoths, and it is still here.",
+     "media": [
+      "video:musk ox",
+      "Ovibos moschatus",
+      "video:muskox herd"
+     ],
+     "callout": [
+      "ICE AGE",
+      "SURVIVOR"
+     ]
+    },
+    {
+     "text": "Its secret is wool. Beneath long guard hairs lies an underlayer called qiviut, one of the warmest natural fibres in the world, often said to be several times warmer than sheep's wool.",
+     "media": [
+      "video:musk ox winter",
+      "musk ox fur",
+      "video:muskox snow"
+     ],
+     "callout": [
+      "QIVIUT",
+      "WOOL"
+     ]
+    },
+    {
+     "text": "When wolves attack, a herd forms a tight circle with the adults facing outward, horns lowered and the calves protected in the middle.",
+     "media": [
+      "video:musk ox herd",
+      "musk ox defensive circle",
+      "video:muskox"
+     ],
+     "callout": [
+      "THE",
+      "DEFENSIVE RING"
+     ]
+    },
+    {
+     "text": "Their name comes from the strong musky smell the males give off in the mating season, when rival bulls charge each other and clash heads with a crack that can be heard across the tundra.",
+     "media": [
+      "video:musk ox fight",
+      "musk ox bulls",
+      "video:musk ox"
+     ],
+     "callout": [
+      "HEAD",
+      "CLASH"
+     ]
+    },
+    {
+     "text": "In winter musk oxen move as little as possible, saving energy and digging through the snow with their hooves to reach the plants beneath.",
+     "media": [
+      "video:musk ox grazing snow",
+      "musk ox tundra",
+      "video:musk ox walking"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Reindeer",
+   "ambience": "air",
+   "fallback": [
+    "Rangifer tarandus",
+    "reindeer",
+    "caribou herd"
+   ],
+   "paragraphs": [
+    {
+     "text": "Reindeer, called caribou in North America, are the great travellers of the tundra. Some herds walk more than a thousand kilometres a year between their summer and winter grounds.",
+     "media": [
+      "video:reindeer herd",
+      "video:caribou migration",
+      "Rangifer tarandus"
+     ],
+     "callout": [
+      "1,000+ KM",
+      "A YEAR"
+     ]
+    },
+    {
+     "text": "Their eyes change colour with the seasons. A layer at the back of the eye reflects golden light in summer and turns deep blue in winter, helping the animal see in the long Arctic night.",
+     "media": [
+      "video:reindeer close up",
+      "reindeer eye",
+      "video:reindeer winter"
+     ],
+     "callout": [
+      "GOLD TO",
+      "BLUE EYES"
+     ]
+    },
+    {
+     "text": "Their hooves change too. In summer the pads are soft and spongy for walking on wet ground. In winter they shrink and harden, exposing a sharp rim that cuts into ice and snow.",
+     "media": [
+      "video:reindeer snow",
+      "reindeer hooves",
+      "video:reindeer walking"
+     ]
+    },
+    {
+     "text": "And reindeer dig for food. They can smell lichen under the snow and scrape craters with their hooves to reach it.",
+     "media": [
+      "video:reindeer digging snow",
+      "reindeer feeding",
+      "video:reindeer grazing"
+     ],
+     "callout": [
+      "LICHEN",
+      "UNDER SNOW"
+     ]
+    },
+    {
+     "text": "As they walk, many reindeer make a clicking sound from tendons in their legs. In a blizzard, that sound may help the herd stay together.",
+     "media": [
+      "video:reindeer herd snow",
+      "reindeer walking snow",
+      "video:reindeer migration"
+     ],
+     "callout": [
+      "CLICKING",
+      "KNEES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Walrus",
+   "ambience": "ocean",
+   "fallback": [
+    "Odobenus rosmarus",
+    "walrus",
+    "walrus herd"
+   ],
+   "paragraphs": [
+    {
+     "text": "The walrus is a giant of the Arctic seas. Adult males can weigh well over a tonne, and both males and females grow long tusks.",
+     "media": [
+      "video:walrus",
+      "Odobenus rosmarus",
+      "video:walrus beach"
+     ],
+     "callout": [
+      "OVER",
+      "1 TONNE"
+     ]
+    },
+    {
+     "text": "The tusks are used to fight, to show rank, and to haul their heavy bodies out of the water onto the ice. Its scientific name, Odobenus, means tooth walker.",
+     "media": [
+      "video:walrus tusks",
+      "walrus on ice",
+      "video:walrus herd"
+     ],
+     "callout": [
+      "TOOTH",
+      "WALKER"
+     ]
+    },
+    {
+     "text": "Walruses feed on the sea floor. They search the mud with hundreds of sensitive whiskers, then suck clams out of their shells.",
+     "media": [
+      "video:walrus swimming",
+      "walrus whiskers",
+      "video:walrus underwater"
+     ],
+     "callout": [
+      "HUNDREDS OF",
+      "WHISKERS"
+     ]
+    },
+    {
+     "text": "Walruses are very social. They gather in groups of hundreds or even thousands on beaches and floating ice, resting packed tightly together between feeding trips.",
+     "media": [
+      "video:walrus colony",
+      "walrus haul out",
+      "video:walrus group"
+     ],
+     "callout": [
+      "THOUSANDS",
+      "TOGETHER"
+     ]
+    },
+    {
+     "text": "To stay warm, walruses rely on thick blubber, and in icy water they can reduce the blood flow to their skin. That is why a walrus can look almost white after a dive and pink again after resting in the sun.",
+     "media": [
+      "video:walrus resting",
+      "walrus colony",
+      "video:walrus group"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Life Below the Ice",
+   "ambience": "ocean",
+   "fallback": [
+    "arctic ocean underwater",
+    "ice underwater",
+    "beluga whale"
+   ],
+   "paragraphs": [
+    {
+     "text": "Under the ice lives a hidden world. Narwhals, belugas, seals and fish share waters that stay close to minus two degrees all winter.",
+     "media": [
+      "video:under ice",
+      "video:arctic ocean",
+      "beluga whale"
+     ],
+     "callout": [
+      "UNDER",
+      "THE ICE"
+     ]
+    },
+    {
+     "text": "Ringed seals keep breathing holes open all winter, scratching at the ice with the strong claws on their flippers. Above the holes, under the snow, they dig hidden lairs where their pups are born.",
+     "media": [
+      "video:ringed seal",
+      "Pusa hispida",
+      "video:seal on ice"
+     ],
+     "callout": [
+      "SECRET",
+      "SNOW LAIRS"
+     ]
+    },
+    {
+     "text": "Belugas, the white whales, are famous for their voices. Sailors called them sea canaries for their chirps and whistles. Unlike most whales, a beluga can turn its head from side to side.",
+     "media": [
+      "Delphinapterus leucas",
+      "beluga whale",
+      "video:beluga"
+     ],
+     "callout": [
+      "SEA",
+      "CANARIES"
+     ]
+    },
+    {
+     "text": "The narwhal's famous tusk is actually a tooth that grows out through the upper lip, and it can reach around three metres long. Studies suggest it may sense changes in the water around it.",
+     "media": [
+      "Monodon monoceros",
+      "narwhal",
+      "narwhal tusk"
+     ],
+     "callout": [
+      "THE TUSK",
+      "IS A TOOTH"
+     ]
+    },
+    {
+     "text": "And somewhere in the cold depths swims the Greenland shark. Researchers estimated the age of these sharks from their eye lenses and found that some may live for around four hundred years, longer than any other known vertebrate.",
+     "media": [
+      "Somniosus microcephalus",
+      "Greenland shark",
+      "video:deep sea dark"
+     ],
+     "callout": [
+      "AROUND",
+      "400 YEARS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Masters of the Air",
+   "ambience": "air",
+   "fallback": [
+    "arctic tern",
+    "snowy owl",
+    "arctic birds"
+   ],
+   "paragraphs": [
+    {
+     "text": "Many Arctic birds do not stay for the winter. The arctic tern has the longest migration of any animal known.",
+     "media": [
+      "video:arctic tern",
+      "Sterna paradisaea",
+      "video:tern flying"
+     ],
+     "callout": [
+      "LONGEST",
+      "MIGRATION"
+     ]
+    },
+    {
+     "text": "Tiny tracking devices showed that terns fly from the Arctic to the Antarctic and back every year, an average round trip of about seventy thousand kilometres. Over its life, one tern may fly the distance to the Moon and back several times.",
+     "media": [
+      "video:arctic tern flying",
+      "arctic tern flight",
+      "video:seabird flying"
+     ],
+     "callout": [
+      "~70,000 KM",
+      "EVERY YEAR"
+     ]
+    },
+    {
+     "text": "Others stay. The snowy owl hunts across the open tundra, even in daylight, and its thick feathers cover it right down to its toes.",
+     "media": [
+      "video:snowy owl",
+      "Bubo scandiacus",
+      "video:snowy owl flying"
+     ],
+     "callout": [
+      "FEATHERED",
+      "TO THE TOES"
+     ]
+    },
+    {
+     "text": "Its life is tied to the lemming. Lemming numbers rise and crash every few years, and in good lemming years snowy owls lay many more eggs.",
+     "media": [
+      "video:lemming",
+      "lemming",
+      "video:snowy owl hunting"
+     ],
+     "callout": [
+      "BOOM AND",
+      "BUST"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Melting World",
+   "ambience": "air",
+   "fallback": [
+    "melting ice",
+    "glacier calving",
+    "arctic sea ice"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some Arctic animals do something even stranger. The arctic ground squirrel lets its body cool below the freezing point of water during hibernation, to around minus three degrees, without freezing solid.",
+     "media": [
+      "Urocitellus parryii",
+      "arctic ground squirrel",
+      "video:ground squirrel"
+     ],
+     "callout": [
+      "BODY BELOW",
+      "0°C"
+     ]
+    },
+    {
+     "text": "And on the edge of the Arctic, the wood frog goes further still. In winter it freezes. Its heart stops and around two thirds of the water in its body turns to ice. In spring it thaws, and hops away.",
+     "media": [
+      "Lithobates sylvaticus",
+      "wood frog",
+      "video:frog"
+     ],
+     "callout": [
+      "FROZEN",
+      "SOLID"
+     ]
+    },
+    {
+     "text": "But the Arctic is changing fast. It is warming much faster than the rest of the planet, and the summer sea ice is shrinking.",
+     "media": [
+      "video:melting ice",
+      "video:glacier calving",
+      "arctic sea ice"
+     ],
+     "callout": [
+      "WARMING",
+      "FASTER"
+     ]
+    },
+    {
+     "text": "For the polar bear, that is a serious problem. With less ice, bears have less time to hunt seals and must swim farther to find it.",
+     "media": [
+      "video:polar bear ice",
+      "video:polar bear swimming",
+      "polar bear on ice"
+     ]
+    },
+    {
+     "text": "Cold, darkness, hunger and ice. Every animal here has its own answer, refined over thousands of generations. The Arctic is not an empty wasteland. It is a kingdom of survivors.",
+     "media": [
+      "video:arctic landscape",
+      "video:aurora",
+      "video:polar bear walking"
+     ],
+     "callout": [
+      "A KINGDOM OF",
+      "SURVIVORS"
+     ]
+    }
+   ]
+  }
+ ]
+}

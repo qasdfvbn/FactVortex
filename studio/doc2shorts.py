@@ -85,7 +85,27 @@ def subject(chapter_title, plural=True):
     t = t[0].upper() + t[1:].lower() if t else t
     if not plural:
         return "The " + t.lower()
-    return t if t.endswith("s") else t + "s"
+    return plural_of(t)
+
+
+IRREGULAR = {"ox": "oxen", "reindeer": "reindeer", "deer": "deer", "fish": "fish", "sheep": "sheep", "moose": "moose",
+             "mouse": "mice", "goose": "geese", "wolf": "wolves", "octopus": "octopuses", "squid": "squid"}
+
+
+def plural_of(noun):
+    words = noun.split()
+    last = words[-1]
+    low = last.lower()
+    if low in IRREGULAR:
+        new = IRREGULAR[low]
+        new = new[0].upper() + new[1:] if last[0].isupper() else new
+    elif low.endswith(("s", "x", "z", "ch", "sh")):
+        new = last + "es"
+    elif low.endswith("y") and low[-2:-1] not in "aeiou":
+        new = last[:-1] + "ies"
+    else:
+        new = last + "s"
+    return " ".join(words[:-1] + [new])
 
 
 def stand_alone(sentence, chapter_title):
@@ -104,7 +124,8 @@ def stand_alone(sentence, chapter_title):
         elif w in ("it",):
             s = subject(chapter_title, plural=False) + s[m.end():]
         elif w in ("its", "their"):
-            s = subject(chapter_title, plural=w == "their") + "'" + ("" if w == "their" else "s") + s[m.end():]
+            owner = subject(chapter_title, plural=w == "their")
+            s = owner + ("'" if owner.endswith("s") else "'s") + s[m.end():]
         else:
             return None                    # "This", "These"...: needs the previous sentence
     return s
@@ -296,7 +317,7 @@ def plan_fact(doc, paras, cfg, avoid_chapters=()):
         prv = paras[idx - 1] if idx > 0 and paras[idx - 1]["ci"] == p["ci"] else None
         body = [(s, p) for s in rest]
         words = nwords(hook[1]) + sum(nwords(s) for s, _ in body)
-        if words < cfg["min_words"] - 8 and nxt and not PRONOUN.match(sentences(nxt["text"])[0]):
+        if words < cfg["min_words"] - 8 and nxt:          # the hook named the subject: pronouns are clear
             body += [(s, nxt) for s in sentences(nxt["text"])]
             words += nwords(nxt["text"])
         if words < cfg["min_words"] - 8 and prv and not PRONOUN.match(sentences(prv["text"])[0]):

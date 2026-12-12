@@ -101,3 +101,9 @@ def test_youtube_quota_day_keeps_room_for_regular_uploads():
     assert d.youtube_uploads(dt.date(2026, 12, 13), sc, []) == 5
     sched = [{"id": "x", "at": "2026-12-13T14:25:00Z", "platforms": "youtube,instagram,facebook"}]
     assert d.youtube_uploads(dt.date(2026, 12, 13), sc, sched) == 6
+
+
+def test_plurals_and_possessives():
+    assert d.plural_of("Arctic fox") == "Arctic foxes" and d.plural_of("Musk ox") == "Musk oxen"
+    assert d.stand_alone("Their eyes change colour.", "The Reindeer") == "Reindeer's eyes change colour."
+    assert d.stand_alone("Their jaws crack bones.", "The Hyena") == "Hyenas' jaws crack bones."
