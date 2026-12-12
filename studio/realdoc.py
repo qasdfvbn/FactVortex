@@ -133,15 +133,19 @@ class Footage:
             sh["media"] = got
             if not got:
                 print(f"[footage] shot {i}: nothing found for '{sh['query']}'", flush=True)
-        # a shot with nothing reuses the nearest earlier shot's picture (never leaves a gap)
-        last = next((s["media"] for s in shots if s["media"]), None)
-        missing = 0
+        # a shot with nothing extends the previous shot (one longer move instead of a cut to the
+        # same picture); a leading gap takes the first picture found
+        missing = sum(1 for sh in shots if not sh["media"])
+        first = next((s["media"] for s in shots if s["media"]), None)
+        merged = []
         for sh in shots:
-            if sh["media"]:
-                last = sh["media"]
+            if sh["media"] or not merged:
+                if not sh["media"]:
+                    sh["media"] = first
+                merged.append(sh)
             else:
-                missing += 1
-                sh["media"] = last
+                merged[-1]["end"] = sh["end"]
+        shots[:] = merged
         return missing
 
 
