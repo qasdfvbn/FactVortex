@@ -421,6 +421,8 @@ def main():
 
     t0 = time.time()
     items, words, chapters, total = build_timeline(doc, out, a.voice, a.rate)
+    robot = sum(1 for it in items if it.get("engine") != "edge-tts")
+    man["voice_fallback_paragraphs"] = robot
     man["stages"].append({"stage": "narration", "seconds": round(time.time() - t0, 1)})
     man["narration_minutes"] = round(total / 60, 2)
     shots = storyboard(doc, items, words, chapters)
@@ -516,6 +518,8 @@ def main():
             raise SystemExit("refusing to upload a partial render")
         if not ok:
             raise SystemExit(f"QC failed, not uploading: {rep['summary']}")
+        if man.get("voice_fallback_paragraphs"):
+            raise SystemExit(f"{man['voice_fallback_paragraphs']} paragraph(s) used the robotic fallback voice: not uploading")
         from yt.upload import upload
         upload(out / name, meta, out / "thumbnail.png")
         done = ROOT / "content" / "done"
