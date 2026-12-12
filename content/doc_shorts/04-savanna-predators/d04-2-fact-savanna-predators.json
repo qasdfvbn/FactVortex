@@ -1,29 +1,25 @@
 {
  "id": "d04-2-fact-savanna-predators",
- "title": "Wild Dogs Even Vote",
+ "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal",
  "thumbnail_text": [
-  "BY SNEEZING",
+  "STRONGEST BITE",
   ""
  ],
  "beats": [
   {
-   "text": "Wild dogs even vote.",
-   "keyword": "BY SNEEZING"
+   "text": "Crocodilians have the strongest bite ever measured in a living animal.",
+   "keyword": "STRONGEST BITE"
   },
   {
-   "text": "Before a hunt, pack members sneeze.",
+   "text": "Once a crocodile grips its prey, it drags it underwater.",
    "keyword": ""
   },
   {
-   "text": "Scientists found that when enough of the pack sneezes, the group gets up and goes, and a dominant dog needs fewer sneezes to start the hunt.",
+   "text": "And because it is cold-blooded, a large crocodile needs far less food than a lion.",
    "keyword": ""
   },
   {
-   "text": "Sadly, the painted wolf is endangered.",
-   "keyword": "FEW THOUSAND LEFT"
-  },
-  {
-   "text": "Only a few thousand remain in the wild, and they need huge areas of land to survive.",
+   "text": "It can survive for months between big meals, which makes waiting a winning strategy.",
    "keyword": ""
   },
   {
@@ -31,16 +27,17 @@
    "keyword": "FULL DOCUMENTARY"
   }
  ],
- "description": "Wild dogs even vote. Here is what scientists found.\n\nScientists found that when enough of the pack sneezes, the group gets up and goes, and a dominant dog needs fewer sneezes to start the hunt.\n\n#AfricanWildDog #Savanna #Predators #Lion #Documentary #FactVortex #Shorts",
+ "description": "Crocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\nOnce a crocodile grips its prey, it drags it underwater.\n\n#Lion #NileCrocodile #Animals #Savanna #Documentary #FactVortex #Shorts",
  "tags": [
-  "african wild dog",
+  "lion",
+  "nile crocodile",
+  "animals",
   "savanna",
   "predators",
-  "lion",
   "cheetah",
   "leopard",
   "hyena",
-  "nile crocodile",
+  "african wild dog",
   "wildlife documentary",
   "africa",
   "documentary",
@@ -55,16 +52,15 @@
   "Erickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7"
  ],
  "media": [
-  "African wild dogs resting",
-  "wild dog greeting",
-  "Lycaon pictus group",
-  "wild dog greeting",
-  "African wild dogs resting",
-  "wild dog sunset",
-  "African wild dog Kruger",
-  "wild dog sunset",
-  "Lycaon pictus endangered",
-  "African wild dogs resting"
+  "Crocodylus niloticus jaws",
+  "crocodile Mara River",
+  "crocodile Mara River",
+  "Nile crocodile teeth",
+  "Nile crocodile sunbathing",
+  "crocodile basking",
+  "crocodile basking",
+  "crocodiles riverbank",
+  "crocodile Mara River"
  ],
  "documentary": {
   "id": "04-savanna-predators",
@@ -77,7 +73,7 @@
   "kind": "fact",
   "n": 2,
   "chapters": [
-   5
+   6
   ]
  },
  "format": "doc-short",

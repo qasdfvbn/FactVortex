@@ -23,12 +23,12 @@
    "keyword": "PURE STEALTH"
   },
   {
-   "text": "Wild dogs are famous for being among the most successful hunters in Africa.",
-   "keyword": "MANY SHORT CHASES"
+   "text": "Hyenas live in large clans ruled by females.",
+   "keyword": "CLANS RULED"
   },
   {
-   "text": "Crocodilians have the strongest bite ever measured in a living animal.",
-   "keyword": "STRONGEST BITE"
+   "text": "Predator and prey are locked in an evolutionary arms race.",
+   "keyword": ""
   },
   {
    "text": "This is Kings of the Savanna.",
@@ -39,19 +39,18 @@
    "keyword": "FULL DOCUMENTARY"
   }
  ],
- "description": "Lions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way.\n\nThe lion is the only truly social cat.\n\n#Savanna #Lion #Cheetah #Leopard #Documentary #FactVortex #Shorts",
+ "description": "Lions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way.\n\nThe lion is the only truly social cat.\n\n#Savanna #Predators #Lion #Cheetah #Documentary #FactVortex #Shorts",
  "tags": [
   "savanna",
+  "predators",
   "lion",
   "cheetah",
   "leopard",
-  "african wild dog",
-  "africa",
-  "animals",
-  "predators",
   "hyena",
+  "african wild dog",
   "nile crocodile",
   "wildlife documentary",
+  "africa",
   "documentary",
   "shorts"
  ],
@@ -69,12 +68,11 @@
   "cheetah running",
   "leopard stalking",
   "leopard night",
-  "wild dogs hunting",
-  "Lycaon pictus Botswana",
-  "Nile crocodile teeth",
-  "Crocodylus niloticus jaws",
-  "zebra herd",
-  "wildebeest herd Serengeti"
+  "hyena clan",
+  "lioness watching zebras",
+  "wildebeest lions",
+  "impala herd",
+  "zebra herd"
  ],
  "documentary": {
   "id": "04-savanna-predators",
@@ -90,8 +88,8 @@
    1,
    2,
    3,
-   5,
-   6
+   4,
+   7
   ]
  },
  "format": "doc-short",
