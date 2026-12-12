@@ -66,7 +66,9 @@ class KitDoc(KitDirector):
         # kit scenes keep the band at +384 scene units free for captions (Shorts layout):
         # put landscape captions in the same band so they never cover scene text
         from .kit.base import H0, LANDSCAPE_DY, LANDSCAPE_ZOOM
-        self.caps.y = H / 2 + (384 - LANDSCAPE_DY) * H / H0 * LANDSCAPE_ZOOM
+        # minus 56 px: at this size the caption's baseline must clear readouts that start just
+        # below the band (checklists, big counters) — seen in the doc02 test render
+        self.caps.y = H / 2 + (384 - LANDSCAPE_DY) * H / H0 * LANDSCAPE_ZOOM - 56 * H / 1080
         self.chapters = chapters
         self.fc1 = font("Anton-Regular.ttf", 78)
         self.fc2 = font("Anton-Regular.ttf", 62)
