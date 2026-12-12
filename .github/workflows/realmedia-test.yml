@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      IDS: ${{ inputs.ids || '037-immortal-jellyfish 067-olympus-mons 075-peregrine-falcon' }}
+      IDS: ${{ inputs.ids || '067-olympus-mons 075-peregrine-falcon 064-dolphin-names 073-emperor-penguin-dive 059-bee-waggle-dance' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4

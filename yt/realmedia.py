@@ -223,7 +223,7 @@ CACHE = ROOT / ".cache" / "pixabay"          # search results kept 24 h (Pixabay
 BAD_TAGS = re.compile(r"\b(animation|animated|cartoon|anime|3d|render(ing)?|cgi|ai|ai[- ]generated|generated|"
                       r"artificial intelligence|midjourney|stable diffusion|illustration|motion graphics?|"
                       r"loop(able)?|vj|abstract|background|particles?|fractal|digital|virtual|game|toy|plush|"
-                      r"zoo|captivity|enclosure|cage|aquarium|circus|statue|sculpture|drawing|painting)\b", re.I)
+                      r"zoo|captivity|captive|falconry|enclosure|cage|aquarium|circus|statue|sculpture|drawing|painting)\b", re.I)
 LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus": "leopard",
          "crocuta crocuta": "hyena", "lycaon pictus": "wild dog", "crocodylus niloticus": "crocodile",
          "syncerus caffer": "buffalo", "orcinus orca": "orca", "carcharodon carcharias": "white shark",
@@ -317,7 +317,9 @@ def pixabay(term, portrait=False, limit=12):
         if any(h.get(k) is True for k in ("isAiGenerated", "is_ai_generated", "ai_generated", "aiGenerated")):
             rej("ai")
             continue
-        if subj and not relevant(subj, tags):
+        # Pixabay orders tags by relevance: the subject must be one of the first three, so a clip of
+        # an eagle that merely lists "falcon" further down is not used for a falcon
+        if subj and not relevant(subj, ", ".join(t.strip() for t in tags.split(",")[:3])):
             rej("subject")
             continue
         neg = next((rx for k, rx in NEGATIVE.items() if k in q), None)
@@ -604,6 +606,11 @@ def shots_for(script) -> list:
     return [2 if len(b["text"].split()) >= SHOTS_LONG_BEAT else 1 for b in script["beats"]]
 
 
+SPACE = re.compile(r"\b(outer space|nasa|planets?|mars|martian|venus|jupiter|saturn|uranus|neptune|pluto|lunar|"
+                   r"solar system|galax(y|ies)|nebula|astronom\w*|black hole|comet|asteroid|cosmos|"
+                   r"olympus mons|tharsis|spacecraft|orbit\w*|hubble|webb|apollo|iss|astronaut)\b", re.I)
+
+
 def plan_for(script):
     plan = json.loads(PLAN.read_text()) if PLAN.exists() else {}
     return plan.get(script["id"]) or script.get("media")
@@ -618,6 +625,10 @@ def make_scenes(script, folder: Path):
     counts = shots_for(script)
     need = sum(counts)
     pools, used, picked, credits = {}, set(), [], []
+    # space topics take NASA footage (and Commons photos) only: stock sites mix in renders and
+    # namesakes (a castle on Greece's Mount Olympus for "Olympus Mons")
+    space = (sum(q.startswith("nasa:") for q in queries) * 2 >= len(queries)
+             or bool({"space", "space facts", "astronomy", "planets", "solar system"} & set(script.get("tags", []))))
     # round-robin across queries so consecutive shots differ, each query's best results first
     rounds = 0
     while len(picked) < need and rounds < 4:
@@ -629,6 +640,8 @@ def make_scenes(script, folder: Path):
                 # real moving footage first (NASA for space, Pixabay HD/4K film for nature), then photos
                 if q.startswith("nasa:"):
                     pools[q] = nasa(q[5:].strip(), video=True) + nasa(q[5:].strip())
+                elif space or SPACE.search(q):
+                    pools[q] = nasa(q, video=True) + commons(q)
                 else:
                     pools[q] = pixabay(q, portrait=True) + commons(q)
                 print(f"[media] '{q}': {len(pools[q])} usable ({sum(c.get('kind') == 'video' for c in pools[q])} video)")
