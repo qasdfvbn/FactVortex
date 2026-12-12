@@ -587,15 +587,28 @@ def make_scenes(script, folder: Path):
             if len(picked) >= need:
                 break
             if q not in pools:
-                pools[q] = nasa(q[5:].strip()) if q.startswith("nasa:") else commons(q)
-                print(f"[media] '{q}': {len(pools[q])} usable")
+                # real moving footage first (NASA for space, Pixabay HD/4K film for nature), then photos
+                if q.startswith("nasa:"):
+                    pools[q] = nasa(q[5:].strip(), video=True) + nasa(q[5:].strip())
+                else:
+                    pools[q] = pixabay(q, portrait=True) + commons(q)
+                print(f"[media] '{q}': {len(pools[q])} usable ({sum(c.get('kind') == 'video' for c in pools[q])} video)")
             while pools[q]:
                 c = pools[q].pop(0)
                 if c["url"] in used:
                     continue
                 used.add(c["url"])
-                dest = folder / f"shot_{len(picked):02d}.jpg"
-                if _download(c, dest):
+                if c.get("kind") == "video":
+                    dest = folder / f"shot_{len(picked):02d}.mp4"
+                    ok = download_video(c, dest, min_seconds=4.0)
+                    if ok:
+                        d = c.get("duration") or 0
+                        dest.with_name(dest.name + ".json").write_text(json.dumps(
+                            {"cx": crop_x(c.get("probe")), "start": round(min(d * 0.1, max(0.0, d - 6)), 2)}))
+                else:
+                    dest = folder / f"shot_{len(picked):02d}.jpg"
+                    ok = _download(c, dest)
+                if ok:
                     picked.append(dest)
                     credits.append(dict(c, query=q, file=dest.name))
                     progress = True
@@ -604,7 +617,7 @@ def make_scenes(script, folder: Path):
         if not progress:
             break
     if len(picked) < max(4, len(counts) - 1):
-        print(f"[media] only {len(picked)}/{need} photos; not enough for a real-media Short")
+        print(f"[media] only {len(picked)}/{need} shots; not enough for a real-media Short")
         return None, credits
     # not enough unique photos: drop second shots first, then reuse (never back to back)
     while sum(counts) > len(picked) and 2 in counts:
@@ -627,7 +640,7 @@ def credit_lines(credits) -> str:
             continue
         seen.add(c["page"])
         lines.append(f"• {c['title'][:70]} by {c['author'][:60]} ({c['license']}, {c['source']}) {c['page']}")
-    return "Images:\n" + "\n".join(lines) if lines else ""
+    return "Footage & images:\n" + "\n".join(lines) if lines else ""
 
 
 def short_credits(credits, limit=900) -> str:

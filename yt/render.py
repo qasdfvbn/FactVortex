@@ -60,6 +60,18 @@ def caption_chunks(words, max_words=3):
     return chunks
 
 
+_VIG = {}
+
+
+def _vignette(h, w):
+    if (h, w) not in _VIG:
+        import numpy as np
+        yy, xx = np.mgrid[0:h, 0:w]
+        r = ((xx - w / 2) / (w / 2)) ** 2 + ((yy - h * 0.45) / (h / 2)) ** 2
+        _VIG[(h, w)] = (1 - 0.28 * np.clip(r - 0.35, 0, 1))[..., None].astype("float32")
+    return _VIG[(h, w)]
+
+
 def grade_photo(img):
     """Gentle filmic look for real photos: lifted contrast, slightly warm highlights, vignette."""
     import numpy as np
@@ -67,14 +79,55 @@ def grade_photo(img):
     a = a * a * (3 - 2 * a) * 0.35 + a * 0.65           # soft S-curve
     a[..., 0] *= 1.03
     a[..., 2] *= 0.98
-    h, w = a.shape[:2]
-    yy, xx = np.mgrid[0:h, 0:w]
-    r = ((xx - w / 2) / (w / 2)) ** 2 + ((yy - h * 0.45) / (h / 2)) ** 2
-    a *= (1 - 0.28 * np.clip(r - 0.35, 0, 1))[..., None]
+    a *= _vignette(*a.shape[:2])
     return Image.fromarray((np.clip(a, 0, 1) * 255).astype("uint8"))
 
 
 # --------------------------------------------------------------- drawing ----
+class VideoShot:
+    """Real video clip for one shot: decoded sequentially, cropped to the frame around the subject
+    (crop position from the clip's middle frame, stored next to the clip), graded like the photos."""
+
+    def __init__(self, path, W, H, fps):
+        import json as _json
+        self.path, self.W, self.H, self.fps = str(path), W, H, fps
+        try:
+            meta = _json.loads(Path(self.path + ".json").read_text())
+        except Exception:
+            meta = {}
+        cx = meta.get("cx")
+        self.cx = float(cx) if cx is not None else 0.5 - W / H * 9 / 32
+        self.start = float(meta.get("start", 0.0))
+        self.proc, self.n, self.img = None, -1, None
+
+    def _open(self):
+        W, H = self.W, self.H
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:'max(0,min(iw-{W},iw*{self.cx:.4f}))':0,fps={self.fps}")
+        self.proc = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{self.start:.2f}",
+                                      "-i", self.path, "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                     stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+
+    def at(self, t_local):
+        want = max(0, int(round(t_local * self.fps)))
+        if self.proc is None:
+            self._open()
+        while self.n < want:
+            buf = self.proc.stdout.read(self.W * self.H * 3)
+            if len(buf) < self.W * self.H * 3:
+                break
+            self.n += 1
+            if self.n >= want:
+                self.img = grade_photo(Image.frombytes("RGB", (self.W, self.H), buf))
+        if self.img is None:
+            self.img = Image.new("RGB", (self.W, self.H))
+        return self.img.convert("RGBA")
+
+    def close(self):
+        if self.proc:
+            self.proc.kill()
+            self.proc = None
+
+
 class Renderer:
     def __init__(self, cfg, script, words, duration, palette_idx=0, scenes=None):
         self.W, self.H, self.fps = cfg["width"], cfg["height"], cfg["fps"]
@@ -116,6 +169,8 @@ class Renderer:
                            rnd.uniform(1, 3.5), rnd.uniform(10, 45)) for _ in range(90)]
 
     def _load_scene(self, path):
+        if str(path).endswith(".mp4"):
+            return VideoShot(path, self.W, self.H, self.fps)
         try:
             src = Image.open(path).convert("RGB")
         except Exception:
@@ -170,6 +225,8 @@ class Renderer:
         amp = 0.12 if self.photo else 0.16
         s = 1.0 + amp * ((1 - u) if zin else u)  # crop factor 1+amp -> 1.0 (zoom in)
         src = self.scenes[k][j]
+        if isinstance(src, VideoShot):    # real moving footage: no Ken Burns, the camera moves itself
+            return src.at(t - s0)
         cw, ch = src.width / 1.2 * s, src.height / 1.2 * s
         dx = (src.width - cw) * (0.5 + (0.35 if idx % 4 < 2 else -0.35) * (u - 0.5))
         dy = (src.height - ch) * (0.5 + 0.25 * (0.5 - u))
@@ -180,6 +237,10 @@ class Renderer:
         W, H = self.W, self.H
         k0 = self._beat_at(t)
         if self.has_scenes and self.scenes[k0] is not None:
+            for old in self.scenes[:max(0, k0 - 1)]:      # free finished clip decoders
+                for sc in old or []:
+                    if isinstance(sc, VideoShot):
+                        sc.close()
             j, s0, _ = self._shot(k0, t)
             img = self._scene_frame(k0, t, j)
             since0 = t - s0
