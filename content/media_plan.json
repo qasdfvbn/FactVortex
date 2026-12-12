@@ -93,25 +93,25 @@
   "karyotype"
  ],
  "050-mars-blue-sunset": [
+  "Mars sunset Curiosity",
   "nasa:Mars sunset Gale crater",
-  "nasa:Curiosity selfie",
-  "nasa:Mars surface Curiosity",
-  "nasa:sunset Mars Spirit",
-  "nasa:Mars Perseverance landscape"
+  "nasa:Curiosity rover selfie",
+  "Spirit rover sunset Gusev",
+  "nasa:Mars surface panorama"
  ],
  "051-diamond-rain": [
+  "Neptune Voyager 2",
   "nasa:Neptune Voyager",
-  "nasa:Uranus",
-  "nasa:Neptune Great Dark Spot",
-  "diamond",
-  "nasa:Neptune Webb"
+  "Uranus Voyager 2",
+  "nasa:Neptune Webb",
+  "rough diamond"
  ],
  "052-moon-moving-away": [
   "nasa:Earth Moon DSCOVR",
-  "nasa:lunar laser ranging retroreflector",
-  "nasa:full moon",
+  "Apollo 11 Lunar Laser Ranging",
+  "full moon",
   "nasa:Earthrise Apollo 8",
-  "nasa:Apollo 11 retroreflector"
+  "Moon Earth Galileo"
  ],
  "053-time-dilation": [
   "nasa:GPS satellite",
@@ -212,19 +212,19 @@
   "Fishlake National Forest"
  ],
  "067-olympus-mons": [
-  "nasa:Olympus Mons",
+  "Olympus Mons",
   "nasa:Olympus Mons Viking",
-  "nasa:Tharsis volcanoes",
-  "nasa:Mars globe",
-  "nasa:Olympus Mons caldera",
-  "nasa:Mount Everest"
+  "Olympus Mons Viking 1",
+  "Tharsis Montes",
+  "nasa:Mars globe Viking",
+  "Mount Everest north face"
  ],
  "068-great-red-spot": [
+  "Great Red Spot Juno",
   "nasa:Great Red Spot Juno",
+  "Jupiter Juno",
   "nasa:Jupiter Hubble",
-  "nasa:Great Red Spot",
-  "nasa:Jupiter Juno",
-  "nasa:Jupiter Webb"
+  "Jupiter Cassini"
  ],
  "069-half-microbe": [
   "Escherichia coli SEM",
@@ -283,17 +283,17 @@
   "humpback whale tail"
  ],
  "077-boomerang-nebula": [
+  "Boomerang Nebula",
   "nasa:Boomerang Nebula",
-  "nasa:Boomerang Nebula Hubble",
-  "nasa:nebula Hubble",
-  "nasa:cosmic microwave background",
-  "nasa:Hubble deep field"
+  "nasa:planetary nebula Hubble",
+  "Hubble Ultra Deep Field",
+  "nasa:nebula Webb"
  ],
  "078-earth-core-heat": [
-  "lava flow Hawaii",
-  "nasa:Earth from space",
-  "Kilauea lava",
-  "volcano eruption",
+  "Kilauea lava flow",
+  "nasa:Earth blue marble",
+  "lava lake",
+  "volcano eruption night",
   "nasa:Sun SDO"
  ],
  "079-shorter-days": [

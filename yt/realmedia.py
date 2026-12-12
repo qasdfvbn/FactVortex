@@ -30,7 +30,8 @@ BAD_TITLE = re.compile(r"\b(maps?|diagrams?|charts?|graphs?|logos?|drawings?|ill
                        r"coins?|posters?|paintings?|engravings?|plates?|svg|icons?|screenshots?|text|scheme|"
                        r"schema|labels?|labell?ed|annotated|infographics?|cartoons?|clipart|book|page|"
                        r"lithograph|watercolou?r|art|museum|specimen|preserved|stuffed|taxidermy|"
-                       r"figure|fig|panel|poster|slide|rambles|naturalist|journal|magazine)\b|10\.\d{4}", re.I)
+                       r"figure|fig|panel|poster|slide|rambles|naturalist|journal|magazine|radar|false[- ]colou?r|"
+                       r"topograph\w*|elevation|altimetry|anaglyph|3-?d)\b|10\.\d{4}", re.I)
 BAD_CATS = re.compile(r"(Biodiversity Heritage Library|illustrations?\b|figures?\b|diagrams?\b|maps?\b|scans?\b|"
                       r"books?\b|plates?\b|drawings?\b|paintings?\b|text\b|Frontiers|PLOS|journal|taxidermy|specimens)", re.I)
 EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
@@ -158,14 +159,17 @@ def _looks_bad(im) -> str:
     """Pixel checks: padded grayscale strips (raw orbital swaths) and near-empty frames."""
     import numpy as np
     a = np.asarray(im.resize((200, max(1, int(im.height * 200 / im.width))))).astype(np.int16)
-    black = (a.max(2) <= 6)
+    black = (a.max(2) <= 12)
     sat = (a.max(2) - a.min(2)).mean()
-    if black.mean() > 0.2 and sat < 8:
+    if (a.min(2) >= 235).mean() > 0.3:
+        return "white background (mosaic/scan)"
+    if black.mean() > 0.15 and sat < 6:
         ys, xs = np.where(~black)
         if len(xs):
-            fill = (~black).sum() / ((xs.max() - xs.min() + 1) * (ys.max() - ys.min() + 1))
-            if fill < 0.62:
-                return "padded strip"
+            bw, bh = xs.max() - xs.min() + 1, ys.max() - ys.min() + 1
+            fill = (~black).sum() / (bw * bh)
+            if not (0.75 < bw / bh < 1.33 and fill > 0.7):   # a round body (Moon, planet) is fine
+                return "padded grayscale strip"
     if a.std() < 12:
         return "flat"
     return ""
