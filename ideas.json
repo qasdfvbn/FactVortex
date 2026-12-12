@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:03Z",
+ "generated": "2026-12-12T09:02Z",
  "ideas": [
   {
    "category": "brain",
@@ -38,7 +38,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "639/day on Wikipedia, momentum x1.02",
+   "interest_note": "632/day on Wikipedia, momentum x1.01",
    "similar_to": null,
    "series": null,
    "eligible": true,
@@ -71,42 +71,9 @@
     }
    ],
    "scenes": [],
-   "interest_note": "364/day on Wikipedia, momentum x0.63",
+   "interest_note": "354/day on Wikipedia, momentum x0.62",
    "similar_to": "queue/055-water-triple-point",
    "series": "Science Facts You Were Never Taught",
-   "eligible": true,
-   "blocked_by": []
-  },
-  {
-   "category": "mysteries",
-   "title": "Dark Matter",
-   "fact": "Most of the matter in the universe seems to be invisible dark matter.",
-   "source": "Dark matter",
-   "origin": "evergreen",
-   "verification": "verified",
-   "verification_note": "0 number(s) and 67% key words match",
-   "source_url": "https://en.wikipedia.org/wiki/Dark_matter",
-   "score": 66,
-   "parts": {
-    "curiosity": 11,
-    "hook": 12,
-    "visual": 6,
-    "interest": 10,
-    "shareability": 7,
-    "originality": 10,
-    "reliability": 10
-   },
-   "hooks": [
-    {
-     "text": "Dark matter.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "1644/day on Wikipedia, momentum x1.08",
-   "similar_to": null,
-   "series": "Mysteries Scientists Are Still Solving",
    "eligible": true,
    "blocked_by": []
   },
@@ -142,12 +109,14 @@
     },
     {
      "text": "The shortest War.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "434/day on Wikipedia, momentum x0.95",
+   "interest_note": "382/day on Wikipedia, momentum x0.82",
    "similar_to": null,
    "series": null,
    "eligible": true,
@@ -190,7 +159,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "162/day on Wikipedia, momentum x0.94",
+   "interest_note": "161/day on Wikipedia, momentum x0.94",
    "similar_to": null,
    "series": "Strange Things About Planet Earth",
    "eligible": true,
@@ -223,12 +192,14 @@
     },
     {
      "text": "Gobekli Tepe.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "2159/day on Wikipedia, momentum x0.96",
+   "interest_note": "2146/day on Wikipedia, momentum x0.96",
    "similar_to": null,
    "series": null,
    "eligible": false,
@@ -278,7 +249,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "1533/day on Wikipedia, momentum x0.79",
+   "interest_note": "1494/day on Wikipedia, momentum x0.77",
    "similar_to": null,
    "series": "Impossible Survival",
    "eligible": false,
@@ -330,7 +301,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "737/day on Wikipedia, momentum x1.05",
+   "interest_note": "724/day on Wikipedia, momentum x1.03",
    "similar_to": "queue/013-lightning-hotter-sun",
    "series": "Strange Things About Planet Earth",
    "eligible": false,
@@ -382,7 +353,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "134/day on Wikipedia, momentum x0.9",
+   "interest_note": "136/day on Wikipedia, momentum x0.92",
    "similar_to": null,
    "series": "Creatures of the Deep Ocean",
    "eligible": false,
@@ -427,7 +398,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "2947/day on Wikipedia, momentum x1.01",
+   "interest_note": "2912/day on Wikipedia, momentum x0.99",
    "similar_to": "done/003-venus-day",
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -475,7 +446,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "2448/day on Wikipedia, momentum x0.84",
+   "interest_note": "2309/day on Wikipedia, momentum x0.85",
    "similar_to": "queue/012-oxford-aztecs",
    "series": null,
    "eligible": false,
@@ -511,7 +482,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "782/day on Wikipedia, momentum x1.14",
+   "interest_note": "772/day on Wikipedia, momentum x1.13",
    "similar_to": "queue/045-brain-energy",
    "series": null,
    "eligible": false,
@@ -546,12 +517,14 @@
     },
     {
      "text": "Peregrine falcon dive.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "1280/day on Wikipedia, momentum x0.86",
+   "interest_note": "1251/day on Wikipedia, momentum x0.84",
    "similar_to": "queue/075-peregrine-falcon",
    "series": "Animals That Break the Rules",
    "eligible": false,
@@ -587,12 +560,14 @@
     },
     {
      "text": "Olympus Mons.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "1202/day on Wikipedia, momentum x0.96",
+   "interest_note": "1125/day on Wikipedia, momentum x0.89",
    "similar_to": "queue/067-olympus-mons",
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -639,7 +614,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "117/day on Wikipedia, momentum x0.87",
+   "interest_note": "118/day on Wikipedia, momentum x0.87",
    "similar_to": null,
    "series": "Creatures of the Deep Ocean",
    "eligible": false,
@@ -684,12 +659,49 @@
     }
    ],
    "scenes": [],
-   "interest_note": "305/day on Wikipedia, momentum x0.98",
+   "interest_note": "300/day on Wikipedia, momentum x0.95",
    "similar_to": null,
    "series": "Secrets of the Human Body",
    "eligible": false,
    "blocked_by": [
     "fact not verified"
+   ]
+  },
+  {
+   "category": "mysteries",
+   "title": "Dark Matter",
+   "fact": "Most of the matter in the universe seems to be invisible dark matter.",
+   "source": "Dark matter",
+   "origin": "evergreen",
+   "verification": "verified",
+   "verification_note": "0 number(s) and 67% key words match",
+   "source_url": "https://en.wikipedia.org/wiki/Dark_matter",
+   "score": 58,
+   "parts": {
+    "curiosity": 11,
+    "hook": 4,
+    "visual": 6,
+    "interest": 10,
+    "shareability": 7,
+    "originality": 10,
+    "reliability": 10
+   },
+   "hooks": [
+    {
+     "text": "Dark matter.",
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
+    }
+   ],
+   "scenes": [],
+   "interest_note": "1602/day on Wikipedia, momentum x1.06",
+   "similar_to": null,
+   "series": "Mysteries Scientists Are Still Solving",
+   "eligible": false,
+   "blocked_by": [
+    "no strong honest hook"
    ]
   },
   {
@@ -729,7 +741,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "408/day on Wikipedia, momentum x0.9",
+   "interest_note": "403/day on Wikipedia, momentum x0.88",
    "similar_to": null,
    "series": "Impossible Survival",
    "eligible": false,
@@ -774,12 +786,14 @@
     },
     {
      "text": "The Boomerang Nebula.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "81/day on Wikipedia, momentum x0.84",
+   "interest_note": "100/day on Wikipedia, momentum x1.05",
    "similar_to": "queue/077-boomerang-nebula",
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -815,7 +829,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "106/day on Wikipedia, momentum x1.02",
+   "interest_note": "108/day on Wikipedia, momentum x1.04",
    "similar_to": "queue/047-eye-blind-spot",
    "series": null,
    "eligible": false,
@@ -850,12 +864,14 @@
     },
     {
      "text": "Blue whale calls.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "2178/day on Wikipedia, momentum x0.97",
+   "interest_note": "2201/day on Wikipedia, momentum x0.98",
    "similar_to": "queue/019-blue-whale-heart",
    "series": "Creatures of the Deep Ocean",
    "eligible": false,
@@ -902,7 +918,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "1114/day on Wikipedia, momentum x0.91",
+   "interest_note": "1105/day on Wikipedia, momentum x0.91",
    "similar_to": null,
    "series": null,
    "eligible": false,
@@ -937,7 +953,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "541/day on Wikipedia, momentum x0.86",
+   "interest_note": "533/day on Wikipedia, momentum x0.85",
    "similar_to": "queue/068-great-red-spot",
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -977,12 +993,14 @@
     },
     {
      "text": "Bananas are berries.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "462/day on Wikipedia, momentum x0.88",
+   "interest_note": "457/day on Wikipedia, momentum x0.88",
    "similar_to": "queue/074-strawberry-not-berry",
    "series": "Science Facts You Were Never Taught",
    "eligible": false,
@@ -1017,7 +1035,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "5775/day on Wikipedia, momentum x0.52",
+   "interest_note": "5747/day on Wikipedia, momentum x0.52",
    "similar_to": null,
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -1052,7 +1070,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "2015/day on Wikipedia, momentum x1.05",
+   "interest_note": "2053/day on Wikipedia, momentum x1.07",
    "similar_to": null,
    "series": "Creatures of the Deep Ocean",
    "eligible": false,
@@ -1097,48 +1115,12 @@
     }
    ],
    "scenes": [],
-   "interest_note": "190/day on Wikipedia, momentum x1.06",
+   "interest_note": "188/day on Wikipedia, momentum x1.05",
    "similar_to": null,
    "series": "Mysteries Scientists Are Still Solving",
    "eligible": false,
    "blocked_by": [
     "fact not verified"
-   ]
-  },
-  {
-   "category": "animals",
-   "title": "Axolotls Regrow Limbs",
-   "fact": "Axolotls can regrow entire limbs, parts of their heart and even parts of their brain.",
-   "source": "Axolotl",
-   "origin": "evergreen",
-   "verification": "needs_review",
-   "verification_note": "only 14% of key words found in source",
-   "source_url": "https://en.wikipedia.org/wiki/Axolotl",
-   "score": 49,
-   "parts": {
-    "curiosity": 10,
-    "hook": 12,
-    "visual": 6,
-    "interest": 11,
-    "shareability": 7,
-    "originality": 0,
-    "reliability": 3
-   },
-   "hooks": [
-    {
-     "text": "Axolotls regrow limbs.",
-     "score": 12,
-     "notes": []
-    }
-   ],
-   "scenes": [],
-   "interest_note": "3783/day on Wikipedia, momentum x0.96",
-   "similar_to": "queue/041-axolotl-regeneration",
-   "series": "Animals That Break the Rules",
-   "eligible": false,
-   "blocked_by": [
-    "fact not verified",
-    "too close to queue/041-axolotl-regeneration"
    ]
   },
   {
@@ -1173,7 +1155,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "1276/day on Wikipedia, momentum x0.95",
+   "interest_note": "1300/day on Wikipedia, momentum x0.97",
    "similar_to": "queue/061-owl-neck",
    "series": "Animals That Break the Rules",
    "eligible": false,
@@ -1211,7 +1193,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "30/day on Wikipedia, momentum x0.96",
+   "interest_note": "31/day on Wikipedia, momentum x0.98",
    "similar_to": null,
    "series": null,
    "eligible": false,
@@ -1259,7 +1241,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "850/day on Wikipedia, momentum x0.97",
+   "interest_note": "839/day on Wikipedia, momentum x0.95",
    "similar_to": "done/004-honey-never-spoils",
    "series": null,
    "eligible": false,
@@ -1297,7 +1279,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "132/day on Wikipedia, momentum x1.01",
+   "interest_note": "128/day on Wikipedia, momentum x0.98",
    "similar_to": null,
    "series": "Secrets of the Human Body",
    "eligible": false,
@@ -1331,18 +1313,20 @@
      "notes": []
     },
     {
-     "text": "The doorway effect.",
-     "score": 12,
-     "notes": []
-    },
-    {
      "text": "Walking through a doorway can make you forget what you came for.",
      "score": 10,
      "notes": []
+    },
+    {
+     "text": "The doorway effect.",
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "12/day on Wikipedia, momentum x1.07",
+   "interest_note": "12/day on Wikipedia, momentum x1.0",
    "similar_to": null,
    "series": null,
    "eligible": false,
@@ -1377,7 +1361,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "19141/day on Wikipedia, momentum x1.0",
+   "interest_note": "19136/day on Wikipedia, momentum x1.0",
    "similar_to": "queue/007-cleopatra-moon",
    "series": null,
    "eligible": false,
@@ -1413,7 +1397,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "827/day on Wikipedia, momentum x0.92",
+   "interest_note": "829/day on Wikipedia, momentum x0.92",
    "similar_to": "queue/070-glass-myth",
    "series": "Science Facts You Were Never Taught",
    "eligible": false,
@@ -1536,12 +1520,14 @@
     },
     {
      "text": "Stomach acid.",
-     "score": 12,
-     "notes": []
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "236/day on Wikipedia, momentum x0.96",
+   "interest_note": "231/day on Wikipedia, momentum x0.94",
    "similar_to": "queue/029-stomach-acid-lining",
    "series": "Secrets of the Human Body",
    "eligible": false,
@@ -1577,7 +1563,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "622/day on Wikipedia, momentum x1.14",
+   "interest_note": "619/day on Wikipedia, momentum x1.12",
    "similar_to": "queue/007-cleopatra-moon",
    "series": null,
    "eligible": false,
@@ -1611,24 +1597,65 @@
      "notes": []
     },
     {
-     "text": "Crows remember faces.",
-     "score": 12,
-     "notes": []
-    },
-    {
      "text": "Crows can recognize individual human faces and remember them for years.",
      "score": 10,
      "notes": []
+    },
+    {
+     "text": "Crows remember faces.",
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "815/day on Wikipedia, momentum x0.91",
+   "interest_note": "774/day on Wikipedia, momentum x0.87",
    "similar_to": "queue/038-crow-human-faces",
    "series": "Animals That Break the Rules",
    "eligible": false,
    "blocked_by": [
     "fact not verified",
     "too close to queue/038-crow-human-faces"
+   ]
+  },
+  {
+   "category": "animals",
+   "title": "Axolotls Regrow Limbs",
+   "fact": "Axolotls can regrow entire limbs, parts of their heart and even parts of their brain.",
+   "source": "Axolotl",
+   "origin": "evergreen",
+   "verification": "needs_review",
+   "verification_note": "only 14% of key words found in source",
+   "source_url": "https://en.wikipedia.org/wiki/Axolotl",
+   "score": 41,
+   "parts": {
+    "curiosity": 10,
+    "hook": 4,
+    "visual": 6,
+    "interest": 11,
+    "shareability": 7,
+    "originality": 0,
+    "reliability": 3
+   },
+   "hooks": [
+    {
+     "text": "Axolotls regrow limbs.",
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
+    }
+   ],
+   "scenes": [],
+   "interest_note": "3722/day on Wikipedia, momentum x0.95",
+   "similar_to": "queue/041-axolotl-regeneration",
+   "series": "Animals That Break the Rules",
+   "eligible": false,
+   "blocked_by": [
+    "fact not verified",
+    "too close to queue/041-axolotl-regeneration",
+    "no strong honest hook"
    ]
   },
   {
@@ -1657,18 +1684,20 @@
      "notes": []
     },
     {
-     "text": "Diamond rain.",
-     "score": 12,
-     "notes": []
-    },
-    {
      "text": "Scientists think it may rain diamonds deep inside Neptune and Uranus.",
      "score": 10,
      "notes": []
+    },
+    {
+     "text": "Diamond rain.",
+     "score": 4,
+     "notes": [
+      "too short to make a promise"
+     ]
     }
    ],
    "scenes": [],
-   "interest_note": "2245/day on Wikipedia, momentum x0.97",
+   "interest_note": "2173/day on Wikipedia, momentum x0.93",
    "similar_to": "queue/051-diamond-rain",
    "series": "Space Facts That Sound Fake",
    "eligible": false,
@@ -1706,7 +1735,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "183/day on Wikipedia, momentum x0.88",
+   "interest_note": "178/day on Wikipedia, momentum x0.85",
    "similar_to": null,
    "series": "Strange Things About Planet Earth",
    "eligible": false,
@@ -1754,7 +1783,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "42/day on Wikipedia, momentum x1.17",
+   "interest_note": "44/day on Wikipedia, momentum x1.24",
    "similar_to": "queue/046-bone-remodeling",
    "series": "Secrets of the Human Body",
    "eligible": false,
@@ -1792,7 +1821,7 @@
     }
    ],
    "scenes": [],
-   "interest_note": "584/day on Wikipedia, momentum x0.95",
+   "interest_note": "572/day on Wikipedia, momentum x0.93",
    "similar_to": "queue/039-gecko-feet",
    "series": "Animals That Break the Rules",
    "eligible": false,
@@ -1805,124 +1834,16 @@
  ],
  "leads": [
   {
-   "source": "wikipedia_top",
-   "article": "Killing of Jacky Jie Cai Liang",
-   "views": 175043,
-   "category": "technology"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Maatrubhumi: May War Rest in Peace",
-   "views": 68736,
-   "category": "history"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "The Game Awards 2026",
-   "views": 66047,
-   "category": "history"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Anthony Joshua",
-   "views": 61975,
-   "category": "animals"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Survivor 51",
-   "views": 39692,
-   "category": "survival"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "List of Marvel Cinematic Universe films",
-   "views": 39192,
+   "source": "nasa",
+   "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
    "category": "space"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "The Body (TV series)",
-   "views": 33431,
-   "category": "human_body"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Bigg Boss (Hindi TV series) season 20",
-   "views": 29737,
-   "category": "ocean"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Spider-Man: Brand New Day",
-   "views": 24733,
-   "category": "animals"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Vithabai Narayangaonkar",
-   "views": 24695,
-   "category": "technology"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Warren Buffett",
-   "views": 24367,
-   "category": "history"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Blue Is the Warmest Colour",
-   "views": 23374,
-   "category": "history"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Lisa Bonet",
-   "views": 22895,
-   "category": "human_body"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Arnold Schwarzenegger",
-   "views": 22349,
-   "category": "history"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "World War II",
-   "views": 21682,
-   "category": "history"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Bigg Boss (Tamil TV series) season 10",
-   "views": 20916,
-   "category": "ocean"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Skinamarink",
-   "views": 20145,
-   "category": "human_body"
-  },
-  {
-   "source": "wikipedia_top",
-   "article": "Avengers: Secret Wars",
-   "views": 18472,
-   "category": "history"
   },
   {
    "source": "nasa",
    "title": "Historical Wind Tunnel Gallery",
    "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
    "category": "space"
-  },
-  {
-   "source": "nasa",
-   "title": "Winglets",
-   "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-   "category": "human_body"
   },
   {
    "source": "sciencedaily",
@@ -2036,19 +1957,19 @@
    "source": "sciencedaily",
    "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
    "link": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-   "category": "animals"
+   "category": "technology"
   },
   {
    "source": "sciencedaily",
    "title": "Four tiny molecular changes reveal a new way to rewire living cells",
    "link": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-   "category": "human_body"
+   "category": "strange_science"
   },
   {
    "source": "sciencedaily",
    "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
    "link": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-   "category": "mysteries"
+   "category": "strange_science"
   },
   {
    "source": "sciencedaily",
@@ -2064,15 +1985,9 @@
   },
   {
    "source": "sciencedaily",
-   "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-   "category": "ocean"
-  },
-  {
-   "source": "sciencedaily",
    "title": "Stretching diamonds unlocks a hidden quantum power",
    "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-   "category": "animals"
+   "category": "technology"
   },
   {
    "source": "sciencedaily",
@@ -2091,12 +2006,6 @@
    "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
    "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
    "category": "strange_science"
-  },
-  {
-   "source": "sciencedaily",
-   "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-   "category": "ocean"
   },
   {
    "source": "sciencedaily",
@@ -2120,7 +2029,7 @@
    "source": "sciencedaily",
    "title": "A natural antibiotic disarms a deadly fungus without killing it",
    "link": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-   "category": "animals"
+   "category": "psychology"
   },
   {
    "source": "sciencedaily",
@@ -2153,188 +2062,88 @@
    "category": "animals"
   },
   {
-   "source": "google_trends",
-   "geo": "US",
-   "query": "best chance white christmas regions",
-   "traffic": 10000,
-   "category": "ocean",
-   "context": "First White Christmas forecast models show which regions around the country have the best shot at snow Will strong El Nino rob Upstate NY of a white Christmas? What does a strong El Niño season mean for winter in Maryland? Here's the updated 2026-2027 outlook."
+   "source": "sciencedaily",
+   "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+   "category": "strange_science"
+  },
+  {
+   "source": "physorg",
+   "title": "Biodiversity as Europe's strategic asset toward 2050: 127 research priorities for a resilient future",
+   "link": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
+   "category": "survival"
   },
   {
    "source": "google_trends",
    "geo": "US",
-   "query": "mackenzie scott 39 million gift",
+   "query": "technology news",
    "traffic": 500,
-   "category": "animals",
-   "context": "Billionaire MacKenzie Scott donates $39 million to Addison-based nonprofit Jeff Bezos’ ex-wife MacKenzie Scott makes massive $39 million donation ahead of the holidays Philanthropist MacKenzie Scott gives $39 million to Addison-based Native American nonprofit"
+   "category": "technology",
+   "context": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates My open letter to Congress about AI | Bill Gates Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare"
   },
   {
    "source": "google_trends",
-   "geo": "US",
-   "query": "kiara romero",
+   "geo": "GB",
+   "query": "mark labbett defends paul sinha",
+   "traffic": 100,
+   "category": "space",
+   "context": "The Chase icon defends co-star from fans’ complaints amid ‘medical condition’ The Chase's Mark Labbett hits back at viewers for criticising Paul Sinha's 'slow' answers amid his Parkinson's battle The Chase star explains why colleague ‘runs out of steam’ on the show"
+  },
+  {
+   "source": "google_trends",
+   "geo": "GB",
+   "query": "best picture oscar winners",
+   "traffic": 100,
+   "category": "history",
+   "context": "Oscars 2027 Best Actor Predictions: Nominees, Contenders, & Winner Oscars 2026: Oscar Best Actor Nominees Odds on Kalshi, With Malkovich, Scott and Damon Near Locks Will John Malkovich or Andrew Scott Win the Best Actor Academy Award? Trends, History and Predictions"
+  },
+  {
+   "source": "google_trends",
+   "geo": "CA",
+   "query": "ivar stenberg",
    "traffic": 200,
-   "category": "animals",
-   "context": "Youth grabs a share of the lead at Grant Thornton as Romero, Koivun birdie the last seven Koivun, Romero confident in 'perfect partnership' ahead of Grant Thornton Invitational Koivun and Romero have big finish to share Grant Thornton lead with Bridgeman and Henseleit"
+   "category": "ocean",
+   "context": "Will Ivar Stenberg Score a Goal vs. the Los Angeles Kings on December 11? NHL Goal Scorer Parlay for Saturday (Dec 12th): NHL Predictions Celebrini, Stenberg each extends point streak to nine, Sharks defeat Kings"
   },
   {
    "source": "google_trends",
-   "geo": "US",
-   "query": "spurs vs celtics",
+   "geo": "CA",
+   "query": "macklin celebrini",
    "traffic": 1000,
-   "category": "animals",
-   "context": "Why a return to the NBA Cup Finals is step one for the Spurs NBA Cup Final Picks and Props: Four Plays for Spurs-Celtics in Indianapolis San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary"
-  },
-  {
-   "source": "google_trends",
-   "geo": "GB",
-   "query": "john fury",
-   "traffic": 100,
-   "category": "animals",
-   "context": "John Fury checks out canvas for AJ bout 11 years after infamous Klitschko move John Fury makes shock appearance at AJ vs Fury presser after boycott after John Fury claims Hearn pressured Anthony Joshua into Tyson Fury fight"
-  },
-  {
-   "source": "google_trends",
-   "geo": "GB",
-   "query": "callum smith",
-   "traffic": 200,
-   "category": "space",
-   "context": "Dmitry Bivol vs Callum Smith Predictions: Will Bivol return strong to close 2026? Dmitry Bivol vs Callum Smith: How to watch and live stream, date, ring walks, start time Boxing betting tips: Preview for Saturday's live action on DANZ featuring Dmitry Bivol and George Liddard"
-  },
-  {
-   "source": "google_trends",
-   "geo": "GB",
-   "query": "tsutsumi boxer",
-   "traffic": 200,
-   "category": "animals",
-   "context": "Licensable picture: Hayato Tsutsumi v Victor Pasillas Hayato Tsutsumi Ready To Challenge Foster & Cacace For Titles? Victor Pasillas | Hungry Like The Wolf"
-  },
-  {
-   "source": "google_trends",
-   "geo": "GB",
-   "query": "pedro pascal",
-   "traffic": 2000,
-   "category": "space",
-   "context": "What did Ron Howard, Sean Astin and Jeremy Renner tell US lawmakers at federal incentive hearing? Hollywood stars make case to Congress on federal film tax credit House Committee Starts Hearing On Federal Tax Incentive"
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "dune, troisième partie",
-   "traffic": 100,
-   "category": "animals",
-   "context": "Dune, Soudain, Ink… | Nos critiques de films cette semaine «Il a changé ma vie»: Timothée Chalamet qualifie Denis Villeneuve de «génie» «Dune: Part Three» : le crépuscule des amants du désert"
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "ctv news atlantic",
-   "traffic": 100,
-   "category": "animals",
-   "context": "Dump truck driver extricated after rural N.S. bridge collapses Caught on camera: Bridge collapse in rural Nova Scotia Bridge collapses with vehicle on it in Nova Scotia’s Kings County"
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "deontay wilder",
-   "traffic": 100,
-   "category": "animals",
-   "context": "Keys to Victory: Where will the major damage land in Deontay Wilder vs. Martin Bakole? Deontay Wilder vs. Martin Bakole boxing odds, prediction: Use Kalshi promo code CBSSPORTS55 for $55 bonus Deontay Wilder: 'I told the truth' about why Anthony Joshua fight didn't happen"
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "boeing 737 max",
-   "traffic": 200,
-   "category": "human_body",
-   "context": "Boeing Flies First Everett-Built 737-10 Boeing’s first Everett-built 737 completes maiden flight Canada Moves Closer to 737 MAX 10 Certification as Boeing's Largest Narrowbody Awaits First Delivery"
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "gotye",
-   "traffic": 500,
-   "category": "human_body",
-   "context": "Gotye Sues Doechii in Bombshell Lawsuit Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’ Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety Goyte Sues Doechii Over \"Anxiety\""
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "snow storm weather forecast",
-   "traffic": 10000,
-   "category": "extreme_nature",
-   "context": "Batten down the hatches: windy winter storm to sweep across Alberta Bursts of snow accompany second round of high winds on the Prairies ‘Very potent’ storm coming to Sask. going into the weekend | CBC News"
-  },
-  {
-   "source": "google_trends",
-   "geo": "CA",
-   "query": "autoroute 10",
-   "traffic": 500,
-   "category": "animals",
-   "context": "Quatre voitures impliquées dans un accident sur l’autoroute 10 Autoroute 10 | Une mère et son enfant ont été blessés lors d’une embardée"
-  },
-  {
-   "source": "google_trends",
-   "geo": "AU",
-   "query": "gotye",
-   "traffic": 200,
-   "category": "human_body",
-   "context": "Gotye Sues Doechii in Bombshell Lawsuit Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’ Gotye sues Doechii for $10m, claiming uncleared sampling in Anxiety Goyte Sues Doechii Over \"Anxiety\""
-  },
-  {
-   "source": "google_trends",
-   "geo": "AU",
-   "query": "myefo 2026-2027 inflation impact",
-   "traffic": 100,
    "category": "ocean",
-   "context": "Australian government slashes research funding in budget update Labor axes the Industry Growth Program in MYEFO update to save $89 million Academy condemns short-sighted cuts to Australia's biggest driver of productivity – its research system"
+   "context": "‘Really dirty play’: Celebrini calls out Kings’ Anderson for hit on Smith Sharks’ Macklin Celebrini angry about ‘really dirty’ L.A. Kings hit on teammate Benches empty, over a dozen players get involved in Sharks/Kings brawl"
   },
   {
    "source": "google_trends",
-   "geo": "AU",
-   "query": "f1oversteer.com",
+   "geo": "CA",
+   "query": "will smith",
    "traffic": 200,
-   "category": "space",
-   "context": "Former Ferrari boss tells Lewis Hamilton and Charles Leclerc what really ‘decides’ who’s number one Ex-F1 star issues ‘firm hand’ warning to Ferrari over rules of engagement Riccardo Patrese says Fred Vasseur was 'too soft' with Lewis Hamilton and Charles Leclerc in 2026"
+   "category": "ocean",
+   "context": "Smith's sensational goal Sharks’ Smith and Kings’ Panarin exchange goals 11 seconds apart Will Smith posts assist Wednesday against Kings"
   },
   {
    "source": "google_trends",
    "geo": "AU",
-   "query": "tyson fury vs anthony joshua australia time",
+   "query": "south africa vs india",
    "traffic": 100,
-   "category": "animals",
-   "context": "Fury vs AJ LIVE: Main event star's brother scores undercard win as final predictions in for 'legacy fight' Licensable picture: Weigh-in ceremony held ahead of Adam Kolarik and Roman Fury bout Tyson Fury's brother Roman Fury scores points win in first fight on Anthony Joshua undercard"
-  },
-  {
-   "source": "google_trends",
-   "geo": "AU",
-   "query": "snake",
-   "traffic": 100,
-   "category": "survival",
-   "context": "Man survives two tiger snake bites while cleaning chook pen Snakes alive! Paramedics issue warning after bite surge Victoria on high alert after 56 per cent spike in snake bite cases"
-  },
-  {
-   "source": "google_trends",
-   "geo": "AU",
-   "query": "wordle 12 december 2026",
-   "traffic": 200,
    "category": "mysteries",
-   "context": "Today’s Wordle Hints for December 11, 2026 Today’s Wordle #2001 Hints, Clues And Answer For Friday, December 11 I’ve played Wordle every day for 4 years — to celebrate puzzle #2,000, here are my all-time top 5 tips"
+   "context": "Harmanpreet and a Test century that was worth the wait Balance, nuance, mystery and a lot to play for South Africa fight after India take massive lead"
   }
  ],
  "leads_by_category": {
-  "strange_science": 7,
-  "animals": 17,
-  "space": 13,
-  "human_body": 14,
-  "ocean": 7,
-  "psychology": 1,
+  "strange_science": 10,
+  "animals": 2,
+  "space": 11,
+  "human_body": 6,
+  "ocean": 4,
+  "psychology": 2,
   "brain": 1,
-  "history": 7,
-  "technology": 4,
+  "history": 1,
+  "technology": 5,
   "ancient": 1,
-  "extreme_nature": 2,
-  "mysteries": 2,
-  "survival": 3,
+  "extreme_nature": 1,
+  "mysteries": 1,
+  "survival": 2,
   "never_knew": 0
  },
  "queue_hook_audit": [
@@ -2391,7 +2200,7 @@
    "notes": [
     "first sentence too long"
    ],
-   "suggestion": "5,500 degrees. Lightning is hotter than the Sun."
+   "suggestion": "Lightning is hotter than the Sun."
   },
   {
    "id": "014-trees-vs-stars",
@@ -2470,7 +2279,7 @@
    "hook": "When you look at the Sun, you're seeing the past.",
    "score": 10,
    "notes": [],
-   "suggestion": "8 minutes. The Sunlight you see is 8 minutes old."
+   "suggestion": "The Sunlight you see is 8 minutes old."
   },
   {
    "id": "025-mantis-shrimp-punch",
@@ -2732,7 +2541,7 @@
    "hook": "Some bamboo can grow almost a meter in a single day.",
    "score": 10,
    "notes": [],
-   "suggestion": "91 centimeters. This plant can grow almost a meter a day."
+   "suggestion": null
   },
   {
    "id": "061-owl-neck",
@@ -2781,7 +2590,7 @@
    "hook": "The tallest volcano we know of is on Mars.",
    "score": 10,
    "notes": [],
-   "suggestion": "22 kilometers. The tallest volcano in the solar system."
+   "suggestion": null
   },
   {
    "id": "068-great-red-spot",
@@ -2795,7 +2604,7 @@
    "hook": "You might be about half microbe.",
    "score": 12,
    "notes": [],
-   "suggestion": "30 trillion. You're about half microbe."
+   "suggestion": null
   },
   {
    "id": "070-glass-myth",
@@ -2828,23 +2637,25 @@
   {
    "id": "074-strawberry-not-berry",
    "hook": "Strawberries aren't berries.",
-   "score": 12,
-   "notes": [],
-   "suggestion": null
+   "score": 4,
+   "notes": [
+    "too short to make a promise"
+   ],
+   "suggestion": "This sounds fake. Strawberries aren't berries."
   },
   {
    "id": "075-peregrine-falcon",
    "hook": "The fastest animal on Earth is a bird.",
    "score": 15,
    "notes": [],
-   "suggestion": "389 kilometers. The fastest animal on Earth."
+   "suggestion": null
   },
   {
    "id": "076-sound-in-water",
    "hook": "Sound travels more than four times faster in water than in air.",
    "score": 13,
    "notes": [],
-   "suggestion": "343 meters. Sound travels 4 times faster in water."
+   "suggestion": "Sound travels 4 times faster in water."
   },
   {
    "id": "077-boomerang-nebula",
@@ -2862,20 +2673,20 @@
    "notes": [
     "first sentence too long"
    ],
-   "suggestion": "5,200 degrees. Earth's core is as hot as the sun's surface."
+   "suggestion": "Earth's core is as hot as the sun's surface."
   },
   {
    "id": "079-shorter-days",
    "hook": "Hundreds of millions of years ago, a day on Earth was shorter.",
    "score": 10,
    "notes": [],
-   "suggestion": "400 million. Days used to be shorter."
+   "suggestion": null
   }
  ],
  "errors": [],
  "sources_ok": {
   "google_trends": true,
   "science_news": true,
-  "wikipedia_top": true
+  "wikipedia_top": false
  }
 }

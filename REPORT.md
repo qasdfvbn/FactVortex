@@ -1,17 +1,16 @@
-# Idea report — 2026-12-11T22:03Z
+# Idea report — 2026-12-12T09:02Z
 
-Ideas scored: 43 · eligible (verified + original + strong hook): 5
-Sources reachable: google_trends, science_news, wikipedia_top
+Ideas scored: 43 · eligible (verified + original + strong hook): 4
+Sources reachable: google_trends, science_news
 
 ## Top eligible ideas
 
 | Score | Category | Idea | Best hook | Interest |
 |---|---|---|---|---|
-| 70 | Brain Facts | You Forget Most Dreams | This sounds fake. Most dreams are forgotten within minutes of waking up. | 639/day on Wikipedia, momentum x1.02 |
-| 69 | Strange Science Facts | Hot Water Can Freeze Faster | Hot water can freeze faster. | 364/day on Wikipedia, momentum x0.63 |
-| 66 | Scientific Mysteries | Dark Matter | Dark matter. | 1644/day on Wikipedia, momentum x1.08 |
-| 64 | Weird History | The Shortest War | This sounds fake. The Anglo-Zanzibar War of 1896 lasted under an hour. | 434/day on Wikipedia, momentum x0.95 |
-| 58 | Extreme Nature | A Lake That Turns Animals to Stone | This sounds fake. Lake Natron's water is so alkaline it can calcify dead animals. | 162/day on Wikipedia, momentum x0.94 |
+| 70 | Brain Facts | You Forget Most Dreams | This sounds fake. Most dreams are forgotten within minutes of waking up. | 632/day on Wikipedia, momentum x1.01 |
+| 69 | Strange Science Facts | Hot Water Can Freeze Faster | Hot water can freeze faster. | 354/day on Wikipedia, momentum x0.62 |
+| 64 | Weird History | The Shortest War | This sounds fake. The Anglo-Zanzibar War of 1896 lasted under an hour. | 382/day on Wikipedia, momentum x0.82 |
+| 58 | Extreme Nature | A Lake That Turns Animals to Stone | This sounds fake. Lake Natron's water is so alkaline it can calcify dead animals. | 161/day on Wikipedia, momentum x0.94 |
 
 ## Not eligible (and why)
 
@@ -26,6 +25,7 @@ Sources reachable: google_trends, science_news, wikipedia_top
 - **Olympus Mons** (59): too close to queue/067-olympus-mons — 1 number(s) and 71% key words match
 - **The Ocean Is Mostly Unexplored** (58): fact not verified — only 38% of key words found in source
 - **You Are Taller in the Morning** (58): fact not verified — only 0% of key words found in source
+- **Dark Matter** (58): no strong honest hook — 0 number(s) and 67% key words match
 - **The Lungfish That Sleeps in Mud** (56): fact not verified — only 44% of key words found in source
 - **The Boomerang Nebula** (56): fact not verified; too close to queue/077-boomerang-nebula — numbers not found in source: 1
 - **Your Brain Fills Your Blind Spot** (55): too close to queue/047-eye-blind-spot — 0 number(s) and 50% key words match
@@ -36,7 +36,6 @@ Sources reachable: google_trends, science_news, wikipedia_top
 - **Footprints on the Moon** (52): fact not verified — only 11% of key words found in source
 - **Octopuses Taste With Their Arms** (51): fact not verified — only 11% of key words found in source
 - **Why Do We Yawn?** (50): fact not verified — only 29% of key words found in source
-- **Axolotls Regrow Limbs** (49): fact not verified; too close to queue/041-axolotl-regeneration — only 14% of key words found in source
 - **Owls Can't Move Their Eyes** (48): fact not verified; too close to queue/061-owl-neck — numbers not found in source: 270
 - **The First Computer Bug** (48): fact not verified; no strong honest hook — only 44% of key words found in source
 - **Honey Never Spoils** (48): fact not verified; too close to done/004-honey-never-spoils — only 14% of key words found in source
@@ -49,6 +48,7 @@ Sources reachable: google_trends, science_news, wikipedia_top
 - **Stomach Acid** (46): fact not verified; too close to queue/029-stomach-acid-lining — numbers not found in source: 1.5, 3.5
 - **Woolly Mammoths and the Pyramids** (44): fact not verified — only 20% of key words found in source
 - **Crows Remember Faces** (43): fact not verified; too close to queue/038-crow-human-faces — only 25% of key words found in source
+- **Axolotls Regrow Limbs** (41): fact not verified; too close to queue/041-axolotl-regeneration; no strong honest hook — only 14% of key words found in source
 - **Diamond Rain** (41): fact not verified; too close to queue/051-diamond-rain — only 22% of key words found in source
 - **The Driest Place on Earth** (41): fact not verified; no strong honest hook — only 33% of key words found in source
 - **Your Bones Are Alive** (39): fact not verified; too close to queue/046-bone-remodeling — only 33% of key words found in source
@@ -56,26 +56,8 @@ Sources reachable: google_trends, science_news, wikipedia_top
 
 ## Trending leads (need research before use)
 
-- [wikipedia_top] Killing of Jacky Jie Cai Liang → technology
-- [wikipedia_top] Maatrubhumi: May War Rest in Peace → history
-- [wikipedia_top] The Game Awards 2026 → history
-- [wikipedia_top] Anthony Joshua → animals
-- [wikipedia_top] Survivor 51 → survival
-- [wikipedia_top] List of Marvel Cinematic Universe films → space
-- [wikipedia_top] The Body (TV series) → human_body
-- [wikipedia_top] Bigg Boss (Hindi TV series) season 20 → ocean
-- [wikipedia_top] Spider-Man: Brand New Day → animals
-- [wikipedia_top] Vithabai Narayangaonkar → technology
-- [wikipedia_top] Warren Buffett → history
-- [wikipedia_top] Blue Is the Warmest Colour → history
-- [wikipedia_top] Lisa Bonet → human_body
-- [wikipedia_top] Arnold Schwarzenegger → history
-- [wikipedia_top] World War II → history
-- [wikipedia_top] Bigg Boss (Tamil TV series) season 10 → ocean
-- [wikipedia_top] Skinamarink → human_body
-- [wikipedia_top] Avengers: Secret Wars → history
+- [nasa] APOD: 2026 December 12 – Phaethon’s Brood → space
 - [nasa] Historical Wind Tunnel Gallery → space
-- [nasa] Winglets → human_body
 - [sciencedaily] Earth may owe its existence to giant magnetic storms on dying stars → space
 - [sciencedaily] The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour → space
 - [sciencedaily] Cannabis may be ruining your sleep without you even realizing it → human_body
@@ -86,12 +68,30 @@ Sources reachable: google_trends, science_news, wikipedia_top
 - [sciencedaily] AI uncovers hidden Ozempic side effects in 400,000 Reddit posts → technology
 - [sciencedaily] A popular superfood could help fight vitamin B12 deficiency → strange_science
 - [sciencedaily] Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench → ocean
+- [sciencedaily] One earthquake can trigger another thousands of miles away. Now we may know why → extreme_nature
+- [sciencedaily] Man starts seeing his cat’s eyes on human faces after brain surgery → brain
+- [sciencedaily] The universe’s ghostliest particles expose a hidden limit of quantum physics → strange_science
+- [sciencedaily] Scientists discover how to destroy nearly indestructible “forever chemicals” → strange_science
+- [sciencedaily] Meat-eating dinosaurs may have eaten very differently than we thought → ancient
+- [sciencedaily] Saturn’s icy moon may be making alien life easier to find → space
+- [sciencedaily] Mysterious snake collected in 1965 turns out to be an entirely new species → animals
+- [sciencedaily] James Webb reveals the surprisingly rocky past of giant gas planets → space
+- [sciencedaily] MIT physicists push a surprisingly large object to the brink of the quantum world → technology
+- [sciencedaily] Four tiny molecular changes reveal a new way to rewire living cells → strange_science
+- [sciencedaily] Astronomers may have finally solved a 50-year-old mystery of the Sun → strange_science
+- [sciencedaily] Popular sweeteners may have hidden effects that last for generations → human_body
+- [sciencedaily] Popular sleep supplement linked to a 90% higher risk of heart failure → human_body
+- [sciencedaily] Stretching diamonds unlocks a hidden quantum power → technology
+- [sciencedaily] Your brain has a hidden filter that helps decide which memories to keep → psychology
+- [sciencedaily] Tiny grains of sand could reveal what Mars was like billions of years ago → space
+- [sciencedaily] Nuclear fusion breakthrough could help unlock the power of the Sun on Earth → strange_science
+- [sciencedaily] The Sun contains 55% more silver than we thought, solving a cosmic mystery → space
 
-## Queue hook audit: 18 weak of 71
+## Queue hook audit: 19 weak of 71
 
 - 007-cleopatra-moon (9): “Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.” → “Cleopatra lived closer to the Moon landing than the pyramids.” first sentence too long
 - 008-neutron-star-spoon (6): “A single teaspoon of a neutron star would weigh about a billion tons.” → “A teaspoon of this star weighs a billion tons.” first sentence too long
-- 013-lightning-hotter-sun (9): “A bolt of lightning is about five times hotter than the surface of the Sun.” → “5,500 degrees. Lightning is hotter than the Sun.” first sentence too long
+- 013-lightning-hotter-sun (9): “A bolt of lightning is about five times hotter than the surface of the Sun.” → “Lightning is hotter than the Sun.” first sentence too long
 - 020-pistol-shrimp (6): “This tiny shrimp can snap its claw so fast, it makes a bubble almost as hot as the surface of the Sun.” → “This shrimp's snap is almost as hot as the Sun.” first sentence too long
 - 025-mantis-shrimp-punch (6): “The mantis shrimp punches with the acceleration of a bullet fired from a small gun.” → “This shrimp punches like a bullet.” first sentence too long
 - 026-great-wall-myth (6): “You can't see the Great Wall of China from space with your eyes.” → “You can't see the Great Wall from space.” first sentence too long
@@ -105,5 +105,6 @@ Sources reachable: google_trends, science_news, wikipedia_top
 - 055-water-triple-point (6): “Under very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.”  first sentence too long
 - 056-earth-magnetic-shield (6): “Earth is surrounded by an invisible magnetic field that helps protect us from charged particles coming from the Sun.” → “The Earth has a hidden magnetic shield.” first sentence too long
 - 058-underground-fungal-networks (6): “Beneath a forest floor, fungal threads can connect with the roots of multiple plants.”  first sentence too long
+- 074-strawberry-not-berry (4): “Strawberries aren't berries.” → “This sounds fake. Strawberries aren't berries.” too short to make a promise
 - 077-boomerang-nebula (9): “The coldest natural place we know of is a cloud of gas in space.” → “The coldest place in the universe.” first sentence too long
-- 078-earth-core-heat (6): “The center of the Earth is about as hot as the surface of the Sun.” → “5,200 degrees. Earth's core is as hot as the sun's surface.” first sentence too long
+- 078-earth-core-heat (6): “The center of the Earth is about as hot as the surface of the Sun.” → “Earth's core is as hot as the sun's surface.” first sentence too long
