@@ -1,0 +1,618 @@
+{
+ "id": "04-savanna-predators",
+ "engine": "real",
+ "series": "wild-predators",
+ "title": "Kings of the Savanna: How Africa's Predators Really Hunt",
+ "thumbnail_text": [
+  "KINGS OF THE",
+  "SAVANNA"
+ ],
+ "thumb": [
+  1,
+  0
+ ],
+ "description": "Lions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way. This documentary follows how they really hunt, what the science says about their success, and why they matter for the whole ecosystem.",
+ "tags": [
+  "savanna",
+  "predators",
+  "lion",
+  "cheetah",
+  "leopard",
+  "hyena",
+  "african wild dog",
+  "nile crocodile",
+  "wildlife documentary",
+  "africa",
+  "serengeti",
+  "animals",
+  "nature documentary",
+  "science"
+ ],
+ "sources": [
+  "IUCN Red List: Panthera leo, Acinonyx jubatus, Panthera pardus, Crocuta crocuta, Lycaon pictus (iucnredlist.org)",
+  "Wilson et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498",
+  "Hubel et al. (2016) Energy cost and return for hunting in African wild dogs and cheetahs, Nature Communications 7",
+  "Walker et al. (2017) Sneeze to leave: African wild dogs use variable quorum thresholds, Proc. R. Soc. B 284",
+  "Kruuk, H. (1972) The Spotted Hyena: A Study of Predation and Social Behavior, University of Chicago Press",
+  "Erickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7",
+  "Smithsonian's National Zoo & Conservation Biology Institute: lion, cheetah, spotted hyena fact sheets",
+  "Durant et al. (2017) The global decline of cheetah and what it means for conservation, PNAS 114",
+  "Serengeti National Park / Tanzania National Parks: the Great Migration"
+ ],
+ "chapters": [
+  {
+   "title": "The Savanna",
+   "ambience": "air",
+   "fallback": [
+    "Serengeti savanna",
+    "acacia savanna sunset",
+    "Masai Mara landscape"
+   ],
+   "paragraphs": [
+    {
+     "text": "Dawn on the African savanna. Grass stretches to the horizon, broken only by flat-topped acacia trees. It looks peaceful. It is not.",
+     "media": [
+      "video:savanna sunrise",
+      "Serengeti sunrise acacia",
+      "video:african savanna"
+     ]
+    },
+    {
+     "text": "Hidden in this landscape are some of the most effective hunters on Earth. Six of them share the same ground: the lion, the cheetah, the leopard, the spotted hyena, the African wild dog and the Nile crocodile.",
+     "media": [
+      "Panthera leo Serengeti",
+      "Acinonyx jubatus Masai Mara",
+      "Panthera pardus tree",
+      "Crocuta crocuta",
+      "Lycaon pictus",
+      "Crocodylus niloticus"
+     ]
+    },
+    {
+     "text": "They hunt the same prey, and yet each one has evolved a completely different strategy. Strength, speed, stealth, stamina, teamwork and patience. This is how they really hunt.",
+     "media": [
+      "video:zebra herd",
+      "wildebeest herd Serengeti",
+      "video:impala herd"
+     ],
+     "callout": [
+      "SIX HUNTERS",
+      "SIX STRATEGIES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Lion",
+   "ambience": "air",
+   "fallback": [
+    "Panthera leo",
+    "lion pride",
+    "lioness"
+   ],
+   "paragraphs": [
+    {
+     "text": "The lion is the only truly social cat. A pride can include a dozen or more related females, their cubs, and a small coalition of males.",
+     "media": [
+      "lion pride Serengeti",
+      "video:lion pride",
+      "lion cubs Masai Mara"
+     ],
+     "callout": [
+      "THE ONLY",
+      "SOCIAL CAT"
+     ]
+    },
+    {
+     "text": "Despite the male's famous mane, most of the hunting is done by the lionesses. They often work together, fanning out to surround a herd before a few of them charge from close range.",
+     "media": [
+      "lioness hunting",
+      "video:lioness",
+      "lionesses Serengeti"
+     ]
+    },
+    {
+     "text": "Lions are powerful but not built for long chases. They need to get within about thirty metres before they rush, so most hunts happen at dusk, at night, or in tall grass.",
+     "media": [
+      "lioness stalking grass",
+      "video:lion night",
+      "lion tall grass"
+     ]
+    },
+    {
+     "text": "Even then, most attempts fail. Field studies find that only around a quarter to a third of lion hunts end in a kill, depending on the prey and the terrain.",
+     "media": [
+      "lion buffalo",
+      "lions feeding",
+      "video:lions eating"
+     ],
+     "callout": [
+      "MOST HUNTS",
+      "FAIL"
+     ]
+    },
+    {
+     "text": "Male lions have a different job. They defend the pride's territory, and a lion's roar can be heard up to about eight kilometres away. It is a warning to every rival on the plain.",
+     "media": [
+      "male lion roaring",
+      "male lion mane portrait",
+      "video:lion roar"
+     ],
+     "callout": [
+      "ROAR HEARD",
+      "8 KM AWAY"
+     ]
+    },
+    {
+     "text": "And between hunts, lions rest. They can spend up to twenty hours a day sleeping or lying still, saving energy for the few explosive minutes that matter.",
+     "media": [
+      "lion sleeping tree",
+      "lions resting",
+      "video:lion sleeping"
+     ],
+     "callout": [
+      "UP TO 20 HOURS",
+      "OF REST A DAY"
+     ]
+    },
+    {
+     "text": "Life in a pride is not always peaceful. When a new coalition of males takes over, they often kill the cubs of the previous males, so the females will breed again sooner. It is brutal, but it is part of how lion society works.",
+     "media": [
+      "male lions coalition",
+      "lion cubs",
+      "lioness with cubs"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Cheetah",
+   "ambience": "air",
+   "fallback": [
+    "Acinonyx jubatus",
+    "cheetah",
+    "cheetah running"
+   ],
+   "paragraphs": [
+    {
+     "text": "The cheetah takes the opposite approach. It is built for one thing: speed.",
+     "media": [
+      "video:cheetah running",
+      "cheetah running"
+     ]
+    },
+    {
+     "text": "A light frame, long legs, a flexible spine and enlarged nostrils and lungs. When a team of scientists fitted wild cheetahs with GPS collars, they recorded a top speed of ninety three kilometres per hour.",
+     "media": [
+      "Acinonyx jubatus running",
+      "cheetah sprint",
+      "video:cheetah"
+     ],
+     "callout": [
+      "93 KM/H",
+      "MEASURED IN THE WILD"
+     ]
+    },
+    {
+     "text": "But the same study revealed something more surprising. Cheetahs win not just by speed, but by acceleration, braking and sharp turns. A hunt is less a straight race than a high-speed dance.",
+     "media": [
+      "cheetah chasing",
+      "cheetah gazelle",
+      "video:cheetah hunt"
+     ],
+     "callout": [
+      "NOT JUST SPEED",
+      "AGILITY"
+     ]
+    },
+    {
+     "text": "Its claws stay partly extended like running spikes, and its long tail works as a rudder. Dark tear lines under its eyes may help cut the glare of the sun.",
+     "media": [
+      "cheetah face tear marks",
+      "cheetah paw claws",
+      "cheetah tail"
+     ]
+    },
+    {
+     "text": "A sprint can only last a few hundred metres before the cheetah overheats and tires. And after a successful chase, it is often too exhausted to defend its meal. Lions and hyenas regularly steal cheetah kills.",
+     "media": [
+      "cheetah resting",
+      "cheetah eating",
+      "video:cheetah eating"
+     ],
+     "callout": [
+      "KILLS OFTEN",
+      "STOLEN"
+     ]
+    },
+    {
+     "text": "Today only around seven thousand adult cheetahs remain in the wild, most of them outside protected areas.",
+     "media": [
+      "cheetah mother cubs",
+      "cheetah cubs",
+      "cheetah Namibia"
+     ],
+     "callout": [
+      "ABOUT 7,000",
+      "LEFT IN THE WILD"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Leopard",
+   "ambience": "air",
+   "fallback": [
+    "Panthera pardus",
+    "leopard",
+    "leopard tree"
+   ],
+   "paragraphs": [
+    {
+     "text": "If the cheetah is speed, the leopard is stealth. It hunts alone, mostly at night, creeping close enough to pounce.",
+     "media": [
+      "leopard stalking",
+      "video:leopard",
+      "leopard night"
+     ],
+     "callout": [
+      "PURE",
+      "STEALTH"
+     ]
+    },
+    {
+     "text": "Its spotted coat, made of rosettes, breaks up its outline in grass and dappled shade. Many animals never see it until it is far too late.",
+     "media": [
+      "leopard rosettes",
+      "leopard grass camouflage",
+      "leopard portrait"
+     ]
+    },
+    {
+     "text": "The leopard is also astonishingly strong. It can haul a carcass heavier than its own body high into a tree, where lions and hyenas cannot reach it.",
+     "media": [
+      "leopard tree kill",
+      "leopard in tree",
+      "video:leopard tree"
+     ],
+     "callout": [
+      "CARRIES PREY",
+      "UP A TREE"
+     ]
+    },
+    {
+     "text": "That flexibility is the secret of its success. Leopards eat everything from insects and birds to antelope, and they live in more places than any other big cat, from rainforest to desert to the edges of cities.",
+     "media": [
+      "leopard climbing",
+      "leopard Kruger",
+      "leopard resting branch"
+     ]
+    },
+    {
+     "text": "Leopards are so secretive that they can live close to people for years without being seen. Camera traps have revealed them walking through farmland and suburbs at night, completely unnoticed.",
+     "media": [
+      "leopard camera trap",
+      "leopard night",
+      "leopard eyes"
+     ],
+     "callout": [
+      "RARELY",
+      "SEEN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Hyena",
+   "ambience": "air",
+   "fallback": [
+    "Crocuta crocuta",
+    "spotted hyena",
+    "hyena clan"
+   ],
+   "paragraphs": [
+    {
+     "text": "The spotted hyena has a reputation as a scavenger. The science tells a different story.",
+     "media": [
+      "spotted hyena",
+      "video:hyena",
+      "Crocuta crocuta portrait"
+     ],
+     "callout": [
+      "NOT JUST",
+      "A SCAVENGER"
+     ]
+    },
+    {
+     "text": "In the 1960s, the biologist Hans Kruuk followed hyenas through the night in the Ngorongoro Crater and the Serengeti. He found that they killed most of their own food, and that lions often scavenged from hyenas rather than the other way around.",
+     "media": [
+      "Ngorongoro Crater hyena",
+      "hyena hunting",
+      "spotted hyena kill"
+     ]
+    },
+    {
+     "text": "Hyenas are endurance hunters. They can chase prey for kilometres at a steady pace until it tires.",
+     "media": [
+      "hyena running",
+      "video:hyena running",
+      "spotted hyena clan"
+     ],
+     "callout": [
+      "ENDURANCE",
+      "HUNTERS"
+     ]
+    },
+    {
+     "text": "Their jaws and teeth are built to crack bones, and their digestion can extract nutrients from almost every part of a carcass.",
+     "media": [
+      "hyena jaws",
+      "spotted hyena Serengeti",
+      "spotted hyena eating"
+     ]
+    },
+    {
+     "text": "They live in large clans ruled by females. Adult females outrank the males, and clans keep in touch with a famous whooping call that carries across the plains.",
+     "media": [
+      "hyena cubs den",
+      "hyenas group",
+      "video:hyena clan"
+     ],
+     "callout": [
+      "CLANS RULED",
+      "BY FEMALES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Wild Dog",
+   "ambience": "air",
+   "fallback": [
+    "Lycaon pictus",
+    "African wild dog",
+    "painted wolf"
+   ],
+   "paragraphs": [
+    {
+     "text": "The African wild dog, also called the painted wolf, is a team player. Each animal has a unique pattern of patches, like a fingerprint.",
+     "media": [
+      "Lycaon pictus",
+      "African wild dog portrait",
+      "video:african wild dog"
+     ],
+     "callout": [
+      "EVERY COAT",
+      "IS UNIQUE"
+     ]
+    },
+    {
+     "text": "Packs hunt together and share food, even feeding the young, the sick and the injured.",
+     "media": [
+      "African wild dog pack",
+      "wild dogs pups",
+      "Lycaon pictus pack"
+     ]
+    },
+    {
+     "text": "Wild dogs are famous for being among the most successful hunters in Africa. But when researchers in Botswana tracked them with high-resolution collars, they found many short, opportunistic chases rather than long marathon pursuits.",
+     "media": [
+      "African wild dog running",
+      "Lycaon pictus Botswana",
+      "video:wild dogs hunting"
+     ],
+     "callout": [
+      "MANY SHORT",
+      "CHASES"
+     ]
+    },
+    {
+     "text": "They even vote. Before a hunt, pack members sneeze. Scientists found that when enough of the pack sneezes, the group gets up and goes, and a dominant dog needs fewer sneezes to start the hunt.",
+     "media": [
+      "African wild dogs resting",
+      "wild dog greeting",
+      "Lycaon pictus group"
+     ],
+     "callout": [
+      "THEY VOTE",
+      "BY SNEEZING"
+     ]
+    },
+    {
+     "text": "Sadly, the painted wolf is endangered. Only a few thousand remain in the wild, and they need huge areas of land to survive.",
+     "media": [
+      "African wild dog Kruger",
+      "Lycaon pictus endangered",
+      "wild dog sunset"
+     ],
+     "callout": [
+      "ENDANGERED",
+      "FEW THOUSAND LEFT"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Crocodile",
+   "ambience": "ocean",
+   "fallback": [
+    "Crocodylus niloticus",
+    "Nile crocodile",
+    "Mara River"
+   ],
+   "paragraphs": [
+    {
+     "text": "Every year, more than a million wildebeest, along with zebras and gazelles, follow the rains across the Serengeti and the Masai Mara. To keep moving, they must cross rivers.",
+     "media": [
+      "video:wildebeest migration",
+      "wildebeest migration Mara River",
+      "wildebeest crossing river"
+     ],
+     "callout": [
+      "MORE THAN",
+      "1 MILLION"
+     ]
+    },
+    {
+     "text": "Waiting in the water is the Nile crocodile, a patient ambush hunter that can lie almost completely still with only its eyes and nostrils above the surface.",
+     "media": [
+      "Nile crocodile water",
+      "video:crocodile",
+      "crocodile eyes water"
+     ],
+     "callout": [
+      "THE AMBUSH",
+      "HUNTER"
+     ]
+    },
+    {
+     "text": "Crocodilians have the strongest bite ever measured in a living animal. Once a crocodile grips its prey, it drags it underwater.",
+     "media": [
+      "Crocodylus niloticus jaws",
+      "Nile crocodile teeth",
+      "crocodile Mara River"
+     ],
+     "callout": [
+      "STRONGEST BITE",
+      "EVER MEASURED"
+     ]
+    },
+    {
+     "text": "And because it is cold-blooded, a large crocodile needs far less food than a lion. It can survive for months between big meals, which makes waiting a winning strategy.",
+     "media": [
+      "crocodile basking",
+      "Nile crocodile sunbathing",
+      "crocodiles riverbank"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Prey Fights Back",
+   "ambience": "air",
+   "fallback": [
+    "African buffalo herd",
+    "zebra herd",
+    "wildebeest herd"
+   ],
+   "paragraphs": [
+    {
+     "text": "It would be easy to think of the herds as helpless. They are not. Every prey animal on the savanna is the descendant of millions of years of ancestors that escaped.",
+     "media": [
+      "video:wildebeest herd",
+      "wildebeest Serengeti",
+      "impala herd alert"
+     ],
+     "callout": [
+      "THE PREY",
+      "FIGHTS BACK"
+     ]
+    },
+    {
+     "text": "Zebras live in groups for safety. Their stripes may make it harder for a predator to single out one animal in a moving herd, and a well-aimed kick from a zebra can break a lion's jaw.",
+     "media": [
+      "zebra herd running",
+      "video:zebras running",
+      "zebras fighting"
+     ],
+     "callout": [
+      "A KICK THAT",
+      "BREAKS JAWS"
+     ]
+    },
+    {
+     "text": "Cape buffalo are even more dangerous. When a herd is attacked, buffalo will turn and mob the predators, and they have been seen chasing lions away and even rescuing a member of the herd.",
+     "media": [
+      "African buffalo herd",
+      "Syncerus caffer",
+      "buffalo lion"
+     ],
+     "callout": [
+      "BUFFALO",
+      "MOB LIONS"
+     ]
+    },
+    {
+     "text": "Impalas leap high into the air when they flee, and gazelles sometimes bounce on stiff legs in a display called stotting. It may signal to a predator that this animal is fit, fast, and not worth chasing.",
+     "media": [
+      "impala leaping",
+      "Thomson's gazelle",
+      "springbok pronking"
+     ],
+     "callout": [
+      "STOTTING",
+      "I AM TOO FAST"
+     ]
+    },
+    {
+     "text": "Giraffes, with their height and sharp eyesight, often spot danger first. Many other animals watch them, using the giraffe as an early warning system.",
+     "media": [
+      "giraffe savanna",
+      "video:giraffe",
+      "giraffes acacia"
+     ],
+     "callout": [
+      "EARLY WARNING",
+      "SYSTEM"
+     ]
+    },
+    {
+     "text": "Predator and prey are locked in an evolutionary arms race. Every improvement in the hunter is answered by the hunted, and that is why so many hunts fail.",
+     "media": [
+      "lioness watching zebras",
+      "cheetah watching gazelles",
+      "wildebeest lions"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Why Predators Matter",
+   "ambience": "air",
+   "fallback": [
+    "Serengeti sunset",
+    "savanna sunset",
+    "acacia sunset"
+   ],
+   "paragraphs": [
+    {
+     "text": "Predators do more than hunt. By removing the weak and the sick, they help keep herds healthy, and by keeping grazers moving, they shape the grass and trees of the whole savanna.",
+     "media": [
+      "zebra herd",
+      "video:zebras",
+      "giraffes savanna"
+     ]
+    },
+    {
+     "text": "But their own future is uncertain. Lions have disappeared from most of their former range, and only around twenty to twenty five thousand remain in the wild. Cheetahs, wild dogs and leopards face the same pressures: lost habitat, conflict with people and fewer prey.",
+     "media": [
+      "lion Masai Mara",
+      "lioness cubs",
+      "cheetah savanna"
+     ],
+     "callout": [
+      "ONLY ~20,000",
+      "WILD LIONS"
+     ]
+    },
+    {
+     "text": "Strength, speed, stealth, stamina, teamwork and patience. Six very different answers to the same problem, refined over millions of years.",
+     "media": [
+      "leopard portrait",
+      "hyena portrait",
+      "Lycaon pictus portrait",
+      "crocodile portrait"
+     ]
+    },
+    {
+     "text": "The savanna is not peaceful. It is a place of constant, brilliant competition. And that is exactly what keeps it alive.",
+     "media": [
+      "video:savanna sunset",
+      "Serengeti sunset",
+      "acacia tree sunset"
+     ]
+    }
+   ]
+  }
+ ]
+}
