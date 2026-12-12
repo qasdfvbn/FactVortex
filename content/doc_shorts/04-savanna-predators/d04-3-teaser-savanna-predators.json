@@ -15,8 +15,8 @@
    "keyword": "SOCIAL CAT"
   },
   {
-   "text": "Lions and hyenas regularly steal cheetah kills.",
-   "keyword": "KILLS OFTEN STOLEN"
+   "text": "The cheetah is built for one thing: speed.",
+   "keyword": ""
   },
   {
    "text": "The leopard hunts alone, mostly at night, creeping close enough to pounce.",
@@ -45,11 +45,11 @@
   "lion",
   "cheetah",
   "leopard",
-  "hyena",
   "african wild dog",
   "africa",
   "animals",
   "predators",
+  "hyena",
   "nile crocodile",
   "wildlife documentary",
   "documentary",
@@ -66,7 +66,7 @@
  "media": [
   "zebra herd",
   "lion pride",
-  "cheetah eating",
+  "cheetah running",
   "leopard stalking",
   "leopard night",
   "wild dogs hunting",

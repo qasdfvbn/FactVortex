@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:30Z",
+ "generated": "2026-12-12T21:36Z",
  "days": 30,
  "items": [
   {
@@ -537,11 +537,13 @@
   {
    "at": "2026-12-20T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "07-arctic-survivors",
+   "title": "Frozen Kingdom: How Animals Survive the Arctic",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.5,
+   "sources": 12
   },
   {
    "at": "2026-12-20T22:40:00Z",
@@ -572,6 +574,28 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
+  },
+  {
+   "at": "2026-12-21T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d07-1-moment-arctic-survivors",
+   "title": "How Arctic Foxes Really Hunt",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "07-arctic-survivors",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-21T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d07-2-fact-arctic-survivors",
+   "title": "The Polar Bear Is the Largest Land Carnivore on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "07-arctic-survivors",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-21T15:40:00Z",
@@ -624,6 +648,17 @@
    "sources": 2
   },
   {
+   "at": "2026-12-22T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d07-3-teaser-arctic-survivors",
+   "title": "Frozen Kingdom | Documentary Teaser",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "07-arctic-survivors",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
    "at": "2026-12-22T15:40:00Z",
    "kind": "short",
    "id": "061-owl-neck",
@@ -646,11 +681,13 @@
   {
    "at": "2026-12-22T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "08-volcanoes-earth-on-fire",
+   "title": "Earth on Fire: The Power of Volcanoes",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.2,
+   "sources": 11
   },
   {
    "at": "2026-12-22T22:40:00Z",
@@ -681,6 +718,28 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-23T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d08-1-moment-volcanoes-earth-on-fire",
+   "title": "The Hunga Tonga Volcano in the South Pacific Erupted Underwater",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "08-volcanoes-earth-on-fire",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-23T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d08-2-fact-volcanoes-earth-on-fire",
+   "title": "Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "08-volcanoes-earth-on-fire",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-23T15:40:00Z",
@@ -731,6 +790,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
+  },
+  {
+   "at": "2026-12-24T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d08-3-teaser-volcanoes-earth-on-fire",
+   "title": "Earth on Fire | Documentary Teaser",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "08-volcanoes-earth-on-fire",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-24T15:40:00Z",
@@ -1674,34 +1744,34 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 9
+   "doc-short": 15
   },
   "status": {
-   "doc-short: Planned": 9,
-   "documentary: Missing": 12,
-   "documentary: Script Ready": 3,
+   "doc-short: Planned": 15,
+   "documentary: Missing": 10,
+   "documentary: Script Ready": 5,
    "short: Missing": 73,
    "short: Script Ready": 77
   },
   "short_scripts_in_stock": 77,
-  "documentary_scripts_in_stock": 3,
+  "documentary_scripts_in_stock": 5,
   "short_scripts_needed": 73,
-  "documentary_scripts_needed": 12,
-  "first_gap": "2026-12-20 20:10 UTC",
+  "documentary_scripts_needed": 10,
+  "first_gap": "2026-12-24 20:10 UTC",
   "categories": {
    "Strange Science Facts": 28,
-   "Wildlife and Animals": 30,
+   "Wildlife and Animals": 34,
    "Space and Astronomy": 16,
-   "Extreme Nature": 4,
+   "Extreme Nature": 8,
    "Human Body": 6,
    "Ocean and Deep Sea": 5
   }
  },
  "resources": {
-  "shorts": 159,
+  "shorts": 165,
   "documentaries": 15,
-  "runner_hours": 64.6,
-  "artifact_gb": 10.9,
+  "runner_hours": 66.0,
+  "artifact_gb": 11.1,
   "youtube_uploads_per_day_max": 6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

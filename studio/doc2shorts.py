@@ -108,13 +108,29 @@ def plural_of(noun):
     return " ".join(words[:-1] + [new])
 
 
+TAGS = set()          # the current documentary's tags (set by plan())
+
+
+def is_named(chapter_title):
+    """A chapter about one kind of animal or thing ('The Polar Bear'), named in the film's tags,
+    so a 'they' or 'it' in its sentences can be replaced by that name."""
+    m = re.match(r"^the\s+(\w+(?:\s+\w+)?)$", (chapter_title or "").strip(), re.I)
+    if not m:
+        return False
+    name = m.group(1).lower()
+    if not TAGS:
+        return True
+    words = {w for t in TAGS for w in t.lower().split()}
+    return any(name in t.lower() for t in TAGS) or name.split()[-1] in words
+
+
 def stand_alone(sentence, chapter_title):
     """A sentence that can open a Short on its own: connective words dropped, a leading pronoun
     replaced by the chapter's subject ('They even vote.' -> 'Wild dogs even vote.')."""
     s = CONNECTIVE.sub("", sentence).strip()
     s = s[0].upper() + s[1:] if s else s
     m = PRONOUN.match(s)
-    named = bool(re.match(r"^the\s+\w+(\s+\w+)?$", (chapter_title or "").strip(), re.I))
+    named = is_named(chapter_title)
     if m and not named:
         return None                        # chapter is not a creature/object ("Why Predators Matter")
     if m and chapter_title:
@@ -170,13 +186,62 @@ def title_case(text):
                     for i, w in enumerate(ws))
 
 
-def short_line(sentence, limit=60):
-    """A title from a narration line: its first clause, at most `limit` characters, never ending
-    on a small word."""
-    t = sentence.rstrip(".!?")
-    if len(t) > limit:
-        first = re.split(r",\s+|:\s+|;\s+", t)[0]
-        t = first if nwords(first) >= 3 else t
+NUMS = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
+        "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16,
+        "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50,
+        "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+SCALE = {"hundred": 100, "thousand": 1000, "million": 10 ** 6, "billion": 10 ** 9}
+
+
+def digits(text):
+    """'six hundred and thirty thousand years' -> '630,000 years' (titles only; the narration keeps
+    the words the voice reads)."""
+    words = text.split(" ")
+    out, i = [], 0
+    while i < len(words):
+        j, total, cur, seen = i, 0, 0, False
+        while j < len(words):
+            w = words[j].lower().strip(",")
+            if w in NUMS:
+                cur += NUMS[w]
+            elif w in SCALE and seen:
+                if SCALE[w] == 100:
+                    cur *= 100
+                else:
+                    total += cur * SCALE[w]
+                    cur = 0
+            elif w == "and" and seen and j + 1 < len(words) and words[j + 1].lower() in NUMS:
+                pass
+            else:
+                break
+            seen = True
+            j += 1
+        val = total + cur
+        if seen and val >= 10 and j - i >= 2:
+            out.append(f"{val:,}" + ("," if words[j - 1].endswith(",") else ""))
+            i = j
+        else:
+            out.append(words[i])
+            i += 1
+    return " ".join(out)
+
+
+def short_line(sentence, limit=75, callout=None):
+    """A title from a narration line: the whole line when short, else its first clause, else the
+    paragraph's callout; never cut in the middle of a phrase."""
+    t = digits(sentence.rstrip(".!?"))
+    if len(t) <= limit:
+        return title_case(t)
+    parts = re.split(r",\s+|:\s+|;\s+", t)
+    if len(parts) > 1 and re.match(r"^(in|on|at|for|when|after|before|during|by|from|until|since)\b", parts[0], re.I):
+        rest = ", ".join(parts[1:])
+        if len(rest) <= limit:
+            return title_case(rest[0].upper() + rest[1:])
+    first = parts[0]
+    if 4 <= nwords(first) and len(first) <= limit:
+        return title_case(first)
+    if callout and len(" ".join(callout).split()) >= 2:
+        return title_case(" ".join(c.capitalize() for c in callout).replace("~", "About "))
     ws = t.split()
     while len(" ".join(ws)) > limit:
         ws.pop()
@@ -234,11 +299,15 @@ def paragraphs(doc):
     return out
 
 
-def _hook(cands, chapter, score):
-    """Best opening line: short (<= 14 words), stands alone, highest score."""
+def _hook(cands, chapter, score, firsts=None):
+    """Best opening line: short (<= 14 words), stands alone, highest score. A sentence from the
+    middle of a paragraph only when it names its own subject (it may lean on 'the gas' or 'the
+    fountain' of the sentence before)."""
     best = None
     for s in cands:
         h = stand_alone(s, chapter)
+        if firsts is not None and s not in firsts and not (PRONOUN.match(CONNECTIVE.sub("", s)) and is_named(chapter)):
+            continue
         if not h or nwords(h) > 14 or nwords(h) < 3 or loose(h) or not about(h, chapter):
             continue
         sc = score(h) - 0.05 * nwords(h)
@@ -276,7 +345,7 @@ def plan_moment(doc, paras, cfg):
     score = lambda h: len(ACTION.findall(h)) * 2 + len(SURPRISE.findall(h))
     for sc, run in sorted(runs, key=lambda r: -r[0]):
         sents = [(s, x) for x in run for s in sentences(x["text"])]
-        hook = _hook([s for s, _ in sents], run[0]["chapter"], score)
+        hook = _hook([s for s, _ in sents], run[0]["chapter"], score, {sentences(x["text"])[0] for x in run})
         if hook and enough_footage(run, 6):     # a strong stand-alone opening and real footage
             break
     else:
@@ -307,7 +376,7 @@ def plan_fact(doc, paras, cfg, avoid_chapters=()):
         if not enough_footage([p], 5):
             continue                           # the finding must be shown in real moving footage
         hook = _hook(sentences(p["text"]), p["chapter"],
-                     lambda h: len(SURPRISE.findall(h)) * 2 + len(NUMBER.findall(h)) * 2)
+                     lambda h: len(SURPRISE.findall(h)) * 2 + len(NUMBER.findall(h)) * 2, {sentences(p["text"])[0]})
         if not hook:
             continue
         beats = [_beat(hook[1], p, keyword(p["p"].get("callout")))]
@@ -350,6 +419,8 @@ def plan_teaser(doc, paras, cfg, avoid=()):
                 if not h or not 5 <= nwords(h) <= 14 or loose(h) or not about(h, p["chapter"]):
                     continue
                 if not enough_footage([p], 3):
+                    continue
+                if s != sentences(p["text"])[0] and not (PRONOUN.match(CONNECTIVE.sub("", s)) and is_named(p["chapter"])):
                     continue
                 sc = len(ACTION.findall(h)) * 1.5 + len(SURPRISE.findall(h)) + len(NUMBER.findall(h)) - 0.04 * nwords(h)
                 if best is None or sc > best[0]:
@@ -394,7 +465,8 @@ def to_script(doc, plan, n, video_id=None):
             and re.search(r"\bhunt", " ".join(b["text"] for b in beats), re.I):
         title = title_case(f"How {subject(plan['paras'][0]['chapter'])} Really Hunt")
     else:
-        title = short_line(hook)
+        hook_para = (plan.get("paras") or [None])[0]
+        title = short_line(hook, callout=hook_para["p"].get("callout") if hook_para else None)
     url = f"https://youtu.be/{video_id}" if video_id else None
     sid = f"d{doc['id'][:2]}-{n}-{kind}-{re.sub(r'^[0-9]+-', '', doc['id'])}"
     narr = " ".join(b["text"] for b in beats).lower()
@@ -428,6 +500,8 @@ def to_script(doc, plan, n, video_id=None):
 
 
 def plan(doc):
+    global TAGS
+    TAGS = set(doc.get("tags", []))
     cfg, _ = settings()
     paras = paragraphs(doc)
     s1 = plan_moment(doc, paras, cfg)

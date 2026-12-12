@@ -44,6 +44,7 @@ def test_narration_comes_from_the_film():
 
 
 def test_pronoun_hooks_get_their_subject():
+    d.TAGS = set()
     assert d.stand_alone("They even vote.", "The Wild Dog") == "Wild dogs even vote."
     assert d.stand_alone("It hunts alone.", "The Leopard") == "The leopard hunts alone."
     assert d.stand_alone("They are not.", "The Prey Fights Back") is None
@@ -104,6 +105,7 @@ def test_youtube_quota_day_keeps_room_for_regular_uploads():
 
 
 def test_plurals_and_possessives():
+    d.TAGS = set()
     assert d.plural_of("Arctic fox") == "Arctic foxes" and d.plural_of("Musk ox") == "Musk oxen"
     assert d.stand_alone("Their eyes change colour.", "The Reindeer") == "Reindeer's eyes change colour."
     assert d.stand_alone("Their jaws crack bones.", "The Hyena") == "Hyenas' jaws crack bones."

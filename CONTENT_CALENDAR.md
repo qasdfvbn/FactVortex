@@ -1,34 +1,34 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-12T21:30Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-12T21:36Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **77**; Short slots without a script: **73**
-- Documentary scripts in stock: **3**; documentary slots without a script: **12**
-- First empty slot: 2026-12-20 20:10 UTC
+- Documentary scripts in stock: **5**; documentary slots without a script: **10**
+- First empty slot: 2026-12-24 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Planned | 9 |
-| documentary | Missing | 12 |
-| documentary | Script Ready | 3 |
+| doc-short | Planned | 15 |
+| documentary | Missing | 10 |
+| documentary | Script Ready | 5 |
 | short | Missing | 73 |
 | short | Script Ready | 77 |
 
 ## Categories
 
-- Wildlife and Animals: 30
+- Wildlife and Animals: 34
 - Strange Science Facts: 28
 - Space and Astronomy: 16
+- Extreme Nature: 8
 - Human Body: 6
 - Ocean and Deep Sea: 5
-- Extreme Nature: 4
 
 ## Resources (free limits)
 
-- 159 Shorts + 15 documentaries ≈ 64.6 runner hours, ≈ 10.9 GB of artifacts if all were pre-rendered at once
+- 165 Shorts + 15 documentaries ≈ 66.0 runner hours, ≈ 11.1 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.
@@ -91,26 +91,32 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Sun 20 Dec | 11:10 | 08:10 | Doc Short | Apex Predators of the Ocean – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 20 Dec | 18:40 | 15:40 | Short | It May Rain Diamonds on Other Planets | Script Ready | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 21:40 | 18:40 | Short | The Moon Is Moving Away | Script Ready | YouTube, Instagram, Facebook |
-| Sun 20 Dec | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Sun 20 Dec | 23:10 | 20:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Script Ready | YouTube |
 | Mon 21 Dec | 01:40 | 22:40 | Short | Time Moves Differently in Space | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 03:40 | 00:40 | Short | Antarctica Is a Desert | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 05:40 | 02:40 | Short | Water Can Boil and Freeze Together | Script Ready | YouTube, Instagram, Facebook |
+| Mon 21 Dec | 06:55 | 03:55 | Doc Short | How Arctic Foxes Really Hunt (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Mon 21 Dec | 17:10 | 14:10 | Doc Short | The Polar Bear Is the Largest Land Carnivore on Earth (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 21 Dec | 18:40 | 15:40 | Short | The Earth Has a Hidden Magnetic Shield | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 21:40 | 18:40 | Short | Ancient Romans Made Remarkable Concrete | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 01:40 | 22:40 | Short | Some Trees Share Resources Underground | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 03:40 | 00:40 | Short | Bees Give Directions by Dancing | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 05:40 | 02:40 | Short | This Plant Can Grow Almost a Meter a Day | Script Ready | YouTube, Instagram, Facebook |
+| Tue 22 Dec | 11:10 | 08:10 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 22 Dec | 18:40 | 15:40 | Short | Owls Can't Move Their Eyes | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 21:40 | 18:40 | Short | Platypuses Glow Under UV Light | Script Ready | YouTube, Instagram, Facebook |
-| Tue 22 Dec | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Tue 22 Dec | 23:10 | 20:10 | **Documentary** | Earth on Fire: The Power of Volcanoes | Script Ready | YouTube |
 | Wed 23 Dec | 01:40 | 22:40 | Short | Cats Can't Taste Sweet | Script Ready | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 03:40 | 00:40 | Short | Dolphins Have Names | Script Ready | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 05:40 | 02:40 | Short | Rats Laugh When You Tickle Them | Script Ready | YouTube, Instagram, Facebook |
+| Wed 23 Dec | 06:55 | 03:55 | Doc Short | The Hunga Tonga Volcano in the South Pacific Erupted Underwater (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Wed 23 Dec | 17:10 | 14:10 | Doc Short | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 23 Dec | 18:40 | 15:40 | Short | One of the Largest Living Things Is a Forest | Script Ready | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 21:40 | 18:40 | Short | The Tallest Volcano in the Solar System | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 01:40 | 22:40 | Short | A Storm Bigger Than Earth | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 03:40 | 00:40 | Short | You're About Half Microbe | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 05:40 | 02:40 | Short | Old Windows Don't Prove Glass Is Liquid | Script Ready | YouTube, Instagram, Facebook |
+| Thu 24 Dec | 11:10 | 08:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Thu 24 Dec | 18:40 | 15:40 | Short | The Only Mammals That Truly Fly | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 21:40 | 18:40 | Short | Starfish Have No Blood | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
