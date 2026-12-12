@@ -13,7 +13,7 @@
  ],
  "auto": true,
  "explore_slot": "02:40",
- "note": "Times in UTC. growth/timing.py may move the weakest slot (one change per week, needs 25+ videos measured at 24h). Edit by hand to override; set auto=false to freeze.",
+ "note": "Times in UTC. growth/timing.py may move the weakest slot (one change per week, needs 25+ videos measured at 24h). Edit by hand to override; set auto=false to freeze. Production starts ahead of each slot (shorts_lead_minutes / documentary_lead_minutes): Shorts are rendered and QC-checked, then published at the slot; documentaries are uploaded private with a YouTube publishAt release at the slot.",
  "changes": [
   {
    "at": "2026-12-12T11:30Z",
@@ -29,5 +29,7 @@
   }
  ],
  "documentary_every_days": 2,
- "documentary_anchor": "2026-12-12"
+ "documentary_anchor": "2026-12-12",
+ "documentary_lead_minutes": 240,
+ "shorts_lead_minutes": 40
 }

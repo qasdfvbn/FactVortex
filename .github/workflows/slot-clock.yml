@@ -3,7 +3,9 @@ name: Slot clock
 # GitHub's cron never fired in this repository, so this workflow keeps the publishing
 # times itself: it sleeps until the next slot, starts "Make video" (or "Make documentary"),
 # then starts a fresh copy of itself for the following slot. Runs are free on public repos.
-# A push of this file (re)starts the chain and publishes one Short right away (catch-up).
+# A push of this file (re)starts the chain (no extra Short; a catch-up Short only on request).
+# Documentaries are produced ahead of their release time (documentary_lead_minutes, default 240):
+# the render + QC + upload happen early and YouTube makes the film public exactly at the slot.
 # The cron below only restarts the chain if it ever stops (one copy runs at a time).
 
 on:
@@ -39,7 +41,7 @@ jobs:
         with:
           ref: main          # always the latest schedule.json
       - name: Catch-up Short
-        if: github.event_name == 'push' || inputs.catchup
+        if: inputs.catchup
         run: |
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('publishing.json'))['shorts'] else 1)"; then
             gh workflow run make-video.yml -R "$REPO" -f upload=true
@@ -58,18 +60,40 @@ jobs:
               doc_days = sc.get("documentary_days", [3, 6])
               every = int(sc.get("documentary_every_days", 0))       # e.g. 2 = every other day
               anchor = dt.date.fromisoformat(sc.get("documentary_anchor", "2026-12-12"))
+              lead = int(sc.get("documentary_lead_minutes", 240))
+              slead = int(sc.get("shorts_lead_minutes", 40))
           except Exception:
+              lead, slead = 240, 40
               shorts, doc, doc_days = [(0, 40), (12, 40), (15, 40), (18, 40), (21, 40)], (15, 10), [3, 6]
               every, anchor = 0, dt.date(2026, 12, 12)
           slots = []
           for d in range(0, 3):
               day = (now + dt.timedelta(days=d)).date()
               for h, m in shorts:
-                  slots.append((dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc), "short"))
+                  rel = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc)
+                  slots.append((rel - dt.timedelta(minutes=slead), "short", rel))
               is_doc = ((day - anchor).days % every == 0 and day >= anchor) if every > 0 else day.weekday() in doc_days
               if is_doc:  # every N days from the anchor date, else the listed weekdays
-                  slots.append((dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc), "documentary"))
-          t, kind = min((s for s in slots if s[0] > now + dt.timedelta(seconds=60)), key=lambda s: s[0])
+                  rel = dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc)
+                  slots.append((rel - dt.timedelta(minutes=lead), "documentary", rel))
+          # a restart inside a production window (start passed, release still ahead) must not lose the
+          # slot: start it now if no run was started for it yet (and there is still time to make it)
+          import os, subprocess
+          def started(wf, since):
+              try:
+                  r = subprocess.run(["gh", "api", f"repos/{os.environ['REPO']}/actions/workflows/{wf}/runs?per_page=10"
+                                      f"&created=>={since:%Y-%m-%dT%H:%M:%SZ}", "--jq", ".total_count"],
+                                     capture_output=True, text=True, timeout=30)
+                  return int(r.stdout.strip() or 1) > 0
+              except Exception:
+                  return True                    # unsure: never risk a duplicate
+          for st_, k_, rel_ in sorted(slots):
+              margin = dt.timedelta(minutes=15 if k_ == "short" else 60)
+              if st_ <= now < rel_ - margin:
+                  wf = "make-video.yml" if k_ == "short" else "make-documentary.yml"
+                  if not started(wf, st_ - dt.timedelta(minutes=2)):
+                      slots.append((now + dt.timedelta(seconds=61), k_, rel_))
+          t, kind, *rel = min((s for s in slots if s[0] > now + dt.timedelta(seconds=60)), key=lambda s: (s[0], s[1] != "short"))
           wait = (t - now).total_seconds()
           limit = 5 * 3600
           if wait > limit:  # a job may not run longer than 6 h: hop and keep waiting
@@ -78,14 +102,20 @@ jobs:
           else:
               time.sleep(wait)
               print(f"kind={kind}")
+              if rel:
+                  print("release=" + rel[0].strftime("%Y-%m-%dT%H:%M:%SZ"))
           EOF
       - name: Start the slot
         run: |
           kind="${{ steps.wait.outputs.kind }}"
           on() { python3 -c "import json,sys;sys.exit(0 if json.load(open('publishing.json'))['$1'] else 1)"; }
           git pull -q || true
-          if [ "$kind" = short ] && on shorts; then gh workflow run make-video.yml -R "$REPO" -f upload=true; fi
-          if [ "$kind" = documentary ] && on documentaries; then gh workflow run make-documentary.yml -R "$REPO" -f upload=true; fi
+          if [ "$kind" = short ] && on shorts; then
+            gh workflow run make-video.yml -R "$REPO" -f upload=true -f slot_at="${{ steps.wait.outputs.release }}"
+          fi
+          if [ "$kind" = documentary ] && on documentaries; then
+            gh workflow run make-documentary.yml -R "$REPO" -f upload=true -f publish_at="${{ steps.wait.outputs.release }}"
+          fi
           echo "slot: $kind"
       - name: Keep the clock running
         if: success() || failure()   # not when cancelled by a newer copy (avoids ping-pong)
