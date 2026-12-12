@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: pick
         run: |
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['documentaries']).lower())")
@@ -43,7 +43,7 @@ jobs:
           if [ -z "$doc" ]; then go=false; echo "No unpublished documentary"; fi
           echo "doc=$doc" >> $GITHUB_OUTPUT; echo "go=$go" >> $GITHUB_OUTPUT
       - if: steps.pick.outputs.go == 'true'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - if: steps.pick.outputs.go == 'true'
@@ -62,7 +62,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}   # optional: real stock video; skipped when absent
       - name: Full video, thumbnail, description, sources and QC report (artifact, 30 days)
         if: always() && steps.pick.outputs.go == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: documentary-${{ github.run_id }}
           path: |

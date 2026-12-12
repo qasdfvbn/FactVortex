@@ -42,8 +42,8 @@ jobs:
       - name: Guard
         if: inputs.mode == 'publish' && inputs.confirm != 'PUBLISH'
         run: echo "::error::mode=publish needs confirm=PUBLISH" && exit 1
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng
@@ -55,7 +55,7 @@ jobs:
       - name: Render + ${{ inputs.mode }}
         if: inputs.mode != 'retry'
         run: python -m yt.run --upload --id "${{ inputs.id }}" --platforms "${{ inputs.platforms }}" ${{ inputs.mode == 'dry-run' && '--dry-run' || '' }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: meta-video
