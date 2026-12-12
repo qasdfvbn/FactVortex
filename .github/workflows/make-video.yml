@@ -37,7 +37,7 @@ jobs:
     outputs:
       go: ${{ steps.g.outputs.go }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: g
         run: |
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['shorts']).lower())")
@@ -48,13 +48,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/cache@v4
+      - uses: actions/checkout@v5
+      - uses: actions/cache@v5
         with:
           path: .cache/pixabay
           key: pixabay-${{ github.run_id }}
           restore-keys: pixabay-
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr
@@ -95,7 +95,7 @@ jobs:
           cd /tmp/pv && git init -q -b previews && git add -A
           git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "preview $(basename $(dirname $v))"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" previews
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: video
           path: |

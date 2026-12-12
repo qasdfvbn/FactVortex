@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 200
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - id: pick
         run: |
           doc=""
@@ -27,13 +27,13 @@ jobs:
             { python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('engine')=='real' else 1)" "$f" && { doc=$f; break; }; }; done
           echo "doc=$doc" >> $GITHUB_OUTPUT; echo "next documentary: ${doc:-none}"
       - if: steps.pick.outputs.doc != ''
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: .cache/pixabay
           key: pixabay-${{ github.run_id }}
           restore-keys: pixabay-
       - if: steps.pick.outputs.doc != ''
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - if: steps.pick.outputs.doc != ''
@@ -51,7 +51,7 @@ jobs:
           echo "dir=$d" >> $GITHUB_OUTPUT
       - name: Full video as a downloadable artifact (MP4 1920x1080, narration + music + burned-in subtitles)
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: ${{ steps.vid.outputs.id }}-full-video
           path: |
