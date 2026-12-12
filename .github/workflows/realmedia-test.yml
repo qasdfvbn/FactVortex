@@ -1,36 +1,40 @@
-name: Real-photo Short test render (no upload)
+name: Real-footage Short test render (no upload)
 
-# Renders queue Shorts with real licensed photos (NASA / Wikimedia Commons) on a development
-# branch. Never uploads: dry-run only. Frames, credits and QC go to branch real-previews.
+# Renders queue Shorts with the real-footage engine on a development branch, one job per Short in
+# parallel. Never uploads: dry-run only. Each full test video (with thumbnail, metadata, credits
+# and QC report) is kept as a 30-day artifact; frames go to branch real-previews.
 on:
   push:
-    branches: [feature/video-ratio]
+    branches: [feature/shorts-real]
     paths: ["yt/**", "content/media_plan.json", ".github/workflows/realmedia-test.yml"]
   workflow_dispatch:
     inputs:
       ids:
-        description: "space-separated queue ids"
-        default: "037-immortal-jellyfish 067-olympus-mons 075-peregrine-falcon"
+        description: "JSON list of queue ids"
+        default: '["075-peregrine-falcon","064-dolphin-names","041-axolotl-regeneration","061-owl-neck","072-starfish-no-blood","076-sound-in-water","068-great-red-spot","056-earth-magnetic-shield","078-earth-core-heat","060-bamboo-growth"]'
 
 permissions:
   contents: write
 
 concurrency:
-  group: realmedia-test
+  group: realmedia-test-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    env:
-      IDS: ${{ inputs.ids || '067-olympus-mons 075-peregrine-falcon 064-dolphin-names 073-emperor-penguin-dive 059-bee-waggle-dance' }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        id: ${{ fromJSON(inputs.ids || '["075-peregrine-falcon","064-dolphin-names","041-axolotl-regeneration","061-owl-neck","072-starfish-no-blood","076-sound-in-water","068-great-red-spot","056-earth-magnetic-shield","078-earth-core-heat","060-bamboo-growth"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
         with:
           path: .cache/pixabay
-          key: pixabay-${{ github.run_id }}
+          key: pixabay-${{ matrix.id }}-${{ github.run_id }}
           restore-keys: pixabay-
       - uses: actions/setup-python@v5
         with:
@@ -39,22 +43,50 @@ jobs:
       - name: Render (dry run, nothing published)
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-        run: |
-          for id in $IDS; do
-            python -m yt.run --id "$id" --dry-run --platforms youtube || echo "::warning::$id failed"
-          done
-      - name: Previews (branch real-previews)
+        run: python -m yt.run --id "${{ matrix.id }}" --dry-run --platforms youtube
+      - name: Collect
         if: always()
         run: |
-          mkdir -p /tmp/pv
-          for id in $IDS; do
-            d=output/$id; p=/tmp/pv/$id; mkdir -p $p
-            cp $d/meta.json $d/qc.md $d/photos/credits.json $p/ 2>/dev/null || true
-            v=$d/video.mp4; [ -f $v ] || continue
-            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $v); echo "$dur" > $p/duration.txt
-            for f in $(seq 0.04 0.08 0.99); do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i $v -frames:v 1 -vf scale=540:-2 $p/f_$f.jpg; done
-            ls $d/photos/*.jpg 2>/dev/null | while read j; do convert "$j" -resize 400x400 "$p/src_$(basename $j)" 2>/dev/null || cp "$j" $p/; done
-          done
+          d=output/${{ matrix.id }}; p=/tmp/pv/${{ matrix.id }}; mkdir -p $p /tmp/art
+          cp $d/meta.json $d/qc.md $d/photos/credits.json $p/ 2>/dev/null || true
+          cp $d/video.mp4 $d/thumbnail.png $d/meta.json $d/qc.md /tmp/art/ 2>/dev/null || true
+          cp $d/photos/credits.json /tmp/art/ 2>/dev/null || true
+          v=$d/video.mp4; [ -f $v ] || exit 0
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $v); echo "$dur" > $p/duration.txt
+          python3 - "$d" > $p/footage.txt <<'PY' || true
+          import sys, glob, json
+          d = sys.argv[1]
+          v = len(glob.glob(d + "/photos/shot_*.mp4")); ph = len(glob.glob(d + "/photos/shot_*.jpg"))
+          print(f"video shots {v}, photo shots {ph}, video share {100 * v / max(1, v + ph):.0f}%")
+          PY
+          for f in $(seq 0.02 0.06 0.99); do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i $v -frames:v 1 -vf scale=360:-2 $p/f_$f.jpg; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: short-${{ matrix.id }}
+          path: /tmp/art
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview-${{ matrix.id }}
+          path: /tmp/pv
+          retention-days: 3
+
+  previews:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: preview-*
+          merge-multiple: true
+          path: /tmp/pv
+      - name: Frames to branch real-previews
+        run: |
           cd /tmp/pv && git init -q -b real-previews && git add -A
           git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "real-media preview ${{ github.run_id }}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" real-previews

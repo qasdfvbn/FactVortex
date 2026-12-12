@@ -72,21 +72,47 @@ def _vignette(h, w):
     return _VIG[(h, w)]
 
 
-def grade_photo(img):
-    """Gentle filmic look for real photos: lifted contrast, slightly warm highlights, vignette."""
+def shot_levels(img):
+    """Per-shot colour correction, measured once per shot (no flicker): black/white points per
+    channel from robust percentiles, pulled only half way so the look stays natural."""
+    import numpy as np
+    a = np.asarray(img.convert("RGB").resize((160, 284))).reshape(-1, 3).astype(np.float32) / 255.0
+    lo = np.percentile(a, 1.0, axis=0)
+    hi = np.percentile(a, 99.3, axis=0)
+    lo = np.minimum(lo, 0.25) * 0.5
+    hi = 1 - (1 - np.maximum(hi, 0.6)) * 0.5
+    return lo.astype(np.float32), hi.astype(np.float32)
+
+
+def grade_photo(img, levels=None):
+    """Filmic look for real footage: per-shot levels (colour correction), soft S-curve, a touch more
+    saturation, cool shadows / warm highlights (subtle split toning) and a vignette."""
     import numpy as np
     a = np.asarray(img).astype(np.float32) / 255.0
+    if levels is not None:
+        lo, hi = levels
+        a = (a - lo) / np.maximum(1e-3, hi - lo)
+        np.clip(a, 0, 1, out=a)
     a = a * a * (3 - 2 * a) * 0.35 + a * 0.65           # soft S-curve
-    a[..., 0] *= 1.03
-    a[..., 2] *= 0.98
+    lum = a.mean(2, keepdims=True)
+    a = lum + (a - lum) * 1.08                          # +8% saturation
+    sh = np.clip(0.5 - lum, 0, 0.5) * 0.06              # shadows: a hint of teal
+    hl = np.clip(lum - 0.5, 0, 0.5) * 0.05              # highlights: a hint of warmth
+    a[..., 0] += hl[..., 0] - sh[..., 0] * 0.6
+    a[..., 2] += sh[..., 0] - hl[..., 0] * 0.6
     a *= _vignette(*a.shape[:2])
     return Image.fromarray((np.clip(a, 0, 1) * 255).astype("uint8"))
 
 
 # --------------------------------------------------------------- drawing ----
 class VideoShot:
-    """Real video clip for one shot: decoded sequentially, cropped to the frame around the subject
-    (crop position from the clip's middle frame, stored next to the clip), graded like the photos."""
+    """Real video clip for one shot, decoded sequentially and graded like the photos.
+
+    Portrait framing follows the tracked subject: the sidecar (written by realmedia.shot_meta)
+    carries a crop path [[t, x_frac], ...] sampled over the clip, and every frame is cut at the
+    interpolated position, so a running animal stays inside the 9:16 frame. Clips without a clear
+    subject show the whole frame over a blurred copy (fit). High-frame-rate clips play in slow motion.
+    """
 
     def __init__(self, path, W, H, fps):
         import json as _json
@@ -99,16 +125,46 @@ class VideoShot:
         self.cx = float(cx) if cx is not None else 0.5 - W / H * 9 / 32
         self.start = float(meta.get("start", 0.0))
         self.fit = bool(meta.get("fit", False))
+        self.speed = float(meta.get("speed", 1.0)) or 1.0
+        self.track = meta.get("track") if not self.fit else None
+        self.aspect = float(meta.get("aspect") or 0)
         self.proc, self.n, self.img = None, -1, None
+        self.x0, self.rw = 0, W
+        self.levels = None
+
+    def _x_at(self, ts):
+        """Left edge (fraction of the width) of the crop at source time ts (seconds after start)."""
+        tr = self.track
+        if not tr:
+            return self.cx
+        if ts <= tr[0][0]:
+            return tr[0][1]
+        for (t0, x0), (t1, x1) in zip(tr, tr[1:]):
+            if ts <= t1:
+                u = (ts - t0) / max(1e-6, t1 - t0)
+                u = u * u * (3 - 2 * u)
+                return x0 + (x1 - x0) * u
+        return tr[-1][1]
 
     def _open(self):
         W, H = self.W, self.H
+        slow = f"setpts=PTS/{self.speed:.3f}," if self.speed < 0.999 else ""
         if self.fit:   # whole frame, slightly enlarged, over a blurred full-bleed copy of itself
-            vf = (f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+            vf = (f"{slow}split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                   f"boxblur=24:2,eq=brightness=-0.08[bg];[b]scale={int(W * 1.18)}:-2:flags=lanczos,"
                   f"crop='min(iw,{W})':ih[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2-{H // 20},fps={self.fps}")
+        elif self.track and self.aspect:
+            sw = max(W, int(round(self.aspect * H / 2)) * 2)        # source width once scaled to H
+            xs = [x for _, x in self.track]
+            self.x0 = max(0, min(sw - W, int(min(xs) * sw)))
+            self.rw = min(sw - self.x0, int(max(xs) * sw) - self.x0 + W)
+            self.rw = max(W, self.rw - self.rw % 2)
+            self.sw = sw
+            vf = f"{slow}scale={sw}:{H}:flags=lanczos,crop={self.rw}:{H}:{self.x0}:0,fps={self.fps}"
         else:
-            vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:'max(0,min(iw-{W},iw*{self.cx:.4f}))':0,fps={self.fps}")
+            self.track = None
+            vf = (f"{slow}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,"
+                  f"crop={W}:{H}:'max(0,min(iw-{W},iw*{self.cx:.4f}))':0,fps={self.fps}")
         self.proc = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-ss", f"{self.start:.2f}",
                                       "-i", self.path, "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                                      stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
@@ -117,13 +173,21 @@ class VideoShot:
         want = max(0, int(round(t_local * self.fps)))
         if self.proc is None:
             self._open()
+        fw = self.rw if self.track else self.W
         while self.n < want:
-            buf = self.proc.stdout.read(self.W * self.H * 3)
-            if len(buf) < self.W * self.H * 3:
+            buf = self.proc.stdout.read(fw * self.H * 3)
+            if len(buf) < fw * self.H * 3:
                 break
             self.n += 1
             if self.n >= want:
-                self.img = grade_photo(Image.frombytes("RGB", (self.W, self.H), buf))
+                im = Image.frombytes("RGB", (fw, self.H), buf)
+                if self.track:
+                    x = int(round(self._x_at(self.n / self.fps * self.speed) * self.sw)) - self.x0
+                    x = max(0, min(fw - self.W, x))
+                    im = im.crop((x, 0, x + self.W, self.H))
+                if self.levels is None:
+                    self.levels = shot_levels(im)
+                self.img = grade_photo(im, self.levels)
         if self.img is None:
             self.img = Image.new("RGB", (self.W, self.H))
         return self.img.convert("RGBA")
@@ -145,6 +209,8 @@ class Renderer:
                                                                           Image.LANCZOS)
         self.vortex_frames = [half.rotate(-a, resample=Image.BICUBIC) for a in range(0, 90, 2)]
         self._kw_cache = {}
+        self._first = None
+        self._imp = {}
         self.beats = map_beats(script["beats"], words)
         ends = [b["start"] for b in self.beats[1:]] + [duration + 0.6]
         for b, e in zip(self.beats, ends):
@@ -187,7 +253,7 @@ class Renderer:
         l, t = (src.width - bw) // 2, (src.height - bh) // 2
         img = src.crop((l, t, l + bw, t + bh))
         if self.photo:
-            img = grade_photo(img)
+            img = grade_photo(img, shot_levels(img))
         return img
 
     def _background(self, inner, outer):
@@ -250,16 +316,18 @@ class Renderer:
             j, s0, _ = self._shot(k0, t)
             img = self._scene_frame(k0, t, j)
             since0 = t - s0
-            fade = 0.4 if self.photo else 0.3
-            # crossfade from the previous shot (same beat) or the previous beat's last shot
-            prev = None
-            if since0 < fade:
-                if j > 0:
-                    prev = self._scene_frame(k0, t, j - 1)
-                elif k0 > 0 and self.scenes[k0 - 1] is not None:
-                    prev = self._scene_frame(k0 - 1, t, len(self.scenes[k0 - 1]) - 1)
-            if prev is not None:
-                img = Image.blend(prev, img, since0 / fade)
+            if self.photo:
+                img = self._cinematic(img, k0, j, t, since0)
+            else:
+                fade = 0.3
+                prev = None
+                if since0 < fade:
+                    if j > 0:
+                        prev = self._scene_frame(k0, t, j - 1)
+                    elif k0 > 0 and self.scenes[k0 - 1] is not None:
+                        prev = self._scene_frame(k0 - 1, t, len(self.scenes[k0 - 1]) - 1)
+                if prev is not None:
+                    img = Image.blend(prev, img, since0 / fade)
             img.alpha_composite(self.shade)
             if not self.photo and k0 > 0 and j == 0 and since0 < 0.12:  # quick flash on the cut
                 img = Image.blend(img, Image.new("RGBA", (W, H), (255, 255, 255, 255)),
@@ -281,13 +349,100 @@ class Renderer:
         img.alpha_composite(vx, (W // 2 - s // 2, int(H * 0.40) - s // 2))
         return self._overlay(img, d, t, scene_mode=False)
 
+    def _important(self, i):
+        """Words worth highlighting: numbers and units, and the words of the beat's keyword."""
+        import re as _re
+        if i in self._imp:
+            return self._imp[i]
+        w = _re.sub(r"[^\w%]", "", self.words[i]["word"]).lower()
+        kws = set()
+        for b in self.script["beats"]:
+            kws |= {_re.sub(r"[^\w%]", "", x).lower() for x in str(b.get("keyword", "")).split()}
+        imp = bool(w) and (any(ch.isdigit() for ch in w) or (w in kws and len(w) > 2) or
+                           w in {"million", "billion", "thousand", "percent", "%", "km", "mph", "kph", "times"})
+        self._imp[i] = imp
+        return imp
+
+    def _fact_card(self, img, kw, since, k):
+        """Science overlay, clearly distinct from the footage: a dark glass card with a cyan rule
+        and a small FACT label that slides in; a number in the keyword counts up."""
+        import re as _re
+        W, H = self.W, self.H
+        u = min(1.0, since / 0.35)
+        ease = 1 - (1 - u) ** 3
+        m = _re.search(r"\d[\d,.]*", kw)
+        shown = kw
+        if m and since < 0.9:                       # count up to the stated number
+            raw = m.group(0)
+            try:
+                val = float(raw.replace(",", ""))
+                frac = min(1.0, since / 0.9)
+                cur = val * (1 - (1 - frac) ** 3)
+                txt = (f"{cur:,.0f}" if "," in raw else f"{cur:.0f}") if "." not in raw else f"{cur:.{len(raw.split('.')[1])}f}"
+                shown = kw[:m.start()] + txt + kw[m.end():]
+            except ValueError:
+                pass
+        f = self.f_key.font_variant(size=96)
+        tmp = ImageDraw.Draw(img)
+        while tmp.textlength(kw, font=f) > W * 0.74 and f.size > 56:
+            f = f.font_variant(size=f.size - 6)
+        tw = tmp.textlength(kw, font=f)
+        cw_, ch_ = int(tw + 110), int(f.size * 1.25 + 70)
+        card = Image.new("RGBA", (cw_, ch_), (0, 0, 0, 0))
+        cd = ImageDraw.Draw(card)
+        cd.rounded_rectangle([0, 0, cw_ - 1, ch_ - 1], radius=26, fill=(8, 14, 28, 175),
+                             outline=(255, 255, 255, 60), width=2)
+        cd.rectangle([0, 22, 9, ch_ - 22], fill=CYAN + (255,))
+        cd.text((40, 18), "FACT", font=self.f_small.font_variant(size=26), fill=CYAN + (255,))
+        col = YELLOW if m else WHITE
+        cd.text((40, 52), shown, font=f, fill=col + (255,) if len(col) == 3 else col)
+        x = int((W - cw_) / 2 - (1 - ease) * 120)
+        a = card
+        if ease < 1:
+            al = a.getchannel("A").point(lambda v: int(v * ease))
+            a = a.copy()
+            a.putalpha(al)
+        img.alpha_composite(a, (max(0, x), int(H * 0.115)))
+
+    def _punch(self, img, amount):
+        """Zoom into the centre by `amount` (0.05 = 5%)."""
+        if amount <= 0.002:
+            return img
+        W, H = self.W, self.H
+        cw, ch = W / (1 + amount), H / (1 + amount)
+        return img.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+
+    def _cinematic(self, img, k0, j, t, since0):
+        """Editing for real footage, like a short documentary:
+        - hard cuts between shots of one beat (the footage moves by itself);
+        - on a new beat, a short dissolve and a gentle 5% push-in that settles in 0.35 s;
+        - the opening frame starts 10% in and settles, so the first second already moves;
+        - the last half second dissolves into the opening frame, so the Short loops seamlessly."""
+        if t < 0.7:
+            u = t / 0.7
+            img = self._punch(img, 0.10 * (1 - u * u * (3 - 2 * u)))
+            if self._first is None and t < 0.5 / self.fps:
+                self._first = img.copy()
+        elif j == 0 and k0 > 0 and since0 < 0.35:
+            u = since0 / 0.35
+            img = self._punch(img, 0.05 * (1 - u * u * (3 - 2 * u)))
+            if since0 < 0.16 and self.scenes[k0 - 1] is not None:
+                prev = self._scene_frame(k0 - 1, t, len(self.scenes[k0 - 1]) - 1)
+                img = Image.blend(prev, img, since0 / 0.16)
+        end = self.duration + 0.6
+        if self._first is not None and t > end - 0.5:
+            img = Image.blend(img, self._first, min(1.0, (t - (end - 0.5)) / 0.5))
+        return img
+
     def _overlay(self, img, d, t, scene_mode):
         W, H = self.W, self.H
         k = self._beat_at(t)
         since = t - self.beats[k]["start"]
         # keyword card (pops in at each beat)
         kw = self.script["beats"][k].get("keyword", "")
-        if kw:
+        if kw and self.photo and scene_mode:
+            self._fact_card(img, kw, since, k)
+        elif kw:
             pop = min(1.0, since / 0.25)
             ease = 1 - (1 - pop) ** 3
             base = 135 if scene_mode else 210
@@ -329,9 +484,15 @@ class Renderer:
             y = H * (0.74 if scene_mode else 0.70)
             for i, p, w in zip(chunk, parts, widths):
                 active = i == wi
-                fill = YELLOW if active else WHITE
-                d.text((x, y), p, font=fcap, fill=fill, anchor="lm",
-                       stroke_width=9, stroke_fill=(0, 0, 0))
+                if self.photo and active:          # modern karaoke: the spoken word on a brand box
+                    pad = 18
+                    d.rounded_rectangle([x - pad, y - fcap.size * 0.62, x + w + pad, y + fcap.size * 0.58],
+                                        radius=22, fill=CYAN + (235,))
+                    d.text((x, y), p, font=fcap, fill=NIGHT, anchor="lm")
+                else:
+                    fill = YELLOW if (active or (self.photo and self._important(i))) else WHITE
+                    d.text((x, y), p, font=fcap, fill=fill, anchor="lm",
+                           stroke_width=9, stroke_fill=(0, 0, 0))
                 x += w + space
 
         # progress bar + watermark

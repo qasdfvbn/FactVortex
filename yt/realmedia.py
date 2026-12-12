@@ -516,7 +516,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
         return False
     try:
         pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
-                                        "stream=width,height:format=duration", "-of", "json", str(raw)],
+                                        "stream=width,height,r_frame_rate:format=duration", "-of", "json", str(raw)],
                                        capture_output=True, text=True, timeout=60).stdout or "{}")
         st = (pr.get("streams") or [{}])[0]
         dur = float((pr.get("format") or {}).get("duration") or 0)
@@ -554,6 +554,11 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
         c["best_at"] = min(dark, key=lambda k: (dark[k] > 0.85, abs(k - 0.5)))
         c["duration"] = dur
         c["width"], c["height"] = st.get("width"), st.get("height")
+        try:
+            num, den = (st.get("r_frame_rate") or "30/1").split("/")
+            c["fps"] = float(num) / float(den or 1)
+        except Exception:
+            c["fps"] = 30.0
         return True
     except Exception as exc:
         print(f"[media] skip clip {c['title'][:40]}: {exc.__class__.__name__}")
@@ -572,6 +577,117 @@ def crop_info(probe):
         return {"cx": x, "fit": _focus_x.peak < 1.6}
     except Exception:
         return {"cx": None, "fit": True}
+
+
+SLOW_FPS = 47.0      # clips shot at 50/60 fps play in smooth slow motion
+SLOW_SPEED = 0.6
+
+
+def _clarity(path):
+    try:
+        m = json.loads(Path(str(path) + ".json").read_text())
+        return -1.0 if m.get("fit") else float(m.get("clarity", 0)) * (1.15 if m.get("speed", 1) < 1 else 1.0)
+    except Exception:
+        return -1.0
+
+
+def strongest_first(picked, shot_queries):
+    """The opening shot is the clearest real video of the main subject (clear subject band; slow
+    motion counts extra), so the first second is strong. Only the first query's subject qualifies,
+    so the hook never shows something the narration is not talking about."""
+    if not picked:
+        return picked
+    subj = subject_of(shot_queries[0]) if shot_queries else None
+    same = [i for i, p in enumerate(picked[:8]) if p.suffix == ".mp4" and
+            (i == 0 or (subj and subject_of(shot_queries[i]) == subj))]
+    if not same:
+        return picked
+    best = max(same, key=lambda i: _clarity(picked[i]))
+    if best and _clarity(picked[best]) > _clarity(picked[0]) + 0.15:
+        picked = list(picked)
+        picked[0], picked[best] = picked[best], picked[0]
+    return picked
+
+
+def shot_meta(c, dest, start=None, length=6.0):
+    """Sidecar for a portrait video shot: where to start, playback speed and the tracked crop path."""
+    d = c.get("duration") or 0
+    if start is None:   # around the checked frame where the subject was seen
+        at = c.get("best_at", 0.5)
+        start = max(0.0, min(d * at - 1.5, d - 5))
+    speed = SLOW_SPEED if (c.get("fps") or 30) >= SLOW_FPS else 1.0
+    tr = track(dest, start, min(length, max(1.0, d - start)))
+    return {"start": round(start, 2), "speed": speed, "aspect": round((c.get("width") or 16) / (c.get("height") or 9), 4),
+            "cx": tr["track"][0][1] if tr["track"] else None, **tr}
+
+
+def track(path, start, length, aspect=9 / 16, fps=4.0):
+    """Smart subject tracking for portrait reframing of a landscape clip.
+
+    Samples the stretch [start, start+length] at `fps`, scores every column by saliency (colour
+    contrast and edges) plus local motion (frame difference minus the global camera motion), finds
+    the best 9:16 band in each sample and smooths the band position into a camera path with a
+    limited pan speed. Returns {"track": [[t, x_frac], ...], "fit": bool, "clarity": float}:
+    x_frac is the band's left edge as a fraction of the width; fit=True only when no band clearly
+    holds the subject (then the whole frame is shown over a blurred copy).
+    """
+    import subprocess
+    import numpy as np
+    from scipy.ndimage import gaussian_filter, median_filter
+    sw = 192
+    try:
+        pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                             "stream=width,height", "-of", "csv=p=0", str(path)], capture_output=True, text=True,
+                            timeout=30).stdout.strip().split(",")
+        w0, h0 = int(pr[0]), int(pr[1])
+        sh = max(2, int(round(h0 * sw / w0 / 2)) * 2)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0.0, start):.2f}", "-t", f"{length:.2f}",
+                              "-i", str(path), "-vf", f"fps={fps},scale={sw}:{sh}", "-f", "rawvideo",
+                              "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=120).stdout
+    except Exception:
+        return {"track": None, "fit": True, "clarity": 0.0}
+    n = len(raw) // (sw * sh * 3)
+    if n < 1:
+        return {"track": None, "fit": True, "clarity": 0.0}
+    fr = np.frombuffer(raw[: n * sw * sh * 3], np.uint8).reshape(n, sh, sw, 3).astype(np.float32)
+    cw = h0 * aspect * sw / w0                       # portrait band width in sample px
+    win = max(1, min(sw, int(round(cw))))
+    if win >= sw:
+        return {"track": [[0.0, 0.0]], "fit": False, "clarity": 9.0}
+    ysm = np.linspace(0.7, 1.0, sh)[:, None]        # captions sit low: lower rows count a little less
+    xs, peaks = [], []
+    prev = None
+    for k in range(n):
+        a = fr[k]
+        bg = gaussian_filter(a, (8, 8, 0))
+        sal = np.abs(a - a.reshape(-1, 3).mean(0)).sum(2) * 0.5 + np.abs(a - bg).sum(2)
+        g = a.mean(2)
+        edges = np.hypot(np.diff(g, axis=1, append=g[:, -1:]), np.diff(g, axis=0, append=g[-1:]))
+        sal = sal + edges * 1.5
+        col = (sal * ysm).sum(0)
+        col = col / (col.mean() + 1e-6)
+        if prev is not None:
+            mot = np.abs(g - prev)
+            mot = np.clip(mot - np.median(mot), 0, None)       # remove global change (camera pan, flicker)
+            mc = (mot * ysm).sum(0)
+            if mc.sum() > 1e-3:
+                col = col + 2.0 * mc / (mc.mean() + 1e-6)      # the moving animal wins over busy background
+        prev = g
+        sums = np.convolve(col, np.ones(win), "valid")
+        xs.append(float(np.argmax(sums)))
+        peaks.append(float(sums.max() / (sums.mean() + 1e-6)))
+    xs = np.array(xs)
+    if len(xs) >= 3:
+        xs = median_filter(xs, size=3, mode="nearest")           # ignore one-sample jumps
+    # camera path: critically damped follow with a pan-speed limit (no jitter, no whip pans)
+    vmax = 0.12 * sw / fps                                     # at most 12% of the width per second
+    path_, x = [], xs[0]
+    for xt in xs:
+        x = x + float(np.clip(0.5 * (xt - x), -vmax, vmax))
+        path_.append(x)
+    clarity = float(np.median(peaks))
+    track_ = [[round(k / fps, 2), round(min(max(0.0, px), sw - win) / sw, 4)] for k, px in enumerate(path_)]
+    return {"track": track_, "fit": clarity < 1.2, "clarity": round(clarity, 2)}
 
 
 def crop_x(probe):
@@ -709,9 +825,12 @@ def _download(c, dest: Path, landscape=False) -> bool:
     return True
 
 
+WORDS_PER_SHOT = 6.5   # ~2.4 s of narration at ~2.7 words/s: a new shot every 1.5-3 s
+
+
 def shots_for(script) -> list:
-    """Number of shots per beat."""
-    return [2 if len(b["text"].split()) >= SHOTS_LONG_BEAT else 1 for b in script["beats"]]
+    """Number of shots per beat: the cut follows the narration, one shot per ~2.4 s (1 to 3 per beat)."""
+    return [max(1, min(3, round(len(b["text"].split()) / WORDS_PER_SHOT))) for b in script["beats"]]
 
 
 SPACE = re.compile(r"\b(outer space|nasa|planets?|mars|martian|venus|jupiter|saturn|uranus|neptune|pluto|lunar|"
@@ -771,10 +890,7 @@ def make_scenes(script, folder: Path):
                 dest = folder / f"shot_{n:02d}.mp4"
                 ok = download_video(c, dest, min_seconds=4.0)
                 if ok:
-                    d = c.get("duration") or 0
-                    dest.with_name(dest.name + ".json").write_text(json.dumps(
-                        # start around the checked middle frame, where the subject was seen
-                        dict(crop_info(c.get("probe")), start=round(max(0.0, min(d / 2 - 1.5, d - 5)), 2))))
+                    dest.with_name(dest.name + ".json").write_text(json.dumps(shot_meta(c, dest)))
             else:
                 dest = folder / f"shot_{n:02d}.jpg"
                 ok = _download(c, dest)
@@ -803,19 +919,21 @@ def make_scenes(script, folder: Path):
             if not alt.exists():
                 alt.symlink_to(dest.name)
             meta = json.loads(dest.with_name(dest.name + ".json").read_text())
-            meta["start"] = round(max(0.0, meta.get("start", 0) - 5) if meta.get("start", 0) >= 6
-                                  else min(cr["duration"] - 4, meta.get("start", 0) + 5), 2)
-            alt.with_name(alt.name + ".json").write_text(json.dumps(meta))
+            st = round(max(0.0, meta.get("start", 0) - 5) if meta.get("start", 0) >= 6
+                       else min(cr["duration"] - 4, meta.get("start", 0) + 5), 2)
+            alt.with_name(alt.name + ".json").write_text(json.dumps(shot_meta(cr, dest, start=st)))
             picks.append((99, qi, alt, None))
     picks.sort(key=lambda x: (x[0], x[1]))       # query order within each round, as the script runs
     picked = [p[2] for p in picks]
     credits = [p[3] for p in picks if p[3]]
+    picked = strongest_first(picked, [queries[p[1]] for p in picks])
     if len(picked) < max(4, len(counts) - 1):
         print(f"[media] only {len(picked)}/{need} shots; not enough for a real-media Short")
         return None, credits
     # not enough unique photos: drop second shots first, then reuse (never back to back)
-    while sum(counts) > len(picked) and 2 in counts:
-        counts[len(counts) - 1 - counts[::-1].index(2)] = 1
+    while sum(counts) > len(picked) and max(counts) > 1:
+        k = len(counts) - 1 - counts[::-1].index(max(counts))
+        counts[k] -= 1
     out, i = [], 0
     for n in counts:
         shots = []
