@@ -55,7 +55,7 @@ STOP = {"from", "with", "space", "nasa", "photo", "close", "view", "the", "and",
 
 
 SUBJ_STOP = STOP | {"great", "african", "nile", "spotted", "male", "female", "adult", "wild", "young", "baby",
-                    "video", "giant", "common", "black", "white", "golden", "little", "big"}
+                    "video", "giant", "common", "black", "white", "golden", "little", "big", "mount"}
 
 
 def relevant(query, *texts, strict=False) -> bool:
@@ -396,13 +396,27 @@ def _stream(url, dest: Path, cap=220e6) -> bool:
 
 
 def _frame_stats(path):
-    """Cartoon / flat-graphics check: share of pixels with zero local gradient. Camera footage has
-    sensor noise and texture (real savanna/ocean frames measure <= 0.3); flat-filled animation ~0.9."""
+    """Cartoon / flat-graphics score from a full-resolution frame (no resizing, which would smooth
+    away camera noise). Near-black water/space is ignored. Animation has large perfectly flat fills
+    AND very few colours; camera footage (even of open sky or dark sea) fails at least one of them.
+    Returns True when the frame looks like flat graphics."""
     import numpy as np
     from PIL import Image
-    a = np.asarray(Image.open(path).convert("L").resize((640, 360))).astype(np.int16)
-    g = np.abs(np.diff(a, axis=1))[:-1, :] + np.abs(np.diff(a, axis=0))[:, :-1]
-    return float((g == 0).mean())
+    im = Image.open(path).convert("RGB")
+    w, h = im.size
+    cw, ch = min(w, 960), min(h, 540)
+    im = im.crop(((w - cw) // 2, (h - ch) // 2, (w + cw) // 2, (h + ch) // 2))
+    rgb = np.asarray(im).astype(np.int16)
+    g = rgb.mean(2)
+    lit = g[:-1, :-1] > 25
+    if lit.mean() < 0.15:
+        return False                      # mostly dark (night sky, deep water): nothing to judge
+    d = np.abs(np.diff(g, axis=1))[:-1, :] + np.abs(np.diff(g, axis=0))[:, :-1]
+    flat = float((d[lit] == 0).mean())
+    q = (rgb[..., 0] // 16 << 8) | (rgb[..., 1] // 16 << 4) | (rgb[..., 2] // 16)
+    counts = np.sort(np.bincount(q.ravel().astype(np.int64), minlength=4096))[::-1]
+    colours = int(np.searchsorted(np.cumsum(counts), 0.95 * counts.sum()) + 1)
+    return flat > 0.8 and colours < 40
 
 
 def download_video(c, dest: Path, min_seconds=3.0) -> bool:
@@ -432,7 +446,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 why = "no frame"
                 break
             im = Image.open(frame).convert("RGB")
-            why = _looks_bad(im) or ("flat graphics (cartoon/animation)" if _frame_stats(frame) > 0.55 else "")
+            why = _looks_bad(im) or ("flat graphics (cartoon/animation)" if _frame_stats(frame) else "")
             if i == 1 and not why:
                 c["probe"] = str(frame)       # middle frame kept for the subject-aware crop
             else:
