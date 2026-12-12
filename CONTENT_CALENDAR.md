@@ -1,19 +1,19 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-12T21:56Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-12T21:58Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **97**; Short slots without a script: **53**
-- Documentary scripts in stock: **7**; documentary slots without a script: **8**
-- First empty slot: 2026-12-28 20:10 UTC
+- Documentary scripts in stock: **8**; documentary slots without a script: **7**
+- First empty slot: 2026-12-30 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Planned | 21 |
-| documentary | Missing | 8 |
-| documentary | Script Ready | 7 |
+| doc-short | Planned | 24 |
+| documentary | Missing | 7 |
+| documentary | Script Ready | 8 |
 | short | Missing | 53 |
 | short | Script Ready | 97 |
 
@@ -22,14 +22,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 - Wildlife and Animals: 48
 - Strange Science Facts: 29
 - Space and Astronomy: 18
+- Extreme Nature: 14
 - Ocean and Deep Sea: 11
-- Extreme Nature: 10
 - Human Body: 8
 - Dinosaurs: 1
 
 ## Resources (free limits)
 
-- 171 Shorts + 15 documentaries ≈ 67.4 runner hours, ≈ 11.2 GB of artifacts if all were pre-rendered at once
+- 174 Shorts + 15 documentaries ≈ 68.1 runner hours, ≈ 11.3 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.
@@ -148,15 +148,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Mon 28 Dec | 11:10 | 08:10 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 28 Dec | 18:40 | 15:40 | Short | A Camel's Hump Is Full of Fat, Not Water | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 21:40 | 18:40 | Short | Sea Otters Have the Densest Fur of Any Animal | Script Ready | YouTube, Instagram, Facebook |
-| Mon 28 Dec | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Mon 28 Dec | 23:10 | 20:10 | **Documentary** | Wild Weather: The Science of Earth's Most Powerful Storms | Script Ready | YouTube |
 | Tue 29 Dec | 01:40 | 22:40 | Short | How Owls Fly in Total Silence | Script Ready | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 03:40 | 00:40 | Short | Some Penguins Propose With Pebbles | Script Ready | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 05:40 | 02:40 | Short | An Ostrich's Eye Is Bigger Than Its Brain | Script Ready | YouTube, Instagram, Facebook |
+| Tue 29 Dec | 06:55 | 03:55 | Doc Short | Tornadoes Produce the Fastest Winds on Earth's Surface (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Tue 29 Dec | 17:10 | 14:10 | Doc Short | Hurricanes Can Be Enormous (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 29 Dec | 18:40 | 15:40 | Short | Dragonflies Catch Almost Every Prey They Chase | Script Ready | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 21:40 | 18:40 | Short | A Woodpecker's Tongue Wraps Around Its Skull | Script Ready | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 01:40 | 22:40 | Short | Lightning Flashes About 44 Times Every Second | Script Ready | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 03:40 | 00:40 | Short | Jellyfish Are Older Than Dinosaurs | Script Ready | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 05:40 | 02:40 | Short | The Crushing Pressure at the Bottom of the Ocean | Script Ready | YouTube, Instagram, Facebook |
+| Wed 30 Dec | 11:10 | 08:10 | Doc Short | Wild Weather – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 30 Dec | 18:40 | 15:40 | Short | The Largest Structure Built by Living Things | Script Ready | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 21:40 | 18:40 | Short | Saturn's Rings Are Thinner Than a Building | Script Ready | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |

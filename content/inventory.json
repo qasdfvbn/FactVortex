@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:56Z",
+ "generated": "2026-12-12T21:58Z",
  "days": 30,
  "items": [
   {
@@ -830,7 +830,7 @@
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.3,
+   "minutes": 8.5,
    "sources": 12
   },
   {
@@ -974,7 +974,7 @@
    "category": "Ocean and Deep Sea",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.2,
+   "minutes": 8.6,
    "sources": 13
   },
   {
@@ -1113,11 +1113,13 @@
   {
    "at": "2026-12-28T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "11-wild-weather",
+   "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.6,
+   "sources": 14
   },
   {
    "at": "2026-12-28T22:40:00Z",
@@ -1148,6 +1150,28 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-29T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d11-1-moment-wild-weather",
+   "title": "Tornadoes Produce the Fastest Winds on Earth's Surface",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "11-wild-weather",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-29T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d11-2-fact-wild-weather",
+   "title": "Hurricanes Can Be Enormous",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "11-wild-weather",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-29T15:40:00Z",
@@ -1198,6 +1222,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-30T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d11-3-teaser-wild-weather",
+   "title": "Wild Weather | Documentary Teaser",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "11-wild-weather",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-30T15:40:00Z",
@@ -1834,35 +1869,35 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 21
+   "doc-short": 24
   },
   "status": {
-   "doc-short: Planned": 21,
-   "documentary: Missing": 8,
-   "documentary: Script Ready": 7,
+   "doc-short: Planned": 24,
+   "documentary: Missing": 7,
+   "documentary: Script Ready": 8,
    "short: Missing": 53,
    "short: Script Ready": 97
   },
   "short_scripts_in_stock": 97,
-  "documentary_scripts_in_stock": 7,
+  "documentary_scripts_in_stock": 8,
   "short_scripts_needed": 53,
-  "documentary_scripts_needed": 8,
-  "first_gap": "2026-12-28 20:10 UTC",
+  "documentary_scripts_needed": 7,
+  "first_gap": "2026-12-30 20:10 UTC",
   "categories": {
    "Strange Science Facts": 29,
    "Wildlife and Animals": 48,
    "Space and Astronomy": 18,
-   "Extreme Nature": 10,
+   "Extreme Nature": 14,
    "Human Body": 8,
    "Ocean and Deep Sea": 11,
    "Dinosaurs": 1
   }
  },
  "resources": {
-  "shorts": 171,
+  "shorts": 174,
   "documentaries": 15,
-  "runner_hours": 67.4,
-  "artifact_gb": 11.2,
+  "runner_hours": 68.1,
+  "artifact_gb": 11.3,
   "youtube_uploads_per_day_max": 6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
