@@ -45,7 +45,7 @@ SINGULAR_START = re.compile(r"^(it|its)\b", re.I)
 LOOSE = re.compile(r"\b(it|its|they|their|them|this|these|those|he|she|his|her)\b", re.I)   # needs context
 # openings that lean on what came before ("The strangest part is that...", "The same thing happened...")
 LEAN = re.compile(r"^(the|this|that)\s+(strangest|strange|real|other|same|next|final|last|second|third)\b|"
-                  r"^(and|but|so|yet|that|this|these|those|even)\b|\b(part|thing) is that\b|\b(how|why|this|that)[.?!]?$|"
+                  r"^(and|but|so|yet|that|this|these|those|even)\b|^the \w+est( and \w+est)? (is|are|was|were)\b|\b(part|thing) is that\b|\b(how|why|this|that)[.?!]?$|"
                   r"\b(their|its) (secret|trick|answer)\b|\bthat (century|year|day|time|night|summer)\b|\bnot even\b", re.I)
 GENERIC_TAGS = {"animals", "animal", "wildlife", "nature", "science", "earth", "facts", "shorts", "space", "ocean",
                 "extreme nature", "animal facts", "animal survival", "natural phenomena"}
@@ -215,7 +215,7 @@ NUMS = {"zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 
         "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16,
         "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50,
         "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
-SCALE = {"hundred": 100, "thousand": 1000, "million": 10 ** 6, "billion": 10 ** 9}
+SCALE = {"hundred": 100, "thousand": 1000, "million": 10 ** 6, "billion": 10 ** 9, "trillion": 10 ** 12}
 
 
 def digits(text):
@@ -243,7 +243,10 @@ def digits(text):
             j += 1
         val = total + cur
         if seen and val >= 10 and j - i >= 2:
-            out.append(f"{val:,}" + ("," if words[j - 1].endswith(",") else ""))
+            big = next(((n, d) for n, d in (("trillion", 10 ** 12), ("billion", 10 ** 9), ("million", 10 ** 6))
+                        if val >= d and val % (d // 10) == 0), None)
+            num = f"{val / big[1]:g} {big[0].capitalize()}" if big else f"{val:,}"   # 86 Billion, 1.5 Million
+            out.append(num + ("," if words[j - 1].endswith(",") else ""))
             i = j
         else:
             out.append(words[i])

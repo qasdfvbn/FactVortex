@@ -1,19 +1,19 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-12T22:03Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-12T22:06Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **97**; Short slots without a script: **53**
-- Documentary scripts in stock: **11**; documentary slots without a script: **4**
+- Documentary scripts in stock: **12**; documentary slots without a script: **3**
 - First empty slot: 2027-01-01 02:40 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Planned | 33 |
-| documentary | Missing | 4 |
-| documentary | Script Ready | 11 |
+| doc-short | Planned | 36 |
+| documentary | Missing | 3 |
+| documentary | Script Ready | 12 |
 | short | Missing | 53 |
 | short | Script Ready | 97 |
 
@@ -23,13 +23,13 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 - Strange Science Facts: 29
 - Space and Astronomy: 22
 - Extreme Nature: 14
+- Human Body: 12
 - Ocean and Deep Sea: 11
-- Human Body: 8
 - Dinosaurs: 5
 
 ## Resources (free limits)
 
-- 183 Shorts + 15 documentaries ≈ 70.2 runner hours, ≈ 11.5 GB of artifacts if all were pre-rendered at once
+- 186 Shorts + 15 documentaries ≈ 70.9 runner hours, ≈ 11.6 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.
@@ -204,15 +204,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Tue 05 Jan | 11:10 | 08:10 | Doc Short | Dinosaurs – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 05 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Tue 05 Jan | 23:10 | 20:10 | **Documentary** | The Human Body: The Incredible Machine Inside You | Script Ready | YouTube |
 | Wed 06 Jan | 01:40 | 22:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Wed 06 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Wed 06 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Wed 06 Jan | 06:55 | 03:55 | Doc Short | Your First Line of Defence Is Your Skin, Your Body's Largest Organ (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Wed 06 Jan | 17:10 | 14:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 06 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Wed 06 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 01:40 | 22:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Thu 07 Jan | 11:10 | 08:10 | Doc Short | The Human Body – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Thu 07 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 21:40 | 18:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |

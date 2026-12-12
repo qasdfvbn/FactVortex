@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:03Z",
+ "generated": "2026-12-12T22:06Z",
  "days": 30,
  "items": [
   {
@@ -1666,11 +1666,13 @@
   {
    "at": "2027-01-05T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "15-human-body-incredible-machine",
+   "title": "The Human Body: The Incredible Machine Inside You",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.3,
+   "sources": 12
   },
   {
    "at": "2027-01-05T22:40:00Z",
@@ -1698,6 +1700,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-06T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d15-1-moment-human-body-incredible-machine",
+   "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
+   "category": "Human Body",
+   "status": "Planned",
+   "doc": "15-human-body-incredible-machine",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2027-01-06T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d15-2-fact-human-body-incredible-machine",
+   "title": "An Adult Skeleton Has 206 Bones",
+   "category": "Human Body",
+   "status": "Planned",
+   "doc": "15-human-body-incredible-machine",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-06T15:40:00Z",
@@ -1743,6 +1767,17 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-07T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d15-3-teaser-human-body-incredible-machine",
+   "title": "The Human Body | Documentary Teaser",
+   "category": "Human Body",
+   "status": "Planned",
+   "doc": "15-human-body-incredible-machine",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-07T15:40:00Z",
@@ -1974,35 +2009,35 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 33
+   "doc-short": 36
   },
   "status": {
-   "doc-short: Planned": 33,
-   "documentary: Missing": 4,
-   "documentary: Script Ready": 11,
+   "doc-short: Planned": 36,
+   "documentary: Missing": 3,
+   "documentary: Script Ready": 12,
    "short: Missing": 53,
    "short: Script Ready": 97
   },
   "short_scripts_in_stock": 97,
-  "documentary_scripts_in_stock": 11,
+  "documentary_scripts_in_stock": 12,
   "short_scripts_needed": 53,
-  "documentary_scripts_needed": 4,
+  "documentary_scripts_needed": 3,
   "first_gap": "2027-01-01 02:40 UTC",
   "categories": {
    "Strange Science Facts": 29,
    "Wildlife and Animals": 52,
    "Space and Astronomy": 22,
    "Extreme Nature": 14,
-   "Human Body": 8,
+   "Human Body": 12,
    "Ocean and Deep Sea": 11,
    "Dinosaurs": 5
   }
  },
  "resources": {
-  "shorts": 183,
+  "shorts": 186,
   "documentaries": 15,
-  "runner_hours": 70.2,
-  "artifact_gb": 11.5,
+  "runner_hours": 70.9,
+  "artifact_gb": 11.6,
   "youtube_uploads_per_day_max": 6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
