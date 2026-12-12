@@ -43,6 +43,15 @@ PRONOUN = re.compile(r"^(they|it|its|their|this|these|those|he|she|his|her|them)
 CONNECTIVE = re.compile(r"^(and|but|so|yet|even then|then|also|still|today|sadly)\s*,?\s+", re.I)
 SINGULAR_START = re.compile(r"^(it|its)\b", re.I)
 LOOSE = re.compile(r"\b(it|its|they|their|them|this|these|those|he|she|his|her)\b", re.I)   # needs context
+# openings that lean on what came before ("The strangest part is that...", "The same thing happened...")
+LEAN = re.compile(r"^(the|this|that)\s+(strangest|strange|real|other|same|next|final|last|second|third)\b|"
+                  r"^(and|but|so|yet|that|this|these|those)\b|\b(part|thing) is that\b|\b(how|why|this|that)[.?!]?$|"
+                  r"\b(their|its) (secret|trick|answer)\b|\bthat (century|year|day|time|night|summer)\b|\bnot even\b", re.I)
+GENERIC_TAGS = {"animals", "animal", "wildlife", "nature", "science", "earth", "facts", "shorts", "space", "ocean",
+                "extreme nature", "animal facts", "animal survival", "natural phenomena"}
+LEADIN = re.compile(r"^(the\s+(strangest|strange|surprising|amazing|astonishing|incredible|remarkable)\s+(part|thing)\s+is(\s+that)?|"
+                    r"what'?s more|in fact|remarkably|amazingly|incredibly),?\s+", re.I)
+LOOSE_SUBJ = re.compile(r"\b(it|they|them|this|these|those|he|she|him)\b", re.I)
 TRAIL = {"a", "an", "the", "and", "or", "of", "in", "on", "to", "by", "for", "at", "as", "than", "with", "any",
          "its", "their", "more", "most", "from", "that", "which"}
 
@@ -128,6 +137,7 @@ def stand_alone(sentence, chapter_title):
     """A sentence that can open a Short on its own: connective words dropped, a leading pronoun
     replaced by the chapter's subject ('They even vote.' -> 'Wild dogs even vote.')."""
     s = CONNECTIVE.sub("", sentence).strip()
+    s = LEADIN.sub("", s).strip()
     s = s[0].upper() + s[1:] if s else s
     m = PRONOUN.match(s)
     named = is_named(chapter_title)
@@ -150,7 +160,8 @@ def stand_alone(sentence, chapter_title):
 def loose(line):
     """True when a line leans on an earlier sentence (a pronoun after its first word)."""
     rest = " ".join(line.split()[1:])
-    return bool(LOOSE.search(rest) or re.search(r"\b(also|even more|too|either|another)\b", line, re.I))
+    # possessives ("Some animals change their coats") point back inside the same sentence: fine
+    return bool(LOOSE_SUBJ.search(rest) or re.search(r"\b(also|even more|too|either|another)\b", line, re.I))
 
 
 def about(line, chapter_title):
@@ -159,7 +170,11 @@ def about(line, chapter_title):
     if not words:
         return True
     low = line.lower()
-    return any(w[:5] in low for w in words)
+    if any(w[:5] in low for w in words):
+        return True
+    # or it names one of the film's specific subjects (a tag such as "cuttlefish" or "stick insect")
+    return any(re.search(r"\b" + re.escape(t.lower()) + r"(e?s)?\b", low) for t in TAGS
+               if len(t) > 3 and t.lower() not in GENERIC_TAGS and "documentary" not in t.lower())
 
 
 def keyword(callout, fallback=""):
@@ -230,6 +245,9 @@ def short_line(sentence, limit=75, callout=None):
     """A title from a narration line: the whole line when short, else its first clause, else the
     paragraph's callout; never cut in the middle of a phrase."""
     t = digits(sentence.rstrip(".!?"))
+    lead = re.match(r"^(for all [^,]{1,30}|despite [^,]{1,40}|like [^,]{1,30}|in fact|today|instead),\s+(.+)$", t, re.I)
+    if lead and nwords(lead.group(2)) >= 4:      # "For all its size, Jupiter spins..." -> "Jupiter spins..."
+        t = lead.group(2)[0].upper() + lead.group(2)[1:]
     if len(t) <= limit:
         return title_case(t)
     parts = re.split(r",\s+|:\s+|;\s+", t)
@@ -308,7 +326,7 @@ def _hook(cands, chapter, score, firsts=None):
         h = stand_alone(s, chapter)
         if firsts is not None and s not in firsts and not (PRONOUN.match(CONNECTIVE.sub("", s)) and is_named(chapter)):
             continue
-        if not h or nwords(h) > 14 or nwords(h) < 3 or loose(h) or not about(h, chapter):
+        if not h or nwords(h) > 14 or nwords(h) < 3 or loose(h) or LEAN.search(h) or not about(h, chapter):
             continue
         sc = score(h) - 0.05 * nwords(h)
         if best is None or sc > best[0]:
@@ -344,6 +362,9 @@ def plan_moment(doc, paras, cfg):
                 runs.append((sc, list(run)))
     score = lambda h: len(ACTION.findall(h)) * 2 + len(SURPRISE.findall(h))
     for sc, run in sorted(runs, key=lambda r: -r[0]):
+        first = sentences(run[0]["text"])[0]
+        if PRONOUN.match(CONNECTIVE.sub("", first)) and not stand_alone(first, run[0]["chapter"]):
+            continue                           # the scene starts mid-story ("It can change...")
         sents = [(s, x) for x in run for s in sentences(x["text"])]
         hook = _hook([s for s, _ in sents], run[0]["chapter"], score, {sentences(x["text"])[0] for x in run})
         if hook and enough_footage(run, 6):     # a strong stand-alone opening and real footage
@@ -355,6 +376,13 @@ def plan_moment(doc, paras, cfg):
         para = next(x for s, x in sents if s == hook[2])
         beats.append(_beat(hook[1], para, keyword(para["p"].get("callout"))))
         used.add(hook[2])
+        if para is not run[0]:                 # the hook's paragraph first, in its own order
+            ps = sentences(para["text"])
+            sents = [(s, para) for s in ps[ps.index(hook[2]) + 1:]] + \
+                    [(s, x) for x in run if x is not para
+                     and not (PRONOUN.match(CONNECTIVE.sub("", sentences(x["text"])[0]))
+                              and not stand_alone(sentences(x["text"])[0], x["chapter"]))
+                     for s in sentences(x["text"])]
     shown = {b["keyword"] for b in beats}
     for k, (s, x) in enumerate(sents):
         if s in used:
@@ -391,6 +419,9 @@ def plan_fact(doc, paras, cfg, avoid_chapters=()):
             words += nwords(nxt["text"])
         if words < cfg["min_words"] - 8 and prv and not PRONOUN.match(sentences(prv["text"])[0]):
             body += [(s, prv) for s in sentences(prv["text"])]
+            words += nwords(prv["text"])
+        if words < cfg["min_words"] - 12:
+            continue                           # too thin for a Short on its own: try the next finding
         for s, x in body:
             beats.append(_beat(s, x, keyword(x["p"].get("callout")) if x is not p and s == sentences(x["text"])[0] else ""))
         return {"kind": "fact", "beats": beats, "chapters": [p["ci"]], "paras": [p]}
@@ -402,10 +433,13 @@ def plan_teaser(doc, paras, cfg, avoid=()):
     intro = [p for p in paras if p["ci"] == 0]
     hook_para = next((p for p in intro if p["p"].get("callout")), intro[0] if intro else paras[0])
     co = hook_para["p"].get("callout")
-    if co and all(len(c.split()) >= 2 and not re.search(r"[\d%]", c) for c in co):
+    # a parallel callout ("Six hunters. / Six strategies.") makes a trailer hook; "Now you / see me" does not
+    if co and len(co) == 2 and all(len(c.split()) >= 2 and not re.search(r"[\d%]", c) for c in co) \
+            and co[0].split()[0].lower() == co[1].split()[0].lower():
         hook = " ".join(c.strip().capitalize() + "." for c in co)
-    else:
-        hook = next((s for s in sentences(hook_para["text"]) if nwords(s) <= 12), sentences(hook_para["text"])[0])
+    else:                                  # the film's first short, stand-alone line
+        opening = [s for p in (intro or [hook_para]) for s in sentences(p["text"])]
+        hook = next((s for s in opening if 4 <= nwords(s) <= 12 and not loose(s) and not LEAN.search(s)), opening[0])
     beats = [_beat(hook, hook_para, keyword(co, ""))]
     lines = []
     last = len(doc["chapters"]) - 1
@@ -416,7 +450,7 @@ def plan_teaser(doc, paras, cfg, avoid=()):
                 if s in avoid:
                     continue
                 h = stand_alone(s, p["chapter"])
-                if not h or not 5 <= nwords(h) <= 14 or loose(h) or not about(h, p["chapter"]):
+                if not h or not 5 <= nwords(h) <= 14 or loose(h) or LEAN.search(h):
                     continue
                 if not enough_footage([p], 3):
                     continue

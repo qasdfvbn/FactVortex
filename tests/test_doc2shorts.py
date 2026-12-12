@@ -109,3 +109,36 @@ def test_plurals_and_possessives():
     assert d.plural_of("Arctic fox") == "Arctic foxes" and d.plural_of("Musk ox") == "Musk oxen"
     assert d.stand_alone("Their eyes change colour.", "The Reindeer") == "Reindeer's eyes change colour."
     assert d.stand_alone("Their jaws crack bones.", "The Hyena") == "Hyenas' jaws crack bones."
+
+
+def test_hooks_never_lean_on_context():
+    d.TAGS = {"cuttlefish"}
+    assert d.stand_alone("The strangest part is that cuttlefish appear to be colour-blind.", "The Colour Changers") \
+        == "Cuttlefish appear to be colour-blind."
+    for line in ["That cold, gloomy summer left a mark on literature.", "In 2022, scientists discovered their secret.",
+                 "Krakatoa was not even the largest eruption of that century.", "In 2015, scientists discovered how."]:
+        assert d.LEAN.search(line), line
+    assert not d.loose("Some animals change their coats with the seasons.")
+    assert d.loose("Sharks and penguins use it in the sea.")
+
+
+def test_teaser_hook_only_from_a_parallel_callout():
+    doc = json.load(open("content/documentaries/09-masters-of-disguise.json"))
+    d.TAGS = set(doc["tags"])
+    t = d.plan_teaser(doc, d.paragraphs(doc), d.settings()[0])
+    assert t["beats"][0]["text"] == "In nature, being seen can mean being eaten."
+    assert len(t["beats"]) >= 6
+
+
+def test_title_drops_a_leading_clause():
+    assert d.short_line("For all its size, Jupiter spins faster than any other planet.") \
+        == "Jupiter Spins Faster than Any Other Planet"
+
+
+def test_every_planned_short_is_long_enough():
+    import glob
+    for f in sorted(glob.glob("content/documentaries/0[4-9]-*.json")):
+        doc = json.load(open(f))
+        for n, p in enumerate(d.plan(doc), 1):
+            s = d.to_script(doc, p, n, "AAAAAAAAAAA")
+            assert sum(len(b["text"].split()) for b in s["beats"]) >= 50, (f, p["kind"])
