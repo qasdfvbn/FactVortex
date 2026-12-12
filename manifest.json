@@ -1,0 +1,21 @@
+{
+ "id": "doc03-space-facts-sound-fake",
+ "engine": "kit",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 228.8
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 40.1
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 2042.7
+  }
+ ],
+ "narration_minutes": 8.11,
+ "qc": "PASS",
+ "total_seconds": 2503.5
+}
