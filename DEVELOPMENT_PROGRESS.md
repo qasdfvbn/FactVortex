@@ -50,6 +50,15 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
   museum jaws, food footage, soap bubbles, a bird feeder -> fixed on feature/shorts-real.
 
 ## In progress
+- Documentary to Shorts engine (`studio/doc2shorts.py`, settings `doc_shorts` in schedule.json):
+  3 Shorts per published real-footage documentary (moment / fact / teaser) from the film's own
+  narration, rendered by the real-footage Shorts engine from the original source files, released
+  ~6/18/36 h after the film clear of the regular slots (content/doc_shorts/schedule.json, started by
+  the slot clock). Kings of the Savanna: 13 Dec 03:55 UTC, 13 Dec 14:25 UTC, 14 Dec 08:30 UTC.
+  Test run docshorts-test.yml. YouTube "Related video" cannot be set through the Data API (manual
+  in YouTube Studio); comments would need a wider OAuth scope (not changed without the owner).
+- Shorts in the documentary style (soft dissolves, documentary callouts and captions, calmer
+  voice pace): second 10-Short test after this change.
 - Shorts engine v2 (`feature/shorts-real`): subject tracking + auto reframing, slow motion,
   cut every ~2.4 s, strongest shot first, push-in transitions, loop ending, colour correction,
   fact cards with count-up, karaoke captions with highlights. 10-Short test 49020277641: all QC
