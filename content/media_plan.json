@@ -65,32 +65,32 @@
   "Menura novaehollandiae male"
  ],
  "045-brain-energy": [
-  "human brain MRI",
-  "neurons microscopy",
-  "human brain",
+  "neurons confocal microscopy",
+  "Purkinje cell",
   "pyramidal neuron",
-  "brain scan"
+  "neuron culture fluorescence",
+  "astrocytes fluorescence"
  ],
  "046-bone-remodeling": [
+  "trabecular bone",
   "osteoclast",
-  "trabecular bone micrograph",
-  "human skeleton",
-  "bone tissue microscopy",
-  "osteoblast"
+  "bone marrow micrograph",
+  "compact bone micrograph",
+  "osteon"
  ],
  "047-eye-blind-spot": [
   "human eye macro",
-  "fundus photograph optic disc",
   "iris macro",
-  "retina",
-  "human eye close up"
+  "eye close up",
+  "human eye",
+  "optic disc fundus"
  ],
  "048-dna-length": [
-  "nasa:DNA",
-  "chromosomes microscopy",
-  "DNA double helix model",
+  "chromosomes fluorescence",
   "cell nucleus fluorescence",
-  "karyotype"
+  "mitosis fluorescence",
+  "HeLa cells fluorescence",
+  "nasa:DNA"
  ],
  "050-mars-blue-sunset": [
   "Mars sunset Curiosity",
@@ -227,11 +227,11 @@
   "Jupiter Cassini"
  ],
  "069-half-microbe": [
-  "Escherichia coli SEM",
+  "Escherichia coli scanning electron micrograph",
+  "Staphylococcus aureus scanning electron",
   "gut bacteria",
-  "bacteria scanning electron micrograph",
-  "red blood cells SEM",
-  "microbiome"
+  "Bacteroides",
+  "red blood cells scanning electron"
  ],
  "070-glass-myth": [
   "old window glass",

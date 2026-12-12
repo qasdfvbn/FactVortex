@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng && pip install -q -r requirements.txt -r requirements-studio.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
       - name: Render (dry run, nothing published)
         run: |
           for id in $IDS; do

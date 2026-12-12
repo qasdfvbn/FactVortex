@@ -14,6 +14,7 @@ import json
 import re
 import os
 import shutil
+import time
 from pathlib import Path
 
 from . import metadata, realmedia, sound, tts, visuals
@@ -85,20 +86,23 @@ def growth_prepare(script):
         return script, {"ok": True, "issues": []}
 
 
-def stamp_done(done_path: Path):
-    """Record the CTA variant on the published script (for the learning engine)."""
+def stamp_done(done_path: Path, fmt: str = None):
+    """Record the CTA variant, format and time on the published script (for the learning engine)."""
     try:
         from growth import cta
         s = json.loads(done_path.read_text())
         _, variant = cta.apply(s)
-        if variant and s.get("cta_variant") != variant:
+        if variant:
             s["cta_variant"] = variant
-            done_path.write_text(json.dumps(s, indent=1, ensure_ascii=False))
+        if fmt:
+            s["format"] = fmt
+        s["published_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+        done_path.write_text(json.dumps(s, indent=1, ensure_ascii=False))
     except Exception as exc:
         print(f"[cta] stamp skipped ({exc.__class__.__name__})")
 
 
-def make(path: Path):
+def make(path: Path, require_real: bool = False):
     cfg = json.loads((ROOT / "config.json").read_text())
     script, rep = growth_prepare(json.loads(path.read_text()))
     if not rep["ok"]:
@@ -123,6 +127,8 @@ def make(path: Path):
         if scenes:
             script["_real_media"] = True
             print(f"[media] real photos: {sum(map(len, scenes))} shots, {len(credits)} credited")
+    if not scenes and require_real:
+        raise RealMediaUnavailable(script["id"])
     if not scenes:
         scenes = visuals.make_scenes(script, out / "scenes")
     palette = sum(map(ord, script["id"]))
@@ -156,6 +162,34 @@ def park(path: Path, why: str):
     FAILED.mkdir(exist_ok=True)
     shutil.move(str(path), FAILED / path.name)
     print(f"[skip] {path.name} moved to content/failed: {why}")
+
+
+class RealMediaUnavailable(Exception):
+    """Not enough licensed real photos for this script: the slot goes to a cinematic Short."""
+
+
+def last_format():
+    """Format of the most recently published Short (scripts published before formats were
+    recorded count as cinematic)."""
+    best, fmt = "", "cinematic"
+    for p in DONE.glob("*.json"):
+        try:
+            s = json.loads(p.read_text())
+        except Exception:
+            continue
+        if s.get("published_at", "") > best:
+            best, fmt = s["published_at"], s.get("format", "cinematic")
+    return fmt
+
+
+def real_next():
+    """Next queue script that has a real-photo media plan (and no cinematic version)."""
+    for f in sorted(QUEUE.glob("*.json")):
+        if (CINEMATIC / f.name).exists() or is_repeat(f):
+            continue
+        if realmedia.plan_for(json.loads(f.read_text())):
+            return f
+    return None
 
 
 def cinematic_next():
@@ -243,6 +277,28 @@ def main():
     live = a.upload and not a.dry_run
     yt_done = live and "youtube" in plats   # the script counts as done only after YouTube
     DONE.mkdir(exist_ok=True)
+    # 0) real-photo Shorts alternate with cinematic ones (one each, by the last published format)
+    if not a.id and os.environ.get("REAL_MEDIA", "1") != "0" and last_format() != "real":
+        path = real_next()
+        if path:
+            try:
+                out, meta = make(path, require_real=True)
+                words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
+                if quality_gate(out, words):
+                    if live or a.dry_run:
+                        ok = publish(out, meta, path, plats, a.dry_run)
+                        if yt_done and ok:
+                            shutil.move(str(path), DONE / path.name)
+                            stamp_done(DONE / path.name, "real")
+                        if yt_done and not ok:
+                            raise SystemExit("YouTube upload failed (other platforms ran independently)")
+                    return
+                park(path, "QC failed (real-photo render)")
+                print(f"[real] {path.stem}: QC failed, slot goes to a cinematic Short")
+            except ContentRejected as exc:
+                park(path, f"content QC failed: {exc}")
+            except RealMediaUnavailable:
+                print(f"[real] {path.stem}: not enough licensed photos, slot goes to a cinematic Short")
     # 1) cinematic Shorts (rigged animation) go first
     if a.id:  # a named id renders its cinematic version when there is one (manual tests)
         cin = CINEMATIC / f"{a.id}.json" if (CINEMATIC / f"{a.id}.json").exists() else None
@@ -260,7 +316,7 @@ def main():
                 ok = publish(out, meta, cin, plats, a.dry_run)
                 if yt_done and ok:
                     shutil.copy(str(cin), DONE / cin.name)
-                    stamp_done(DONE / cin.name)
+                    stamp_done(DONE / cin.name, "cinematic")
                     if (QUEUE / cin.name).exists():
                         (QUEUE / cin.name).unlink()
                 if yt_done and not ok:
@@ -286,7 +342,7 @@ def main():
             ok = publish(out, meta, path, plats, a.dry_run)
             if yt_done and ok:
                 shutil.move(str(path), DONE / path.name)
-                stamp_done(DONE / path.name)
+                stamp_done(DONE / path.name, "real" if (out / "photos" / "credits.json").exists() else "illustrated")
             if yt_done and not ok:
                 raise SystemExit("YouTube upload failed (other platforms ran independently)")
         return

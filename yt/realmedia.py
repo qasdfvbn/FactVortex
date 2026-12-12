@@ -31,7 +31,9 @@ BAD_TITLE = re.compile(r"\b(maps?|diagrams?|charts?|graphs?|logos?|drawings?|ill
                        r"schema|labels?|labell?ed|annotated|infographics?|cartoons?|clipart|book|page|"
                        r"lithograph|watercolou?r|art|museum|specimen|preserved|stuffed|taxidermy|"
                        r"figure|fig|panel|poster|slide|rambles|naturalist|journal|magazine|radar|false[- ]colou?r|"
-                       r"topograph\w*|elevation|altimetry|anaglyph|3-?d)\b|10\.\d{4}", re.I)
+                       r"topograph\w*|elevation|altimetr\w*|anaglyph|3-?d|stereo|mola|shaded relief|"
+                       r"patient|ct|mri|scan|radiograph|surgery|autopsy|cadaver|vat|preservative|corpse|"
+                       r"infographic|comparison|artist'?s? (concept|impression|rendering)|illustration)\b|10\.\d{4}", re.I)
 BAD_CATS = re.compile(r"(Biodiversity Heritage Library|illustrations?\b|figures?\b|diagrams?\b|maps?\b|scans?\b|"
                       r"books?\b|plates?\b|drawings?\b|paintings?\b|text\b|Frontiers|PLOS|journal|taxidermy|specimens)", re.I)
 EVENT = re.compile(r"\b(panel|ceremony|briefing|press conference|award|employees|memorial|reception|visit(s|ed)?|"
@@ -113,6 +115,8 @@ def nasa(query, limit=12):
     for it in (json.loads(raw).get("collection") or {}).get("items", [])[:limit]:
         d = (it.get("data") or [{}])[0]
         title, desc = d.get("title", ""), d.get("description", "")
+        if BAD_TITLE.search(title):
+            continue
         if re.match(r"^(KSC|JSC|GRC|HQ|AFRC|LRC|LaRC|MSFC|ARC|GSFC|JPL|S\d{2})[-_ ]?\d{2,}", title) or EVENT.search(title + " " + desc[:400]):
             continue
         if not relevant(query, title, desc, " ".join(d.get("keywords") or [])):
@@ -121,7 +125,7 @@ def nasa(query, limit=12):
         if not man:
             continue
         files = json.loads(man)
-        pick = next((f for f in files if f.endswith("~orig.jpg")), None) or next((f for f in files if f.endswith("~large.jpg")), None)
+        pick = next((f for f in files if f.endswith("~large.jpg")), None) or next((f for f in files if f.endswith("~orig.jpg")), None)
         if not pick:
             continue
         credit = d.get("secondary_creator") or d.get("photographer") or ("NASA" + (f"/{d['center']}" if d.get("center") else ""))
@@ -155,6 +159,39 @@ def _focus_crop(im):
     return im.crop((x0, 0, x0 + cw, h))
 
 
+def _has_text(im) -> bool:
+    """OCR check (tesseract, when installed): labelled figures, infographics and screenshots
+    carry several clearly readable words; real photos almost never do."""
+    import shutil
+    import subprocess
+    import tempfile
+    if not shutil.which("tesseract"):
+        return False
+    with tempfile.NamedTemporaryFile(suffix=".png") as f:
+        sm = im.copy()
+        sm.thumbnail((1600, 1600))
+        sm.convert("L").save(f.name)
+        try:
+            tsv = subprocess.run(["tesseract", f.name, "stdout", "--psm", "11", "tsv"], capture_output=True,
+                                 text=True, timeout=60).stdout
+        except Exception:
+            return False
+    words = panels = 0
+    for line in tsv.splitlines()[1:]:
+        c = line.split("\t")
+        if len(c) == 12 and c[11].strip():
+            try:
+                conf = float(c[10])
+            except ValueError:
+                continue
+            tok = c[11].strip()
+            if conf >= 85 and re.fullmatch(r"\(?[A-Za-z]{1,3}\)|[A-Za-z]\)", tok):
+                panels += 1          # (A) (ii) b) : figure panel labels
+            elif conf >= 85 and len(re.sub(r"[^A-Za-z0-9]", "", tok)) >= 3:
+                words += 1
+    return words >= 3 or panels >= 2
+
+
 def _looks_bad(im) -> str:
     """Pixel checks: padded grayscale strips (raw orbital swaths) and near-empty frames."""
     import numpy as np
@@ -172,6 +209,8 @@ def _looks_bad(im) -> str:
                 return "padded grayscale strip"
     if a.std() < 12:
         return "flat"
+    if _has_text(im):
+        return "readable text (figure/infographic/screenshot)"
     return ""
 
 
@@ -182,6 +221,7 @@ def _download(c, dest: Path) -> bool:
     try:
         from PIL import Image
         import io
+        Image.MAX_IMAGE_PIXELS = 400_000_000  # large NASA/Commons originals are legitimate
         im = Image.open(io.BytesIO(data))
         if min(im.size) < MIN_SIDE * 0.9 or im.mode not in ("RGB", "L", "CMYK"):
             return False
