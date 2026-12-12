@@ -524,6 +524,19 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
         return False
 
 
+def crop_info(probe):
+    """Portrait framing for a landscape clip: crop around the subject when one band clearly holds
+    it, otherwise show the whole frame over a blurred copy (small or moving subjects stay visible)."""
+    try:
+        from PIL import Image
+        im = Image.open(probe).convert("RGB")
+        _focus_x.peak = 0.0
+        x = _focus_x(im) / im.width
+        return {"cx": x, "fit": _focus_x.peak < 1.35}
+    except Exception:
+        return {"cx": None, "fit": True}
+
+
 def crop_x(probe):
     """Left edge (fraction of the width) of the most salient portrait band of a clip's middle frame."""
     try:
@@ -564,6 +577,7 @@ def _focus_x(im):
     win = max(1, int(cw * sw / w))
     sums = np.convolve(col, np.ones(win), "valid")
     x0 = int(np.argmax(sums) * w / sw)
+    _focus_x.peak = float(sums.max() / max(1e-6, sums.mean()))   # how clearly one band holds the subject
     return min(max(0, x0), w - cw)
 
 
@@ -719,7 +733,7 @@ def make_scenes(script, folder: Path):
                 if ok:
                     d = c.get("duration") or 0
                     dest.with_name(dest.name + ".json").write_text(json.dumps(
-                        {"cx": crop_x(c.get("probe")), "start": round(min(d * 0.1, max(0.0, d - 6)), 2)}))
+                        dict(crop_info(c.get("probe")), start=round(min(d * 0.1, max(0.0, d - 6)), 2))))
             else:
                 dest = folder / f"shot_{n:02d}.jpg"
                 ok = _download(c, dest)
