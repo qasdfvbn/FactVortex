@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:36Z",
+ "generated": "2026-12-12T21:54Z",
  "days": 30,
  "items": [
   {
@@ -291,7 +291,7 @@
    "at": "2026-12-17T03:55:00Z",
    "kind": "doc-short",
    "id": "d05-1-moment-planets-real-footage",
-   "title": "Beyond the Asteroid Belt Lies Jupiter, the Giant",
+   "title": "Jupiter Spins Faster than Any Other Planet",
    "category": "Space and Astronomy",
    "status": "Planned",
    "doc": "05-planets-real-footage",
@@ -825,11 +825,13 @@
   {
    "at": "2026-12-24T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "09-masters-of-disguise",
+   "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.3,
+   "sources": 12
   },
   {
    "at": "2026-12-24T22:40:00Z",
@@ -860,6 +862,28 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-25T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d09-1-moment-masters-of-disguise",
+   "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "09-masters-of-disguise",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-25T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d09-2-fact-masters-of-disguise",
+   "title": "The True Masters of Colour Change Live in the Sea",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "09-masters-of-disguise",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-25T15:40:00Z",
@@ -910,6 +934,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-26T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d09-3-teaser-masters-of-disguise",
+   "title": "Masters of Disguise | Documentary Teaser",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "09-masters-of-disguise",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-26T15:40:00Z",
@@ -1013,29 +1048,32 @@
   {
    "at": "2026-12-28T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "090-archerfish-spit",
+   "title": "The Fish That Shoots Insects Out of the Air",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-28T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "091-camel-hump-fat",
+   "title": "A Camel's Hump Is Full of Fat, Not Water",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-28T18:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "092-sea-otter-fur",
+   "title": "Sea Otters Have the Densest Fur of Any Animal",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-28T20:10:00Z",
@@ -1049,92 +1087,102 @@
   {
    "at": "2026-12-28T22:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "093-owl-silent-flight",
+   "title": "How Owls Fly in Total Silence",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-29T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "094-penguin-pebbles",
+   "title": "Some Penguins Propose With Pebbles",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-29T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "095-ostrich-eye-brain",
+   "title": "An Ostrich's Eye Is Bigger Than Its Brain",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-29T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "096-dragonfly-hunters",
+   "title": "Dragonflies Catch Almost Every Prey They Chase",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-29T18:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "097-woodpecker-tongue",
+   "title": "A Woodpecker's Tongue Wraps Around Its Skull",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-29T22:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "098-lightning-every-second",
+   "title": "Lightning Flashes About 44 Times Every Second",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-30T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "099-jellyfish-older-dinosaurs",
+   "title": "Jellyfish Are Older Than Dinosaurs",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-30T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "100-mariana-pressure",
+   "title": "The Crushing Pressure at the Bottom of the Ocean",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-30T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "101-great-barrier-reef",
+   "title": "The Largest Structure Built by Living Things",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-30T18:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "102-saturn-rings-thin",
+   "title": "Saturn's Rings Are Thinner Than a Building",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-30T20:10:00Z",
@@ -1148,65 +1196,72 @@
   {
    "at": "2026-12-30T22:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "103-iss-16-sunrises",
+   "title": "Astronauts See 16 Sunrises Every Day",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-31T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "104-red-blood-cells",
+   "title": "Your Body Makes Millions of Blood Cells Every Second",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-31T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "105-death-valley-heat",
+   "title": "The Hottest Place Ever Measured on Earth",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-31T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "106-why-we-yawn",
+   "title": "Scientists Still Don't Know Why We Yawn",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-31T18:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "107-penicillin-accident",
+   "title": "The Accident That Saved Millions of Lives",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-31T22:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "108-bees-air-conditioning",
+   "title": "Honeybees Air-Condition Their Hive",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-01T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "109-trex-stegosaurus-time",
+   "title": "T. rex Lived Closer to Us Than to Stegosaurus",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-01T02:40:00Z",
@@ -1744,33 +1799,34 @@
   "slots": {
    "short": 150,
    "documentary": 15,
-   "doc-short": 15
+   "doc-short": 18
   },
   "status": {
-   "doc-short: Planned": 15,
-   "documentary: Missing": 10,
-   "documentary: Script Ready": 5,
-   "short: Missing": 73,
-   "short: Script Ready": 77
+   "doc-short: Planned": 18,
+   "documentary: Missing": 9,
+   "documentary: Script Ready": 6,
+   "short: Missing": 53,
+   "short: Script Ready": 97
   },
-  "short_scripts_in_stock": 77,
-  "documentary_scripts_in_stock": 5,
-  "short_scripts_needed": 73,
-  "documentary_scripts_needed": 10,
-  "first_gap": "2026-12-24 20:10 UTC",
+  "short_scripts_in_stock": 97,
+  "documentary_scripts_in_stock": 6,
+  "short_scripts_needed": 53,
+  "documentary_scripts_needed": 9,
+  "first_gap": "2026-12-26 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 28,
-   "Wildlife and Animals": 34,
-   "Space and Astronomy": 16,
-   "Extreme Nature": 8,
-   "Human Body": 6,
-   "Ocean and Deep Sea": 5
+   "Strange Science Facts": 29,
+   "Wildlife and Animals": 48,
+   "Space and Astronomy": 18,
+   "Extreme Nature": 10,
+   "Human Body": 8,
+   "Ocean and Deep Sea": 7,
+   "Dinosaurs": 1
   }
  },
  "resources": {
-  "shorts": 165,
+  "shorts": 168,
   "documentaries": 15,
-  "runner_hours": 66.0,
+  "runner_hours": 66.7,
   "artifact_gb": 11.1,
   "youtube_uploads_per_day_max": 6,
   "notes": [
