@@ -1,0 +1,667 @@
+{
+ "id": "19-rainforests-wildest-jungles",
+ "engine": "real",
+ "series": "wildlife",
+ "title": "Rainforest: Inside the Wildest Places on Earth",
+ "thumbnail_text": [
+  "INSIDE THE",
+  "RAINFOREST"
+ ],
+ "thumb": [
+  1,
+  0
+ ],
+ "description": "Rivers that flow through the sky, frogs carrying some of the strongest poisons in nature, ants that have farmed for millions of years and an eagle with talons as long as a bear's claws. This documentary uses real footage to explore the rainforests, the richest places for life on land.",
+ "tags": [
+  "rainforest",
+  "amazon rainforest",
+  "jungle",
+  "wildlife",
+  "jaguar",
+  "poison dart frog",
+  "leafcutter ants",
+  "harpy eagle",
+  "sloth",
+  "rafflesia",
+  "flying rivers",
+  "nature documentary",
+  "wildlife documentary",
+  "animals",
+  "science"
+ ],
+ "sources": [
+  "FAO (2020) Global Forest Resources Assessment; Encyclopaedia Britannica: Tropical rainforest; WWF: rainforest biodiversity",
+  "Nobre, A. D. (2014) The Future Climate of Amazonia, scientific assessment report (ARA/INPA); Staal et al. (2018) Forest-rainfall cascades buffer against drought across the Amazon, Nature Climate Change 8",
+  "Smithsonian's National Zoo: Jaguar; Hunt, M. et al. / Christiansen & Wroe (2007) Bite forces and evolutionary adaptations to feeding ecology in carnivores, Ecology 88",
+  "Daly, Myers & Whittaker (1987) Further classification of skin alkaloids from neotropical poison frogs, Toxicon 25; Saporito et al. (2004) Formicine ants: an arthropod source for the pumiliotoxin alkaloids of dendrobatid poison frogs, PNAS 101",
+  "Schultz & Brady (2008) Major evolutionary transitions in ant agriculture, PNAS 105; Hölldobler & Wilson (2011) The Leafcutter Ants: Civilization by Instinct",
+  "The Peregrine Fund: Harpy Eagle (peregrinefund.org); Smithsonian's National Zoo: Harpy Eagle",
+  "Pauli et al. (2014) A syndrome of mutualism reinforces the lifestyle of a sloth, Proc. R. Soc. B 281; Smithsonian Tropical Research Institute: sloths",
+  "Tattersall, Andrade & Abe (2009) Heat exchange from the toco toucan bill reveals a controllable vascular thermal radiator, Science 325; Brightsmith & Muñoz-Najar (2004) Avian geophagy and soil characteristics in southeastern Peru, Biotropica 36",
+  "Currie et al. (1999) Fungus-growing ants use antibiotic-producing bacteria to control garden parasites, Nature 398",
+  "Royal Botanic Gardens, Kew: Rafflesia arnoldii; Encyclopaedia Britannica: Rafflesia",
+  "FAO & FILAC (2021) Forest governance by indigenous and tribal peoples",
+  "Global Forest Watch / University of Maryland: tropical primary forest loss (globalforestwatch.org)"
+ ],
+ "teaser_lines": [
+  "Rainforests cover only about six percent of Earth's land, yet they are home to around half of all the land animals and plants on the planet.",
+  "Scientists estimate that the Amazon rainforest releases around twenty billion tonnes of water into the air every day.",
+  "The golden poison frog of Colombia carries enough toxin to kill about ten people.",
+  "The harpy eagle's rear talons can be as long as a grizzly bear's claws.",
+  "Rafflesia, the largest single flower in the world, can grow about a metre across."
+ ],
+ "chapters": [
+  {
+   "title": "The Richest Places on Earth",
+   "ambience": "forest",
+   "fallback": [
+    "rainforest",
+    "jungle",
+    "amazon rainforest aerial"
+   ],
+   "paragraphs": [
+    {
+     "text": "Rainforests cover only about six percent of Earth's land, yet they are home to around half of all the land animals and plants on the planet.",
+     "media": [
+      "video:rainforest aerial",
+      "video:jungle canopy",
+      "video:amazon rainforest"
+     ],
+     "callout": [
+      "~6% OF LAND",
+      "~½ OF LIFE"
+     ]
+    },
+    {
+     "text": "Rainforests are hot, wet and alive with sound. A single patch of Amazon forest can hold more kinds of trees than the whole of Europe.",
+     "media": [
+      "video:rainforest rain",
+      "video:jungle trees",
+      "video:rainforest mist"
+     ],
+     "callout": [
+      "ALIVE WITH",
+      "SOUND"
+     ]
+    },
+    {
+     "text": "This is a journey into the rainforest, and the extraordinary ways its animals and plants survive. From the treetops to the forest floor, every layer has its own specialists.",
+     "media": [
+      "video:jungle river",
+      "video:rainforest sunlight",
+      "video:tropical forest"
+     ],
+     "callout": [
+      "INTO THE",
+      "RAINFOREST"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Forest in Layers",
+   "ambience": "forest",
+   "fallback": [
+    "rainforest canopy",
+    "jungle floor",
+    "tall trees"
+   ],
+   "paragraphs": [
+    {
+     "text": "A rainforest is built in layers. The tallest trees, called emergents, break through the top of the forest, some reaching more than sixty metres high.",
+     "media": [
+      "video:emergent tree",
+      "video:tall rainforest trees",
+      "video:rainforest aerial"
+     ],
+     "callout": [
+      "60+",
+      "METRES"
+     ]
+    },
+    {
+     "text": "Below them lies the canopy, a dense green roof where most of the forest's life is found. Many animals here are born, feed and die without ever touching the ground.",
+     "media": [
+      "video:rainforest canopy",
+      "video:monkeys canopy",
+      "video:canopy birds"
+     ],
+     "callout": [
+      "LIFE IN",
+      "THE CANOPY"
+     ]
+    },
+    {
+     "text": "By the time sunlight reaches the forest floor, only about two percent of it is left. Down in the gloom, fallen leaves rot away within weeks, quickly recycled by fungi, insects and bacteria.",
+     "media": [
+      "video:rainforest floor",
+      "video:jungle floor leaves",
+      "video:fungi forest"
+     ],
+     "callout": [
+      "ONLY ~2%",
+      "OF THE LIGHT"
+     ]
+    },
+    {
+     "text": "Even the canopy has gardens. Orchids, ferns and bromeliads grow high on the branches, and the water caught in a bromeliad's leaves can become a tiny pond where frogs raise their tadpoles.",
+     "media": [
+      "video:bromeliad",
+      "video:orchid rainforest",
+      "video:epiphytes"
+     ],
+     "callout": [
+      "GARDENS IN",
+      "THE SKY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rivers in the Sky",
+   "ambience": "rain",
+   "fallback": [
+    "rainforest rain",
+    "clouds over forest",
+    "amazon river"
+   ],
+   "paragraphs": [
+    {
+     "text": "Scientists estimate that the Amazon rainforest releases around twenty billion tonnes of water into the air every day.",
+     "media": [
+      "video:rainforest mist",
+      "video:clouds over forest",
+      "video:amazon rainforest aerial"
+     ],
+     "callout": [
+      "20 BILLION",
+      "TONNES A DAY"
+     ]
+    },
+    {
+     "text": "Its trees pull water from the soil and breathe it out through their leaves. A single large tree can release hundreds of litres in a day.",
+     "media": [
+      "video:leaves rain",
+      "video:tree leaves sunlight",
+      "video:rainforest trees"
+     ],
+     "callout": [
+      "BREATHING",
+      "WATER"
+     ]
+    },
+    {
+     "text": "The rising moisture forms vast invisible rivers of vapour, carried by the wind across South America. Some of it falls as rain thousands of kilometres away, watering farms and cities.",
+     "media": [
+      "video:clouds timelapse",
+      "video:rain clouds",
+      "video:amazon river aerial"
+     ],
+     "callout": [
+      "FLYING",
+      "RIVERS"
+     ]
+    },
+    {
+     "text": "In this way, the forest helps make its own rain. Lose too many trees, and the rain itself begins to fail. The Amazon River, fed by that rain, carries about a fifth of all the river water that flows into the world's oceans.",
+     "media": [
+      "video:tropical rain",
+      "video:rain forest",
+      "video:storm clouds"
+     ],
+     "callout": [
+      "THE FOREST",
+      "MAKES RAIN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Jaguar",
+   "ambience": "forest",
+   "fallback": [
+    "jaguar",
+    "big cat",
+    "jungle river"
+   ],
+   "paragraphs": [
+    {
+     "text": "The jaguar is the largest cat in the Americas and the top predator of the rainforest.",
+     "media": [
+      "video:jaguar",
+      "video:jaguar walking",
+      "video:jaguar close up"
+     ],
+     "callout": [
+      "THE TOP",
+      "PREDATOR"
+     ]
+    },
+    {
+     "text": "Jaguars are mostly solitary and hunt by ambush, often at dawn and dusk. Their coats are covered in rosettes, many with a dark spot in the middle, which vanish in the dappled light of the forest.",
+     "media": [
+      "video:jaguar walking",
+      "video:jaguar forest",
+      "video:jaguar resting"
+     ],
+     "callout": [
+      "HIDDEN IN",
+      "THE LIGHT"
+     ]
+    },
+    {
+     "text": "Unlike most cats, jaguars love water. They are strong swimmers and hunt caimans, turtles and fish along the rivers, even cracking through a turtle's shell.",
+     "media": [
+      "video:jaguar swimming",
+      "video:jaguar river",
+      "video:caiman"
+     ],
+     "callout": [
+      "AT HOME",
+      "IN WATER"
+     ]
+    },
+    {
+     "text": "For its size, the jaguar has one of the most powerful bites of any big cat. Instead of going for the throat, a jaguar often kills by biting straight through its prey's skull.",
+     "media": [
+      "video:jaguar",
+      "video:jaguar yawning",
+      "video:jaguar hunting"
+     ],
+     "callout": [
+      "A SKULL-",
+      "CRUSHING BITE"
+     ]
+    },
+    {
+     "text": "Some jaguars are almost entirely black. These black jaguars still have spots, which can be seen when sunlight falls on their fur.",
+     "media": [
+      "video:black jaguar",
+      "video:black panther",
+      "video:jaguar close up"
+     ],
+     "callout": [
+      "BLACK",
+      "JAGUARS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tiny, Bright and Deadly",
+   "ambience": "forest",
+   "fallback": [
+    "poison dart frog",
+    "frog",
+    "rainforest floor"
+   ],
+   "paragraphs": [
+    {
+     "text": "On the forest floor, some of the smallest animals are the most dangerous. Poison dart frogs wear brilliant colours that warn predators to stay away. Their colours range from blue to red to gold, and frogs of one species can look completely different from one valley to the next.",
+     "media": [
+      "video:poison dart frog",
+      "video:blue poison frog",
+      "video:colorful frog"
+     ],
+     "callout": [
+      "A BRIGHT",
+      "WARNING"
+     ]
+    },
+    {
+     "text": "The golden poison frog of Colombia carries enough toxin to kill about ten people. Its poison, batrachotoxin, is one of the most powerful natural toxins known. Some Indigenous hunters have used the poison of these frogs on their blowgun darts.",
+     "media": [
+      "video:golden poison frog",
+      "video:yellow frog",
+      "video:frog rainforest"
+     ],
+     "callout": [
+      "ENOUGH FOR",
+      "10 PEOPLE"
+     ]
+    },
+    {
+     "text": "Yet the frogs do not make the poison themselves. They collect it from the ants, mites and other tiny insects they eat. Frogs raised in captivity on a different diet are harmless.",
+     "media": [
+      "video:poison dart frog",
+      "video:ants macro",
+      "video:frog eating"
+     ],
+     "callout": [
+      "POISON FROM",
+      "THEIR FOOD"
+     ]
+    },
+    {
+     "text": "Many poison frogs are devoted parents. After the eggs hatch, a parent carries the tadpoles on its back, sometimes high into the trees, and drops each one into its own little pool of water.",
+     "media": [
+      "video:poison frog tadpoles",
+      "video:frog carrying tadpoles",
+      "video:bromeliad water"
+     ],
+     "callout": [
+      "DEVOTED",
+      "PARENTS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Farmers of the Forest",
+   "ambience": "forest",
+   "fallback": [
+    "leafcutter ants",
+    "ants",
+    "rainforest floor"
+   ],
+   "paragraphs": [
+    {
+     "text": "Leafcutter ants march through the forest in long lines, each one carrying a piece of leaf many times its own weight.",
+     "media": [
+      "video:leafcutter ants",
+      "video:leaf cutter ants carrying",
+      "video:ants marching"
+     ],
+     "callout": [
+      "MANY TIMES",
+      "THEIR WEIGHT"
+     ]
+    },
+    {
+     "text": "Leafcutter ants do not eat the leaves. Underground, they chew them into a paste and use it to grow a special fungus, which feeds the whole colony.",
+     "media": [
+      "video:leafcutter ants",
+      "video:ant colony",
+      "video:fungus"
+     ],
+     "callout": [
+      "FUNGUS",
+      "FARMERS"
+     ]
+    },
+    {
+     "text": "A single colony can hold millions of ants, in nests that reach several metres underground, with gardeners, guards and waste removers. Ants like these were farming for tens of millions of years before humans planted their first crops. They even protect their gardens with medicine: bacteria living on the ants make natural antibiotics that keep harmful moulds away.",
+     "media": [
+      "video:leafcutter ant nest",
+      "video:ants",
+      "video:ants macro"
+     ],
+     "callout": [
+      "FARMING FOR",
+      "MILLIONS OF YEARS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Harpy Eagle",
+   "ambience": "forest",
+   "fallback": [
+    "harpy eagle",
+    "eagle",
+    "rainforest canopy"
+   ],
+   "paragraphs": [
+    {
+     "text": "High in the canopy hunts one of the most powerful eagles on Earth: the harpy eagle.",
+     "media": [
+      "video:harpy eagle",
+      "video:eagle",
+      "video:rainforest canopy"
+     ],
+     "callout": [
+      "HARPY",
+      "EAGLE"
+     ]
+    },
+    {
+     "text": "The harpy eagle's rear talons can be as long as a grizzly bear's claws. With short, broad wings, it can weave between the trees at speed.",
+     "media": [
+      "video:harpy eagle",
+      "video:eagle talons",
+      "video:eagle flying forest"
+     ],
+     "callout": [
+      "BEAR-SIZED",
+      "TALONS"
+     ]
+    },
+    {
+     "text": "It snatches monkeys and sloths straight from the branches. A pair raises just one chick every two to three years, so every young eagle matters.",
+     "media": [
+      "video:harpy eagle chick",
+      "video:monkey tree",
+      "video:sloth"
+     ],
+     "callout": [
+      "ONE CHICK",
+      "EVERY 2-3 YEARS"
+     ]
+    },
+    {
+     "text": "Its face is ringed with feathers that may help funnel sound to its ears, like an owl's, as it listens for prey moving in the leaves.",
+     "media": [
+      "video:harpy eagle face",
+      "video:harpy eagle close up",
+      "video:eagle"
+     ],
+     "callout": [
+      "LISTENING",
+      "FOR PREY"
+     ]
+    },
+    {
+     "text": "Harpy eagles have become rare in much of their range, because they need huge areas of unbroken forest to survive.",
+     "media": [
+      "video:harpy eagle",
+      "video:rainforest aerial",
+      "video:deforestation"
+     ],
+     "callout": [
+      "NEEDS",
+      "BIG FORESTS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Colours of the Canopy",
+   "ambience": "forest",
+   "fallback": [
+    "toucan",
+    "macaw",
+    "parrots"
+   ],
+   "paragraphs": [
+    {
+     "text": "The canopy is full of colour. The toucan's enormous bill looks heavy, but it is light and partly hollow inside.",
+     "media": [
+      "video:toucan",
+      "video:toucan close up",
+      "video:toucan flying"
+     ],
+     "callout": [
+      "LIGHT AS",
+      "IT LOOKS?"
+     ]
+    },
+    {
+     "text": "The bill also works like a radiator. A toucan can send warm blood into it to shed heat on a hot day, then cut the flow to keep warm at night.",
+     "media": [
+      "video:toucan",
+      "video:toucan bill",
+      "video:toucan eating"
+     ],
+     "callout": [
+      "A BUILT-IN",
+      "RADIATOR"
+     ]
+    },
+    {
+     "text": "In the Peruvian Amazon, hundreds of macaws gather on riverbanks to eat clay. Scientists think the clay gives them salt, which is scarce in a diet of fruit and seeds far from the sea.",
+     "media": [
+      "video:macaws clay lick",
+      "video:macaws",
+      "video:scarlet macaw"
+     ],
+     "callout": [
+      "EATING",
+      "CLAY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Life in the Slow Lane",
+   "ambience": "forest",
+   "fallback": [
+    "sloth",
+    "sloth tree",
+    "rainforest canopy"
+   ],
+   "paragraphs": [
+    {
+     "text": "Sloths survive by doing as little as possible. They move slowly, sleep for long hours and live on leaves that give them very little energy. A sloth can take weeks to digest a single meal. Being slow has an advantage, too: predators that hunt by spotting movement can easily miss them. And in water, sloths are surprisingly good swimmers.",
+     "media": [
+      "video:sloth",
+      "video:sloth hanging",
+      "video:sloth moving"
+     ],
+     "callout": [
+      "SLOW",
+      "BY DESIGN"
+     ]
+    },
+    {
+     "text": "Their fur is a tiny world of its own. Algae grow in it, tinting the sloth green, and moths live there too, along with other insects.",
+     "media": [
+      "video:sloth close up",
+      "video:sloth fur",
+      "video:moth"
+     ],
+     "callout": [
+      "A WALKING",
+      "GARDEN"
+     ]
+    },
+    {
+     "text": "About once a week, a sloth climbs all the way down to the ground to go to the toilet. Moths lay their eggs in its droppings, and when they hatch, the new moths fly up to find a sloth of their own.",
+     "media": [
+      "video:sloth climbing down",
+      "video:sloth tree",
+      "video:moths"
+     ],
+     "callout": [
+      "ONCE",
+      "A WEEK"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Giant Flower",
+   "ambience": "forest",
+   "fallback": [
+    "rafflesia",
+    "jungle flower",
+    "rainforest"
+   ],
+   "paragraphs": [
+    {
+     "text": "In the rainforests of Southeast Asia grows one of the strangest plants of all. Rafflesia, the largest single flower in the world, can grow about a metre across.",
+     "media": [
+      "Rafflesia arnoldii",
+      "Rafflesia flower",
+      "video:rainforest borneo"
+     ],
+     "callout": [
+      "~1 METRE",
+      "ACROSS"
+     ]
+    },
+    {
+     "text": "It has no leaves, no stem and no roots of its own. It lives hidden inside a jungle vine, taking everything it needs from its host.",
+     "media": [
+      "Rafflesia",
+      "video:jungle vine",
+      "video:rainforest vines"
+     ],
+     "callout": [
+      "A HIDDEN",
+      "PARASITE"
+     ]
+    },
+    {
+     "text": "When it finally blooms, it smells like rotting meat. The stench attracts flies, which carry its pollen. After just a few days, the giant flower collapses. It is so rare and unpredictable that botanists can spend years searching for one in bloom.",
+     "media": [
+      "Rafflesia flower",
+      "video:flies",
+      "video:jungle flower"
+     ],
+     "callout": [
+      "IT SMELLS",
+      "LIKE MEAT"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A World Worth Saving",
+   "ambience": "forest",
+   "fallback": [
+    "rainforest aerial",
+    "jungle river",
+    "rainforest"
+   ],
+   "paragraphs": [
+    {
+     "text": "Rainforests are disappearing. Every year, millions of hectares of tropical forest are cut down or burned for farms, cattle and mining.",
+     "media": [
+      "video:deforestation",
+      "video:forest fire",
+      "video:cleared forest aerial"
+     ],
+     "callout": [
+      "DISAPPEARING"
+     ]
+    },
+    {
+     "text": "Losing them means losing animals and plants found nowhere else, many of them not yet discovered. New species of frogs, insects and plants are still being found every year.",
+     "media": [
+      "video:rainforest frog",
+      "video:insect rainforest",
+      "video:jungle plants"
+     ],
+     "callout": [
+      "STILL BEING",
+      "DISCOVERED"
+     ]
+    },
+    {
+     "text": "Indigenous peoples have lived in and cared for rainforests for thousands of years, and studies show that forests on Indigenous lands are often among the best protected.",
+     "media": [
+      "video:amazon river village",
+      "video:rainforest river canoe",
+      "video:rainforest aerial"
+     ],
+     "callout": [
+      "GUARDIANS OF",
+      "THE FOREST"
+     ]
+    },
+    {
+     "text": "These forests store huge amounts of carbon, make rain for whole continents and shelter much of life on land. Protecting them protects us all.",
+     "media": [
+      "video:rainforest aerial",
+      "video:jungle river aerial",
+      "video:rainforest sunset"
+     ],
+     "callout": [
+      "PROTECT",
+      "THE FORESTS"
+     ]
+    }
+   ]
+  }
+ ]
+}
