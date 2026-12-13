@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:05Z",
+ "generated": "2026-12-13T13:15Z",
  "days": 30,
  "items": [
   {
@@ -24,16 +24,6 @@
    "sources": 1
   },
   {
-   "at": "2026-12-13T18:40:00Z",
-   "kind": "short",
-   "id": "011-butterflies-taste-feet",
-   "title": "Butterflies Taste With Their Feet",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
    "at": "2026-12-13T20:40:00Z",
    "kind": "doc-short",
    "id": "d04-1-moment-savanna-predators",
@@ -45,7 +35,17 @@
    "platforms": "Instagram, Facebook"
   },
   {
-   "at": "2026-12-13T22:40:00Z",
+   "at": "2026-12-14T00:40:00Z",
+   "kind": "short",
+   "id": "011-butterflies-taste-feet",
+   "title": "Butterflies Taste With Their Feet",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-14T02:40:00Z",
    "kind": "short",
    "id": "012-oxford-aztecs",
    "title": "Oxford University Is Older Than the Aztecs",
@@ -55,7 +55,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-14T00:40:00Z",
+   "at": "2026-12-14T04:40:00Z",
    "kind": "short",
    "id": "013-lightning-hotter-sun",
    "title": "Lightning Is Hotter Than the Sun",
@@ -63,16 +63,6 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
-  },
-  {
-   "at": "2026-12-14T02:40:00Z",
-   "kind": "short",
-   "id": "014-trees-vs-stars",
-   "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
-   "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
   },
   {
    "at": "2026-12-14T08:30:00Z",
@@ -86,21 +76,21 @@
    "platforms": "Instagram, Facebook"
   },
   {
-   "at": "2026-12-14T15:40:00Z",
+   "at": "2026-12-14T12:40:00Z",
    "kind": "short",
-   "id": "015-flamingo-flamboyance",
-   "title": "A Group of Flamingos Is Called a Flamboyance",
-   "category": "Wildlife and Animals",
+   "id": "014-trees-vs-stars",
+   "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
+   "category": "Space and Astronomy",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
   {
-   "at": "2026-12-14T18:40:00Z",
+   "at": "2026-12-14T15:40:00Z",
    "kind": "short",
-   "id": "016-everest-growing",
-   "title": "Mount Everest Is Still Growing",
-   "category": "Extreme Nature",
+   "id": "015-flamingo-flamboyance",
+   "title": "A Group of Flamingos Is Called a Flamboyance",
+   "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -117,7 +107,17 @@
    "sources": 10
   },
   {
-   "at": "2026-12-14T22:40:00Z",
+   "at": "2026-12-15T00:40:00Z",
+   "kind": "short",
+   "id": "016-everest-growing",
+   "title": "Mount Everest Is Still Growing",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-15T02:40:00Z",
    "kind": "short",
    "id": "017-eiffel-summer",
    "title": "The Eiffel Tower Grows in Summer",
@@ -127,7 +127,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-15T00:40:00Z",
+   "at": "2026-12-15T04:40:00Z",
    "kind": "short",
    "id": "018-saturn-floats",
    "title": "Saturn Would Float in Water",
@@ -137,17 +137,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-15T02:40:00Z",
-   "kind": "short",
-   "id": "019-blue-whale-heart",
-   "title": "A Blue Whale's Heart Is the Size of a Car",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-15T03:55:00Z",
+   "at": "2026-12-15T05:55:00Z",
    "kind": "doc-short",
    "id": "d05-1-moment-planets-real-footage",
    "title": "Jupiter Spins Faster than Any Other Planet",
@@ -156,6 +146,16 @@
    "doc": "05-planets-real-footage",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-15T12:40:00Z",
+   "kind": "short",
+   "id": "019-blue-whale-heart",
+   "title": "A Blue Whale's Heart Is the Size of a Car",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-15T14:10:00Z",
@@ -179,7 +179,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-15T18:40:00Z",
+   "at": "2026-12-16T00:40:00Z",
    "kind": "short",
    "id": "021-tardigrades-space",
    "title": "This Tiny Animal Survived Outer Space",
@@ -189,7 +189,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-15T22:40:00Z",
+   "at": "2026-12-16T02:40:00Z",
    "kind": "short",
    "id": "022-phytoplankton-oxygen",
    "title": "Half Your Oxygen Comes From the Ocean",
@@ -199,7 +199,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-16T00:40:00Z",
+   "at": "2026-12-16T04:40:00Z",
    "kind": "short",
    "id": "023-hummingbird-heart",
    "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
@@ -207,16 +207,6 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
-  },
-  {
-   "at": "2026-12-16T02:40:00Z",
-   "kind": "short",
-   "id": "024-sunlight-8-minutes",
-   "title": "The Sunlight You See Is 8 Minutes Old",
-   "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
   },
   {
    "at": "2026-12-16T08:10:00Z",
@@ -230,6 +220,16 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
+   "at": "2026-12-16T12:40:00Z",
+   "kind": "short",
+   "id": "024-sunlight-8-minutes",
+   "title": "The Sunlight You See Is 8 Minutes Old",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
    "at": "2026-12-16T15:40:00Z",
    "kind": "short",
    "id": "025-mantis-shrimp-punch",
@@ -238,16 +238,6 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
-  },
-  {
-   "at": "2026-12-16T18:40:00Z",
-   "kind": "short",
-   "id": "026-great-wall-myth",
-   "title": "You Can't See the Great Wall From Space",
-   "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
   },
   {
    "at": "2026-12-16T20:10:00Z",
@@ -261,7 +251,17 @@
    "sources": 12
   },
   {
-   "at": "2026-12-16T22:40:00Z",
+   "at": "2026-12-17T00:40:00Z",
+   "kind": "short",
+   "id": "026-great-wall-myth",
+   "title": "You Can't See the Great Wall From Space",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-17T02:40:00Z",
    "kind": "short",
    "id": "027-sloth-breath",
    "title": "Sloths Can Hold Their Breath for 40 Minutes",
@@ -271,7 +271,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-17T00:40:00Z",
+   "at": "2026-12-17T04:40:00Z",
    "kind": "short",
    "id": "028-banana-radioactive",
    "title": "Bananas Are Slightly Radioactive",
@@ -281,17 +281,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-17T02:40:00Z",
-   "kind": "short",
-   "id": "029-stomach-acid-lining",
-   "title": "Your Stomach Makes a New Lining Every Few Days",
-   "category": "Human Body",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-17T03:55:00Z",
+   "at": "2026-12-17T05:55:00Z",
    "kind": "doc-short",
    "id": "d06-1-moment-ocean-apex-predators",
    "title": "How Orcas Really Hunt",
@@ -300,6 +290,16 @@
    "doc": "06-ocean-apex-predators",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-17T12:40:00Z",
+   "kind": "short",
+   "id": "029-stomach-acid-lining",
+   "title": "Your Stomach Makes a New Lining Every Few Days",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-17T14:10:00Z",
@@ -323,7 +323,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-17T18:40:00Z",
+   "at": "2026-12-18T00:40:00Z",
    "kind": "short",
    "id": "031-koala-sleep",
    "title": "Koalas Sleep Up to 20 Hours a Day",
@@ -333,7 +333,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-17T22:40:00Z",
+   "at": "2026-12-18T02:40:00Z",
    "kind": "short",
    "id": "032-goldfish-memory-myth",
    "title": "Goldfish Don't Have 3-Second Memories",
@@ -343,21 +343,11 @@
    "sources": 1
   },
   {
-   "at": "2026-12-18T00:40:00Z",
+   "at": "2026-12-18T04:40:00Z",
    "kind": "short",
    "id": "033-earth-speed",
    "title": "You're Moving 107,000 km/h Right Now",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-18T02:40:00Z",
-   "kind": "short",
-   "id": "034-elephant-ground-hearing",
-   "title": "Elephants Can Hear With Their Feet",
-   "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
@@ -374,21 +364,21 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2026-12-18T15:40:00Z",
+   "at": "2026-12-18T12:40:00Z",
    "kind": "short",
-   "id": "040-frozen-frog",
-   "title": "The Frog That Freezes Solid",
-   "category": "Strange Science Facts",
+   "id": "034-elephant-ground-hearing",
+   "title": "Elephants Can Hear With Their Feet",
+   "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
   },
   {
-   "at": "2026-12-18T18:40:00Z",
+   "at": "2026-12-18T15:40:00Z",
    "kind": "short",
-   "id": "041-axolotl-regeneration",
-   "title": "Axolotls Can Regrow Body Parts",
-   "category": "Human Body",
+   "id": "040-frozen-frog",
+   "title": "The Frog That Freezes Solid",
+   "category": "Strange Science Facts",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
@@ -405,7 +395,17 @@
    "sources": 12
   },
   {
-   "at": "2026-12-18T22:40:00Z",
+   "at": "2026-12-19T00:40:00Z",
+   "kind": "short",
+   "id": "041-axolotl-regeneration",
+   "title": "Axolotls Can Regrow Body Parts",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-19T02:40:00Z",
    "kind": "short",
    "id": "042-electric-eel",
    "title": "A Fish That Makes Its Own Electricity",
@@ -415,7 +415,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T00:40:00Z",
+   "at": "2026-12-19T04:40:00Z",
    "kind": "short",
    "id": "043-chameleon-color",
    "title": "The Truth About Chameleon Colors",
@@ -425,17 +425,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T02:40:00Z",
-   "kind": "short",
-   "id": "044-lyrebird-mimic",
-   "title": "The Bird That Mimics Machines",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-19T03:55:00Z",
+   "at": "2026-12-19T05:55:00Z",
    "kind": "doc-short",
    "id": "d07-1-moment-arctic-survivors",
    "title": "How Arctic Foxes Really Hunt",
@@ -444,6 +434,16 @@
    "doc": "07-arctic-survivors",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-19T12:40:00Z",
+   "kind": "short",
+   "id": "044-lyrebird-mimic",
+   "title": "The Bird That Mimics Machines",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
   },
   {
    "at": "2026-12-19T14:10:00Z",
@@ -467,7 +467,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T18:40:00Z",
+   "at": "2026-12-20T00:40:00Z",
    "kind": "short",
    "id": "046-bone-remodeling",
    "title": "Your Bones Are Constantly Rebuilding",
@@ -477,7 +477,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T22:40:00Z",
+   "at": "2026-12-20T02:40:00Z",
    "kind": "short",
    "id": "047-eye-blind-spot",
    "title": "Why Your Brain Has a Blind Spot",
@@ -487,20 +487,10 @@
    "sources": 1
   },
   {
-   "at": "2026-12-20T00:40:00Z",
+   "at": "2026-12-20T04:40:00Z",
    "kind": "short",
    "id": "048-dna-length",
    "title": "Your DNA Is Surprisingly Long",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-20T02:40:00Z",
-   "kind": "short",
-   "id": "050-mars-blue-sunset",
-   "title": "Mars Has Blue Sunsets",
    "category": "Strange Science Facts",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
@@ -518,21 +508,21 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2026-12-20T15:40:00Z",
+   "at": "2026-12-20T12:40:00Z",
    "kind": "short",
-   "id": "051-diamond-rain",
-   "title": "It May Rain Diamonds on Other Planets",
-   "category": "Space and Astronomy",
+   "id": "050-mars-blue-sunset",
+   "title": "Mars Has Blue Sunsets",
+   "category": "Strange Science Facts",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
   },
   {
-   "at": "2026-12-20T18:40:00Z",
+   "at": "2026-12-20T15:40:00Z",
    "kind": "short",
-   "id": "052-moon-moving-away",
-   "title": "The Moon Is Moving Away",
-   "category": "Strange Science Facts",
+   "id": "051-diamond-rain",
+   "title": "It May Rain Diamonds on Other Planets",
+   "category": "Space and Astronomy",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
@@ -549,7 +539,17 @@
    "sources": 11
   },
   {
-   "at": "2026-12-20T22:40:00Z",
+   "at": "2026-12-21T00:40:00Z",
+   "kind": "short",
+   "id": "052-moon-moving-away",
+   "title": "The Moon Is Moving Away",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-21T02:40:00Z",
    "kind": "short",
    "id": "053-time-dilation",
    "title": "Time Moves Differently in Space",
@@ -559,7 +559,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-21T00:40:00Z",
+   "at": "2026-12-21T04:40:00Z",
    "kind": "short",
    "id": "054-antarctica-desert",
    "title": "Antarctica Is a Desert",
@@ -569,17 +569,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-21T02:40:00Z",
-   "kind": "short",
-   "id": "055-water-triple-point",
-   "title": "Water Can Boil and Freeze Together",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-21T03:55:00Z",
+   "at": "2026-12-21T05:55:00Z",
    "kind": "doc-short",
    "id": "d08-1-moment-volcanoes-earth-on-fire",
    "title": "The Hunga Tonga Volcano in the South Pacific Erupted Underwater",
@@ -588,6 +578,16 @@
    "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-21T12:40:00Z",
+   "kind": "short",
+   "id": "055-water-triple-point",
+   "title": "Water Can Boil and Freeze Together",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
   },
   {
    "at": "2026-12-21T14:10:00Z",
@@ -611,7 +611,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-21T18:40:00Z",
+   "at": "2026-12-22T00:40:00Z",
    "kind": "short",
    "id": "057-roman-concrete",
    "title": "Ancient Romans Made Remarkable Concrete",
@@ -621,7 +621,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-21T22:40:00Z",
+   "at": "2026-12-22T02:40:00Z",
    "kind": "short",
    "id": "058-underground-fungal-networks",
    "title": "Some Trees Share Resources Underground",
@@ -631,21 +631,11 @@
    "sources": 1
   },
   {
-   "at": "2026-12-22T00:40:00Z",
+   "at": "2026-12-22T04:40:00Z",
    "kind": "short",
    "id": "059-bee-waggle-dance",
    "title": "Bees Give Directions by Dancing",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-22T02:40:00Z",
-   "kind": "short",
-   "id": "060-bamboo-growth",
-   "title": "This Plant Can Grow Almost a Meter a Day",
-   "category": "Strange Science Facts",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -662,20 +652,20 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
+   "at": "2026-12-22T12:40:00Z",
+   "kind": "short",
+   "id": "060-bamboo-growth",
+   "title": "This Plant Can Grow Almost a Meter a Day",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
    "at": "2026-12-22T15:40:00Z",
    "kind": "short",
    "id": "061-owl-neck",
    "title": "Owls Can't Move Their Eyes",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-22T18:40:00Z",
-   "kind": "short",
-   "id": "062-platypus-glow",
-   "title": "Platypuses Glow Under UV Light",
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
@@ -693,7 +683,17 @@
    "sources": 12
   },
   {
-   "at": "2026-12-22T22:40:00Z",
+   "at": "2026-12-23T00:40:00Z",
+   "kind": "short",
+   "id": "062-platypus-glow",
+   "title": "Platypuses Glow Under UV Light",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-23T02:40:00Z",
    "kind": "short",
    "id": "063-cats-sweet",
    "title": "Cats Can't Taste Sweet",
@@ -703,7 +703,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-23T00:40:00Z",
+   "at": "2026-12-23T04:40:00Z",
    "kind": "short",
    "id": "064-dolphin-names",
    "title": "Dolphins Have Names",
@@ -713,17 +713,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-23T02:40:00Z",
-   "kind": "short",
-   "id": "065-rats-laugh",
-   "title": "Rats Laugh When You Tickle Them",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-23T03:55:00Z",
+   "at": "2026-12-23T05:55:00Z",
    "kind": "doc-short",
    "id": "d09-1-moment-masters-of-disguise",
    "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
@@ -732,6 +722,16 @@
    "doc": "09-masters-of-disguise",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-23T12:40:00Z",
+   "kind": "short",
+   "id": "065-rats-laugh",
+   "title": "Rats Laugh When You Tickle Them",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-23T14:10:00Z",
@@ -755,7 +755,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-23T18:40:00Z",
+   "at": "2026-12-24T00:40:00Z",
    "kind": "short",
    "id": "067-olympus-mons",
    "title": "The Tallest Volcano in the Solar System",
@@ -765,7 +765,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-23T22:40:00Z",
+   "at": "2026-12-24T02:40:00Z",
    "kind": "short",
    "id": "068-great-red-spot",
    "title": "A Storm Bigger Than Earth",
@@ -775,21 +775,11 @@
    "sources": 1
   },
   {
-   "at": "2026-12-24T00:40:00Z",
+   "at": "2026-12-24T04:40:00Z",
    "kind": "short",
    "id": "069-half-microbe",
    "title": "You're About Half Microbe",
    "category": "Human Body",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-24T02:40:00Z",
-   "kind": "short",
-   "id": "070-glass-myth",
-   "title": "Old Windows Don't Prove Glass Is Liquid",
-   "category": "Strange Science Facts",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
@@ -806,20 +796,20 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
+   "at": "2026-12-24T12:40:00Z",
+   "kind": "short",
+   "id": "070-glass-myth",
+   "title": "Old Windows Don't Prove Glass Is Liquid",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
    "at": "2026-12-24T15:40:00Z",
    "kind": "short",
    "id": "071-bats-flight",
    "title": "The Only Mammals That Truly Fly",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-24T18:40:00Z",
-   "kind": "short",
-   "id": "072-starfish-no-blood",
-   "title": "Starfish Have No Blood",
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
@@ -837,7 +827,17 @@
    "sources": 13
   },
   {
-   "at": "2026-12-24T22:40:00Z",
+   "at": "2026-12-25T00:40:00Z",
+   "kind": "short",
+   "id": "072-starfish-no-blood",
+   "title": "Starfish Have No Blood",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-25T02:40:00Z",
    "kind": "short",
    "id": "073-emperor-penguin-dive",
    "title": "Penguins Dive Deeper Than Submarines Once Did",
@@ -847,7 +847,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-25T00:40:00Z",
+   "at": "2026-12-25T04:40:00Z",
    "kind": "short",
    "id": "074-strawberry-not-berry",
    "title": "Strawberries Aren't Berries",
@@ -857,17 +857,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-25T02:40:00Z",
-   "kind": "short",
-   "id": "075-peregrine-falcon",
-   "title": "The Fastest Animal on Earth",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-25T03:55:00Z",
+   "at": "2026-12-25T05:55:00Z",
    "kind": "doc-short",
    "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
    "title": "Some Hunters Team Up Across Species",
@@ -876,6 +866,16 @@
    "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-25T12:40:00Z",
+   "kind": "short",
+   "id": "075-peregrine-falcon",
+   "title": "The Fastest Animal on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-25T14:10:00Z",
@@ -899,7 +899,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-25T18:40:00Z",
+   "at": "2026-12-26T00:40:00Z",
    "kind": "short",
    "id": "077-boomerang-nebula",
    "title": "The Coldest Place in the Universe",
@@ -909,7 +909,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-25T22:40:00Z",
+   "at": "2026-12-26T02:40:00Z",
    "kind": "short",
    "id": "078-earth-core-heat",
    "title": "Earth's Core Is as Hot as the Sun's Surface",
@@ -919,7 +919,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-26T00:40:00Z",
+   "at": "2026-12-26T04:40:00Z",
    "kind": "short",
    "id": "079-shorter-days",
    "title": "Days Used to Be Shorter",
@@ -927,16 +927,6 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
-  },
-  {
-   "at": "2026-12-26T02:40:00Z",
-   "kind": "short",
-   "id": "080-hippo-sunscreen",
-   "title": "Hippos Make Their Own Sunscreen",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
   },
   {
    "at": "2026-12-26T08:10:00Z",
@@ -950,21 +940,21 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2026-12-26T15:40:00Z",
+   "at": "2026-12-26T12:40:00Z",
    "kind": "short",
-   "id": "081-orca-dialects",
-   "title": "Orca Families Speak Their Own Dialects",
-   "category": "Ocean and Deep Sea",
+   "id": "080-hippo-sunscreen",
+   "title": "Hippos Make Their Own Sunscreen",
+   "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
   {
-   "at": "2026-12-26T18:40:00Z",
+   "at": "2026-12-26T15:40:00Z",
    "kind": "short",
-   "id": "082-turtle-magnetic-map",
-   "title": "Sea Turtles Navigate With Earth's Magnetic Field",
-   "category": "Wildlife and Animals",
+   "id": "081-orca-dialects",
+   "title": "Orca Families Speak Their Own Dialects",
+   "category": "Ocean and Deep Sea",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -981,7 +971,17 @@
    "sources": 14
   },
   {
-   "at": "2026-12-26T22:40:00Z",
+   "at": "2026-12-27T00:40:00Z",
+   "kind": "short",
+   "id": "082-turtle-magnetic-map",
+   "title": "Sea Turtles Navigate With Earth's Magnetic Field",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-27T02:40:00Z",
    "kind": "short",
    "id": "083-arctic-tern-migration",
    "title": "The Bird That Flies to the Moon and Back",
@@ -991,7 +991,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-27T00:40:00Z",
+   "at": "2026-12-27T04:40:00Z",
    "kind": "short",
    "id": "084-humpback-bubble-net",
    "title": "Humpback Whales Hunt With Nets Made of Bubbles",
@@ -1001,17 +1001,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-27T02:40:00Z",
-   "kind": "short",
-   "id": "085-europa-ocean",
-   "title": "This Moon May Hold More Water Than Earth",
-   "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
-  {
-   "at": "2026-12-27T03:55:00Z",
+   "at": "2026-12-27T05:55:00Z",
    "kind": "doc-short",
    "id": "d11-1-moment-wild-weather",
    "title": "Tornadoes Produce the Fastest Winds on Earth's Surface",
@@ -1020,6 +1010,16 @@
    "doc": "11-wild-weather",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-27T12:40:00Z",
+   "kind": "short",
+   "id": "085-europa-ocean",
+   "title": "This Moon May Hold More Water Than Earth",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-27T14:10:00Z",
@@ -1043,7 +1043,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-27T18:40:00Z",
+   "at": "2026-12-28T00:40:00Z",
    "kind": "short",
    "id": "087-aurora-colours",
    "title": "Why Auroras Glow Green and Red",
@@ -1053,7 +1053,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-27T22:40:00Z",
+   "at": "2026-12-28T02:40:00Z",
    "kind": "short",
    "id": "088-glowing-waves",
    "title": "Why Some Beaches Glow Blue at Night",
@@ -1063,7 +1063,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-28T00:40:00Z",
+   "at": "2026-12-28T04:40:00Z",
    "kind": "short",
    "id": "089-sahara-feeds-amazon",
    "title": "The Sahara Desert Fertilises the Amazon",
@@ -1071,16 +1071,6 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
-  },
-  {
-   "at": "2026-12-28T02:40:00Z",
-   "kind": "short",
-   "id": "090-archerfish-spit",
-   "title": "The Fish That Shoots Insects Out of the Air",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
   },
   {
    "at": "2026-12-28T08:10:00Z",
@@ -1094,20 +1084,20 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2026-12-28T15:40:00Z",
+   "at": "2026-12-28T12:40:00Z",
    "kind": "short",
-   "id": "091-camel-hump-fat",
-   "title": "A Camel's Hump Is Full of Fat, Not Water",
+   "id": "090-archerfish-spit",
+   "title": "The Fish That Shoots Insects Out of the Air",
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
   {
-   "at": "2026-12-28T18:40:00Z",
+   "at": "2026-12-28T15:40:00Z",
    "kind": "short",
-   "id": "092-sea-otter-fur",
-   "title": "Sea Otters Have the Densest Fur of Any Animal",
+   "id": "091-camel-hump-fat",
+   "title": "A Camel's Hump Is Full of Fat, Not Water",
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
@@ -1125,7 +1115,17 @@
    "sources": 14
   },
   {
-   "at": "2026-12-28T22:40:00Z",
+   "at": "2026-12-29T00:40:00Z",
+   "kind": "short",
+   "id": "092-sea-otter-fur",
+   "title": "Sea Otters Have the Densest Fur of Any Animal",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
+  },
+  {
+   "at": "2026-12-29T02:40:00Z",
    "kind": "short",
    "id": "093-owl-silent-flight",
    "title": "How Owls Fly in Total Silence",
@@ -1135,7 +1135,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-29T00:40:00Z",
+   "at": "2026-12-29T04:40:00Z",
    "kind": "short",
    "id": "094-penguin-pebbles",
    "title": "Some Penguins Propose With Pebbles",
@@ -1145,17 +1145,7 @@
    "sources": 3
   },
   {
-   "at": "2026-12-29T02:40:00Z",
-   "kind": "short",
-   "id": "095-ostrich-eye-brain",
-   "title": "An Ostrich's Eye Is Bigger Than Its Brain",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-29T03:55:00Z",
+   "at": "2026-12-29T05:55:00Z",
    "kind": "doc-short",
    "id": "d12-1-moment-great-migrations",
    "title": "Wildebeest Are Chasing Fresh Grass",
@@ -1164,6 +1154,16 @@
    "doc": "12-great-migrations",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-29T12:40:00Z",
+   "kind": "short",
+   "id": "095-ostrich-eye-brain",
+   "title": "An Ostrich's Eye Is Bigger Than Its Brain",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2026-12-29T14:10:00Z",
@@ -1187,7 +1187,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-29T18:40:00Z",
+   "at": "2026-12-30T00:40:00Z",
    "kind": "short",
    "id": "097-woodpecker-tongue",
    "title": "A Woodpecker's Tongue Wraps Around Its Skull",
@@ -1197,7 +1197,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-29T22:40:00Z",
+   "at": "2026-12-30T02:40:00Z",
    "kind": "short",
    "id": "098-lightning-every-second",
    "title": "Lightning Flashes About 44 Times Every Second",
@@ -1207,7 +1207,7 @@
    "sources": 3
   },
   {
-   "at": "2026-12-30T00:40:00Z",
+   "at": "2026-12-30T04:40:00Z",
    "kind": "short",
    "id": "099-jellyfish-older-dinosaurs",
    "title": "Jellyfish Are Older Than Dinosaurs",
@@ -1215,16 +1215,6 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
-  },
-  {
-   "at": "2026-12-30T02:40:00Z",
-   "kind": "short",
-   "id": "100-mariana-pressure",
-   "title": "The Crushing Pressure at the Bottom of the Ocean",
-   "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
   },
   {
    "at": "2026-12-30T08:10:00Z",
@@ -1238,21 +1228,21 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2026-12-30T15:40:00Z",
+   "at": "2026-12-30T12:40:00Z",
    "kind": "short",
-   "id": "101-great-barrier-reef",
-   "title": "The Largest Structure Built by Living Things",
+   "id": "100-mariana-pressure",
+   "title": "The Crushing Pressure at the Bottom of the Ocean",
    "category": "Ocean and Deep Sea",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
   {
-   "at": "2026-12-30T18:40:00Z",
+   "at": "2026-12-30T15:40:00Z",
    "kind": "short",
-   "id": "102-saturn-rings-thin",
-   "title": "Saturn's Rings Are Thinner Than a Building",
-   "category": "Space and Astronomy",
+   "id": "101-great-barrier-reef",
+   "title": "The Largest Structure Built by Living Things",
+   "category": "Ocean and Deep Sea",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1269,7 +1259,17 @@
    "sources": 12
   },
   {
-   "at": "2026-12-30T22:40:00Z",
+   "at": "2026-12-31T00:40:00Z",
+   "kind": "short",
+   "id": "102-saturn-rings-thin",
+   "title": "Saturn's Rings Are Thinner Than a Building",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-31T02:40:00Z",
    "kind": "short",
    "id": "103-iss-16-sunrises",
    "title": "Astronauts See 16 Sunrises Every Day",
@@ -1279,7 +1279,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-31T00:40:00Z",
+   "at": "2026-12-31T04:40:00Z",
    "kind": "short",
    "id": "104-red-blood-cells",
    "title": "Your Body Makes Millions of Blood Cells Every Second",
@@ -1289,17 +1289,7 @@
    "sources": 3
   },
   {
-   "at": "2026-12-31T02:40:00Z",
-   "kind": "short",
-   "id": "105-death-valley-heat",
-   "title": "The Hottest Place Ever Measured on Earth",
-   "category": "Extreme Nature",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
-  {
-   "at": "2026-12-31T03:55:00Z",
+   "at": "2026-12-31T05:55:00Z",
    "kind": "doc-short",
    "id": "d13-1-moment-the-moon",
    "title": "Between 1969 and 1972, Twelve Astronauts Walked on the Moon",
@@ -1308,6 +1298,16 @@
    "doc": "13-the-moon",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-31T12:40:00Z",
+   "kind": "short",
+   "id": "105-death-valley-heat",
+   "title": "The Hottest Place Ever Measured on Earth",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2026-12-31T14:10:00Z",
@@ -1331,7 +1331,7 @@
    "sources": 3
   },
   {
-   "at": "2026-12-31T18:40:00Z",
+   "at": "2027-01-01T00:40:00Z",
    "kind": "short",
    "id": "107-penicillin-accident",
    "title": "The Accident That Saved Millions of Lives",
@@ -1341,7 +1341,7 @@
    "sources": 3
   },
   {
-   "at": "2026-12-31T22:40:00Z",
+   "at": "2027-01-01T02:40:00Z",
    "kind": "short",
    "id": "108-bees-air-conditioning",
    "title": "Honeybees Air-Condition Their Hive",
@@ -1351,7 +1351,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-01T00:40:00Z",
+   "at": "2027-01-01T04:40:00Z",
    "kind": "short",
    "id": "109-trex-stegosaurus-time",
    "title": "T. rex Lived Closer to Us Than to Stegosaurus",
@@ -1359,15 +1359,6 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
-  },
-  {
-   "at": "2027-01-01T02:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-01T08:10:00Z",
@@ -1381,7 +1372,7 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2027-01-01T15:40:00Z",
+   "at": "2027-01-01T12:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1390,7 +1381,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-01T18:40:00Z",
+   "at": "2027-01-01T15:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1408,15 +1399,6 @@
    "platforms": "YouTube",
    "minutes": 8.5,
    "sources": 13
-  },
-  {
-   "at": "2027-01-01T22:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-02T00:40:00Z",
@@ -1437,7 +1419,16 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-02T03:55:00Z",
+   "at": "2027-01-02T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-02T05:55:00Z",
    "kind": "doc-short",
    "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
    "title": "Young Tyrannosaurs Grew Fast",
@@ -1446,6 +1437,15 @@
    "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2027-01-02T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-02T14:10:00Z",
@@ -1460,24 +1460,6 @@
   },
   {
    "at": "2027-01-02T15:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-02T18:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-02T22:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1504,6 +1486,15 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
+   "at": "2027-01-03T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
    "at": "2027-01-03T08:10:00Z",
    "kind": "doc-short",
    "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
@@ -1515,7 +1506,7 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2027-01-03T15:40:00Z",
+   "at": "2027-01-03T12:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1524,7 +1515,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-03T18:40:00Z",
+   "at": "2027-01-03T15:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1542,15 +1533,6 @@
    "platforms": "YouTube",
    "minutes": 8.3,
    "sources": 12
-  },
-  {
-   "at": "2027-01-03T22:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-04T00:40:00Z",
@@ -1571,7 +1553,16 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-04T03:55:00Z",
+   "at": "2027-01-04T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T05:55:00Z",
    "kind": "doc-short",
    "id": "d15-1-moment-human-body-incredible-machine",
    "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
@@ -1580,6 +1571,15 @@
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2027-01-04T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-04T14:10:00Z",
@@ -1594,24 +1594,6 @@
   },
   {
    "at": "2027-01-04T15:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-04T18:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-04T22:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1638,6 +1620,15 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
+   "at": "2027-01-05T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
    "at": "2027-01-05T08:10:00Z",
    "kind": "doc-short",
    "id": "d15-3-teaser-human-body-incredible-machine",
@@ -1649,7 +1640,7 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2027-01-05T15:40:00Z",
+   "at": "2027-01-05T12:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1658,7 +1649,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-05T18:40:00Z",
+   "at": "2027-01-05T15:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1674,15 +1665,6 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
-  },
-  {
-   "at": "2027-01-05T22:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-06T00:40:00Z",
@@ -1703,25 +1685,25 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
+   "at": "2027-01-06T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-06T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
    "at": "2027-01-06T15:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-06T18:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-06T22:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1748,7 +1730,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-07T15:40:00Z",
+   "at": "2027-01-07T04:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1757,7 +1739,16 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-07T18:40:00Z",
+   "at": "2027-01-07T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-07T15:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1773,15 +1764,6 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
-  },
-  {
-   "at": "2027-01-07T22:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-08T00:40:00Z",
@@ -1802,25 +1784,25 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
+   "at": "2027-01-08T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-08T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
    "at": "2027-01-08T15:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-08T18:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-08T22:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1847,7 +1829,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-09T15:40:00Z",
+   "at": "2027-01-09T04:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1856,7 +1838,16 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-09T18:40:00Z",
+   "at": "2027-01-09T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-09T15:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1872,15 +1863,6 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
-  },
-  {
-   "at": "2027-01-09T22:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-10T00:40:00Z",
@@ -1901,25 +1883,25 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
+   "at": "2027-01-10T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-10T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
    "at": "2027-01-10T15:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-10T18:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-10T22:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1946,7 +1928,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-11T15:40:00Z",
+   "at": "2027-01-11T04:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1955,7 +1937,16 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-11T18:40:00Z",
+   "at": "2027-01-11T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-11T15:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -1973,15 +1964,6 @@
    "platforms": "YouTube"
   },
   {
-   "at": "2027-01-11T22:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
    "at": "2027-01-12T00:40:00Z",
    "kind": "short",
    "id": null,
@@ -1992,6 +1974,24 @@
   },
   {
    "at": "2027-01-12T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-12T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-12T12:40:00Z",
    "kind": "short",
    "id": null,
    "title": "— script needed —",
@@ -2018,7 +2018,7 @@
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 56,
   "documentary_scripts_needed": 4,
-  "first_gap": "2027-01-01 02:40 UTC",
+  "first_gap": "2027-01-01 12:40 UTC",
   "categories": {
    "Wildlife and Animals": 51,
    "Strange Science Facts": 27,

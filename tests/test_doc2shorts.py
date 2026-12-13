@@ -76,7 +76,7 @@ def test_release_times_avoid_regular_slots():
     times = d.release_times(rel, sc, cfg, now=rel)
     assert len(times) == 3 and times == sorted(times)
     for t, h in zip(times, cfg["offsets_hours"]):
-        assert abs((t - rel).total_seconds() / 3600 - h) <= 3
+        assert abs((t - rel).total_seconds() / 3600 - h) <= 5     # night slots are 2 h apart: the nearest clear time can be ~4 h off
     points, _ = d.busy_times(sc, times[1])
     for t in times:
         assert all(abs(t - p) >= dt.timedelta(minutes=cfg["min_gap_minutes"]) for p in d.busy_times(sc, t)[0])
