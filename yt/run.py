@@ -52,7 +52,28 @@ def is_repeat(path):
         ow = _words(o.get("title", ""))
         if len(mw & ow) >= 2 and len(mw & ow) / min(len(mw), len(ow)) >= 0.6:
             return True
+        # same fact under another title ("An Octopus Has 3 Hearts" / "The Animal With Three Hearts")
+        a, b = _story_words(me), _story_words(o)
+        if len(a) > 8 and len(b) > 8 and len(a & b) / min(len(a), len(b)) >= 0.45:
+            return True
     return False
+
+
+_SW = set("the a an of and to in is are it its that this for on with as at by be can you your from or more than "
+          "about their they them has have was were but not one so which what how why just like even only into when "
+          "would could there these those also some most".split())
+
+
+def _story_words(script):
+    """Content words of a script's narration (beats or narration field), CTA removed, plurals folded."""
+    t = " ".join(b.get("text", "") for b in script.get("beats", []))
+    n = script.get("narration")
+    if isinstance(n, list):
+        t += " " + " ".join(x if isinstance(x, str) else x.get("text", "") for x in n)
+    elif isinstance(n, str):
+        t += " " + n
+    t = re.sub(r"(follow|subscribe)[^.]*\.", "", t.lower())
+    return {w.rstrip("s") for w in re.findall(r"[a-z]{3,}", t) if w not in _SW}
 
 
 def next_script(script_id=None):

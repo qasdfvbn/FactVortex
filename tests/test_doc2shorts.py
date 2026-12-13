@@ -142,3 +142,16 @@ def test_every_planned_short_is_long_enough():
         for n, p in enumerate(d.plan(doc), 1):
             s = d.to_script(doc, p, n, "AAAAAAAAAAA")
             assert sum(len(b["text"].split()) for b in s["beats"]) >= 50, (f, p["kind"])
+
+
+def test_same_fact_under_another_title_is_a_repeat(tmp_path, monkeypatch):
+    import shutil
+    from yt import run
+    done = tmp_path / "done"; done.mkdir()
+    shutil.copy("content/done/002-octopus-hearts.json", done)
+    monkeypatch.setattr(run, "DONE", done)
+    assert run.is_repeat(Path("content/done/035-octopus-three-hearts.json"))
+    for f in ["content/queue/092-sea-otter-fur.json", "content/queue/099-jellyfish-older-dinosaurs.json"]:
+        shutil.copy("content/done/009-sea-otters-hands.json", done)
+        shutil.copy("content/done/036-jellyfish-no-brain.json", done)
+        assert not run.is_repeat(Path(f)), f
