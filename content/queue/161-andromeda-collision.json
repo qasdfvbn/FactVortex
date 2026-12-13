@@ -1,0 +1,51 @@
+{
+ "id": "161-andromeda-collision",
+ "title": "Our Galaxy Is on a Collision Course",
+ "thumbnail_text": [
+  "GALAXIES",
+  "COLLIDING"
+ ],
+ "beats": [
+  {
+   "text": "Our galaxy is heading for a collision with Andromeda.",
+   "keyword": "COLLISION COURSE"
+  },
+  {
+   "text": "The two are approaching each other at about one hundred and ten kilometres per second.",
+   "keyword": "110 KM/S"
+  },
+  {
+   "text": "They may meet in roughly four to five billion years.",
+   "keyword": "~4.5 BILLION YEARS"
+  },
+  {
+   "text": "But stars are so far apart that they almost never hit each other.",
+   "keyword": "NO CRASHES"
+  },
+  {
+   "text": "Recent studies suggest the merger isn't guaranteed at all. Follow for one strange fact a day.",
+   "keyword": "NOT CERTAIN"
+  }
+ ],
+ "description": "Andromeda (M31) approaches the Milky Way at ~110 km/s. Van der Marel et al. (2012, 2019) predicted a merger in ~4.5 billion years; Sawala et al. (2025) found only about a 50% chance of merger within 10 billion years. Stellar collisions would be extremely rare.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "astronomy",
+  "galaxies",
+  "universe",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "van der Marel et al. (2012) The M31 velocity vector III, The Astrophysical Journal 753",
+  "Sawala et al. (2025) No certainty of a Milky Way-Andromeda collision, Nature Astronomy"
+ ],
+ "media": [
+  "nasa:Andromeda galaxy",
+  "nasa:Milky Way",
+  "milky way night sky",
+  "nasa:galaxy collision",
+  "nasa:spiral galaxy",
+  "nasa:galaxies"
+ ]
+}

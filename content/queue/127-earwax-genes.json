@@ -1,0 +1,51 @@
+{
+ "id": "127-earwax-genes",
+ "title": "Your Earwax Type Is in Your Genes",
+ "thumbnail_text": [
+  "WET OR",
+  "DRY?"
+ ],
+ "beats": [
+  {
+   "text": "Your earwax is either wet or dry. And it's in your genes.",
+   "keyword": "WET OR DRY"
+  },
+  {
+   "text": "Most people of European and African ancestry have wet, sticky earwax.",
+   "keyword": "WET"
+  },
+  {
+   "text": "Many people in East Asia have dry, flaky earwax.",
+   "keyword": "DRY"
+  },
+  {
+   "text": "Here's why: it comes down to one single letter change in one gene, called ABCC11.",
+   "keyword": "ONE GENE"
+  },
+  {
+   "text": "The same gene even affects how much your armpits smell. Follow for one strange fact a day.",
+   "keyword": "AND SMELL"
+  }
+ ],
+ "description": "Earwax type is determined by a single-nucleotide polymorphism (538G>A) in ABCC11; the dry type is common in East Asia and rare in European and African populations (Yoshiura et al. 2006). The same variant reduces underarm odour (Martin et al. 2010).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "body",
+  "biology",
+  "genetics",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Yoshiura et al. (2006) A SNP in the ABCC11 gene is the determinant of human earwax type, Nature Genetics 38",
+  "Martin et al. (2010) Journal of Investigative Dermatology 130"
+ ],
+ "media": [
+  "ear close up",
+  "human ear",
+  "dna",
+  "laboratory",
+  "people crowd",
+  "cotton swab"
+ ]
+}

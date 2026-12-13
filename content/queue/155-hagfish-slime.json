@@ -1,0 +1,52 @@
+{
+ "id": "155-hagfish-slime",
+ "title": "When a Shark Bites a Hagfish, Its Mouth Fills With Slime",
+ "thumbnail_text": [
+  "SLIME",
+  "DEFENCE"
+ ],
+ "beats": [
+  {
+   "text": "When a shark bites a hagfish, its mouth fills with slime.",
+   "keyword": "SLIME ATTACK"
+  },
+  {
+   "text": "In less than half a second, the hagfish releases slime that expands in the water.",
+   "keyword": "HALF A SECOND"
+  },
+  {
+   "text": "One hagfish can make litres of it, clogging a predator's gills.",
+   "keyword": "LITRES"
+  },
+  {
+   "text": "Here's the secret: the slime is full of tiny threads, finer than a human hair, yet very strong.",
+   "keyword": "STRONG THREADS"
+  },
+  {
+   "text": "The predator spits it out, and the hagfish slips away. Follow for one strange fact a day.",
+   "keyword": "ESCAPE"
+  }
+ ],
+ "description": "Hagfish release slime from glands that expands rapidly (within ~0.4 s) when mixed with seawater, forming litres of gel reinforced by protein threads; videos show sharks and other fish gagging and releasing hagfish (Zintzen et al. 2011).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "survival",
+  "fish",
+  "ocean",
+  "adaptation",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Zintzen et al. (2011) Hagfish predatory behaviour and slime defence mechanism, Scientific Reports 1",
+  "Fudge et al. (2005) Journal of Experimental Biology 208"
+ ],
+ "media": [
+  "hagfish",
+  "deep sea fish",
+  "slime",
+  "shark underwater",
+  "ocean floor",
+  "eel underwater"
+ ],
+ "category": "Animal Survival"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "160-betelgeuse",
+ "title": "A Star So Big It Would Swallow Mars",
+ "thumbnail_text": [
+  "A GIANT",
+  "STAR"
+ ],
+ "beats": [
+  {
+   "text": "If this star replaced our Sun, it would swallow Mars.",
+   "keyword": "SWALLOW MARS"
+  },
+  {
+   "text": "Betelgeuse, the red star in Orion's shoulder, is a supergiant.",
+   "keyword": "BETELGEUSE"
+  },
+  {
+   "text": "It's roughly seven hundred times wider than the Sun.",
+   "keyword": "~700× THE SUN"
+  },
+  {
+   "text": "Here's the drama: it's near the end of its life and will one day explode as a supernova.",
+   "keyword": "SUPERNOVA"
+  },
+  {
+   "text": "For a while, it may shine as brightly as the half Moon in our sky. Follow for one strange fact a day.",
+   "keyword": "MOON-BRIGHT"
+  }
+ ],
+ "description": "Betelgeuse (α Orionis), a red supergiant about 550-700 light years away, has a radius of roughly 700-1,000 times the Sun's; placed at the Sun, its surface would extend past Mars's orbit. It will end as a supernova, possibly within ~100,000 years, briefly rivalling the half Moon.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "astronomy",
+  "stars",
+  "universe",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Joyce et al. (2020) Standing on the shoulders of giants: new mass and distance estimates for Betelgeuse, The Astrophysical Journal 902",
+  "NASA: Hubble finds that Betelgeuse's mysterious dimming is due to a traumatic outburst (2020)"
+ ],
+ "media": [
+  "orion constellation",
+  "night sky stars",
+  "nasa:Betelgeuse",
+  "nasa:red giant star",
+  "nasa:supernova",
+  "stars timelapse"
+ ]
+}

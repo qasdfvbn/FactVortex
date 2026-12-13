@@ -44,6 +44,10 @@ jobs:
       go: ${{ steps.g.outputs.go }}
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/cache@v5     # the free CLIP model of the shot check (yt/shotcheck.py), ~150 MB
+        with:
+          path: ~/.cache/shotcheck
+          key: shotcheck-clip-b32-q
       - id: g
         run: |
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['shorts']).lower())")
@@ -55,6 +59,10 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/cache@v5     # the free CLIP model of the shot check (yt/shotcheck.py), ~150 MB
+        with:
+          path: ~/.cache/shotcheck
+          key: shotcheck-clip-b32-q
       - uses: actions/cache@v5
         with:
           path: .cache/pixabay

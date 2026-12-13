@@ -413,6 +413,17 @@ def subject_of(term):
     return subj
 
 
+def checkable_subject(query):
+    """The animal a shot must visibly show (for the frame check), or None for non-animal subjects."""
+    if query.startswith("nasa:"):
+        return None
+    sp = subject_of(query)
+    last = sp.split()[-1] if sp else ""
+    if sp in SPECIES.values() or last in ANIMALS:
+        return sp[:-1] if sp.endswith("s") and sp[:-1] in ANIMALS else sp
+    return None
+
+
 def blocked_clips():
     """Clip ids rejected after a visual review (wrong subject in frame, burned-in logos...), never used again.
     content/footage_blocklist.json: {"pixabay": {"<id>": "reason"}, "urls": {"<url>": "reason"}}."""
@@ -599,7 +610,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
             raw.unlink()
             return False
         from PIL import Image
-        why, dark = "", {}
+        why, dark, ims = "", {}, []
         for i, at in enumerate((0.2, 0.5, 0.8)):
             frame = dest.with_suffix(f".probe{i}.jpg")
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * at:.2f}", "-i", str(raw), "-frames:v", "1",
@@ -608,6 +619,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 why = "no frame"
                 break
             im = Image.open(frame).convert("RGB")
+            ims.append(im)
             dark[at] = _dark_fraction(im)
             why = _looks_bad(im) or ("flat graphics (cartoon/animation)" if _frame_stats(frame) else "")
             if i == 1 and not why:
@@ -618,6 +630,13 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 break
         if not why and min(dark.values()) > 0.95:
             why = "almost entirely black"
+        if not why and c.get("_subject"):
+            # the frames must show the animal the narration names (a cheetah clip showing a warthog)
+            from . import shotcheck
+            ok, note = shotcheck.check(ims, c["_subject"])
+            print(f"[shotcheck] {c['title'][:40]}: {'pass' if ok else 'not checked' if ok is None else 'FAIL'} ({note})")
+            if ok is False:
+                why = f"does not show a {c['_subject']} ({note})"
         if why:
             print(f"[media] skip clip {c['title'][:40]}: {why}")
             raw.unlink()
@@ -964,6 +983,7 @@ def make_scenes(script, folder: Path):
             n = len(picks)
             if want_video:
                 dest = folder / f"shot_{n:02d}.mp4"
+                c["_subject"] = checkable_subject(q)
                 ok = download_video(c, dest, min_seconds=4.0)
                 if ok:
                     dest.with_name(dest.name + ".json").write_text(json.dumps(shot_meta(c, dest)))

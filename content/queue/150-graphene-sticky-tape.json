@@ -1,0 +1,52 @@
+{
+ "id": "150-graphene-sticky-tape",
+ "title": "A Nobel Prize Discovery Made With Sticky Tape",
+ "thumbnail_text": [
+  "STICKY TAPE",
+  "NOBEL PRIZE"
+ ],
+ "beats": [
+  {
+   "text": "A Nobel Prize discovery was made with sticky tape.",
+   "keyword": "STICKY TAPE"
+  },
+  {
+   "text": "In 2004, two scientists used tape to peel thinner and thinner flakes from pencil graphite.",
+   "keyword": "PENCIL LEAD"
+  },
+  {
+   "text": "They ended up with a sheet of carbon just one atom thick, called graphene.",
+   "keyword": "ONE ATOM THICK"
+  },
+  {
+   "text": "Here's the surprise: graphene is around two hundred times stronger than steel of the same thickness.",
+   "keyword": "BEATS STEEL"
+  },
+  {
+   "text": "The discovery won the Nobel Prize in Physics in 2010. Follow for one strange fact a day.",
+   "keyword": "NOBEL 2010"
+  }
+ ],
+ "description": "Andre Geim and Konstantin Novoselov (Manchester) isolated graphene in 2004 by repeatedly cleaving graphite with adhesive tape, earning the 2010 Nobel Prize in Physics. Graphene's intrinsic strength (Lee et al. 2008) is often described as ~200 times that of steel.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "discovery",
+  "physics",
+  "chemistry",
+  "research",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Novoselov et al. (2004) Electric field effect in atomically thin carbon films, Science 306",
+  "Nobel Prize in Physics 2010 (nobelprize.org)"
+ ],
+ "media": [
+  "sticky tape",
+  "pencil",
+  "graphite",
+  "laboratory",
+  "atoms structure",
+  "microscope"
+ ],
+ "category": "Extraordinary Scientific Discoveries"
+}

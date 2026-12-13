@@ -1,0 +1,51 @@
+{
+ "id": "130-upside-down-eyes",
+ "title": "Your Eyes See the World Upside Down",
+ "thumbnail_text": [
+  "YOUR EYES SEE",
+  "UPSIDE DOWN"
+ ],
+ "beats": [
+  {
+   "text": "The image in your eye is upside down.",
+   "keyword": "UPSIDE DOWN"
+  },
+  {
+   "text": "Your eye's lens works like a camera lens, flipping the picture as it lands on the back of the eye.",
+   "keyword": "LIKE A CAMERA"
+  },
+  {
+   "text": "Your brain turns it all back the right way.",
+   "keyword": "BRAIN FLIPS IT"
+  },
+  {
+   "text": "Here's the wild part: in the 1890s, a scientist wore glasses that flipped his view. After a few days, the world began to feel normal.",
+   "keyword": "FLIPPED GLASSES"
+  },
+  {
+   "text": "What you see is your brain's version of the world. Follow for one strange fact a day.",
+   "keyword": "YOUR BRAIN'S VIEW"
+  }
+ ],
+ "description": "The cornea and lens form an inverted image on the retina; the brain interprets it so the world appears upright. George Stratton (1896-97) wore inverting lenses for days and gradually adapted.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "brain",
+  "anatomy",
+  "biology",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Stratton, G. M. (1897) Vision without inversion of the retinal image, Psychological Review 4",
+  "Encyclopaedia Britannica: human eye, image formation"
+ ],
+ "media": [
+  "eye close up",
+  "human eye",
+  "camera lens",
+  "eye iris macro",
+  "vintage glasses",
+  "brain"
+ ]
+}

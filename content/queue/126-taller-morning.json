@@ -1,0 +1,51 @@
+{
+ "id": "126-taller-morning",
+ "title": "You Are Taller in the Morning",
+ "thumbnail_text": [
+  "TALLER IN",
+  "THE MORNING"
+ ],
+ "beats": [
+  {
+   "text": "You're about a centimetre taller in the morning.",
+   "keyword": "+1 CM"
+  },
+  {
+   "text": "Between the bones of your spine are soft discs, a bit like cushions.",
+   "keyword": "SPINE DISCS"
+  },
+  {
+   "text": "During the day, gravity squeezes water out of them, and you slowly shrink.",
+   "keyword": "SQUEEZED"
+  },
+  {
+   "text": "But at night, lying down, they soak it back up.",
+   "keyword": "REFILLED"
+  },
+  {
+   "text": "Astronauts in space can grow several centimetres taller for the same reason. Follow for one strange fact a day.",
+   "keyword": "ASTRONAUTS"
+  }
+ ],
+ "description": "Intervertebral discs lose fluid under load during the day; people lose around 1% of height (often ~1-2 cm) between morning and evening (Reilly et al. 1984). In microgravity, astronauts' spines lengthen by up to ~3% (NASA).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "body",
+  "anatomy",
+  "biology",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Reilly, Tyrrell & Troup (1984) Circadian variation in human stature, Chronobiology International 1",
+  "NASA: Astronauts grow taller in space"
+ ],
+ "media": [
+  "person waking up",
+  "stretching morning",
+  "spine model",
+  "height measure",
+  "nasa:astronaut ISS",
+  "morning bedroom"
+ ]
+}

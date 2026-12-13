@@ -1,0 +1,51 @@
+{
+ "id": "140-chimborazo",
+ "title": "Everest Isn't the Closest Point to Space",
+ "thumbnail_text": [
+  "NOT",
+  "EVEREST"
+ ],
+ "beats": [
+  {
+   "text": "The point on Earth farthest from its centre isn't Everest.",
+   "keyword": "NOT EVEREST"
+  },
+  {
+   "text": "It's Mount Chimborazo, a volcano in Ecuador.",
+   "keyword": "CHIMBORAZO"
+  },
+  {
+   "text": "Earth bulges at the equator, because it spins.",
+   "keyword": "THE BULGE"
+  },
+  {
+   "text": "So Chimborazo's peak, close to the equator, sits about two kilometres farther from Earth's centre than Everest's.",
+   "keyword": "+2 KM"
+  },
+  {
+   "text": "Everest is still the highest above sea level. Follow for one strange fact a day.",
+   "keyword": "STILL HIGHEST"
+  }
+ ],
+ "description": "Earth is an oblate spheroid, bulging at the equator. The summit of Chimborazo (Ecuador, 1°S, 6,263 m) is about 6,384 km from Earth's centre, roughly 2 km farther than Everest's summit (8,849 m above sea level, 28°N).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "extreme nature",
+  "earth",
+  "geology",
+  "mountains",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Ocean Service: What is the highest point on Earth as measured from Earth's center?",
+  "Instituto Geográfico Militar Ecuador (2016) Chimborazo survey"
+ ],
+ "media": [
+  "chimborazo volcano",
+  "andes volcano",
+  "mount everest",
+  "snowy volcano peak",
+  "nasa:Earth",
+  "mountain summit"
+ ]
+}

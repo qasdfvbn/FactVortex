@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:26Z",
+ "generated": "2026-12-13T14:38Z",
  "days": 30,
  "items": [
   {
@@ -32,7 +32,7 @@
    "status": "Scheduled",
    "doc": "04-savanna-predators",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-14T00:40:00Z",
@@ -73,7 +73,7 @@
    "status": "Scheduled",
    "doc": "04-savanna-predators",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-14T12:40:00Z",
@@ -96,7 +96,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-14T20:10:00Z",
+   "at": "2026-12-15T00:10:00Z",
    "kind": "documentary",
    "id": "05-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images",
@@ -137,7 +137,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-15T05:55:00Z",
+   "at": "2026-12-15T06:10:00Z",
    "kind": "doc-short",
    "id": "d05-1-moment-planets-real-footage",
    "title": "Jupiter Spins Faster than Any Other Planet",
@@ -145,7 +145,7 @@
    "status": "Planned",
    "doc": "05-planets-real-footage",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-15T12:40:00Z",
@@ -158,17 +158,6 @@
    "sources": 2
   },
   {
-   "at": "2026-12-15T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d05-2-fact-planets-real-footage",
-   "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
-   "category": "Space and Astronomy",
-   "status": "Planned",
-   "doc": "05-planets-real-footage",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-15T15:40:00Z",
    "kind": "short",
    "id": "020-pistol-shrimp",
@@ -177,6 +166,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-15T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d05-2-fact-planets-real-footage",
+   "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-16T00:40:00Z",
@@ -209,7 +209,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-16T08:10:00Z",
+   "at": "2026-12-16T11:25:00Z",
    "kind": "doc-short",
    "id": "d05-3-teaser-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
@@ -217,7 +217,7 @@
    "status": "Planned",
    "doc": "05-planets-real-footage",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-16T12:40:00Z",
@@ -289,7 +289,7 @@
    "status": "Planned",
    "doc": "06-ocean-apex-predators",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-17T12:40:00Z",
@@ -310,7 +310,7 @@
    "status": "Planned",
    "doc": "06-ocean-apex-predators",
    "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-17T15:40:00Z",
@@ -361,7 +361,7 @@
    "status": "Planned",
    "doc": "06-ocean-apex-predators",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-18T12:40:00Z",
@@ -384,7 +384,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-18T20:10:00Z",
+   "at": "2026-12-19T00:10:00Z",
    "kind": "documentary",
    "id": "07-arctic-survivors",
    "title": "Frozen Kingdom: How Animals Survive the Arctic",
@@ -425,7 +425,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T05:55:00Z",
+   "at": "2026-12-19T06:10:00Z",
    "kind": "doc-short",
    "id": "d07-1-moment-arctic-survivors",
    "title": "How Arctic Foxes Really Hunt",
@@ -433,7 +433,7 @@
    "status": "Planned",
    "doc": "07-arctic-survivors",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-19T12:40:00Z",
@@ -446,17 +446,6 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d07-2-fact-arctic-survivors",
-   "title": "The Polar Bear Is the Largest Land Carnivore on Earth",
-   "category": "Wildlife and Animals",
-   "status": "Planned",
-   "doc": "07-arctic-survivors",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-19T15:40:00Z",
    "kind": "short",
    "id": "045-brain-energy",
@@ -465,6 +454,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
+  },
+  {
+   "at": "2026-12-19T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d07-2-fact-arctic-survivors",
+   "title": "The Polar Bear Is the Largest Land Carnivore on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "07-arctic-survivors",
+   "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-20T00:40:00Z",
@@ -497,7 +497,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-20T08:10:00Z",
+   "at": "2026-12-20T11:25:00Z",
    "kind": "doc-short",
    "id": "d07-3-teaser-arctic-survivors",
    "title": "Frozen Kingdom | Documentary Teaser",
@@ -505,7 +505,7 @@
    "status": "Planned",
    "doc": "07-arctic-survivors",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-20T12:40:00Z",
@@ -577,7 +577,7 @@
    "status": "Planned",
    "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-21T12:40:00Z",
@@ -598,7 +598,7 @@
    "status": "Planned",
    "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-21T15:40:00Z",
@@ -649,7 +649,7 @@
    "status": "Planned",
    "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-22T12:40:00Z",
@@ -672,7 +672,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-22T20:10:00Z",
+   "at": "2026-12-23T00:10:00Z",
    "kind": "documentary",
    "id": "09-masters-of-disguise",
    "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
@@ -713,7 +713,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-23T05:55:00Z",
+   "at": "2026-12-23T06:10:00Z",
    "kind": "doc-short",
    "id": "d09-1-moment-masters-of-disguise",
    "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
@@ -721,7 +721,7 @@
    "status": "Planned",
    "doc": "09-masters-of-disguise",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-23T12:40:00Z",
@@ -734,17 +734,6 @@
    "sources": 2
   },
   {
-   "at": "2026-12-23T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d09-2-fact-masters-of-disguise",
-   "title": "The True Masters of Colour Change Live in the Sea",
-   "category": "Wildlife and Animals",
-   "status": "Planned",
-   "doc": "09-masters-of-disguise",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-23T15:40:00Z",
    "kind": "short",
    "id": "066-pando-forest",
@@ -753,6 +742,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
+  },
+  {
+   "at": "2026-12-23T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d09-2-fact-masters-of-disguise",
+   "title": "The True Masters of Colour Change Live in the Sea",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "09-masters-of-disguise",
+   "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-24T00:40:00Z",
@@ -785,7 +785,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-24T08:10:00Z",
+   "at": "2026-12-24T11:25:00Z",
    "kind": "doc-short",
    "id": "d09-3-teaser-masters-of-disguise",
    "title": "Masters of Disguise | Documentary Teaser",
@@ -793,7 +793,7 @@
    "status": "Planned",
    "doc": "09-masters-of-disguise",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-24T12:40:00Z",
@@ -865,7 +865,7 @@
    "status": "Planned",
    "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-25T12:40:00Z",
@@ -886,7 +886,7 @@
    "status": "Planned",
    "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-25T15:40:00Z",
@@ -937,7 +937,7 @@
    "status": "Planned",
    "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-26T12:40:00Z",
@@ -960,7 +960,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-26T20:10:00Z",
+   "at": "2026-12-27T00:10:00Z",
    "kind": "documentary",
    "id": "11-wild-weather",
    "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
@@ -1001,7 +1001,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-27T05:55:00Z",
+   "at": "2026-12-27T06:10:00Z",
    "kind": "doc-short",
    "id": "d11-1-moment-wild-weather",
    "title": "Tornadoes Produce the Fastest Winds on Earth's Surface",
@@ -1009,7 +1009,7 @@
    "status": "Planned",
    "doc": "11-wild-weather",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-27T12:40:00Z",
@@ -1022,17 +1022,6 @@
    "sources": 3
   },
   {
-   "at": "2026-12-27T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d11-2-fact-wild-weather",
-   "title": "Hurricanes Can Be Enormous",
-   "category": "Extreme Nature",
-   "status": "Planned",
-   "doc": "11-wild-weather",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-27T15:40:00Z",
    "kind": "short",
    "id": "086-birds-are-dinosaurs",
@@ -1041,6 +1030,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-27T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d11-2-fact-wild-weather",
+   "title": "Hurricanes Can Be Enormous",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "11-wild-weather",
+   "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-28T00:40:00Z",
@@ -1073,7 +1073,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-28T08:10:00Z",
+   "at": "2026-12-28T11:25:00Z",
    "kind": "doc-short",
    "id": "d11-3-teaser-wild-weather",
    "title": "Wild Weather | Documentary Teaser",
@@ -1081,7 +1081,7 @@
    "status": "Planned",
    "doc": "11-wild-weather",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-28T12:40:00Z",
@@ -1153,7 +1153,7 @@
    "status": "Planned",
    "doc": "12-great-migrations",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-29T12:40:00Z",
@@ -1174,7 +1174,7 @@
    "status": "Planned",
    "doc": "12-great-migrations",
    "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-29T15:40:00Z",
@@ -1225,7 +1225,7 @@
    "status": "Planned",
    "doc": "12-great-migrations",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-30T12:40:00Z",
@@ -1248,7 +1248,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-30T20:10:00Z",
+   "at": "2026-12-31T00:10:00Z",
    "kind": "documentary",
    "id": "13-the-moon",
    "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
@@ -1289,7 +1289,7 @@
    "sources": 3
   },
   {
-   "at": "2026-12-31T05:55:00Z",
+   "at": "2026-12-31T06:10:00Z",
    "kind": "doc-short",
    "id": "d13-1-moment-the-moon",
    "title": "Between 1969 and 1972, Twelve Astronauts Walked on the Moon",
@@ -1297,7 +1297,7 @@
    "status": "Planned",
    "doc": "13-the-moon",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-31T12:40:00Z",
@@ -1310,17 +1310,6 @@
    "sources": 3
   },
   {
-   "at": "2026-12-31T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d13-2-fact-the-moon",
-   "title": "The Moon Has Almost No Atmosphere",
-   "category": "Space and Astronomy",
-   "status": "Planned",
-   "doc": "13-the-moon",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-31T15:40:00Z",
    "kind": "short",
    "id": "106-why-we-yawn",
@@ -1329,6 +1318,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2026-12-31T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d13-2-fact-the-moon",
+   "title": "The Moon Has Almost No Atmosphere",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "13-the-moon",
+   "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-01T00:40:00Z",
@@ -1361,7 +1361,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-01T08:10:00Z",
+   "at": "2027-01-01T11:25:00Z",
    "kind": "doc-short",
    "id": "d13-3-teaser-the-moon",
    "title": "The Moon | Documentary Teaser",
@@ -1369,25 +1369,27 @@
    "status": "Planned",
    "doc": "13-the-moon",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-01T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "110-argentinosaurus",
+   "title": "One of the Biggest Animals Ever to Walk the Earth",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   },
   {
    "at": "2027-01-01T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "111-velociraptor-size",
+   "title": "Velociraptor Was the Size of a Turkey",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-01T20:10:00Z",
@@ -1403,29 +1405,32 @@
   {
    "at": "2027-01-02T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "112-trex-arms",
+   "title": "T. Rex Arms Were Tiny but Strong",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-02T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "113-antarctic-dinosaurs",
+   "title": "Dinosaurs Lived in Antarctica",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-02T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "114-dinosaur-mummy",
+   "title": "This Dinosaur Fossil Still Has Its Skin and Last Meal",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-02T05:55:00Z",
@@ -1436,16 +1441,17 @@
    "status": "Planned",
    "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-02T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "115-quetzalcoatlus",
+   "title": "A Flying Reptile as Tall as a Giraffe",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-02T14:10:00Z",
@@ -1456,43 +1462,47 @@
    "status": "Planned",
    "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-02T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "116-dinosaur-cancer",
+   "title": "Dinosaurs Got Cancer Too",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-03T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "117-gastroliths",
+   "title": "Some Dinosaurs Swallowed Stones",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-03T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "118-box-jellyfish-eyes",
+   "title": "This Jellyfish Has 24 Eyes",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-03T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "119-flying-fish",
+   "title": "Fish That Glide Through the Air",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-03T08:10:00Z",
@@ -1503,28 +1513,30 @@
    "status": "Planned",
    "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-03T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "120-seahorse-fathers",
+   "title": "In Seahorses, the Fathers Give Birth",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-03T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "121-seafloor-maps",
+   "title": "We Have Better Maps of Mars Than Our Ocean Floor",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
-   "at": "2027-01-03T20:10:00Z",
+   "at": "2027-01-04T00:10:00Z",
    "kind": "documentary",
    "id": "15-human-body-incredible-machine",
    "title": "The Human Body: The Incredible Machine Inside You",
@@ -1537,32 +1549,35 @@
   {
    "at": "2027-01-04T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "122-turtle-sand-temperature",
+   "title": "Sand Temperature Decides If Turtles Are Boys or Girls",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-04T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "123-sunfish-eggs",
+   "title": "This Fish Lays 300 Million Eggs",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-04T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "124-dolphin-half-sleep",
+   "title": "Dolphins Sleep With Half Their Brain",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
-   "at": "2027-01-04T05:55:00Z",
+   "at": "2027-01-04T06:10:00Z",
    "kind": "doc-short",
    "id": "d15-1-moment-human-body-incredible-machine",
    "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
@@ -1570,19 +1585,30 @@
    "status": "Planned",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-04T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "125-pufferfish-sand-art",
+   "title": "A Tiny Pufferfish Builds Giant Patterns in the Sand",
+   "category": "Ocean and Deep Sea",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
-   "at": "2027-01-04T14:10:00Z",
+   "at": "2027-01-04T15:40:00Z",
+   "kind": "short",
+   "id": "126-taller-morning",
+   "title": "You Are Taller in the Morning",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-04T18:10:00Z",
    "kind": "doc-short",
    "id": "d15-2-fact-human-body-incredible-machine",
    "title": "An Adult Skeleton Has 206 Bones",
@@ -1590,46 +1616,40 @@
    "status": "Planned",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
-   "at": "2027-01-04T15:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-05T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "127-earwax-genes",
+   "title": "Your Earwax Type Is in Your Genes",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-05T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "128-hiccups",
+   "title": "Why Do We Hiccup? Scientists Still Aren't Sure",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-05T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "129-tickle-yourself",
+   "title": "Why You Can't Tickle Yourself",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
-   "at": "2027-01-05T08:10:00Z",
+   "at": "2027-01-05T11:25:00Z",
    "kind": "doc-short",
    "id": "d15-3-teaser-human-body-incredible-machine",
    "title": "The Human Body | Documentary Teaser",
@@ -1637,409 +1657,603 @@
    "status": "Planned",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-05T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "130-upside-down-eyes",
+   "title": "Your Eyes See the World Upside Down",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-05T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "131-tooth-enamel",
+   "title": "The Hardest Thing in Your Body",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-05T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "16-strange-science",
+   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.3,
+   "sources": 13
   },
   {
    "at": "2027-01-06T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "132-babies-salt",
+   "title": "Newborn Babies Can't Taste Salt",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-06T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "133-hair-follicles",
+   "title": "You Are as Hairy as a Chimpanzee",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-06T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "134-catatumbo-lightning",
+   "title": "The Place With the Most Lightning on Earth",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-06T05:55:00Z",
+   "kind": "doc-short",
+   "id": "d16-1-moment-strange-science",
+   "title": "No Single Firefly Is in Charge",
+   "category": "Strange Science Facts",
+   "status": "Planned",
+   "doc": "16-strange-science",
+   "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-06T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "135-denmark-strait-cataract",
+   "title": "The World's Biggest Waterfall Is Underwater",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-06T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d16-2-fact-strange-science",
+   "title": "The First Rain After a Dry Spell Releases an Earthy Scent",
+   "category": "Strange Science Facts",
+   "status": "Planned",
+   "doc": "16-strange-science",
+   "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-06T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "136-brinicle",
+   "title": "Brinicles: Icicles That Grow Down Into the Ocean",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-07T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "137-rogue-waves",
+   "title": "Sailors' Walls of Water Turned Out to Be Real",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-07T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "138-penitentes",
+   "title": "Fields of Ice Spikes Taller Than People",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-07T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "139-boiling-river",
+   "title": "This River Is Hot Enough to Cook an Animal",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-07T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d16-3-teaser-strange-science",
+   "title": "Strange Science | Documentary Teaser",
+   "category": "Strange Science Facts",
+   "status": "Planned",
+   "doc": "16-strange-science",
+   "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-07T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "140-chimborazo",
+   "title": "Everest Isn't the Closest Point to Space",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-07T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "141-cat-purr",
+   "title": "We Still Don't Fully Know Why Cats Purr",
+   "category": "Scientific Mysteries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
-   "at": "2027-01-07T20:10:00Z",
+   "at": "2027-01-08T00:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "17-scientific-mysteries",
+   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
+   "category": "Scientific Mysteries",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.2,
+   "sources": 11
   },
   {
    "at": "2027-01-08T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "142-fast-radio-bursts",
+   "title": "Mysterious Flashes From Deep Space",
+   "category": "Scientific Mysteries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-08T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "143-wrinkly-fingers",
+   "title": "Why Fingers Wrinkle in Water",
+   "category": "Scientific Mysteries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-08T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "144-tully-monster",
+   "title": "The Tully Monster: An Animal Scientists Still Argue About",
+   "category": "Scientific Mysteries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-08T06:10:00Z",
+   "kind": "doc-short",
+   "id": "d17-1-moment-scientific-mysteries",
+   "title": "The Brain Clears Away Waste Much Faster During Sleep than When Awake",
+   "category": "Scientific Mysteries",
+   "status": "Planned",
+   "doc": "17-scientific-mysteries",
+   "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-08T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "145-open-label-placebo",
+   "title": "Placebos Can Work Even When You Know",
+   "category": "Scientific Mysteries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-08T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "146-sun-corona",
+   "title": "The Sun's Atmosphere Is Hotter Than Its Surface",
+   "category": "Scientific Mysteries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-08T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d17-2-fact-scientific-mysteries",
+   "title": "Many Scientists Doubted That Ball Lightning Was Real",
+   "category": "Scientific Mysteries",
+   "status": "Planned",
+   "doc": "17-scientific-mysteries",
+   "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-09T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "147-microwave-chocolate",
+   "title": "The Microwave Oven Was Invented by Accident",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-09T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "148-velcro-burrs",
+   "title": "Velcro Was Inspired by a Dog Walk",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-09T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "149-coelacanth",
+   "title": "A Fish Thought Extinct for 66 Million Years",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-09T11:25:00Z",
+   "kind": "doc-short",
+   "id": "d17-3-teaser-scientific-mysteries",
+   "title": "Unsolved | Documentary Teaser",
+   "category": "Scientific Mysteries",
+   "status": "Planned",
+   "doc": "17-scientific-mysteries",
+   "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-09T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "150-graphene-sticky-tape",
+   "title": "A Nobel Prize Discovery Made With Sticky Tape",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-09T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "151-super-glue",
+   "title": "Super Glue Was a Failed Invention",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-09T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "18-scientific-discoveries",
+   "title": "Eureka: Discoveries That Changed How We See the Universe",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.1,
+   "sources": 8
   },
   {
    "at": "2027-01-10T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "152-teflon-accident",
+   "title": "Your Non-Stick Pan Began as a Failed Experiment",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-10T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "153-kangaroo-rat",
+   "title": "Kangaroo Rats Can Live Without Drinking Water",
+   "category": "Animal Survival",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-10T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "154-lungfish-cocoon",
+   "title": "The Fish That Survives Years Without Water",
+   "category": "Animal Survival",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-10T05:55:00Z",
+   "kind": "doc-short",
+   "id": "d18-1-moment-scientific-discoveries",
+   "title": "Smallpox Was One of the Deadliest Diseases in Human History",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Planned",
+   "doc": "18-scientific-discoveries",
+   "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-10T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "155-hagfish-slime",
+   "title": "When a Shark Bites a Hagfish, Its Mouth Fills With Slime",
+   "category": "Animal Survival",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-10T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d18-2-fact-scientific-discoveries",
+   "title": "Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Planned",
+   "doc": "18-scientific-discoveries",
+   "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-10T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "156-opossum-plays-dead",
+   "title": "When an Opossum Plays Dead, It Isn't Choosing To",
+   "category": "Animal Survival",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-11T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "157-horned-lizard-blood",
+   "title": "The Lizard That Squirts Blood From Its Eyes",
+   "category": "Animal Survival",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-11T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "158-bombardier-beetle",
+   "title": "The Beetle That Fires Boiling Spray",
+   "category": "Animal Survival",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-11T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "159-sea-cucumber-guts",
+   "title": "The Animal That Throws Out Its Insides",
+   "category": "Animal Survival",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-11T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d18-3-teaser-scientific-discoveries",
+   "title": "Eureka | Documentary Teaser",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Planned",
+   "doc": "18-scientific-discoveries",
+   "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-11T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "160-betelgeuse",
+   "title": "A Star So Big It Would Swallow Mars",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-11T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "161-andromeda-collision",
+   "title": "Our Galaxy Is on a Collision Course",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-11T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "19-rainforests-wildest-jungles",
+   "title": "Rainforest: Inside the Wildest Places on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 8.2,
+   "sources": 12
   },
   {
    "at": "2027-01-12T00:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "162-space-smell",
+   "title": "Astronauts Say Space Smells Like Steak",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-12T02:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "163-comet-tails",
+   "title": "A Comet's Tail Always Points Away From the Sun",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   },
   {
    "at": "2027-01-12T04:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "164-sun-losing-mass",
+   "title": "The Sun Loses 4 Million Tonnes Every Second",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-12T05:55:00Z",
+   "kind": "doc-short",
+   "id": "d19-1-moment-rainforests-wildest-jungles",
+   "title": "How Jaguars Really Hunt",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "19-rainforests-wildest-jungles",
+   "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-12T12:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
+   "id": "165-iss-cost",
+   "title": "The Most Expensive Object Ever Built",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-12T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d19-2-fact-rainforests-wildest-jungles",
+   "title": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "19-rainforests-wildest-jungles",
+   "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
+  "stages": {
+   "short": {
+    "script ready": 150,
+    "video produced": 0,
+    "passed review": 0,
+    "scheduled": 0,
+    "published": 0,
+    "planned only": 0,
+    "missing": 0
+   },
+   "documentary": {
+    "script ready": 15,
+    "video produced": 0,
+    "passed review": 0,
+    "scheduled": 0,
+    "published": 0,
+    "planned only": 0,
+    "missing": 0
+   },
+   "doc-short": {
+    "script ready": 0,
+    "video produced": 1,
+    "passed review": 0,
+    "scheduled": 2,
+    "published": 1,
+    "planned only": 44,
+    "missing": 0
+   }
+  },
   "slots": {
-   "doc-short": 36,
+   "doc-short": 47,
    "short": 150,
    "documentary": 15
   },
   "status": {
-   "doc-short: Planned": 33,
+   "doc-short: Planned": 44,
    "doc-short: Published": 1,
    "doc-short: Scheduled": 2,
-   "documentary: Missing": 4,
-   "documentary: Script Ready": 11,
-   "short: Missing": 56,
-   "short: Script Ready": 94
+   "documentary: Script Ready": 15,
+   "short: Script Ready": 150
   },
-  "short_scripts_in_stock": 94,
-  "documentary_scripts_in_stock": 11,
-  "short_scripts_needed": 56,
-  "documentary_scripts_needed": 4,
-  "first_gap": "2027-01-01 12:40 UTC",
+  "short_scripts_in_stock": 150,
+  "documentary_scripts_in_stock": 15,
+  "short_scripts_needed": 0,
+  "documentary_scripts_needed": 0,
+  "first_gap": null,
   "categories": {
-   "Wildlife and Animals": 51,
-   "Strange Science Facts": 27,
-   "Space and Astronomy": 22,
-   "Extreme Nature": 14,
-   "Human Body": 11,
-   "Ocean and Deep Sea": 11,
-   "Dinosaurs": 5
+   "Wildlife and Animals": 54,
+   "Strange Science Facts": 31,
+   "Space and Astronomy": 28,
+   "Extreme Nature": 21,
+   "Human Body": 19,
+   "Ocean and Deep Sea": 19,
+   "Dinosaurs": 13,
+   "Scientific Mysteries": 10,
+   "Extraordinary Scientific Discoveries": 10,
+   "Animal Survival": 7
   }
  },
  "resources": {
-  "shorts": 186,
+  "shorts": 197,
   "documentaries": 15,
-  "runner_hours": 70.9,
-  "artifact_gb": 11.6,
-  "youtube_uploads_per_day_max": 6,
+  "runner_hours": 73.5,
+  "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
-   "YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.",
+   "YouTube Data API: the Google Cloud project quota (10,000 units/day by default; an upload costs about 1,600 units) is separate from the channel's own upload limit; neither is assumed: a real quotaExceeded / uploadLimitExceeded error moves only that YouTube upload and is logged.",
    "Pixabay API: 100 requests/minute (24 h cache); NASA and Wikimedia: free, no key.",
    "Instagram: 50 API posts per 24 h; Facebook Reels: no practical limit at this volume."
   ]

@@ -1,0 +1,51 @@
+{
+ "id": "118-box-jellyfish-eyes",
+ "title": "This Jellyfish Has 24 Eyes",
+ "thumbnail_text": [
+  "24",
+  "EYES"
+ ],
+ "beats": [
+  {
+   "text": "This jellyfish has twenty-four eyes, but no brain.",
+   "keyword": "24 EYES"
+  },
+  {
+   "text": "Box jellyfish carry four clusters of eyes, six in each, some with lenses like ours.",
+   "keyword": "4 × 6"
+  },
+  {
+   "text": "Here's the strange part: one set always looks up, through the water, to steer by the shapes of trees above.",
+   "keyword": "LOOKING UP"
+  },
+  {
+   "text": "That helps them stay near the mangrove roots where their food lives.",
+   "keyword": "MANGROVES"
+  },
+  {
+   "text": "All without a central brain. Follow for one strange fact a day.",
+   "keyword": "NO BRAIN"
+  }
+ ],
+ "description": "Box jellyfish (cubozoans) have 24 eyes in four rhopalia; some eyes have lenses. Garm et al. (2011) showed Tripedalia cystophora's upper lens eyes look up through the surface to navigate by the mangrove canopy.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "jellyfish",
+  "ocean",
+  "marine life",
+  "animals",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Garm, Oskarsson & Nilsson (2011) Box jellyfish use terrestrial visual cues for navigation, Current Biology 21",
+  "Nilsson et al. (2005) Advanced optics in a jellyfish eye, Nature 435"
+ ],
+ "media": [
+  "box jellyfish",
+  "jellyfish underwater",
+  "jellyfish",
+  "mangrove underwater",
+  "mangrove roots",
+  "jellyfish close up"
+ ]
+}

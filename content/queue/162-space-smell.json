@@ -1,0 +1,51 @@
+{
+ "id": "162-space-smell",
+ "title": "Astronauts Say Space Smells Like Steak",
+ "thumbnail_text": [
+  "WHAT SPACE",
+  "SMELLS LIKE"
+ ],
+ "beats": [
+  {
+   "text": "Astronauts say space has a smell.",
+   "keyword": "A SMELL"
+  },
+  {
+   "text": "After spacewalks, they notice it on their suits and tools when they come back inside.",
+   "keyword": "ON THEIR SUITS"
+  },
+  {
+   "text": "Some describe it as seared steak, others as hot metal or welding fumes.",
+   "keyword": "SEARED STEAK"
+  },
+  {
+   "text": "Why? One idea is that oxygen atoms clinging to the suit react with the air inside.",
+   "keyword": "OXYGEN ATOMS"
+  },
+  {
+   "text": "You can't smell space directly. You'd need to take your helmet off. Follow for one strange fact a day.",
+   "keyword": "NO HELMET"
+  }
+ ],
+ "description": "NASA astronauts have described a 'seared steak', 'hot metal' or 'welding fumes' smell on suits and equipment after spacewalks; a leading explanation is atomic oxygen on surfaces reacting when repressurised.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "astronauts",
+  "nasa",
+  "space facts",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: Don Pettit, 'The smell of space' (Expedition 6 journal, 2003)",
+  "Smithsonian Magazine: What does space smell like?"
+ ],
+ "media": [
+  "nasa:spacewalk",
+  "nasa:astronaut spacewalk ISS",
+  "nasa:International Space Station",
+  "steak sizzling",
+  "welding sparks",
+  "nasa:astronaut"
+ ]
+}

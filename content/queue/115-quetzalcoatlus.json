@@ -1,0 +1,51 @@
+{
+ "id": "115-quetzalcoatlus",
+ "title": "A Flying Reptile as Tall as a Giraffe",
+ "thumbnail_text": [
+  "AS TALL AS",
+  "A GIRAFFE"
+ ],
+ "beats": [
+  {
+   "text": "A flying reptile as tall as a giraffe once lived.",
+   "keyword": "GIRAFFE-TALL"
+  },
+  {
+   "text": "Quetzalcoatlus was a pterosaur, a relative of dinosaurs but not a dinosaur itself.",
+   "keyword": "A PTEROSAUR"
+  },
+  {
+   "text": "Its wings stretched about ten metres, as wide as a small plane.",
+   "keyword": "10 M WINGS"
+  },
+  {
+   "text": "Now picture it standing on the ground: its head reached about as high as a giraffe's.",
+   "keyword": "5 METRES"
+  },
+  {
+   "text": "Scientists think it launched itself into the air by vaulting with its arms. Follow for one strange fact a day.",
+   "keyword": "POLE VAULT"
+  }
+ ],
+ "description": "Quetzalcoatlus northropi (Late Cretaceous, Texas) had an estimated wingspan of about 10-11 m and stood roughly as tall as a giraffe. Pterosaurs were flying reptiles closely related to, but not, dinosaurs. Habib (2008) proposed a quadrupedal launch.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "dinosaurs",
+  "paleontology",
+  "prehistoric",
+  "fossils",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Lawson (1975) Science 187; Andres & Langston (2021) Journal of Vertebrate Paleontology 41",
+  "Habib (2008) Comparative evidence for quadrupedal launch in pterosaurs, Zitteliana B28"
+ ],
+ "media": [
+  "giraffe",
+  "giraffe walking",
+  "pterosaur skeleton",
+  "dinosaur skeleton museum",
+  "vulture soaring",
+  "fossil bones"
+ ]
+}

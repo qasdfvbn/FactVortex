@@ -112,10 +112,10 @@ function render(d) {
     ${ck.rows.length ? table(["المنصة","الفحص","الحالة","التفاصيل"], ck.rows.map(r => [esc(r[0]), esc(r[1]), r[2] ? '<span class="ok">✔</span>' : '<span class="warn">⚠</span>', esc(String(r[3]).slice(0,160))])) : ""}
     <p class="sub">آخر فحص: ${esc(ck.at)}</p></section>`;
   const reps = (d.reports || []).slice().reverse();
-  h += `<section><h2>التقارير</h2><select id="rs">${reps.map((r,i) => `<option value="${i}">${r.kind==="weekly"?"أسبوعي":"يومي"} — ${esc(r.date)}</option>`).join("")}<option value="w">معاينة التقرير الأسبوعي الآن</option></select>
+  h += `<section><h2>التقارير</h2><select id="rs">${reps.map((r,i) => `<option value="${i}">${r.kind==="weekly"?"أسبوعي":r.kind==="experiment"?"تجربة موعد الوثائقي":"يومي"} — ${esc(r.date)}</option>`).join("")}<option value="w">معاينة التقرير الأسبوعي الآن</option><option value="x">مقارنة التجربة الآن (24س/72س/7أيام)</option></select>
     <div class="report" id="rep"></div></section>`;
   app.innerHTML = h;
-  const show = v => document.getElementById("rep").textContent = v === "w" ? d.weekly_preview : (reps[v] || {}).text || "";
+  const show = v => document.getElementById("rep").textContent = v === "w" ? d.weekly_preview : v === "x" ? (d.experiment_report || "لا بيانات بعد") : (reps[v] || {}).text || "";
   document.getElementById("rs").onchange = e => show(e.target.value);
   show(reps.length ? "0" : "w");
 }

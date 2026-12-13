@@ -1,0 +1,655 @@
+{
+ "id": "18-scientific-discoveries",
+ "engine": "real",
+ "series": "scientific-discoveries",
+ "title": "Eureka: Discoveries That Changed How We See the Universe",
+ "thumbnail_text": [
+  "DISCOVERIES THAT",
+  "CHANGED EVERYTHING"
+ ],
+ "thumb": [
+  2,
+  0
+ ],
+ "description": "A shopkeeper who found life in a drop of water. A glowing screen that revealed the bones inside a living hand. A hiss in a radio antenna that turned out to be the oldest light in the universe. This documentary uses real footage to tell the stories behind some of the most extraordinary discoveries in science.",
+ "tags": [
+  "scientific discoveries",
+  "history of science",
+  "microscope",
+  "x-rays",
+  "vaccine",
+  "smallpox",
+  "dna",
+  "rosalind franklin",
+  "plate tectonics",
+  "cosmic microwave background",
+  "exoplanets",
+  "gravitational waves",
+  "science documentary",
+  "science facts",
+  "science"
+ ],
+ "sources": [
+  "Lane, N. (2015) The unseen world: reflections on Leeuwenhoek (1677) 'Concerning little animals', Phil. Trans. R. Soc. B 370",
+  "Röntgen, W. C. (1895) Über eine neue Art von Strahlen; Nobel Prize in Physics 1901 (nobelprize.org)",
+  "Riedel, S. (2005) Edward Jenner and the history of smallpox and vaccination, Proc. Bayl. Univ. Med. Cent. 18; WHO (1980) declaration of smallpox eradication",
+  "Franklin & Gosling (1953) Molecular configuration in sodium thymonucleate, Nature 171; Watson & Crick (1953) Nature 171",
+  "Wegener, A. (1915) Die Entstehung der Kontinente und Ozeane; Vine & Matthews (1963) Magnetic anomalies over oceanic ridges, Nature 199; NASA / USGS: plate motion rates",
+  "Penzias & Wilson (1965) A measurement of excess antenna temperature at 4080 Mc/s, ApJ 142; Nobel Prize in Physics 1978",
+  "Mayor & Queloz (1995) A Jupiter-mass companion to a solar-type star, Nature 378; Nobel Prize in Physics 2019; NASA Exoplanet Archive (exoplanetarchive.ipac.caltech.edu)",
+  "LIGO Scientific Collaboration and Virgo Collaboration (2016) Observation of gravitational waves from a binary black hole merger, Physical Review Letters 116; Nobel Prize in Physics 2017"
+ ],
+ "teaser_lines": [
+  "When Leeuwenhoek looked at a drop of pond water, he saw something nobody had ever seen: tiny living creatures, swimming and spinning.",
+  "Within weeks, Röntgen took an X-ray picture of his wife's hand.",
+  "The word vaccine comes from vacca, the Latin word for cow.",
+  "The Atlantic Ocean widens by a few centimetres every year, about as fast as your fingernails grow.",
+  "A faint hiss in a radio antenna had revealed the afterglow of the Big Bang.",
+  "For the first time, we could not only see the universe, but also feel it."
+ ],
+ "chapters": [
+  {
+   "title": "Moments of Discovery",
+   "ambience": "air",
+   "fallback": [
+    "laboratory",
+    "telescope",
+    "night sky"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some discoveries arrive with a flash of genius. Others begin with a strange glow, a stubborn hiss, or a drop of dirty water. Many were made by people who were looking for something else entirely.",
+     "media": [
+      "video:laboratory",
+      "video:microscope",
+      "video:radio telescope"
+     ],
+     "callout": [
+      "MOMENTS OF",
+      "DISCOVERY"
+     ]
+    },
+    {
+     "text": "Each of these moments changed how we see the world, from the tiny life inside our bodies to the farthest reaches of space.",
+     "media": [
+      "video:cells microscope",
+      "nasa:galaxy",
+      "video:earth from space"
+     ]
+    },
+    {
+     "text": "These are the stories behind some of the most extraordinary discoveries in science, and the people who made them.",
+     "media": [
+      "video:old books",
+      "video:scientist",
+      "nasa:nebula"
+     ],
+     "callout": [
+      "EUREKA"
+     ]
+    },
+    {
+     "text": "Some were made by famous scientists. Others were made by a cloth merchant, a country doctor, and two radio astronomers fighting with pigeons.",
+     "media": [
+      "video:old town",
+      "video:countryside",
+      "video:radio telescope"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Life in a Drop of Water",
+   "ambience": "ocean",
+   "fallback": [
+    "microscope",
+    "microorganisms",
+    "pond water"
+   ],
+   "paragraphs": [
+    {
+     "text": "In the 1670s, a Dutch cloth merchant named Antonie van Leeuwenhoek began grinding his own tiny glass lenses. Some of his simple microscopes could magnify about two hundred times or more.",
+     "media": [
+      "video:microscope",
+      "video:glass lens",
+      "video:old town netherlands"
+     ],
+     "callout": [
+      "×200"
+     ]
+    },
+    {
+     "text": "When Leeuwenhoek looked at a drop of pond water, he saw something nobody had ever seen: tiny living creatures, swimming and spinning. He called them little animals.",
+     "media": [
+      "video:microorganisms",
+      "video:pond water microscope",
+      "video:protozoa"
+     ],
+     "callout": [
+      "LITTLE",
+      "ANIMALS"
+     ]
+    },
+    {
+     "text": "He had no scientific training and kept his lens-making methods secret, yet he sent nearly two hundred letters to the Royal Society in London describing what he saw.",
+     "media": [
+      "video:old letters",
+      "video:quill writing",
+      "video:london"
+     ],
+     "callout": [
+      "200",
+      "LETTERS"
+     ]
+    },
+    {
+     "text": "He found them in rainwater, and even in the scrapings from his own teeth. He had discovered the world of microbes, a world that outnumbers us beyond imagination.",
+     "media": [
+      "video:bacteria microscope",
+      "video:rain drops",
+      "video:microbes"
+     ],
+     "callout": [
+      "A HIDDEN",
+      "WORLD"
+     ]
+    },
+    {
+     "text": "It would take another two centuries for scientists to prove that some of those microbes cause disease, a discovery that transformed medicine.",
+     "media": [
+      "video:laboratory petri dish",
+      "video:hospital",
+      "video:bacteria"
+     ],
+     "callout": [
+      "GERMS",
+      "CAUSE DISEASE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Mysterious Rays",
+   "ambience": "air",
+   "fallback": [
+    "x-ray",
+    "laboratory",
+    "skeleton"
+   ],
+   "paragraphs": [
+    {
+     "text": "In November 1895, the German physicist Wilhelm Röntgen was experimenting with a glass tube in a darkened room. A screen across the room began to glow.",
+     "media": [
+      "video:dark laboratory",
+      "video:glass tube glow",
+      "video:old laboratory"
+     ],
+     "callout": [
+      "A STRANGE",
+      "GLOW"
+     ]
+    },
+    {
+     "text": "Invisible rays from the tube were passing through cardboard, books and even wood. Because nobody knew what they were, he called them X-rays.",
+     "media": [
+      "video:x-ray",
+      "video:x ray scan",
+      "video:light rays"
+     ],
+     "callout": [
+      "X FOR",
+      "UNKNOWN"
+     ]
+    },
+    {
+     "text": "Within weeks, Röntgen took an X-ray picture of his wife's hand. It showed her bones and her wedding ring. Seeing it, she is said to have exclaimed that she had seen her own death.",
+     "media": [
+      "video:x-ray hand",
+      "video:hand bones",
+      "video:skeleton"
+     ],
+     "callout": [
+      "BONES",
+      "REVEALED"
+     ]
+    },
+    {
+     "text": "Doctors were using X-rays within months. Röntgen refused to patent his discovery, so that everyone could benefit, and in 1901 he received the very first Nobel Prize in Physics.",
+     "media": [
+      "video:x-ray scan hospital",
+      "video:doctor x-ray",
+      "video:hospital"
+     ],
+     "callout": [
+      "THE FIRST",
+      "NOBEL PRIZE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Defeating Smallpox",
+   "ambience": "air",
+   "fallback": [
+    "countryside",
+    "vaccine",
+    "cows"
+   ],
+   "paragraphs": [
+    {
+     "text": "Smallpox was one of the deadliest diseases in human history. In the twentieth century alone, it is estimated to have killed hundreds of millions of people.",
+     "media": [
+      "video:old village",
+      "video:countryside england",
+      "video:candle"
+     ],
+     "callout": [
+      "A DEADLY",
+      "DISEASE"
+     ]
+    },
+    {
+     "text": "In England, people noticed that milkmaids who caught a mild illness from cows, called cowpox, seemed protected from smallpox.",
+     "media": [
+      "video:cows",
+      "video:milking cow",
+      "video:dairy farm"
+     ],
+     "callout": [
+      "MILKMAIDS"
+     ]
+    },
+    {
+     "text": "In 1796, the doctor Edward Jenner tested the idea. He gave a boy cowpox, and later showed that the boy did not catch smallpox. The word vaccine comes from vacca, the Latin word for cow.",
+     "media": [
+      "video:cow",
+      "video:english village",
+      "video:old book"
+     ],
+     "callout": [
+      "VACCA",
+      "= COW"
+     ]
+    },
+    {
+     "text": "Vaccination spread around the world, and in 1980, the World Health Organization declared smallpox eradicated. It is the only human disease ever wiped out completely. The last natural case was recorded in Somalia in 1977.",
+     "media": [
+      "video:vaccine",
+      "video:vaccination",
+      "video:laboratory vials"
+     ],
+     "callout": [
+      "WIPED",
+      "OUT"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Photo 51",
+   "ambience": "air",
+   "fallback": [
+    "dna",
+    "laboratory",
+    "microscope"
+   ],
+   "paragraphs": [
+    {
+     "text": "By the 1950s, scientists knew that DNA carried the instructions for life, but nobody knew what it looked like.",
+     "media": [
+      "video:dna",
+      "video:dna helix",
+      "video:cells"
+     ],
+     "callout": [
+      "WHAT DOES",
+      "DNA LOOK LIKE?"
+     ]
+    },
+    {
+     "text": "In London, Rosalind Franklin fired X-rays through DNA fibres. In 1952, her team captured a sharp image of the pattern they made, known today as Photo 51.",
+     "media": [
+      "video:laboratory",
+      "video:x-ray crystallography",
+      "video:old laboratory"
+     ],
+     "callout": [
+      "PHOTO",
+      "51"
+     ]
+    },
+    {
+     "text": "The cross-shaped pattern pointed to a helix. Shown the image without her knowledge, James Watson and Francis Crick used it to build their famous model in 1953: the double helix.",
+     "media": [
+      "video:dna double helix",
+      "video:dna model",
+      "video:dna animation"
+     ],
+     "callout": [
+      "THE DOUBLE",
+      "HELIX"
+     ]
+    },
+    {
+     "text": "The two strands explained how life copies itself: each strand is a template for a new one. Every cell in your body uses that same copying trick each time it divides. Franklin's crucial role was only widely recognised after her death.",
+     "media": [
+      "video:dna",
+      "video:cell division",
+      "video:dna strand"
+     ],
+     "callout": [
+      "LIFE'S",
+      "CODE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Moving Continents",
+   "ambience": "ocean",
+   "fallback": [
+    "earth from space",
+    "ocean",
+    "mountains"
+   ],
+   "paragraphs": [
+    {
+     "text": "Look at a map, and South America seems to fit into Africa like pieces of a puzzle. In 1912, Alfred Wegener proposed that the continents had once been joined and had drifted apart.",
+     "media": [
+      "video:world map",
+      "video:globe",
+      "video:earth rotating"
+     ],
+     "callout": [
+      "A GIANT",
+      "PUZZLE"
+     ]
+    },
+    {
+     "text": "Many geologists rejected the idea, because no one could explain what force could move a whole continent. Wegener died in 1930 on an expedition across the Greenland ice sheet, decades before he was proven right.",
+     "media": [
+      "video:mountains",
+      "video:rocks",
+      "video:cliffs"
+     ],
+     "callout": [
+      "REJECTED"
+     ]
+    },
+    {
+     "text": "The proof came from the ocean floor. In the 1960s, ships found stripes of rock with alternating magnetic directions, mirrored on both sides of underwater mountain ridges. New sea floor was being made, and spreading apart.",
+     "media": [
+      "video:ocean",
+      "video:underwater ridge",
+      "video:research ship"
+     ],
+     "callout": [
+      "THE PROOF",
+      "UNDER THE SEA"
+     ]
+    },
+    {
+     "text": "Today satellites can measure the motion directly. The Atlantic Ocean widens by a few centimetres every year, about as fast as your fingernails grow.",
+     "media": [
+      "video:atlantic ocean aerial",
+      "nasa:Earth",
+      "video:satellite"
+     ],
+     "callout": [
+      "CM",
+      "PER YEAR"
+     ]
+    },
+    {
+     "text": "The plates are still colliding, too. The Himalayas, pushed up as India crashed into Asia, are still rising by a few millimetres every year.",
+     "media": [
+      "video:himalayas",
+      "video:mount everest",
+      "video:mountains aerial"
+     ],
+     "callout": [
+      "STILL",
+      "RISING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Oldest Light",
+   "ambience": "space",
+   "fallback": [
+    "radio telescope",
+    "nasa:cosmic microwave background",
+    "night sky"
+   ],
+   "paragraphs": [
+    {
+     "text": "In 1964, two radio astronomers in New Jersey, Arno Penzias and Robert Wilson, were bothered by a faint hiss in their giant horn-shaped antenna. It came from every direction, day and night.",
+     "media": [
+      "video:radio antenna",
+      "video:radio telescope",
+      "video:night sky"
+     ],
+     "callout": [
+      "A STUBBORN",
+      "HISS"
+     ]
+    },
+    {
+     "text": "They even cleaned out pigeon droppings from inside the antenna. The hiss remained.",
+     "media": [
+      "video:pigeons",
+      "video:pigeon",
+      "video:antenna"
+     ],
+     "callout": [
+      "NOT THE",
+      "PIGEONS"
+     ]
+    },
+    {
+     "text": "A faint hiss in a radio antenna had revealed the afterglow of the Big Bang. It is light released when the universe was about three hundred and eighty thousand years old, now stretched into faint microwaves filling all of space.",
+     "media": [
+      "nasa:cosmic microwave background",
+      "nasa:early universe",
+      "nasa:deep field"
+     ],
+     "callout": [
+      "THE BIG BANG'S",
+      "AFTERGLOW"
+     ]
+    },
+    {
+     "text": "Just a short drive away, at Princeton, physicists were building an instrument to search for exactly this afterglow. When they heard about the hiss, one of them reportedly told his team: we've been scooped.",
+     "media": [
+      "video:university campus",
+      "video:old laboratory",
+      "video:radio antenna"
+     ],
+     "callout": [
+      "WE'VE BEEN",
+      "SCOOPED"
+     ]
+    },
+    {
+     "text": "Penzias and Wilson won the Nobel Prize in 1978 for the discovery. Some of the static on an old television tuned between channels came from that same ancient light.",
+     "media": [
+      "video:tv static",
+      "nasa:cosmic microwave background",
+      "video:old television"
+     ],
+     "callout": [
+      "IN YOUR",
+      "OLD TV"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Other Suns, Other Worlds",
+   "ambience": "space",
+   "fallback": [
+    "nasa:exoplanet",
+    "nasa:star",
+    "night sky"
+   ],
+   "paragraphs": [
+    {
+     "text": "Until 1995, nobody knew for sure whether other stars had planets like ours. Then two Swiss astronomers, Michel Mayor and Didier Queloz, found one around a Sun-like star called 51 Pegasi.",
+     "media": [
+      "video:night sky stars",
+      "video:observatory",
+      "nasa:star"
+     ],
+     "callout": [
+      "THE FIRST",
+      "ONE"
+     ]
+    },
+    {
+     "text": "It was a giant planet orbiting so close to its star that its year lasts just over four days. Nobody had expected such a world to exist, and many astronomers at first doubted the result.",
+     "media": [
+      "nasa:exoplanet",
+      "nasa:hot Jupiter",
+      "nasa:Jupiter"
+     ],
+     "callout": [
+      "A 4-DAY",
+      "YEAR"
+     ]
+    },
+    {
+     "text": "Since then, astronomers have confirmed more than five thousand planets beyond our solar system, some of them rocky worlds about the size of Earth.",
+     "media": [
+      "nasa:exoplanets",
+      "nasa:Kepler",
+      "nasa:TRAPPIST-1"
+     ],
+     "callout": [
+      "5,000+",
+      "WORLDS"
+     ]
+    },
+    {
+     "text": "Some orbit in their star's habitable zone, where liquid water could exist on the surface. Telescopes like James Webb are already studying the air of distant worlds, looking for clues to what they are made of.",
+     "media": [
+      "nasa:James Webb Space Telescope",
+      "nasa:exoplanet atmosphere",
+      "nasa:TRAPPIST-1"
+     ],
+     "callout": [
+      "COULD THEY",
+      "HOST LIFE?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ripples in Space",
+   "ambience": "space",
+   "fallback": [
+    "nasa:black hole",
+    "laser",
+    "space"
+   ],
+   "paragraphs": [
+    {
+     "text": "In 1916, Albert Einstein predicted that colliding massive objects would send ripples through space itself. He doubted anyone could ever detect them. For a hundred years, nobody did.",
+     "media": [
+      "video:einstein",
+      "nasa:black holes merging",
+      "nasa:space"
+     ],
+     "callout": [
+      "EINSTEIN'S",
+      "RIPPLES"
+     ]
+    },
+    {
+     "text": "On the fourteenth of September 2015, two detectors in the United States, called LIGO, felt one pass. It came from two black holes that collided about 1.3 billion years ago.",
+     "media": [
+      "nasa:black hole merger",
+      "video:laser",
+      "nasa:black hole"
+     ],
+     "callout": [
+      "1.3 BILLION",
+      "YEARS AGO"
+     ]
+    },
+    {
+     "text": "The wave stretched and squeezed LIGO's four-kilometre arms by less than a thousandth of the width of a proton. It was one of the smallest movements ever measured.",
+     "media": [
+      "video:laser beam",
+      "video:tunnel",
+      "video:laboratory laser"
+     ],
+     "callout": [
+      "SMALLER THAN",
+      "A PROTON"
+     ]
+    },
+    {
+     "text": "Converted into sound, the signal is a short rising chirp: the last fraction of a second of two black holes spiralling into one. Since then, detectors have recorded many more collisions like it.",
+     "media": [
+      "nasa:black holes merging",
+      "video:sound wave",
+      "nasa:black hole"
+     ],
+     "callout": [
+      "THE",
+      "CHIRP"
+     ]
+    },
+    {
+     "text": "Gravitational waves won a Nobel Prize in 2017. For the first time, we could not only see the universe, but also feel it.",
+     "media": [
+      "nasa:black hole",
+      "nasa:galaxy",
+      "video:night sky"
+     ],
+     "callout": [
+      "FEELING THE",
+      "UNIVERSE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Next Eureka",
+   "ambience": "air",
+   "fallback": [
+    "laboratory",
+    "night sky",
+    "telescope"
+   ],
+   "paragraphs": [
+    {
+     "text": "None of these discoveries was inevitable. Each one needed curiosity, patience, and someone willing to take a strange result seriously, even when others laughed, as they did at Wegener for half a century.",
+     "media": [
+      "video:scientist",
+      "video:microscope",
+      "video:telescope"
+     ],
+     "callout": [
+      "TAKE IT",
+      "SERIOUSLY"
+     ]
+    },
+    {
+     "text": "Somewhere right now, in a lab, at a telescope, or out in the field, someone may be staring at a result that does not quite make sense. It could be the next discovery that changes everything.",
+     "media": [
+      "video:laboratory",
+      "video:telescope night",
+      "nasa:galaxy"
+     ],
+     "callout": [
+      "THE NEXT",
+      "EUREKA"
+     ]
+    }
+   ]
+  }
+ ],
+ "category": "Extraordinary Scientific Discoveries"
+}

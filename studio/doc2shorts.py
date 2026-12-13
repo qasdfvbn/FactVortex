@@ -398,6 +398,14 @@ def plan_moment(doc, paras, cfg):
                                 and not stand_alone(sentences(x["text"])[0], x["chapter"]))
             sents = [(s, para) for s in ps[ps.index(hook[2]) + 1:]] + \
                     [(s, x) for x in run[k + 1:] for s in sentences(x["text"])]
+            # still short: the chapter's next paragraphs keep the story in order; earlier ones last
+            nxt = paras[paras.index(run[-1]) + 1:]
+            for x in nxt:
+                if nwords(hook[1]) + sum(nwords(s) for s, _ in sents) >= cfg["min_words"]:
+                    break
+                if x["ci"] != para["ci"] or not ok(x):
+                    break
+                sents += [(s, x) for s in sentences(x["text"])]
             if nwords(hook[1]) + sum(nwords(s) for s, _ in sents) < cfg["min_words"]:
                 sents += [(s, x) for x in run[:k] if ok(x) for s in sentences(x["text"])]
     shown = {b["keyword"] for b in beats}
@@ -461,6 +469,14 @@ def plan_teaser(doc, paras, cfg, avoid=()):
     beats = [_beat(hook, hook_para, keyword(co, ""))]
     lines = []
     last = len(doc["chapters"]) - 1
+    chosen = _chosen_teaser_lines(doc, paras, avoid)
+    if chosen:                             # lines picked by hand from the film's own narration
+        for h, p in chosen:
+            beats.append(_beat(h, p, keyword(p["p"].get("callout"))))
+        short_title = doc["title"].split(":")[0].strip()
+        beats.append(_beat(f"This is {short_title}.", hook_para,
+                           short_title.upper() if len(short_title) <= 18 else "NOW ON FACT VORTEX"))
+        return {"kind": "teaser", "beats": beats, "chapters": sorted({p["ci"] for _, p in chosen}), "paras": []}
     for max_w in (14, 18, 22):
         lines = _teaser_lines(paras, last, avoid, max_w)
         if nwords(hook) + sum(nwords(h) for _, h, _ in lines[:5]) + 6 >= cfg["min_words"]:
@@ -472,6 +488,21 @@ def plan_teaser(doc, paras, cfg, avoid=()):
     beats.append(_beat(f"This is {short_title}.", hook_para,
                        short_title.upper() if len(short_title) <= 18 else "NOW ON FACT VORTEX"))
     return {"kind": "teaser", "beats": beats, "chapters": sorted({p["ci"] for _, _, p in lines}), "paras": []}
+
+
+def _chosen_teaser_lines(doc, paras, avoid):
+    """doc["teaser_lines"]: sentences copied from the narration (so voice and footage match their
+    chapter). Used only when every line is found and none repeats the other two Shorts."""
+    want = doc.get("teaser_lines") or []
+    out = []
+    for line in want:
+        hit = next(((s, p) for p in paras for s in sentences(p["text"]) if s == line), None)
+        if not hit:
+            print(f"[doc-shorts] teaser line not in the narration, ignored list: {line[:50]}")
+            return []
+        if hit[0] not in avoid:            # a line already used by the other two Shorts is skipped
+            out.append(hit)
+    return out if len(out) >= 4 else []
 
 
 def _teaser_lines(paras, last, avoid, max_w):

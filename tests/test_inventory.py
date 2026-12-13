@@ -20,3 +20,15 @@ def test_no_script_used_twice():
     inv = inventory.build(30, dt.datetime(2026, 12, 13, tzinfo=dt.timezone.utc))
     ids = [i["id"] for i in inv["items"] if i.get("id")]
     assert len(ids) == len(set(ids))
+
+
+def test_stages_never_claim_unmade_videos():
+    from growth import inventory as inv
+    items = [{"kind": "short", "status": "Script Ready"}, {"kind": "short", "status": "Published"},
+             {"kind": "documentary", "status": "Ready to Publish"}, {"kind": "doc-short", "status": "Planned"},
+             {"kind": "doc-short", "status": "Scheduled"}, {"kind": "short", "status": "Missing"}]
+    st = inv.stages(items)
+    assert st["short"]["script ready"] == 1 and st["short"]["published"] == 1 and st["short"]["missing"] == 1
+    assert st["short"]["video produced"] == 1          # only the published one has a video
+    assert st["documentary"]["video produced"] == 1 and st["documentary"]["passed review"] == 1
+    assert st["doc-short"]["video produced"] == 0 and st["doc-short"]["planned only"] == 1

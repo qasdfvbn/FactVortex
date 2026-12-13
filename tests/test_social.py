@@ -320,3 +320,22 @@ def test_platforms_auto_follows_publishing_json():
     expect = ["youtube"] + [p for p in ("instagram", "facebook") if flags.get(p)]
     assert run.platforms("auto") == expect
     assert run.platforms("instagram") == ["instagram"]
+
+
+def test_ig_upload_400_keeps_the_reason_and_is_retried_later(env, video):
+    r = ok_routes()
+    r[("POST", "ig-api-upload")] = [(400, {"debug_info": {"retriable": False, "type": "ProcessingFailedError",
+                                                          "message": "Request processing failed"}})]
+    g, f = graph(r)
+    st = State(env / "state.json")
+    res = publish.publish_meta("999-test-fact", video, SCRIPT, state=st, g=g, log=lambda *a: None)
+    assert "ProcessingFailedError" in res["instagram"]["error"]       # the real reason, not just "HTTP 400"
+    assert res["instagram"]["status"] == "failed" and res["facebook"]["status"] == "published"
+    assert list(st.retryable()) == [("999-test-fact", "instagram")]  # nothing was published: safe to retry
+    assert not any("media_publish" in c[1] for c in f.posts())
+
+
+def test_non_json_error_body_is_kept_short():
+    from social.graph import classify
+    e = classify(400, {"raw": "Bad Request: file_size header mismatch"})
+    assert "file_size" in str(e) and e.kind == "permanent"

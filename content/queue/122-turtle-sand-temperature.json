@@ -1,0 +1,51 @@
+{
+ "id": "122-turtle-sand-temperature",
+ "title": "Sand Temperature Decides If Turtles Are Boys or Girls",
+ "thumbnail_text": [
+  "HOT SAND",
+  "= GIRLS"
+ ],
+ "beats": [
+  {
+   "text": "Hot sand makes girls. Cool sand makes boys. In sea turtles.",
+   "keyword": "BOY OR GIRL?"
+  },
+  {
+   "text": "The temperature of the nest decides whether a baby turtle hatches female or male.",
+   "keyword": "WARM = FEMALE"
+  },
+  {
+   "text": "The tipping point is only about twenty-nine degrees Celsius.",
+   "keyword": "~29°C"
+  },
+  {
+   "text": "Now it's getting hot: on some warm beaches in Australia, over ninety-nine percent of young green turtles are female.",
+   "keyword": "99% FEMALE"
+  },
+  {
+   "text": "Scientists are watching closely as beaches heat up. Follow for one strange fact a day.",
+   "keyword": "WATCHING"
+  }
+ ],
+ "description": "Sea turtles have temperature-dependent sex determination; the pivotal temperature is near 29°C, warmer incubation producing females. Jensen et al. (2018) found that 99% of young green turtles from the warm northern Great Barrier Reef rookeries were female.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "turtles",
+  "ocean",
+  "marine life",
+  "animals",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Jensen et al. (2018) Environmental warming and feminization of one of the largest sea turtle populations in the world, Current Biology 28",
+  "NOAA Fisheries: sea turtle sex determination"
+ ],
+ "media": [
+  "sea turtle hatchlings",
+  "turtle hatchlings beach",
+  "sea turtle swimming",
+  "turtle nest",
+  "beach sand",
+  "sea turtle"
+ ]
+}

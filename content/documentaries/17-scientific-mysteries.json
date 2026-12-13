@@ -1,0 +1,701 @@
+{
+ "id": "17-scientific-mysteries",
+ "engine": "real",
+ "series": "scientific-mysteries",
+ "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
+ "thumbnail_text": [
+  "STILL",
+  "UNSOLVED"
+ ],
+ "thumb": [
+  1,
+  0
+ ],
+ "description": "Most of the universe is made of something we cannot see. A radio signal from 1977 was never heard again. Nobody has ever watched a wild eel being born. This documentary uses real footage to explore some of the biggest open questions in science, what we know, and what scientists are still trying to find out.",
+ "tags": [
+  "scientific mysteries",
+  "unsolved mysteries",
+  "dark matter",
+  "dark energy",
+  "wow signal",
+  "eels",
+  "sargasso sea",
+  "sleep",
+  "ball lightning",
+  "bird navigation",
+  "origin of life",
+  "science documentary",
+  "space documentary",
+  "science facts",
+  "science"
+ ],
+ "sources": [
+  "Rubin & Ford (1970) Rotation of the Andromeda Nebula from a spectroscopic survey of emission regions, ApJ 159; Zwicky (1933) Helvetica Physica Acta 6",
+  "Planck Collaboration (2020) Planck 2018 results VI: cosmological parameters, A&A 641; NASA Science: Dark Energy, Dark Matter (science.nasa.gov)",
+  "Riess et al. (1998) AJ 116; Perlmutter et al. (1999) ApJ 517; Nobel Prize in Physics 2011 (nobelprize.org)",
+  "Ehman, J. R. (2011) The Big Ear Wow! Signal: what we know and don't know about it after 33 years (bigear.org); NAAPO / Ohio State University Radio Observatory",
+  "Schmidt, J. (1923) The breeding places of the eel, Phil. Trans. R. Soc. B 211; Wright et al. (2022) First direct evidence of adult European eels migrating to their breeding place in the Sargasso Sea, Scientific Reports 12",
+  "Nath et al. (2017) The jellyfish Cassiopea exhibits a sleep-like state, Current Biology 27; Xie et al. (2013) Sleep drives metabolite clearance from the adult brain, Science 342",
+  "Cen, Yuan & Xue (2014) Observation of the optical and spectral characteristics of ball lightning, Physical Review Letters 112",
+  "Mouritsen (2018) Long-distance navigation and magnetoreception in migratory animals, Nature 558; Xu et al. (2021) Magnetic sensitivity of cryptochrome 4 from a migratory songbird, Nature 594",
+  "Rechtschaffen & Bergmann (1995) Sleep deprivation in the rat by the disk-over-water method, Behavioural Brain Research 69; Engels et al. (2014) Anthropogenic electromagnetic noise disrupts magnetic compass orientation in a migratory bird, Nature 509",
+  "ICES / IUCN Red List: European eel (Anguilla anguilla), Critically Endangered (2014, reassessed 2020)",
+  "Naraoka et al. (2023) Soluble organic molecules in samples of the carbonaceous asteroid (162173) Ryugu, Science 379; Bell et al. (2015) Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon, PNAS 112; Miller (1953) A production of amino acids under possible primitive Earth conditions, Science 117"
+ ],
+ "chapters": [
+  {
+   "title": "What We Don't Know",
+   "ambience": "space",
+   "fallback": [
+    "nasa:galaxy",
+    "night sky",
+    "stars"
+   ],
+   "paragraphs": [
+    {
+     "text": "Science has split the atom, mapped the human genome and landed robots on Mars. Yet some of the simplest questions still have no answer.",
+     "media": [
+      "nasa:Mars rover",
+      "video:laboratory",
+      "video:night sky stars"
+     ],
+     "callout": [
+      "STILL",
+      "UNSOLVED"
+     ]
+    },
+    {
+     "text": "What is most of the universe made of? Where do eels go to breed? Why do we sleep? Scientists are working on all of these right now.",
+     "media": [
+      "nasa:galaxy",
+      "video:eel",
+      "video:sleeping"
+     ],
+     "callout": [
+      "OPEN",
+      "QUESTIONS"
+     ]
+    },
+    {
+     "text": "These are some of the biggest mysteries in science: what we know, and what we still don't.",
+     "media": [
+      "video:telescope",
+      "video:microscope",
+      "nasa:nebula"
+     ]
+    },
+    {
+     "text": "Some of these mysteries are as big as the universe. Others are hiding in our own bedrooms, and in the rivers near our homes.",
+     "media": [
+      "nasa:universe",
+      "video:bedroom night",
+      "video:river"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Invisible Matter",
+   "ambience": "space",
+   "fallback": [
+    "nasa:galaxy",
+    "nasa:galaxy cluster",
+    "space"
+   ],
+   "paragraphs": [
+    {
+     "text": "In the 1970s, the astronomer Vera Rubin measured how fast stars orbit the centres of their galaxies. The stars at the edges were moving far too fast.",
+     "media": [
+      "nasa:Andromeda galaxy",
+      "nasa:spiral galaxy",
+      "nasa:galaxy rotation"
+     ],
+     "callout": [
+      "TOO",
+      "FAST"
+     ]
+    },
+    {
+     "text": "At those speeds, the galaxies should fly apart. Something unseen must be adding extra gravity, holding them together.",
+     "media": [
+      "nasa:spiral galaxy",
+      "nasa:galaxy",
+      "nasa:Milky Way"
+     ],
+     "callout": [
+      "SOMETHING",
+      "UNSEEN"
+     ]
+    },
+    {
+     "text": "Scientists call it dark matter. It does not shine, reflect or absorb light, yet there seems to be over five times more of it than all the ordinary matter in stars, planets and people.",
+     "media": [
+      "nasa:galaxy cluster",
+      "nasa:dark matter map",
+      "nasa:Hubble deep field"
+     ],
+     "callout": [
+      "5×",
+      "MORE"
+     ]
+    },
+    {
+     "text": "Giant detectors buried deep underground have spent decades waiting for a dark matter particle to bump into an atom. So far, not one has been caught.",
+     "media": [
+      "video:underground laboratory",
+      "video:particle detector",
+      "video:mine tunnel"
+     ],
+     "callout": [
+      "NOT ONE",
+      "CAUGHT"
+     ]
+    },
+    {
+     "text": "Dark matter also bends light. Giant clusters of galaxies act like lenses, warping the images of galaxies far behind them, and the amount of bending reveals far more mass than we can see.",
+     "media": [
+      "nasa:gravitational lensing",
+      "nasa:galaxy cluster",
+      "nasa:Einstein ring"
+     ],
+     "callout": [
+      "GRAVITY",
+      "BENDS LIGHT"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Force Pushing Space Apart",
+   "ambience": "space",
+   "fallback": [
+    "nasa:supernova",
+    "nasa:deep field",
+    "galaxies"
+   ],
+   "paragraphs": [
+    {
+     "text": "In 1998, two teams of astronomers studying exploding stars made a discovery nobody expected. The expansion of the universe is speeding up.",
+     "media": [
+      "nasa:supernova",
+      "nasa:exploding star",
+      "nasa:galaxies"
+     ],
+     "callout": [
+      "SPEEDING",
+      "UP"
+     ]
+    },
+    {
+     "text": "Gravity should slow the expansion down. Instead, something seems to push space apart, faster and faster. The discovery won the Nobel Prize in Physics in 2011.",
+     "media": [
+      "nasa:Hubble deep field",
+      "nasa:galaxies",
+      "video:space"
+     ],
+     "callout": [
+      "A NOBEL",
+      "PRIZE"
+     ]
+    },
+    {
+     "text": "Scientists named it dark energy. By current measurements, it makes up about sixty-eight percent of everything in the universe, and nobody knows what it is.",
+     "media": [
+      "nasa:universe",
+      "nasa:cosmic web",
+      "nasa:deep field"
+     ],
+     "callout": [
+      "~68%",
+      "UNKNOWN"
+     ]
+    },
+    {
+     "text": "Put together, dark matter and dark energy make up about ninety-five percent of the cosmos. Everything we have ever seen is just the remaining five.",
+     "media": [
+      "nasa:galaxy",
+      "nasa:nebula",
+      "nasa:Earth from space"
+     ],
+     "callout": [
+      "ONLY",
+      "5% SEEN"
+     ]
+    },
+    {
+     "text": "Because of it, distant galaxies are moving away from us ever faster. In the far future, the light of many of them may never be able to reach us at all.",
+     "media": [
+      "nasa:distant galaxies",
+      "nasa:galaxy",
+      "video:night sky"
+     ],
+     "callout": [
+      "DRIFTING",
+      "AWAY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Wow! Signal",
+   "ambience": "space",
+   "fallback": [
+    "radio telescope",
+    "night sky",
+    "stars"
+   ],
+   "paragraphs": [
+    {
+     "text": "On the night of the fifteenth of August 1977, a radio telescope in Ohio called Big Ear picked up a powerful signal from the direction of the constellation Sagittarius.",
+     "media": [
+      "video:radio telescope",
+      "video:radio telescope night",
+      "nasa:Sagittarius"
+     ],
+     "callout": [
+      "15 AUGUST",
+      "1977"
+     ]
+    },
+    {
+     "text": "It lasted seventy-two seconds, exactly as long as a fixed point in the sky took to drift through the telescope's view. It was narrow, strong, and close to a frequency that hydrogen naturally gives off.",
+     "media": [
+      "video:radio telescope",
+      "video:night sky timelapse",
+      "video:radio dish"
+     ],
+     "callout": [
+      "72",
+      "SECONDS"
+     ]
+    },
+    {
+     "text": "Days later, the astronomer Jerry Ehman circled the numbers on a computer printout and wrote one word next to them: Wow!",
+     "media": [
+      "video:old computer printout",
+      "video:paper",
+      "video:observatory"
+     ],
+     "callout": [
+      "WOW!"
+     ]
+    },
+    {
+     "text": "The famous code on the printout, six, E, Q, U, J, five, records how the signal rose and fell. At its peak, it was about thirty times stronger than the background noise of space.",
+     "media": [
+      "video:computer printout",
+      "video:radio telescope",
+      "video:stars"
+     ],
+     "callout": [
+      "30×",
+      "STRONGER"
+     ]
+    },
+    {
+     "text": "The Wow! signal has never been heard again, despite many searches of the same patch of sky. Ideas have ranged from a passing comet to a cloud of hydrogen that suddenly brightened, but none has been confirmed.",
+     "media": [
+      "video:radio telescope array",
+      "video:stars",
+      "nasa:Milky Way"
+     ],
+     "callout": [
+      "NEVER",
+      "HEARD AGAIN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where Eels Are Born",
+   "ambience": "ocean",
+   "fallback": [
+    "eel",
+    "underwater",
+    "ocean"
+   ],
+   "paragraphs": [
+    {
+     "text": "Eels have puzzled people for more than two thousand years. Aristotle never found eggs inside an eel and suggested they grew out of mud.",
+     "media": [
+      "video:eel",
+      "video:eel underwater",
+      "video:river"
+     ],
+     "callout": [
+      "BORN FROM",
+      "MUD?"
+     ]
+    },
+    {
+     "text": "In the early 1900s, the Danish scientist Johannes Schmidt spent years catching tiny eel larvae across the Atlantic. The smallest ones came from the Sargasso Sea, thousands of kilometres from the rivers of Europe.",
+     "media": [
+      "video:Atlantic ocean",
+      "video:ocean waves",
+      "video:sargassum seaweed"
+     ],
+     "callout": [
+      "SARGASSO",
+      "SEA"
+     ]
+    },
+    {
+     "text": "The journey is extraordinary. Adult eels stop eating, their eyes grow larger and their bodies turn silver as they head out to sea, travelling for months to the place they left as larvae. After spawning, the adults are thought to die.",
+     "media": [
+      "video:eel",
+      "video:silver eel",
+      "video:ocean underwater"
+     ],
+     "callout": [
+      "A ONE-WAY",
+      "JOURNEY"
+     ]
+    },
+    {
+     "text": "The mystery matters. The number of young European eels reaching Europe has fallen sharply since the 1980s, and the species is now critically endangered.",
+     "media": [
+      "video:glass eels",
+      "video:eel river",
+      "video:river europe"
+     ],
+     "callout": [
+      "CRITICALLY",
+      "ENDANGERED"
+     ]
+    },
+    {
+     "text": "In 2022, researchers finally tracked adult European eels with satellite tags all the way to the edge of the Sargasso Sea.",
+     "media": [
+      "video:eel swimming",
+      "video:deep ocean",
+      "video:ocean aerial"
+     ],
+     "callout": [
+      "TRACKED",
+      "IN 2022"
+     ]
+    },
+    {
+     "text": "Yet no one has ever seen wild eels spawn, and no one has found a wild eel egg in the ocean. The eel's birth is still one of the ocean's best-kept secrets.",
+     "media": [
+      "video:eel",
+      "video:deep sea",
+      "video:ocean night"
+     ],
+     "callout": [
+      "NEVER",
+      "SEEN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Why Do We Sleep?",
+   "ambience": "air",
+   "fallback": [
+    "sleeping",
+    "night",
+    "bedroom"
+   ],
+   "paragraphs": [
+    {
+     "text": "We spend about a third of our lives asleep, helpless and unaware. From an evolutionary point of view, that is a huge risk. So why do it?",
+     "media": [
+      "video:sleeping",
+      "video:night city",
+      "video:bed"
+     ],
+     "callout": [
+      "⅓ OF",
+      "OUR LIVES"
+     ]
+    },
+    {
+     "text": "Sleep is ancient. In 2017, scientists showed that upside-down jellyfish, animals with no brain at all, settle into a sleep-like state at night.",
+     "media": [
+      "video:upside down jellyfish",
+      "video:jellyfish",
+      "video:jellyfish aquarium"
+     ],
+     "callout": [
+      "NO BRAIN,",
+      "STILL SLEEPS"
+     ]
+    },
+    {
+     "text": "In mice, the brain clears away waste much faster during sleep than when awake. Sleep also helps the brain store memories.",
+     "media": [
+      "video:brain",
+      "video:sleeping mouse",
+      "video:neurons"
+     ],
+     "callout": [
+      "BRAIN",
+      "CLEANING"
+     ]
+    },
+    {
+     "text": "Going without sleep is dangerous. In classic experiments, rats kept from sleeping completely died within a few weeks.",
+     "media": [
+      "video:rat",
+      "video:laboratory rat",
+      "video:night"
+     ],
+     "callout": [
+      "SLEEP IS",
+      "VITAL"
+     ]
+    },
+    {
+     "text": "But there is still no single agreed answer to why sleep evolved in the first place, and why almost every animal studied so far seems to need it.",
+     "media": [
+      "video:cat sleeping",
+      "video:sleeping dog",
+      "video:bird sleeping"
+     ],
+     "callout": [
+      "NO SINGLE",
+      "ANSWER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ball Lightning",
+   "ambience": "rain",
+   "fallback": [
+    "lightning",
+    "storm",
+    "thunderstorm"
+   ],
+   "paragraphs": [
+    {
+     "text": "For centuries, people have described glowing balls of light that appear during thunderstorms, float through the air for a few seconds, and then vanish.",
+     "media": [
+      "video:lightning storm",
+      "video:thunderstorm night",
+      "video:lightning"
+     ],
+     "callout": [
+      "BALLS OF",
+      "LIGHT"
+     ]
+    },
+    {
+     "text": "Many scientists doubted that ball lightning was real. Then, in 2012, researchers in China studying lightning filmed one by chance, with an instrument that also recorded its light.",
+     "media": [
+      "video:lightning strike",
+      "video:storm clouds",
+      "video:lightning slow motion"
+     ],
+     "callout": [
+      "CAUGHT ON",
+      "CAMERA"
+     ]
+    },
+    {
+     "text": "A ball of light rose where lightning struck the ground, and glowed for over a second. Its light contained silicon, iron and calcium, elements found in soil.",
+     "media": [
+      "video:lightning ground",
+      "video:soil",
+      "video:storm"
+     ],
+     "callout": [
+      "MADE OF",
+      "SOIL?"
+     ]
+    },
+    {
+     "text": "One idea is that lightning vaporises soil, and the hot vapour burns slowly in the air. But no explanation yet accounts for every report, and the phenomenon remains a mystery.",
+     "media": [
+      "video:lightning",
+      "video:storm night",
+      "video:thunderstorm"
+     ],
+     "callout": [
+      "STILL A",
+      "MYSTERY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Birds' Hidden Compass",
+   "ambience": "air",
+   "fallback": [
+    "bird migration",
+    "flock of birds",
+    "birds flying"
+   ],
+   "paragraphs": [
+    {
+     "text": "Every year, billions of migrating birds fly thousands of kilometres, often at night, and many return to the very same place.",
+     "media": [
+      "video:bird migration",
+      "video:birds flying night",
+      "video:flock of birds"
+     ],
+     "callout": [
+      "BILLIONS",
+      "OF BIRDS"
+     ]
+    },
+    {
+     "text": "Experiments show that many of them can sense Earth's magnetic field. But how a bird actually feels magnetism is still being worked out.",
+     "media": [
+      "video:robin",
+      "video:bird",
+      "video:compass"
+     ],
+     "callout": [
+      "A HIDDEN",
+      "COMPASS"
+     ]
+    },
+    {
+     "text": "In experiments with European robins, weak radio noise, even from ordinary electronic equipment, was enough to disrupt their magnetic compass.",
+     "media": [
+      "video:european robin",
+      "video:robin bird",
+      "video:bird singing"
+     ],
+     "callout": [
+      "DISRUPTED",
+      "BY NOISE"
+     ]
+    },
+    {
+     "text": "A leading idea is that a protein in the bird's eye, called cryptochrome, reacts to the field through quantum effects, perhaps letting birds see magnetic lines. It is an idea scientists are still testing.",
+     "media": [
+      "video:bird eye close up",
+      "video:robin bird",
+      "video:birds sunset"
+     ],
+     "callout": [
+      "QUANTUM",
+      "VISION?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How Did Life Begin?",
+   "ambience": "ocean",
+   "fallback": [
+    "hot spring",
+    "ocean",
+    "volcano"
+   ],
+   "paragraphs": [
+    {
+     "text": "The biggest question of all may be how life started. Earth formed about four and a half billion years ago, and possible traces of life appear in some of the oldest rocks we have.",
+     "media": [
+      "video:early earth volcano",
+      "video:lava",
+      "nasa:Earth"
+     ],
+     "callout": [
+      "4.5 BILLION",
+      "YEARS"
+     ]
+    },
+    {
+     "text": "In 1953, the chemist Stanley Miller sent sparks through a mixture of gases and water. Within days, amino acids, building blocks of proteins, formed on their own.",
+     "media": [
+      "video:laboratory",
+      "video:electric spark",
+      "video:chemistry"
+     ],
+     "callout": [
+      "LIFE'S",
+      "BUILDING BLOCKS"
+     ]
+    },
+    {
+     "text": "Some of those ingredients even arrive from space. Amino acids have been found in meteorites, and in samples brought back from the asteroid Ryugu by a Japanese spacecraft.",
+     "media": [
+      "nasa:asteroid",
+      "video:meteorite",
+      "nasa:asteroid sample"
+     ],
+     "callout": [
+      "FROM",
+      "SPACE"
+     ]
+    },
+    {
+     "text": "Turning those building blocks into a living cell is a much harder step. Did life begin in warm pools on land, or at hot vents on the sea floor? Nobody knows for certain yet.",
+     "media": [
+      "video:hot spring",
+      "video:hydrothermal vent",
+      "video:volcanic pool"
+     ],
+     "callout": [
+      "NOBODY",
+      "KNOWS YET"
+     ]
+    },
+    {
+     "text": "Some scientists have even suggested that life's ingredients, or life itself, could travel between worlds on rocks blasted into space. So far, there is no evidence that it ever did.",
+     "media": [
+      "nasa:meteor",
+      "video:meteor shower",
+      "nasa:Mars"
+     ],
+     "callout": [
+      "LIFE FROM",
+      "ELSEWHERE?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Next Answers",
+   "ambience": "space",
+   "fallback": [
+    "nasa:galaxy",
+    "night sky",
+    "telescope"
+   ],
+   "paragraphs": [
+    {
+     "text": "Every one of these mysteries is being studied right now, with new telescopes, deep ocean tags, sleep labs and storm cameras.",
+     "media": [
+      "video:telescope",
+      "video:observatory",
+      "video:laboratory"
+     ],
+     "callout": [
+      "THE SEARCH",
+      "GOES ON"
+     ]
+    },
+    {
+     "text": "Some answers may come within our lifetimes. And if history is a guide, each one will reveal new questions that nobody has even thought to ask yet.",
+     "media": [
+      "nasa:galaxy",
+      "video:night sky stars",
+      "nasa:Hubble deep field"
+     ],
+     "callout": [
+      "NEW",
+      "QUESTIONS"
+     ]
+    },
+    {
+     "text": "Not knowing is not a failure of science. It is where science begins.",
+     "media": [
+      "video:night sky stars",
+      "video:telescope night",
+      "nasa:nebula"
+     ],
+     "callout": [
+      "WHERE SCIENCE",
+      "BEGINS"
+     ]
+    }
+   ]
+  }
+ ],
+ "category": "Scientific Mysteries"
+}

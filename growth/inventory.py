@@ -44,6 +44,8 @@ CATEGORIES = {
 
 
 def category(script):
+    if script.get("category") in CATEGORIES:   # set by the writer when tags span several themes
+        return script["category"]
     tags = {t.lower() for t in script.get("tags", [])}
     best = max(CATEGORIES.items(), key=lambda kv: len(kv[1] & tags))
     return best[0] if best[1] & tags else "Strange Science Facts"
@@ -174,7 +176,7 @@ def projected_doc_shorts(doc, release, sc, sched, now, days):
         s = doc2shorts.to_script(doc, p, n, None)
         out.append({"at": at, "kind": "doc-short", "id": s["id"], "title": s["title"], "category": category(doc),
                     "status": "Planned", "doc": doc["id"], "doc_kind": p["kind"],
-                    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"})
+                    "platforms": "YouTube, Instagram, Facebook"})
     return out
 
 
@@ -186,6 +188,7 @@ def summary(items, sq, dq, used_s, used_d):
     missing_d = by_status[("documentary", "Missing")]
     first_gap = next((i["at"].strftime("%Y-%m-%d %H:%M UTC") for i in items if i["status"] == "Missing"), None)
     return {
+        "stages": stages(items),
         "slots": dict(by_kind),
         "status": {f"{k}: {s}": n for (k, s), n in sorted(by_status.items())},
         "short_scripts_in_stock": len(sq), "documentary_scripts_in_stock": len(dq),
@@ -193,6 +196,32 @@ def summary(items, sq, dq, used_s, used_d):
         "first_gap": first_gap,
         "categories": dict(Counter(i["category"] for i in items if i.get("category"))),
     }
+
+
+STAGES = ["script ready", "video produced", "passed review", "scheduled", "published"]
+# inventory status -> the furthest stage reached (one stage per item, never counted twice)
+STAGE_OF = {"Planned": None, "Script Ready": "script ready", "QC Passed": "passed review",
+            "Ready to Publish": "passed review", "Scheduled": "scheduled", "Published": "published"}
+
+
+def stages(items):
+    """Owner's view: how many items of each kind have reached each stage. A Short's video is made
+    and checked only in its own run, 40 minutes before its slot (documentaries: test render the
+    day before, final render 4 h before), so future items honestly stay at "script ready"."""
+    out = {}
+    for kind in ("short", "documentary", "doc-short"):
+        mine = [i for i in items if i["kind"] == kind]
+        row = {st: 0 for st in STAGES}
+        row["planned only"] = sum(1 for i in mine if i["status"] == "Planned")
+        row["missing"] = sum(1 for i in mine if i["status"] in ("Missing", "Failed"))
+        for i in mine:
+            st = STAGE_OF.get(i["status"])
+            if st:
+                row[st] += 1
+        # "Ready to Publish" has a stored render: produced and reviewed
+        row["video produced"] = sum(1 for i in mine if i["status"] in ("Ready to Publish", "Published"))
+        out[kind] = row
+    return out
 
 
 # ------------------------------------------------------------------ resources ---
@@ -205,11 +234,10 @@ def resources(inv):
         "shorts": n_s, "documentaries": n_d,
         "runner_hours": round((n_s * short_min + n_d * (doc_min + pre_min)) / 60, 1),
         "artifact_gb": round((n_s * 25 + n_d * 480) / 1024, 1),
-        "youtube_uploads_per_day_max": 6,
         "notes": [
             "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
             "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
-            "YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.",
+            "YouTube Data API: the Google Cloud project quota (10,000 units/day by default; an upload costs about 1,600 units) is separate from the channel's own upload limit; neither is assumed: a real quotaExceeded / uploadLimitExceeded error moves only that YouTube upload and is logged.",
             "Pixabay API: 100 requests/minute (24 h cache); NASA and Wikimedia: free, no key.",
             "Instagram: 50 API posts per 24 h; Facebook Reels: no practical limit at this volume.",
         ],
@@ -229,6 +257,17 @@ def markdown(inv):
          f"- First empty slot: {s['first_gap'] or 'none in this window'}", ""]
     L += ["| Kind | Status | Count |", "|---|---|---|"]
     L += [f"| {k.split(': ')[0]} | {k.split(': ')[1]} | {n} |" for k, n in s["status"].items()]
+    st = s.get("stages") or {}
+    if st:
+        L += ["", "## Stage of each item (furthest stage reached)", "",
+              "| Kind | " + " | ".join(STAGES) + " | planned only | missing |",
+              "|---|" + "---|" * (len(STAGES) + 2)]
+        L += [f"| {k} | " + " | ".join(str(r[x]) for x in STAGES + ["planned only", "missing"]) + " |"
+              for k, r in st.items()]
+        L += ["", "_A Short is rendered and checked only in its own run, 40 minutes before its slot; a documentary "
+              "gets a test render the day before and its final render 4 h before release. Until then an item is "
+              "only a script: the month is complete when these become published, not when scripts exist. "
+              "\"planned only\" = documentary Shorts cut from a film after it is released (extra to the daily Shorts)._"]
     L += ["", "## Categories", ""] + [f"- {c}: {n}" for c, n in sorted(s["categories"].items(), key=lambda x: -x[1])]
     L += ["", "## Resources (free limits)", "",
           f"- {res['shorts']} Shorts + {res['documentaries']} documentaries ≈ {res['runner_hours']} runner hours, "
