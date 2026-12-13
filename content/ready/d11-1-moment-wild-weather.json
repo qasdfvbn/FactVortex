@@ -1,0 +1,20 @@
+{
+ "id": "d11-1-moment-wild-weather",
+ "kind": "doc-short",
+ "asset": "d11-1-moment-wild-weather.tar",
+ "sha256": "1980bbc33c767ff8f32e254150756d5b186d6e332a9a7dcf7942c0ee59707583",
+ "bytes": 17295360,
+ "video_key": "a37e45323808e66e8aa2",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:35:11Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

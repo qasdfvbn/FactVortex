@@ -1,0 +1,17 @@
+{
+ "id": "c015-moth-hearing",
+ "kind": "creative",
+ "asset": "c015-moth-hearing.tar",
+ "sha256": "dadf8d22595299982b33d0dfac7c1fee9ebc5d386a7e89c10ee74a9e453e3525",
+ "bytes": 6604800,
+ "video_key": "92456b7b2add2bc96c45",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:19:34Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

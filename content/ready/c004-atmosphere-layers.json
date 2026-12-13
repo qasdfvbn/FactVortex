@@ -1,0 +1,17 @@
+{
+ "id": "c004-atmosphere-layers",
+ "kind": "creative",
+ "asset": "c004-atmosphere-layers.tar",
+ "sha256": "23546898fab328f6dd33015f8836f012b9443776e42a3533767306fa50b28be0",
+ "bytes": 8366080,
+ "video_key": "bb8d3f4771a4c0b69683",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:10:10Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

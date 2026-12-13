@@ -1,0 +1,20 @@
+{
+ "id": "d11-2-fact-wild-weather",
+ "kind": "doc-short",
+ "asset": "d11-2-fact-wild-weather.tar",
+ "sha256": "5350b7abeb56d72a5e9934cae4a67773e7c59290fe973697b767761323884835",
+ "bytes": 13639680,
+ "video_key": "0afe98f8c7c677aeef11",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:37:41Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

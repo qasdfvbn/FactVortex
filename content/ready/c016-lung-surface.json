@@ -1,0 +1,17 @@
+{
+ "id": "c016-lung-surface",
+ "kind": "creative",
+ "asset": "c016-lung-surface.tar",
+ "sha256": "323250bd0d85692c99726e72b3d984b08ecf9ac229596ab888061c8f4d14a181",
+ "bytes": 4413440,
+ "video_key": "195bab15f3d2e6c5a5eb",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:18:04Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "whiteboard"
+ },
+ "artifact": true
+}

@@ -1,0 +1,17 @@
+{
+ "id": "c028-ant-count",
+ "kind": "creative",
+ "asset": "c028-ant-count.tar",
+ "sha256": "8cb54a57568e21c9d8058d5df9157bbb590c6cdf4186f7ec279b0b66b3009d8e",
+ "bytes": 14960640,
+ "video_key": "391cfd12f07c8aea88d3",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:38:59Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "investigation"
+ },
+ "artifact": true
+}

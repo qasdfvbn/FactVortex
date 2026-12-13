@@ -1,0 +1,17 @@
+{
+ "id": "c017-stubbed-toe",
+ "kind": "creative",
+ "asset": "c017-stubbed-toe.tar",
+ "sha256": "efbd12dfe44786b02d6879c2d1950bdf587fcd9c35d18a93bd4795c3ade9fe6b",
+ "bytes": 7628800,
+ "video_key": "4cb2ec80bae672021c04",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:20:32Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

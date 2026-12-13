@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-13T21:07Z",
+ "generated": "2026-12-13T22:47Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-13T20:40:00Z",
-   "kind": "doc-short",
-   "id": "d04-1-moment-savanna-predators",
-   "title": "How Lions Really Hunt",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "04-savanna-predators",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-14T00:40:00Z",
    "kind": "short",
@@ -39,7 +28,7 @@
    "id": "c001-bat-echolocation",
    "title": "How Bats Hunt in Total Darkness Using Echoes",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -61,7 +50,7 @@
    "id": "c002-sun-size",
    "title": "About 1.3 Million Earths Could Fit Inside the Sun",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
@@ -113,7 +102,7 @@
    "id": "c003-light-travel-time",
    "title": "Light From Neptune Takes About 4 Hours to Reach Us",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -135,7 +124,7 @@
    "id": "c004-atmosphere-layers",
    "title": "Three Quarters of Earth's Air Is in Its Lowest Layer",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -156,7 +145,7 @@
    "id": "d05-2-fact-planets-real-footage",
    "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "05-planets-real-footage",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -187,7 +176,7 @@
    "id": "c005-ocean-zones",
    "title": "Below 1,000 Metres the Ocean Gets No Sunlight",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -198,7 +187,7 @@
    "id": "d05-3-teaser-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "05-planets-real-footage",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -209,7 +198,7 @@
    "id": "c006-heart-pump",
    "title": "Your Heart Pumps About 7,500 Litres of Blood a Day",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -261,7 +250,7 @@
    "id": "c007-blood-vessel-length",
    "title": "Your Blood Vessels Could Circle Earth 2.5 Times",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -283,7 +272,7 @@
    "id": "c008-planets-between-earth-moon",
    "title": "Every Planet Could Fit Between Earth and the Moon",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -335,7 +324,7 @@
    "id": "c009-plates-fingernails",
    "title": "The Atlantic Ocean Widens About as Fast as Fingernails Grow",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -357,7 +346,7 @@
    "id": "c010-hurricane-eye",
    "title": "The Calmest Place in a Hurricane Is Its Centre",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -409,7 +398,7 @@
    "id": "c011-fresh-water",
    "title": "Only About 2.5 Percent of Earth's Water Is Fresh",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
@@ -431,7 +420,7 @@
    "id": "c012-tallest-tree",
    "title": "The Tallest Known Tree Is Taller Than the Statue of Liberty",
    "category": "Extraordinary Scientific Discoveries",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -483,7 +472,7 @@
    "id": "c013-blue-sky",
    "title": "The Sky Is Blue Because Air Scatters Blue Light Most",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -505,7 +494,7 @@
    "id": "c014-space-station-basketball",
    "title": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -557,7 +546,7 @@
    "id": "c015-moth-hearing",
    "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -579,7 +568,7 @@
    "id": "c016-lung-surface",
    "title": "Your Lungs Hide About 480 Million Tiny Air Sacs",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -642,7 +631,7 @@
    "id": "c017-stubbed-toe",
    "title": "Why You Feel a Stubbed Toe Twice",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -664,7 +653,7 @@
    "id": "c018-virus-scale",
    "title": "700 Flu Viruses Could Line Up Across One Human Hair",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -716,7 +705,7 @@
    "id": "c019-lituya-bay-wave",
    "title": "A Wave in Alaska Reached 524 Metres Up a Mountain",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -738,7 +727,7 @@
    "id": "c020-record-hailstone",
    "title": "The Biggest Hailstone on Record Was 20 Centimetres Wide",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -770,7 +759,7 @@
    "id": "046-bone-remodeling",
    "title": "Your Bones Are Constantly Rebuilding",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
   },
@@ -790,7 +779,7 @@
    "id": "c021-coldest-air-vostok",
    "title": "Antarctica's Air Once Got Colder Than Dry Ice",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -812,7 +801,7 @@
    "id": "c022-how-gps-works",
    "title": "Your Phone Finds You by Timing Signals From Space",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -864,7 +853,7 @@
    "id": "c023-locating-earthquakes",
    "title": "How Scientists Find Where an Earthquake Started",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -875,7 +864,7 @@
    "id": "d09-1-moment-masters-of-disguise",
    "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
    "category": "Animal Survival",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "09-masters-of-disguise",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -886,7 +875,7 @@
    "id": "c024-how-submarines-dive",
    "title": "A Submarine Sinks by Letting the Sea In",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -897,7 +886,7 @@
    "id": "d09-2-fact-masters-of-disguise",
    "title": "The True Masters of Colour Change Live in the Sea",
    "category": "Animal Survival",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "09-masters-of-disguise",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -938,7 +927,7 @@
    "id": "c025-earth-history-one-day",
    "title": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight",
    "category": "Extraordinary Scientific Discoveries",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -949,7 +938,7 @@
    "id": "d09-3-teaser-masters-of-disguise",
    "title": "Masters of Disguise | Documentary Teaser",
    "category": "Animal Survival",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "09-masters-of-disguise",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -960,7 +949,7 @@
    "id": "c026-mars-gravity",
    "title": "On Mars You Would Weigh 38 Percent as Much",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -981,7 +970,7 @@
    "id": "11-wild-weather",
    "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
    "sources": 16
@@ -1012,7 +1001,7 @@
    "id": "c027-weight-of-air",
    "title": "Every Square Metre Carries 10 Tonnes of Air",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1023,7 +1012,7 @@
    "id": "d11-1-moment-wild-weather",
    "title": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "11-wild-weather",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1034,7 +1023,7 @@
    "id": "c028-ant-count",
    "title": "There Are About 20 Quadrillion Ants on Earth",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1055,7 +1044,7 @@
    "id": "d11-2-fact-wild-weather",
    "title": "Lightning Can Travel Astonishing Distances",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "11-wild-weather",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1066,7 +1055,7 @@
    "id": "059-bee-waggle-dance",
    "title": "Bees Give Directions by Dancing",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -2249,60 +2238,60 @@
   "stages": {
    "short": {
     "script ready": 90,
-    "video produced": 52,
-    "passed review": 52,
-    "scheduled": 52,
+    "video produced": 54,
+    "passed review": 54,
+    "scheduled": 54,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 38
+    "to prepare": 36
    },
    "creative": {
     "script ready": 60,
-    "video produced": 0,
-    "passed review": 0,
-    "scheduled": 0,
+    "video produced": 28,
+    "passed review": 28,
+    "scheduled": 28,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 60
+    "to prepare": 32
    },
    "documentary": {
     "script ready": 15,
-    "video produced": 4,
-    "passed review": 4,
-    "scheduled": 4,
+    "video produced": 5,
+    "passed review": 5,
+    "scheduled": 5,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 11
+    "to prepare": 10
    },
    "doc-short": {
-    "script ready": 47,
-    "video produced": 16,
-    "passed review": 16,
-    "scheduled": 16,
-    "published": 1,
+    "script ready": 46,
+    "video produced": 22,
+    "passed review": 22,
+    "scheduled": 22,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 31
+    "to prepare": 24
    }
   },
   "slots": {
-   "doc-short": 47,
    "short": 90,
    "creative": 60,
+   "doc-short": 46,
    "documentary": 15
   },
   "status": {
-   "creative: Script Ready": 60,
-   "doc-short: Published": 1,
-   "doc-short: Ready to Publish": 15,
-   "doc-short: Script Ready": 31,
-   "documentary: Ready to Publish": 4,
-   "documentary: Script Ready": 11,
-   "short: Ready to Publish": 52,
-   "short: Script Ready": 38
+   "creative: Ready to Publish": 28,
+   "creative: Script Ready": 32,
+   "doc-short: Ready to Publish": 22,
+   "doc-short: Script Ready": 24,
+   "documentary: Ready to Publish": 5,
+   "documentary: Script Ready": 10,
+   "short: Ready to Publish": 54,
+   "short: Script Ready": 36
   },
   "short_scripts_in_stock": 155,
   "documentary_scripts_in_stock": 15,
@@ -2310,7 +2299,7 @@
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Wildlife and Animals": 53,
+   "Wildlife and Animals": 52,
    "Strange Science Facts": 47,
    "Space and Astronomy": 37,
    "Extreme Nature": 31,
@@ -2334,21 +2323,19 @@
    "doc-short": 45
   },
   "done": {
-   "short": 52,
-   "creative": 0,
-   "documentary": 4,
-   "doc-short": 14
+   "short": 54,
+   "creative": 28,
+   "documentary": 5,
+   "doc-short": 21
   },
   "remaining": {
-   "short": 38,
-   "creative": 60,
-   "documentary": 11,
-   "doc-short": 31
+   "short": 36,
+   "creative": 32,
+   "documentary": 10,
+   "doc-short": 24
   },
   "not_ready": {
    "short": [
-    "046-bone-remodeling",
-    "059-bee-waggle-dance",
     "071-bats-flight",
     "072-starfish-no-blood",
     "073-emperor-penguin-dive",
@@ -2387,34 +2374,6 @@
     "106-why-we-yawn"
    ],
    "creative": [
-    "c001-bat-echolocation",
-    "c002-sun-size",
-    "c003-light-travel-time",
-    "c004-atmosphere-layers",
-    "c005-ocean-zones",
-    "c006-heart-pump",
-    "c007-blood-vessel-length",
-    "c008-planets-between-earth-moon",
-    "c009-plates-fingernails",
-    "c010-hurricane-eye",
-    "c011-fresh-water",
-    "c012-tallest-tree",
-    "c013-blue-sky",
-    "c014-space-station-basketball",
-    "c015-moth-hearing",
-    "c016-lung-surface",
-    "c017-stubbed-toe",
-    "c018-virus-scale",
-    "c019-lituya-bay-wave",
-    "c020-record-hailstone",
-    "c021-coldest-air-vostok",
-    "c022-how-gps-works",
-    "c023-locating-earthquakes",
-    "c024-how-submarines-dive",
-    "c025-earth-history-one-day",
-    "c026-mars-gravity",
-    "c027-weight-of-air",
-    "c028-ant-count",
     "c029-antarctic-ice",
     "c030-amazon-river-flow",
     "c031-oldest-tree",
@@ -2451,7 +2410,6 @@
    "documentary": [
     "05-planets-real-footage",
     "10-coral-reefs-cities-under-the-sea",
-    "11-wild-weather",
     "12-great-migrations",
     "13-the-moon",
     "14-dinosaurs-what-fossils-reveal",
@@ -2462,13 +2420,6 @@
     "19-rainforests-wildest-jungles"
    ],
    "doc-short": [
-    "d05-2-fact-planets-real-footage",
-    "d05-3-teaser-planets-real-footage",
-    "d09-1-moment-masters-of-disguise",
-    "d09-2-fact-masters-of-disguise",
-    "d09-3-teaser-masters-of-disguise",
-    "d11-1-moment-wild-weather",
-    "d11-2-fact-wild-weather",
     "d11-3-teaser-wild-weather",
     "d13-1-moment-the-moon",
     "d13-2-fact-the-moon",
@@ -2498,9 +2449,9 @@
   }
  },
  "resources": {
-  "shorts": 197,
+  "shorts": 196,
   "documentaries": 15,
-  "runner_hours": 73.5,
+  "runner_hours": 73.2,
   "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

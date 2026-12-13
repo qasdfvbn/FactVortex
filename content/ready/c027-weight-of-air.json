@@ -1,0 +1,17 @@
+{
+ "id": "c027-weight-of-air",
+ "kind": "creative",
+ "asset": "c027-weight-of-air.tar",
+ "sha256": "2690253ea1d0865391cb39aacace4edfe0d775a92504c120818bd2a8654a1361",
+ "bytes": 6574080,
+ "video_key": "ffed1a381879f4bfbf56",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:32:07Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

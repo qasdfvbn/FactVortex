@@ -1,0 +1,19 @@
+{
+ "id": "046-bone-remodeling",
+ "kind": "short",
+ "asset": "046-bone-remodeling.tar",
+ "sha256": "95bc039ff2cf8a983febb243c1b4c8235adec9392fdca66639c1dc65c908d2de",
+ "bytes": 17070080,
+ "video_key": "26e40343ca578869e916",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:23:12Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 6,
+  "video_shots": 2,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}

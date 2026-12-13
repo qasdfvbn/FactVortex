@@ -1,0 +1,20 @@
+{
+ "id": "d05-3-teaser-planets-real-footage",
+ "kind": "doc-short",
+ "asset": "d05-3-teaser-planets-real-footage.tar",
+ "sha256": "1e5023a620548fab91786865ec15752120c313398a07e4c59d8ac41c0a8efe7a",
+ "bytes": 12001280,
+ "video_key": "a80a70ad50c95251df6c",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:14:19Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 0,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

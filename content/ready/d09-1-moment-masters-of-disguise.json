@@ -1,0 +1,20 @@
+{
+ "id": "d09-1-moment-masters-of-disguise",
+ "kind": "doc-short",
+ "asset": "d09-1-moment-masters-of-disguise.tar",
+ "sha256": "1313d1b181f79625d62d70a80de63ecd92dea20c0b7a139d3f7e4f5fb75e1e48",
+ "bytes": 20766720,
+ "video_key": "3c27ffdce7dba3ebcb4e",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:29:16Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}

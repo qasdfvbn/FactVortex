@@ -1,0 +1,17 @@
+{
+ "id": "c008-planets-between-earth-moon",
+ "kind": "creative",
+ "asset": "c008-planets-between-earth-moon.tar",
+ "sha256": "504ded9b68693a14392645ce8ddc478e234ae07e7368f5d657ec9488eda046ae",
+ "bytes": 8929280,
+ "video_key": "bcde5a1929b17f5b0884",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:14:44Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

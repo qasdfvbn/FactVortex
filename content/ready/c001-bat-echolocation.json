@@ -1,0 +1,17 @@
+{
+ "id": "c001-bat-echolocation",
+ "kind": "creative",
+ "asset": "c001-bat-echolocation.tar",
+ "sha256": "f35c9643e75d998c4f286556db34b6ce6205ad4b8767c84b1d32508f1f8d1a52",
+ "bytes": 10219520,
+ "video_key": "322f5059ad2c0ae8b1b7",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:10:04Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "11-wild-weather",
+ "kind": "documentary",
+ "asset": "11-wild-weather.tar",
+ "sha256": "3630368fa7798bdac157724aa7f9c15b282f32496f42845a8c2dcd0a28be3d83",
+ "bytes": 482641920,
+ "video_key": "573f34948a38762a1460",
+ "qc": "PASS",
+ "rendered": "2026-12-13T22:46:36Z",
+ "run": "49163803085",
+ "checks": {
+  "documentary_qc": "QC PASS, 545s, natural voice"
+ },
+ "artifact": true
+}

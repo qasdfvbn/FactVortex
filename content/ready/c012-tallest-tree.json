@@ -1,0 +1,17 @@
+{
+ "id": "c012-tallest-tree",
+ "kind": "creative",
+ "asset": "c012-tallest-tree.tar",
+ "sha256": "d8c0db74d725dc73728edd4cb5a8593593641c9d5e276337d795d4a4d42bb35d",
+ "bytes": 17203200,
+ "video_key": "4f41ced29619d8a670d9",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:18:26Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "investigation"
+ },
+ "artifact": true
+}

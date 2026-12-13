@@ -1,0 +1,17 @@
+{
+ "id": "c005-ocean-zones",
+ "kind": "creative",
+ "asset": "c005-ocean-zones.tar",
+ "sha256": "0d3180a4ace5ebc4e92b299a9461b31e685a4a72656724aed40160dcbdd4a9be",
+ "bytes": 6533120,
+ "video_key": "0ff29eed70ee49954af8",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:11:38Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

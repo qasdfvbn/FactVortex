@@ -1,0 +1,17 @@
+{
+ "id": "c023-locating-earthquakes",
+ "kind": "creative",
+ "asset": "c023-locating-earthquakes.tar",
+ "sha256": "127abdaab182dbfc9e0641a8a4bc912f9382f44fbc3ab986cac84494b544c1e9",
+ "bytes": 8099840,
+ "video_key": "49c7262990cc05bda9e1",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:25:32Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

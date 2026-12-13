@@ -1,0 +1,17 @@
+{
+ "id": "c007-blood-vessel-length",
+ "kind": "creative",
+ "asset": "c007-blood-vessel-length.tar",
+ "sha256": "05f9e1488ec63e4286da1c65f44e66b8198cece038906db36de924cb776b0acf",
+ "bytes": 3952640,
+ "video_key": "325fde55f5e865804363",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:13:36Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "scale"
+ },
+ "artifact": true
+}

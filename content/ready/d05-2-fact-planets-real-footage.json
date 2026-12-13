@@ -1,0 +1,20 @@
+{
+ "id": "d05-2-fact-planets-real-footage",
+ "kind": "doc-short",
+ "asset": "d05-2-fact-planets-real-footage.tar",
+ "sha256": "e862f267e250c5db7223ae76f369e3aff2c302495e73e7bd8363e420040c8b86",
+ "bytes": 13424640,
+ "video_key": "c51afc412154b60ca5ec",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:16:12Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 2,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,17 @@
+{
+ "id": "c022-how-gps-works",
+ "kind": "creative",
+ "asset": "c022-how-gps-works.tar",
+ "sha256": "2f284a9904e001658fe28c7ec27f874978f394dd91c6a636fb952fa387797645",
+ "bytes": 10403840,
+ "video_key": "d8938ac59b4b24e097f0",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:23:04Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

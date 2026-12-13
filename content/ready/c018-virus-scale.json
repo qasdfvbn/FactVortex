@@ -1,0 +1,17 @@
+{
+ "id": "c018-virus-scale",
+ "kind": "creative",
+ "asset": "c018-virus-scale.tar",
+ "sha256": "e4e18add8e3cad1b7ec1c0bdc58aa0448c66c4e1bf3de53764fd8ec977463b84",
+ "bytes": 4024320,
+ "video_key": "de4b076377988da60dfd",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:19:57Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "scale"
+ },
+ "artifact": true
+}

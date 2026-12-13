@@ -1,0 +1,17 @@
+{
+ "id": "c021-coldest-air-vostok",
+ "kind": "creative",
+ "asset": "c021-coldest-air-vostok.tar",
+ "sha256": "736e091abfb3ddd9da783a77ef7522766b7e79db22552c39d6a156d004c710e5",
+ "bytes": 9011200,
+ "video_key": "712419181716b7ccc00d",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:23:48Z",
+ "run": "49163803085",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "radar"
+ },
+ "artifact": true
+}
