@@ -555,12 +555,8 @@ def main():
             raise SystemExit(f"QC failed, not uploading: {rep['summary']}")
         if man.get("voice_fallback_paragraphs"):
             raise SystemExit(f"{man['voice_fallback_paragraphs']} paragraph(s) used the robotic fallback voice: not uploading")
-        from yt.upload import upload
-        vid = upload(out / name, meta, out / "thumbnail.png")
-        done = ROOT / "content" / "done"
-        done.mkdir(exist_ok=True)
-        rec = dict(json.loads(Path(a.doc).read_text()), youtube_id=vid)   # Shorts link to it
-        (done / Path(a.doc).name).write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
+        from .publish_ready import upload_documentary
+        upload_documentary(Path(a.doc), out)   # done record (Shorts link to it) or YouTube's queue
     print(json.dumps({"qc": rep["summary"], "minutes": man["narration_minutes"], "footage": man["footage"],
                       "total_s": man["total_seconds"]}))
 

@@ -237,7 +237,7 @@ def resources(inv):
         "notes": [
             "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
             "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
-            "YouTube Data API: the Google Cloud project quota (10,000 units/day by default; an upload costs about 1,600 units) is separate from the channel's own upload limit; neither is assumed: a real quotaExceeded / uploadLimitExceeded error moves only that YouTube upload and is logged.",
+            "YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).",
             "Pixabay API: 100 requests/minute (24 h cache); NASA and Wikimedia: free, no key.",
             "Instagram: 50 API posts per 24 h; Facebook Reels: no practical limit at this volume.",
         ],

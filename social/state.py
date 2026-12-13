@@ -67,6 +67,14 @@ class State:
                 if e.get("status") in ("failed", "uncertain", "uploading") and e.get("attempts", 0) < MAX_ATTEMPTS:
                     yield vid, p
 
+    def youtube_due(self, at=None):
+        """Videos whose YouTube upload is queued after a failure and may be tried now."""
+        at = at or now()
+        for vid, v in self.data["videos"].items():
+            e = v["platforms"].get("youtube", {})
+            if e.get("status") == "queued" and e.get("retry_after", "") <= at and e.get("attempts", 0) < MAX_ATTEMPTS + 2:
+                yield vid, e
+
     def save(self):
         self.path.parent.mkdir(parents=True, exist_ok=True)
         fd, tmp = tempfile.mkstemp(dir=self.path.parent, suffix=".tmp")

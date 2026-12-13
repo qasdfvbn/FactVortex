@@ -123,9 +123,46 @@ def stamp_done(done_path: Path, fmt: str = None):
         print(f"[cta] stamp skipped ({exc.__class__.__name__})")
 
 
+def build_meta(script: dict, credits=None) -> dict:
+    """Title, description, tags. Built from the script at publish time, so a copy rendered days
+    ahead still gets today's links (e.g. a documentary published since)."""
+    meta = metadata.build(script)
+    if script.get("_real_media") and credits:
+        meta["description"] = (meta["description"] + "\n\n" + realmedia.credit_lines(credits))[:4900]
+    meta["description"] = metadata.finish_description(script, meta["description"])
+    return meta
+
+
+def from_ready(raw: dict):
+    """(out, meta) from the ready store (final copy that passed QC), or None."""
+    try:
+        from . import readystore
+        out = readystore.fetch(raw, OUT / raw["id"])
+    except Exception as exc:          # the store is an optimisation: never a reason to miss a slot
+        print(f"[ready] not used: {exc.__class__.__name__}: {exc}")
+        return None
+    if not out:
+        return None
+    used = json.loads((out / "script.used.json").read_text()) if (out / "script.used.json").exists() else raw
+    # links and descriptions come from the current script (e.g. the documentary's URL)
+    for k in ("documentary", "title", "description", "tags", "sources"):
+        if k in raw:
+            used[k] = raw[k]
+    cred = out / "photos" / "credits.json"
+    credits = json.loads(cred.read_text()) if cred.exists() else []
+    meta = build_meta(used, credits)
+    (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
+    return out, meta
+
+
 def make(path: Path, require_real: bool = False):
+    raw = json.loads(path.read_text())
+    if os.environ.get("USE_READY", "1") != "0":
+        got = from_ready(raw)
+        if got:
+            return got
     cfg = json.loads((ROOT / "config.json").read_text())
-    script, rep = growth_prepare(json.loads(path.read_text()))
+    script, rep = growth_prepare(raw)
     if not rep["ok"]:
         raise ContentRejected("; ".join(i["detail"] for i in rep["issues"] if i["level"] == "fail"))
     out = OUT / script["id"]
@@ -134,6 +171,7 @@ def make(path: Path, require_real: bool = False):
     text = " ".join(b["text"] for b in script["beats"])
     words, dur, engine = tts.synthesize(text, out / "voice.mp3", cfg["voice"], cfg["voice_rate"])
     print(f"[voice] {engine}, {dur:.1f}s, {len(words)} words")
+    (out / "voice.engine").write_text(str(engine))
 
     sfx = sound.build_library(out / "sfx")
     sound.ambient_bed(out / "sfx" / "bed.wav", dur + 2, seed=len(script["id"]))
@@ -156,11 +194,9 @@ def make(path: Path, require_real: bool = False):
     palette = sum(map(ord, script["id"]))
     render_video(cfg, script, words, dur, out / "mix.m4a", out / "video.mp4", palette, scenes)
     make_thumbnail(script.get("thumbnail_text", ["FACT"]), out / "thumbnail.png")
-    meta = metadata.build(script)
-    if script.get("_real_media") and credits:
-        meta["description"] = (meta["description"] + "\n\n" + realmedia.credit_lines(credits))[:4900]
-    meta["description"] = metadata.finish_description(script, meta["description"])
+    meta = build_meta(script, credits)
     (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
+    (out / "script.used.json").write_text(json.dumps(script, indent=1, ensure_ascii=False))
     print("[done]", out / "video.mp4")
     return out, meta
 
@@ -284,7 +320,7 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
     cred = out / "photos" / "credits.json"
     if cred.exists():
         script["_photo_credits"] = realmedia.short_credits(json.loads(cred.read_text()))
-    results, yt_ok = {}, True
+    results, yt_ok, queued_at, why = {}, True, None, None
     eng = out / "voice.engine"
     if not dry_run and eng.exists() and eng.read_text().strip() != "edge-tts":
         # robotic fallback narration is never published; the script stays queued for the next slot
@@ -308,10 +344,18 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
             results["youtube"] = {"status": "published", "url": url}
         except Exception as exc:
             yt_ok, url = False, None
-            from .upload import LIMIT_REASONS, limit_reason
+            from .upload import LIMIT_REASONS, limit_reason, retry_after
             why = limit_reason(exc)
             results["youtube"] = {"status": "failed", "error": f"{exc.__class__.__name__}: {why or exc}"}
             print(f"❌ [youtube] {exc.__class__.__name__}: {LIMIT_REASONS.get(why, exc)}")
+            if not script.get("documentary"):
+                # keep this Short in YouTube's own queue with the exact checked file; the slot moves on,
+                # the other platforms are not touched, only YouTube is tried again (yt.ytretry)
+                at = retry_after(why)
+                if keep_for_retry(script_path, out):
+                    yt_ok, queued_at = True, at
+                    results["youtube"].update(status="queued", note=f"YouTube retry after {at:%Y-%m-%d %H:%M} UTC ({why or 'error'})")
+                    print(f"::warning::{vid}: YouTube upload queued for {at:%Y-%m-%d %H:%M} UTC ({why or exc.__class__.__name__})")
             if why and script.get("documentary"):
                 # a real YouTube limit: the YouTube part of this documentary Short moves to the next
                 # free time (Instagram and Facebook go ahead now); the reason is logged
@@ -324,7 +368,9 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
                     print(f"[youtube] could not reschedule: {e2.__class__.__name__}: {e2}")
         try:
             from social.publish import record_youtube
-            record_youtube(vid, meta["title"], url=url, error=results["youtube"].get("error"))
+            q = results["youtube"].get("status") == "queued"
+            record_youtube(vid, meta["title"], url=url, error=results["youtube"].get("error"),
+                           retry_at=queued_at if q else None, reason=why if q else None, kind="short")
         except Exception as exc:
             print(f"[state] not saved: {exc.__class__.__name__}")
     elif "youtube" in plats:
@@ -341,7 +387,30 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
         summary(vid, meta["title"], results, dry_run)
     except Exception:
         pass
+    if not dry_run and results and all(r.get("status") in ("published", "skipped") for r in results.values()):
+        try:                                   # every platform has it: the stored copy is not needed
+            from . import readystore
+            readystore.drop(vid)
+        except Exception:
+            pass
     return yt_ok
+
+
+def keep_for_retry(script_path: Path, out: Path) -> bool:
+    """Make sure the exact checked file is kept (ready store) for a later YouTube-only retry."""
+    try:
+        from . import readystore
+        raw = json.loads(script_path.read_text())
+        if readystore.is_ready(raw):
+            return True
+        if not os.environ.get("GH_TOKEN"):
+            return False
+        kind = "doc-short" if raw.get("documentary") else "short"
+        readystore.store(raw, out, kind, {"kept_for": "YouTube retry"})
+        return True
+    except Exception as exc:
+        print(f"[youtube] could not keep the file for a retry: {exc.__class__.__name__}: {exc}")
+        return False
 
 
 def doc_short_gate(out: Path, script: dict, words=None) -> list:
@@ -393,6 +462,21 @@ def missing_platforms(vid, plats):
 def run_script(path: Path, plats, live, yt_done, dry_run):
     """One named script file (documentary Shorts): real footage only, QC, then publish once."""
     script = json.loads(path.read_text())
+    doc = script.get("documentary") or {}
+    if doc.get("id") and live:
+        # a documentary Short invites viewers to the full film: never before the film is public
+        rec = DONE / f"{doc['id']}.json"
+        d = json.loads(rec.read_text()) if rec.exists() else {}
+        public = (d.get("release") or {}).get("public_at")
+        if not d.get("youtube_id") or (public and public > time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())):
+            from studio.doc2shorts import postpone
+            at = postpone(script["id"])
+            print(f"::warning::{doc['id']} is not public yet: {script['id']} moved to "
+                  f"{at:%Y-%m-%d %H:%M} UTC (all platforms)" if at else f"[doc-short] {doc['id']} not public yet")
+            return
+        if not doc.get("url"):                 # the film's real link for the description
+            doc.update(youtube_id=d["youtube_id"], url=f"https://youtu.be/{d['youtube_id']}")
+            path.write_text(json.dumps(script, indent=1, ensure_ascii=False) + "\n")
     if (DONE / path.name).exists():
         left = missing_platforms(script.get("id", path.stem), plats)
         if "youtube" in plats or not left:

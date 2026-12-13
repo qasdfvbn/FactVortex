@@ -10,6 +10,7 @@ caller renders the film normally). Once the upload has started, any failure is a
 so a caller never uploads a second copy.
 """
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -45,6 +46,64 @@ def usable(doc: dict, d: Path):
     return True, f"QC PASS, {dur:.0f}s, natural voice"
 
 
+def upload_documentary(doc_path: Path, d: Path, log=print):
+    """Upload a checked documentary folder. Success: content/done record with the YouTube id.
+    Failure: the film stays in YouTube's own queue (state "queued", stored final copy, retry time by
+    the kind of limit); returns None. Never uploads twice (a re-run looks at the channel first)."""
+    doc = json.loads(doc_path.read_text())
+    meta = json.loads((d / "meta.json").read_text())
+    done = ROOT / "content" / "done"
+    from yt.run import youtube_already
+    prior = youtube_already(doc["id"], meta["title"])
+    try:
+        from social.publish import record_youtube
+    except Exception:                       # light environment
+        record_youtube = None
+    if prior:
+        vid = prior.rsplit("/", 1)[-1]
+        log(f"[youtube] {doc['id']} is already on the channel: {prior} (no duplicate)")
+    else:
+        from yt.upload import LIMIT_REASONS, limit_reason, retry_after, upload
+        try:
+            vid = upload(d / "video.mp4", meta, d / "thumbnail.png")
+        except Exception as exc:
+            why = limit_reason(exc)
+            at = retry_after(why)
+            log(f"❌ [youtube] {doc['id']}: {exc.__class__.__name__}: {LIMIT_REASONS.get(why, exc)}")
+            try:
+                from yt import readystore
+                if not readystore.is_ready(doc):
+                    readystore.store(doc, d, "documentary", {"kept_for": "YouTube retry", "reason": why})
+                if record_youtube:
+                    record_youtube(doc["id"], meta["title"], error=f"{exc.__class__.__name__}: {why or exc}",
+                                   retry_at=at, reason=why, kind="documentary",
+                                   planned_release=os.environ.get("PUBLISH_AT") or None)
+                log(f"[youtube] {doc['id']} kept in YouTube's queue: next try after {at:%Y-%m-%d %H:%M} UTC")
+                print(f"::warning::documentary {doc['id']} not uploaded ({why or exc.__class__.__name__}); queued for {at:%Y-%m-%d %H:%M} UTC")
+            except Exception as e2:
+                log(f"[youtube] could not queue the retry: {e2.__class__.__name__}: {e2}")
+                raise exc
+            return None
+    done.mkdir(exist_ok=True)
+    # release record for the timing experiment: planned time vs the time YouTube makes it public
+    # (publishAt when the upload was early enough; otherwise "now", i.e. late)
+    import datetime as dt
+    planned = os.environ.get("PUBLISH_AT") or None
+    public = meta.get("publish_at") or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rel = {"planned_release": planned, "public_at": public, "uploaded": not prior}
+    (done / doc_path.name).write_text(json.dumps(dict(doc, youtube_id=vid, release=rel), indent=1,
+                                                 ensure_ascii=False) + "\n")
+    if record_youtube:
+        record_youtube(doc["id"], meta["title"], url=f"https://youtu.be/{vid}", planned_release=planned,
+                       public_at=public)
+    try:
+        from yt import readystore
+        readystore.drop(doc["id"])
+    except Exception:
+        pass
+    return vid
+
+
 def main():
     doc_path, d = Path(sys.argv[1]), Path(sys.argv[2])
     doc = json.loads(doc_path.read_text())
@@ -55,11 +114,7 @@ def main():
     page = ROOT / "docs" / "credits" / f"{doc['id']}.html"
     page.parent.mkdir(parents=True, exist_ok=True)
     page.write_text(credits_html(doc, json.loads((d / "credits.json").read_text())))
-    from yt.upload import upload
-    vid = upload(d / "video.mp4", json.loads((d / "meta.json").read_text()), d / "thumbnail.png")
-    done = ROOT / "content" / "done"
-    done.mkdir(exist_ok=True)
-    (done / doc_path.name).write_text(json.dumps(dict(doc, youtube_id=vid), indent=1, ensure_ascii=False) + "\n")
+    upload_documentary(doc_path, d)
 
 
 if __name__ == "__main__":
