@@ -1,0 +1,79 @@
+{
+ "id": "c006-heart-pump",
+ "title": "Your Heart Pumps About 7,500 Litres of Blood a Day",
+ "thumbnail_text": [
+  "7,500 LITRES",
+  "EVERY DAY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Your heart pumps about 7,500 litres of blood every single day.",
+   "keyword": "7,500 LITRES",
+   "visual": {
+    "type": "number",
+    "value": 7500,
+    "unit": "litres",
+    "label": "of blood a day"
+   }
+  },
+  {
+   "text": "To do it, it beats roughly 100,000 times a day, even while you sleep.",
+   "keyword": "100,000 BEATS",
+   "visual": {
+    "type": "number",
+    "value": 100000,
+    "unit": "beats",
+    "label": "every day"
+   }
+  },
+  {
+   "text": "Here's what happens in each beat.",
+   "keyword": "ONE BEAT",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Upper chambers fill",
+     "They squeeze blood down",
+     "Lower chambers pump it out",
+     "Valves snap shut"
+    ]
+   }
+  },
+  {
+   "text": "Those valves snapping shut make the lub-dub sound a doctor hears through a stethoscope.",
+   "keyword": "LUB-DUB"
+  },
+  {
+   "text": "Over an average lifetime, that adds up to around 2.5 billion beats, without a day off. Follow for one strange fact a day.",
+   "keyword": "2.5 BILLION",
+   "visual": {
+    "type": "number",
+    "value": 2.5,
+    "unit": "billion",
+    "label": "beats in a lifetime"
+   }
+  }
+ ],
+ "description": "Texas Heart Institute: the heart pumps about 2,000 gallons (about 7,500 litres) of blood a day and beats about 100,000 times a day. American Heart Association: about 2.5 billion beats in an average lifetime. The 'lub-dub' sounds are made by the heart valves closing.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "heart",
+  "anatomy",
+  "health",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Texas Heart Institute, Heart Information Center: heart facts",
+  "American Heart Association, About the heart (2.5 billion beats)",
+  "NIH National Heart, Lung, and Blood Institute, How the heart works (heart valves and chambers)"
+ ],
+ "media": [
+  "heart beating anatomy",
+  "stethoscope doctor",
+  "blood cells"
+ ],
+ "category": "Human Body",
+ "style": "whiteboard"
+}

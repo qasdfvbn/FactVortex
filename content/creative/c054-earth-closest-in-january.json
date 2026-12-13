@@ -1,0 +1,80 @@
+{
+ "id": "c054-earth-closest-in-january",
+ "title": "Earth Is Closest to the Sun in January",
+ "thumbnail_text": [
+  "CLOSEST IN",
+  "JANUARY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Earth is closest to the Sun in January.",
+   "keyword": "CLOSEST IN JANUARY",
+   "visual": {
+    "type": "compare",
+    "unit": "million km",
+    "items": [
+     {
+      "label": "Early July",
+      "value": 152.1
+     },
+     {
+      "label": "Early January",
+      "value": 147.1
+     }
+    ]
+   }
+  },
+  {
+   "text": "That's in the middle of the northern winter.",
+   "keyword": "NORTHERN WINTER"
+  },
+  {
+   "text": "So distance doesn't cause the seasons. Earth's 23.4 degree tilt does.",
+   "keyword": "23.4° TILT",
+   "visual": {
+    "type": "number",
+    "value": 23.4,
+    "unit": "°",
+    "label": "axial tilt"
+   }
+  },
+  {
+   "text": "When your half tilts toward the Sun, the Sun climbs higher and days get longer.",
+   "keyword": "TILTED TOWARD",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Half tilts toward the Sun",
+     "The Sun rides higher",
+     "Days grow longer",
+     "Summer arrives"
+    ]
+   }
+  },
+  {
+   "text": "That's why Australia has summer at Christmas. Follow for one strange fact a day.",
+   "keyword": "SUMMER CHRISTMAS"
+  }
+ ],
+ "description": "NASA: Earth reaches perihelion (about 147.1 million km) in early January and aphelion (about 152.1 million km) in early July; seasons are caused by the 23.4 degree tilt of Earth's axis, which changes the Sun's height and day length, so the Southern Hemisphere has summer in December.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "earth",
+  "seasons",
+  "astronomy",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Space Place, What causes the seasons?",
+  "NASA Goddard, Earth fact sheet (perihelion 147.1, aphelion 152.1 million km; obliquity 23.44 degrees)"
+ ],
+ "media": [
+  "earth from space",
+  "summer beach",
+  "winter snow"
+ ],
+ "category": "Space and Astronomy",
+ "style": "whiteboard"
+}

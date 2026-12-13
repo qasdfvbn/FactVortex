@@ -1,0 +1,79 @@
+{
+ "id": "c020-record-hailstone",
+ "title": "The Biggest Hailstone on Record Was 20 Centimetres Wide",
+ "thumbnail_text": [
+  "20 CM",
+  "HAILSTONE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The biggest hailstone on record was 20 centimetres wide.",
+   "keyword": "20 CM WIDE",
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "unit": "cm",
+    "label": "across"
+   }
+  },
+  {
+   "text": "It fell in Vivian, South Dakota, in 2010, and weighed about 0.88 kilograms.",
+   "keyword": "0.88 KG",
+   "visual": {
+    "type": "number",
+    "value": 0.88,
+    "unit": "kg",
+    "label": "one hailstone"
+   }
+  },
+  {
+   "text": "So how does ice grow that big? It rides a storm's updraft up and down.",
+   "keyword": "HOW IT GROWS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Updraft lifts a raindrop",
+     "It freezes high up",
+     "Layers of ice build",
+     "Too heavy: it falls"
+    ]
+   }
+  },
+  {
+   "text": "Each trip adds another layer, like the rings of an onion.",
+   "keyword": "ICE LAYERS"
+  },
+  {
+   "text": "Stones this large need updrafts faster than about 160 kilometres an hour. Follow for one strange fact a day.",
+   "keyword": "160 KM/H UPDRAFT",
+   "visual": {
+    "type": "number",
+    "value": 160,
+    "unit": "km/h",
+    "label": "updraft needed"
+   }
+  }
+ ],
+ "description": "NOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100 mph (160 km/h) or more.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "weather",
+  "hail",
+  "storms",
+  "natural phenomena",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Centers for Environmental Information, State climate extremes: record hailstone, Vivian SD 2010",
+  "NOAA SciJinks, How does hail form?",
+  "NOAA National Severe Storms Laboratory, Hail basics"
+ ],
+ "media": [
+  "hailstorm",
+  "hail stones",
+  "supercell storm"
+ ],
+ "category": "Extreme Nature",
+ "style": "investigation"
+}

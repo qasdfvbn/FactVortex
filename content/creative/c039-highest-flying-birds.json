@@ -1,0 +1,81 @@
+{
+ "id": "c039-highest-flying-birds",
+ "title": "A Vulture Once Hit a Plane 11,300 Metres Up",
+ "thumbnail_text": [
+  "11,300 M",
+  "UP"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "A vulture once hit a plane 11,300 metres up.",
+   "keyword": "11,300 M",
+   "visual": {
+    "type": "compare",
+    "unit": "m",
+    "items": [
+     {
+      "label": "Rüppell's vulture",
+      "value": 11300
+     },
+     {
+      "label": "Mount Everest",
+      "value": 8849
+     },
+     {
+      "label": "Bar-headed goose",
+      "value": 7290
+     }
+    ]
+   }
+  },
+  {
+   "text": "It was a Rüppell's vulture over Ivory Coast in 1973, the highest bird ever recorded.",
+   "keyword": "THE RECORD",
+   "visual": {
+    "type": "number",
+    "value": 11300,
+    "unit": "m",
+    "label": "highest bird"
+   }
+  },
+  {
+   "text": "That's higher than the summit of Mount Everest.",
+   "keyword": "ABOVE EVEREST"
+  },
+  {
+   "text": "But bar-headed geese flap their way over the Himalayas, up to about 7,290 metres, where the air holds half the oxygen.",
+   "keyword": "HIMALAYAN GEESE",
+   "visual": {
+    "type": "number",
+    "value": 7290,
+    "unit": "m",
+    "label": "goose record"
+   }
+  },
+  {
+   "text": "Special haemoglobin in their blood grabs oxygen unusually well. Follow for one strange fact a day.",
+   "keyword": "SUPER BLOOD"
+  }
+ ],
+ "description": "Laybourne (1974, Wilson Bulletin) identified a Rüppell's vulture that struck an aircraft at 11,300 m (37,000 ft) over Ivory Coast in 1973, the highest bird altitude recorded. Bishop et al. (2015, Science) tracked bar-headed geese crossing the Himalayas up to 7,290 m, where air pressure and oxygen are about half of sea level; their haemoglobin has high oxygen affinity. Everest is 8,849 m.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "birds",
+  "animals",
+  "animal facts",
+  "migration",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Laybourne R. C. (1974), Collision between a vulture and an aircraft at an altitude of 37,000 feet, Wilson Bulletin 86",
+  "Bishop C. M. et al. (2015), The roller coaster flight strategy of bar-headed geese, Science 347"
+ ],
+ "media": [
+  "vulture flying",
+  "geese flying mountains",
+  "himalaya"
+ ],
+ "category": "Wildlife and Animals",
+ "style": "investigation"
+}

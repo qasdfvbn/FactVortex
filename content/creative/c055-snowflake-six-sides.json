@@ -1,0 +1,66 @@
+{
+ "id": "c055-snowflake-six-sides",
+ "title": "Every Snowflake Has 6 Sides Because of Water Itself",
+ "thumbnail_text": [
+  "WHY 6",
+  "SIDES?"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Every snowflake has 6 sides because of water itself.",
+   "keyword": "6 SIDES"
+  },
+  {
+   "text": "Water molecules lock into a hexagonal pattern when they freeze.",
+   "keyword": "HEXAGONS"
+  },
+  {
+   "text": "Here's how a flake grows.",
+   "keyword": "HOW IT GROWS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Vapour freezes on a speck",
+     "A tiny hexagon forms",
+     "Arms grow from the corners",
+     "Branches spread"
+    ]
+   }
+  },
+  {
+   "text": "The shape depends on temperature: around minus 15 °C you get the classic branching stars.",
+   "keyword": "-15 °C STARS",
+   "visual": {
+    "type": "number",
+    "value": 15,
+    "unit": "°C below zero",
+    "label": "branching stars"
+   }
+  },
+  {
+   "text": "But each flake takes its own path through the cloud, so each grows a little differently. Follow for one strange fact a day.",
+   "keyword": "ITS OWN PATH"
+  }
+ ],
+ "description": "Kenneth Libbrecht (Caltech): snow crystals have six-fold symmetry because water molecules freeze into a hexagonal lattice; the crystal shape depends mainly on temperature and humidity, with branched stellar dendrites near -15 °C; each crystal follows a different path through the cloud, so each grows differently.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "weather",
+  "physics",
+  "snow",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Libbrecht K. G., SnowCrystals.com (California Institute of Technology)",
+  "Libbrecht K. G. (2005), The physics of snow crystals, Reports on Progress in Physics 68"
+ ],
+ "media": [
+  "snowflake macro",
+  "snow falling",
+  "frost crystals"
+ ],
+ "category": "Strange Science Facts",
+ "style": "scale"
+}

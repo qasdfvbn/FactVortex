@@ -1,0 +1,81 @@
+{
+ "id": "c059-brain-neurons",
+ "title": "Most of Your Brain Cells Are in the Small Part at the Back",
+ "thumbnail_text": [
+  "86 BILLION",
+  "NEURONS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Your brain has about 86 billion neurons.",
+   "keyword": "86 BILLION",
+   "visual": {
+    "type": "number",
+    "value": 86,
+    "unit": "billion",
+    "label": "neurons"
+   }
+  },
+  {
+   "text": "Each can link to thousands of others, with an estimated 100 trillion connections.",
+   "keyword": "100 TRILLION LINKS"
+  },
+  {
+   "text": "But only about a fifth of them sit in the big wrinkled cortex.",
+   "keyword": "THE TWIST",
+   "visual": {
+    "type": "compare",
+    "unit": "billion neurons",
+    "items": [
+     {
+      "label": "Cerebellum",
+      "value": 69
+     },
+     {
+      "label": "Cerebral cortex",
+      "value": 16
+     },
+     {
+      "label": "Rest of the brain",
+      "value": 1
+     }
+    ]
+   }
+  },
+  {
+   "text": "About 69 billion are packed into the small cerebellum at the back.",
+   "keyword": "69 BILLION",
+   "visual": {
+    "type": "number",
+    "value": 69,
+    "unit": "billion",
+    "label": "in the cerebellum"
+   }
+  },
+  {
+   "text": "It helps coordinate movement, balance and timing. Follow for one strange fact a day.",
+   "keyword": "BALANCE"
+  }
+ ],
+ "description": "Azevedo et al. (2009, Journal of Comparative Neurology): the human brain has about 86 billion neurons, about 69 billion (80 percent) in the cerebellum and about 16 billion (19 percent) in the cerebral cortex, under 1 billion in the rest. Synapse numbers are commonly estimated at around 100 trillion. The cerebellum coordinates movement and balance.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "brain",
+  "anatomy",
+  "biology",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Azevedo F. A. C. et al. (2009), Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513",
+  "Encyclopaedia Britannica, Cerebellum"
+ ],
+ "media": [
+  "human brain model",
+  "neurons",
+  "brain scan"
+ ],
+ "category": "Human Body",
+ "style": "radar"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "c008-planets-between-earth-moon",
+ "title": "Every Planet Could Fit Between Earth and the Moon",
+ "thumbnail_text": [
+  "ALL PLANETS",
+  "IN THE GAP"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "All 7 other planets fit between Earth and the Moon.",
+   "keyword": "MIND THE GAP"
+  },
+  {
+   "text": "Line up Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune: together they measure about 380,000 kilometres.",
+   "keyword": "380,000 KM",
+   "visual": {
+    "type": "compare",
+    "unit": "km",
+    "items": [
+     {
+      "label": "All 7 planets, side by side",
+      "value": 380010
+     },
+     {
+      "label": "Earth to Moon, average",
+      "value": 384400
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Moon's average distance is about 384,400 kilometres, leaving a little room to spare.",
+   "keyword": "384,400 KM",
+   "visual": {
+    "type": "number",
+    "value": 4390,
+    "unit": "km",
+    "label": "to spare"
+   }
+  },
+  {
+   "text": "But the fit is tight. When the Moon swings closest, about 363,000 kilometres away, they no longer fit.",
+   "keyword": "AT PERIGEE",
+   "visual": {
+    "type": "compare",
+    "unit": "km",
+    "items": [
+     {
+      "label": "All 7 planets",
+      "value": 380010
+     },
+     {
+      "label": "Moon at its closest",
+      "value": 363300
+     }
+    ]
+   }
+  },
+  {
+   "text": "So the trick only works at the Moon's average distance. Follow for one strange fact a day.",
+   "keyword": "AVERAGE DISTANCE"
+  }
+ ],
+ "description": "NASA planetary fact sheet diameters: Mercury 4,879 km, Venus 12,104, Mars 6,779, Jupiter 139,820, Saturn 116,460, Uranus 50,724, Neptune 49,244; total about 380,010 km. Average Earth-Moon distance 384,400 km (about 4,390 km to spare); at perigee about 363,300 km.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "planets",
+  "solar system",
+  "moon",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Goddard, Planetary Fact Sheet (equatorial diameters)",
+  "NASA, Moon facts (average distance 384,400 km; perigee about 363,300 km)"
+ ],
+ "media": [
+  "moon and earth",
+  "planets",
+  "jupiter saturn"
+ ],
+ "category": "Space and Astronomy",
+ "style": "chalkboard"
+}

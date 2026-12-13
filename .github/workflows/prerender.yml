@@ -10,8 +10,8 @@ on:
         description: "How many items this run (nearest first)"
         default: "40"
       kinds:
-        description: "short,documentary,doc-short"
-        default: "short,documentary,doc-short"
+        description: "short,creative,documentary,doc-short"
+        default: "short,creative,documentary,doc-short"
   schedule:
     - cron: "37 */4 * * *"     # every 4 hours (safety net; a run that stored copies starts the next batch itself)
 permissions:
@@ -51,7 +51,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - id: p
         run: |
-          items=$(python -m yt.prerender plan --limit "${{ inputs.limit || '40' }}" --kinds "${{ inputs.kinds || 'short,documentary,doc-short' }}")
+          items=$(python -m yt.prerender plan --limit "${{ inputs.limit || '40' }}" --kinds "${{ inputs.kinds || 'short,creative,documentary,doc-short' }}")
           echo "items=$items" >> $GITHUB_OUTPUT
           echo "n=$(echo "$items" | python3 -c 'import json,sys;print(len(json.load(sys.stdin)))')" >> $GITHUB_OUTPUT
           echo "$items" | python3 -c 'import json,sys;[print(i["at"], i["kind"], i["id"]) for i in json.load(sys.stdin)]'

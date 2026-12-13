@@ -1,0 +1,86 @@
+{
+ "id": "c029-antarctic-ice",
+ "title": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres",
+ "thumbnail_text": [
+  "58 METRES",
+  "HIGHER SEAS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "If Antarctica's ice melted, seas would rise about 58 metres.",
+   "keyword": "58 METRES",
+   "visual": {
+    "type": "number",
+    "value": 58,
+    "unit": "m",
+    "label": "of sea level"
+   }
+  },
+  {
+   "text": "The ice sheet averages almost 2 kilometres thick, and nearly 5 kilometres at its deepest.",
+   "keyword": "2 KM THICK",
+   "visual": {
+    "type": "layers",
+    "unit": "m",
+    "shape": "bands",
+    "show_values": true,
+    "items": [
+     {
+      "label": "Ice sheet, average",
+      "thickness": 1937
+     },
+     {
+      "label": "Ice at its deepest",
+      "thickness": 4897
+     }
+    ]
+   }
+  },
+  {
+   "text": "It holds about 70 percent of all the fresh water on Earth.",
+   "keyword": "70% OF FRESH WATER",
+   "visual": {
+    "type": "number",
+    "value": 70,
+    "unit": "%",
+    "label": "of Earth's fresh water"
+   }
+  },
+  {
+   "text": "But a full melt would take many thousands of years.",
+   "keyword": "THOUSANDS OF YEARS"
+  },
+  {
+   "text": "Even so, Antarctica is losing about 150 billion tonnes of ice a year. Follow for one strange fact a day.",
+   "keyword": "150 BILLION TONNES",
+   "visual": {
+    "type": "number",
+    "value": 150,
+    "unit": "billion tonnes",
+    "label": "lost per year"
+   }
+  }
+ ],
+ "description": "British Antarctic Survey (Bedmap2, Fretwell et al. 2013): the Antarctic ice sheet holds enough ice to raise global sea level by about 58 m; its mean thickness is 1,937 m and maximum 4,897 m. NSIDC: Antarctica holds about 90 percent of the world's ice and about 70 percent of its fresh water. NASA Vital Signs (GRACE): Antarctica has lost about 150 billion tonnes of ice per year since 2002.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "antarctica",
+  "climate",
+  "ice",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Fretwell P. et al. (2013), Bedmap2, The Cryosphere 7 (British Antarctic Survey)",
+  "NSIDC, Quick facts on ice sheets",
+  "NASA Vital Signs, Ice sheets (about 150 billion tonnes per year)"
+ ],
+ "media": [
+  "antarctica ice sheet",
+  "iceberg",
+  "glacier calving"
+ ],
+ "category": "Extreme Nature",
+ "style": "cutaway"
+}

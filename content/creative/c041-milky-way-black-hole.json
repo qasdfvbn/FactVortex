@@ -1,0 +1,71 @@
+{
+ "id": "c041-milky-way-black-hole",
+ "title": "Our Galaxy's Central Black Hole Weighs 4 Million Suns",
+ "thumbnail_text": [
+  "4 MILLION",
+  "SUNS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Our galaxy's central black hole weighs 4 million Suns.",
+   "keyword": "4 MILLION SUNS",
+   "visual": {
+    "type": "number",
+    "value": 4,
+    "unit": "million",
+    "label": "times the Sun's mass"
+   }
+  },
+  {
+   "text": "Its event horizon is about 24 million kilometres across, about 17 times the Sun's width.",
+   "keyword": "17 SUNS WIDE",
+   "visual": {
+    "type": "scale",
+    "unit": "km",
+    "items": [
+     {
+      "label": "Event horizon",
+      "size": 23600000
+     },
+     {
+      "label": "Sun",
+      "size": 1392700
+     }
+    ]
+   }
+  },
+  {
+   "text": "Yet that whole horizon would fit inside the orbit of Mercury.",
+   "keyword": "WITHIN MERCURY"
+  },
+  {
+   "text": "It sits about 27,000 light-years away, and in 2022 astronomers released the first image of its shadow.",
+   "keyword": "FIRST IMAGE"
+  },
+  {
+   "text": "Once anything crosses that horizon, not even light can escape. Follow for one strange fact a day.",
+   "keyword": "NO ESCAPE"
+  }
+ ],
+ "description": "Event Horizon Telescope (2022, Astrophysical Journal Letters): Sagittarius A*, about 27,000 light-years away, has about 4 million solar masses; its first image was released on 12 May 2022. A Schwarzschild radius of 2.95 km per solar mass gives a horizon diameter of about 23.6 million km (about 24 million), about 17 times the Sun's 1.39 million km; Mercury orbits at about 58 million km.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "black holes",
+  "astronomy",
+  "universe",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Event Horizon Telescope Collaboration (2022), First Sagittarius A* results, Astrophysical Journal Letters 930",
+  "NASA, Sagittarius A* (4 million solar masses)"
+ ],
+ "media": [
+  "galaxy center",
+  "black hole illustration",
+  "milky way"
+ ],
+ "category": "Space and Astronomy",
+ "style": "scale"
+}

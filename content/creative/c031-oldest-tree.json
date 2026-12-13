@@ -1,0 +1,81 @@
+{
+ "id": "c031-oldest-tree",
+ "title": "A Living Tree in California Is Older Than the Great Pyramid",
+ "thumbnail_text": [
+  "4,800+",
+  "YEARS OLD"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "A living tree in California is older than the Great Pyramid.",
+   "keyword": "OLDER THAN GIZA",
+   "visual": {
+    "type": "compare",
+    "unit": "years old",
+    "items": [
+     {
+      "label": "Methuselah pine",
+      "value": 4850
+     },
+     {
+      "label": "Great Pyramid of Giza",
+      "value": 4580
+     }
+    ]
+   }
+  },
+  {
+   "text": "It's a Great Basin bristlecone pine nicknamed Methuselah, more than 4,800 years old.",
+   "keyword": "METHUSELAH",
+   "visual": {
+    "type": "number",
+    "value": 4800,
+    "unit": "+ years",
+    "label": "and still alive"
+   }
+  },
+  {
+   "text": "Its exact location is kept secret to protect it.",
+   "keyword": "A SECRET LOCATION"
+  },
+  {
+   "text": "So how do we know its age? Scientists counted its growth rings in a thin core sample.",
+   "keyword": "COUNTING RINGS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Drill a thin core",
+     "Count the yearly rings",
+     "Cross-check with other trees",
+     "Date the tree"
+    ]
+   }
+  },
+  {
+   "text": "Bristlecones survive by growing incredibly slowly in cold, dry mountain air. Follow for one strange fact a day.",
+   "keyword": "SLOW AND STEADY"
+  }
+ ],
+ "description": "Methuselah, a Great Basin bristlecone pine in California's White Mountains, was dated by Edmund Schulman in 1957 from its growth rings at about 4,800 years; it is now about 4,850 years old. The US Forest Service keeps its exact location secret. The Great Pyramid of Giza was built around 2560 BC, about 4,580 years ago.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "trees",
+  "nature",
+  "plants",
+  "discovery",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "US Forest Service, Ancient Bristlecone Pine Forest (Inyo National Forest)",
+  "Schulman E. (1958), Bristlecone pine, oldest known living thing, National Geographic Magazine",
+  "Encyclopaedia Britannica, Pyramids of Giza (about 2560 BC)"
+ ],
+ "media": [
+  "bristlecone pine",
+  "ancient tree",
+  "white mountains"
+ ],
+ "category": "Extraordinary Scientific Discoveries",
+ "style": "investigation"
+}

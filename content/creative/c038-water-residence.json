@@ -1,0 +1,84 @@
+{
+ "id": "c038-water-residence",
+ "title": "Water Stays in the Air for Only About 9 Days",
+ "thumbnail_text": [
+  "9 DAYS",
+  "IN THE SKY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Water stays in the air just 9 days.",
+   "keyword": "9 DAYS",
+   "visual": {
+    "type": "number",
+    "value": 9,
+    "unit": "days",
+    "label": "in the atmosphere"
+   }
+  },
+  {
+   "text": "In a river, it might stay only a few months.",
+   "keyword": "A FEW MONTHS"
+  },
+  {
+   "text": "But in the ocean, a molecule lingers for about 3,200 years on average.",
+   "keyword": "3,200 YEARS",
+   "visual": {
+    "type": "compare",
+    "unit": "years",
+    "items": [
+     {
+      "label": "Antarctic ice",
+      "value": 20000
+     },
+     {
+      "label": "Ocean",
+      "value": 3200
+     },
+     {
+      "label": "Lakes",
+      "value": 100
+     }
+    ]
+   }
+  },
+  {
+   "text": "And water locked in Antarctic ice can stay for around 20,000 years.",
+   "keyword": "20,000 YEARS"
+  },
+  {
+   "text": "So the water in your glass has been on a very long journey. Follow for one strange fact a day.",
+   "keyword": "A LONG JOURNEY",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Evaporates from the sea",
+     "Rides the air for days",
+     "Falls as rain",
+     "Rests for centuries"
+    ]
+   }
+  }
+ ],
+ "description": "Average residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about 20,000 years.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "water",
+  "weather",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Pidwirny M., Fundamentals of Physical Geography, The hydrologic cycle (University of British Columbia Okanagan)",
+  "USGS Water Science School, The water cycle"
+ ],
+ "media": [
+  "ocean waves",
+  "rain clouds",
+  "antarctic ice"
+ ],
+ "category": "Extreme Nature",
+ "style": "whiteboard"
+}

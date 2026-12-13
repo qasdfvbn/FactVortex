@@ -1,0 +1,91 @@
+{
+ "id": "c012-tallest-tree",
+ "title": "The Tallest Known Tree Is Taller Than the Statue of Liberty",
+ "thumbnail_text": [
+  "116 METRES",
+  "TALL"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The tallest known living tree is taller than the Statue of Liberty.",
+   "keyword": "116 M TALL",
+   "visual": {
+    "type": "compare",
+    "unit": "m",
+    "items": [
+     {
+      "label": "Hyperion (redwood)",
+      "value": 116
+     },
+     {
+      "label": "Statue of Liberty with base",
+      "value": 93
+     },
+     {
+      "label": "Giraffe",
+      "value": 5.5
+     }
+    ]
+   }
+  },
+  {
+   "text": "It's a coast redwood in California called Hyperion, measured at about 116 metres in 2006.",
+   "keyword": "HYPERION",
+   "visual": {
+    "type": "number",
+    "value": 116,
+    "unit": "m",
+    "label": "measured in 2006"
+   }
+  },
+  {
+   "text": "But how does water get all the way up there? Here's the trick.",
+   "keyword": "LIFTING WATER",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Leaves release water",
+     "That pulls the water column",
+     "Thin tubes keep it unbroken",
+     "Roots refill it"
+    ]
+   }
+  },
+  {
+   "text": "Scientists estimate trees can't grow much past about 130 metres, because lifting water gets too hard.",
+   "keyword": "THE LIMIT",
+   "visual": {
+    "type": "number",
+    "value": 130,
+    "unit": "m",
+    "label": "estimated maximum"
+   }
+  },
+  {
+   "text": "So the tallest trees are living right at the edge of physics. Follow for one strange fact a day.",
+   "keyword": "AT THE LIMIT"
+  }
+ ],
+ "description": "Hyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m. Koch et al. (2004, Nature) estimated the maximum tree height at about 122 to 130 m, limited by lifting water against gravity and friction.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "trees",
+  "nature",
+  "plants",
+  "discovery",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Koch G. W. et al. (2004), The limits to tree height, Nature 428",
+  "Save the Redwoods League, Hyperion (115.6 m, 2006)",
+  "National Park Service, Statue of Liberty statistics (93 m with pedestal)"
+ ],
+ "media": [
+  "redwood forest",
+  "tall trees looking up",
+  "sequoia"
+ ],
+ "category": "Extraordinary Scientific Discoveries",
+ "style": "investigation"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "c036-mantis-shrimp-colour",
+ "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours",
+ "thumbnail_text": [
+  "12 vs 3",
+  "COLOUR CELLS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Mantis shrimp have 12 colour receptors. You have 3.",
+   "keyword": "12 vs 3",
+   "visual": {
+    "type": "compare",
+    "unit": "receptor types",
+    "items": [
+     {
+      "label": "Mantis shrimp",
+      "value": 12
+     },
+     {
+      "label": "Many birds",
+      "value": 4
+     },
+     {
+      "label": "Humans",
+      "value": 3
+     }
+    ]
+   }
+  },
+  {
+   "text": "Many birds have 4, which lets them see ultraviolet.",
+   "keyword": "BIRDS: 4"
+  },
+  {
+   "text": "So they must see amazing colours? Tests showed they're worse at telling similar colours apart.",
+   "keyword": "THE TWIST"
+  },
+  {
+   "text": "They struggled with colours 12 to 25 nanometres apart; people can tell apart colours just 1 to 4 nanometres apart.",
+   "keyword": "12-25 NM",
+   "visual": {
+    "type": "number",
+    "value": 25,
+    "unit": "nm",
+    "label": "too close to tell apart"
+   }
+  },
+  {
+   "text": "Scientists think they recognise colours instantly, instead of comparing them. Follow for one strange fact a day.",
+   "keyword": "INSTANT COLOUR"
+  }
+ ],
+ "description": "Thoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed a fast recognition-style colour vision.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "marine life",
+  "ocean",
+  "animal facts",
+  "research",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Thoen H. H. et al. (2014), A different form of color vision in mantis shrimp, Science 343 (University of Queensland)"
+ ],
+ "media": [
+  "mantis shrimp",
+  "coral reef shrimp",
+  "colourful reef"
+ ],
+ "category": "Ocean and Deep Sea",
+ "style": "chalkboard"
+}

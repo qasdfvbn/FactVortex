@@ -1,0 +1,80 @@
+{
+ "id": "c047-dog-nose",
+ "title": "A Dog's Nose Has Up to 300 Million Scent Receptors",
+ "thumbnail_text": [
+  "300 MILLION",
+  "RECEPTORS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "A dog's nose has up to 300 million scent receptors.",
+   "keyword": "300 MILLION",
+   "visual": {
+    "type": "compare",
+    "unit": "million receptors",
+    "items": [
+     {
+      "label": "Dogs",
+      "value": 300
+     },
+     {
+      "label": "Humans",
+      "value": 6
+     }
+    ]
+   }
+  },
+  {
+   "text": "You have about 6 million.",
+   "keyword": "YOU: 6 MILLION"
+  },
+  {
+   "text": "The part of its brain that analyses smells is, proportionally, about 40 times bigger than ours.",
+   "keyword": "40x BRAIN",
+   "visual": {
+    "type": "number",
+    "value": 40,
+    "unit": "x",
+    "label": "bigger smell brain"
+   }
+  },
+  {
+   "text": "Here's another trick: when a dog sniffs, the air splits into two paths, one for breathing and one for smelling.",
+   "keyword": "TWO PATHS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Dog sniffs",
+     "Airflow splits",
+     "One path: breathing",
+     "One path: smell"
+    ]
+   }
+  },
+  {
+   "text": "And it breathes out through side slits, so old air doesn't wash away new scents. Follow for one strange fact a day.",
+   "keyword": "SIDE SLITS"
+  }
+ ],
+ "description": "PBS NOVA (2012), Dogs' dazzling sense of smell: dogs have up to 300 million olfactory receptors versus about 6 million in people, and the brain area devoted to analysing smells is proportionally about 40 times greater. Craven et al. (2010, Journal of the Royal Society Interface) showed sniffed air splits into separate respiratory and olfactory paths; dogs exhale through side slits in the nose.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "animals",
+  "dogs",
+  "animal facts",
+  "mammals",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "PBS NOVA (2012), Dogs' dazzling sense of smell",
+  "Craven B. A. et al. (2010), The fluid dynamics of canine olfaction, Journal of the Royal Society Interface 7"
+ ],
+ "media": [
+  "dog nose close up",
+  "dog sniffing",
+  "search dog"
+ ],
+ "category": "Wildlife and Animals",
+ "style": "investigation"
+}

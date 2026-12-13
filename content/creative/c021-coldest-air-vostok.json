@@ -1,0 +1,73 @@
+{
+ "id": "c021-coldest-air-vostok",
+ "title": "Antarctica's Air Once Got Colder Than Dry Ice",
+ "thumbnail_text": [
+  "-89.2 °C",
+  "RECORD"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Antarctica's air once got colder than dry ice.",
+   "keyword": "BELOW DRY ICE"
+  },
+  {
+   "text": "At Vostok Station in 1983, thermometers read minus 89.2 degrees Celsius.",
+   "keyword": "-89.2 °C",
+   "visual": {
+    "type": "number",
+    "value": 89.2,
+    "unit": "°C below zero",
+    "label": "Vostok, 1983"
+   }
+  },
+  {
+   "text": "Dry ice, frozen carbon dioxide, turns to gas at minus 78.5 degrees.",
+   "keyword": "DRY ICE: -78.5 °C"
+  },
+  {
+   "text": "Why so cold? Vostok sits 3,488 metres up on the ice sheet, through months of polar night.",
+   "keyword": "WHY SO COLD?",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "No sun for months",
+     "High, thin, dry air",
+     "Heat escapes to space",
+     "The air keeps cooling"
+    ]
+   }
+  },
+  {
+   "text": "Satellites have since found snow surfaces near minus 98 degrees in hollows on the high ice. Follow for one strange fact a day.",
+   "keyword": "-98 °C SURFACES",
+   "visual": {
+    "type": "number",
+    "value": 98,
+    "unit": "°C below zero",
+    "label": "snow surface, satellites"
+   }
+  }
+ ],
+ "description": "WMO: the lowest air temperature measured at a ground station is -89.2 °C, at Vostok, Antarctica (elevation 3,488 m), on 21 July 1983. Dry ice sublimes at -78.5 °C. Scambos et al. (2018, Geophysical Research Letters) used satellite data to find snow surface temperatures near -98 °C in hollows on the East Antarctic plateau.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "antarctica",
+  "weather",
+  "extreme nature",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "World Meteorological Organization, Weather and Climate Extremes Archive (Vostok -89.2 °C, 1983)",
+  "Scambos T. A. et al. (2018), Ultralow surface temperatures in East Antarctica, Geophysical Research Letters",
+  "Encyclopaedia Britannica, Dry ice (-78.5 °C)"
+ ],
+ "media": [
+  "antarctica ice",
+  "snow storm polar",
+  "antarctic research station"
+ ],
+ "category": "Extreme Nature",
+ "style": "radar"
+}

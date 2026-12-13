@@ -1,0 +1,96 @@
+{
+ "id": "c022-how-gps-works",
+ "title": "Your Phone Finds You by Timing Signals From Space",
+ "thumbnail_text": [
+  "HOW GPS",
+  "WORKS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Your phone finds you by timing signals from space.",
+   "keyword": "TIMING SIGNALS",
+   "visual": {
+    "type": "sweep",
+    "unit": "km",
+    "range": 26000,
+    "items": [
+     {
+      "label": "Satellite 1",
+      "distance": 20200
+     },
+     {
+      "label": "Satellite 2",
+      "distance": 22500
+     },
+     {
+      "label": "Satellite 3",
+      "distance": 21000
+     },
+     {
+      "label": "Satellite 4",
+      "distance": 24000
+     }
+    ]
+   }
+  },
+  {
+   "text": "GPS satellites orbit about 20,200 kilometres up, each broadcasting the exact time.",
+   "keyword": "20,200 KM UP",
+   "visual": {
+    "type": "number",
+    "value": 20200,
+    "unit": "km",
+    "label": "orbit height"
+   }
+  },
+  {
+   "text": "Your phone measures how long each signal took, and turns that delay into distance.",
+   "keyword": "DELAY = DISTANCE",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Satellites send the time",
+     "Phone notes the delay",
+     "Delay becomes distance",
+     "4 distances fix your spot"
+    ]
+   }
+  },
+  {
+   "text": "Here's the catch: light covers about 30 centimetres in a nanosecond, so a millionth-of-a-second error means 300 metres.",
+   "keyword": "300 M ERROR",
+   "visual": {
+    "type": "number",
+    "value": 300,
+    "unit": "m",
+    "label": "per microsecond of error"
+   }
+  },
+  {
+   "text": "That's why every satellite carries atomic clocks, and your phone listens to at least 4 of them. Follow for one strange fact a day.",
+   "keyword": "ATOMIC CLOCKS"
+  }
+ ],
+ "description": "GPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3 m) per nanosecond, so a 1 microsecond timing error equals about 300 m.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "technology",
+  "space",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "GPS.gov (U.S. government), GPS space segment and how GPS works",
+  "NIST, speed of light 299,792,458 m/s",
+  "NASA Space Place, What is GPS?"
+ ],
+ "media": [
+  "satellite in orbit",
+  "phone map navigation",
+  "earth from space at night"
+ ],
+ "category": "Strange Science Facts",
+ "style": "chalkboard"
+}

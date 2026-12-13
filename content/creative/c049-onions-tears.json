@@ -1,0 +1,66 @@
+{
+ "id": "c049-onions-tears",
+ "title": "Onions Make You Cry With a Chemical Defence",
+ "thumbnail_text": [
+  "WHY ONIONS",
+  "MAKE YOU CRY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Onions make you cry using a chemical defence.",
+   "keyword": "A CHEMICAL DEFENCE"
+  },
+  {
+   "text": "Cutting one breaks its cells, mixing enzymes with sulfur compounds.",
+   "keyword": "CUT CELLS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Knife breaks cells",
+     "Enzymes meet sulfur compounds",
+     "An irritating gas forms",
+     "Your eyes flush it out"
+    ]
+   }
+  },
+  {
+   "text": "That makes a gas, syn-propanethial-S-oxide, which drifts up and stings your eyes.",
+   "keyword": "THE GAS"
+  },
+  {
+   "text": "Here's the twist: the enzyme behind it was only discovered in 2002.",
+   "keyword": "FOUND IN 2002",
+   "visual": {
+    "type": "number",
+    "value": 2002,
+    "unit": "",
+    "label": "enzyme discovered"
+   }
+  },
+  {
+   "text": "Chilling the onion first slows the reaction, and fewer tears follow. Follow for one strange fact a day.",
+   "keyword": "CHILL IT"
+  }
+ ],
+ "description": "Imai et al. (2002, Nature) discovered lachrymatory-factor synthase, the enzyme that turns onion sulfur compounds (released when cells are cut and alliinase acts) into the tear-inducing gas syn-propanethial-S-oxide. Cooling the onion slows the reaction and reduces the gas released.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "chemistry",
+  "science facts",
+  "plants",
+  "food",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Imai S. et al. (2002), An onion enzyme that makes the eyes water, Nature 419",
+  "Encyclopaedia Britannica, Onion (lachrymatory compound)"
+ ],
+ "media": [
+  "chopping onion",
+  "onion close up",
+  "kitchen knife"
+ ],
+ "category": "Strange Science Facts",
+ "style": "investigation"
+}

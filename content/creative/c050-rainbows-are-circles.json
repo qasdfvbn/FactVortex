@@ -1,0 +1,66 @@
+{
+ "id": "c050-rainbows-are-circles",
+ "title": "Every Rainbow Is Actually a Circle",
+ "thumbnail_text": [
+  "RAINBOWS ARE",
+  "CIRCLES"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Every rainbow is a circle.",
+   "keyword": "A FULL CIRCLE"
+  },
+  {
+   "text": "Sunlight enters a raindrop, bends, reflects off the back, and bends again as it leaves.",
+   "keyword": "INSIDE A DROP",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Light enters the drop",
+     "It bends",
+     "It reflects off the back",
+     "It bends again on exit"
+    ]
+   }
+  },
+  {
+   "text": "Each colour leaves at a slightly different angle, about 42 degrees for red.",
+   "keyword": "42 DEGREES",
+   "visual": {
+    "type": "number",
+    "value": 42,
+    "unit": "°",
+    "label": "for red light"
+   }
+  },
+  {
+   "text": "So why do we see an arc? The ground gets in the way; from a plane you can see the whole ring.",
+   "keyword": "WHY AN ARC?"
+  },
+  {
+   "text": "And it's always centred on the point opposite the Sun, around your shadow's head. Follow for one strange fact a day.",
+   "keyword": "OPPOSITE THE SUN"
+  }
+ ],
+ "description": "Encyclopaedia Britannica / NOAA: a primary rainbow forms when sunlight refracts into raindrops, reflects once off the back and refracts out; red light emerges at about 42 degrees and violet about 40 degrees from the antisolar point (the shadow of the observer's head), so the bow is a circle, usually cut by the ground; from aircraft the full circle can be seen.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "light",
+  "weather",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica, Rainbow (42 degrees)",
+  "NOAA SciJinks, How is a rainbow made?"
+ ],
+ "media": [
+  "rainbow",
+  "rainbow waterfall",
+  "rain sunlight"
+ ],
+ "category": "Strange Science Facts",
+ "style": "whiteboard"
+}

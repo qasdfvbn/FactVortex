@@ -1,0 +1,72 @@
+{
+ "id": "c046-sun-energy-journey",
+ "title": "Energy From the Sun's Core Takes Thousands of Years to Escape",
+ "thumbnail_text": [
+  "TRAPPED",
+  "IN THE SUN"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The sunlight on your skin is ancient energy.",
+   "keyword": "ANCIENT ENERGY"
+  },
+  {
+   "text": "It's made in the Sun's core, at about 15 million °C.",
+   "keyword": "15 MILLION °C",
+   "visual": {
+    "type": "number",
+    "value": 15,
+    "unit": "million °C",
+    "label": "the core"
+   }
+  },
+  {
+   "text": "But it can't fly straight out: it's absorbed and re-emitted countless times, in random directions.",
+   "keyword": "A RANDOM WALK",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Made in the core",
+     "Absorbed and re-emitted",
+     "Bounces at random",
+     "Finally reaches the surface"
+    ]
+   }
+  },
+  {
+   "text": "Estimates for that journey range from about 10,000 to 170,000 years.",
+   "keyword": "170,000 YEARS",
+   "visual": {
+    "type": "number",
+    "value": 170000,
+    "unit": "years",
+    "label": "upper estimate"
+   }
+  },
+  {
+   "text": "Then the last leg, from the surface to Earth, takes just 8 minutes. Follow for one strange fact a day.",
+   "keyword": "8 MINUTES"
+  }
+ ],
+ "description": "NASA: the Sun's core is about 15 million °C; energy produced there travels outward through the radiative zone by being absorbed and re-emitted countless times, a random walk that NASA estimates takes about 10,000 to 170,000 years, before light leaves the surface and reaches Earth in about 8 minutes.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "sun",
+  "physics",
+  "astronomy",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science, Sun: Facts (core about 15 million °C)",
+  "NASA Goddard / Stanford Solar Center, Journey of energy through the radiative zone (10,000 to 170,000 years)"
+ ],
+ "media": [
+  "sun surface",
+  "solar flare",
+  "sunlight through trees"
+ ],
+ "category": "Space and Astronomy",
+ "style": "scale"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "c033-ancient-starlight",
+ "title": "You Can See Light That Left 2.5 Million Years Ago",
+ "thumbnail_text": [
+  "2.5 MILLION",
+  "YEARS OLD"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "You can see light that left 2.5 million years ago.",
+   "keyword": "ANCIENT LIGHT",
+   "visual": {
+    "type": "compare",
+    "unit": "light-years",
+    "items": [
+     {
+      "label": "Alpha Centauri",
+      "value": 4.37
+     },
+     {
+      "label": "Sirius",
+      "value": 8.6
+     },
+     {
+      "label": "Andromeda galaxy",
+      "value": 2500000
+     }
+    ]
+   }
+  },
+  {
+   "text": "Alpha Centauri, the nearest star you can see, is about 4.37 light-years away.",
+   "keyword": "4.37 LIGHT-YEARS"
+  },
+  {
+   "text": "Sirius, the brightest star in the night sky, shows you light from about 8.6 years ago.",
+   "keyword": "8.6 YEARS AGO",
+   "visual": {
+    "type": "number",
+    "value": 8.6,
+    "unit": "years",
+    "label": "old light"
+   }
+  },
+  {
+   "text": "But the Andromeda galaxy's light left it before modern humans existed.",
+   "keyword": "BEFORE HUMANS",
+   "visual": {
+    "type": "number",
+    "value": 2.5,
+    "unit": "million years",
+    "label": "old light"
+   }
+  },
+  {
+   "text": "On a dark night, it's a faint smudge you can find with no telescope. Follow for one strange fact a day.",
+   "keyword": "NO TELESCOPE"
+  }
+ ],
+ "description": "NASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the brightest star in the night sky, is about 8.6 light-years away.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "astronomy",
+  "stars",
+  "universe",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science, Andromeda galaxy (M31), about 2.5 million light-years",
+  "NASA, Alpha Centauri (4.37 light-years)",
+  "Encyclopaedia Britannica, Sirius (8.6 light-years)"
+ ],
+ "media": [
+  "andromeda galaxy",
+  "night sky milky way",
+  "stars timelapse"
+ ],
+ "category": "Space and Astronomy",
+ "style": "chalkboard"
+}

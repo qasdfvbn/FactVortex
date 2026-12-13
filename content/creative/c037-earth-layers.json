@@ -1,0 +1,87 @@
+{
+ "id": "c037-earth-layers",
+ "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre",
+ "thumbnail_text": [
+  "6,371 KM",
+  "DOWN"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Dig to Earth's centre: 6,371 kilometres down.",
+   "keyword": "6,371 KM DOWN",
+   "visual": {
+    "type": "layers",
+    "unit": "km",
+    "shape": "disc",
+    "show_values": true,
+    "items": [
+     {
+      "label": "Crust",
+      "thickness": 35
+     },
+     {
+      "label": "Mantle",
+      "thickness": 2855
+     },
+     {
+      "label": "Outer core",
+      "thickness": 2260
+     },
+     {
+      "label": "Inner core",
+      "thickness": 1221
+     }
+    ]
+   }
+  },
+  {
+   "text": "The crust you live on is thin: about 35 kilometres under continents, and 7 under oceans.",
+   "keyword": "THE CRUST",
+   "visual": {
+    "type": "number",
+    "value": 35,
+    "unit": "km",
+    "label": "under continents"
+   }
+  },
+  {
+   "text": "So what's below it? The mantle: hot rock that slowly flows, nearly 2,900 kilometres deep.",
+   "keyword": "THE MANTLE"
+  },
+  {
+   "text": "Then comes a liquid iron outer core, whose churning makes Earth's magnetic field.",
+   "keyword": "LIQUID IRON"
+  },
+  {
+   "text": "But the inner core is solid, despite temperatures above 5,000 °C, because the pressure is immense. Follow for one strange fact a day.",
+   "keyword": "SOLID CORE",
+   "visual": {
+    "type": "number",
+    "value": 5000,
+    "unit": "°C +",
+    "label": "yet solid"
+   }
+  }
+ ],
+ "description": "USGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field; the solid inner core (radius about 1,221 km) exceeds 5,000 °C but stays solid under immense pressure. Layer values in the diagram: 35 + 2,855 + 2,260 + 1,221 = 6,371 km.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "geology",
+  "science facts",
+  "planet",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "USGS, The interior of the Earth",
+  "Encyclopaedia Britannica, Earth's core and mantle"
+ ],
+ "media": [
+  "volcano lava",
+  "earth from space",
+  "rock layers canyon"
+ ],
+ "category": "Extreme Nature",
+ "style": "cutaway"
+}
