@@ -35,6 +35,16 @@ deletion. Those clean-ups stay allowed; they never touch a published post.
 - Publishing workflows check out the branch as it is when the job starts, not the commit of the
   dispatch (`ref: ${{ github.ref_name }}`), so a queued run sees the record the previous run saved.
 
+## No duplicate publishing (four layers, tests/test_no_duplicate_publish.py)
+1. Concurrency: one group for queue Shorts (`publish-queue`) and one per video (`publish-<id>`,
+   shared by make-video --id and meta-publish); live runs are never cancelled.
+2. Fresh checkout: a run that waited sees the records saved meanwhile.
+3. Publish record: `content/publish_state.json` per platform.
+4. Platform check right before uploading, independent of the repository: YouTube latest uploads by
+   title (`yt.run.youtube_already`, also in the retry and documentary paths); Instagram/Facebook
+   latest posts by caption first line (`social.publish._verify_existing`). This is what stops a
+   duplicate when a record save failed. Added 13 Dec 13:57 UTC, after the 038 duplicate (00:44 UTC).
+
 ## Daily monitor (`.github/workflows/video-monitor.yml`)
 - Runs daily at 09:17 UTC and on demand. Independent of publishing (own concurrency group,
   `contents: read`, `issues: write`). Uses the read-only analytics OAuth client, never the
@@ -62,3 +72,6 @@ for it.
   (verified 13 Dec ~21:20 UTC); no repository code can delete videos, so it was removed outside the
   code (YouTube enforcement or YouTube Studio; the notice, if any, is in Studio / the channel email).
   The first copy (DKttiksv_hk) and all other 17 uploads are public.
+  The 038 duplicates on Instagram (Dg3nnyTMQqp) and Facebook (1607331131083260) are kept as they
+  are: the owner decides (14 Dec instruction: do not delete them without approval).
+  All published videos stay as they are, including those with zero views.
