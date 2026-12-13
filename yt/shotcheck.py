@@ -40,7 +40,10 @@ def _fetch(name):
     if not dest.exists():
         CACHE.mkdir(parents=True, exist_ok=True)
         tmp = dest.with_suffix(".part")
-        urllib.request.urlretrieve(REPO + FILES[name], tmp)
+        req = urllib.request.Request(REPO + FILES[name], headers={"User-Agent": "FactVortex-shotcheck/1.0"})
+        with urllib.request.urlopen(req, timeout=300) as r, open(tmp, "wb") as f:
+            while chunk := r.read(1 << 20):
+                f.write(chunk)
         tmp.rename(dest)
     return dest
 

@@ -34,14 +34,20 @@ jobs:
           import json, os, subprocess, sys, urllib.parse, urllib.request
           from yt import shotcheck
           key = os.environ["PIXABAY_API_KEY"]
+          UA = {"User-Agent": "FactVortex-shotcheck/1.0"}
+          def get(url, dest=None):
+              with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+                  data = r.read()
+              if dest:
+                  open(dest, "wb").write(data)
+              return data
           def api(**q):
               q["key"] = key
-              with urllib.request.urlopen("https://pixabay.com/api/videos/?" + urllib.parse.urlencode(q), timeout=60) as r:
-                  return json.load(r).get("hits", [])
+              return json.loads(get("https://pixabay.com/api/videos/?" + urllib.parse.urlencode(q))).get("hits", [])
           def frames(hit, tag):
               v = hit["videos"].get("medium") or hit["videos"]["small"]
               src = f"/tmp/{tag}.mp4"
-              urllib.request.urlretrieve(v["url"], src)
+              get(v["url"], src)
               dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                                          capture_output=True, text=True).stdout or 0)
               out = []

@@ -1,0 +1,696 @@
+{
+ "id": "16-strange-science",
+ "engine": "real",
+ "series": "strange-science",
+ "title": "Strange Science: Nature's Weirdest Phenomena Explained",
+ "thumbnail_text": [
+  "NATURE'S",
+  "WEIRDEST"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "Why does rain smell? Why does ice grow like hair on dead wood? How do rocks slide across a desert on their own? Why do some sand dunes sing, and why does a glacier in Antarctica bleed red? This documentary uses real footage to explore some of nature's strangest phenomena and the science that finally explained them.",
+ "tags": [
+  "strange science",
+  "natural phenomena",
+  "petrichor",
+  "bioluminescence",
+  "fireflies",
+  "murmuration",
+  "singing sand dunes",
+  "sailing stones",
+  "blood falls",
+  "lake natron",
+  "rainbow",
+  "science facts",
+  "science documentary",
+  "nature documentary",
+  "science",
+  "hair ice"
+ ],
+ "sources": [
+  "Bear & Thomas (1964) Nature of argillaceous odour, Nature 201; Joung & Buie (2015) Aerosol generation by raindrop impact on soil, Nature Communications 6",
+  "Becher et al. (2020) Developmentally regulated volatiles geosmin and 2-methylisoborneol attract a soil arthropod to Streptomyces bacteria, Nature Microbiology 5",
+  "Martini & Haddock (2017) Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait, Scientific Reports 7",
+  "U.S. National Park Service: Synchronous fireflies, Great Smoky Mountains National Park (nps.gov/grsm)",
+  "Ballerini et al. (2008) Interaction ruling animal collective behavior depends on topological rather than metric distance, PNAS 105; Cavagna et al. (2010) Scale-free correlations in starling flocks, PNAS 107",
+  "Andreotti (2004) The song of dunes as a wave-particle mode locking, Physical Review Letters 93; Vriend et al. (2007) Solving the mystery of booming sand dunes, Geophysical Research Letters 34",
+  "Norris et al. (2014) Sliding rocks on Racetrack Playa, Death Valley National Park: first observation of rocks in motion, PLoS ONE 9",
+  "Mikucki et al. (2009) A contemporary microbially maintained subglacial ferrous ocean, Science 324; Mikucki et al. (2015) Deep groundwater and potential subsurface habitats beneath an Antarctic dry valley, Nature Communications 6",
+  "Ramsar Convention / Tanzania: Lake Natron Basin; Encyclopaedia Britannica: Lake Natron, lesser flamingo",
+  "NOAA / Met Office: how rainbows form, secondary rainbows and Alexander's dark band; Encyclopaedia Britannica: rainbow",
+  "Smithsonian Magazine and NPS Death Valley: Racetrack Playa; Antarctic Treaty / NSF: Taylor Glacier Blood Falls",
+  "Hofmann et al. (2015) Hair ice on rotten wood: microscopic and fungal origins, Biogeosciences 12; Wegener (1918) Haareis auf morschem Holz, Die Naturwissenschaften 6",
+  "Sarfati, Hayes & Peleg (2021) Self-organization in natural swarms of Photinus carolinus synchronous fireflies, Science Advances 7"
+ ],
+ "chapters": [
+  {
+   "title": "A Strange Planet",
+   "ambience": "air",
+   "fallback": [
+    "nature landscape",
+    "strange nature",
+    "rain"
+   ],
+   "paragraphs": [
+    {
+     "text": "Our planet is full of things that seem impossible: seas that glow, rocks that wander across deserts, dunes that sing and a glacier that bleeds.",
+     "media": [
+      "video:bioluminescence waves",
+      "video:sand dunes",
+      "video:glacier"
+     ],
+     "callout": [
+      "SEEMS",
+      "IMPOSSIBLE"
+     ]
+    },
+    {
+     "text": "For centuries, these mysteries inspired myths and legends. Today, scientists have found surprising explanations for many of them.",
+     "media": [
+      "video:night sky",
+      "video:fog forest",
+      "video:desert"
+     ],
+     "callout": [
+      "MYTHS AND",
+      "SCIENCE"
+     ]
+    },
+    {
+     "text": "And the truth is often stranger than the stories. These are some of nature's weirdest phenomena, explained.",
+     "media": [
+      "video:rainbow",
+      "video:fireflies",
+      "video:starling murmuration"
+     ],
+     "callout": [
+      "NATURE'S",
+      "WEIRDEST"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Smell of Rain",
+   "ambience": "rain",
+   "fallback": [
+    "rain",
+    "rain on soil",
+    "storm"
+   ],
+   "paragraphs": [
+    {
+     "text": "The first rain after a dry spell releases an earthy scent. In 1964, two Australian scientists gave that scent a name: petrichor.",
+     "media": [
+      "video:rain on ground",
+      "video:first rain",
+      "video:rain drops soil"
+     ],
+     "callout": [
+      "PETRICHOR"
+     ]
+    },
+    {
+     "text": "Much of that smell comes from a chemical called geosmin, made by bacteria living in the soil. Our noses are incredibly sensitive to it. People can detect geosmin at a concentration of just a few parts per trillion.",
+     "media": [
+      "video:soil",
+      "video:wet earth",
+      "video:smelling flowers"
+     ],
+     "callout": [
+      "A FEW PARTS",
+      "PER TRILLION"
+     ]
+    },
+    {
+     "text": "When raindrops hit dry ground, they trap tiny pockets of air that rise and burst like bubbles in a glass of champagne, flinging scent and particles into the air.",
+     "media": [
+      "video:raindrop slow motion",
+      "video:rain splash",
+      "video:bubbles"
+     ],
+     "callout": [
+      "LIKE",
+      "CHAMPAGNE"
+     ]
+    },
+    {
+     "text": "Soil bacteria make the smell of rain on purpose. In 2020, scientists found that geosmin attracts tiny animals called springtails. They eat the bacteria and carry their spores away, helping them spread. The smell of rain may be a dinner invitation.",
+     "media": [
+      "video:springtail",
+      "video:soil macro",
+      "video:insects soil"
+     ],
+     "callout": [
+      "A DINNER",
+      "INVITATION"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glowing Seas",
+   "ambience": "ocean",
+   "fallback": [
+    "bioluminescence",
+    "glowing waves",
+    "night beach"
+   ],
+   "paragraphs": [
+    {
+     "text": "On some nights, breaking waves glow electric blue, and every footstep on the wet sand sparkles.",
+     "media": [
+      "video:bioluminescence waves",
+      "video:glowing waves night",
+      "bioluminescent beach"
+     ],
+     "callout": [
+      "GLOWING",
+      "WAVES"
+     ]
+    },
+    {
+     "text": "The light comes from tiny single-celled organisms called dinoflagellates. When the water around them is disturbed, a chemical reaction inside them makes a flash of light.",
+     "media": [
+      "video:plankton microscope",
+      "video:bioluminescence",
+      "dinoflagellates"
+     ],
+     "callout": [
+      "LIVING",
+      "LIGHT"
+     ]
+    },
+    {
+     "text": "Scientists think the flash may work like a burglar alarm. It startles the small animals that eat them, and can attract bigger predators that eat those animals.",
+     "media": [
+      "video:glowing water",
+      "video:night ocean",
+      "video:fish night"
+     ],
+     "callout": [
+      "A BURGLAR",
+      "ALARM"
+     ]
+    },
+    {
+     "text": "In the deep sea, living light is the rule, not the exception. One study off California found that about three quarters of the animals observed in the water column could make their own light.",
+     "media": [
+      "video:deep sea creatures",
+      "video:jellyfish glowing",
+      "video:deep ocean"
+     ],
+     "callout": [
+      "~75%",
+      "GLOW"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fireflies in Sync",
+   "ambience": "forest",
+   "fallback": [
+    "fireflies",
+    "forest night",
+    "glowing insects"
+   ],
+   "paragraphs": [
+    {
+     "text": "For about two weeks each year, in the Great Smoky Mountains of the United States, thousands of fireflies do something remarkable: they flash together.",
+     "media": [
+      "video:fireflies",
+      "video:fireflies forest",
+      "video:forest night"
+     ],
+     "callout": [
+      "FLASHING",
+      "TOGETHER"
+     ]
+    },
+    {
+     "text": "Males of one species flash in bursts, then go dark for several seconds, and across the forest, many of them fall into the same rhythm.",
+     "media": [
+      "video:fireflies night",
+      "video:fireflies glowing",
+      "firefly"
+     ],
+     "callout": [
+      "IN",
+      "RHYTHM"
+     ]
+    },
+    {
+     "text": "No single firefly is in charge. Each one adjusts its timing to its neighbours, until waves of light ripple through the trees. Females answer from the ground with flashes of their own.",
+     "media": [
+      "video:fireflies field",
+      "video:glowing lights night",
+      "video:forest stars"
+     ],
+     "callout": [
+      "NO",
+      "LEADER"
+     ]
+    },
+    {
+     "text": "Scientists who filmed the swarms in three dimensions found that a lone firefly flashes at random. Only when it can see others nearby does it lock into the shared rhythm, and the bigger the crowd, the tighter the timing.",
+     "media": [
+      "video:fireflies",
+      "video:fireflies night forest",
+      "video:glowing insects"
+     ],
+     "callout": [
+      "TOGETHER,",
+      "IN TIME"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dancing Clouds of Birds",
+   "ambience": "air",
+   "fallback": [
+    "starling murmuration",
+    "flock of birds",
+    "birds sunset"
+   ],
+   "paragraphs": [
+    {
+     "text": "On winter evenings, huge flocks of starlings swirl across the sky in shapes that twist, split and merge again. This is called a murmuration.",
+     "media": [
+      "video:starling murmuration",
+      "video:murmuration",
+      "video:flock of birds sky"
+     ],
+     "callout": [
+      "MURMURATION"
+     ]
+    },
+    {
+     "text": "Tens of thousands of birds can fly together without colliding. Physicists filming the flocks found that each starling keeps track of about seven of its nearest neighbours, wherever they are.",
+     "media": [
+      "video:starlings flock",
+      "video:birds flock slow motion",
+      "video:starlings"
+     ],
+     "callout": [
+      "7",
+      "NEIGHBOURS"
+     ]
+    },
+    {
+     "text": "A change in one bird's direction passes through the flock almost instantly, so the whole cloud reacts as one. That helps protect them from predators like falcons, which find it hard to pick out a single target.",
+     "media": [
+      "video:murmuration sunset",
+      "video:falcon flying",
+      "video:flock birds"
+     ],
+     "callout": [
+      "MOVING",
+      "AS ONE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Singing Sands",
+   "ambience": "air",
+   "fallback": [
+    "sand dunes",
+    "desert",
+    "sand avalanche"
+   ],
+   "paragraphs": [
+    {
+     "text": "Travellers in the deserts of China and Arabia told stories of dunes that sing. Marco Polo wrote of spirits filling the air with music.",
+     "media": [
+      "video:sand dunes",
+      "video:desert dunes wind",
+      "video:desert caravan"
+     ],
+     "callout": [
+      "DUNES",
+      "THAT SING"
+     ]
+    },
+    {
+     "text": "The stories were true. Around the world, a few dozen dunes can produce a deep, loud humming sound, sometimes heard kilometres away, that can last for minutes.",
+     "media": [
+      "video:sand dune",
+      "video:desert landscape",
+      "video:dunes aerial"
+     ],
+     "callout": [
+      "A DEEP",
+      "HUM"
+     ]
+    },
+    {
+     "text": "The song begins when sand slides down a steep dune face. Scientists think the moving grains fall into step, vibrating together at the same rhythm and turning the dune into a giant loudspeaker.",
+     "media": [
+      "video:sand avalanche",
+      "video:sand sliding",
+      "video:sand grains macro"
+     ],
+     "callout": [
+      "A GIANT",
+      "LOUDSPEAKER"
+     ]
+    },
+    {
+     "text": "Only dry, rounded, well-sorted grains can sing. Add a little moisture or dust, and the dune falls silent.",
+     "media": [
+      "video:sand close up",
+      "video:sand texture",
+      "video:desert sunset"
+     ],
+     "callout": [
+      "ONLY THE RIGHT",
+      "SAND SINGS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Wandering Stones",
+   "ambience": "air",
+   "fallback": [
+    "Racetrack Playa",
+    "desert",
+    "Death Valley"
+   ],
+   "paragraphs": [
+    {
+     "text": "On a dry lake bed in Death Valley called Racetrack Playa, rocks lie at the end of long trails, as if they had crawled across the ground on their own. Some weigh hundreds of kilograms.",
+     "media": [
+      "Racetrack Playa",
+      "Racetrack Playa sliding rock",
+      "video:Death Valley"
+     ],
+     "callout": [
+      "ROCKS THAT",
+      "MOVE"
+     ]
+    },
+    {
+     "text": "For decades, nobody had ever seen them move. Ideas ranged from hurricane-force winds to magnetic fields.",
+     "media": [
+      "Racetrack Playa rock trail",
+      "video:desert wind",
+      "video:dry lake bed"
+     ],
+     "callout": [
+      "A DESERT",
+      "MYSTERY"
+     ]
+    },
+    {
+     "text": "In 2014, scientists finally caught them in the act with GPS trackers and time-lapse cameras. The secret was ice. After rare winter rain, the lake bed flooded with a thin layer of water that froze overnight.",
+     "media": [
+      "Racetrack Playa",
+      "video:thin ice",
+      "video:frozen puddle"
+     ],
+     "callout": [
+      "THE SECRET:",
+      "ICE"
+     ]
+    },
+    {
+     "text": "As the morning sun broke the ice into large, thin panels, gentle winds pushed them along, and the panels shoved the rocks across the slick mud, a few metres a minute.",
+     "media": [
+      "video:ice melting",
+      "video:wind desert",
+      "Racetrack Playa trail"
+     ],
+     "callout": [
+      "PUSHED",
+      "BY ICE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ice That Grows Like Hair",
+   "ambience": "forest",
+   "fallback": [
+    "frost forest",
+    "winter forest",
+    "ice crystals"
+   ],
+   "paragraphs": [
+    {
+     "text": "On cold, damp winter nights in forests of Europe, something odd appears on rotting branches: fine white ice, as soft-looking as cotton candy, combed into silky waves.",
+     "media": [
+      "video:frost forest",
+      "video:winter forest",
+      "video:frost branch"
+     ],
+     "callout": [
+      "HAIR",
+      "ICE"
+     ]
+    },
+    {
+     "text": "Each strand is only about a hundredth of a millimetre thick, yet can grow several centimetres long, and the delicate shape can last for hours without melting into ordinary frost.",
+     "media": [
+      "video:ice crystals macro",
+      "video:frost macro",
+      "video:frozen branch"
+     ],
+     "callout": [
+      "THINNER THAN",
+      "A HAIR"
+     ]
+    },
+    {
+     "text": "Hair ice puzzled scientists for a century. The German scientist Alfred Wegener, famous for the theory of drifting continents, suspected a fungus as early as 1918.",
+     "media": [
+      "video:forest winter morning",
+      "video:dead wood forest",
+      "video:frost leaves"
+     ],
+     "callout": [
+      "A 100-YEAR",
+      "PUZZLE"
+     ]
+    },
+    {
+     "text": "In 2015, researchers proved him right. Hair ice only forms on wood where a fungus called Exidiopsis effusa is alive. The fungus seems to release substances that stop the ice from recrystallising, holding each thin strand in shape.",
+     "media": [
+      "video:fungus wood",
+      "video:mushroom forest macro",
+      "video:frost forest floor"
+     ],
+     "callout": [
+      "A FUNGUS",
+      "SHAPES THE ICE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Bleeding Glacier",
+   "ambience": "air",
+   "fallback": [
+    "Antarctica glacier",
+    "Blood Falls",
+    "ice"
+   ],
+   "paragraphs": [
+    {
+     "text": "In Antarctica's dry valleys, a glacier seems to bleed. A deep red stain pours from the face of Taylor Glacier onto the ice below. Explorers first described it in 1911 and named it Blood Falls.",
+     "media": [
+      "Blood Falls Antarctica",
+      "Taylor Glacier",
+      "video:Antarctica glacier"
+     ],
+     "callout": [
+      "BLOOD",
+      "FALLS"
+     ]
+    },
+    {
+     "text": "The colour is not blood, but iron. Beneath the glacier lies ancient, very salty water, rich in dissolved iron. When it seeps out and meets the air, the iron rusts, turning red.",
+     "media": [
+      "Blood Falls",
+      "video:rusty water",
+      "video:glacier ice"
+     ],
+     "callout": [
+      "RUST",
+      "NOT BLOOD"
+     ]
+    },
+    {
+     "text": "Even stranger, that hidden water is full of life. Microbes have survived there, sealed away from sunlight and nearly free of oxygen, possibly for more than a million years.",
+     "media": [
+      "video:microscope bacteria",
+      "video:ice cave",
+      "video:Antarctica"
+     ],
+     "callout": [
+      "LIFE IN",
+      "THE DARK"
+     ]
+    },
+    {
+     "text": "Scientists study them as a model for the kind of life that might exist beneath the ice of other worlds, like Jupiter's moon Europa.",
+     "media": [
+      "nasa:Europa",
+      "nasa:Europa ice",
+      "video:ice"
+     ],
+     "callout": [
+      "LIFE ON",
+      "OTHER WORLDS?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Lake of Flamingos",
+   "ambience": "air",
+   "fallback": [
+    "Lake Natron",
+    "flamingos",
+    "salt lake"
+   ],
+   "paragraphs": [
+    {
+     "text": "In northern Tanzania lies Lake Natron, one of the harshest lakes on Earth. Its water is so alkaline that it can burn skin, and in the shallows it can reach around forty degrees Celsius or more.",
+     "media": [
+      "Lake Natron",
+      "video:Lake Natron aerial",
+      "video:salt lake"
+     ],
+     "callout": [
+      "LAKE",
+      "NATRON"
+     ]
+    },
+    {
+     "text": "Salt-loving microorganisms colour parts of the lake red and orange, and minerals in the water can coat and preserve the bodies of animals that die there.",
+     "media": [
+      "Lake Natron red",
+      "video:red lake aerial",
+      "video:salt crust"
+     ],
+     "callout": [
+      "A RED",
+      "LAKE"
+     ]
+    },
+    {
+     "text": "Yet this hostile lake is a nursery. Every year, hundreds of thousands of lesser flamingos gather to breed on its salt flats, where predators cannot easily follow. It is the most important breeding site in the world for the species.",
+     "media": [
+      "video:flamingos",
+      "video:lesser flamingos",
+      "video:flamingo flock"
+     ],
+     "callout": [
+      "A FLAMINGO",
+      "NURSERY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Your Own Rainbow",
+   "ambience": "rain",
+   "fallback": [
+    "rainbow",
+    "double rainbow",
+    "rain sun"
+   ],
+   "paragraphs": [
+    {
+     "text": "Even something as familiar as a rainbow is stranger than it seems. To see one, the Sun must be behind you, shining into raindrops in front of you.",
+     "media": [
+      "video:rainbow",
+      "video:rainbow landscape",
+      "video:rain sun"
+     ],
+     "callout": [
+      "SUN",
+      "BEHIND YOU"
+     ]
+    },
+    {
+     "text": "Each drop bends and reflects sunlight, splitting it into colours. But each colour reaches your eyes from a different set of drops, so no two people ever see exactly the same rainbow.",
+     "media": [
+      "video:rainbow sky",
+      "video:water drops light",
+      "video:prism"
+     ],
+     "callout": [
+      "YOUR OWN",
+      "RAINBOW"
+     ]
+    },
+    {
+     "text": "Sometimes a second, fainter rainbow appears outside the first, with its colours in reverse. The sky between them looks darker, a gap called Alexander's band, after a Greek philosopher who described it almost two thousand years ago.",
+     "media": [
+      "video:double rainbow",
+      "double rainbow",
+      "video:rainbow clouds"
+     ],
+     "callout": [
+      "COLOURS",
+      "REVERSED"
+     ]
+    },
+    {
+     "text": "And a rainbow is not really an arc. From an aeroplane or a mountaintop, you can sometimes see the whole thing: a complete circle of light.",
+     "media": [
+      "video:circle rainbow",
+      "video:airplane window clouds",
+      "video:mountain rainbow"
+     ],
+     "callout": [
+      "A FULL",
+      "CIRCLE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Still Strange",
+   "ambience": "air",
+   "fallback": [
+    "nature",
+    "night sky",
+    "landscape"
+   ],
+   "paragraphs": [
+    {
+     "text": "Science has solved many of nature's mysteries, but every answer opens new questions. And some phenomena, like ball lightning, still have no agreed explanation.",
+     "media": [
+      "video:night sky",
+      "video:lightning night",
+      "video:forest fog"
+     ],
+     "callout": [
+      "NEW",
+      "QUESTIONS"
+     ]
+    },
+    {
+     "text": "The world is not running out of wonders. Look closely at a rainstorm, a flock of birds or a desert dune, and you may find something stranger than you ever imagined.",
+     "media": [
+      "video:starling murmuration",
+      "video:rain",
+      "video:sand dunes sunset"
+     ],
+     "callout": [
+      "LOOK",
+      "CLOSER"
+     ]
+    }
+   ]
+  }
+ ]
+}

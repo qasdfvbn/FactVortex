@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1
       - run: pip install -q pytest -r requirements.txt -r requirements-studio.txt
       - name: Unit tests (mocked Meta API, no network)
         run: python -m pytest -q tests
