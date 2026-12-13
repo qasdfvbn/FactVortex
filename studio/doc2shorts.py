@@ -298,6 +298,9 @@ def video_supply(qs):
     import os
     if not os.environ.get("PIXABAY_API_KEY") or not qs:
         return None
+    if all(str(q).startswith("nasa:") for q in qs):
+        return None        # NASA's library is this film's real footage (the moment Short of film 05 passed with it)
+    qs = [q for q in qs if not str(q).startswith("nasa:")]
     key = tuple(sorted(set(qs)))
     if key not in _SUPPLY:
         urls = set()
@@ -784,6 +787,15 @@ def write(doc_id, release, video_id=None, now=None):
         written.append(s)
         words = sum(nwords(b["text"]) for b in s["beats"])
         print(f"[doc-shorts] {n} {p['kind']:7s} {s['publish_at']}  {words} words  {plats:26s} “{s['title']}”")
+    # a film planned again (e.g. a missing fact Short added) numbers its Shorts afresh: a planned
+    # script left from the old numbering would repeat a Short, so it is removed unless it was
+    # already published or has a stored final copy
+    keep = {s["id"] for s in written}
+    for f in folder.glob("*.json"):
+        if f.stem not in keep and not (DONE / f.name).exists() and not (ROOT / "content/ready" / f.name).exists():
+            print(f"[doc-shorts] {f.stem}: replaced by the new plan of this film")
+            f.unlink()
+            sched = [e for e in sched if e["id"] != f.stem]
     sched.sort(key=lambda e: e["at"])
     sched_path.write_text(json.dumps(sched, indent=1) + "\n")
     return written
@@ -813,7 +825,8 @@ def _incomplete(doc_id, cfg):
     have = sorted(folder.glob("*.json"))
     bad = [f for f in have if not (DONE / f.name).exists() and not (ROOT / "content/ready" / f.name).exists()
            and sum(nwords(b["text"]) for b in json.loads(f.read_text())["beats"]) < cfg["min_words"] - 10]
-    if not bad and len(have) >= 3:
+    kinds = [f.stem.split("-")[2] if f.stem.count("-") >= 2 else f.stem for f in have]
+    if not bad and len(have) >= 3 and len(kinds) == len(set(kinds)):
         return False
     sched_path = OUT / "schedule.json"
     if bad and sched_path.exists():
