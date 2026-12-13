@@ -393,6 +393,13 @@ def write_reports(store, db, now):
                 r["text"] = report.arabic(d)
         d["reports"] = [r for r in reps if r["kind"] == "weekly"][-8:] + [r for r in reps if r["kind"] == "daily"][-14:]
         d["weekly_preview"] = report.arabic(d, weekly=True)
+        try:   # thumbnail impressions + CTR (Reporting API): coverage and waiting state shown as is
+            from . import reach
+            titles = {r["platforms"]["youtube"].get("post_id"): r.get("title") or k
+                      for k, r in (db.get("videos") or {}).items() if "youtube" in r.get("platforms", {})}
+            d["reach"] = reach.summary(db, titles, now)
+        except Exception as exc:
+            print(f"[reach] summary skipped: {redact(exc)[:200]}")
         try:   # release-time experiment: like-for-like comparison, report only (no schedule change)
             from . import experiment
             e = experiment.build(db, now)
