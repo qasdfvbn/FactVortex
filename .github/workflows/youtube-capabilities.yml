@@ -1,0 +1,48 @@
+name: YouTube capabilities check (read-only)
+# Reads the official quota / Reporting API documentation (reachable from the runner) and checks,
+# with the read-only analytics token, whether the Reporting API report channel_reach_basic_a1
+# (thumbnail impressions + CTR) is available. Publishes nothing. With create=true it creates the
+# reporting job (asks YouTube to start writing that daily report; read-only, can be deleted).
+on:
+  workflow_dispatch:
+    inputs:
+      create:
+        description: "Create the channel_reach_basic_a1 reporting job if it is missing"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: youtube-capabilities
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q google-api-python-client google-auth google-auth-httplib2
+      - name: Official documentation (quota + Reporting API)
+        continue-on-error: true
+        run: |
+          python tools/docs_extract.py https://developers.google.com/youtube/data/determine_quota_cost "videos.insert" "quota" "per day" || true
+          python tools/docs_extract.py https://developers.google.com/youtube/v3/determine_quota_cost "videos.insert" "quota" "thumbnails.set" "playlistItems" "channels.list" "per day" "reset"
+          python tools/docs_extract.py https://developers.google.com/youtube/v3/getting-started "quota" "videos.insert" "midnight"
+          python tools/docs_extract.py https://developers.google.com/youtube/v3/docs/errors "quotaExceeded" "dailyLimitExceeded" "rateLimitExceeded" "uploadLimitExceeded" "userRateLimitExceeded"
+          python tools/docs_extract.py https://developers.google.com/youtube/v3/docs/videos/insert "uploadLimitExceeded" "quota" "units"
+          python tools/docs_extract.py https://developers.google.com/youtube/reporting/v1/reports/channel_reports "channel_reach_basic_a1" "impressions" "thumbnail"
+          python tools/docs_extract.py https://developers.google.com/youtube/reporting/v1/reports "48 hours" "backfill" "historical" "available" "60 days" "30 days" "scope" "Pacific" "generated"
+      - name: Token scopes + Reporting API
+        env:
+          YT_ANALYTICS_CLIENT_ID: ${{ secrets.YT_ANALYTICS_CLIENT_ID }}
+          YT_ANALYTICS_CLIENT_SECRET: ${{ secrets.YT_ANALYTICS_CLIENT_SECRET }}
+          YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          from growth.yt_source import YouTube
+          yt = YouTube()
+          print("[scopes] analytics token scopes:", sorted(s.rsplit("/", 1)[-1] for s in yt.token_scopes()))
+          PY
+          python -m growth.reach --check ${{ inputs.create && '--create' || '' }}
