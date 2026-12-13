@@ -1,0 +1,84 @@
+{
+ "id": "c032-thundercloud-height",
+ "title": "Some Thunderclouds Tower Twice as High as Everest",
+ "thumbnail_text": [
+  "2x EVEREST",
+  "CLOUDS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Some thunderclouds tower twice as high as Everest.",
+   "keyword": "2x EVEREST",
+   "visual": {
+    "type": "compare",
+    "unit": "km",
+    "items": [
+     {
+      "label": "Thundercloud top",
+      "value": 18
+     },
+     {
+      "label": "Airliner cruise",
+      "value": 11
+     },
+     {
+      "label": "Everest",
+      "value": 8.8
+     }
+    ]
+   }
+  },
+  {
+   "text": "Their tops can reach about 18 kilometres, above where airliners fly.",
+   "keyword": "18 KM HIGH",
+   "visual": {
+    "type": "number",
+    "value": 18,
+    "unit": "km",
+    "label": "cloud top"
+   }
+  },
+  {
+   "text": "So why do their tops go flat? Rising air hits the stratosphere and stops climbing.",
+   "keyword": "FLAT TOPS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Warm, wet air rises",
+     "Vapour condenses",
+     "Released heat lifts it higher",
+     "Stratosphere caps it"
+    ]
+   }
+  },
+  {
+   "text": "The cloud spreads sideways, into a shape called the anvil.",
+   "keyword": "THE ANVIL"
+  },
+  {
+   "text": "Inside, ice and water collide in violent updrafts, building the charge for lightning. Follow for one strange fact a day.",
+   "keyword": "CHARGE BUILDS"
+  }
+ ],
+ "description": "NOAA: tops of strong thunderstorms (cumulonimbus) can reach about 60,000 ft (18 km), about twice the height of Mount Everest (8,849 m); airliners usually cruise around 10 to 12 km (about 11). The rising air spreads out at the tropopause, forming the flat anvil; collisions between ice particles in updrafts separate electric charge.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "weather",
+  "clouds",
+  "storms",
+  "natural phenomena",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Severe Storms Laboratory, Thunderstorm basics",
+  "NOAA National Weather Service JetStream, Thunderstorms (tops up to about 60,000 ft)"
+ ],
+ "media": [
+  "cumulonimbus anvil cloud",
+  "thunderstorm clouds",
+  "storm timelapse"
+ ],
+ "category": "Extreme Nature",
+ "style": "whiteboard"
+}

@@ -502,6 +502,83 @@ def run_script(path: Path, plats, live, yt_done, dry_run):
             raise SystemExit("YouTube upload failed (other platforms ran independently)")
 
 
+def creative_turn() -> bool:
+    """This Short slot belongs to the creative engine (schedule.json "creative", from activate_at)."""
+    if os.environ.get("CREATIVE", "1") == "0":
+        return False
+    from .creative_slots import slot_is_creative
+    return slot_is_creative(os.environ.get("SLOT_AT", ""))
+
+
+def recent_styles(n=2):
+    """Styles of the last creative Shorts published (newest first), so the selector varies them."""
+    got = []
+    for p in DONE.glob("c*.json"):
+        try:
+            s = json.loads(p.read_text())
+        except ValueError:
+            continue
+        if s.get("format") == "creative" and s.get("style"):
+            got.append((s.get("published_at", ""), s["style"]))
+    return [st for _, st in sorted(got, reverse=True)[:n]]
+
+
+def make_creative(path: Path):
+    """(out, meta) for a creative Short: the ready copy when there is one, else render now."""
+    raw = json.loads(path.read_text())
+    if os.environ.get("USE_READY", "1") != "0":
+        got = from_ready(raw)
+        if got:
+            return got
+    from studio import creative
+    return creative.make(path, raw.get("style"), recent_styles())
+
+
+def run_creative(plats, live, yt_done, dry_run) -> bool:
+    """Publish the next creative Short in this slot. False = nothing published: the caller makes
+    the real-footage Short instead, so the creative engine can never leave a slot empty."""
+    from .creative_slots import queue
+    for path, raw in queue()[:2]:
+        if is_repeat(path):
+            print(f"[creative] {path.stem}: topic already published, skipped")
+            continue
+        try:
+            out, meta = make_creative(path)
+        except ContentRejected as exc:
+            print(f"::warning::[creative] {path.stem}: content QC failed ({exc}); trying the next one")
+            continue
+        except Exception as exc:          # engine error: the real Short takes the slot
+            print(f"::warning::[creative] {path.stem}: render failed ({exc.__class__.__name__}: {exc}); "
+                  "falling back to a real-footage Short")
+            return False
+        words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
+        if not quality_gate(out, words):
+            print(f"::warning::[creative] {path.stem}: QC failed; falling back to a real-footage Short")
+            return False
+        eng = (out / "voice.engine").read_text().strip() if (out / "voice.engine").exists() else ""
+        if live and eng != "edge-tts":
+            print(f"::warning::[creative] {path.stem}: fallback voice; it stays queued, real Short instead")
+            return False
+        if not (live or dry_run):
+            return True
+        ok = publish(out, meta, path, plats, dry_run)
+        if yt_done and ok:
+            shutil.copy(str(path), DONE / path.name)
+            stamp_done(DONE / path.name, "creative")
+            try:
+                rec = json.loads((DONE / path.name).read_text())
+                used = json.loads((out / "meta.json").read_text())
+                rec["style"] = used.get("style") or raw.get("style")
+                (DONE / path.name).write_text(json.dumps(rec, indent=1, ensure_ascii=False))
+            except (OSError, ValueError):
+                pass
+        if yt_done and not ok:
+            raise SystemExit("YouTube upload failed (other platforms ran independently)")
+        return True
+    print("[creative] no creative script ready: real-footage Short in this slot")
+    return False
+
+
 def make_cinematic(path: Path):
     """Cinematic engine (studio/). Returns (out_dir, meta) or None if QC failed."""
     import subprocess
@@ -537,6 +614,12 @@ def main():
     # 0) every Short is a real-footage mini documentary. A script that cannot be made (no accurate
     #    footage, QC fail) is parked and the next real script is tried; the animated engine is only an
     #    emergency fallback so a slot is never left empty.
+    # creative slots (schedule.json "creative"): whiteboard / radar / scale ... explainers.
+    # Any failure there falls through to the real-footage Short below.
+    if not a.id and creative_turn():
+        print("[creative] creative slot")
+        if run_creative(plats, live, yt_done, a.dry_run):
+            return
     tried, skip = 0, set()
     while not a.id and os.environ.get("REAL_MEDIA", "1") != "0" and tried < 3:
         path = real_next(skip)

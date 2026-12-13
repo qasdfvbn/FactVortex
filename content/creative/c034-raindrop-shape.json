@@ -1,0 +1,80 @@
+{
+ "id": "c034-raindrop-shape",
+ "title": "Raindrops Aren't Shaped Like Tears",
+ "thumbnail_text": [
+  "NOT",
+  "TEARDROPS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Raindrops aren't shaped like tears.",
+   "keyword": "NOT TEARS"
+  },
+  {
+   "text": "Small drops are round, but bigger ones flatten into a shape like a hamburger bun.",
+   "keyword": "A BUN SHAPE",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Tiny: a sphere",
+     "Larger: a flat bottom",
+     "Wider: a jelly-bean bun",
+     "Over 4.5 mm: it splits"
+    ]
+   }
+  },
+  {
+   "text": "Air pushing up from below squashes the bottom of each falling drop.",
+   "keyword": "AIR PUSHES BACK"
+  },
+  {
+   "text": "So how fast do they fall? Drizzle drifts at about 2 metres a second, while big drops reach about 9.",
+   "keyword": "9 M/S",
+   "visual": {
+    "type": "compare",
+    "unit": "m/s",
+    "items": [
+     {
+      "label": "Big raindrop",
+      "value": 9
+     },
+     {
+      "label": "Drizzle",
+      "value": 2
+     }
+    ]
+   }
+  },
+  {
+   "text": "And once a drop grows past about 4.5 millimetres, it breaks apart into smaller drops. Follow for one strange fact a day.",
+   "keyword": "4.5 MM LIMIT",
+   "visual": {
+    "type": "number",
+    "value": 4.5,
+    "unit": "mm",
+    "label": "before it splits"
+   }
+  }
+ ],
+ "description": "USGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for drizzle-size drops and about 9 m/s for the largest raindrops.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "weather",
+  "physics",
+  "rain",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "USGS Water Science School, The shape of a raindrop",
+  "Gunn R. and Kinzer G. D. (1949), The terminal velocity of fall for water droplets in stagnant air, Journal of Meteorology 6"
+ ],
+ "media": [
+  "raindrops slow motion",
+  "rain on window",
+  "rain falling"
+ ],
+ "category": "Strange Science Facts",
+ "style": "radar"
+}

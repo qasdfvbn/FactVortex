@@ -1,0 +1,72 @@
+{
+ "id": "c016-lung-surface",
+ "title": "Your Lungs Hide About 480 Million Tiny Air Sacs",
+ "thumbnail_text": [
+  "480 MILLION",
+  "AIR SACS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Your lungs contain about 480 million tiny air sacs.",
+   "keyword": "480 MILLION",
+   "visual": {
+    "type": "number",
+    "value": 480,
+    "unit": "million",
+    "label": "alveoli"
+   }
+  },
+  {
+   "text": "Spread flat, their inner surface would cover roughly 70 square metres.",
+   "keyword": "70 SQUARE METRES",
+   "visual": {
+    "type": "number",
+    "value": 70,
+    "unit": "m²",
+    "label": "of surface"
+   }
+  },
+  {
+   "text": "Each sac is wrapped in capillaries, where oxygen crosses into your blood.",
+   "keyword": "INTO THE BLOOD",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "You breathe in",
+     "Air reaches the sacs",
+     "Oxygen enters the blood",
+     "Carbon dioxide leaves"
+    ]
+   }
+  },
+  {
+   "text": "But why so many tiny sacs? Splitting the lung up gives far more surface than one big balloon.",
+   "keyword": "WHY SO MANY?"
+  },
+  {
+   "text": "More surface means more oxygen with every breath. Follow for one strange fact a day.",
+   "keyword": "EVERY BREATH"
+  }
+ ],
+ "description": "Ochs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs. Encyclopaedia Britannica: the total alveolar surface is roughly 70 square metres (estimates range from about 50 to 75). Capillaries around each alveolus exchange oxygen and carbon dioxide.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "lungs",
+  "anatomy",
+  "health",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Ochs M. et al. (2004), The number of alveoli in the human lung, American Journal of Respiratory and Critical Care Medicine 169",
+  "Encyclopaedia Britannica, Alveolus / Lung (surface area about 70 square metres)"
+ ],
+ "media": [
+  "lungs anatomy",
+  "breathing",
+  "running outdoors"
+ ],
+ "category": "Human Body",
+ "style": "whiteboard"
+}

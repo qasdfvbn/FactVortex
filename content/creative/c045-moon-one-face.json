@@ -1,0 +1,72 @@
+{
+ "id": "c045-moon-one-face",
+ "title": "We Only Ever See One Side of the Moon",
+ "thumbnail_text": [
+  "ONE FACE",
+  "ONLY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "We only ever see one side of the Moon.",
+   "keyword": "ONE SIDE"
+  },
+  {
+   "text": "That's because it spins exactly once for every orbit, about 27.3 days.",
+   "keyword": "27.3 DAYS",
+   "visual": {
+    "type": "number",
+    "value": 27.3,
+    "unit": "days",
+    "label": "one spin = one orbit"
+   }
+  },
+  {
+   "text": "Here's how it got locked.",
+   "keyword": "TIDAL LOCKING",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Earth's gravity stretches the Moon",
+     "That bulge gets tugged",
+     "Its spin slows down",
+     "Now one face points at us"
+    ]
+   }
+  },
+  {
+   "text": "But we actually see about 59 percent of its surface, thanks to a slight wobble.",
+   "keyword": "59%",
+   "visual": {
+    "type": "number",
+    "value": 59,
+    "unit": "%",
+    "label": "of the surface seen over time"
+   }
+  },
+  {
+   "text": "And the far side isn't dark: it gets just as much sunlight. Follow for one strange fact a day.",
+   "keyword": "NOT DARK"
+  }
+ ],
+ "description": "NASA: the Moon rotates once per orbit (27.3 days) because Earth's tides slowed its spin until it became tidally locked; slight wobbles (libration) let us see about 59 percent of its surface over time. The far side receives as much sunlight as the near side.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "moon",
+  "astronomy",
+  "physics",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science, Moon: Tidal locking",
+  "NASA Science, Earth's Moon facts (libration, 59 percent)"
+ ],
+ "media": [
+  "full moon",
+  "moon surface",
+  "moon rising"
+ ],
+ "category": "Space and Astronomy",
+ "style": "whiteboard"
+}

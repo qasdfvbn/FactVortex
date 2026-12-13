@@ -38,6 +38,12 @@
    "from": "documentaries at 20:10 UTC (23:10 Amman)",
    "to": "4-week experiment: alternate 23:10 and 03:10 Amman (documentary_experiment); auto=false",
    "why": "owner request: test whether 03:10 Amman (8:10 PM US Eastern) beats 23:10 Amman for the long films"
+  },
+  {
+   "at": "2026-12-13T21:00Z",
+   "from": "5 real-footage Shorts a day",
+   "to": "3 real (00:40, 02:40, 15:40 UTC) + 2 creative (04:40, 12:40 UTC) from 14 Dec 2026 04:40 UTC",
+   "why": "owner request (master development prompt): add the creative engine without changing the slot times; 90 real + 60 creative Shorts per 30 days; fallback to real Shorts keeps every slot filled."
   }
  ],
  "documentary_every_days": 2,
@@ -174,5 +180,14 @@
     "doc": "content/documentaries/18-scientific-discoveries.json"
    }
   ]
+ },
+ "creative": {
+  "enabled": true,
+  "activate_at": "2026-12-14T04:40Z",
+  "slots_utc": [
+   "04:40",
+   "12:40"
+  ],
+  "note": "Daily split from 14 Dec 2026 (owner request): 00:40, 02:40, 15:40 UTC real-footage Shorts; 04:40 and 12:40 UTC creative Shorts (content/creative, studio/creative.py: whiteboard, chalkboard, cutaway, radar, scale, investigation). Same 5 slot times as before. No backfill before activate_at. If a creative Short is not ready (no script, render or QC failure, fallback voice) the slot publishes a real-footage Short instead. Set enabled=false to stop. Keep 3 real + 2 creative for the first 30 days (until 13 Jan 2027) before any change."
  }
 }

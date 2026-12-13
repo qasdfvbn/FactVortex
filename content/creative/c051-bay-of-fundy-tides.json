@@ -1,0 +1,80 @@
+{
+ "id": "c051-bay-of-fundy-tides",
+ "title": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres",
+ "thumbnail_text": [
+  "16 METRE",
+  "TIDES"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Tides in the Bay of Fundy rise up to 16 metres.",
+   "keyword": "16 METRES",
+   "visual": {
+    "type": "compare",
+    "unit": "m",
+    "items": [
+     {
+      "label": "Bay of Fundy",
+      "value": 16
+     },
+     {
+      "label": "Typical coast",
+      "value": 2
+     }
+    ]
+   }
+  },
+  {
+   "text": "The Moon's gravity pulls the oceans into two bulges, and Earth spins through them.",
+   "keyword": "TWO BULGES",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Moon pulls the ocean",
+     "Two bulges form",
+     "Earth spins through them",
+     "Two high tides a day"
+    ]
+   }
+  },
+  {
+   "text": "But the Sun helps too, with a pull a bit under half the Moon's.",
+   "keyword": "THE SUN HELPS",
+   "visual": {
+    "type": "number",
+    "value": 46,
+    "unit": "%",
+    "label": "of the Moon's tidal pull"
+   }
+  },
+  {
+   "text": "When they line up, at new and full Moon, we get the biggest spring tides.",
+   "keyword": "SPRING TIDES"
+  },
+  {
+   "text": "In Fundy, the bay's shape makes the water rock like a bath, amplifying them. Follow for one strange fact a day.",
+   "keyword": "BAY SHAPE"
+  }
+ ],
+ "description": "NOAA: the Moon's gravity raises two tidal bulges that Earth rotates through; the Sun's tide-generating force is about 46 percent of the Moon's; spring tides occur at new and full Moon. Fisheries and Oceans Canada / NOAA: the Bay of Fundy has the highest tides in the world, up to 16 m, amplified by resonance of the bay; many coasts have ranges of about 1 to 2 m.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "ocean",
+  "tides",
+  "moon",
+  "sea",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Tides and Currents, Tides and water levels tutorial (Sun 46 percent)",
+  "NOAA Ocean Service, Where is the highest tide? (Bay of Fundy, about 16 m)"
+ ],
+ "media": [
+  "bay of fundy",
+  "low tide boats",
+  "ocean tide"
+ ],
+ "category": "Ocean and Deep Sea",
+ "style": "chalkboard"
+}

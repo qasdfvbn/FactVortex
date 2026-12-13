@@ -1,0 +1,80 @@
+{
+ "id": "c040-venus-hotter-than-mercury",
+ "title": "Venus Is Hotter Than Mercury, Though Farther From the Sun",
+ "thumbnail_text": [
+  "465 °C",
+  "VENUS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Venus beats Mercury as the hottest planet.",
+   "keyword": "HOTTEST PLANET",
+   "visual": {
+    "type": "compare",
+    "unit": "°C",
+    "items": [
+     {
+      "label": "Venus, day and night",
+      "value": 465
+     },
+     {
+      "label": "Mercury, daytime",
+      "value": 430
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mercury is closest to the Sun, but its days reach about 430 °C and its nights drop to minus 180.",
+   "keyword": "MERCURY"
+  },
+  {
+   "text": "So why is Venus hotter? Its thick carbon dioxide air traps the heat.",
+   "keyword": "WHY?",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Sunlight warms the ground",
+     "Ground gives off heat",
+     "CO2 traps it",
+     "Heat builds up"
+    ]
+   }
+  },
+  {
+   "text": "Its air pressure is about 92 times Earth's.",
+   "keyword": "92x PRESSURE",
+   "visual": {
+    "type": "number",
+    "value": 92,
+    "unit": "x",
+    "label": "Earth's air pressure"
+   }
+  },
+  {
+   "text": "It's hot enough to melt lead, day and night. Follow for one strange fact a day.",
+   "keyword": "MELTS LEAD"
+  }
+ ],
+ "description": "NASA: Venus' surface is about 465 °C everywhere, day and night, hot enough to melt lead (327 °C), due to a runaway greenhouse effect in its thick carbon dioxide atmosphere with surface pressure about 92 times Earth's. Mercury, closest to the Sun, reaches about 430 °C by day and drops to about -180 °C at night.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "planets",
+  "venus",
+  "solar system",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science, Venus: Facts (465 °C, pressure about 92 times Earth's)",
+  "NASA Science, Mercury: Facts (430 °C day, -180 °C night)"
+ ],
+ "media": [
+  "venus planet",
+  "volcanic landscape",
+  "sun"
+ ],
+ "category": "Space and Astronomy",
+ "style": "radar"
+}

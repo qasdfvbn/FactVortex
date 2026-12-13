@@ -1,0 +1,90 @@
+{
+ "id": "c009-plates-fingernails",
+ "title": "The Atlantic Ocean Widens About as Fast as Fingernails Grow",
+ "thumbnail_text": [
+  "WIDER EVERY",
+  "YEAR"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The Atlantic Ocean widens every year, about as fast as fingernails grow.",
+   "keyword": "WIDER EVERY YEAR",
+   "visual": {
+    "type": "compare",
+    "unit": "cm/year",
+    "items": [
+     {
+      "label": "Mid-Atlantic Ridge",
+      "value": 2.5
+     },
+     {
+      "label": "Fingernails",
+      "value": 4
+     },
+     {
+      "label": "Fastest plates",
+      "value": 15
+     }
+    ]
+   }
+  },
+  {
+   "text": "Earth's surface is broken into giant plates that slowly drift.",
+   "keyword": "TECTONIC PLATES"
+  },
+  {
+   "text": "Here's what moves them: heat from deep inside makes the rock of the mantle creep.",
+   "keyword": "WHAT DRIVES THEM",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Heat rises from below",
+     "Mantle rock creeps",
+     "Plates pull apart",
+     "New crust fills the gap"
+    ]
+   }
+  },
+  {
+   "text": "The Atlantic grows about 2.5 centimetres a year, while the fastest plates move about 15.",
+   "keyword": "2.5 CM A YEAR",
+   "visual": {
+    "type": "number",
+    "value": 2.5,
+    "unit": "cm",
+    "label": "a year"
+   }
+  },
+  {
+   "text": "Over about 200 million years, that slow drift opened the whole Atlantic Ocean. Follow for one strange fact a day.",
+   "keyword": "200 MILLION YEARS",
+   "visual": {
+    "type": "number",
+    "value": 200,
+    "unit": "million years",
+    "label": "to open an ocean"
+   }
+  }
+ ],
+ "description": "USGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart about 200 million years ago.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "geology",
+  "plate tectonics",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "USGS, This Dynamic Earth: The Story of Plate Tectonics",
+  "USGS, Understanding plate motions (2 to 15 cm per year)"
+ ],
+ "media": [
+  "mid atlantic ridge iceland rift",
+  "earth from space",
+  "volcanic rift"
+ ],
+ "category": "Extreme Nature",
+ "style": "whiteboard"
+}

@@ -69,6 +69,22 @@ def _status(sid, has_plan=True):
     return "Script Ready" if has_plan else "Planned"
 
 
+def is_creative(t, sc):
+    try:
+        from yt.creative_slots import is_creative as f
+    except Exception:
+        return False
+    return f(t, sc)
+
+
+def creative_queue():
+    try:
+        from yt.creative_slots import queue
+    except Exception:
+        return []
+    return [s for _, s in queue()]
+
+
 def slots(days, now, sc):
     """(utc datetime, kind) for every regular slot of the next `days` days."""
     shorts = [tuple(map(int, x.split(":"))) for x in sc.get("shorts_utc", [])]
@@ -77,7 +93,8 @@ def slots(days, now, sc):
     for d in range(days + 1):
         day = (now + dt.timedelta(days=d)).date()
         for h, m in shorts:
-            out.append((dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc), "short"))
+            t = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc)
+            out.append((t, "creative" if is_creative(t, sc) else "short"))
     end = now + dt.timedelta(days=days)
     out += [(r["at"], "documentary") for r in releases(sc, now, end)]
     return sorted(s for s in out if now <= s[0] < end)
@@ -114,11 +131,20 @@ def documentary_queue():
 def build(days=30, now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     sc = _load(ROOT / "schedule.json") or {}
-    sq, dq = short_queue(), documentary_queue()
+    sq, dq, cq = short_queue(), documentary_queue(), creative_queue()
     sched = _load(DOCSHORTS / "schedule.json") or []
     items = []
-    si = di = 0
+    si = di = ci = 0
     for t, kind in slots(days, now, sc):
+        if kind == "creative" and ci < len(cq):
+            s = cq[ci]
+            ci += 1
+            items.append({"at": t, "kind": "creative", "id": s["id"], "title": s["title"],
+                          "category": category(s), "status": _status(s["id"]), "style": s.get("style", "auto"),
+                          "platforms": "YouTube, Instagram, Facebook", "sources": len(s.get("sources", []))})
+            continue
+        if kind == "creative":                 # no creative script: the job makes a real Short
+            kind = "short"
         if kind == "short":
             if si < len(sq):
                 s, plan = sq[si]
@@ -210,7 +236,7 @@ def stages(items):
     kept in the ready store (or it is already published); "scheduled" = such a file with its slot.
     An item that is only a script counts in the first column alone."""
     out = {}
-    for kind in ("short", "documentary", "doc-short"):
+    for kind in ("short", "creative", "documentary", "doc-short"):
         mine = [i for i in items if i["kind"] == kind]
         has_file = sum(1 for i in mine if i["status"] in ("Ready to Publish", "Published"))
         row = {"script ready": sum(1 for i in mine if i["status"] not in ("Missing", "Planned")),
@@ -226,7 +252,7 @@ def stages(items):
 # ------------------------------------------------------------------ resources ---
 def resources(inv):
     """Free-limit budget for the inventory (estimates from measured runs, stated as such)."""
-    n_s = sum(1 for i in inv["items"] if i["kind"] in ("short", "doc-short"))
+    n_s = sum(1 for i in inv["items"] if i["kind"] in ("short", "creative", "doc-short"))
     n_d = sum(1 for i in inv["items"] if i["kind"] == "documentary")
     short_min, doc_min, pre_min = 14, 55, 55          # measured job times (render + QC), minutes
     return {
@@ -272,7 +298,7 @@ def markdown(inv):
           f"- {res['shorts']} Shorts + {res['documentaries']} documentaries ≈ {res['runner_hours']} runner hours, "
           f"≈ {res['artifact_gb']} GB of artifacts if all were pre-rendered at once"] + [f"- {n}" for n in res["notes"]]
     L += ["", "## Calendar", "", "| Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |", "|---|---|---|---|---|---|---|"]
-    kinds = {"short": "Short", "documentary": "**Documentary**", "doc-short": "Doc Short"}
+    kinds = {"short": "Short", "creative": "Creative Short", "documentary": "**Documentary**", "doc-short": "Doc Short"}
     for i in inv["items"]:
         j = i["at"].astimezone(JORDAN)
         title = i["title"].replace("|", "–")
@@ -287,7 +313,7 @@ STATUS_AR = {"Script Ready": "نص جاهز (لا ملف بعد)", "Ready to Pub
              "Failed": "فشل", "QC Passed": "اختبار ناجح (ليس ملفًا نهائيًا)"}
 DAYS_AR = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
 PLAN_START = "2026-12-13"      # the month being prepared starts here (owner's request of 13 Dec)
-KIND_AR = {"short": "شورت", "documentary": "وثائقي", "doc-short": "مقتطف وثائقي"}
+KIND_AR = {"short": "شورت", "creative": "شورت إبداعي", "documentary": "وثائقي", "doc-short": "مقتطف وثائقي"}
 
 
 def batch(inv):
@@ -310,12 +336,15 @@ def batch(inv):
         elif any(sid[:3] == "d" + d[:2] and sid.endswith(d[3:]) for d in b["documentaries"]):
             done["doc-short"].append(sid); seen.add(sid)
         elif start <= when < end and not sid.startswith("d"):
-            done["short"].append(sid); seen.add(sid)
+            k = "creative" if r.get("format") == "creative" and "creative" in done else "short"
+            done[k].append(sid); seen.add(sid)
     for i in inv["items"]:
         sid = i.get("id")
         if sid in seen:
             continue
-        if i["kind"] == "short" and not (start <= iso(i["at"]) < end):
+        if i["kind"] not in done:
+            continue
+        if i["kind"] in ("short", "creative") and not (start <= iso(i["at"]) < end):
             continue
         if i["kind"] == "documentary" and sid not in b["documentaries"]:
             continue

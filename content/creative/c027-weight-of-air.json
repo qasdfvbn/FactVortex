@@ -1,0 +1,75 @@
+{
+ "id": "c027-weight-of-air",
+ "title": "Every Square Metre Carries 10 Tonnes of Air",
+ "thumbnail_text": [
+  "10 TONNES",
+  "OF AIR"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Every square metre carries 10 tonnes of air.",
+   "keyword": "10 TONNES",
+   "visual": {
+    "type": "number",
+    "value": 10,
+    "unit": "tonnes",
+    "label": "on every square metre"
+   }
+  },
+  {
+   "text": "At sea level, air presses about 1 kilogram onto every square centimetre of you.",
+   "keyword": "1 KG PER CM²"
+  },
+  {
+   "text": "So why aren't you crushed? Your body pushes back out with the same pressure.",
+   "keyword": "WHY NOT CRUSHED?"
+  },
+  {
+   "text": "Climb higher and it falls: at the top of Everest, it's only about a third.",
+   "keyword": "A THIRD ON EVEREST",
+   "visual": {
+    "type": "compare",
+    "unit": "kPa",
+    "items": [
+     {
+      "label": "Sea level",
+      "value": 101
+     },
+     {
+      "label": "Denver, 1,609 m",
+      "value": 83
+     },
+     {
+      "label": "Everest summit",
+      "value": 34
+     }
+    ]
+   }
+  },
+  {
+   "text": "That's why most climbers bring bottled oxygen to the summit. Follow for one strange fact a day.",
+   "keyword": "BOTTLED OXYGEN"
+  }
+ ],
+ "description": "Standard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al. 1983 measured 253 torr = 33.7 kPa), about a third of sea level.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "atmosphere",
+  "air",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Weather Service JetStream, Air pressure",
+  "West J. B. et al. (1983), Barometric pressures at extreme altitudes on Mt. Everest, Journal of Applied Physiology 54"
+ ],
+ "media": [
+  "mountain climber everest",
+  "clouds from airplane",
+  "barometer"
+ ],
+ "category": "Strange Science Facts",
+ "style": "chalkboard"
+}

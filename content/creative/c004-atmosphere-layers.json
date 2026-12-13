@@ -1,0 +1,93 @@
+{
+ "id": "c004-atmosphere-layers",
+ "title": "Three Quarters of Earth's Air Is in Its Lowest Layer",
+ "thumbnail_text": [
+  "75% OF AIR",
+  "DOWN HERE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "75% of Earth's air is in its lowest layer.",
+   "keyword": "THE LOWEST LAYER",
+   "visual": {
+    "type": "layers",
+    "unit": "km",
+    "shape": "bands",
+    "show_values": true,
+    "items": [
+     {
+      "label": "Thermosphere",
+      "thickness": 515
+     },
+     {
+      "label": "Mesosphere",
+      "thickness": 35
+     },
+     {
+      "label": "Stratosphere",
+      "thickness": 38
+     },
+     {
+      "label": "Troposphere",
+      "thickness": 12
+     }
+    ]
+   }
+  },
+  {
+   "text": "That's the troposphere, about 12 kilometres deep, where almost all weather happens.",
+   "keyword": "TROPOSPHERE",
+   "visual": {
+    "type": "number",
+    "value": 12,
+    "unit": "km",
+    "label": "where weather happens"
+   }
+  },
+  {
+   "text": "So what's above? The stratosphere, with the ozone layer that blocks much of the Sun's ultraviolet light.",
+   "keyword": "OZONE LAYER"
+  },
+  {
+   "text": "Most meteors burn up higher still, in the mesosphere, 50 to 85 kilometres up.",
+   "keyword": "MESOSPHERE",
+   "visual": {
+    "type": "number",
+    "value": 85,
+    "unit": "km",
+    "label": "top of the mesosphere"
+   }
+  },
+  {
+   "text": "And the space station orbits in the thermosphere, about 400 kilometres up. Follow for one strange fact a day.",
+   "keyword": "THERMOSPHERE",
+   "visual": {
+    "type": "number",
+    "value": 400,
+    "unit": "km",
+    "label": "space station orbit"
+   }
+  }
+ ],
+ "description": "NOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the thermosphere extends to about 600 km, and the International Space Station orbits at about 400 km.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "atmosphere",
+  "weather",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Weather Service JetStream, Layers of the Atmosphere",
+  "NASA, International Space Station facts (orbit about 400 km)"
+ ],
+ "media": [
+  "clouds from above",
+  "earth atmosphere from space",
+  "meteor shower"
+ ],
+ "category": "Extreme Nature",
+ "style": "chalkboard"
+}

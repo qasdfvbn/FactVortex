@@ -1,0 +1,85 @@
+{
+ "id": "c058-concorde-speed",
+ "title": "Concorde Flew at About Twice the Speed of Sound",
+ "thumbnail_text": [
+  "MACH 2",
+  "CONCORDE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Concorde flew at about twice the speed of sound.",
+   "keyword": "MACH 2",
+   "visual": {
+    "type": "compare",
+    "unit": "km/h",
+    "items": [
+     {
+      "label": "Space station",
+      "value": 28000
+     },
+     {
+      "label": "Concorde",
+      "value": 2179
+     },
+     {
+      "label": "Sound",
+      "value": 1235
+     },
+     {
+      "label": "Airliner",
+      "value": 900
+     }
+    ]
+   }
+  },
+  {
+   "text": "Sound in air travels about 1,235 kilometres an hour.",
+   "keyword": "1,235 KM/H"
+  },
+  {
+   "text": "Passenger jets cruise at about 900, but Concorde cruised at about 2,179.",
+   "keyword": "2,179 KM/H",
+   "visual": {
+    "type": "number",
+    "value": 2179,
+    "unit": "km/h",
+    "label": "Concorde cruise"
+   }
+  },
+  {
+   "text": "But the space station is about 23 times faster than sound.",
+   "keyword": "23x SOUND",
+   "visual": {
+    "type": "number",
+    "value": 23,
+    "unit": "x",
+    "label": "the speed of sound"
+   }
+  },
+  {
+   "text": "Concorde crossed the Atlantic in about 3.5 hours, until it retired in 2003. Follow for one strange fact a day.",
+   "keyword": "3.5 HOURS"
+  }
+ ],
+ "description": "Speed of sound in air at 20 °C: 343 m/s (1,235 km/h). Concorde cruised at Mach 2.04, about 2,179 km/h, crossing London to New York in about 3.5 hours, and retired in 2003 (Encyclopaedia Britannica). Airliners cruise around 900 km/h. The ISS moves at about 28,000 km/h (NASA), about 28,000 / 1,235 = 23 times the speed of sound in air.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "aviation",
+  "speed",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica, Concorde (Mach 2.04; retired 2003)",
+  "NASA, International Space Station facts (28,000 km/h)"
+ ],
+ "media": [
+  "concorde",
+  "jet plane",
+  "sonic boom"
+ ],
+ "category": "Strange Science Facts",
+ "style": "cutaway"
+}

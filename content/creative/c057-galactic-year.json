@@ -1,0 +1,72 @@
+{
+ "id": "c057-galactic-year",
+ "title": "The Sun Takes About 230 Million Years to Circle the Galaxy",
+ "thumbnail_text": [
+  "1 GALACTIC",
+  "YEAR"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The Sun takes about 230 million years to circle our galaxy.",
+   "keyword": "230 MILLION YEARS",
+   "visual": {
+    "type": "number",
+    "value": 230,
+    "unit": "million years",
+    "label": "per lap"
+   }
+  },
+  {
+   "text": "It's moving at about 230 kilometres a second around the centre.",
+   "keyword": "230 KM/S",
+   "visual": {
+    "type": "number",
+    "value": 230,
+    "unit": "km/s",
+    "label": "around the galaxy"
+   }
+  },
+  {
+   "text": "So the last time we were here, the first dinosaurs were just appearing.",
+   "keyword": "FIRST DINOSAURS"
+  },
+  {
+   "text": "Since it formed, the Sun has made only about 20 laps.",
+   "keyword": "20 LAPS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Sun forms",
+     "Lap after lap",
+     "Dinosaurs appear",
+     "Lap 20: today"
+    ]
+   }
+  },
+  {
+   "text": "And it carries the whole solar system with it. Follow for one strange fact a day.",
+   "keyword": "ALONG FOR THE RIDE"
+  }
+ ],
+ "description": "NASA: the Sun orbits the centre of the Milky Way at about 230 km/s, taking about 230 million years per orbit (a galactic year); 230 million years ago was the Late Triassic, when the first dinosaurs were appearing. Over its 4.6 billion years the Sun has completed about 4,600 / 230 = 20 orbits.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "galaxy",
+  "sun",
+  "astronomy",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Space Place / NASA Science, The Milky Way galaxy (galactic year)",
+  "Encyclopaedia Britannica, Galactic year; Dinosaur (origin about 230-245 million years ago)"
+ ],
+ "media": [
+  "milky way",
+  "galaxy spiral",
+  "dinosaur fossil"
+ ],
+ "category": "Space and Astronomy",
+ "style": "chalkboard"
+}

@@ -25,10 +25,12 @@ READY = ROOT / "content" / "ready"
 RELEASE = "ready-media"
 # what changes the picture or the sound (everything else is metadata, rebuilt at publish time)
 VIDEO_FIELDS = ("id", "beats", "media", "thumbnail_text", "shots", "ambience", "chapters", "engine",
-                "series_style")
+                "series_style", "style")
 FILES = {
     "short": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "qc.json", "voice.engine",
               "voice.words.json", "script.used.json", "photos/credits.json"],
+    "creative": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "qc.json", "voice.engine",
+                 "voice.words.json", "script.used.json", "photos/credits.json"],
     "doc-short": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "qc.json", "voice.engine",
                   "voice.words.json", "script.used.json", "photos/credits.json"],
     "documentary": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "manifest.json", "credits.json",

@@ -1,0 +1,75 @@
+{
+ "id": "c052-asteroid-belt-empty",
+ "title": "The Asteroid Belt Is Mostly Empty Space",
+ "thumbnail_text": [
+  "MOSTLY",
+  "EMPTY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The asteroid belt is mostly empty space.",
+   "keyword": "MOSTLY EMPTY"
+  },
+  {
+   "text": "Asteroids there are typically about a million kilometres apart.",
+   "keyword": "1 MILLION KM APART",
+   "visual": {
+    "type": "sweep",
+    "unit": "km",
+    "range": 1500000,
+    "items": [
+     {
+      "label": "Nearest asteroid",
+      "distance": 1000000
+     }
+    ]
+   }
+  },
+  {
+   "text": "All of them together have only about 3 percent of the Moon's mass.",
+   "keyword": "3% OF THE MOON",
+   "visual": {
+    "type": "number",
+    "value": 3,
+    "unit": "%",
+    "label": "of the Moon's mass"
+   }
+  },
+  {
+   "text": "But the biggest, Ceres, is a dwarf planet about 940 kilometres across.",
+   "keyword": "CERES",
+   "visual": {
+    "type": "number",
+    "value": 940,
+    "unit": "km",
+    "label": "across"
+   }
+  },
+  {
+   "text": "So why don't spacecraft crash? They fly through without needing to dodge anything. Follow for one strange fact a day.",
+   "keyword": "NO DODGING"
+  }
+ ],
+ "description": "NASA: the average distance between asteroids in the main belt is over 600,000 miles (about 1 million km); spacecraft cross the belt without manoeuvring. The total mass is about 2.4 x 10^21 kg (Pitjeva and Pitjev 2018), about 3 percent of the Moon's 7.35 x 10^22 kg. Ceres, the largest object, is about 940 km across.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "asteroids",
+  "solar system",
+  "nasa",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science, Asteroids: Facts",
+  "Pitjeva E. V. and Pitjev N. P. (2018), Masses of the main asteroid belt and the Kuiper belt, Astronomy Letters 44",
+  "NASA Science, Ceres: Facts"
+ ],
+ "media": [
+  "asteroid",
+  "space rocks",
+  "dwarf planet ceres"
+ ],
+ "category": "Space and Astronomy",
+ "style": "radar"
+}

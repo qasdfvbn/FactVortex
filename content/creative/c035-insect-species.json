@@ -1,0 +1,77 @@
+{
+ "id": "c035-insect-species",
+ "title": "Most Insect Species Have Never Been Named",
+ "thumbnail_text": [
+  "5.5 MILLION",
+  "SPECIES"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Scientists have named about 1 million insect species.",
+   "keyword": "1 MILLION NAMED",
+   "visual": {
+    "type": "compare",
+    "unit": "species",
+    "items": [
+     {
+      "label": "Estimated total",
+      "value": 5500000
+     },
+     {
+      "label": "Named so far",
+      "value": 1000000
+     }
+    ]
+   }
+  },
+  {
+   "text": "But estimates suggest about 5.5 million exist, so most are still unknown.",
+   "keyword": "5.5 MILLION",
+   "visual": {
+    "type": "number",
+    "value": 5.5,
+    "unit": "million",
+    "label": "species estimated"
+   }
+  },
+  {
+   "text": "Beetles alone have about 380,000 named species.",
+   "keyword": "380,000 BEETLES",
+   "visual": {
+    "type": "number",
+    "value": 380000,
+    "unit": "beetle species",
+    "label": "named"
+   }
+  },
+  {
+   "text": "That's roughly a quarter of all the animal species we know, more than any other group.",
+   "keyword": "A QUARTER"
+  },
+  {
+   "text": "And thousands of new insect species are described every year, many from tropical forests. Follow for one strange fact a day.",
+   "keyword": "STILL COUNTING"
+  }
+ ],
+ "description": "Stork N. E. (2018, Annual Review of Entomology) estimated about 5.5 million insect species, of which about 1 million have been described; about 380,000 beetle species are named, roughly a quarter of all described animal species. Thousands of new insect species are described each year.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "animals",
+  "insects",
+  "animal facts",
+  "new species",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Stork N. E. (2018), How many species of insects and other terrestrial arthropods are there on Earth?, Annual Review of Entomology 63",
+  "Natural History Museum (London), How many species of beetles are there?"
+ ],
+ "media": [
+  "beetle close up",
+  "insects macro",
+  "rainforest insects"
+ ],
+ "category": "Wildlife and Animals",
+ "style": "scale"
+}

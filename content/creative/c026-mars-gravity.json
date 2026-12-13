@@ -1,0 +1,95 @@
+{
+ "id": "c026-mars-gravity",
+ "title": "On Mars You Would Weigh 38 Percent as Much",
+ "thumbnail_text": [
+  "38%",
+  "OF YOUR WEIGHT"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "On Mars, you'd weigh 38% as much.",
+   "keyword": "38% WEIGHT",
+   "visual": {
+    "type": "compare",
+    "unit": "m/s²",
+    "items": [
+     {
+      "label": "Earth",
+      "value": 9.81
+     },
+     {
+      "label": "Mars",
+      "value": 3.71
+     },
+     {
+      "label": "Moon",
+      "value": 1.62
+     }
+    ]
+   }
+  },
+  {
+   "text": "Mars is only about half as wide as Earth, with about a tenth of its mass.",
+   "keyword": "HALF THE WIDTH",
+   "visual": {
+    "type": "scale",
+    "unit": "km",
+    "items": [
+     {
+      "label": "Earth",
+      "size": 12742
+     },
+     {
+      "label": "Mars",
+      "size": 6779
+     }
+    ]
+   }
+  },
+  {
+   "text": "So a 1-metre jump on Earth would carry you about 2.6 metres on Mars.",
+   "keyword": "2.6 M JUMP",
+   "visual": {
+    "type": "number",
+    "value": 2.6,
+    "unit": "m",
+    "label": "the same jump on Mars"
+   }
+  },
+  {
+   "text": "But weak gravity has a cost: with no global magnetic field, Mars lost most of its air to the solar wind.",
+   "keyword": "THE COST"
+  },
+  {
+   "text": "Today its air is less than 1 percent as thick as Earth's. Follow for one strange fact a day.",
+   "keyword": "THIN AIR",
+   "visual": {
+    "type": "number",
+    "value": 1,
+    "unit": "%",
+    "label": "of Earth's air pressure"
+   }
+  }
+ ],
+ "description": "NASA fact sheets: surface gravity is 9.81 m/s² on Earth, 3.71 on Mars (about 38 percent) and 1.62 on the Moon. Mars is 6,779 km across (Earth 12,742 km) with 0.107 of Earth's mass. Jump height scales as 1/g: 1 / 0.38 = 2.6. NASA's MAVEN mission showed the solar wind stripped much of Mars' atmosphere; surface pressure is about 0.6 percent of Earth's.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "mars",
+  "planets",
+  "physics",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Goddard, Mars Fact Sheet and Earth Fact Sheet",
+  "NASA, MAVEN mission: how Mars lost its atmosphere (2015)"
+ ],
+ "media": [
+  "mars surface",
+  "red planet",
+  "astronaut jump moon"
+ ],
+ "category": "Space and Astronomy",
+ "style": "scale"
+}

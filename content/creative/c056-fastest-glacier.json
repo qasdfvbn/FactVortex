@@ -1,0 +1,81 @@
+{
+ "id": "c056-fastest-glacier",
+ "title": "A Greenland Glacier Once Moved 46 Metres a Day",
+ "thumbnail_text": [
+  "46 M",
+  "A DAY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "A Greenland glacier once moved 46 metres a day.",
+   "keyword": "46 M A DAY",
+   "visual": {
+    "type": "compare",
+    "unit": "m/day",
+    "items": [
+     {
+      "label": "Jakobshavn, summer 2012",
+      "value": 46
+     },
+     {
+      "label": "Typical glacier",
+      "value": 1
+     }
+    ]
+   }
+  },
+  {
+   "text": "Most glaciers creep less than a metre a day.",
+   "keyword": "UNDER 1 M"
+  },
+  {
+   "text": "Jakobshavn drains about 6.5 percent of Greenland's ice sheet.",
+   "keyword": "6.5% OF GREENLAND",
+   "visual": {
+    "type": "number",
+    "value": 6.5,
+    "unit": "%",
+    "label": "of the ice sheet"
+   }
+  },
+  {
+   "text": "So why so fast? Its front sits in deep, warmer water that melts and breaks it, so the ice behind speeds up.",
+   "keyword": "WHY SO FAST?",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Warm water melts the front",
+     "Ice breaks away",
+     "Resistance drops",
+     "Ice behind speeds up"
+    ]
+   }
+  },
+  {
+   "text": "It has since slowed and sped up again with changes in ocean temperature. Follow for one strange fact a day.",
+   "keyword": "OCEAN DRIVEN"
+  }
+ ],
+ "description": "Joughin et al. (2014, The Cryosphere): Jakobshavn Isbrae (Sermeq Kujalleq) reached about 46 m per day in summer 2012, the fastest flow recorded for a glacier; it drains about 6.5 percent of the Greenland Ice Sheet (NASA). Many valley glaciers move under about 1 m per day. Khazendar et al. (2019, Nature Geoscience) linked its later slowdown to cooler ocean water.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "ice",
+  "glaciers",
+  "climate",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Joughin I. et al. (2014), Brief communication: Further summer speedup of Jakobshavn Isbrae, The Cryosphere 8",
+  "NASA Earth Observatory, Jakobshavn glacier",
+  "Khazendar A. et al. (2019), Interruption of two decades of Jakobshavn Isbrae acceleration, Nature Geoscience 12"
+ ],
+ "media": [
+  "greenland glacier",
+  "iceberg calving",
+  "ice fjord"
+ ],
+ "category": "Extreme Nature",
+ "style": "investigation"
+}

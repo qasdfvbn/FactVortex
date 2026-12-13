@@ -1,0 +1,77 @@
+{
+ "id": "c010-hurricane-eye",
+ "title": "The Calmest Place in a Hurricane Is Its Centre",
+ "thumbnail_text": [
+  "THE CALM",
+  "CENTRE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The calmest place in a hurricane is right in the middle.",
+   "keyword": "THE EYE",
+   "visual": {
+    "type": "layers",
+    "unit": "km",
+    "shape": "disc",
+    "show_values": false,
+    "items": [
+     {
+      "label": "Rain bands",
+      "thickness": 250
+     },
+     {
+      "label": "Eyewall",
+      "thickness": 20
+     },
+     {
+      "label": "Eye",
+      "thickness": 25
+     }
+    ]
+   }
+  },
+  {
+   "text": "The eye is often 30 to 65 kilometres across, with light winds and sometimes clear sky.",
+   "keyword": "30-65 KM WIDE",
+   "visual": {
+    "type": "number",
+    "value": 65,
+    "unit": "km",
+    "label": "across (often 30-65)"
+   }
+  },
+  {
+   "text": "But the wall of cloud around it, the eyewall, carries the storm's strongest winds and heaviest rain.",
+   "keyword": "THE EYEWALL"
+  },
+  {
+   "text": "Spiralling outward are rain bands that can stretch hundreds of kilometres.",
+   "keyword": "RAIN BANDS"
+  },
+  {
+   "text": "So when the eye passes over, the calm doesn't last: the other side of the wall is coming. Follow for one strange fact a day.",
+   "keyword": "THE OTHER SIDE"
+  }
+ ],
+ "description": "NOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram proportions are illustrative.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "weather",
+  "hurricane",
+  "earth",
+  "natural phenomena",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA AOML Hurricane Research Division, Hurricane FAQ (eye 30-65 km)",
+  "NOAA SciJinks, What is the eye of a hurricane?"
+ ],
+ "media": [
+  "hurricane from space",
+  "storm clouds",
+  "hurricane eye satellite"
+ ],
+ "category": "Extreme Nature",
+ "style": "cutaway"
+}

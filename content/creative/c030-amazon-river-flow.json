@@ -1,0 +1,82 @@
+{
+ "id": "c030-amazon-river-flow",
+ "title": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea",
+ "thumbnail_text": [
+  "209,000 TONNES",
+  "PER SECOND"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Every second, the Amazon dumps 209,000 tonnes of water into the sea.",
+   "keyword": "EVERY SECOND",
+   "visual": {
+    "type": "compare",
+    "unit": "m³/s",
+    "items": [
+     {
+      "label": "Amazon",
+      "value": 209000
+     },
+     {
+      "label": "Congo",
+      "value": 41000
+     },
+     {
+      "label": "Mississippi",
+      "value": 16800
+     }
+    ]
+   }
+  },
+  {
+   "text": "That's around a fifth of all the river water reaching the world's oceans.",
+   "keyword": "A FIFTH",
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "unit": "%",
+    "label": "of all river flow"
+   }
+  },
+  {
+   "text": "In 1500, a Spanish expedition found fresh water far out at sea, and named it the Freshwater Sea.",
+   "keyword": "FRESH WATER AT SEA"
+  },
+  {
+   "text": "But here's the strange part: no bridge crosses the main Amazon river.",
+   "keyword": "NO BRIDGES"
+  },
+  {
+   "text": "It flows for about 6,400 kilometres across South America. Follow for one strange fact a day.",
+   "keyword": "6,400 KM",
+   "visual": {
+    "type": "number",
+    "value": 6400,
+    "unit": "km",
+    "label": "long"
+   }
+  }
+ ],
+ "description": "Encyclopaedia Britannica: the Amazon discharges on average about 209,000 cubic metres per second (1 m³ of water = 1 tonne), about one-fifth of all river water reaching the oceans; it is about 6,400 km long and no bridge crosses its main stem. The Congo averages about 41,000 m³/s and the Mississippi about 16,800 m³/s. In 1500 Vicente Yáñez Pinzón found fresh water offshore and called it Mar Dulce.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "rivers",
+  "amazon",
+  "nature",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica, Amazon River (discharge, length, Pinzón 1500)",
+  "Encyclopaedia Britannica, Congo River",
+  "USGS, Mississippi River discharge"
+ ],
+ "media": [
+  "amazon river aerial",
+  "rainforest river",
+  "amazon rainforest"
+ ],
+ "category": "Extreme Nature",
+ "style": "investigation"
+}

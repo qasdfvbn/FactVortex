@@ -1,0 +1,90 @@
+{
+ "id": "c048-distance-to-horizon",
+ "title": "The Horizon Is Less Than 5 Kilometres Away",
+ "thumbnail_text": [
+  "4.7 KM",
+  "HORIZON"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The horizon is less than 5 kilometres away.",
+   "keyword": "UNDER 5 KM",
+   "visual": {
+    "type": "sweep",
+    "unit": "km",
+    "range": 6,
+    "items": [
+     {
+      "label": "Horizon",
+      "distance": 4.7
+     }
+    ]
+   }
+  },
+  {
+   "text": "For eyes 1.7 metres above the sea, it's about 4.7 kilometres.",
+   "keyword": "4.7 KM",
+   "visual": {
+    "type": "number",
+    "value": 4.7,
+    "unit": "km",
+    "label": "from 1.7 m eye height"
+   }
+  },
+  {
+   "text": "Climb higher and it moves away fast.",
+   "keyword": "CLIMB HIGHER",
+   "visual": {
+    "type": "compare",
+    "unit": "km",
+    "items": [
+     {
+      "label": "Airliner, 11 km up",
+      "value": 374
+     },
+     {
+      "label": "555 m observation deck",
+      "value": 84
+     },
+     {
+      "label": "100 m cliff",
+      "value": 36
+     },
+     {
+      "label": "Standing on a beach",
+      "value": 4.7
+     }
+    ]
+   }
+  },
+  {
+   "text": "So as a ship sails away, Earth's curve hides its hull first, then its mast.",
+   "keyword": "HULL FIRST"
+  },
+  {
+   "text": "That's one of the oldest clues that Earth is round. Follow for one strange fact a day.",
+   "keyword": "A ROUND EARTH"
+  }
+ ],
+ "description": "Distance to the horizon, ignoring refraction, is about 3.57 x the square root of the eye height in metres, in km: 1.7 m gives about 4.7 km; 100 m about 36 km; 555 m (Burj Khalifa observation deck) about 84 km; 11,000 m (airliner) about 374 km. Ships disappearing hull first was noted as evidence for a spherical Earth since antiquity.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "earth",
+  "science facts",
+  "geography",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica, Horizon",
+  "Encyclopaedia Britannica, Earth's shape: early evidence (ships hull-down)"
+ ],
+ "media": [
+  "ocean horizon",
+  "ship on horizon",
+  "sunset sea"
+ ],
+ "category": "Strange Science Facts",
+ "style": "radar"
+}

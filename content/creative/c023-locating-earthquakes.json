@@ -1,0 +1,96 @@
+{
+ "id": "c023-locating-earthquakes",
+ "title": "How Scientists Find Where an Earthquake Started",
+ "thumbnail_text": [
+  "FINDING THE",
+  "EPICENTRE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Scientists find an earthquake by timing 2 kinds of waves.",
+   "keyword": "2 KINDS OF WAVES",
+   "visual": {
+    "type": "compare",
+    "unit": "km/s",
+    "items": [
+     {
+      "label": "P waves",
+      "value": 6
+     },
+     {
+      "label": "S waves",
+      "value": 3.5
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fast P waves arrive first, at about 6 kilometres a second through the crust.",
+   "keyword": "P WAVES FIRST",
+   "visual": {
+    "type": "number",
+    "value": 6,
+    "unit": "km/s",
+    "label": "P waves"
+   }
+  },
+  {
+   "text": "Slower S waves follow at about 3.5 kilometres a second.",
+   "keyword": "S WAVES SECOND"
+  },
+  {
+   "text": "So each second between them means roughly 8 kilometres of distance.",
+   "keyword": "8 KM PER SECOND",
+   "visual": {
+    "type": "number",
+    "value": 8,
+    "unit": "km",
+    "label": "per second of gap"
+   }
+  },
+  {
+   "text": "But one station only gives a distance. With 3, the circles cross at the source. Follow for one strange fact a day.",
+   "keyword": "3 STATIONS",
+   "visual": {
+    "type": "sweep",
+    "unit": "km",
+    "range": 120,
+    "items": [
+     {
+      "label": "Station A",
+      "distance": 60
+     },
+     {
+      "label": "Station B",
+      "distance": 85
+     },
+     {
+      "label": "Station C",
+      "distance": 40
+     }
+    ]
+   }
+  }
+ ],
+ "description": "USGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre (triangulation).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "geology",
+  "earthquakes",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "USGS Earthquake Hazards Program, Seismic waves and locating earthquakes",
+  "IRIS (Incorporated Research Institutions for Seismology), How are earthquakes located?"
+ ],
+ "media": [
+  "seismograph",
+  "earthquake damage",
+  "fault line landscape"
+ ],
+ "category": "Extreme Nature",
+ "style": "cutaway"
+}

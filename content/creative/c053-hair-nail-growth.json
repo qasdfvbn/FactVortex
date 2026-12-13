@@ -1,0 +1,76 @@
+{
+ "id": "c053-hair-nail-growth",
+ "title": "Your Fingernails Grow About Twice as Fast as Your Toenails",
+ "thumbnail_text": [
+  "2x FASTER",
+  "FINGERNAILS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Your fingernails grow about twice as fast as your toenails.",
+   "keyword": "TWICE AS FAST",
+   "visual": {
+    "type": "compare",
+    "unit": "mm per month",
+    "items": [
+     {
+      "label": "Hair",
+      "value": 12.5
+     },
+     {
+      "label": "Fingernails",
+      "value": 3.47
+     },
+     {
+      "label": "Toenails",
+      "value": 1.62
+     }
+    ]
+   }
+  },
+  {
+   "text": "Fingernails grow about 3.5 millimetres a month; toenails about 1.6.",
+   "keyword": "3.5 vs 1.6 MM"
+  },
+  {
+   "text": "Hair is faster still, about 1.25 centimetres a month.",
+   "keyword": "HAIR: 1.25 CM"
+  },
+  {
+   "text": "Why the difference? Scientists aren't fully sure, but blood flow and use may play a part.",
+   "keyword": "WHY?"
+  },
+  {
+   "text": "A lost fingernail takes about 6 months to regrow; a toenail can take 18. Follow for one strange fact a day.",
+   "keyword": "18 MONTHS",
+   "visual": {
+    "type": "number",
+    "value": 18,
+    "unit": "months",
+    "label": "to regrow a toenail"
+   }
+  }
+ ],
+ "description": "American Academy of Dermatology: fingernails grow about 3.47 mm a month and toenails about 1.62 mm (about 2.1 times slower); a lost fingernail takes about 4 to 6 months to regrow and a toenail 12 to 18 months. Hair grows about half an inch (about 1.25 cm, 12.5 mm) a month.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "health",
+  "anatomy",
+  "biology",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "American Academy of Dermatology, Nail facts (3.47 mm and 1.62 mm per month)",
+  "American Academy of Dermatology, Hair growth (about half an inch per month)",
+  "Encyclopaedia Britannica, Nail (anatomy)"
+ ],
+ "media": [
+  "fingernails",
+  "hair close up",
+  "barefoot"
+ ],
+ "category": "Human Body",
+ "style": "cutaway"
+}

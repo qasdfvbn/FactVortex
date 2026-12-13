@@ -1,0 +1,93 @@
+{
+ "id": "c014-space-station-basketball",
+ "title": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up",
+ "thumbnail_text": [
+  "UNDER 1 CM",
+  "UP"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Shrink Earth to a basketball. The space station orbits under 1 centimetre up.",
+   "keyword": "UNDER 1 CM",
+   "visual": {
+    "type": "number",
+    "value": 0.75,
+    "unit": "cm",
+    "label": "above a basketball"
+   }
+  },
+  {
+   "text": "The real station flies about 400 kilometres up, while Earth is about 12,742 kilometres wide.",
+   "keyword": "400 KM UP",
+   "visual": {
+    "type": "compare",
+    "unit": "km",
+    "items": [
+     {
+      "label": "Earth's diameter",
+      "value": 12742
+     },
+     {
+      "label": "Station's height",
+      "value": 400
+     }
+    ]
+   }
+  },
+  {
+   "text": "But it's moving fast: about 28,000 kilometres an hour.",
+   "keyword": "28,000 KM/H",
+   "visual": {
+    "type": "number",
+    "value": 28000,
+    "unit": "km/h",
+    "label": "orbital speed"
+   }
+  },
+  {
+   "text": "That speed is why it doesn't fall down. It is always falling, and always missing.",
+   "keyword": "ALWAYS FALLING",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Gravity pulls it down",
+     "Speed carries it sideways",
+     "Earth curves away below",
+     "It keeps missing"
+    ]
+   }
+  },
+  {
+   "text": "One full lap around the planet takes only about 90 minutes. Follow for one strange fact a day.",
+   "keyword": "90 MINUTES",
+   "visual": {
+    "type": "number",
+    "value": 90,
+    "unit": "minutes",
+    "label": "per orbit"
+   }
+  }
+ ],
+ "description": "NASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 / 12,742 x 24 cm = 0.75 cm.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "nasa",
+  "space station",
+  "earth",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA, International Space Station facts and figures",
+  "NASA Goddard, Earth fact sheet (diameter 12,742 km)",
+  "FIBA, size 7 ball (about 24 cm diameter)"
+ ],
+ "media": [
+  "international space station",
+  "earth from orbit",
+  "astronaut spacewalk"
+ ],
+ "category": "Space and Astronomy",
+ "style": "chalkboard"
+}

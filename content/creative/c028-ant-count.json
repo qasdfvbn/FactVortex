@@ -1,0 +1,77 @@
+{
+ "id": "c028-ant-count",
+ "title": "There Are About 20 Quadrillion Ants on Earth",
+ "thumbnail_text": [
+  "20 QUADRILLION",
+  "ANTS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "There are about 20 quadrillion ants on Earth.",
+   "keyword": "20 QUADRILLION",
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "unit": "quadrillion",
+    "label": "ants"
+   }
+  },
+  {
+   "text": "That's roughly 2.5 million ants for every person alive.",
+   "keyword": "2.5 MILLION EACH",
+   "visual": {
+    "type": "number",
+    "value": 2.5,
+    "unit": "million",
+    "label": "ants per person"
+   }
+  },
+  {
+   "text": "Together they outweigh all wild birds and wild mammals combined.",
+   "keyword": "HEAVYWEIGHTS",
+   "visual": {
+    "type": "compare",
+    "unit": "million t of carbon",
+    "items": [
+     {
+      "label": "Ants",
+      "value": 12
+     },
+     {
+      "label": "Wild birds + wild mammals",
+      "value": 9
+     }
+    ]
+   }
+  },
+  {
+   "text": "But how do you count ants? Researchers pooled 489 studies from around the world.",
+   "keyword": "HOW TO COUNT?"
+  },
+  {
+   "text": "And they say even this is probably an underestimate, because many ants live hidden in soil and trees. Follow for one strange fact a day.",
+   "keyword": "PROBABLY MORE"
+  }
+ ],
+ "description": "Schultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al. 2018, PNAS); they call the estimate conservative. 20 x 10^15 / 8 billion people = 2.5 million ants per person.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "animals",
+  "insects",
+  "animal facts",
+  "research",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Schultheiss P. et al. (2022), The abundance, biomass, and distribution of ants on Earth, PNAS 119",
+  "Bar-On Y. M. et al. (2018), The biomass distribution on Earth, PNAS 115"
+ ],
+ "media": [
+  "ants close up",
+  "ant colony",
+  "leafcutter ants"
+ ],
+ "category": "Wildlife and Animals",
+ "style": "investigation"
+}

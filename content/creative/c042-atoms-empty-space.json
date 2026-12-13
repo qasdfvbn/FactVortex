@@ -1,0 +1,77 @@
+{
+ "id": "c042-atoms-empty-space",
+ "title": "Atoms Are Almost Entirely Empty Space",
+ "thumbnail_text": [
+  "99.9%",
+  "EMPTY"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Atoms are almost entirely empty space.",
+   "keyword": "EMPTY SPACE",
+   "visual": {
+    "type": "scale",
+    "unit": "units",
+    "items": [
+     {
+      "label": "Atom",
+      "size": 100000
+     },
+     {
+      "label": "Nucleus",
+      "size": 1
+     }
+    ]
+   }
+  },
+  {
+   "text": "An atom is roughly 10,000 to 100,000 times wider than its nucleus.",
+   "keyword": "100,000x WIDER",
+   "visual": {
+    "type": "number",
+    "value": 100000,
+    "unit": "x",
+    "label": "wider than the nucleus"
+   }
+  },
+  {
+   "text": "Yet that tiny nucleus holds more than 99.9 percent of the atom's mass.",
+   "keyword": "99.9% OF THE MASS",
+   "visual": {
+    "type": "number",
+    "value": 99.9,
+    "unit": "%",
+    "label": "of the mass"
+   }
+  },
+  {
+   "text": "So why can't your hand pass through a table? The electrons in both push back on each other.",
+   "keyword": "WHY SOLID?"
+  },
+  {
+   "text": "What you feel as touch is that push, not atoms meeting. Follow for one strange fact a day.",
+   "keyword": "THE PUSH"
+  }
+ ],
+ "description": "Encyclopaedia Britannica: atoms are about 10^-10 m across, while nuclei are about 10^-15 to 10^-14 m, so an atom is roughly 10,000 to 100,000 times wider than its nucleus; protons and neutrons are about 1,836 times heavier than electrons, so the nucleus holds more than 99.9 percent of the mass. Electric repulsion between electrons (and the Pauli exclusion principle) keeps solid objects from passing through each other.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "atoms",
+  "science facts",
+  "chemistry",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica, Atom (size of atoms and nuclei)",
+  "CERN, The structure of the atom"
+ ],
+ "media": [
+  "atom model",
+  "particle physics laboratory",
+  "hand touching table"
+ ],
+ "category": "Strange Science Facts",
+ "style": "chalkboard"
+}

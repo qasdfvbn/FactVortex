@@ -62,6 +62,8 @@ def plan(limit=20, now=None):
             path = ROOT / "content/queue" / f"{i['id']}.json"
         elif i["kind"] == "documentary":
             path = ROOT / "content/documentaries" / f"{i['id']}.json"
+        elif i["kind"] == "creative":
+            path = ROOT / "content/creative" / f"{i['id']}.json"
         else:
             hit = sorted((ROOT / "content/doc_shorts").glob(f"*/{i['id']}.json"))
             path = hit[0] if hit else None
@@ -111,6 +113,26 @@ def render_short(path: Path, kind: str):
     return readystore.store(raw, out, kind, checks)
 
 
+def render_creative(path: Path):
+    """A creative Short (studio/creative.py): same checks as any Short, then stored."""
+    from studio import creative
+    from . import readystore
+    from .run import ContentRejected, quality_gate
+    os.environ["USE_READY"] = "0"
+    raw = json.loads(path.read_text())
+    try:
+        out, meta = creative.make(path, raw.get("style"))
+    except ContentRejected as exc:
+        raise SystemExit(f"[prerender] {raw['id']}: content QC failed: {exc}")
+    words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
+    ok = quality_gate(out, words)
+    engine = (out / "voice.engine").read_text().strip() if (out / "voice.engine").exists() else "unknown"
+    checks = {"studio_qc": "PASS" if ok else "FAIL", "voice": engine, "style": meta.get("style")}
+    if not ok or engine != "edge-tts":
+        raise SystemExit(f"[prerender] {raw['id']}: checks failed, nothing stored: {checks}")
+    return readystore.store(raw, out, "creative", checks)
+
+
 def render_documentary(path: Path):
     from studio.publish_ready import usable
     from . import readystore
@@ -129,11 +151,11 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("plan")
     p.add_argument("--limit", type=int, default=20)
-    p.add_argument("--kinds", default="short,documentary,doc-short")
+    p.add_argument("--kinds", default="short,creative,documentary,doc-short")
     m = sub.add_parser("failures")
     m.add_argument("found_dir")
     r = sub.add_parser("render")
-    r.add_argument("kind", choices=["short", "documentary", "doc-short"])
+    r.add_argument("kind", choices=["short", "creative", "documentary", "doc-short"])
     r.add_argument("path")
     a = ap.parse_args()
     if a.cmd == "plan":
@@ -149,7 +171,8 @@ def main():
         return
     path = ROOT / a.path
     try:
-        rec = render_documentary(path) if a.kind == "documentary" else render_short(path, a.kind)
+        rec = (render_documentary(path) if a.kind == "documentary" else
+               render_creative(path) if a.kind == "creative" else render_short(path, a.kind))
     except BaseException as exc:          # keep the reason for the report, then fail the job
         FAIL_DIR.mkdir(parents=True, exist_ok=True)
         (FAIL_DIR / f"{path.stem}.fail.json").write_text(json.dumps({

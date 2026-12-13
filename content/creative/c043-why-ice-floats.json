@@ -1,0 +1,88 @@
+{
+ "id": "c043-why-ice-floats",
+ "title": "Ice Floats Because Water Expands When It Freezes",
+ "thumbnail_text": [
+  "WHY ICE",
+  "FLOATS"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Ice floats because it's lighter than water.",
+   "keyword": "LIGHTER THAN WATER",
+   "visual": {
+    "type": "compare",
+    "unit": "g/cm³",
+    "items": [
+     {
+      "label": "Liquid water",
+      "value": 1.0
+     },
+     {
+      "label": "Ice",
+      "value": 0.917
+     }
+    ]
+   }
+  },
+  {
+   "text": "Most substances shrink when they freeze, but water expands by about 9 percent.",
+   "keyword": "EXPANDS 9%",
+   "visual": {
+    "type": "number",
+    "value": 9,
+    "unit": "%",
+    "label": "bigger when frozen"
+   }
+  },
+  {
+   "text": "That's why about 90 percent of an iceberg hides underwater.",
+   "keyword": "90% HIDDEN",
+   "visual": {
+    "type": "layers",
+    "unit": "%",
+    "shape": "bands",
+    "show_values": true,
+    "items": [
+     {
+      "label": "Above the water",
+      "thickness": 10
+     },
+     {
+      "label": "Below the water",
+      "thickness": 90
+     }
+    ]
+   }
+  },
+  {
+   "text": "So why does it matter? Lakes freeze from the top down, and the ice shields the water below.",
+   "keyword": "WHY IT MATTERS"
+  },
+  {
+   "text": "Fish and other life survive the winter underneath. Follow for one strange fact a day.",
+   "keyword": "LIFE BELOW"
+  }
+ ],
+ "description": "Encyclopaedia Britannica / USGS: ice has a density of about 0.917 g/cm³, versus about 1.0 for liquid water, because water expands by about 9 percent (1 / 0.917 = 1.09) as hydrogen bonds lock molecules into an open lattice; about 90 percent of an iceberg's volume floats below the sea surface. Floating ice insulates lakes so they freeze from the top down.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "water",
+  "ice",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "USGS Water Science School, Ice floats on water",
+  "Encyclopaedia Britannica, Ice (density 0.917)",
+  "NOAA, How much of an iceberg is below the water?"
+ ],
+ "media": [
+  "iceberg",
+  "frozen lake",
+  "ice cubes water"
+ ],
+ "category": "Strange Science Facts",
+ "style": "cutaway"
+}
