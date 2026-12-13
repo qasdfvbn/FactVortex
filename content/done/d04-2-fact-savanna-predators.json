@@ -1,0 +1,83 @@
+{
+ "id": "d04-2-fact-savanna-predators",
+ "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal",
+ "thumbnail_text": [
+  "STRONGEST BITE",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Crocodilians have the strongest bite ever measured in a living animal.",
+   "keyword": "STRONGEST BITE"
+  },
+  {
+   "text": "Once a crocodile grips its prey, it drags it underwater.",
+   "keyword": ""
+  },
+  {
+   "text": "And because it is cold-blooded, a large crocodile needs far less food than a lion.",
+   "keyword": ""
+  },
+  {
+   "text": "It can survive for months between big meals, which makes waiting a winning strategy.",
+   "keyword": ""
+  },
+  {
+   "text": "Think that's incredible? Watch the full documentary.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Crocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\nOnce a crocodile grips its prey, it drags it underwater.\n\n#Lion #NileCrocodile #Animals #Savanna #Documentary #FactVortex #Shorts",
+ "tags": [
+  "lion",
+  "nile crocodile",
+  "animals",
+  "savanna",
+  "predators",
+  "cheetah",
+  "leopard",
+  "hyena",
+  "african wild dog",
+  "wildlife documentary",
+  "africa",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "IUCN Red List: Panthera leo, Acinonyx jubatus, Panthera pardus, Crocuta crocuta, Lycaon pictus (iucnredlist.org)",
+  "Wilson et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498",
+  "Hubel et al. (2016) Energy cost and return for hunting in African wild dogs and cheetahs, Nature Communications 7",
+  "Walker et al. (2017) Sneeze to leave: African wild dogs use variable quorum thresholds, Proc. R. Soc. B 284",
+  "Kruuk, H. (1972) The Spotted Hyena: A Study of Predation and Social Behavior, University of Chicago Press",
+  "Erickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7"
+ ],
+ "media": [
+  "Crocodylus niloticus jaws",
+  "crocodile Mara River",
+  "crocodile Mara River",
+  "Nile crocodile teeth",
+  "Nile crocodile sunbathing",
+  "crocodile basking",
+  "crocodile basking",
+  "crocodiles riverbank",
+  "crocodile Mara River"
+ ],
+ "documentary": {
+  "id": "04-savanna-predators",
+  "title": "Kings of the Savanna: How Africa's Predators Really Hunt",
+  "short_title": "Kings of the Savanna",
+  "youtube_id": "X-HKS5LLkxg",
+  "url": "https://youtu.be/X-HKS5LLkxg"
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   6
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-13T14:25:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-13T14:26:14Z"
+}

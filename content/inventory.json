@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:15Z",
+ "generated": "2026-12-13T14:26Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d04-2-fact-savanna-predators",
    "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal",
    "category": "Wildlife and Animals",
-   "status": "Scheduled",
+   "status": "Published",
    "doc": "04-savanna-predators",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2008,7 +2008,8 @@
   },
   "status": {
    "doc-short: Planned": 33,
-   "doc-short: Scheduled": 3,
+   "doc-short: Published": 1,
+   "doc-short: Scheduled": 2,
    "documentary: Missing": 4,
    "documentary: Script Ready": 11,
    "short: Missing": 56,

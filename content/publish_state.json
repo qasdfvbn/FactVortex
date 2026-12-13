@@ -304,6 +304,39 @@
    },
    "sha256": "2feed482e2bf35aa28c4c63cb1108040ac723aaaf12408e6a31a5a6efb96ef52",
    "title": "How Geckos Walk on Ceilings"
+  },
+  "d04-2-fact-savanna-predators": {
+   "created": "2026-12-13T14:25:03Z",
+   "id": "d04-2-fact-savanna-predators",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n#Lion #NileCrocodile #Animals\n\n🎬 Watch the full documentary “Kings of the Savanna” on YouTube:\n▶️ https://youtu.be/X-HKS5LLkxg\n\nPhotos via Pixabay & Wikimedia Commons: VarietycinemaProduction (Pixabay Content License); EclipseChasers (Pixabay Content License); NTbk (Pixabay Content License); dianakuehn30010 (Pixabay Content License); BAIDOU9 (Pixabay Content License); ENakhim (Pixabay Content License); Wiz Science™ (CC BY 3.0)",
+     "last_attempt": "2026-12-13T14:25:40Z",
+     "post_id": "1842074717003984",
+     "status": "published",
+     "updated": "2026-12-13T14:26:14Z",
+     "url": "https://www.facebook.com/reel/1842074717003984/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal 🤯\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #NileCrocodile #Animals #Savanna #Predators #Cheetah\n\nPhotos via Pixabay & Wikimedia Commons: VarietycinemaProduction (Pixabay Content License); EclipseChasers (Pixabay Content License); NTbk (Pixabay Content License); dianakuehn30010 (Pixabay Content License); BAIDOU9 (Pixabay Content License); ENakhim (Pixabay Content License); Wiz Science™ (CC BY 3.0)",
+     "error": "permanent: HTTP 400",
+     "last_attempt": "2026-12-13T14:25:04Z",
+     "status": "blocked",
+     "updated": "2026-12-13T14:25:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-13T14:25:03Z",
+     "post_id": "7uBciYiPLBs",
+     "status": "published",
+     "updated": "2026-12-13T14:25:03Z",
+     "url": "https://youtu.be/7uBciYiPLBs"
+    }
+   },
+   "sha256": "4b32d9f2567a2f9445f4e1d191400f0fa16182bca8b3816a3854cd968ca82c74",
+   "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal"
   }
  }
 }

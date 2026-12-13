@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T13:15Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T14:26Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | doc-short | Planned | 33 |
-| doc-short | Scheduled | 3 |
+| doc-short | Published | 1 |
+| doc-short | Scheduled | 2 |
 | documentary | Missing | 4 |
 | documentary | Script Ready | 11 |
 | short | Missing | 56 |
@@ -41,7 +42,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 13 Dec | 17:25 | 14:25 | Doc Short | Crocodilians Have the Strongest Bite Ever Measured in a Living Animal (fact) | Scheduled | YouTube, Instagram, Facebook |
+| Sun 13 Dec | 17:25 | 14:25 | Doc Short | Crocodilians Have the Strongest Bite Ever Measured in a Living Animal (fact) | Published | YouTube, Instagram, Facebook |
 | Sun 13 Dec | 18:40 | 15:40 | Short | A Cloud Weighs More Than 100 Elephants | Script Ready | YouTube, Instagram, Facebook |
 | Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Scheduled | Instagram, Facebook |
 | Mon 14 Dec | 03:40 | 00:40 | Short | Butterflies Taste With Their Feet | Script Ready | YouTube, Instagram, Facebook |
