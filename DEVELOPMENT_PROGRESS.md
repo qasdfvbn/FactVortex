@@ -34,6 +34,23 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
 | QC | `studio/qc.py`, `yt/run.py quality_gate` | black frames, duration, loudness, voice engine |
 
 ## Done (with test evidence)
+- 13 Dec (main 8e8ca39, 67d89ca; 132 tests): YouTube quota per the official page (videos.insert
+  has its own bucket, 1 unit, default 100/day and 100/min per project; 10,000 units/day for other
+  endpoints; resets midnight PT; the project's real allocation is NOT verified). Rate limit
+  (+15 min), daily quota (next midnight PT) and channel upload limit (+24 h) are separate; a failed
+  YouTube upload of any kind (Short, doc Short, documentary) stays queued for YouTube only
+  (`yt/ytretry.py`, `retry-publish.yml`) while Instagram/Facebook continue.
+- Ready store (`yt/readystore.py`, release `ready-media`, records `content/ready/`): final QC-passed
+  renders kept ahead of their slot (`prerender.yml`, `yt/prerender.py`); publishing uses the stored
+  copy when its video_key still matches. The 8 earlier test Shorts were dry-run artifacts outside
+  this pipeline and are re-rendered through it.
+- Concurrency: publish groups per content id; tests/pushes use other groups (no live job was ever
+  cancelled: 0 cancelled make-video/make-documentary runs).
+- Impressions/CTR: `growth/reach.py` (Reporting API, channel_reach_basic_a1). Blocked: the
+  YouTube Reporting API is disabled in the analytics client's Cloud project (403 SERVICE_DISABLED,
+  run 49135104173). Unavailable data is never written as 0.
+- `MONTH_READINESS.md`: every item of the next 30 days with stage, slot (Jordan = UTC), final file
+  and links.
 - 2026-12-12 Pixabay video source + accuracy filters (species words, tag position, negative
   terms, captivity/show filters). Savanna documentary: QC PASS, 89.9% video shots (run 49012618640).
 - 2026-12-12 Documentary length gate 480-600 s, full-video artifacts (30 days), daily pre-test
