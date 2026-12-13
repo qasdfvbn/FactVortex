@@ -52,7 +52,7 @@ jobs:
         id: wait
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
-          import datetime as dt, json, time
+          import datetime as dt, json, os, time
           now = dt.datetime.now(dt.timezone.utc)
           # publishing times live in schedule.json (UTC); defaults if the file is missing or broken
           try:
@@ -74,10 +74,22 @@ jobs:
               for h, m in shorts:
                   rel = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc)
                   slots.append((rel - dt.timedelta(minutes=slead), "short", rel))
-              is_doc = ((day - anchor).days % every == 0 and day >= anchor) if every > 0 else day.weekday() in doc_days
-              if is_doc:  # every N days from the anchor date, else the listed weekdays
-                  rel = dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc)
-                  slots.append((rel - dt.timedelta(minutes=lead), "documentary", rel))
+          # documentary releases (base rule + the timing experiment; yt/docslots.py, UTC). A 03:10 Amman
+          # release is 00:10 UTC of the NEXT day: production starts the evening before.
+          try:
+              from yt.docslots import releases
+              for r in releases(sc, now - dt.timedelta(hours=6), now + dt.timedelta(days=3)):
+                  d_ = r["doc"] if r["doc"] and os.path.exists(r["doc"]) and not os.path.exists(
+                      "content/done/" + os.path.basename(r["doc"])) else ""
+                  slots.append((r["at"] - dt.timedelta(minutes=lead), "documentary", r["at"], d_))
+          except Exception as ex:
+              import sys; print(f"docslots: {ex}", file=sys.stderr)
+              for d in range(0, 3):
+                  day = (now + dt.timedelta(days=d)).date()
+                  is_doc = ((day - anchor).days % every == 0 and day >= anchor) if every > 0 else day.weekday() in doc_days
+                  if is_doc:
+                      rel = dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc)
+                      slots.append((rel - dt.timedelta(minutes=lead), "documentary", rel))
           # documentary Shorts (content/doc_shorts/schedule.json, written when a film is published):
           # extra slots, started doc_shorts.lead_minutes before their release; published ones are skipped
           import os.path
@@ -137,7 +149,7 @@ jobs:
             gh workflow run make-video.yml -R "$REPO" -f upload=true -f script="${{ steps.wait.outputs.script }}" -f platforms="${{ steps.wait.outputs.platforms }}" -f slot_at="${{ steps.wait.outputs.release }}"
           fi
           if [ "$kind" = documentary ] && on documentaries; then
-            gh workflow run make-documentary.yml -R "$REPO" -f upload=true -f publish_at="${{ steps.wait.outputs.release }}"
+            gh workflow run make-documentary.yml -R "$REPO" -f upload=true -f publish_at="${{ steps.wait.outputs.release }}" -f doc="${{ steps.wait.outputs.script }}"
           fi
           echo "slot: $kind"
       - name: Keep the clock running

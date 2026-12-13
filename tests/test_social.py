@@ -39,6 +39,8 @@ class Fake:
                     raise r
                 status, data = r
                 return status, json.dumps(data).encode()
+        if method == "GET" and ("/media?fields=id%2Ccaption" in url or "/video_reels?fields=id%2Cdescription" in url):
+            return 200, json.dumps({"data": []}).encode()   # the look-before-posting check: nothing yet
         raise AssertionError(f"unexpected {method} {url}")
 
     def posts(self):

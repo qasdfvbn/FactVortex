@@ -70,17 +70,14 @@ def _status(sid, has_plan=True):
 def slots(days, now, sc):
     """(utc datetime, kind) for every regular slot of the next `days` days."""
     shorts = [tuple(map(int, x.split(":"))) for x in sc.get("shorts_utc", [])]
-    doc = tuple(map(int, sc.get("documentary_utc", "20:10").split(":")))
-    every = int(sc.get("documentary_every_days", 2))
-    anchor = dt.date.fromisoformat(sc.get("documentary_anchor", "2026-12-12"))
+    from yt.docslots import releases
     out = []
     for d in range(days + 1):
         day = (now + dt.timedelta(days=d)).date()
         for h, m in shorts:
             out.append((dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc), "short"))
-        if every > 0 and day >= anchor and (day - anchor).days % every == 0:
-            out.append((dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc), "documentary"))
     end = now + dt.timedelta(days=days)
+    out += [(r["at"], "documentary") for r in releases(sc, now, end)]
     return sorted(s for s in out if now <= s[0] < end)
 
 

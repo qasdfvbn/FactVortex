@@ -176,6 +176,15 @@ def _verify_existing(g, p, script, entry):
     return None
 
 
+def shares_to_facebook():
+    """publishing.json "instagram_shares_to_facebook": true when the Instagram account is set to
+    share every Reel to the Facebook Page automatically (then the direct Facebook post is skipped)."""
+    try:
+        return bool(json.loads((ROOT / "publishing.json").read_text()).get("instagram_shares_to_facebook"))
+    except Exception:
+        return False
+
+
 def publish_meta(vid, video, script, platforms=META, dry_run=False, state=None, g=None,
                  log=print, title=None):
     """Publish one video to each platform independently. Returns {platform: result dict}."""
@@ -245,20 +254,27 @@ def publish_meta(vid, video, script, platforms=META, dry_run=False, state=None, 
             log(f"   [{p}] DRY RUN — nothing published{extra}\n" + "\n".join("      | " + l for l in cap.splitlines()))
             continue
         entry = state.platform(vid, p)
-        if entry.get("status") in ("uncertain", "failed") or entry.get("attempts", 0):
-            try:
-                found = _verify_existing(g, p, script, entry)
-            except MetaError as e:
-                found = None
-                if entry.get("status") == "uncertain":  # can't verify: don't risk a duplicate
-                    res[p] = {"status": "uncertain", "error": f"could not verify earlier attempt: {e.short()}"}
-                    state.mark(vid, p, "uncertain", error=res[p]["error"])
-                    continue
-            if found:
-                state.mark(vid, p, "published", post_id=found["post_id"], url=found["url"],
-                           note="found on platform after an earlier uncertain attempt")
-                res[p] = {"status": "published", "url": found["url"], "note": "verified earlier attempt"}
+        if p == "facebook" and shares_to_facebook():
+            # Instagram is set to share each Reel to the Page itself: a direct post would be a duplicate
+            state.mark(vid, p, "skipped", note="Instagram auto-shares Reels to Facebook (publishing.json)")
+            res[p] = {"status": "skipped", "note": "Instagram auto-shares to Facebook: no direct post (no duplicate)"}
+            log("[facebook] skipped: Instagram auto-shares Reels to the Page (no duplicate)")
+            continue
+        # always look on the platform first: a re-run, or a publish whose record was never saved,
+        # finds the earlier post by its caption instead of posting the same video again
+        try:
+            found = _verify_existing(g, p, script, entry)
+        except MetaError as e:
+            found = None
+            if entry.get("status") == "uncertain":  # can't verify: don't risk a duplicate
+                res[p] = {"status": "uncertain", "error": f"could not verify earlier attempt: {e.short()}"}
+                state.mark(vid, p, "uncertain", error=res[p]["error"])
                 continue
+        if found:
+            state.mark(vid, p, "published", post_id=found["post_id"], url=found["url"],
+                       note="found on platform after an earlier uncertain attempt")
+            res[p] = {"status": "published", "url": found["url"], "note": "verified earlier attempt"}
+            continue
         state.attempt(vid, p)
         state.mark(vid, p, "uploading", caption=cap)
         log(f"[{p}] publishing {vid}…")

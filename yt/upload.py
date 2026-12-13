@@ -102,6 +102,43 @@ def upload(video: Path, meta: dict, thumbnail: Path | None = None) -> str:
     return vid
 
 
+LIMIT_REASONS = {
+    "quotaExceeded": "Google Cloud project API quota used up (resets at midnight Pacific time)",
+    "dailyLimitExceeded": "Google Cloud project daily API limit reached (resets at midnight Pacific time)",
+    "rateLimitExceeded": "too many API requests in a short time",
+    "uploadLimitExceeded": "the CHANNEL's own upload limit (set by YouTube for the channel, not the API quota)",
+}
+
+
+def limit_reason(exc):
+    """The YouTube limit behind an upload error ('quotaExceeded', 'uploadLimitExceeded', ...) or
+    None for any other error. Reads only the error reason, never credentials."""
+    text = ""
+    for part in (getattr(exc, "content", b""), getattr(exc, "reason", ""), str(exc)):
+        if isinstance(part, bytes):
+            part = part.decode("utf-8", "ignore")
+        text += f" {part}"
+    for r in LIMIT_REASONS:
+        if r in text:
+            return r
+    return None
+
+
+def recent_uploads(yt=None, n=50):
+    """[(video_id, title)] of the channel's latest uploads, private and scheduled ones included
+    (2 quota units)."""
+    yt = yt or youtube()
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+    pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    items = yt.playlistItems().list(part="snippet", playlistId=pl, maxResults=n).execute().get("items", [])
+    return [(i["snippet"]["resourceId"]["videoId"], i["snippet"]["title"]) for i in items]
+
+
+def same_title(a, b):
+    norm = lambda t: " ".join("".join(c for c in t.lower() if c.isalnum() or c == " ").split())
+    return norm(a)[:100] == norm(b)[:100]
+
+
 def release_time(when, now=None):
     """Scheduled public release for a video produced ahead of its slot: YouTube keeps it private
     and makes it public at `when` (UTC ISO time). Returns None, meaning publish now, when that

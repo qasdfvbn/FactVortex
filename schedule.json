@@ -11,9 +11,9 @@
   3,
   6
  ],
- "auto": true,
+ "auto": false,
  "explore_slot": "04:40",
- "note": "Times in UTC. growth/timing.py may move the weakest slot (one change per week, needs 25+ videos measured at 24h). Edit by hand to override; set auto=false to freeze. Production starts ahead of each slot (shorts_lead_minutes / documentary_lead_minutes): Shorts are rendered and QC-checked, then published at the slot; documentaries are uploaded private with a YouTube publishAt release at the slot. doc_shorts: three extra Shorts from each published documentary (moment, fact, teaser), released about 6, 18 and 36 hours after the film at the nearest time clear of the regular slots (min_gap_minutes); set enabled=false to stop.",
+ "note": "Times in UTC. auto=false since 2026-12-13 (owner): growth/timing.py only recommends; schedule changes are made by hand after review. Edit by hand to override; set auto=false to freeze. Production starts ahead of each slot (shorts_lead_minutes / documentary_lead_minutes): Shorts are rendered and QC-checked, then published at the slot; documentaries are uploaded private with a YouTube publishAt release at the slot. doc_shorts: three extra Shorts from each published documentary (moment, fact, teaser), released about 6, 18 and 36 hours after the film at the nearest time clear of the regular slots (min_gap_minutes); set enabled=false to stop.",
  "changes": [
   {
    "at": "2026-12-12T11:30Z",
@@ -32,6 +32,12 @@
    "from": "18:40,22:40",
    "to": "04:40,12:40",
    "why": "owner request after the 2-day review. YouTube views at 6-24h: Shorts published 00:40-15:40 UTC got 390-1,098 (Cleopatra 1,098, neutron star 948, octopus 916, gecko 1,050 at 6h, venus 487, crows 415, jellyfish 390); the 6 published 17:35-22:40 UTC got 1-5 each, including strong topics (sea otters, jellyfish). 02:40 (tried since 12 Dec) confirmed strong. 12:40 had 948 (the other 12:40 video was the duplicate octopus Short, 5 views). 04:40 is new, inside the same US-evening window. Instagram was steady at all times (100-220), Facebook ~0 at all times, so YouTube decides. Small sample: re-checked weekly by growth/timing.py."
+  },
+  {
+   "at": "2026-12-13T14:00Z",
+   "from": "documentaries at 20:10 UTC (23:10 Amman)",
+   "to": "4-week experiment: alternate 23:10 and 03:10 Amman (documentary_experiment); auto=false",
+   "why": "owner request: test whether 03:10 Amman (8:10 PM US Eastern) beats 23:10 Amman for the long films"
   }
  ],
  "documentary_every_days": 2,
@@ -49,5 +55,124 @@
   "lead_minutes": 50,
   "min_words": 58,
   "max_words": 100
+ },
+ "documentary_experiment": {
+  "name": "documentary release time: 23:10 vs 03:10 Amman",
+  "start": "2026-12-14",
+  "end": "2027-01-10",
+  "decide_after": "2027-01-17",
+  "arms": {
+   "A": {
+    "amman": "23:10",
+    "next_day": 0,
+    "utc": "20:10"
+   },
+   "B": {
+    "amman": "03:10",
+    "next_day": 1,
+    "utc": "00:10 (next day)"
+   }
+  },
+  "rule": "arms alternate every release (B first), so over 14 films each weekday gets one A and one B; topics are spread so each arm gets space, ocean, extreme nature and animals. Each film is published once. No automatic schedule change: reviewed weekly, decided after the last film has 7 days of data (or extended if the data are not enough).",
+  "slots": [
+   {
+    "night_of": "2026-12-14",
+    "arm": "B",
+    "release_utc": "2026-12-15T00:10Z",
+    "amman": "2026-12-15 03:10",
+    "doc": "content/documentaries/05-planets-real-footage.json"
+   },
+   {
+    "night_of": "2026-12-16",
+    "arm": "A",
+    "release_utc": "2026-12-16T20:10Z",
+    "amman": "2026-12-16 23:10",
+    "doc": "content/documentaries/06-ocean-apex-predators.json"
+   },
+   {
+    "night_of": "2026-12-18",
+    "arm": "B",
+    "release_utc": "2026-12-19T00:10Z",
+    "amman": "2026-12-19 03:10",
+    "doc": "content/documentaries/07-arctic-survivors.json"
+   },
+   {
+    "night_of": "2026-12-20",
+    "arm": "A",
+    "release_utc": "2026-12-20T20:10Z",
+    "amman": "2026-12-20 23:10",
+    "doc": "content/documentaries/08-volcanoes-earth-on-fire.json"
+   },
+   {
+    "night_of": "2026-12-22",
+    "arm": "B",
+    "release_utc": "2026-12-23T00:10Z",
+    "amman": "2026-12-23 03:10",
+    "doc": "content/documentaries/10-coral-reefs-cities-under-the-sea.json"
+   },
+   {
+    "night_of": "2026-12-24",
+    "arm": "A",
+    "release_utc": "2026-12-24T20:10Z",
+    "amman": "2026-12-24 23:10",
+    "doc": "content/documentaries/09-masters-of-disguise.json"
+   },
+   {
+    "night_of": "2026-12-26",
+    "arm": "B",
+    "release_utc": "2026-12-27T00:10Z",
+    "amman": "2026-12-27 03:10",
+    "doc": "content/documentaries/11-wild-weather.json"
+   },
+   {
+    "night_of": "2026-12-28",
+    "arm": "A",
+    "release_utc": "2026-12-28T20:10Z",
+    "amman": "2026-12-28 23:10",
+    "doc": "content/documentaries/13-the-moon.json"
+   },
+   {
+    "night_of": "2026-12-30",
+    "arm": "B",
+    "release_utc": "2026-12-31T00:10Z",
+    "amman": "2026-12-31 03:10",
+    "doc": "content/documentaries/12-great-migrations.json"
+   },
+   {
+    "night_of": "2027-01-01",
+    "arm": "A",
+    "release_utc": "2027-01-01T20:10Z",
+    "amman": "2027-01-01 23:10",
+    "doc": "content/documentaries/15-human-body-incredible-machine.json"
+   },
+   {
+    "night_of": "2027-01-03",
+    "arm": "B",
+    "release_utc": "2027-01-04T00:10Z",
+    "amman": "2027-01-04 03:10",
+    "doc": "content/documentaries/14-dinosaurs-what-fossils-reveal.json"
+   },
+   {
+    "night_of": "2027-01-05",
+    "arm": "A",
+    "release_utc": "2027-01-05T20:10Z",
+    "amman": "2027-01-05 23:10",
+    "doc": "content/documentaries/16-strange-science.json"
+   },
+   {
+    "night_of": "2027-01-07",
+    "arm": "B",
+    "release_utc": "2027-01-08T00:10Z",
+    "amman": "2027-01-08 03:10",
+    "doc": "content/documentaries/17-scientific-mysteries.json"
+   },
+   {
+    "night_of": "2027-01-09",
+    "arm": "A",
+    "release_utc": "2027-01-09T20:10Z",
+    "amman": "2027-01-09 23:10",
+    "doc": "content/documentaries/18-scientific-discoveries.json"
+   }
+  ]
  }
 }

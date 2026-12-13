@@ -256,6 +256,26 @@ def wait_for_slot(now=None, sleep=time.sleep):
     return wait
 
 
+def youtube_already(vid, title, recent=None):
+    """URL of this video when it is already on YouTube: the publishing record says so, or the
+    channel's latest uploads hold the same title (a re-run after the record failed to save)."""
+    try:
+        from social.state import State
+        st = State()
+        if st.is_published(vid, "youtube"):
+            return st.platform(vid, "youtube").get("url") or "(recorded)"
+    except Exception:
+        pass
+    try:
+        from .upload import recent_uploads, same_title
+        for yid, t in (recent if recent is not None else recent_uploads()):
+            if same_title(t, title):
+                return f"https://youtu.be/{yid}"
+    except (Exception, SystemExit) as exc:    # cannot check: say so, the record check above still ran
+        print(f"[youtube] recent-uploads check unavailable: {exc.__class__.__name__}")
+    return None
+
+
 def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> bool:
     """Upload the one rendered MP4 everywhere. Returns True when YouTube is done (or not asked)."""
     from .upload import upload
@@ -271,15 +291,37 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
         raise SystemExit("narration fell back to the robotic voice (edge-tts unreachable): not publishing")
     if not dry_run:
         wait_for_slot()
-    if "youtube" in plats and not dry_run:
+    prior = youtube_already(vid, meta["title"]) if "youtube" in plats and not dry_run else None
+    if "youtube" in plats and not dry_run and prior:
+        # a re-run, or a publish whose record was not saved: never upload the same video twice
+        results["youtube"] = {"status": "published", "url": prior, "note": "already on YouTube (no duplicate)"}
+        print(f"[youtube] already uploaded: {prior} (no duplicate)")
+        try:
+            from social.publish import record_youtube
+            record_youtube(vid, meta["title"], url=prior)
+        except Exception as exc:
+            print(f"[state] not saved: {exc.__class__.__name__}")
+    elif "youtube" in plats and not dry_run:
         try:
             yid = upload(video, meta, out / "thumbnail.png")
             url = f"https://youtu.be/{yid}"
             results["youtube"] = {"status": "published", "url": url}
         except Exception as exc:
             yt_ok, url = False, None
-            results["youtube"] = {"status": "failed", "error": f"{exc.__class__.__name__}: {exc}"}
-            print(f"❌ [youtube] {exc.__class__.__name__}: {exc}")
+            from .upload import LIMIT_REASONS, limit_reason
+            why = limit_reason(exc)
+            results["youtube"] = {"status": "failed", "error": f"{exc.__class__.__name__}: {why or exc}"}
+            print(f"❌ [youtube] {exc.__class__.__name__}: {LIMIT_REASONS.get(why, exc)}")
+            if why and script.get("documentary"):
+                # a real YouTube limit: the YouTube part of this documentary Short moves to the next
+                # free time (Instagram and Facebook go ahead now); the reason is logged
+                try:
+                    from studio.doc2shorts import reschedule_youtube
+                    at = reschedule_youtube(vid, why)
+                    print(f"[youtube] limit '{why}': YouTube part moved to {at:%Y-%m-%d %H:%M} UTC")
+                    results["youtube"]["note"] = f"rescheduled to {at:%Y-%m-%d %H:%M} UTC ({why})"
+                except Exception as e2:
+                    print(f"[youtube] could not reschedule: {e2.__class__.__name__}: {e2}")
         try:
             from social.publish import record_youtube
             record_youtube(vid, meta["title"], url=url, error=results["youtube"].get("error"))
