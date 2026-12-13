@@ -1,9 +1,20 @@
 {
- "generated": "2026-12-12T22:06Z",
+ "generated": "2026-12-13T13:05Z",
  "days": 30,
  "items": [
   {
-   "at": "2026-12-12T22:40:00Z",
+   "at": "2026-12-13T14:25:00Z",
+   "kind": "doc-short",
+   "id": "d04-2-fact-savanna-predators",
+   "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal",
+   "category": "Wildlife and Animals",
+   "status": "Scheduled",
+   "doc": "04-savanna-predators",
+   "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-13T15:40:00Z",
    "kind": "short",
    "id": "010-cloud-weight",
    "title": "A Cloud Weighs More Than 100 Elephants",
@@ -13,7 +24,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-13T00:40:00Z",
+   "at": "2026-12-13T18:40:00Z",
    "kind": "short",
    "id": "011-butterflies-taste-feet",
    "title": "Butterflies Taste With Their Feet",
@@ -23,7 +34,18 @@
    "sources": 2
   },
   {
-   "at": "2026-12-13T02:40:00Z",
+   "at": "2026-12-13T20:40:00Z",
+   "kind": "doc-short",
+   "id": "d04-1-moment-savanna-predators",
+   "title": "How Lions Really Hunt",
+   "category": "Wildlife and Animals",
+   "status": "Scheduled",
+   "doc": "04-savanna-predators",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-13T22:40:00Z",
    "kind": "short",
    "id": "012-oxford-aztecs",
    "title": "Oxford University Is Older Than the Aztecs",
@@ -33,7 +55,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-13T15:40:00Z",
+   "at": "2026-12-14T00:40:00Z",
    "kind": "short",
    "id": "013-lightning-hotter-sun",
    "title": "Lightning Is Hotter Than the Sun",
@@ -43,7 +65,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-13T18:40:00Z",
+   "at": "2026-12-14T02:40:00Z",
    "kind": "short",
    "id": "014-trees-vs-stars",
    "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
@@ -53,7 +75,18 @@
    "sources": 2
   },
   {
-   "at": "2026-12-13T22:40:00Z",
+   "at": "2026-12-14T08:30:00Z",
+   "kind": "doc-short",
+   "id": "d04-3-teaser-savanna-predators",
+   "title": "Kings of the Savanna | Documentary Teaser",
+   "category": "Wildlife and Animals",
+   "status": "Scheduled",
+   "doc": "04-savanna-predators",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-14T15:40:00Z",
    "kind": "short",
    "id": "015-flamingo-flamboyance",
    "title": "A Group of Flamingos Is Called a Flamboyance",
@@ -63,7 +96,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-14T00:40:00Z",
+   "at": "2026-12-14T18:40:00Z",
    "kind": "short",
    "id": "016-everest-growing",
    "title": "Mount Everest Is Still Growing",
@@ -73,181 +106,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-14T02:40:00Z",
-   "kind": "short",
-   "id": "017-eiffel-summer",
-   "title": "The Eiffel Tower Grows in Summer",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-14T15:40:00Z",
-   "kind": "short",
-   "id": "018-saturn-floats",
-   "title": "Saturn Would Float in Water",
-   "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-14T18:40:00Z",
-   "kind": "short",
-   "id": "019-blue-whale-heart",
-   "title": "A Blue Whale's Heart Is the Size of a Car",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
    "at": "2026-12-14T20:10:00Z",
-   "kind": "documentary",
-   "id": "04-savanna-predators",
-   "title": "Kings of the Savanna: How Africa's Predators Really Hunt",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube",
-   "minutes": 8.6,
-   "sources": 9
-  },
-  {
-   "at": "2026-12-14T22:40:00Z",
-   "kind": "short",
-   "id": "020-pistol-shrimp",
-   "title": "This Shrimp's Snap Is Almost as Hot as the Sun",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-15T00:40:00Z",
-   "kind": "short",
-   "id": "021-tardigrades-space",
-   "title": "This Tiny Animal Survived Outer Space",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-15T02:40:00Z",
-   "kind": "short",
-   "id": "022-phytoplankton-oxygen",
-   "title": "Half Your Oxygen Comes From the Ocean",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-15T03:55:00Z",
-   "kind": "doc-short",
-   "id": "d04-1-moment-savanna-predators",
-   "title": "How Lions Really Hunt",
-   "category": "Wildlife and Animals",
-   "status": "Planned",
-   "doc": "04-savanna-predators",
-   "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
-   "at": "2026-12-15T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d04-2-fact-savanna-predators",
-   "title": "Wild Dogs Even Vote",
-   "category": "Wildlife and Animals",
-   "status": "Planned",
-   "doc": "04-savanna-predators",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
-   "at": "2026-12-15T15:40:00Z",
-   "kind": "short",
-   "id": "023-hummingbird-heart",
-   "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-15T18:40:00Z",
-   "kind": "short",
-   "id": "024-sunlight-8-minutes",
-   "title": "The Sunlight You See Is 8 Minutes Old",
-   "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-15T22:40:00Z",
-   "kind": "short",
-   "id": "025-mantis-shrimp-punch",
-   "title": "This Shrimp Punches Like a Bullet",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-16T00:40:00Z",
-   "kind": "short",
-   "id": "026-great-wall-myth",
-   "title": "You Can't See the Great Wall From Space",
-   "category": "Space and Astronomy",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-16T02:40:00Z",
-   "kind": "short",
-   "id": "027-sloth-breath",
-   "title": "Sloths Can Hold Their Breath for 40 Minutes",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-16T08:10:00Z",
-   "kind": "doc-short",
-   "id": "d04-3-teaser-savanna-predators",
-   "title": "Kings of the Savanna | Documentary Teaser",
-   "category": "Wildlife and Animals",
-   "status": "Planned",
-   "doc": "04-savanna-predators",
-   "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
-   "at": "2026-12-16T15:40:00Z",
-   "kind": "short",
-   "id": "028-banana-radioactive",
-   "title": "Bananas Are Slightly Radioactive",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-16T18:40:00Z",
-   "kind": "short",
-   "id": "029-stomach-acid-lining",
-   "title": "Your Stomach Makes a New Lining Every Few Days",
-   "category": "Human Body",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2026-12-16T20:10:00Z",
    "kind": "documentary",
    "id": "05-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images",
@@ -258,37 +117,37 @@
    "sources": 10
   },
   {
-   "at": "2026-12-16T22:40:00Z",
+   "at": "2026-12-14T22:40:00Z",
    "kind": "short",
-   "id": "030-space-silence",
-   "title": "Space Is Completely Silent",
+   "id": "017-eiffel-summer",
+   "title": "The Eiffel Tower Grows in Summer",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-15T00:40:00Z",
+   "kind": "short",
+   "id": "018-saturn-floats",
+   "title": "Saturn Would Float in Water",
    "category": "Space and Astronomy",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
   },
   {
-   "at": "2026-12-17T00:40:00Z",
+   "at": "2026-12-15T02:40:00Z",
    "kind": "short",
-   "id": "031-koala-sleep",
-   "title": "Koalas Sleep Up to 20 Hours a Day",
+   "id": "019-blue-whale-heart",
+   "title": "A Blue Whale's Heart Is the Size of a Car",
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
   {
-   "at": "2026-12-17T02:40:00Z",
-   "kind": "short",
-   "id": "032-goldfish-memory-myth",
-   "title": "Goldfish Don't Have 3-Second Memories",
-   "category": "Wildlife and Animals",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-17T03:55:00Z",
+   "at": "2026-12-15T03:55:00Z",
    "kind": "doc-short",
    "id": "d05-1-moment-planets-real-footage",
    "title": "Jupiter Spins Faster than Any Other Planet",
@@ -299,7 +158,7 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
-   "at": "2026-12-17T14:10:00Z",
+   "at": "2026-12-15T14:10:00Z",
    "kind": "doc-short",
    "id": "d05-2-fact-planets-real-footage",
    "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
@@ -310,7 +169,181 @@
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
+   "at": "2026-12-15T15:40:00Z",
+   "kind": "short",
+   "id": "020-pistol-shrimp",
+   "title": "This Shrimp's Snap Is Almost as Hot as the Sun",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-15T18:40:00Z",
+   "kind": "short",
+   "id": "021-tardigrades-space",
+   "title": "This Tiny Animal Survived Outer Space",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-15T22:40:00Z",
+   "kind": "short",
+   "id": "022-phytoplankton-oxygen",
+   "title": "Half Your Oxygen Comes From the Ocean",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-16T00:40:00Z",
+   "kind": "short",
+   "id": "023-hummingbird-heart",
+   "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-16T02:40:00Z",
+   "kind": "short",
+   "id": "024-sunlight-8-minutes",
+   "title": "The Sunlight You See Is 8 Minutes Old",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-16T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d05-3-teaser-planets-real-footage",
+   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "teaser",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-16T15:40:00Z",
+   "kind": "short",
+   "id": "025-mantis-shrimp-punch",
+   "title": "This Shrimp Punches Like a Bullet",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-16T18:40:00Z",
+   "kind": "short",
+   "id": "026-great-wall-myth",
+   "title": "You Can't See the Great Wall From Space",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-16T20:10:00Z",
+   "kind": "documentary",
+   "id": "06-ocean-apex-predators",
+   "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube",
+   "minutes": 9.1,
+   "sources": 12
+  },
+  {
+   "at": "2026-12-16T22:40:00Z",
+   "kind": "short",
+   "id": "027-sloth-breath",
+   "title": "Sloths Can Hold Their Breath for 40 Minutes",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-17T00:40:00Z",
+   "kind": "short",
+   "id": "028-banana-radioactive",
+   "title": "Bananas Are Slightly Radioactive",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-17T02:40:00Z",
+   "kind": "short",
+   "id": "029-stomach-acid-lining",
+   "title": "Your Stomach Makes a New Lining Every Few Days",
+   "category": "Human Body",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-17T03:55:00Z",
+   "kind": "doc-short",
+   "id": "d06-1-moment-ocean-apex-predators",
+   "title": "How Orcas Really Hunt",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "06-ocean-apex-predators",
+   "doc_kind": "moment",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
+   "at": "2026-12-17T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d06-2-fact-ocean-apex-predators",
+   "title": "The Leopard Seal Is One of the Largest Seals in Antarctica",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "06-ocean-apex-predators",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
+  },
+  {
    "at": "2026-12-17T15:40:00Z",
+   "kind": "short",
+   "id": "030-space-silence",
+   "title": "Space Is Completely Silent",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-17T18:40:00Z",
+   "kind": "short",
+   "id": "031-koala-sleep",
+   "title": "Koalas Sleep Up to 20 Hours a Day",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2026-12-17T22:40:00Z",
+   "kind": "short",
+   "id": "032-goldfish-memory-myth",
+   "title": "Goldfish Don't Have 3-Second Memories",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 1
+  },
+  {
+   "at": "2026-12-18T00:40:00Z",
    "kind": "short",
    "id": "033-earth-speed",
    "title": "You're Moving 107,000 km/h Right Now",
@@ -320,7 +353,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-17T18:40:00Z",
+   "at": "2026-12-18T02:40:00Z",
    "kind": "short",
    "id": "034-elephant-ground-hearing",
    "title": "Elephants Can Hear With Their Feet",
@@ -330,43 +363,13 @@
    "sources": 1
   },
   {
-   "at": "2026-12-17T22:40:00Z",
-   "kind": "short",
-   "id": "036-jellyfish-no-brain",
-   "title": "The Animal Without a Brain",
-   "category": "Human Body",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-18T00:40:00Z",
-   "kind": "short",
-   "id": "038-crow-human-faces",
-   "title": "Crows Remember Human Faces",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
-   "at": "2026-12-18T02:40:00Z",
-   "kind": "short",
-   "id": "039-gecko-feet",
-   "title": "How Geckos Walk on Ceilings",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
-  {
    "at": "2026-12-18T08:10:00Z",
    "kind": "doc-short",
-   "id": "d05-3-teaser-planets-real-footage",
-   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
-   "category": "Space and Astronomy",
+   "id": "d06-3-teaser-ocean-apex-predators",
+   "title": "Apex Predators of the Ocean | Documentary Teaser",
+   "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "05-planets-real-footage",
+   "doc": "06-ocean-apex-predators",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -393,12 +396,12 @@
   {
    "at": "2026-12-18T20:10:00Z",
    "kind": "documentary",
-   "id": "06-ocean-apex-predators",
-   "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep",
+   "id": "07-arctic-survivors",
+   "title": "Frozen Kingdom: How Animals Survive the Arctic",
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 9.1,
+   "minutes": 8.5,
    "sources": 12
   },
   {
@@ -434,22 +437,22 @@
   {
    "at": "2026-12-19T03:55:00Z",
    "kind": "doc-short",
-   "id": "d06-1-moment-ocean-apex-predators",
-   "title": "How Orcas Really Hunt",
+   "id": "d07-1-moment-arctic-survivors",
+   "title": "How Arctic Foxes Really Hunt",
    "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "06-ocean-apex-predators",
+   "doc": "07-arctic-survivors",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-19T14:10:00Z",
    "kind": "doc-short",
-   "id": "d06-2-fact-ocean-apex-predators",
-   "title": "The Leopard Seal Is One of the Largest Seals in Antarctica",
+   "id": "d07-2-fact-arctic-survivors",
+   "title": "The Polar Bear Is the Largest Land Carnivore on Earth",
    "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "06-ocean-apex-predators",
+   "doc": "07-arctic-survivors",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -506,11 +509,11 @@
   {
    "at": "2026-12-20T08:10:00Z",
    "kind": "doc-short",
-   "id": "d06-3-teaser-ocean-apex-predators",
-   "title": "Apex Predators of the Ocean | Documentary Teaser",
+   "id": "d07-3-teaser-arctic-survivors",
+   "title": "Frozen Kingdom | Documentary Teaser",
    "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "06-ocean-apex-predators",
+   "doc": "07-arctic-survivors",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -537,13 +540,13 @@
   {
    "at": "2026-12-20T20:10:00Z",
    "kind": "documentary",
-   "id": "07-arctic-survivors",
-   "title": "Frozen Kingdom: How Animals Survive the Arctic",
-   "category": "Wildlife and Animals",
+   "id": "08-volcanoes-earth-on-fire",
+   "title": "Earth on Fire: The Power of Volcanoes",
+   "category": "Extreme Nature",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.5,
-   "sources": 12
+   "minutes": 8.2,
+   "sources": 11
   },
   {
    "at": "2026-12-20T22:40:00Z",
@@ -578,22 +581,22 @@
   {
    "at": "2026-12-21T03:55:00Z",
    "kind": "doc-short",
-   "id": "d07-1-moment-arctic-survivors",
-   "title": "How Arctic Foxes Really Hunt",
-   "category": "Wildlife and Animals",
+   "id": "d08-1-moment-volcanoes-earth-on-fire",
+   "title": "The Hunga Tonga Volcano in the South Pacific Erupted Underwater",
+   "category": "Extreme Nature",
    "status": "Planned",
-   "doc": "07-arctic-survivors",
+   "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-21T14:10:00Z",
    "kind": "doc-short",
-   "id": "d07-2-fact-arctic-survivors",
-   "title": "The Polar Bear Is the Largest Land Carnivore on Earth",
-   "category": "Wildlife and Animals",
+   "id": "d08-2-fact-volcanoes-earth-on-fire",
+   "title": "Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago",
+   "category": "Extreme Nature",
    "status": "Planned",
-   "doc": "07-arctic-survivors",
+   "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -650,11 +653,11 @@
   {
    "at": "2026-12-22T08:10:00Z",
    "kind": "doc-short",
-   "id": "d07-3-teaser-arctic-survivors",
-   "title": "Frozen Kingdom | Documentary Teaser",
-   "category": "Wildlife and Animals",
+   "id": "d08-3-teaser-volcanoes-earth-on-fire",
+   "title": "Earth on Fire | Documentary Teaser",
+   "category": "Extreme Nature",
    "status": "Planned",
-   "doc": "07-arctic-survivors",
+   "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -681,13 +684,13 @@
   {
    "at": "2026-12-22T20:10:00Z",
    "kind": "documentary",
-   "id": "08-volcanoes-earth-on-fire",
-   "title": "Earth on Fire: The Power of Volcanoes",
-   "category": "Extreme Nature",
+   "id": "09-masters-of-disguise",
+   "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+   "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.2,
-   "sources": 11
+   "minutes": 8.5,
+   "sources": 12
   },
   {
    "at": "2026-12-22T22:40:00Z",
@@ -722,22 +725,22 @@
   {
    "at": "2026-12-23T03:55:00Z",
    "kind": "doc-short",
-   "id": "d08-1-moment-volcanoes-earth-on-fire",
-   "title": "The Hunga Tonga Volcano in the South Pacific Erupted Underwater",
-   "category": "Extreme Nature",
+   "id": "d09-1-moment-masters-of-disguise",
+   "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
+   "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "08-volcanoes-earth-on-fire",
+   "doc": "09-masters-of-disguise",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-23T14:10:00Z",
    "kind": "doc-short",
-   "id": "d08-2-fact-volcanoes-earth-on-fire",
-   "title": "Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago",
-   "category": "Extreme Nature",
+   "id": "d09-2-fact-masters-of-disguise",
+   "title": "The True Masters of Colour Change Live in the Sea",
+   "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "08-volcanoes-earth-on-fire",
+   "doc": "09-masters-of-disguise",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -794,11 +797,11 @@
   {
    "at": "2026-12-24T08:10:00Z",
    "kind": "doc-short",
-   "id": "d08-3-teaser-volcanoes-earth-on-fire",
-   "title": "Earth on Fire | Documentary Teaser",
-   "category": "Extreme Nature",
+   "id": "d09-3-teaser-masters-of-disguise",
+   "title": "Masters of Disguise | Documentary Teaser",
+   "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "08-volcanoes-earth-on-fire",
+   "doc": "09-masters-of-disguise",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -825,13 +828,13 @@
   {
    "at": "2026-12-24T20:10:00Z",
    "kind": "documentary",
-   "id": "09-masters-of-disguise",
-   "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
-   "category": "Wildlife and Animals",
+   "id": "10-coral-reefs-cities-under-the-sea",
+   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
+   "category": "Ocean and Deep Sea",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.5,
-   "sources": 12
+   "minutes": 8.6,
+   "sources": 13
   },
   {
    "at": "2026-12-24T22:40:00Z",
@@ -866,22 +869,22 @@
   {
    "at": "2026-12-25T03:55:00Z",
    "kind": "doc-short",
-   "id": "d09-1-moment-masters-of-disguise",
-   "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
-   "category": "Wildlife and Animals",
+   "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
+   "title": "Some Hunters Team Up Across Species",
+   "category": "Ocean and Deep Sea",
    "status": "Planned",
-   "doc": "09-masters-of-disguise",
+   "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-25T14:10:00Z",
    "kind": "doc-short",
-   "id": "d09-2-fact-masters-of-disguise",
-   "title": "The True Masters of Colour Change Live in the Sea",
-   "category": "Wildlife and Animals",
+   "id": "d10-2-fact-coral-reefs-cities-under-the-sea",
+   "title": "Back-to-back Heatwaves Bleached Large Parts of the Great Barrier Reef",
+   "category": "Ocean and Deep Sea",
    "status": "Planned",
-   "doc": "09-masters-of-disguise",
+   "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -938,11 +941,11 @@
   {
    "at": "2026-12-26T08:10:00Z",
    "kind": "doc-short",
-   "id": "d09-3-teaser-masters-of-disguise",
-   "title": "Masters of Disguise | Documentary Teaser",
-   "category": "Wildlife and Animals",
+   "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
+   "title": "Cities Under the Sea | Documentary Teaser",
+   "category": "Ocean and Deep Sea",
    "status": "Planned",
-   "doc": "09-masters-of-disguise",
+   "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -969,13 +972,13 @@
   {
    "at": "2026-12-26T20:10:00Z",
    "kind": "documentary",
-   "id": "10-coral-reefs-cities-under-the-sea",
-   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
-   "category": "Ocean and Deep Sea",
+   "id": "11-wild-weather",
+   "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+   "category": "Extreme Nature",
    "status": "Script Ready",
    "platforms": "YouTube",
    "minutes": 8.6,
-   "sources": 13
+   "sources": 14
   },
   {
    "at": "2026-12-26T22:40:00Z",
@@ -1010,22 +1013,22 @@
   {
    "at": "2026-12-27T03:55:00Z",
    "kind": "doc-short",
-   "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
-   "title": "Some Hunters Team Up Across Species",
-   "category": "Ocean and Deep Sea",
+   "id": "d11-1-moment-wild-weather",
+   "title": "Tornadoes Produce the Fastest Winds on Earth's Surface",
+   "category": "Extreme Nature",
    "status": "Planned",
-   "doc": "10-coral-reefs-cities-under-the-sea",
+   "doc": "11-wild-weather",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-27T14:10:00Z",
    "kind": "doc-short",
-   "id": "d10-2-fact-coral-reefs-cities-under-the-sea",
-   "title": "Back-to-back Heatwaves Bleached Large Parts of the Great Barrier Reef",
-   "category": "Ocean and Deep Sea",
+   "id": "d11-2-fact-wild-weather",
+   "title": "Hurricanes Can Be Enormous",
+   "category": "Extreme Nature",
    "status": "Planned",
-   "doc": "10-coral-reefs-cities-under-the-sea",
+   "doc": "11-wild-weather",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1082,11 +1085,11 @@
   {
    "at": "2026-12-28T08:10:00Z",
    "kind": "doc-short",
-   "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
-   "title": "Cities Under the Sea | Documentary Teaser",
-   "category": "Ocean and Deep Sea",
+   "id": "d11-3-teaser-wild-weather",
+   "title": "Wild Weather | Documentary Teaser",
+   "category": "Extreme Nature",
    "status": "Planned",
-   "doc": "10-coral-reefs-cities-under-the-sea",
+   "doc": "11-wild-weather",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1113,9 +1116,9 @@
   {
    "at": "2026-12-28T20:10:00Z",
    "kind": "documentary",
-   "id": "11-wild-weather",
-   "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
-   "category": "Extreme Nature",
+   "id": "12-great-migrations",
+   "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+   "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
    "minutes": 8.6,
@@ -1154,22 +1157,22 @@
   {
    "at": "2026-12-29T03:55:00Z",
    "kind": "doc-short",
-   "id": "d11-1-moment-wild-weather",
-   "title": "Tornadoes Produce the Fastest Winds on Earth's Surface",
-   "category": "Extreme Nature",
+   "id": "d12-1-moment-great-migrations",
+   "title": "Wildebeest Are Chasing Fresh Grass",
+   "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "11-wild-weather",
+   "doc": "12-great-migrations",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-29T14:10:00Z",
    "kind": "doc-short",
-   "id": "d11-2-fact-wild-weather",
-   "title": "Hurricanes Can Be Enormous",
-   "category": "Extreme Nature",
+   "id": "d12-2-fact-great-migrations",
+   "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red",
+   "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "11-wild-weather",
+   "doc": "12-great-migrations",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1226,11 +1229,11 @@
   {
    "at": "2026-12-30T08:10:00Z",
    "kind": "doc-short",
-   "id": "d11-3-teaser-wild-weather",
-   "title": "Wild Weather | Documentary Teaser",
-   "category": "Extreme Nature",
+   "id": "d12-3-teaser-great-migrations",
+   "title": "The Great Migrations | Documentary Teaser",
+   "category": "Wildlife and Animals",
    "status": "Planned",
-   "doc": "11-wild-weather",
+   "doc": "12-great-migrations",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1257,13 +1260,13 @@
   {
    "at": "2026-12-30T20:10:00Z",
    "kind": "documentary",
-   "id": "12-great-migrations",
-   "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
-   "category": "Wildlife and Animals",
+   "id": "13-the-moon",
+   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+   "category": "Space and Astronomy",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.6,
-   "sources": 14
+   "minutes": 8.5,
+   "sources": 12
   },
   {
    "at": "2026-12-30T22:40:00Z",
@@ -1298,22 +1301,22 @@
   {
    "at": "2026-12-31T03:55:00Z",
    "kind": "doc-short",
-   "id": "d12-1-moment-great-migrations",
-   "title": "Wildebeest Are Chasing Fresh Grass",
-   "category": "Wildlife and Animals",
+   "id": "d13-1-moment-the-moon",
+   "title": "Between 1969 and 1972, Twelve Astronauts Walked on the Moon",
+   "category": "Space and Astronomy",
    "status": "Planned",
-   "doc": "12-great-migrations",
+   "doc": "13-the-moon",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-31T14:10:00Z",
    "kind": "doc-short",
-   "id": "d12-2-fact-great-migrations",
-   "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red",
-   "category": "Wildlife and Animals",
+   "id": "d13-2-fact-the-moon",
+   "title": "The Moon Has Almost No Atmosphere",
+   "category": "Space and Astronomy",
    "status": "Planned",
-   "doc": "12-great-migrations",
+   "doc": "13-the-moon",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1369,11 +1372,11 @@
   {
    "at": "2027-01-01T08:10:00Z",
    "kind": "doc-short",
-   "id": "d12-3-teaser-great-migrations",
-   "title": "The Great Migrations | Documentary Teaser",
-   "category": "Wildlife and Animals",
+   "id": "d13-3-teaser-the-moon",
+   "title": "The Moon | Documentary Teaser",
+   "category": "Space and Astronomy",
    "status": "Planned",
-   "doc": "12-great-migrations",
+   "doc": "13-the-moon",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1398,13 +1401,13 @@
   {
    "at": "2027-01-01T20:10:00Z",
    "kind": "documentary",
-   "id": "13-the-moon",
-   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
-   "category": "Space and Astronomy",
+   "id": "14-dinosaurs-what-fossils-reveal",
+   "title": "Dinosaurs: What the Fossils Really Reveal",
+   "category": "Dinosaurs",
    "status": "Script Ready",
    "platforms": "YouTube",
    "minutes": 8.5,
-   "sources": 12
+   "sources": 13
   },
   {
    "at": "2027-01-01T22:40:00Z",
@@ -1436,22 +1439,22 @@
   {
    "at": "2027-01-02T03:55:00Z",
    "kind": "doc-short",
-   "id": "d13-1-moment-the-moon",
-   "title": "Between 1969 and 1972, Twelve Astronauts Walked on the Moon",
-   "category": "Space and Astronomy",
+   "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
+   "title": "Young Tyrannosaurs Grew Fast",
+   "category": "Dinosaurs",
    "status": "Planned",
-   "doc": "13-the-moon",
+   "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-02T14:10:00Z",
    "kind": "doc-short",
-   "id": "d13-2-fact-the-moon",
-   "title": "The Moon Has Almost No Atmosphere",
-   "category": "Space and Astronomy",
+   "id": "d14-2-fact-dinosaurs-what-fossils-reveal",
+   "title": "In 1996, a Fossil From China Changed How We Picture Dinosaurs",
+   "category": "Dinosaurs",
    "status": "Planned",
-   "doc": "13-the-moon",
+   "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1503,11 +1506,11 @@
   {
    "at": "2027-01-03T08:10:00Z",
    "kind": "doc-short",
-   "id": "d13-3-teaser-the-moon",
-   "title": "The Moon | Documentary Teaser",
-   "category": "Space and Astronomy",
+   "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
+   "title": "Dinosaurs | Documentary Teaser",
+   "category": "Dinosaurs",
    "status": "Planned",
-   "doc": "13-the-moon",
+   "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1532,13 +1535,13 @@
   {
    "at": "2027-01-03T20:10:00Z",
    "kind": "documentary",
-   "id": "14-dinosaurs-what-fossils-reveal",
-   "title": "Dinosaurs: What the Fossils Really Reveal",
-   "category": "Dinosaurs",
+   "id": "15-human-body-incredible-machine",
+   "title": "The Human Body: The Incredible Machine Inside You",
+   "category": "Human Body",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.5,
-   "sources": 13
+   "minutes": 8.3,
+   "sources": 12
   },
   {
    "at": "2027-01-03T22:40:00Z",
@@ -1570,22 +1573,22 @@
   {
    "at": "2027-01-04T03:55:00Z",
    "kind": "doc-short",
-   "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
-   "title": "Young Tyrannosaurs Grew Fast",
-   "category": "Dinosaurs",
+   "id": "d15-1-moment-human-body-incredible-machine",
+   "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
+   "category": "Human Body",
    "status": "Planned",
-   "doc": "14-dinosaurs-what-fossils-reveal",
+   "doc": "15-human-body-incredible-machine",
    "doc_kind": "moment",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-04T14:10:00Z",
    "kind": "doc-short",
-   "id": "d14-2-fact-dinosaurs-what-fossils-reveal",
-   "title": "In 1996, a Fossil From China Changed How We Picture Dinosaurs",
-   "category": "Dinosaurs",
+   "id": "d15-2-fact-human-body-incredible-machine",
+   "title": "An Adult Skeleton Has 206 Bones",
+   "category": "Human Body",
    "status": "Planned",
-   "doc": "14-dinosaurs-what-fossils-reveal",
+   "doc": "15-human-body-incredible-machine",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1637,11 +1640,11 @@
   {
    "at": "2027-01-05T08:10:00Z",
    "kind": "doc-short",
-   "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
-   "title": "Dinosaurs | Documentary Teaser",
-   "category": "Dinosaurs",
+   "id": "d15-3-teaser-human-body-incredible-machine",
+   "title": "The Human Body | Documentary Teaser",
+   "category": "Human Body",
    "status": "Planned",
-   "doc": "14-dinosaurs-what-fossils-reveal",
+   "doc": "15-human-body-incredible-machine",
    "doc_kind": "teaser",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
@@ -1666,13 +1669,11 @@
   {
    "at": "2027-01-05T20:10:00Z",
    "kind": "documentary",
-   "id": "15-human-body-incredible-machine",
-   "title": "The Human Body: The Incredible Machine Inside You",
-   "category": "Human Body",
-   "status": "Script Ready",
-   "platforms": "YouTube",
-   "minutes": 8.3,
-   "sources": 12
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
   },
   {
    "at": "2027-01-05T22:40:00Z",
@@ -1700,28 +1701,6 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-06T03:55:00Z",
-   "kind": "doc-short",
-   "id": "d15-1-moment-human-body-incredible-machine",
-   "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
-   "category": "Human Body",
-   "status": "Planned",
-   "doc": "15-human-body-incredible-machine",
-   "doc_kind": "moment",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
-   "at": "2027-01-06T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d15-2-fact-human-body-incredible-machine",
-   "title": "An Adult Skeleton Has 206 Bones",
-   "category": "Human Body",
-   "status": "Planned",
-   "doc": "15-human-body-incredible-machine",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-06T15:40:00Z",
@@ -1767,17 +1746,6 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-07T08:10:00Z",
-   "kind": "doc-short",
-   "id": "d15-3-teaser-human-body-incredible-machine",
-   "title": "The Human Body | Documentary Teaser",
-   "category": "Human Body",
-   "status": "Planned",
-   "doc": "15-human-body-incredible-machine",
-   "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-07T15:40:00Z",
@@ -2003,32 +1971,60 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-11T22:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-12T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-12T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "slots": {
+   "doc-short": 36,
    "short": 150,
-   "documentary": 15,
-   "doc-short": 36
+   "documentary": 15
   },
   "status": {
-   "doc-short: Planned": 36,
-   "documentary: Missing": 3,
-   "documentary: Script Ready": 12,
-   "short: Missing": 53,
-   "short: Script Ready": 97
+   "doc-short: Planned": 33,
+   "doc-short: Scheduled": 3,
+   "documentary: Missing": 4,
+   "documentary: Script Ready": 11,
+   "short: Missing": 56,
+   "short: Script Ready": 94
   },
-  "short_scripts_in_stock": 97,
-  "documentary_scripts_in_stock": 12,
-  "short_scripts_needed": 53,
-  "documentary_scripts_needed": 3,
+  "short_scripts_in_stock": 94,
+  "documentary_scripts_in_stock": 11,
+  "short_scripts_needed": 56,
+  "documentary_scripts_needed": 4,
   "first_gap": "2027-01-01 02:40 UTC",
   "categories": {
-   "Strange Science Facts": 29,
-   "Wildlife and Animals": 52,
+   "Wildlife and Animals": 51,
+   "Strange Science Facts": 27,
    "Space and Astronomy": 22,
    "Extreme Nature": 14,
-   "Human Body": 12,
+   "Human Body": 11,
    "Ocean and Deep Sea": 11,
    "Dinosaurs": 5
   }
