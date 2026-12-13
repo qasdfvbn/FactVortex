@@ -1,0 +1,101 @@
+{
+ "id": "c010-hurricane-eye",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "The Calmest Place in a Hurricane Is Its Centre",
+  "description": "NOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram proportions are illustrative.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Weather #Hurricane #Earth #NaturalPhenomena\n\nSources:\nNOAA AOML Hurricane Research Division, Hurricane FAQ (eye 30-65 km)\nNOAA SciJinks, What is the eye of a hurricane?",
+  "tags": [
+   "weather",
+   "hurricane",
+   "earth",
+   "natural phenomena",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "The Calmest Place in a Hurricane Is Its Centre 🤯\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hurricane #Earth #NaturalPhenomena #ScienceExplained #ScienceFacts",
+  "facebook": "The Calmest Place in a Hurricane Is Its Centre\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram proportions are illustrative.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hurricane #Earth"
+ },
+ "optimized": {
+  "title": "The Calmest Place in a Hurricane Is Its Centre",
+  "hook": "The calmest place in a hurricane is right in the middle.",
+  "instagram": "The Calmest Place in a Hurricane Is Its Centre 🤯\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hurricane #Earth #NaturalPhenomena #ScienceExplained #ScienceFacts",
+  "facebook": "The Calmest Place in a Hurricane Is Its Centre\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram proportions are illustrative.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hurricane #Earth",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Weather",
+    "#Hurricane",
+    "#Earth"
+   ],
+   "instagram": [
+    "#Weather",
+    "#Hurricane",
+    "#Earth",
+    "#NaturalPhenomena",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Weather",
+    "#Hurricane",
+    "#Earth"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA AOML Hurricane Research Division. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

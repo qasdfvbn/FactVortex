@@ -1,0 +1,100 @@
+{
+ "id": "135-denmark-strait-cataract",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The World's Biggest Waterfall Is Underwater",
+  "description": "The Denmark Strait cataract: dense Nordic overflow water descends about 3,500 m from the sill between Greenland and Iceland, carrying ~3-5 million cubic metres per second (NOAA). Angel Falls, the tallest waterfall on land, drops 979 m.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Ocean #Earth #ExtremeNature #NaturalPhenomena\n\nSources:\nNOAA Ocean Service: What is the largest waterfall in the world?\nJochumsen et al. (2017) Journal of Geophysical Research: Oceans 122",
+  "tags": [
+   "ocean",
+   "earth",
+   "extreme nature",
+   "natural phenomena",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The World's Biggest Waterfall Is Underwater 🤯\n\nThe Denmark Strait cataract: dense Nordic overflow water descends about 3,500 m from the sill between Greenland and Iceland, carrying ~3-5 million cubic metres per second (NOAA). Angel Falls, the tallest waterfall on land, drops 979 m.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Earth #ExtremeNature #NaturalPhenomena #ScienceFacts #DidYouKnow",
+  "facebook": "The World's Biggest Waterfall Is Underwater\n\nThe Denmark Strait cataract: dense Nordic overflow water descends about 3,500 m from the sill between Greenland and Iceland, carrying ~3-5 million cubic metres per second (NOAA). Angel Falls, the tallest waterfall on land, drops 979 m.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Earth #ExtremeNature"
+ },
+ "optimized": {
+  "title": "The World's Biggest Waterfall Is Underwater",
+  "hook": "The biggest waterfall on Earth is hidden under the sea.",
+  "instagram": "The World's Biggest Waterfall Is Underwater 🤯\n\nThe Denmark Strait cataract: dense Nordic overflow water descends about 3,500 m from the sill between Greenland and Iceland, carrying ~3-5 million cubic metres per second (NOAA). Angel Falls, the tallest waterfall on land, drops 979 m.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Earth #ExtremeNature #NaturalPhenomena #ScienceFacts #DidYouKnow",
+  "facebook": "The World's Biggest Waterfall Is Underwater\n\nThe Denmark Strait cataract: dense Nordic overflow water descends about 3,500 m from the sill between Greenland and Iceland, carrying ~3-5 million cubic metres per second (NOAA). Angel Falls, the tallest waterfall on land, drops 979 m.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Earth #ExtremeNature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#Earth",
+    "#ExtremeNature"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#Earth",
+    "#ExtremeNature",
+    "#NaturalPhenomena"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#Earth",
+    "#ExtremeNature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Service: What is the largest waterfall in the world?. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,102 @@
+{
+ "id": "109-trex-stegosaurus-time",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "T. rex Lived Closer to Us Than to Stegosaurus",
+  "description": "Stegosaurus lived in the Late Jurassic, about 155-150 million years ago; Tyrannosaurus rex lived about 68-66 million years ago, at the end of the Cretaceous. The gap between them (over 80 million years) is longer than the 66 million years between T. rex and today (Natural History Museum, London; Smithsonian).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dinosaurs #TRex #Stegosaurus #Fossils\n\nSources:\nNatural History Museum (London): Stegosaurus and Tyrannosaurus rex dinosaur directory\nSmithsonian National Museum of Natural History: Deep Time / T. rex",
+  "tags": [
+   "dinosaurs",
+   "t rex",
+   "stegosaurus",
+   "fossils",
+   "prehistoric",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "T. rex Lived Closer to Us Than to Stegosaurus 🤯\n\nStegosaurus lived in the Late Jurassic, about 155-150 million years ago; Tyrannosaurus rex lived about 68-66 million years ago, at the end of the Cretaceous. The gap between them (over 80 million years) is longer than the 66 million years between T.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #TRex #Stegosaurus #Fossils #Prehistoric #ScienceFacts",
+  "facebook": "T. rex Lived Closer to Us Than to Stegosaurus\n\nStegosaurus lived in the Late Jurassic, about 155-150 million years ago; Tyrannosaurus rex lived about 68-66 million years ago, at the end of the Cretaceous. The gap between them (over 80 million years) is longer than the 66 million years between T. rex and today (Natural History Museum, London; Smithsonian).\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #TRex #Stegosaurus"
+ },
+ "optimized": {
+  "title": "T. rex Lived Closer to Us Than to Stegosaurus",
+  "hook": "Tyrannosaurus rex lived closer in time to you than to Stegosaurus.",
+  "instagram": "T. rex Lived Closer to Us Than to Stegosaurus 🤯\n\nStegosaurus lived in the Late Jurassic, about 155-150 million years ago; Tyrannosaurus rex lived about 68-66 million years ago, at the end of the Cretaceous. The gap between them (over 80 million years) is longer than the 66 million years between T.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #TRex #Stegosaurus #Fossils #Prehistoric #ScienceFacts",
+  "facebook": "T. rex Lived Closer to Us Than to Stegosaurus\n\nStegosaurus lived in the Late Jurassic, about 155-150 million years ago; Tyrannosaurus rex lived about 68-66 million years ago, at the end of the Cretaceous. The gap between them (over 80 million years) is longer than the 66 million years between T. rex and today (Natural History Museum, London; Smithsonian).\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #TRex #Stegosaurus",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#TRex",
+    "#Stegosaurus"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#TRex",
+    "#Stegosaurus",
+    "#Fossils",
+    "#Prehistoric"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#TRex",
+    "#Stegosaurus"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Natural History Museum. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "45 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "45 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "47 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

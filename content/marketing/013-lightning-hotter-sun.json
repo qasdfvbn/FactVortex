@@ -1,0 +1,101 @@
+{
+ "id": "013-lightning-hotter-sun",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Lightning Is Hotter Than the Sun",
+  "description": "The US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #LightningFacts #WeatherFacts #Sun #Physics\n\nSources:\nNOAA National Weather Service: Lightning Science",
+  "tags": [
+   "lightning facts",
+   "weather facts",
+   "sun",
+   "physics",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Lightning Is Hotter Than the Sun 🤯\n\nThe US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#LightningFacts #WeatherFacts #Sun #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "Lightning Is Hotter Than the Sun\n\nThe US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nHad you heard this before? Which lightning fact should we cover next?\n\n#LightningFacts #WeatherFacts #Sun"
+ },
+ "optimized": {
+  "title": "Lightning Is Hotter Than the Sun",
+  "hook": "A bolt of lightning is about five times hotter than the surface of the Sun.",
+  "instagram": "Lightning Is Hotter Than the Sun 🤯\n\nThe US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#LightningFacts #WeatherFacts #Sun #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "Lightning Is Hotter Than the Sun\n\nThe US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nHad you heard this before? Which lightning fact should we cover next?\n\n#LightningFacts #WeatherFacts #Sun",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#LightningFacts",
+    "#WeatherFacts",
+    "#Sun"
+   ],
+   "instagram": [
+    "#LightningFacts",
+    "#WeatherFacts",
+    "#Sun",
+    "#Physics"
+   ],
+   "facebook": [
+    "#LightningFacts",
+    "#WeatherFacts",
+    "#Sun"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA National Weather Service: Lightning Science. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "32 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "32 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "34 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

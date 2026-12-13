@@ -1,0 +1,101 @@
+{
+ "id": "060-bamboo-growth",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "This Plant Can Grow Almost a Meter a Day",
+  "description": "Certain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Bamboo #PlantFacts #Nature #Grass\n\nSources:\nGuinness World Records: Fastest growing plant\nFarrelly, The Book of Bamboo (1984)",
+  "tags": [
+   "bamboo",
+   "plant facts",
+   "nature",
+   "grass",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "This Plant Can Grow Almost a Meter a Day 🤯\n\nCertain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bamboo #PlantFacts #Nature #Grass #ScienceFacts #DidYouKnow",
+  "facebook": "This Plant Can Grow Almost a Meter a Day\n\nCertain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nHad you heard this before? Which bamboo fact should we cover next?\n\n#Bamboo #PlantFacts #Nature"
+ },
+ "optimized": {
+  "title": "This Plant Can Grow Almost a Meter a Day",
+  "hook": "Some bamboo can grow almost a meter in a single day.",
+  "instagram": "This Plant Can Grow Almost a Meter a Day 🤯\n\nCertain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bamboo #PlantFacts #Nature #Grass #ScienceFacts #DidYouKnow",
+  "facebook": "This Plant Can Grow Almost a Meter a Day\n\nCertain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nHad you heard this before? Which bamboo fact should we cover next?\n\n#Bamboo #PlantFacts #Nature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Bamboo",
+    "#PlantFacts",
+    "#Nature"
+   ],
+   "instagram": [
+    "#Bamboo",
+    "#PlantFacts",
+    "#Nature",
+    "#Grass"
+   ],
+   "facebook": [
+    "#Bamboo",
+    "#PlantFacts",
+    "#Nature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Guinness World Records: Fastest growing plant. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "40 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "40 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "42 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

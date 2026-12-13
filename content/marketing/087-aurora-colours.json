@@ -1,0 +1,99 @@
+{
+ "id": "087-aurora-colours",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Why Auroras Glow Green and Red",
+  "description": "NASA and NOAA Space Weather Prediction Center: auroras form when energetic particles guided by Earth's magnetic field excite atmospheric gases. Atomic oxygen gives green (about 100-300 km altitude) and red (above about 300 km); nitrogen gives blue and purple.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Aurora #NorthernLights #SpaceWeather #ScienceFacts\n\nSources:\nNOAA Space Weather Prediction Center: Aurora\nNASA: Auroras",
+  "tags": [
+   "aurora",
+   "northern lights",
+   "space weather",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Why Auroras Glow Green and Red 🤯\n\nNASA and NOAA Space Weather Prediction Center: auroras form when energetic particles guided by Earth's magnetic field excite atmospheric gases. Atomic oxygen gives green (about 100-300 km altitude) and red (above about 300 km); nitrogen gives blue and purple.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Aurora #NorthernLights #SpaceWeather #ScienceFacts #DidYouKnow",
+  "facebook": "Why Auroras Glow Green and Red\n\nNASA and NOAA Space Weather Prediction Center: auroras form when energetic particles guided by Earth's magnetic field excite atmospheric gases. Atomic oxygen gives green (about 100-300 km altitude) and red (above about 300 km); nitrogen gives blue and purple.\n\nHad you heard this before? Which aurora fact should we cover next?\n\n#Aurora #NorthernLights #SpaceWeather"
+ },
+ "optimized": {
+  "title": "Why Auroras Glow Green and Red",
+  "hook": "The green in the northern lights is oxygen.",
+  "instagram": "Why Auroras Glow Green and Red 🤯\n\nNASA and NOAA Space Weather Prediction Center: auroras form when energetic particles guided by Earth's magnetic field excite atmospheric gases. Atomic oxygen gives green (about 100-300 km altitude) and red (above about 300 km); nitrogen gives blue and purple.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Aurora #NorthernLights #SpaceWeather #ScienceFacts #DidYouKnow",
+  "facebook": "Why Auroras Glow Green and Red\n\nNASA and NOAA Space Weather Prediction Center: auroras form when energetic particles guided by Earth's magnetic field excite atmospheric gases. Atomic oxygen gives green (about 100-300 km altitude) and red (above about 300 km); nitrogen gives blue and purple.\n\nHad you heard this before? Which aurora fact should we cover next?\n\n#Aurora #NorthernLights #SpaceWeather",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Aurora",
+    "#NorthernLights",
+    "#SpaceWeather"
+   ],
+   "instagram": [
+    "#Aurora",
+    "#NorthernLights",
+    "#SpaceWeather"
+   ],
+   "facebook": [
+    "#Aurora",
+    "#NorthernLights",
+    "#SpaceWeather"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Space Weather Prediction Center: Aurora. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "30 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "30 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "32 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

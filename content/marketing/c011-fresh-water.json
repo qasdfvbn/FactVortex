@@ -1,0 +1,100 @@
+{
+ "id": "c011-fresh-water",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Only About 2.5 Percent of Earth's Water Is Fresh",
+  "description": "USGS, Where is Earth's water? (data: Shiklomanov 1993): about 97.5 percent of Earth's water is saline and 2.5 percent fresh; of the fresh water, about 68.7 percent is in ice caps and glaciers, 30.1 percent is groundwater, and about 1.2 percent is surface and other fresh water (lakes, rivers, soil moisture, atmosphere).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Water #Ocean #ScienceFacts\n\nSources:\nUSGS Water Science School, Where is Earth's water? (Shiklomanov, 1993)",
+  "tags": [
+   "earth",
+   "water",
+   "ocean",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Only About 2.5 Percent of Earth's Water Is Fresh 🤯\n\nUSGS, Where is Earth's water? (data: Shiklomanov 1993): about 97.5 percent of Earth's water is saline and 2.5 percent fresh; of the fresh water, about 68.7 percent is in ice caps and glaciers, 30.1 percent is groundwater, and about 1.2 percent is surface and…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Water #Ocean #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Only About 2.5 Percent of Earth's Water Is Fresh\n\nUSGS, Where is Earth's water? (data: Shiklomanov 1993): about 97.5 percent of Earth's water is saline and 2.5 percent fresh; of the fresh water, about 68.7 percent is in ice caps and glaciers, 30.1 percent is groundwater, and about 1.2 percent is surface and other fresh water (lakes, rivers, soil moisture, atmosphere).\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Water #Ocean"
+ },
+ "optimized": {
+  "title": "Only About 2.5 Percent of Earth's Water Is Fresh",
+  "hook": "Only about 2.5 percent of all the water on Earth is fresh.",
+  "instagram": "Only About 2.5 Percent of Earth's Water Is Fresh 🤯\n\nUSGS, Where is Earth's water? (data: Shiklomanov 1993): about 97.5 percent of Earth's water is saline and 2.5 percent fresh; of the fresh water, about 68.7 percent is in ice caps and glaciers, 30.1 percent is groundwater, and about 1.2 percent is surface and…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Water #Ocean #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Only About 2.5 Percent of Earth's Water Is Fresh\n\nUSGS, Where is Earth's water? (data: Shiklomanov 1993): about 97.5 percent of Earth's water is saline and 2.5 percent fresh; of the fresh water, about 68.7 percent is in ice caps and glaciers, 30.1 percent is groundwater, and about 1.2 percent is surface and other fresh water (lakes, rivers, soil moisture, atmosphere).\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Water #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Water",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Water",
+    "#Ocean",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Water",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS Water Science School. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "48 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "48 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "50 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

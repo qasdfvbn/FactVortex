@@ -1,0 +1,100 @@
+{
+ "id": "c024-how-submarines-dive",
+ "format": "creative",
+ "style": "whiteboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "A Submarine Sinks by Letting the Sea In",
+  "description": "A submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control buoyancy with a gas-filled swim bladder.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #Ocean #Technology #ScienceFacts\n\nSources:\nEncyclopaedia Britannica, Submarine (ballast and trim tanks)\nEncyclopaedia Britannica, Swim bladder\nScience Learning Hub (University of Waikato), Buoyancy and submarines",
+  "tags": [
+   "physics",
+   "ocean",
+   "technology",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "A Submarine Sinks by Letting the Sea In 🤯\n\nA submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Ocean #Technology #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "A Submarine Sinks by Letting the Sea In\n\nA submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control buoyancy with a gas-filled swim bladder.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Ocean #Technology"
+ },
+ "optimized": {
+  "title": "A Submarine Sinks by Letting the Sea In",
+  "hook": "A submarine sinks by letting the sea in.",
+  "instagram": "A Submarine Sinks by Letting the Sea In 🤯\n\nA submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Ocean #Technology #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "A Submarine Sinks by Letting the Sea In\n\nA submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control buoyancy with a gas-filled swim bladder.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Ocean #Technology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Ocean",
+    "#Technology"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Ocean",
+    "#Technology",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Ocean",
+    "#Technology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Encyclopaedia Britannica. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

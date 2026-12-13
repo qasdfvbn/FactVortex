@@ -1,0 +1,100 @@
+{
+ "id": "c042-atoms-empty-space",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Atoms Are Almost Entirely Empty Space",
+  "description": "Encyclopaedia Britannica: atoms are about 10^-10 m across, while nuclei are about 10^-15 to 10^-14 m, so an atom is roughly 10,000 to 100,000 times wider than its nucleus; protons and neutrons are about 1,836 times heavier than electrons, so the nucleus holds more than 99.9 percent of the mass. Electric repulsion between electrons (and the Pauli exclusion principle) keeps solid objects from passing through each other.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #Atoms #ScienceFacts #Chemistry\n\nSources:\nEncyclopaedia Britannica, Atom (size of atoms and nuclei)\nCERN, The structure of the atom",
+  "tags": [
+   "physics",
+   "atoms",
+   "science facts",
+   "chemistry",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Atoms Are Almost Entirely Empty Space 🤯\n\nEncyclopaedia Britannica: atoms are about 10^-10 m across, while nuclei are about 10^-15 to 10^-14 m, so an atom is roughly 10,000 to 100,000 times wider than its nucleus; protons and neutrons are about 1,836 times heavier than electrons, so the nucleus holds…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Atoms #Chemistry #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Atoms Are Almost Entirely Empty Space\n\nEncyclopaedia Britannica: atoms are about 10^-10 m across, while nuclei are about 10^-15 to 10^-14 m, so an atom is roughly 10,000 to 100,000 times wider than its nucleus; protons and neutrons are about 1,836 times heavier than electrons, so the nucleus holds more than 99.9 percent of the mass. Electric repulsion between electrons (and the Pauli exclusion principle) keeps solid objects from…\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Atoms #Chemistry"
+ },
+ "optimized": {
+  "title": "Atoms Are Almost Entirely Empty Space",
+  "hook": "Atoms are almost entirely empty space.",
+  "instagram": "Atoms Are Almost Entirely Empty Space 🤯\n\nEncyclopaedia Britannica: atoms are about 10^-10 m across, while nuclei are about 10^-15 to 10^-14 m, so an atom is roughly 10,000 to 100,000 times wider than its nucleus; protons and neutrons are about 1,836 times heavier than electrons, so the nucleus holds…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Atoms #Chemistry #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Atoms Are Almost Entirely Empty Space\n\nEncyclopaedia Britannica: atoms are about 10^-10 m across, while nuclei are about 10^-15 to 10^-14 m, so an atom is roughly 10,000 to 100,000 times wider than its nucleus; protons and neutrons are about 1,836 times heavier than electrons, so the nucleus holds more than 99.9 percent of the mass. Electric repulsion between electrons (and the Pauli exclusion principle) keeps solid objects from…\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Atoms #Chemistry",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Atoms",
+    "#Chemistry"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Atoms",
+    "#Chemistry",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Atoms",
+    "#Chemistry"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Encyclopaedia Britannica. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

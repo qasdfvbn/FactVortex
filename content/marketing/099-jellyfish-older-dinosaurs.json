@@ -1,0 +1,102 @@
+{
+ "id": "099-jellyfish-older-dinosaurs",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Jellyfish Are Older Than Dinosaurs",
+  "description": "Burgessomedusa phasmiformis from the Burgess Shale (about 505 million years old) is the oldest known swimming jellyfish (Moon et al., 2023). The earliest dinosaurs date to about 230 million years ago. Jellyfish bodies are about 95% water.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Jellyfish #Ocean #MarineLife #Dinosaurs\n\nSources:\nMoon et al. (2023) Cambrian origin of the medusozoan jellyfish life cycle (Burgessomedusa phasmiformis), Proceedings of the Royal Society B 290\nSmithsonian Ocean: jellyfish and comb jellies\nNatural History Museum (London): when did dinosaurs live",
+  "tags": [
+   "jellyfish",
+   "ocean",
+   "marine life",
+   "dinosaurs",
+   "animals",
+   "animal facts",
+   "shorts"
+  ],
+  "instagram": "Jellyfish Are Older Than Dinosaurs 🤯\n\nBurgessomedusa phasmiformis from the Burgess Shale (about 505 million years old) is the oldest known swimming jellyfish (Moon et al., 2023). The earliest dinosaurs date to about 230 million years ago.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Jellyfish #Ocean #MarineLife #Dinosaurs #Animals #AnimalFacts",
+  "facebook": "Jellyfish Are Older Than Dinosaurs\n\nBurgessomedusa phasmiformis from the Burgess Shale (about 505 million years old) is the oldest known swimming jellyfish (Moon et al., 2023). The earliest dinosaurs date to about 230 million years ago. Jellyfish bodies are about 95% water.\n\nHad you heard this before? Which jellyfish fact should we cover next?\n\n#Jellyfish #Ocean #MarineLife"
+ },
+ "optimized": {
+  "title": "Jellyfish Are Older Than Dinosaurs",
+  "hook": "Jellyfish were drifting through the oceans long before the first dinosaurs.",
+  "instagram": "Jellyfish Are Older Than Dinosaurs 🤯\n\nBurgessomedusa phasmiformis from the Burgess Shale (about 505 million years old) is the oldest known swimming jellyfish (Moon et al., 2023). The earliest dinosaurs date to about 230 million years ago.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Jellyfish #Ocean #MarineLife #Dinosaurs #Animals #AnimalFacts",
+  "facebook": "Jellyfish Are Older Than Dinosaurs\n\nBurgessomedusa phasmiformis from the Burgess Shale (about 505 million years old) is the oldest known swimming jellyfish (Moon et al., 2023). The earliest dinosaurs date to about 230 million years ago. Jellyfish bodies are about 95% water.\n\nHad you heard this before? Which jellyfish fact should we cover next?\n\n#Jellyfish #Ocean #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Jellyfish",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#Jellyfish",
+    "#Ocean",
+    "#MarineLife",
+    "#Dinosaurs",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Jellyfish",
+    "#Ocean",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Moon et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

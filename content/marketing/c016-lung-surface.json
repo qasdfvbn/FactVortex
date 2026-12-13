@@ -1,0 +1,101 @@
+{
+ "id": "c016-lung-surface",
+ "format": "creative",
+ "style": "whiteboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Lungs Hide About 480 Million Tiny Air Sacs",
+  "description": "Ochs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs. Encyclopaedia Britannica: the total alveolar surface is roughly 70 square metres (estimates range from about 50 to 75). Capillaries around each alveolus exchange oxygen and carbon dioxide.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Lungs #Anatomy #Health\n\nSources:\nOchs M. et al. (2004), The number of alveoli in the human lung, American Journal of Respiratory and Critical Care Medicine 169\nEncyclopaedia Britannica, Alveolus / Lung (surface area about 70 square metres)",
+  "tags": [
+   "human body",
+   "lungs",
+   "anatomy",
+   "health",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Your Lungs Hide About 480 Million Tiny Air Sacs 🤯\n\nOchs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Lungs #Anatomy #Health #ScienceExplained #ScienceFacts",
+  "facebook": "Your Lungs Hide About 480 Million Tiny Air Sacs\n\nOchs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs. Encyclopaedia Britannica: the total alveolar surface is roughly 70 square metres (estimates range from about 50 to 75).\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Lungs #Anatomy"
+ },
+ "optimized": {
+  "title": "Your Lungs Hide About 480 Million Tiny Air Sacs",
+  "hook": "Your lungs contain about 480 million tiny air sacs.",
+  "instagram": "Your Lungs Hide About 480 Million Tiny Air Sacs 🤯\n\nOchs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Lungs #Anatomy #Health #ScienceExplained #ScienceFacts",
+  "facebook": "Your Lungs Hide About 480 Million Tiny Air Sacs\n\nOchs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs. Encyclopaedia Britannica: the total alveolar surface is roughly 70 square metres (estimates range from about 50 to 75).\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Lungs #Anatomy",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Lungs",
+    "#Anatomy"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Lungs",
+    "#Anatomy",
+    "#Health",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Lungs",
+    "#Anatomy"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Ochs M. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "47 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "47 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "49 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

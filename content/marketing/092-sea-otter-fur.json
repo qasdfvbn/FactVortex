@@ -1,0 +1,102 @@
+{
+ "id": "092-sea-otter-fur",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Sea Otters Have the Densest Fur of Any Animal",
+  "description": "Sea otter fur has up to about one million hairs per square inch (about 155,000 per square centimetre), the densest of any animal. Sea otters lack blubber and rely on air trapped in their fur, and eat roughly 20-25% of their body weight per day.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #SeaOtter #Ocean #MarineLife #Animals\n\nSources:\nMonterey Bay Aquarium: Sea otter (montereybayaquarium.org)\nNOAA Fisheries: Sea otter\nU.S. Fish & Wildlife Service: Southern sea otter",
+  "tags": [
+   "sea otter",
+   "ocean",
+   "marine life",
+   "animals",
+   "animal facts",
+   "wildlife",
+   "shorts"
+  ],
+  "instagram": "Sea Otters Have the Densest Fur of Any Animal 🤯\n\nSea otter fur has up to about one million hairs per square inch (about 155,000 per square centimetre), the densest of any animal. Sea otters lack blubber and rely on air trapped in their fur, and eat roughly 20-25% of their body weight per day.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SeaOtter #Ocean #MarineLife #Animals #AnimalFacts #Wildlife",
+  "facebook": "Sea Otters Have the Densest Fur of Any Animal\n\nSea otter fur has up to about one million hairs per square inch (about 155,000 per square centimetre), the densest of any animal. Sea otters lack blubber and rely on air trapped in their fur, and eat roughly 20-25% of their body weight per day.\n\nHad you heard this before? Which sea otter fact should we cover next?\n\n#SeaOtter #Ocean #MarineLife"
+ },
+ "optimized": {
+  "title": "Sea Otters Have the Densest Fur of Any Animal",
+  "hook": "Sea otters have the densest fur of any animal on Earth.",
+  "instagram": "Sea Otters Have the Densest Fur of Any Animal 🤯\n\nSea otter fur has up to about one million hairs per square inch (about 155,000 per square centimetre), the densest of any animal. Sea otters lack blubber and rely on air trapped in their fur, and eat roughly 20-25% of their body weight per day.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SeaOtter #Ocean #MarineLife #Animals #AnimalFacts #Wildlife",
+  "facebook": "Sea Otters Have the Densest Fur of Any Animal\n\nSea otter fur has up to about one million hairs per square inch (about 155,000 per square centimetre), the densest of any animal. Sea otters lack blubber and rely on air trapped in their fur, and eat roughly 20-25% of their body weight per day.\n\nHad you heard this before? Which sea otter fact should we cover next?\n\n#SeaOtter #Ocean #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SeaOtter",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#SeaOtter",
+    "#Ocean",
+    "#MarineLife",
+    "#Animals",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#SeaOtter",
+    "#Ocean",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Monterey Bay Aquarium: Sea otter. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "45 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "45 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "47 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

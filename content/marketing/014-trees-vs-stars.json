@@ -1,0 +1,101 @@
+{
+ "id": "014-trees-vs-stars",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
+  "description": "A 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #TreeFacts #SpaceFacts #Nature #MilkyWay\n\nSources:\nCrowther et al., Nature (2015)\nNASA: Milky Way",
+  "tags": [
+   "tree facts",
+   "space facts",
+   "nature",
+   "milky way",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "There Are More Trees on Earth Than Stars in Our Galaxy 🤯\n\nA 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#TreeFacts #SpaceFacts #Nature #MilkyWay #ScienceFacts #DidYouKnow",
+  "facebook": "There Are More Trees on Earth Than Stars in Our Galaxy\n\nA 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nHad you heard this before? Which tree fact should we cover next?\n\n#TreeFacts #SpaceFacts #Nature"
+ },
+ "optimized": {
+  "title": "There Are More Trees on Earth Than Stars in Our Galaxy",
+  "hook": "There are more trees on Earth than stars in the Milky Way.",
+  "instagram": "There Are More Trees on Earth Than Stars in Our Galaxy 🤯\n\nA 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#TreeFacts #SpaceFacts #Nature #MilkyWay #ScienceFacts #DidYouKnow",
+  "facebook": "There Are More Trees on Earth Than Stars in Our Galaxy\n\nA 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nHad you heard this before? Which tree fact should we cover next?\n\n#TreeFacts #SpaceFacts #Nature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#TreeFacts",
+    "#SpaceFacts",
+    "#Nature"
+   ],
+   "instagram": [
+    "#TreeFacts",
+    "#SpaceFacts",
+    "#Nature",
+    "#MilkyWay"
+   ],
+   "facebook": [
+    "#TreeFacts",
+    "#SpaceFacts",
+    "#Nature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Crowther et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "54 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "54 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "56 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

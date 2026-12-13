@@ -1,0 +1,101 @@
+{
+ "id": "042-electric-eel",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Fish That Makes Its Own Electricity",
+  "description": "An electric eel is basically a swimming battery.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Fish #That #Makes #Electricity\n\nSources:\nde Santana et al. (2019), Nature Communications: Electrophorus voltai, 860 V; Smithsonian National Zoo",
+  "tags": [
+   "fish",
+   "that",
+   "makes",
+   "electricity",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "A Fish That Makes Its Own Electricity 🤯\n\nAn electric eel is basically a swimming battery.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fish #That #Makes #Electricity #ScienceFacts #DidYouKnow",
+  "facebook": "A Fish That Makes Its Own Electricity\n\nAn electric eel is basically a swimming battery.\n\nHad you heard this before? Which fish fact should we cover next?\n\n#Fish #That #Makes"
+ },
+ "optimized": {
+  "title": "A Fish That Makes Its Own Electricity",
+  "hook": "An electric eel is basically a swimming battery.",
+  "instagram": "A Fish That Makes Its Own Electricity 🤯\n\nAn electric eel is basically a swimming battery.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fish #That #Makes #Electricity #ScienceFacts #DidYouKnow",
+  "facebook": "A Fish That Makes Its Own Electricity\n\nAn electric eel is basically a swimming battery.\n\nHad you heard this before? Which fish fact should we cover next?\n\n#Fish #That #Makes",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Fish",
+    "#That",
+    "#Makes"
+   ],
+   "instagram": [
+    "#Fish",
+    "#That",
+    "#Makes",
+    "#Electricity"
+   ],
+   "facebook": [
+    "#Fish",
+    "#That",
+    "#Makes"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: de Santana et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

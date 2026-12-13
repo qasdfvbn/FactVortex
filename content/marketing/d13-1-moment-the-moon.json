@@ -1,0 +1,107 @@
+{
+ "id": "d13-1-moment-the-moon",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Look at the Moon Through Binoculars, and You Can See Its Scars",
+  "description": "Look at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\nThe largest, the South Pole-Aitken basin, is about two and a half thousand kilometres wide, one of the biggest known impact craters in the solar system.\n\n#Moon #TheMoon #FarSideOfTheMoon #Apollo #Documentary #FactVortex #Shorts\n\nSources:\nNASA Science: Moon facts, formation, temperature, water, moonquakes (science.nasa.gov/moon)\nNASA: Apollo program, Apollo 11 mission overview, lunar sample collection (nasa.gov)\nCanup & Asphaug (2001) Origin of the Moon in a giant impact near the end of the Earth's formation, Nature 412\nNASA Lunar Reconnaissance Orbiter (LRO) and LCROSS (2009) water ice results; Colaprete et al. (2010) Detection of water in the LCROSS ejecta plume, Science 330\nHonniball et al. (2021) Molecular water detected on the sunlit Moon by SOFIA, Nature Astronomy 5\nLuna 3 (1959) first images of the lunar far side; CNSA Chang'e 4 (2019) first far-side landing; Chang'e 6 (2024) first far-side sample return",
+  "tags": [
+   "moon",
+   "the moon",
+   "far side of the moon",
+   "apollo",
+   "apollo 11",
+   "nasa",
+   "space",
+   "astronomy",
+   "lunar",
+   "artemis",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Look at the Moon Through Binoculars, and You Can See Its Scars 🤯\n\nLook at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Moon #TheMoon #FarSideOfTheMoon #Apollo #Apollo11 #Nasa",
+  "facebook": "Look at the Moon Through Binoculars, and You Can See Its Scars\n\nLook at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\n#Moon #TheMoon #FarSideOfTheMoon\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Look at the Moon Through Binoculars, and You Can See Its Scars",
+  "hook": "Look at the Moon through binoculars, and you can see its scars.",
+  "instagram": "Look at the Moon Through Binoculars, and You Can See Its Scars 🤯\n\nLook at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Moon #TheMoon #FarSideOfTheMoon #Apollo #Apollo11 #Nasa",
+  "facebook": "Look at the Moon Through Binoculars, and You Can See Its Scars\n\nLook at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\n#Moon #TheMoon #FarSideOfTheMoon\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Moon",
+    "#TheMoon",
+    "#FarSideOfTheMoon"
+   ],
+   "instagram": [
+    "#Moon",
+    "#TheMoon",
+    "#FarSideOfTheMoon",
+    "#Apollo",
+    "#Apollo11"
+   ],
+   "facebook": [
+    "#Moon",
+    "#TheMoon",
+    "#FarSideOfTheMoon"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science: Moon facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "62 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "62 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "64 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

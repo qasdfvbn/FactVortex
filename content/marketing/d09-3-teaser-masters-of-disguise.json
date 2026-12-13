@@ -1,0 +1,107 @@
+{
+ "id": "d09-3-teaser-masters-of-disguise",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Masters of Disguise | Documentary Teaser",
+  "description": "Colour-changing cuttlefish, insects that look exactly like sticks and leaves, frogs you can see straight through.\n\nOn land, the tawny frogmouth of Australia does the same in the trees.\n\n#Cuttlefish #StickInsect #LeafInsect #GlassFrog #Documentary #FactVortex #Shorts\n\nSources:\nStevens & Merilaita (2009) Animal camouflage: current issues and new perspectives, Philosophical Transactions of the Royal Society B 364\nTeyssier et al. (2015) Photonic crystals cause active colour change in chameleons, Nature Communications 6\nHanlon (2007) Cephalopod dynamic camouflage, Current Biology 17; Marshall & Messenger (1996) Colour-blind camouflage, Nature 382\nNorman, Finn & Tregenza (2001) Dynamic mimicry in an Indo-Malayan octopus, Proceedings of the Royal Society B 268\nO'Hanlon et al. (2014) Pollinator deception in the orchid mantis, The American Naturalist 183\nCaro et al. (2019) Benefits of zebra stripes: behaviour of tabanid flies around zebras and horses, PLoS ONE 14",
+  "tags": [
+   "cuttlefish",
+   "stick insect",
+   "leaf insect",
+   "glass frog",
+   "camouflage",
+   "animal camouflage",
+   "chameleon",
+   "octopus",
+   "orchid mantis",
+   "flounder",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Masters of Disguise | Documentary Teaser 🤯\n\nColour-changing cuttlefish, insects that look exactly like sticks and leaves, frogs you can see straight through.\n\n🎬 Watch the full documentary “Masters of Disguise” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Cuttlefish #StickInsect #LeafInsect #GlassFrog #Camouflage #AnimalCamouflage",
+  "facebook": "Masters of Disguise | Documentary Teaser\n\nColour-changing cuttlefish, insects that look exactly like sticks and leaves, frogs you can see straight through.\n\n#Cuttlefish #StickInsect #LeafInsect\n\n🎬 Watch the full documentary “Masters of Disguise” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Masters of Disguise | Documentary Teaser",
+  "hook": "In nature, being seen can mean being eaten.",
+  "instagram": "Masters of Disguise | Documentary Teaser 🤯\n\nColour-changing cuttlefish, insects that look exactly like sticks and leaves, frogs you can see straight through.\n\n🎬 Watch the full documentary “Masters of Disguise” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Cuttlefish #StickInsect #LeafInsect #GlassFrog #Camouflage #AnimalCamouflage",
+  "facebook": "Masters of Disguise | Documentary Teaser\n\nColour-changing cuttlefish, insects that look exactly like sticks and leaves, frogs you can see straight through.\n\n#Cuttlefish #StickInsect #LeafInsect\n\n🎬 Watch the full documentary “Masters of Disguise” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Cuttlefish",
+    "#StickInsect",
+    "#LeafInsect"
+   ],
+   "instagram": [
+    "#Cuttlefish",
+    "#StickInsect",
+    "#LeafInsect",
+    "#GlassFrog",
+    "#Camouflage"
+   ],
+   "facebook": [
+    "#Cuttlefish",
+    "#StickInsect",
+    "#LeafInsect"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Stevens & Merilaita. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "40 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "40 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "42 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

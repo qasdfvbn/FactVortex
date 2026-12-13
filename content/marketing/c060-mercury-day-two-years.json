@@ -1,0 +1,101 @@
+{
+ "id": "c060-mercury-day-two-years",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "On Mercury, One Day Lasts 2 Years",
+  "description": "NASA: Mercury orbits the Sun every 88 Earth days and rotates once every 58.6 days (3 rotations per 2 orbits), so a solar day, sunrise to sunrise, lasts 176 Earth days, two Mercury years; near perihelion an observer at some longitudes would see the Sun rise, stop, reverse and rise again.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Planets #Mercury #SolarSystem\n\nSources:\nNASA Science, Mercury: Facts (88-day year, 58.6-day rotation, 176-day solar day)\nNASA Solar System Exploration, Mercury in depth",
+  "tags": [
+   "space",
+   "planets",
+   "mercury",
+   "solar system",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "On Mercury, One Day Lasts 2 Years 🤯\n\nNASA: Mercury orbits the Sun every 88 Earth days and rotates once every 58.6 days (3 rotations per 2 orbits), so a solar day, sunrise to sunrise, lasts 176 Earth days, two Mercury years; near perihelion an observer at some longitudes would see the Sun rise,…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Planets #Mercury #SolarSystem #ScienceExplained #ScienceFacts",
+  "facebook": "On Mercury, One Day Lasts 2 Years\n\nNASA: Mercury orbits the Sun every 88 Earth days and rotates once every 58.6 days (3 rotations per 2 orbits), so a solar day, sunrise to sunrise, lasts 176 Earth days, two Mercury years; near perihelion an observer at some longitudes would see the Sun rise, stop, reverse and rise again.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Planets #Mercury"
+ },
+ "optimized": {
+  "title": "On Mercury, One Day Lasts 2 Years",
+  "hook": "On Mercury, one day lasts 2 years.",
+  "instagram": "On Mercury, One Day Lasts 2 Years 🤯\n\nNASA: Mercury orbits the Sun every 88 Earth days and rotates once every 58.6 days (3 rotations per 2 orbits), so a solar day, sunrise to sunrise, lasts 176 Earth days, two Mercury years; near perihelion an observer at some longitudes would see the Sun rise,…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Planets #Mercury #SolarSystem #ScienceExplained #ScienceFacts",
+  "facebook": "On Mercury, One Day Lasts 2 Years\n\nNASA: Mercury orbits the Sun every 88 Earth days and rotates once every 58.6 days (3 rotations per 2 orbits), so a solar day, sunrise to sunrise, lasts 176 Earth days, two Mercury years; near perihelion an observer at some longitudes would see the Sun rise, stop, reverse and rise again.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Planets #Mercury",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Planets",
+    "#Mercury"
+   ],
+   "instagram": [
+    "#Space",
+    "#Planets",
+    "#Mercury",
+    "#SolarSystem",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Planets",
+    "#Mercury"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

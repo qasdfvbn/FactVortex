@@ -1,0 +1,102 @@
+{
+ "id": "095-ostrich-eye-brain",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "An Ostrich's Eye Is Bigger Than Its Brain",
+  "description": "Full documentary: Kings of the Savanna: How Africa's Predators Really Hunt → https://youtu.be/X-HKS5LLkxg\n\nOstrich eyes are about 5 cm in diameter, the largest of any land vertebrate and larger than the ostrich's brain. Ostriches can run at about 70 km/h and are the largest living birds.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Ostrich #Birds #Africa #Animals\n\nSources:\nSan Diego Zoo Wildlife Alliance: Ostrich (animals.sandiegozoo.org)\nEncyclopaedia Britannica: Ostrich",
+  "tags": [
+   "ostrich",
+   "birds",
+   "africa",
+   "animals",
+   "animal facts",
+   "wildlife",
+   "shorts"
+  ],
+  "instagram": "An Ostrich's Eye Is Bigger Than Its Brain 🤯\n\nOstrich eyes are about 5 cm in diameter, the largest of any land vertebrate and larger than the ostrich's brain. Ostriches can run at about 70 km/h and are the largest living birds.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ostrich #Birds #Africa #Animals #AnimalFacts #Wildlife",
+  "facebook": "An Ostrich's Eye Is Bigger Than Its Brain\n\nOstrich eyes are about 5 cm in diameter, the largest of any land vertebrate and larger than the ostrich's brain. Ostriches can run at about 70 km/h and are the largest living birds.\n\nHad you heard this before? Which ostrich fact should we cover next?\n\n#Ostrich #Birds #Africa"
+ },
+ "optimized": {
+  "title": "An Ostrich's Eye Is Bigger Than Its Brain",
+  "hook": "An ostrich's eye is bigger than its brain.",
+  "instagram": "An Ostrich's Eye Is Bigger Than Its Brain 🤯\n\nOstrich eyes are about 5 cm in diameter, the largest of any land vertebrate and larger than the ostrich's brain. Ostriches can run at about 70 km/h and are the largest living birds.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ostrich #Birds #Africa #Animals #AnimalFacts #Wildlife",
+  "facebook": "An Ostrich's Eye Is Bigger Than Its Brain\n\nOstrich eyes are about 5 cm in diameter, the largest of any land vertebrate and larger than the ostrich's brain. Ostriches can run at about 70 km/h and are the largest living birds.\n\nHad you heard this before? Which ostrich fact should we cover next?\n\n#Ostrich #Birds #Africa",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ostrich",
+    "#Birds",
+    "#Africa"
+   ],
+   "instagram": [
+    "#Ostrich",
+    "#Birds",
+    "#Africa",
+    "#Animals",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Ostrich",
+    "#Birds",
+    "#Africa"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: San Diego Zoo Wildlife Alliance: Ostrich. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "41 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "41 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "43 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

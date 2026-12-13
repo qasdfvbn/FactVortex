@@ -1,0 +1,100 @@
+{
+ "id": "158-bombardier-beetle",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Beetle That Fires Boiling Spray",
+  "description": "Bombardier beetles mix hydroquinones and hydrogen peroxide with enzymes in a reaction chamber, ejecting a ~100°C spray in pulses (~500 per second) that can be aimed (Eisner; Arndt et al. 2015). Sugiura & Sato (2018) showed toads vomit swallowed beetles, which often survive.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Insects #Survival #Adaptation #Animals\n\nSources:\nArndt et al. (2015) Mechanistic origins of bombardier beetle pulse spray, Science 348\nSugiura & Sato (2018) Successful escape of bombardier beetles from predator digestive systems, Biology Letters 14",
+  "tags": [
+   "insects",
+   "survival",
+   "adaptation",
+   "animals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Beetle That Fires Boiling Spray 🤯\n\nBombardier beetles mix hydroquinones and hydrogen peroxide with enzymes in a reaction chamber, ejecting a ~100°C spray in pulses (~500 per second) that can be aimed (Eisner; Arndt et al. 2015).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Insects #Survival #Adaptation #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "The Beetle That Fires Boiling Spray\n\nBombardier beetles mix hydroquinones and hydrogen peroxide with enzymes in a reaction chamber, ejecting a ~100°C spray in pulses (~500 per second) that can be aimed (Eisner; Arndt et al. 2015). Sugiura & Sato (2018) showed toads vomit swallowed beetles, which often survive.\n\nHad you heard this before? Which insects fact should we cover next?\n\n#Insects #Survival #Adaptation"
+ },
+ "optimized": {
+  "title": "The Beetle That Fires Boiling Spray",
+  "hook": "This beetle fires a boiling chemical spray from its rear.",
+  "instagram": "The Beetle That Fires Boiling Spray 🤯\n\nBombardier beetles mix hydroquinones and hydrogen peroxide with enzymes in a reaction chamber, ejecting a ~100°C spray in pulses (~500 per second) that can be aimed (Eisner; Arndt et al. 2015).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Insects #Survival #Adaptation #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "The Beetle That Fires Boiling Spray\n\nBombardier beetles mix hydroquinones and hydrogen peroxide with enzymes in a reaction chamber, ejecting a ~100°C spray in pulses (~500 per second) that can be aimed (Eisner; Arndt et al. 2015). Sugiura & Sato (2018) showed toads vomit swallowed beetles, which often survive.\n\nHad you heard this before? Which insects fact should we cover next?\n\n#Insects #Survival #Adaptation",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Insects",
+    "#Survival",
+    "#Adaptation"
+   ],
+   "instagram": [
+    "#Insects",
+    "#Survival",
+    "#Adaptation",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Insects",
+    "#Survival",
+    "#Adaptation"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Arndt et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "35 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "35 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "37 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

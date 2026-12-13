@@ -110,6 +110,11 @@ def render_short(path: Path, kind: str):
         checks["video_shots"] = sum(x.get("kind") == "video" for x in c)
     if not ok:
         raise SystemExit(f"[prerender] {raw['id']}: checks failed, nothing stored: {checks}")
+    try:                                   # vertical cover for the stored copy (never blocks it)
+        from studio.covers import vertical
+        checks["cover"] = "PASS" if vertical(out, raw)["ok"] else "CHECK"
+    except Exception as exc:
+        print(f"[cover] skipped ({exc.__class__.__name__}: {exc})")
     return readystore.store(raw, out, kind, checks)
 
 

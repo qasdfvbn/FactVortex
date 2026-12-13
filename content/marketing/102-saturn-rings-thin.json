@@ -1,0 +1,102 @@
+{
+ "id": "102-saturn-rings-thin",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Saturn's Rings Are Thinner Than a Building",
+  "description": "NASA: Saturn's main rings extend about 282,000 km across (Earth is about 12,742 km wide) yet are typically about 10 m thick. The rings are mostly water ice; Cassini and ground observations show material falling into Saturn ('ring rain').\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Saturn #Space #Planets #Astronomy\n\nSources:\nNASA Science: Saturn's rings (science.nasa.gov)\nNASA: NASA Research Reveals Saturn is Losing its Rings at 'Worst-Case-Scenario' Rate (2018)",
+  "tags": [
+   "saturn",
+   "space",
+   "planets",
+   "astronomy",
+   "nasa",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Saturn's Rings Are Thinner Than a Building 🤯\n\nNASA: Saturn's main rings extend about 282,000 km across (Earth is about 12,742 km wide) yet are typically about 10 m thick. The rings are mostly water ice; Cassini and ground observations show material falling into Saturn ('ring rain').\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Saturn #Space #Planets #Astronomy #Nasa #ScienceFacts",
+  "facebook": "Saturn's Rings Are Thinner Than a Building\n\nNASA: Saturn's main rings extend about 282,000 km across (Earth is about 12,742 km wide) yet are typically about 10 m thick. The rings are mostly water ice; Cassini and ground observations show material falling into Saturn ('ring rain').\n\nHad you heard this before? Which saturn fact should we cover next?\n\n#Saturn #Space #Planets"
+ },
+ "optimized": {
+  "title": "Saturn's Rings Are Thinner Than a Building",
+  "hook": "Saturn's rings are 280,000 kilometres wide. And about 10 metres thick.",
+  "instagram": "Saturn's Rings Are Thinner Than a Building 🤯\n\nNASA: Saturn's main rings extend about 282,000 km across (Earth is about 12,742 km wide) yet are typically about 10 m thick. The rings are mostly water ice; Cassini and ground observations show material falling into Saturn ('ring rain').\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Saturn #Space #Planets #Astronomy #Nasa #ScienceFacts",
+  "facebook": "Saturn's Rings Are Thinner Than a Building\n\nNASA: Saturn's main rings extend about 282,000 km across (Earth is about 12,742 km wide) yet are typically about 10 m thick. The rings are mostly water ice; Cassini and ground observations show material falling into Saturn ('ring rain').\n\nHad you heard this before? Which saturn fact should we cover next?\n\n#Saturn #Space #Planets",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Saturn",
+    "#Space",
+    "#Planets"
+   ],
+   "instagram": [
+    "#Saturn",
+    "#Space",
+    "#Planets",
+    "#Astronomy",
+    "#Nasa"
+   ],
+   "facebook": [
+    "#Saturn",
+    "#Space",
+    "#Planets"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science: Saturn's rings. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "42 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "42 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "44 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

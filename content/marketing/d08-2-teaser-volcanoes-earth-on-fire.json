@@ -1,0 +1,107 @@
+{
+ "id": "d08-2-teaser-volcanoes-earth-on-fire",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Earth on Fire | Documentary Teaser",
+  "description": "Rivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\nIn 2018, the Kilauea volcano on Hawaii's Big Island poured out lava for three months.\n\n#Volcano #Lava #Eruption #Earth #Documentary #FactVortex #Shorts\n\nSources:\nUSGS Volcano Hazards Program: volcano types, lava, pyroclastic flows, Kilauea 2018, Yellowstone (usgs.gov/programs/VHP)\nSmithsonian Institution Global Volcanism Program (volcano.si.edu)\nNASA Earth Observatory: Pinatubo, Hunga Tonga-Hunga Ha'apai (earthobservatory.nasa.gov)\nSelf et al. (1996) The atmospheric impact of the 1991 Mount Pinatubo eruption, USGS / PHIVOLCS, Fire and Mud\nOppenheimer (2003) Climatic, environmental and human consequences of the largest known historic eruption: Tambora volcano (Indonesia) 1815, Progress in Physical Geography 27\nWinchester (2003) Krakatoa: The Day the World Exploded; Royal Society Krakatoa Committee report (1888)",
+  "tags": [
+   "volcano",
+   "lava",
+   "eruption",
+   "earth",
+   "hawaii",
+   "volcanoes",
+   "extreme nature",
+   "geology",
+   "natural phenomena",
+   "iceland",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Earth on Fire | Documentary Teaser 🤯\n\nRivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\n🎬 Watch the full documentary “Earth on Fire” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Volcano #Lava #Eruption #Earth #Hawaii #Volcanoes",
+  "facebook": "Earth on Fire | Documentary Teaser\n\nRivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\n#Volcano #Lava #Eruption\n\n🎬 Watch the full documentary “Earth on Fire” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Earth on Fire | Documentary Teaser",
+  "hook": "Beneath our feet, the Earth is not solid and still.",
+  "instagram": "Earth on Fire | Documentary Teaser 🤯\n\nRivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\n🎬 Watch the full documentary “Earth on Fire” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Volcano #Lava #Eruption #Earth #Hawaii #Volcanoes",
+  "facebook": "Earth on Fire | Documentary Teaser\n\nRivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\n#Volcano #Lava #Eruption\n\n🎬 Watch the full documentary “Earth on Fire” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Volcano",
+    "#Lava",
+    "#Eruption"
+   ],
+   "instagram": [
+    "#Volcano",
+    "#Lava",
+    "#Eruption",
+    "#Earth",
+    "#Hawaii"
+   ],
+   "facebook": [
+    "#Volcano",
+    "#Lava",
+    "#Eruption"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS Volcano Hazards Program: volcano types. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

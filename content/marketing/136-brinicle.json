@@ -1,0 +1,100 @@
+{
+ "id": "136-brinicle",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Brinicles: Icicles That Grow Down Into the Ocean",
+  "description": "Brinicles form when cold, dense brine rejected from growing sea ice sinks and freezes the surrounding seawater into a tube; reaching the seabed, it creates a web of ice that can trap slow-moving animals. First filmed in time-lapse for BBC Frozen Planet (2011).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Ocean #Antarctica #ExtremeNature #NaturalPhenomena",
+  "tags": [
+   "ocean",
+   "antarctica",
+   "extreme nature",
+   "natural phenomena",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Brinicles: Icicles That Grow Down Into the Ocean 🤯\n\nBrinicles form when cold, dense brine rejected from growing sea ice sinks and freezes the surrounding seawater into a tube; reaching the seabed, it creates a web of ice that can trap slow-moving animals. First filmed in time-lapse for BBC Frozen Planet (2011).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Antarctica #ExtremeNature #NaturalPhenomena #ScienceFacts #DidYouKnow",
+  "facebook": "Brinicles: Icicles That Grow Down Into the Ocean\n\nBrinicles form when cold, dense brine rejected from growing sea ice sinks and freezes the surrounding seawater into a tube; reaching the seabed, it creates a web of ice that can trap slow-moving animals. First filmed in time-lapse for BBC Frozen Planet (2011).\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Antarctica #ExtremeNature"
+ },
+ "optimized": {
+  "title": "Brinicles: Icicles That Grow Down Into the Ocean",
+  "hook": "Under Antarctic sea ice, icicles can grow down into the ocean.",
+  "instagram": "Brinicles: Icicles That Grow Down Into the Ocean 🤯\n\nBrinicles form when cold, dense brine rejected from growing sea ice sinks and freezes the surrounding seawater into a tube; reaching the seabed, it creates a web of ice that can trap slow-moving animals. First filmed in time-lapse for BBC Frozen Planet (2011).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Antarctica #ExtremeNature #NaturalPhenomena #ScienceFacts #DidYouKnow",
+  "facebook": "Brinicles: Icicles That Grow Down Into the Ocean\n\nBrinicles form when cold, dense brine rejected from growing sea ice sinks and freezes the surrounding seawater into a tube; reaching the seabed, it creates a web of ice that can trap slow-moving animals. First filmed in time-lapse for BBC Frozen Planet (2011).\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Antarctica #ExtremeNature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#Antarctica",
+    "#ExtremeNature"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#Antarctica",
+    "#ExtremeNature",
+    "#NaturalPhenomena"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#Antarctica",
+    "#ExtremeNature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Cartwright et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "48 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "48 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "50 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

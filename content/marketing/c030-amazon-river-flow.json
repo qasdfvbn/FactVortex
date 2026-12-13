@@ -1,0 +1,101 @@
+{
+ "id": "c030-amazon-river-flow",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea",
+  "description": "Encyclopaedia Britannica: the Amazon discharges on average about 209,000 cubic metres per second (1 m³ of water = 1 tonne), about one-fifth of all river water reaching the oceans; it is about 6,400 km long and no bridge crosses its main stem. The Congo averages about 41,000 m³/s and the Mississippi about 16,800 m³/s. In 1500 Vicente Yáñez Pinzón found fresh water offshore and called it Mar Dulce.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Rivers #Amazon #Nature\n\nSources:\nEncyclopaedia Britannica, Amazon River (discharge, length, Pinzón 1500)\nEncyclopaedia Britannica, Congo River\nUSGS, Mississippi River discharge",
+  "tags": [
+   "earth",
+   "rivers",
+   "amazon",
+   "nature",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea 🤯\n\nEncyclopaedia Britannica: the Amazon discharges on average about 209,000 cubic metres per second (1 m³ of water = 1 tonne), about one-fifth of all river water reaching the oceans; it is about 6,400 km long and no bridge crosses its main stem. The Congo…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Rivers #Amazon #Nature #ScienceExplained #ScienceFacts",
+  "facebook": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea\n\nEncyclopaedia Britannica: the Amazon discharges on average about 209,000 cubic metres per second (1 m³ of water = 1 tonne), about one-fifth of all river water reaching the oceans; it is about 6,400 km long and no bridge crosses its main stem. The Congo averages about 41,000 m³/s and the Mississippi about 16,800 m³/s. In 1500 Vicente Yáñez Pinzón found fresh water offshore and called it Mar Dulce.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Rivers #Amazon"
+ },
+ "optimized": {
+  "title": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea",
+  "hook": "Every second, the Amazon dumps 209,000 tonnes of water into the sea.",
+  "instagram": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea 🤯\n\nEncyclopaedia Britannica: the Amazon discharges on average about 209,000 cubic metres per second (1 m³ of water = 1 tonne), about one-fifth of all river water reaching the oceans; it is about 6,400 km long and no bridge crosses its main stem. The Congo…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Rivers #Amazon #Nature #ScienceExplained #ScienceFacts",
+  "facebook": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea\n\nEncyclopaedia Britannica: the Amazon discharges on average about 209,000 cubic metres per second (1 m³ of water = 1 tonne), about one-fifth of all river water reaching the oceans; it is about 6,400 km long and no bridge crosses its main stem. The Congo averages about 41,000 m³/s and the Mississippi about 16,800 m³/s. In 1500 Vicente Yáñez Pinzón found fresh water offshore and called it Mar Dulce.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Rivers #Amazon",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Rivers",
+    "#Amazon"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Rivers",
+    "#Amazon",
+    "#Nature",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Rivers",
+    "#Amazon"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Encyclopaedia Britannica. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "66 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "66 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "68 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

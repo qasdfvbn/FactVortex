@@ -1,0 +1,98 @@
+{
+ "id": "148-velcro-burrs",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Velcro Was Inspired by a Dog Walk",
+  "description": "George de Mestral noticed burdock burrs on his clothes and dog after a 1941 hike; under magnification he saw hooks catching loops, and developed hook-and-loop fastener, patented in the 1950s as Velcro (from velours and crochet).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Discovery #Inventions #Nature #ScienceFacts\n\nSources:\nVelcro Companies: history of George de Mestral\nEncyclopaedia Britannica: Velcro",
+  "tags": [
+   "discovery",
+   "inventions",
+   "nature",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Velcro Was Inspired by a Dog Walk 🤯\n\nGeorge de Mestral noticed burdock burrs on his clothes and dog after a 1941 hike; under magnification he saw hooks catching loops, and developed hook-and-loop fastener, patented in the 1950s as Velcro (from velours and crochet).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Discovery #Inventions #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Velcro Was Inspired by a Dog Walk\n\nGeorge de Mestral noticed burdock burrs on his clothes and dog after a 1941 hike; under magnification he saw hooks catching loops, and developed hook-and-loop fastener, patented in the 1950s as Velcro (from velours and crochet).\n\nHad you heard this before? Which discovery fact should we cover next?\n\n#Discovery #Inventions #Nature"
+ },
+ "optimized": {
+  "title": "Velcro Was Inspired by a Dog Walk",
+  "hook": "Velcro was invented after a walk with a dog.",
+  "instagram": "Velcro Was Inspired by a Dog Walk 🤯\n\nGeorge de Mestral noticed burdock burrs on his clothes and dog after a 1941 hike; under magnification he saw hooks catching loops, and developed hook-and-loop fastener, patented in the 1950s as Velcro (from velours and crochet).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Discovery #Inventions #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Velcro Was Inspired by a Dog Walk\n\nGeorge de Mestral noticed burdock burrs on his clothes and dog after a 1941 hike; under magnification he saw hooks catching loops, and developed hook-and-loop fastener, patented in the 1950s as Velcro (from velours and crochet).\n\nHad you heard this before? Which discovery fact should we cover next?\n\n#Discovery #Inventions #Nature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Discovery",
+    "#Inventions",
+    "#Nature"
+   ],
+   "instagram": [
+    "#Discovery",
+    "#Inventions",
+    "#Nature"
+   ],
+   "facebook": [
+    "#Discovery",
+    "#Inventions",
+    "#Nature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Velcro Companies: history of George de Mestral. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

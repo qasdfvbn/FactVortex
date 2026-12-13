@@ -1,0 +1,100 @@
+{
+ "id": "c004-atmosphere-layers",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Three Quarters of Earth's Air Is in Its Lowest Layer",
+  "description": "NOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the thermosphere extends to about 600 km, and the International Space Station orbits at about 400 km.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Atmosphere #Weather #ScienceFacts\n\nSources:\nNOAA National Weather Service JetStream, Layers of the Atmosphere\nNASA, International Space Station facts (orbit about 400 km)",
+  "tags": [
+   "earth",
+   "atmosphere",
+   "weather",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Three Quarters of Earth's Air Is in Its Lowest Layer 🤯\n\nNOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Atmosphere #Weather #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Three Quarters of Earth's Air Is in Its Lowest Layer\n\nNOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the thermosphere extends to about 600 km, and the International Space Station orbits at about 400 km.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Atmosphere #Weather"
+ },
+ "optimized": {
+  "title": "75% of Earth's air is in its lowest layer",
+  "hook": "75% of Earth's air is in its lowest layer.",
+  "instagram": "75% of Earth's air is in its lowest layer 🤯\n\nNOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Atmosphere #Weather #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "75% of Earth's air is in its lowest layer\n\nNOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the thermosphere extends to about 600 km, and the International Space Station orbits at about 400 km.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Atmosphere #Weather",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Atmosphere",
+    "#Weather"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Atmosphere",
+    "#Weather",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Atmosphere",
+    "#Weather"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA National Weather Service JetStream. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "41 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "41 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "43 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

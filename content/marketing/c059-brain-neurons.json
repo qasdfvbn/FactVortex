@@ -1,0 +1,101 @@
+{
+ "id": "c059-brain-neurons",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "Most of Your Brain Cells Are in the Small Part at the Back",
+  "description": "Azevedo et al. (2009, Journal of Comparative Neurology): the human brain has about 86 billion neurons, about 69 billion (80 percent) in the cerebellum and about 16 billion (19 percent) in the cerebral cortex, under 1 billion in the rest. Synapse numbers are commonly estimated at around 100 trillion. The cerebellum coordinates movement and balance.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Brain #Anatomy #Biology\n\nSources:\nAzevedo F. A. C. et al. (2009), Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513\nEncyclopaedia Britannica, Cerebellum",
+  "tags": [
+   "human body",
+   "brain",
+   "anatomy",
+   "biology",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Most of Your Brain Cells Are in the Small Part at the Back 🤯\n\nAzevedo et al. (2009, Journal of Comparative Neurology): the human brain has about 86 billion neurons, about 69 billion (80 percent) in the cerebellum and about 16 billion (19 percent) in the cerebral cortex, under 1 billion in the rest.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Brain #Anatomy #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Most of Your Brain Cells Are in the Small Part at the Back\n\nAzevedo et al. (2009, Journal of Comparative Neurology): the human brain has about 86 billion neurons, about 69 billion (80 percent) in the cerebellum and about 16 billion (19 percent) in the cerebral cortex, under 1 billion in the rest. Synapse numbers are commonly estimated at around 100 trillion.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Brain #Anatomy"
+ },
+ "optimized": {
+  "title": "Your brain has about 86 billion neurons",
+  "hook": "Your brain has about 86 billion neurons.",
+  "instagram": "Your brain has about 86 billion neurons 🤯\n\nAzevedo et al. (2009, Journal of Comparative Neurology): the human brain has about 86 billion neurons, about 69 billion (80 percent) in the cerebellum and about 16 billion (19 percent) in the cerebral cortex, under 1 billion in the rest.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Brain #Anatomy #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Your brain has about 86 billion neurons\n\nAzevedo et al. (2009, Journal of Comparative Neurology): the human brain has about 86 billion neurons, about 69 billion (80 percent) in the cerebellum and about 16 billion (19 percent) in the cerebral cortex, under 1 billion in the rest. Synapse numbers are commonly estimated at around 100 trillion.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Brain #Anatomy",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Brain",
+    "#Anatomy"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Brain",
+    "#Anatomy",
+    "#Biology",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Brain",
+    "#Anatomy"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: Azevedo F. A. C. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

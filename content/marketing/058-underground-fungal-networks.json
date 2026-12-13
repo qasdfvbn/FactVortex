@@ -1,0 +1,101 @@
+{
+ "id": "058-underground-fungal-networks",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Some Trees Share Resources Underground",
+  "description": "Beneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Some #Trees #Share #Resources\n\nSources:\nKarst et al. (2023), Nature Ecology & Evolution: positive citation bias and overinterpreted results in common mycorrhizal network research",
+  "tags": [
+   "some",
+   "trees",
+   "share",
+   "resources",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Some Trees Share Resources Underground 🤯\n\nBeneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Some #Trees #Share #Resources #ScienceFacts #DidYouKnow",
+  "facebook": "Some Trees Share Resources Underground\n\nBeneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nHad you heard this before? Which some fact should we cover next?\n\n#Some #Trees #Share"
+ },
+ "optimized": {
+  "title": "Some Trees Share Resources Underground",
+  "hook": "Beneath a forest floor, fungal threads can connect with the roots of multiple plants.",
+  "instagram": "Some Trees Share Resources Underground 🤯\n\nBeneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Some #Trees #Share #Resources #ScienceFacts #DidYouKnow",
+  "facebook": "Some Trees Share Resources Underground\n\nBeneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nHad you heard this before? Which some fact should we cover next?\n\n#Some #Trees #Share",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Some",
+    "#Trees",
+    "#Share"
+   ],
+   "instagram": [
+    "#Some",
+    "#Trees",
+    "#Share",
+    "#Resources"
+   ],
+   "facebook": [
+    "#Some",
+    "#Trees",
+    "#Share"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Karst et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "38 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "38 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "40 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

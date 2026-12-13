@@ -1,0 +1,102 @@
+{
+ "id": "094-penguin-pebbles",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Some Penguins Propose With Pebbles",
+  "description": "Gentoo and Adélie penguins build nests of stones; males present pebbles during courtship, and stone theft between neighbours is common (Hunter & Davis, The Auk, 1998). Raised stone nests keep eggs out of meltwater.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Penguin #Birds #Antarctica #Animals\n\nSources:\nHunter & Davis (1998) Female Adélie penguins acquire nest material from extrapair males, The Auk 115\nAustralian Antarctic Division: Adélie penguins\nBritish Antarctic Survey: Gentoo penguin",
+  "tags": [
+   "penguin",
+   "birds",
+   "antarctica",
+   "animals",
+   "animal facts",
+   "wildlife",
+   "shorts"
+  ],
+  "instagram": "Some Penguins Propose With Pebbles 🤯\n\nGentoo and Adélie penguins build nests of stones; males present pebbles during courtship, and stone theft between neighbours is common (Hunter & Davis, The Auk, 1998). Raised stone nests keep eggs out of meltwater.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Penguin #Birds #Antarctica #Animals #AnimalFacts #Wildlife",
+  "facebook": "Some Penguins Propose With Pebbles\n\nGentoo and Adélie penguins build nests of stones; males present pebbles during courtship, and stone theft between neighbours is common (Hunter & Davis, The Auk, 1998). Raised stone nests keep eggs out of meltwater.\n\nHad you heard this before? Which penguin fact should we cover next?\n\n#Penguin #Birds #Antarctica"
+ },
+ "optimized": {
+  "title": "Some Penguins Propose With Pebbles",
+  "hook": "Some penguins court their partners with a pebble.",
+  "instagram": "Some Penguins Propose With Pebbles 🤯\n\nGentoo and Adélie penguins build nests of stones; males present pebbles during courtship, and stone theft between neighbours is common (Hunter & Davis, The Auk, 1998). Raised stone nests keep eggs out of meltwater.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Penguin #Birds #Antarctica #Animals #AnimalFacts #Wildlife",
+  "facebook": "Some Penguins Propose With Pebbles\n\nGentoo and Adélie penguins build nests of stones; males present pebbles during courtship, and stone theft between neighbours is common (Hunter & Davis, The Auk, 1998). Raised stone nests keep eggs out of meltwater.\n\nHad you heard this before? Which penguin fact should we cover next?\n\n#Penguin #Birds #Antarctica",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Penguin",
+    "#Birds",
+    "#Antarctica"
+   ],
+   "instagram": [
+    "#Penguin",
+    "#Birds",
+    "#Antarctica",
+    "#Animals",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Penguin",
+    "#Birds",
+    "#Antarctica"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Hunter & Davis. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

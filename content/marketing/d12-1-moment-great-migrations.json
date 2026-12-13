@@ -1,0 +1,107 @@
+{
+ "id": "d12-1-moment-great-migrations",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Wildebeest Are Chasing Fresh Grass",
+  "description": "Wildebeest are chasing fresh grass. A scene from our documentary The Great Migrations.\n\nEarly in the year, the herds gather on the southern plains, where about half a million calves are born within just a few weeks.\n\n#Wildebeest #AnimalMigration #Migration #Serengeti #Documentary #FactVortex #Shorts\n\nSources:\nTanzania National Parks / Serengeti Wildebeest Migration; Hopcraft et al. (2015) Why are wildebeest the most abundant herbivore in the Serengeti ecosystem?, Serengeti IV (University of Chicago Press)\nEncyclopaedia Britannica: wildebeest, monarch butterfly, salmon, European eel\nU.S. Forest Service and Monarch Joint Venture: monarch butterfly migration; Reppert & de Roode (2018) Demystifying monarch butterfly migration, Current Biology 28\nParks Australia: Christmas Island red crab migration (parksaustralia.gov.au)\nDittman & Quinn (1996) Homing in Pacific salmon: mechanisms and ecological basis, Journal of Experimental Biology 199\nGuinness World Records / Global Flyway Network (2022): bar-tailed godwit 234684, 13,560 km non-stop flight, Alaska to Tasmania",
+  "tags": [
+   "wildebeest",
+   "animal migration",
+   "migration",
+   "serengeti",
+   "monarch butterfly",
+   "red crabs",
+   "salmon",
+   "humpback whale",
+   "bar-tailed godwit",
+   "wildlife",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Wildebeest Are Chasing Fresh Grass 🤯\n\nWildebeest are chasing fresh grass. A scene from our documentary The Great Migrations.\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Wildebeest #AnimalMigration #Migration #Serengeti #MonarchButterfly #RedCrabs",
+  "facebook": "Wildebeest Are Chasing Fresh Grass\n\nWildebeest are chasing fresh grass. A scene from our documentary The Great Migrations.\n\n#Wildebeest #AnimalMigration #Migration\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Wildebeest Are Chasing Fresh Grass",
+  "hook": "Wildebeest are chasing fresh grass.",
+  "instagram": "Wildebeest Are Chasing Fresh Grass 🤯\n\nWildebeest are chasing fresh grass. A scene from our documentary The Great Migrations.\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Wildebeest #AnimalMigration #Migration #Serengeti #MonarchButterfly #RedCrabs",
+  "facebook": "Wildebeest Are Chasing Fresh Grass\n\nWildebeest are chasing fresh grass. A scene from our documentary The Great Migrations.\n\n#Wildebeest #AnimalMigration #Migration\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Wildebeest",
+    "#AnimalMigration",
+    "#Migration"
+   ],
+   "instagram": [
+    "#Wildebeest",
+    "#AnimalMigration",
+    "#Migration",
+    "#Serengeti",
+    "#MonarchButterfly"
+   ],
+   "facebook": [
+    "#Wildebeest",
+    "#AnimalMigration",
+    "#Migration"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Tanzania National Parks / Serengeti Wildebeest Migration; Hopcraft et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

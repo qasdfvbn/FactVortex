@@ -1,0 +1,101 @@
+{
+ "id": "063-cats-sweet",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Cats Can't Taste Sweet",
+  "description": "Domestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #CatFacts #Cats #AnimalFacts #Taste\n\nSources:\nLi et al. (2005), PLoS Genetics: Pseudogenization of a sweet-receptor gene in cats",
+  "tags": [
+   "cat facts",
+   "cats",
+   "animal facts",
+   "taste",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Cats Can't Taste Sweet 🤯\n\nDomestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#CatFacts #Cats #AnimalFacts #Taste #ScienceFacts #DidYouKnow",
+  "facebook": "Cats Can't Taste Sweet\n\nDomestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nHad you heard this before? Which cat fact should we cover next?\n\n#CatFacts #Cats #AnimalFacts"
+ },
+ "optimized": {
+  "title": "Cats Can't Taste Sweet",
+  "hook": "Cats can't taste sweetness.",
+  "instagram": "Cats Can't Taste Sweet 🤯\n\nDomestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#CatFacts #Cats #AnimalFacts #Taste #ScienceFacts #DidYouKnow",
+  "facebook": "Cats Can't Taste Sweet\n\nDomestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nHad you heard this before? Which cat fact should we cover next?\n\n#CatFacts #Cats #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#CatFacts",
+    "#Cats",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#CatFacts",
+    "#Cats",
+    "#AnimalFacts",
+    "#Taste"
+   ],
+   "facebook": [
+    "#CatFacts",
+    "#Cats",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Li et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "22 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "22 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "24 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

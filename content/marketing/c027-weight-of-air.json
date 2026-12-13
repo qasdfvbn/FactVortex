@@ -1,0 +1,100 @@
+{
+ "id": "c027-weight-of-air",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Every Square Metre Carries 10 Tonnes of Air",
+  "description": "Standard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al. 1983 measured 253 torr = 33.7 kPa), about a third of sea level.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #Atmosphere #Air #ScienceFacts\n\nSources:\nNOAA National Weather Service JetStream, Air pressure\nWest J. B. et al. (1983), Barometric pressures at extreme altitudes on Mt. Everest, Journal of Applied Physiology 54",
+  "tags": [
+   "physics",
+   "atmosphere",
+   "air",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Every Square Metre Carries 10 Tonnes of Air 🤯\n\nStandard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Atmosphere #Air #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Every Square Metre Carries 10 Tonnes of Air\n\nStandard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al. 1983 measured 253 torr = 33.7 kPa), about a third of sea level.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Atmosphere #Air"
+ },
+ "optimized": {
+  "title": "Every Square Metre Carries 10 Tonnes of Air",
+  "hook": "Every square metre carries 10 tonnes of air.",
+  "instagram": "Every Square Metre Carries 10 Tonnes of Air 🤯\n\nStandard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Atmosphere #Air #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Every Square Metre Carries 10 Tonnes of Air\n\nStandard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al. 1983 measured 253 torr = 33.7 kPa), about a third of sea level.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Atmosphere #Air",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Atmosphere",
+    "#Air"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Atmosphere",
+    "#Air",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Atmosphere",
+    "#Air"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA National Weather Service JetStream. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

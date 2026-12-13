@@ -1,0 +1,101 @@
+{
+ "id": "c025-earth-history-one-day",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight",
+  "description": "Scaling Earth's 4.54 billion years (USGS) to 24 hours: the earliest signs of life about 3.7 billion years ago fall at about 04:26; the Cambrian explosion of shelled animals (538.8 million years ago) at about 21:09; the end-Cretaceous extinction (66 million years ago) at 23:39 (11:39 p.m.); Homo sapiens (about 300,000 years, Hublin et al. 2017, Nature) at about 5.7 seconds before midnight.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Evolution #Geology #Discovery\n\nSources:\nUSGS, Age of the Earth (4.54 billion years)\nInternational Commission on Stratigraphy, Chronostratigraphic Chart (Cambrian 538.8 Ma; K-Pg 66 Ma)\nHublin J.-J. et al. (2017), New fossils from Jebel Irhoud, Nature 546",
+  "tags": [
+   "earth",
+   "evolution",
+   "geology",
+   "discovery",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight 🤯\n\nScaling Earth's 4.54 billion years (USGS) to 24 hours: the earliest signs of life about 3.7 billion years ago fall at about 04:26; the Cambrian explosion of shelled animals (538.8 million years ago) at about 21:09; the end-Cretaceous extinction (66 million…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Evolution #Geology #Discovery #ScienceExplained #ScienceFacts",
+  "facebook": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight\n\nScaling Earth's 4.54 billion years (USGS) to 24 hours: the earliest signs of life about 3.7 billion years ago fall at about 04:26; the Cambrian explosion of shelled animals (538.8 million years ago) at about 21:09; the end-Cretaceous extinction (66 million years ago) at 23:39 (11:39 p.m.); Homo sapiens (about 300,000 years, Hublin et al. 2017, Nature) at about 5.7 seconds before midnight.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Evolution #Geology"
+ },
+ "optimized": {
+  "title": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight",
+  "hook": "Make Earth's history one day. Humans appear 6 seconds before midnight.",
+  "instagram": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight 🤯\n\nScaling Earth's 4.54 billion years (USGS) to 24 hours: the earliest signs of life about 3.7 billion years ago fall at about 04:26; the Cambrian explosion of shelled animals (538.8 million years ago) at about 21:09; the end-Cretaceous extinction (66 million…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Evolution #Geology #Discovery #ScienceExplained #ScienceFacts",
+  "facebook": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight\n\nScaling Earth's 4.54 billion years (USGS) to 24 hours: the earliest signs of life about 3.7 billion years ago fall at about 04:26; the Cambrian explosion of shelled animals (538.8 million years ago) at about 21:09; the end-Cretaceous extinction (66 million years ago) at 23:39 (11:39 p.m.); Homo sapiens (about 300,000 years, Hublin et al. 2017, Nature) at about 5.7 seconds before midnight.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Evolution #Geology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Evolution",
+    "#Geology"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Evolution",
+    "#Geology",
+    "#Discovery",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Evolution",
+    "#Geology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": false,
+   "detail": "72 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "72 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "74 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

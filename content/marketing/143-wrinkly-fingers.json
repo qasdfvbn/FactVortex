@@ -1,0 +1,100 @@
+{
+ "id": "143-wrinkly-fingers",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Why Fingers Wrinkle in Water",
+  "description": "Water-induced finger wrinkling depends on intact sympathetic nerves (Lewis & Pickering 1935) and vasoconstriction. Kareklas et al. (2013) found wrinkled fingers improved handling of wet objects; Haseleu et al. (2014) did not replicate it.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Mystery #Biology #Body\n\nSources:\nKareklas, Nettle & Smulders (2013) Water-induced finger wrinkles improve handling of wet objects, Biology Letters 9\nHaseleu et al. (2014) Water-induced finger wrinkles do not affect touch acuity or dexterity, PLoS ONE 9",
+  "tags": [
+   "human body",
+   "mystery",
+   "biology",
+   "body",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Why Fingers Wrinkle in Water 🤯\n\nWater-induced finger wrinkling depends on intact sympathetic nerves (Lewis & Pickering 1935) and vasoconstriction. Kareklas et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Mystery #Biology #Body #ScienceFacts #DidYouKnow",
+  "facebook": "Why Fingers Wrinkle in Water\n\nWater-induced finger wrinkling depends on intact sympathetic nerves (Lewis & Pickering 1935) and vasoconstriction. Kareklas et al. (2013) found wrinkled fingers improved handling of wet objects; Haseleu et al.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Mystery #Biology"
+ },
+ "optimized": {
+  "title": "Why Fingers Wrinkle in Water",
+  "hook": "Wrinkly fingers in the bath aren't just soggy skin.",
+  "instagram": "Why Fingers Wrinkle in Water 🤯\n\nWater-induced finger wrinkling depends on intact sympathetic nerves (Lewis & Pickering 1935) and vasoconstriction. Kareklas et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Mystery #Biology #Body #ScienceFacts #DidYouKnow",
+  "facebook": "Why Fingers Wrinkle in Water\n\nWater-induced finger wrinkling depends on intact sympathetic nerves (Lewis & Pickering 1935) and vasoconstriction. Kareklas et al. (2013) found wrinkled fingers improved handling of wet objects; Haseleu et al.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Mystery #Biology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Mystery",
+    "#Biology"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Mystery",
+    "#Biology",
+    "#Body"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Mystery",
+    "#Biology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Kareklas. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "28 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "28 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "30 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

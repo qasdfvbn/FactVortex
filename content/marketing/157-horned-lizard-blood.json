@@ -1,0 +1,100 @@
+{
+ "id": "157-horned-lizard-blood",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Lizard That Squirts Blood From Its Eyes",
+  "description": "Several horned lizard species (Phrynosoma, e.g. P. cornutum) squirt blood from the eye sinuses at canid predators, up to ~1.2 m; the blood contains chemicals distasteful to canids (Sherbrooke & Middendorf 2001) but is not deployed against birds.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Survival #Adaptation #Animals #Reptiles\n\nSources:\nSherbrooke & Middendorf (2001) Blood-squirting variability in horned lizards, Copeia 2001\nMiddendorf & Sherbrooke (1992) Canid elicitation of blood-squirting in a horned lizard, Copeia 1992",
+  "tags": [
+   "survival",
+   "adaptation",
+   "animals",
+   "reptiles",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Lizard That Squirts Blood From Its Eyes 🤯\n\nSeveral horned lizard species (Phrynosoma, e.g. P.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Adaptation #Animals #Reptiles #ScienceFacts #DidYouKnow",
+  "facebook": "The Lizard That Squirts Blood From Its Eyes\n\nSeveral horned lizard species (Phrynosoma, e.g. P. cornutum) squirt blood from the eye sinuses at canid predators, up to ~1.2 m; the blood contains chemicals distasteful to canids (Sherbrooke & Middendorf 2001) but is not deployed against birds.\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Adaptation #Animals"
+ },
+ "optimized": {
+  "title": "The Lizard That Squirts Blood From Its Eyes",
+  "hook": "This lizard can squirt blood from its eyes.",
+  "instagram": "The Lizard That Squirts Blood From Its Eyes 🤯\n\nSeveral horned lizard species (Phrynosoma, e.g. P.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Adaptation #Animals #Reptiles #ScienceFacts #DidYouKnow",
+  "facebook": "The Lizard That Squirts Blood From Its Eyes\n\nSeveral horned lizard species (Phrynosoma, e.g. P. cornutum) squirt blood from the eye sinuses at canid predators, up to ~1.2 m; the blood contains chemicals distasteful to canids (Sherbrooke & Middendorf 2001) but is not deployed against birds.\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Adaptation #Animals",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Survival",
+    "#Adaptation",
+    "#Animals"
+   ],
+   "instagram": [
+    "#Survival",
+    "#Adaptation",
+    "#Animals",
+    "#Reptiles"
+   ],
+   "facebook": [
+    "#Survival",
+    "#Adaptation",
+    "#Animals"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Sherbrooke & Middendorf. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

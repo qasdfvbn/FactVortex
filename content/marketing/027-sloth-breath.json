@@ -1,0 +1,101 @@
+{
+ "id": "027-sloth-breath",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Sloths Can Hold Their Breath for 40 Minutes",
+  "description": "Sloths can slow their heart rate and hold their breath for up to around 40 minutes, and they swim well.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #SlothFacts #AnimalFacts #Rainforest #Nature\n\nSources:\nWorld Wildlife Fund: Sloth facts\nThe Sloth Conservation Foundation",
+  "tags": [
+   "sloth facts",
+   "animal facts",
+   "rainforest",
+   "nature",
+   "fun facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Sloths Can Hold Their Breath for 40 Minutes 🤯\n\nSloths can slow their heart rate and hold their breath for up to around 40 minutes, and they swim well.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SlothFacts #AnimalFacts #Rainforest #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Sloths Can Hold Their Breath for 40 Minutes\n\nSloths can slow their heart rate and hold their breath for up to around 40 minutes, and they swim well.\n\nHad you heard this before? Which sloth fact should we cover next?\n\n#SlothFacts #AnimalFacts #Rainforest"
+ },
+ "optimized": {
+  "title": "Sloths Can Hold Their Breath for 40 Minutes",
+  "hook": "A sloth can hold its breath for up to 40 minutes.",
+  "instagram": "Sloths Can Hold Their Breath for 40 Minutes 🤯\n\nSloths can slow their heart rate and hold their breath for up to around 40 minutes, and they swim well.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SlothFacts #AnimalFacts #Rainforest #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Sloths Can Hold Their Breath for 40 Minutes\n\nSloths can slow their heart rate and hold their breath for up to around 40 minutes, and they swim well.\n\nHad you heard this before? Which sloth fact should we cover next?\n\n#SlothFacts #AnimalFacts #Rainforest",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SlothFacts",
+    "#AnimalFacts",
+    "#Rainforest"
+   ],
+   "instagram": [
+    "#SlothFacts",
+    "#AnimalFacts",
+    "#Rainforest",
+    "#Nature"
+   ],
+   "facebook": [
+    "#SlothFacts",
+    "#AnimalFacts",
+    "#Rainforest"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: World Wildlife Fund: Sloth facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

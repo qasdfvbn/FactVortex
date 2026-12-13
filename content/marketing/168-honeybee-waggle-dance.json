@@ -1,0 +1,101 @@
+{
+ "id": "168-honeybee-waggle-dance",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Honeybees Give Directions by Dancing",
+  "description": "The honeybee waggle dance encodes direction (angle relative to the sun) and distance (duration of the waggle run). Karl von Frisch shared the 1973 Nobel Prize in Physiology or Medicine for this work.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Insects #Bees #Honeybee #Animals\n\nSources:\nNobelPrize.org: Karl von Frisch, Nobel Prize in Physiology or Medicine 1973\nSeeley T. D., Honeybee Democracy (Princeton University Press)",
+  "tags": [
+   "insects",
+   "bees",
+   "honeybee",
+   "animals",
+   "animal facts",
+   "shorts"
+  ],
+  "instagram": "Honeybees Give Directions by Dancing 🤯\n\nThe honeybee waggle dance encodes direction (angle relative to the sun) and distance (duration of the waggle run). Karl von Frisch shared the 1973 Nobel Prize in Physiology or Medicine for this work.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Insects #Bees #Honeybee #Animals #AnimalFacts #ScienceFacts",
+  "facebook": "Honeybees Give Directions by Dancing\n\nThe honeybee waggle dance encodes direction (angle relative to the sun) and distance (duration of the waggle run). Karl von Frisch shared the 1973 Nobel Prize in Physiology or Medicine for this work.\n\nHad you heard this before? Which insects fact should we cover next?\n\n#Insects #Bees #Honeybee"
+ },
+ "optimized": {
+  "title": "Honeybees Give Directions by Dancing",
+  "hook": "Honeybees tell each other where food is by dancing.",
+  "instagram": "Honeybees Give Directions by Dancing 🤯\n\nThe honeybee waggle dance encodes direction (angle relative to the sun) and distance (duration of the waggle run). Karl von Frisch shared the 1973 Nobel Prize in Physiology or Medicine for this work.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Insects #Bees #Honeybee #Animals #AnimalFacts #ScienceFacts",
+  "facebook": "Honeybees Give Directions by Dancing\n\nThe honeybee waggle dance encodes direction (angle relative to the sun) and distance (duration of the waggle run). Karl von Frisch shared the 1973 Nobel Prize in Physiology or Medicine for this work.\n\nHad you heard this before? Which insects fact should we cover next?\n\n#Insects #Bees #Honeybee",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Insects",
+    "#Bees",
+    "#Honeybee"
+   ],
+   "instagram": [
+    "#Insects",
+    "#Bees",
+    "#Honeybee",
+    "#Animals",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Insects",
+    "#Bees",
+    "#Honeybee"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NobelPrize.org: Karl von Frisch. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "36 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "36 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "38 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

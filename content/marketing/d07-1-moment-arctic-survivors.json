@@ -1,0 +1,107 @@
+{
+ "id": "d07-1-moment-arctic-survivors",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "How Arctic Foxes Really Hunt",
+  "description": "The arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\nThe fox listens for lemmings moving under the snow, then leaps high and dives head first to pin its prey through the crust.\n\n#Arctic #PolarBear #ArcticFox #Reindeer #Documentary #FactVortex #Shorts\n\nSources:\nIUCN Red List: Ursus maritimus, Vulpes lagopus, Odobenus rosmarus, Ovibos moschatus, Rangifer tarandus\nPolar Bears International and WWF Arctic species pages (polarbearsinternational.org, arcticwwf.org)\nScholander et al. (1950) Body insulation of some arctic and tropical mammals and birds, Biological Bulletin 99\nStokkan et al. (2013) Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer, Proc. R. Soc. B 280\nEgevang et al. (2010) Tracking of Arctic terns reveals longest animal migration, PNAS 107\nDurner et al. (2011) Consequences of long-distance swimming and travel over deep-water pack ice for a female polar bear, Polar Biology 34",
+  "tags": [
+   "arctic",
+   "polar bear",
+   "arctic fox",
+   "reindeer",
+   "musk ox",
+   "walrus",
+   "arctic tern",
+   "snowy owl",
+   "animal survival",
+   "wildlife documentary",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "How Arctic Foxes Really Hunt 🤯\n\nThe arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Arctic #PolarBear #ArcticFox #Reindeer #MuskOx #Walrus",
+  "facebook": "How Arctic Foxes Really Hunt\n\nThe arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\n#Arctic #PolarBear #ArcticFox\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "How Arctic Foxes Really Hunt",
+  "hook": "The arctic fox hunts by ear.",
+  "instagram": "How Arctic Foxes Really Hunt 🤯\n\nThe arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Arctic #PolarBear #ArcticFox #Reindeer #MuskOx #Walrus",
+  "facebook": "How Arctic Foxes Really Hunt\n\nThe arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\n#Arctic #PolarBear #ArcticFox\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Arctic",
+    "#PolarBear",
+    "#ArcticFox"
+   ],
+   "instagram": [
+    "#Arctic",
+    "#PolarBear",
+    "#ArcticFox",
+    "#Reindeer",
+    "#MuskOx"
+   ],
+   "facebook": [
+    "#Arctic",
+    "#PolarBear",
+    "#ArcticFox"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: IUCN Red List: Ursus maritimus. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "28 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "28 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "30 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

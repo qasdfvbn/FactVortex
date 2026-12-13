@@ -1,0 +1,101 @@
+{
+ "id": "c057-galactic-year",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "The Sun Takes About 230 Million Years to Circle the Galaxy",
+  "description": "NASA: the Sun orbits the centre of the Milky Way at about 230 km/s, taking about 230 million years per orbit (a galactic year); 230 million years ago was the Late Triassic, when the first dinosaurs were appearing. Over its 4.6 billion years the Sun has completed about 4,600 / 230 = 20 orbits.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Galaxy #Sun #Astronomy\n\nSources:\nNASA Space Place / NASA Science, The Milky Way galaxy (galactic year)\nEncyclopaedia Britannica, Galactic year; Dinosaur (origin about 230-245 million years ago)",
+  "tags": [
+   "space",
+   "galaxy",
+   "sun",
+   "astronomy",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "The Sun Takes About 230 Million Years to Circle the Galaxy 🤯\n\nNASA: the Sun orbits the centre of the Milky Way at about 230 km/s, taking about 230 million years per orbit (a galactic year); 230 million years ago was the Late Triassic, when the first dinosaurs were appearing. Over its 4.6 billion years the Sun has…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Galaxy #Sun #Astronomy #ScienceExplained #ScienceFacts",
+  "facebook": "The Sun Takes About 230 Million Years to Circle the Galaxy\n\nNASA: the Sun orbits the centre of the Milky Way at about 230 km/s, taking about 230 million years per orbit (a galactic year); 230 million years ago was the Late Triassic, when the first dinosaurs were appearing. Over its 4.6 billion years the Sun has completed about 4,600 / 230 = 20 orbits.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Galaxy #Sun"
+ },
+ "optimized": {
+  "title": "The Sun Takes About 230 Million Years to Circle the Galaxy",
+  "hook": "The Sun takes about 230 million years to circle our galaxy.",
+  "instagram": "The Sun Takes About 230 Million Years to Circle the Galaxy 🤯\n\nNASA: the Sun orbits the centre of the Milky Way at about 230 km/s, taking about 230 million years per orbit (a galactic year); 230 million years ago was the Late Triassic, when the first dinosaurs were appearing. Over its 4.6 billion years the Sun has…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Galaxy #Sun #Astronomy #ScienceExplained #ScienceFacts",
+  "facebook": "The Sun Takes About 230 Million Years to Circle the Galaxy\n\nNASA: the Sun orbits the centre of the Milky Way at about 230 km/s, taking about 230 million years per orbit (a galactic year); 230 million years ago was the Late Triassic, when the first dinosaurs were appearing. Over its 4.6 billion years the Sun has completed about 4,600 / 230 = 20 orbits.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Galaxy #Sun",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Galaxy",
+    "#Sun"
+   ],
+   "instagram": [
+    "#Space",
+    "#Galaxy",
+    "#Sun",
+    "#Astronomy",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Galaxy",
+    "#Sun"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Space Place / NASA Science. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "58 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "58 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "60 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

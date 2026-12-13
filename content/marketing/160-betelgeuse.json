@@ -1,0 +1,100 @@
+{
+ "id": "160-betelgeuse",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Star So Big It Would Swallow Mars",
+  "description": "Betelgeuse (α Orionis), a red supergiant about 550-700 light years away, has a radius of roughly 700-1,000 times the Sun's; placed at the Sun, its surface would extend past Mars's orbit. It will end as a supernova, possibly within ~100,000 years, briefly rivalling the half Moon.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Astronomy #Stars #Universe\n\nSources:\nJoyce et al. (2020) Standing on the shoulders of giants: new mass and distance estimates for Betelgeuse, The Astrophysical Journal 902\nNASA: Hubble finds that Betelgeuse's mysterious dimming is due to a traumatic outburst (2020)",
+  "tags": [
+   "space",
+   "astronomy",
+   "stars",
+   "universe",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "A Star So Big It Would Swallow Mars 🤯\n\nBetelgeuse (α Orionis), a red supergiant about 550-700 light years away, has a radius of roughly 700-1,000 times the Sun's; placed at the Sun, its surface would extend past Mars's orbit. It will end as a supernova, possibly within ~100,000 years, briefly…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Stars #Universe #ScienceFacts #DidYouKnow",
+  "facebook": "A Star So Big It Would Swallow Mars\n\nBetelgeuse (α Orionis), a red supergiant about 550-700 light years away, has a radius of roughly 700-1,000 times the Sun's; placed at the Sun, its surface would extend past Mars's orbit. It will end as a supernova, possibly within ~100,000 years, briefly rivalling the half Moon.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Stars"
+ },
+ "optimized": {
+  "title": "A Star So Big It Would Swallow Mars",
+  "hook": "If this star replaced our Sun, it would swallow Mars.",
+  "instagram": "A Star So Big It Would Swallow Mars 🤯\n\nBetelgeuse (α Orionis), a red supergiant about 550-700 light years away, has a radius of roughly 700-1,000 times the Sun's; placed at the Sun, its surface would extend past Mars's orbit. It will end as a supernova, possibly within ~100,000 years, briefly…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Stars #Universe #ScienceFacts #DidYouKnow",
+  "facebook": "A Star So Big It Would Swallow Mars\n\nBetelgeuse (α Orionis), a red supergiant about 550-700 light years away, has a radius of roughly 700-1,000 times the Sun's; placed at the Sun, its surface would extend past Mars's orbit. It will end as a supernova, possibly within ~100,000 years, briefly rivalling the half Moon.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Stars",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Astronomy",
+    "#Stars"
+   ],
+   "instagram": [
+    "#Space",
+    "#Astronomy",
+    "#Stars",
+    "#Universe"
+   ],
+   "facebook": [
+    "#Space",
+    "#Astronomy",
+    "#Stars"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Joyce et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "35 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "35 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "37 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

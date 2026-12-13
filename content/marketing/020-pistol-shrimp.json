@@ -1,0 +1,101 @@
+{
+ "id": "020-pistol-shrimp",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "This Shrimp's Snap Is Almost as Hot as the Sun",
+  "description": "Pistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #PistolShrimp #AnimalFacts #OceanFacts #Physics\n\nSources:\nLohse et al., Nature (2001)\nSmithsonian Ocean: Snapping shrimp",
+  "tags": [
+   "pistol shrimp",
+   "animal facts",
+   "ocean facts",
+   "physics",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "This Shrimp's Snap Is Almost as Hot as the Sun 🤯\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#PistolShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "This Shrimp's Snap Is Almost as Hot as the Sun\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nHad you heard this before? Which pistol shrimp fact should we cover next?\n\n#PistolShrimp #AnimalFacts #OceanFacts"
+ },
+ "optimized": {
+  "title": "This Shrimp's Snap Is Almost as Hot as the Sun",
+  "hook": "This tiny shrimp can snap its claw so fast, it makes a bubble almost as hot as the surface of the Sun.",
+  "instagram": "This Shrimp's Snap Is Almost as Hot as the Sun 🤯\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#PistolShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "This Shrimp's Snap Is Almost as Hot as the Sun\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nHad you heard this before? Which pistol shrimp fact should we cover next?\n\n#PistolShrimp #AnimalFacts #OceanFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#PistolShrimp",
+    "#AnimalFacts",
+    "#OceanFacts"
+   ],
+   "instagram": [
+    "#PistolShrimp",
+    "#AnimalFacts",
+    "#OceanFacts",
+    "#Physics"
+   ],
+   "facebook": [
+    "#PistolShrimp",
+    "#AnimalFacts",
+    "#OceanFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Lohse et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

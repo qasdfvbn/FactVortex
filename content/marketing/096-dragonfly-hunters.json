@@ -1,0 +1,102 @@
+{
+ "id": "096-dragonfly-hunters",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Dragonflies Catch Almost Every Prey They Chase",
+  "description": "Olberg et al. (2000) found dragonflies intercept prey with success rates above 90% (97% in some trials); lions succeed in roughly a quarter to a third of hunts. Dragonfly compound eyes have up to about 30,000 ommatidia, and their fore- and hindwings can be controlled independently.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dragonfly #Insects #Animals #AnimalFacts\n\nSources:\nOlberg, Worthington & Venator (2000) Prey pursuit and interception in dragonflies, Journal of Comparative Physiology A 186\nSmithsonian Magazine: dragonflies; Natural History Museum (London): dragonflies",
+  "tags": [
+   "dragonfly",
+   "insects",
+   "animals",
+   "animal facts",
+   "wildlife",
+   "nature",
+   "shorts"
+  ],
+  "instagram": "Dragonflies Catch Almost Every Prey They Chase 🤯\n\nOlberg et al. (2000) found dragonflies intercept prey with success rates above 90% (97% in some trials); lions succeed in roughly a quarter to a third of hunts.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dragonfly #Insects #Animals #AnimalFacts #Wildlife #Nature",
+  "facebook": "Dragonflies Catch Almost Every Prey They Chase\n\nOlberg et al. (2000) found dragonflies intercept prey with success rates above 90% (97% in some trials); lions succeed in roughly a quarter to a third of hunts. Dragonfly compound eyes have up to about 30,000 ommatidia, and their fore- and hindwings can be controlled independently.\n\nHad you heard this before? Which dragonfly fact should we cover next?\n\n#Dragonfly #Insects #Animals"
+ },
+ "optimized": {
+  "title": "Dragonflies Catch Almost Every Prey They Chase",
+  "hook": "Lions miss most of the animals they chase. Dragonflies almost never miss.",
+  "instagram": "Dragonflies Catch Almost Every Prey They Chase 🤯\n\nOlberg et al. (2000) found dragonflies intercept prey with success rates above 90% (97% in some trials); lions succeed in roughly a quarter to a third of hunts.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dragonfly #Insects #Animals #AnimalFacts #Wildlife #Nature",
+  "facebook": "Dragonflies Catch Almost Every Prey They Chase\n\nOlberg et al. (2000) found dragonflies intercept prey with success rates above 90% (97% in some trials); lions succeed in roughly a quarter to a third of hunts. Dragonfly compound eyes have up to about 30,000 ommatidia, and their fore- and hindwings can be controlled independently.\n\nHad you heard this before? Which dragonfly fact should we cover next?\n\n#Dragonfly #Insects #Animals",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dragonfly",
+    "#Insects",
+    "#Animals"
+   ],
+   "instagram": [
+    "#Dragonfly",
+    "#Insects",
+    "#Animals",
+    "#AnimalFacts",
+    "#Wildlife"
+   ],
+   "facebook": [
+    "#Dragonfly",
+    "#Insects",
+    "#Animals"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Olberg. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

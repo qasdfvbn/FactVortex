@@ -1,0 +1,100 @@
+{
+ "id": "116-dinosaur-cancer",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Dinosaurs Got Cancer Too",
+  "description": "Ekhtiari et al. (2020) diagnosed osteosarcoma in the fibula of Centrosaurus apertus (~76-77 million years ago, Alberta) using CT scanning and histology. The animal appears to have died in a flood with its herd.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dinosaurs #Paleontology #Fossils #Discovery\n\nSources:\nEkhtiari et al. (2020) First case of osteosarcoma in a dinosaur, The Lancet Oncology 21\nRoyal Ontario Museum / McMaster University press release (2020)",
+  "tags": [
+   "dinosaurs",
+   "paleontology",
+   "fossils",
+   "discovery",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Dinosaurs Got Cancer Too 🤯\n\nEkhtiari et al. (2020) diagnosed osteosarcoma in the fibula of Centrosaurus apertus (~76-77 million years ago, Alberta) using CT scanning and histology.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Discovery #ScienceFacts #DidYouKnow",
+  "facebook": "Dinosaurs Got Cancer Too\n\nEkhtiari et al. (2020) diagnosed osteosarcoma in the fibula of Centrosaurus apertus (~76-77 million years ago, Alberta) using CT scanning and histology. The animal appears to have died in a flood with its herd.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils"
+ },
+ "optimized": {
+  "title": "Dinosaurs Got Cancer Too",
+  "hook": "Dinosaurs could get cancer, just like us.",
+  "instagram": "Dinosaurs Got Cancer Too 🤯\n\nEkhtiari et al. (2020) diagnosed osteosarcoma in the fibula of Centrosaurus apertus (~76-77 million years ago, Alberta) using CT scanning and histology.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Discovery #ScienceFacts #DidYouKnow",
+  "facebook": "Dinosaurs Got Cancer Too\n\nEkhtiari et al. (2020) diagnosed osteosarcoma in the fibula of Centrosaurus apertus (~76-77 million years ago, Alberta) using CT scanning and histology. The animal appears to have died in a flood with its herd.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils",
+    "#Discovery"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Ekhtiari et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "24 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "24 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "26 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

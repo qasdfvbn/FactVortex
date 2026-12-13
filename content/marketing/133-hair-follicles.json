@@ -1,0 +1,100 @@
+{
+ "id": "133-hair-follicles",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "You Are as Hairy as a Chimpanzee",
+  "description": "Humans have a hair follicle density comparable to that expected for a primate of our size (Schwartz & Rosenblum 1981); most human body hairs are fine vellus hairs. A leading hypothesis links reduced fur to thermoregulation by sweating (Jablonski 2010).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Body #Biology #Mammals\n\nSources:\nSchwartz & Rosenblum (1981) Allometry of primate hair density, American Journal of Physical Anthropology 55\nJablonski (2010) The naked truth, Scientific American 302",
+  "tags": [
+   "human body",
+   "body",
+   "biology",
+   "mammals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "You Are as Hairy as a Chimpanzee 🤯\n\nHumans have a hair follicle density comparable to that expected for a primate of our size (Schwartz & Rosenblum 1981); most human body hairs are fine vellus hairs. A leading hypothesis links reduced fur to thermoregulation by sweating (Jablonski 2010).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Biology #Mammals #ScienceFacts #DidYouKnow",
+  "facebook": "You Are as Hairy as a Chimpanzee\n\nHumans have a hair follicle density comparable to that expected for a primate of our size (Schwartz & Rosenblum 1981); most human body hairs are fine vellus hairs. A leading hypothesis links reduced fur to thermoregulation by sweating (Jablonski 2010).\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Biology"
+ },
+ "optimized": {
+  "title": "You Are as Hairy as a Chimpanzee",
+  "hook": "You have about as many hair follicles as a chimpanzee.",
+  "instagram": "You Are as Hairy as a Chimpanzee 🤯\n\nHumans have a hair follicle density comparable to that expected for a primate of our size (Schwartz & Rosenblum 1981); most human body hairs are fine vellus hairs. A leading hypothesis links reduced fur to thermoregulation by sweating (Jablonski 2010).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Biology #Mammals #ScienceFacts #DidYouKnow",
+  "facebook": "You Are as Hairy as a Chimpanzee\n\nHumans have a hair follicle density comparable to that expected for a primate of our size (Schwartz & Rosenblum 1981); most human body hairs are fine vellus hairs. A leading hypothesis links reduced fur to thermoregulation by sweating (Jablonski 2010).\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Biology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Body",
+    "#Biology"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Body",
+    "#Biology",
+    "#Mammals"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Body",
+    "#Biology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Schwartz & Rosenblum. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "32 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "32 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "34 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

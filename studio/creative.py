@@ -689,6 +689,11 @@ def make(path: Path, style=None, recent=()):
             (out / "photos" / "credits.json").write_text(json.dumps(credits, indent=1))
     render(script, words, dur, out / "mix.m4a", out / "video.mp4", style, backdrops)
     make_thumbnail(script.get("thumbnail_text", ["FACT"]), out / "thumbnail.png")
+    try:                                   # vertical cover (stored; never blocks the video)
+        from studio.covers import vertical
+        vertical(out, script)
+    except Exception as exc:
+        print(f"[cover] skipped ({exc.__class__.__name__}: {exc})")
     script["style"] = style
     meta = build_meta(script, credits)
     meta["style"] = style

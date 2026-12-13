@@ -1,0 +1,101 @@
+{
+ "id": "084-humpback-bubble-net",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Humpback Whales Hunt With Nets Made of Bubbles",
+  "description": "Bubble-net feeding: humpback whales release bubbles in a spiral or ring beneath prey, concentrating fish before lunging upward. Described by NOAA Fisheries and documented with tags by Wiley et al. (Behaviour, 2011).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumpbackWhale #Whales #Ocean #AnimalFacts\n\nSources:\nNOAA Fisheries: Humpback Whale\nWiley et al. (2011) Behaviour 148: 575-602",
+  "tags": [
+   "humpback whale",
+   "whales",
+   "ocean",
+   "animal facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Humpback Whales Hunt With Nets Made of Bubbles 🤯\n\nBubble-net feeding: humpback whales release bubbles in a spiral or ring beneath prey, concentrating fish before lunging upward. Described by NOAA Fisheries and documented with tags by Wiley et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumpbackWhale #Whales #Ocean #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Humpback Whales Hunt With Nets Made of Bubbles\n\nBubble-net feeding: humpback whales release bubbles in a spiral or ring beneath prey, concentrating fish before lunging upward. Described by NOAA Fisheries and documented with tags by Wiley et al. (Behaviour, 2011).\n\nHad you heard this before? Which humpback whale fact should we cover next?\n\n#HumpbackWhale #Whales #Ocean"
+ },
+ "optimized": {
+  "title": "Humpback Whales Hunt With Nets Made of Bubbles",
+  "hook": "Humpback whales catch fish with a net made of air.",
+  "instagram": "Humpback Whales Hunt With Nets Made of Bubbles 🤯\n\nBubble-net feeding: humpback whales release bubbles in a spiral or ring beneath prey, concentrating fish before lunging upward. Described by NOAA Fisheries and documented with tags by Wiley et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumpbackWhale #Whales #Ocean #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Humpback Whales Hunt With Nets Made of Bubbles\n\nBubble-net feeding: humpback whales release bubbles in a spiral or ring beneath prey, concentrating fish before lunging upward. Described by NOAA Fisheries and documented with tags by Wiley et al. (Behaviour, 2011).\n\nHad you heard this before? Which humpback whale fact should we cover next?\n\n#HumpbackWhale #Whales #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumpbackWhale",
+    "#Whales",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#HumpbackWhale",
+    "#Whales",
+    "#Ocean",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#HumpbackWhale",
+    "#Whales",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Fisheries: Humpback Whale. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

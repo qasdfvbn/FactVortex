@@ -1,0 +1,101 @@
+{
+ "id": "c031-oldest-tree",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "A Living Tree in California Is Older Than the Great Pyramid",
+  "description": "Methuselah, a Great Basin bristlecone pine in California's White Mountains, was dated by Edmund Schulman in 1957 from its growth rings at about 4,800 years; it is now about 4,850 years old. The US Forest Service keeps its exact location secret. The Great Pyramid of Giza was built around 2560 BC, about 4,580 years ago.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Trees #Nature #Plants #Discovery\n\nSources:\nUS Forest Service, Ancient Bristlecone Pine Forest (Inyo National Forest)\nSchulman E. (1958), Bristlecone pine, oldest known living thing, National Geographic Magazine\nEncyclopaedia Britannica, Pyramids of Giza (about 2560 BC)",
+  "tags": [
+   "trees",
+   "nature",
+   "plants",
+   "discovery",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "A Living Tree in California Is Older Than the Great Pyramid 🤯\n\nMethuselah, a Great Basin bristlecone pine in California's White Mountains, was dated by Edmund Schulman in 1957 from its growth rings at about 4,800 years; it is now about 4,850 years old. The US Forest Service keeps its exact location secret.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Trees #Nature #Plants #Discovery #ScienceExplained #ScienceFacts",
+  "facebook": "A Living Tree in California Is Older Than the Great Pyramid\n\nMethuselah, a Great Basin bristlecone pine in California's White Mountains, was dated by Edmund Schulman in 1957 from its growth rings at about 4,800 years; it is now about 4,850 years old. The US Forest Service keeps its exact location secret. The Great Pyramid of Giza was built around 2560 BC, about 4,580 years ago.\n\nHad you heard this before? Which trees fact should we cover next?\n\n#Trees #Nature #Plants"
+ },
+ "optimized": {
+  "title": "A Living Tree in California Is Older Than the Great Pyramid",
+  "hook": "A living tree in California is older than the Great Pyramid.",
+  "instagram": "A Living Tree in California Is Older Than the Great Pyramid 🤯\n\nMethuselah, a Great Basin bristlecone pine in California's White Mountains, was dated by Edmund Schulman in 1957 from its growth rings at about 4,800 years; it is now about 4,850 years old. The US Forest Service keeps its exact location secret.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Trees #Nature #Plants #Discovery #ScienceExplained #ScienceFacts",
+  "facebook": "A Living Tree in California Is Older Than the Great Pyramid\n\nMethuselah, a Great Basin bristlecone pine in California's White Mountains, was dated by Edmund Schulman in 1957 from its growth rings at about 4,800 years; it is now about 4,850 years old. The US Forest Service keeps its exact location secret. The Great Pyramid of Giza was built around 2560 BC, about 4,580 years ago.\n\nHad you heard this before? Which trees fact should we cover next?\n\n#Trees #Nature #Plants",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Trees",
+    "#Nature",
+    "#Plants"
+   ],
+   "instagram": [
+    "#Trees",
+    "#Nature",
+    "#Plants",
+    "#Discovery",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Trees",
+    "#Nature",
+    "#Plants"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: US Forest Service. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "59 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "59 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "61 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

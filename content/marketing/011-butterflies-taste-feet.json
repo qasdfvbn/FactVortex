@@ -1,0 +1,101 @@
+{
+ "id": "011-butterflies-taste-feet",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Butterflies Taste With Their Feet",
+  "description": "Butterflies have chemoreceptors on their feet that let them taste plants. Females use them to choose plants for their eggs.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #ButterflyFacts #InsectFacts #AnimalFacts #Nature\n\nSources:\nSmithsonian: Butterflies\nNatural History Museum: Butterflies and moths",
+  "tags": [
+   "butterfly facts",
+   "insect facts",
+   "animal facts",
+   "nature",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Butterflies Taste With Their Feet 🤯\n\nButterflies have chemoreceptors on their feet that let them taste plants. Females use them to choose plants for their eggs.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ButterflyFacts #InsectFacts #AnimalFacts #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Butterflies Taste With Their Feet\n\nButterflies have chemoreceptors on their feet that let them taste plants. Females use them to choose plants for their eggs.\n\nHad you heard this before? Which butterfly fact should we cover next?\n\n#ButterflyFacts #InsectFacts #AnimalFacts"
+ },
+ "optimized": {
+  "title": "Butterflies Taste With Their Feet",
+  "hook": "Butterflies taste with their feet.",
+  "instagram": "Butterflies Taste With Their Feet 🤯\n\nButterflies have chemoreceptors on their feet that let them taste plants. Females use them to choose plants for their eggs.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ButterflyFacts #InsectFacts #AnimalFacts #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Butterflies Taste With Their Feet\n\nButterflies have chemoreceptors on their feet that let them taste plants. Females use them to choose plants for their eggs.\n\nHad you heard this before? Which butterfly fact should we cover next?\n\n#ButterflyFacts #InsectFacts #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#ButterflyFacts",
+    "#InsectFacts",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#ButterflyFacts",
+    "#InsectFacts",
+    "#AnimalFacts",
+    "#Nature"
+   ],
+   "facebook": [
+    "#ButterflyFacts",
+    "#InsectFacts",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Smithsonian: Butterflies. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

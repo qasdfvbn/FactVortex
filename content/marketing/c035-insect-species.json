@@ -1,0 +1,101 @@
+{
+ "id": "c035-insect-species",
+ "format": "creative",
+ "style": "scale",
+ "pattern_ids": [],
+ "original": {
+  "title": "Most Insect Species Have Never Been Named",
+  "description": "Stork N. E. (2018, Annual Review of Entomology) estimated about 5.5 million insect species, of which about 1 million have been described; about 380,000 beetle species are named, roughly a quarter of all described animal species. Thousands of new insect species are described each year.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Animals #Insects #AnimalFacts #NewSpecies\n\nSources:\nStork N. E. (2018), How many species of insects and other terrestrial arthropods are there on Earth?, Annual Review of Entomology 63\nNatural History Museum (London), How many species of beetles are there?",
+  "tags": [
+   "animals",
+   "insects",
+   "animal facts",
+   "new species",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Most Insect Species Have Never Been Named 🤯\n\nStork N. E.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #NewSpecies #ScienceExplained #ScienceFacts",
+  "facebook": "Most Insect Species Have Never Been Named\n\nStork N. E. (2018, Annual Review of Entomology) estimated about 5.5 million insect species, of which about 1 million have been described; about 380,000 beetle species are named, roughly a quarter of all described animal species.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts"
+ },
+ "optimized": {
+  "title": "Scientists have named about 1 million insect species",
+  "hook": "Scientists have named about 1 million insect species.",
+  "instagram": "Scientists have named about 1 million insect species 🤯\n\nStork N. E.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #NewSpecies #ScienceExplained #ScienceFacts",
+  "facebook": "Scientists have named about 1 million insect species\n\nStork N. E. (2018, Annual Review of Entomology) estimated about 5.5 million insect species, of which about 1 million have been described; about 380,000 beetle species are named, roughly a quarter of all described animal species.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts",
+    "#NewSpecies",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: Stork N. E.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "52 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "52 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "54 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

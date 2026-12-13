@@ -1,0 +1,101 @@
+{
+ "id": "c014-space-station-basketball",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up",
+  "description": "NASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 / 12,742 x 24 cm = 0.75 cm.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Nasa #SpaceStation #Earth\n\nSources:\nNASA, International Space Station facts and figures\nNASA Goddard, Earth fact sheet (diameter 12,742 km)\nFIBA, size 7 ball (about 24 cm diameter)",
+  "tags": [
+   "space",
+   "nasa",
+   "space station",
+   "earth",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up 🤯\n\nNASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 /…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Nasa #SpaceStation #Earth #ScienceExplained #ScienceFacts",
+  "facebook": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up\n\nNASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 / 12,742 x 24 cm = 0.75 cm.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Nasa #SpaceStation"
+ },
+ "optimized": {
+  "title": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up",
+  "hook": "Shrink Earth to a basketball. The space station orbits under 1 centimetre up.",
+  "instagram": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up 🤯\n\nNASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 /…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Nasa #SpaceStation #Earth #ScienceExplained #ScienceFacts",
+  "facebook": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up\n\nNASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 / 12,742 x 24 cm = 0.75 cm.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Nasa #SpaceStation",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Nasa",
+    "#SpaceStation"
+   ],
+   "instagram": [
+    "#Space",
+    "#Nasa",
+    "#SpaceStation",
+    "#Earth",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Nasa",
+    "#SpaceStation"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": false,
+   "detail": "75 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "75 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "77 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

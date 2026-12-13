@@ -1,0 +1,109 @@
+{
+ "id": "d16-3-teaser-strange-science",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Strange Science | Documentary Teaser",
+  "description": "Why does rain smell? Why does ice grow like hair on dead wood? How do rocks slide across a desert on their own? Why do some sand dunes sing, and why does a glacier in Antarctica bleed red? This documentary uses real footage to explore some of nature's strangest phenomena and the science that finally explained them.\n\nScientists think the flash may work like a burglar alarm.\n\n#StrangeScience #SingingSandDunes #Rainbow #Science #Documentary #FactVortex #Shorts\n\nSources:\nBear & Thomas (1964) Nature of argillaceous odour, Nature 201; Joung & Buie (2015) Aerosol generation by raindrop impact on soil, Nature Communications 6\nBecher et al. (2020) Developmentally regulated volatiles geosmin and 2-methylisoborneol attract a soil arthropod to Streptomyces bacteria, Nature Microbiology 5\nMartini & Haddock (2017) Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait, Scientific Reports 7\nU.S. National Park Service: Synchronous fireflies, Great Smoky Mountains National Park (nps.gov/grsm)\nBallerini et al. (2008) Interaction ruling animal collective behavior depends on topological rather than metric distance, PNAS 105; Cavagna et al. (2010) Scale-free correlations in starling flocks, PNAS 107\nAndreotti (2004) The song of dunes as a wave-particle mode locking, Physical Review Letters 93; Vriend et al. (2007) Solving the mystery of booming sand dunes, Geophysical Research Letters 34",
+  "tags": [
+   "strange science",
+   "singing sand dunes",
+   "rainbow",
+   "science",
+   "natural phenomena",
+   "petrichor",
+   "bioluminescence",
+   "fireflies",
+   "murmuration",
+   "sailing stones",
+   "blood falls",
+   "lake natron",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Strange Science | Documentary Teaser 🤯\n\nWhy does rain smell? Why does ice grow like hair on dead wood?\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#StrangeScience #SingingSandDunes #Rainbow #Science #NaturalPhenomena #Petrichor",
+  "facebook": "Strange Science | Documentary Teaser\n\nWhy does rain smell? Why does ice grow like hair on dead wood? How do rocks slide across a desert on their own?\n\n#StrangeScience #SingingSandDunes #Rainbow\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Strange Science | Documentary Teaser",
+  "hook": "Our planet is full of things that seem impossible: seas that glow, rocks that wander across deserts, dunes that sing and a glacier that bleeds.",
+  "instagram": "Strange Science | Documentary Teaser 🤯\n\nWhy does rain smell? Why does ice grow like hair on dead wood?\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#StrangeScience #SingingSandDunes #Rainbow #Science #NaturalPhenomena #Petrichor",
+  "facebook": "Strange Science | Documentary Teaser\n\nWhy does rain smell? Why does ice grow like hair on dead wood? How do rocks slide across a desert on their own?\n\n#StrangeScience #SingingSandDunes #Rainbow\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#StrangeScience",
+    "#SingingSandDunes",
+    "#Rainbow"
+   ],
+   "instagram": [
+    "#StrangeScience",
+    "#SingingSandDunes",
+    "#Rainbow",
+    "#Science",
+    "#NaturalPhenomena"
+   ],
+   "facebook": [
+    "#StrangeScience",
+    "#SingingSandDunes",
+    "#Rainbow"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Bear & Thomas. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "36 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "36 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "38 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

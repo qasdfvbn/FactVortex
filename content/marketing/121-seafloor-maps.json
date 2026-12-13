@@ -1,0 +1,100 @@
+{
+ "id": "121-seafloor-maps",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "We Have Better Maps of Mars Than Our Ocean Floor",
+  "description": "Mars has been mapped globally from orbit (e.g. MRO CTX at ~6 m/pixel). The seafloor must be measured by ship sonar; the Nippon Foundation-GEBCO Seabed 2030 project reported about 26% mapped at high resolution in 2024.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Ocean #DeepSea #Earth #Space\n\nSources:\nSeabed 2030 (Nippon Foundation-GEBCO) progress report 2024\nNOAA Ocean Exploration: How much of the ocean has been mapped?",
+  "tags": [
+   "ocean",
+   "deep sea",
+   "earth",
+   "space",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "We Have Better Maps of Mars Than Our Ocean Floor 🤯\n\nMars has been mapped globally from orbit (e.g. MRO CTX at ~6 m/pixel).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #DeepSea #Earth #Space #ScienceFacts #DidYouKnow",
+  "facebook": "We Have Better Maps of Mars Than Our Ocean Floor\n\nMars has been mapped globally from orbit (e.g. MRO CTX at ~6 m/pixel). The seafloor must be measured by ship sonar; the Nippon Foundation-GEBCO Seabed 2030 project reported about 26% mapped at high resolution in 2024.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #DeepSea #Earth"
+ },
+ "optimized": {
+  "title": "We Have Better Maps of Mars Than Our Ocean Floor",
+  "hook": "We have better maps of Mars than of our own seafloor.",
+  "instagram": "We Have Better Maps of Mars Than Our Ocean Floor 🤯\n\nMars has been mapped globally from orbit (e.g. MRO CTX at ~6 m/pixel).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #DeepSea #Earth #Space #ScienceFacts #DidYouKnow",
+  "facebook": "We Have Better Maps of Mars Than Our Ocean Floor\n\nMars has been mapped globally from orbit (e.g. MRO CTX at ~6 m/pixel). The seafloor must be measured by ship sonar; the Nippon Foundation-GEBCO Seabed 2030 project reported about 26% mapped at high resolution in 2024.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #DeepSea #Earth",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#DeepSea",
+    "#Earth"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#DeepSea",
+    "#Earth",
+    "#Space"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#DeepSea",
+    "#Earth"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Seabed 2030. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "48 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "48 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "50 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

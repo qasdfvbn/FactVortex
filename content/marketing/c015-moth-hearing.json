@@ -1,0 +1,101 @@
+{
+ "id": "c015-moth-hearing",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested",
+  "description": "Moir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz). Dogs hear up to about 45 kHz (Heffner 1983) and cats up to about 85 kHz (Heffner and Heffner 1985). Bats use high-frequency echolocation calls to hunt moths.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Animals #Insects #AnimalFacts #Hearing\n\nSources:\nMoir H. M. et al. (2013), Extremely high frequency sensitivity in a 'simple' ear, Biology Letters 9 (University of Strathclyde)\nHeffner H. E. (1983), Hearing in large and small dogs, Behavioral Neuroscience\nHeffner R. S. and Heffner H. E. (1985), Hearing range of the domestic cat, Hearing Research",
+  "tags": [
+   "animals",
+   "insects",
+   "animal facts",
+   "hearing",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested 🤯\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Hearing #ScienceExplained #ScienceFacts",
+  "facebook": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz). Dogs hear up to about 45 kHz (Heffner 1983) and cats up to about 85 kHz (Heffner and Heffner 1985).\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts"
+ },
+ "optimized": {
+  "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested",
+  "hook": "A moth can hear higher pitches than any other animal ever tested.",
+  "instagram": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested 🤯\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Hearing #ScienceExplained #ScienceFacts",
+  "facebook": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz). Dogs hear up to about 45 kHz (Heffner 1983) and cats up to about 85 kHz (Heffner and Heffner 1985).\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts",
+    "#Hearing",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Moir H. M. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "59 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "59 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "61 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

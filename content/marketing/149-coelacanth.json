@@ -1,0 +1,100 @@
+{
+ "id": "149-coelacanth",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Fish Thought Extinct for 66 Million Years",
+  "description": "Marjorie Courtenay-Latimer found a coelacanth (Latimeria chalumnae) in a trawler catch at East London, South Africa, in December 1938; the group was known only from fossils ending ~66 million years ago. A second species lives off Indonesia. Mahé et al. (2021) estimated lifespans near 100 years.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Fish #Discovery #Ocean #Fossils\n\nSources:\nSmith, J. L. B. (1939) A living fish of Mesozoic type, Nature 143\nMahé et al. (2021) Long-lived coelacanth, Current Biology 31",
+  "tags": [
+   "fish",
+   "discovery",
+   "ocean",
+   "fossils",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "A Fish Thought Extinct for 66 Million Years 🤯\n\nMarjorie Courtenay-Latimer found a coelacanth (Latimeria chalumnae) in a trawler catch at East London, South Africa, in December 1938; the group was known only from fossils ending ~66 million years ago. A second species lives off Indonesia.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fish #Discovery #Ocean #Fossils #ScienceFacts #DidYouKnow",
+  "facebook": "A Fish Thought Extinct for 66 Million Years\n\nMarjorie Courtenay-Latimer found a coelacanth (Latimeria chalumnae) in a trawler catch at East London, South Africa, in December 1938; the group was known only from fossils ending ~66 million years ago. A second species lives off Indonesia. Mahé et al.\n\nHad you heard this before? Which fish fact should we cover next?\n\n#Fish #Discovery #Ocean"
+ },
+ "optimized": {
+  "title": "A Fish Thought Extinct for 66 Million Years",
+  "hook": "Scientists thought this fish died out with the dinosaurs.",
+  "instagram": "A Fish Thought Extinct for 66 Million Years 🤯\n\nMarjorie Courtenay-Latimer found a coelacanth (Latimeria chalumnae) in a trawler catch at East London, South Africa, in December 1938; the group was known only from fossils ending ~66 million years ago. A second species lives off Indonesia.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fish #Discovery #Ocean #Fossils #ScienceFacts #DidYouKnow",
+  "facebook": "A Fish Thought Extinct for 66 Million Years\n\nMarjorie Courtenay-Latimer found a coelacanth (Latimeria chalumnae) in a trawler catch at East London, South Africa, in December 1938; the group was known only from fossils ending ~66 million years ago. A second species lives off Indonesia. Mahé et al.\n\nHad you heard this before? Which fish fact should we cover next?\n\n#Fish #Discovery #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Fish",
+    "#Discovery",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#Fish",
+    "#Discovery",
+    "#Ocean",
+    "#Fossils"
+   ],
+   "facebook": [
+    "#Fish",
+    "#Discovery",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Smith. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

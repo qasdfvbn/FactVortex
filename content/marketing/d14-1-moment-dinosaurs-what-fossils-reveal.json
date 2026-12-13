@@ -1,0 +1,107 @@
+{
+ "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Not Every Dinosaur Was Huge",
+  "description": "Not every dinosaur was huge. A scene from our documentary Dinosaurs.\n\nFossils of its paddle-like tail suggest it swam, though scientists still debate how well.\n\n#Dinosaurs #Dinosaur #Fossils #FeatheredDinosaurs #Documentary #FactVortex #Shorts\n\nSources:\nNatural History Museum (London): dinosaur directory, Megalosaurus, Richard Owen and the naming of Dinosauria (nhm.ac.uk)\nSmithsonian National Museum of Natural History: Deep Time hall, T. rex, sauropods (naturalhistory.si.edu)\nField Museum (Chicago): SUE the T. rex (fieldmuseum.org)\nCarballido et al. (2017) A new giant titanosaur sheds light on body mass evolution among sauropod dinosaurs, Proceedings of the Royal Society B 284\nBates & Falkingham (2012) Estimating maximum bite performance in Tyrannosaurus rex using multi-body dynamics, Biology Letters 8\nChen, Dong & Zhen (1998) An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China, Nature 391; Zhang et al. (2010) Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds, Nature 463",
+  "tags": [
+   "dinosaurs",
+   "dinosaur",
+   "fossils",
+   "feathered dinosaurs",
+   "birds are dinosaurs",
+   "t rex",
+   "paleontology",
+   "asteroid",
+   "chicxulub",
+   "prehistoric",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Not Every Dinosaur Was Huge 🤯\n\nNot every dinosaur was huge. A scene from our documentary Dinosaurs.\n\n🎬 Watch the full documentary “Dinosaurs” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Dinosaurs #Dinosaur #Fossils #FeatheredDinosaurs #BirdsAreDinosaurs #TRex",
+  "facebook": "Not Every Dinosaur Was Huge\n\nNot every dinosaur was huge. A scene from our documentary Dinosaurs.\n\n#Dinosaurs #Dinosaur #Fossils\n\n🎬 Watch the full documentary “Dinosaurs” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Not Every Dinosaur Was Huge",
+  "hook": "Not every dinosaur was huge.",
+  "instagram": "Not Every Dinosaur Was Huge 🤯\n\nNot every dinosaur was huge. A scene from our documentary Dinosaurs.\n\n🎬 Watch the full documentary “Dinosaurs” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Dinosaurs #Dinosaur #Fossils #FeatheredDinosaurs #BirdsAreDinosaurs #TRex",
+  "facebook": "Not Every Dinosaur Was Huge\n\nNot every dinosaur was huge. A scene from our documentary Dinosaurs.\n\n#Dinosaurs #Dinosaur #Fossils\n\n🎬 Watch the full documentary “Dinosaurs” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#Dinosaur",
+    "#Fossils"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#Dinosaur",
+    "#Fossils",
+    "#FeatheredDinosaurs",
+    "#BirdsAreDinosaurs"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#Dinosaur",
+    "#Fossils"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Natural History Museum. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "27 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "27 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "29 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

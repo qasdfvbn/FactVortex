@@ -1,0 +1,101 @@
+{
+ "id": "034-elephant-ground-hearing",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Elephants Can Hear With Their Feet",
+  "description": "Research by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #ElephantFacts #AnimalFacts #Nature #Wildlife\n\nSources:\nO'Connell-Rodwell, Stanford University research on elephant seismic communication",
+  "tags": [
+   "elephant facts",
+   "animal facts",
+   "nature",
+   "wildlife",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Elephants Can Hear With Their Feet 🤯\n\nResearch by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ElephantFacts #AnimalFacts #Nature #Wildlife #ScienceFacts #DidYouKnow",
+  "facebook": "Elephants Can Hear With Their Feet\n\nResearch by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nHad you heard this before? Which elephant fact should we cover next?\n\n#ElephantFacts #AnimalFacts #Nature"
+ },
+ "optimized": {
+  "title": "Elephants Can Hear With Their Feet",
+  "hook": "Elephants can hear with their feet.",
+  "instagram": "Elephants Can Hear With Their Feet 🤯\n\nResearch by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ElephantFacts #AnimalFacts #Nature #Wildlife #ScienceFacts #DidYouKnow",
+  "facebook": "Elephants Can Hear With Their Feet\n\nResearch by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nHad you heard this before? Which elephant fact should we cover next?\n\n#ElephantFacts #AnimalFacts #Nature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#ElephantFacts",
+    "#AnimalFacts",
+    "#Nature"
+   ],
+   "instagram": [
+    "#ElephantFacts",
+    "#AnimalFacts",
+    "#Nature",
+    "#Wildlife"
+   ],
+   "facebook": [
+    "#ElephantFacts",
+    "#AnimalFacts",
+    "#Nature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: O'Connell-Rodwell. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,101 @@
+{
+ "id": "025-mantis-shrimp-punch",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "This Shrimp Punches Like a Bullet",
+  "description": "Mantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #MantisShrimp #AnimalFacts #OceanFacts #Physics\n\nSources:\nPatek et al., Nature (2004)\nSmithsonian Ocean: Mantis shrimp",
+  "tags": [
+   "mantis shrimp",
+   "animal facts",
+   "ocean facts",
+   "physics",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "This Shrimp Punches Like a Bullet 🤯\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MantisShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "This Shrimp Punches Like a Bullet\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nHad you heard this before? Which mantis shrimp fact should we cover next?\n\n#MantisShrimp #AnimalFacts #OceanFacts"
+ },
+ "optimized": {
+  "title": "This Shrimp Punches Like a Bullet",
+  "hook": "The mantis shrimp punches with the acceleration of a bullet fired from a small gun.",
+  "instagram": "This Shrimp Punches Like a Bullet 🤯\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MantisShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "This Shrimp Punches Like a Bullet\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nHad you heard this before? Which mantis shrimp fact should we cover next?\n\n#MantisShrimp #AnimalFacts #OceanFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#MantisShrimp",
+    "#AnimalFacts",
+    "#OceanFacts"
+   ],
+   "instagram": [
+    "#MantisShrimp",
+    "#AnimalFacts",
+    "#OceanFacts",
+    "#Physics"
+   ],
+   "facebook": [
+    "#MantisShrimp",
+    "#AnimalFacts",
+    "#OceanFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Patek et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

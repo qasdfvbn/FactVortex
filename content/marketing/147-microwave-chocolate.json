@@ -1,0 +1,98 @@
+{
+ "id": "147-microwave-chocolate",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Microwave Oven Was Invented by Accident",
+  "description": "Percy Spencer at Raytheon noticed in about 1945 that a chocolate bar melted near an active magnetron; he tested popcorn and an egg, and Raytheon patented microwave cooking. The 1947 Radarange stood about 1.8 m tall.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Discovery #Physics #Inventions #ScienceFacts\n\nSources:\nSmithsonian Magazine: The Microwave Oven Was Invented by Accident\nIEEE Spectrum / Raytheon history: Percy Spencer and the Radarange",
+  "tags": [
+   "discovery",
+   "physics",
+   "inventions",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Microwave Oven Was Invented by Accident 🤯\n\nPercy Spencer at Raytheon noticed in about 1945 that a chocolate bar melted near an active magnetron; he tested popcorn and an egg, and Raytheon patented microwave cooking. The 1947 Radarange stood about 1.8 m tall.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Discovery #Physics #Inventions #ScienceFacts #DidYouKnow",
+  "facebook": "The Microwave Oven Was Invented by Accident\n\nPercy Spencer at Raytheon noticed in about 1945 that a chocolate bar melted near an active magnetron; he tested popcorn and an egg, and Raytheon patented microwave cooking. The 1947 Radarange stood about 1.8 m tall.\n\nHad you heard this before? Which discovery fact should we cover next?\n\n#Discovery #Physics #Inventions"
+ },
+ "optimized": {
+  "title": "The Microwave Oven Was Invented by Accident",
+  "hook": "The microwave oven was discovered thanks to a melted chocolate bar.",
+  "instagram": "The Microwave Oven Was Invented by Accident 🤯\n\nPercy Spencer at Raytheon noticed in about 1945 that a chocolate bar melted near an active magnetron; he tested popcorn and an egg, and Raytheon patented microwave cooking. The 1947 Radarange stood about 1.8 m tall.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Discovery #Physics #Inventions #ScienceFacts #DidYouKnow",
+  "facebook": "The Microwave Oven Was Invented by Accident\n\nPercy Spencer at Raytheon noticed in about 1945 that a chocolate bar melted near an active magnetron; he tested popcorn and an egg, and Raytheon patented microwave cooking. The 1947 Radarange stood about 1.8 m tall.\n\nHad you heard this before? Which discovery fact should we cover next?\n\n#Discovery #Physics #Inventions",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Discovery",
+    "#Physics",
+    "#Inventions"
+   ],
+   "instagram": [
+    "#Discovery",
+    "#Physics",
+    "#Inventions"
+   ],
+   "facebook": [
+    "#Discovery",
+    "#Physics",
+    "#Inventions"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Smithsonian Magazine: The Microwave Oven Was Invented by Accident. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

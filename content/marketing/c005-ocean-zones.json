@@ -1,0 +1,101 @@
+{
+ "id": "c005-ocean-zones",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "Below 1,000 Metres the Ocean Gets No Sunlight",
+  "description": "NOAA Ocean Exploration: the sunlight (epipelagic) zone extends to about 200 m; the twilight (mesopelagic) zone to 1,000 m receives only faint light; below 1,000 m (midnight zone, 1,000 to 4,000 m; abyss, 4,000 to 6,000 m; trenches, 6,000 to about 11,000 m) there is no sunlight. The Challenger Deep is about 10,935 m deep.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Ocean #DeepSea #MarineLife #Sea\n\nSources:\nNOAA Ocean Exploration, How far does light travel in the ocean?\nNOAA, Layers of the ocean (epipelagic to hadalpelagic)\nNOAA, Challenger Deep about 10,935 m",
+  "tags": [
+   "ocean",
+   "deep sea",
+   "marine life",
+   "sea",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Below 1,000 Metres the Ocean Gets No Sunlight 🤯\n\nNOAA Ocean Exploration: the sunlight (epipelagic) zone extends to about 200 m; the twilight (mesopelagic) zone to 1,000 m receives only faint light; below 1,000 m (midnight zone, 1,000 to 4,000 m; abyss, 4,000 to 6,000 m; trenches, 6,000 to about 11,000 m)…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #DeepSea #MarineLife #Sea #ScienceExplained #ScienceFacts",
+  "facebook": "Below 1,000 Metres the Ocean Gets No Sunlight\n\nNOAA Ocean Exploration: the sunlight (epipelagic) zone extends to about 200 m; the twilight (mesopelagic) zone to 1,000 m receives only faint light; below 1,000 m (midnight zone, 1,000 to 4,000 m; abyss, 4,000 to 6,000 m; trenches, 6,000 to about 11,000 m) there is no sunlight. The Challenger Deep is about 10,935 m deep.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #DeepSea #MarineLife"
+ },
+ "optimized": {
+  "title": "Below 1,000 Metres the Ocean Gets No Sunlight",
+  "hook": "Below 1,000 metres, the ocean never sees a single ray of sunlight.",
+  "instagram": "Below 1,000 Metres the Ocean Gets No Sunlight 🤯\n\nNOAA Ocean Exploration: the sunlight (epipelagic) zone extends to about 200 m; the twilight (mesopelagic) zone to 1,000 m receives only faint light; below 1,000 m (midnight zone, 1,000 to 4,000 m; abyss, 4,000 to 6,000 m; trenches, 6,000 to about 11,000 m)…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #DeepSea #MarineLife #Sea #ScienceExplained #ScienceFacts",
+  "facebook": "Below 1,000 Metres the Ocean Gets No Sunlight\n\nNOAA Ocean Exploration: the sunlight (epipelagic) zone extends to about 200 m; the twilight (mesopelagic) zone to 1,000 m receives only faint light; below 1,000 m (midnight zone, 1,000 to 4,000 m; abyss, 4,000 to 6,000 m; trenches, 6,000 to about 11,000 m) there is no sunlight. The Challenger Deep is about 10,935 m deep.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #DeepSea #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#DeepSea",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#DeepSea",
+    "#MarineLife",
+    "#Sea",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#DeepSea",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Exploration. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "45 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "45 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "47 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

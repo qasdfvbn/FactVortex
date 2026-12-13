@@ -1,0 +1,102 @@
+{
+ "id": "031-koala-sleep",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Koalas Sleep Up to 20 Hours a Day",
+  "description": "Koalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #KoalaFacts #AnimalFacts #Australia #CuteAnimals\n\nSources:\nAustralian Koala Foundation\nSan Diego Zoo Wildlife Alliance: Koala",
+  "tags": [
+   "koala facts",
+   "animal facts",
+   "australia",
+   "cute animals",
+   "nature",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Koalas Sleep Up to 20 Hours a Day 🤯\n\nKoalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#KoalaFacts #AnimalFacts #Australia #CuteAnimals #Nature #ScienceFacts",
+  "facebook": "Koalas Sleep Up to 20 Hours a Day\n\nKoalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nHad you heard this before? Which koala fact should we cover next?\n\n#KoalaFacts #AnimalFacts #Australia"
+ },
+ "optimized": {
+  "title": "Koalas Sleep Up to 20 Hours a Day",
+  "hook": "Koalas can sleep up to 20 hours a day.",
+  "instagram": "Koalas Sleep Up to 20 Hours a Day 🤯\n\nKoalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#KoalaFacts #AnimalFacts #Australia #CuteAnimals #Nature #ScienceFacts",
+  "facebook": "Koalas Sleep Up to 20 Hours a Day\n\nKoalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nHad you heard this before? Which koala fact should we cover next?\n\n#KoalaFacts #AnimalFacts #Australia",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#KoalaFacts",
+    "#AnimalFacts",
+    "#Australia"
+   ],
+   "instagram": [
+    "#KoalaFacts",
+    "#AnimalFacts",
+    "#Australia",
+    "#CuteAnimals",
+    "#Nature"
+   ],
+   "facebook": [
+    "#KoalaFacts",
+    "#AnimalFacts",
+    "#Australia"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Australian Koala Foundation. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": false,
+   "detail": "unsourced: [20.0]"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

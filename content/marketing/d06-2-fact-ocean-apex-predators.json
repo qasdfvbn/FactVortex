@@ -1,0 +1,107 @@
+{
+ "id": "d06-2-fact-ocean-apex-predators",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light",
+  "description": "In the deep, where sunlight never reaches, many hunters make their own light. Here is what scientists found.\n\nTheir prey includes the giant squid, a creature so elusive that it was first filmed alive in its natural habitat only in the twenty first century.\n\n#Ocean #Predators #GreatWhiteShark #Orca #Documentary #FactVortex #Shorts\n\nSources:\nNOAA Fisheries: great white shark, killer whale, sperm whale species pages (fisheries.noaa.gov)\nSmithsonian Ocean: sharks and rays, killer whales (ocean.si.edu)\nIUCN Red List: Carcharodon carcharias, Orcinus orca, Hydrurga leptonyx, Physeter macrocephalus\nKalmijn, A. J. (1971) The electric sense of sharks and rays, Journal of Experimental Biology 55\nJorgensen et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9\nPitman & Durban (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales, Marine Mammal Science 28",
+  "tags": [
+   "ocean",
+   "predators",
+   "great white shark",
+   "orca",
+   "killer whale",
+   "shark",
+   "leopard seal",
+   "sperm whale",
+   "marine biology",
+   "ocean documentary",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light 🤯\n\nIn the deep, where sunlight never reaches, many hunters make their own light. Here is what scientists found.\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Ocean #Predators #GreatWhiteShark #Orca #KillerWhale #Shark",
+  "facebook": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light\n\nIn the deep, where sunlight never reaches, many hunters make their own light. Here is what scientists found.\n\n#Ocean #Predators #GreatWhiteShark\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light",
+  "hook": "In the deep, where sunlight never reaches, many hunters make their own light.",
+  "instagram": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light 🤯\n\nIn the deep, where sunlight never reaches, many hunters make their own light. Here is what scientists found.\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Ocean #Predators #GreatWhiteShark #Orca #KillerWhale #Shark",
+  "facebook": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light\n\nIn the deep, where sunlight never reaches, many hunters make their own light. Here is what scientists found.\n\n#Ocean #Predators #GreatWhiteShark\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#Predators",
+    "#GreatWhiteShark"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#Predators",
+    "#GreatWhiteShark",
+    "#Orca",
+    "#KillerWhale"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#Predators",
+    "#GreatWhiteShark"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Fisheries: great white shark. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "63 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "63 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "65 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

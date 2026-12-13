@@ -1,0 +1,101 @@
+{
+ "id": "c053-hair-nail-growth",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Fingernails Grow About Twice as Fast as Your Toenails",
+  "description": "American Academy of Dermatology: fingernails grow about 3.47 mm a month and toenails about 1.62 mm (about 2.1 times slower); a lost fingernail takes about 4 to 6 months to regrow and a toenail 12 to 18 months. Hair grows about half an inch (about 1.25 cm, 12.5 mm) a month.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Health #Anatomy #Biology\n\nSources:\nAmerican Academy of Dermatology, Nail facts (3.47 mm and 1.62 mm per month)\nAmerican Academy of Dermatology, Hair growth (about half an inch per month)\nEncyclopaedia Britannica, Nail (anatomy)",
+  "tags": [
+   "human body",
+   "health",
+   "anatomy",
+   "biology",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Your Fingernails Grow About Twice as Fast as Your Toenails 🤯\n\nAmerican Academy of Dermatology: fingernails grow about 3.47 mm a month and toenails about 1.62 mm (about 2.1 times slower); a lost fingernail takes about 4 to 6 months to regrow and a toenail 12 to 18 months. Hair grows about half an inch (about 1.25 cm,…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Health #Anatomy #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Your Fingernails Grow About Twice as Fast as Your Toenails\n\nAmerican Academy of Dermatology: fingernails grow about 3.47 mm a month and toenails about 1.62 mm (about 2.1 times slower); a lost fingernail takes about 4 to 6 months to regrow and a toenail 12 to 18 months. Hair grows about half an inch (about 1.25 cm, 12.5 mm) a month.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Health #Anatomy"
+ },
+ "optimized": {
+  "title": "Your Fingernails Grow About Twice as Fast as Your Toenails",
+  "hook": "Your fingernails grow about twice as fast as your toenails.",
+  "instagram": "Your Fingernails Grow About Twice as Fast as Your Toenails 🤯\n\nAmerican Academy of Dermatology: fingernails grow about 3.47 mm a month and toenails about 1.62 mm (about 2.1 times slower); a lost fingernail takes about 4 to 6 months to regrow and a toenail 12 to 18 months. Hair grows about half an inch (about 1.25 cm,…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Health #Anatomy #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Your Fingernails Grow About Twice as Fast as Your Toenails\n\nAmerican Academy of Dermatology: fingernails grow about 3.47 mm a month and toenails about 1.62 mm (about 2.1 times slower); a lost fingernail takes about 4 to 6 months to regrow and a toenail 12 to 18 months. Hair grows about half an inch (about 1.25 cm, 12.5 mm) a month.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Health #Anatomy",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Health",
+    "#Anatomy"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Health",
+    "#Anatomy",
+    "#Biology",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Health",
+    "#Anatomy"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: American Academy of Dermatology. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "58 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "58 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "60 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

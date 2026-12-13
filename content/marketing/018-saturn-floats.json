@@ -1,0 +1,101 @@
+{
+ "id": "018-saturn-floats",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Saturn Would Float in Water",
+  "description": "Saturn's average density (about 0.69 g/cm³) is lower than water's, so in theory it would float.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #SaturnFacts #SpaceFacts #Planets #Astronomy\n\nSources:\nNASA Science: Saturn Facts",
+  "tags": [
+   "saturn facts",
+   "space facts",
+   "planets",
+   "astronomy",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Saturn Would Float in Water 🤯\n\nSaturn's average density (about 0.69 g/cm³) is lower than water's, so in theory it would float.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SaturnFacts #SpaceFacts #Planets #Astronomy #ScienceFacts #DidYouKnow",
+  "facebook": "Saturn Would Float in Water\n\nSaturn's average density (about 0.69 g/cm³) is lower than water's, so in theory it would float.\n\nHad you heard this before? Which saturn fact should we cover next?\n\n#SaturnFacts #SpaceFacts #Planets"
+ },
+ "optimized": {
+  "title": "Saturn Would Float in Water",
+  "hook": "If you had a big enough bathtub, Saturn would float.",
+  "instagram": "Saturn Would Float in Water 🤯\n\nSaturn's average density (about 0.69 g/cm³) is lower than water's, so in theory it would float.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SaturnFacts #SpaceFacts #Planets #Astronomy #ScienceFacts #DidYouKnow",
+  "facebook": "Saturn Would Float in Water\n\nSaturn's average density (about 0.69 g/cm³) is lower than water's, so in theory it would float.\n\nHad you heard this before? Which saturn fact should we cover next?\n\n#SaturnFacts #SpaceFacts #Planets",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SaturnFacts",
+    "#SpaceFacts",
+    "#Planets"
+   ],
+   "instagram": [
+    "#SaturnFacts",
+    "#SpaceFacts",
+    "#Planets",
+    "#Astronomy"
+   ],
+   "facebook": [
+    "#SaturnFacts",
+    "#SpaceFacts",
+    "#Planets"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science: Saturn Facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "27 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "27 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "29 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

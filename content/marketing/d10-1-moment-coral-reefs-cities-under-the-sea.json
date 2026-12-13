@@ -1,0 +1,107 @@
+{
+ "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Some Hunters Team Up Across Species",
+  "description": "Some hunters team up across species. A scene from our documentary Cities Under the Sea.\n\nIn 2024, researchers filming in the Red Sea reported that goatfish seem to explore and find prey, while the octopus decides where the group goes, sometimes punching fish that do not help.\n\n#CoralReef #CoralReefs #GreatBarrierReef #Ocean #Documentary #FactVortex #Shorts\n\nSources:\nNOAA Ocean Service and NOAA Coral Reef Conservation Program: coral reef facts, zooxanthellae, bleaching (oceanservice.noaa.gov, coralreef.noaa.gov)\nNOAA (2024) NOAA confirms 4th global coral bleaching event (noaa.gov, 15 April 2024)\nGreat Barrier Reef Marine Park Authority: coral spawning, reef facts (gbrmpa.gov.au)\nSmithsonian Ocean: corals, parrotfish, giant clams (ocean.si.edu)\nKohda et al. (2019) If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?, PLoS Biology 17\nBshary et al. (2006) Interspecific communicative and coordinated hunting between groupers and giant moray eels in the Red Sea, PLoS Biology 4",
+  "tags": [
+   "coral reef",
+   "coral reefs",
+   "great barrier reef",
+   "ocean",
+   "marine life",
+   "clownfish",
+   "parrotfish",
+   "cleaner wrasse",
+   "reef shark",
+   "sea turtle",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Some Hunters Team Up Across Species 🤯\n\nSome hunters team up across species. A scene from our documentary Cities Under the Sea.\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#CoralReef #CoralReefs #GreatBarrierReef #Ocean #MarineLife #Clownfish",
+  "facebook": "Some Hunters Team Up Across Species\n\nSome hunters team up across species. A scene from our documentary Cities Under the Sea.\n\n#CoralReef #CoralReefs #GreatBarrierReef\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Some Hunters Team Up Across Species",
+  "hook": "Some hunters team up across species.",
+  "instagram": "Some Hunters Team Up Across Species 🤯\n\nSome hunters team up across species. A scene from our documentary Cities Under the Sea.\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#CoralReef #CoralReefs #GreatBarrierReef #Ocean #MarineLife #Clownfish",
+  "facebook": "Some Hunters Team Up Across Species\n\nSome hunters team up across species. A scene from our documentary Cities Under the Sea.\n\n#CoralReef #CoralReefs #GreatBarrierReef\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#CoralReef",
+    "#CoralReefs",
+    "#GreatBarrierReef"
+   ],
+   "instagram": [
+    "#CoralReef",
+    "#CoralReefs",
+    "#GreatBarrierReef",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "facebook": [
+    "#CoralReef",
+    "#CoralReefs",
+    "#GreatBarrierReef"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Service and NOAA Coral Reef Conservation Program: coral reef facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "35 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "35 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "37 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

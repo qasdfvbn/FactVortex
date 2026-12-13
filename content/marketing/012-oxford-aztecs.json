@@ -1,0 +1,101 @@
+{
+ "id": "012-oxford-aztecs",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Oxford University Is Older Than the Aztecs",
+  "description": "Teaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #HistoryFacts #Oxford #Aztec #FunFacts\n\nSources:\nUniversity of Oxford: Introduction and history\nBritannica: Tenochtitlan",
+  "tags": [
+   "history facts",
+   "oxford",
+   "aztec",
+   "fun facts",
+   "education",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Oxford University Is Older Than the Aztecs 🤯\n\nTeaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HistoryFacts #Oxford #Aztec #Education #ScienceFacts #DidYouKnow",
+  "facebook": "Oxford University Is Older Than the Aztecs\n\nTeaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nHad you heard this before? Which history fact should we cover next?\n\n#HistoryFacts #Oxford #Aztec"
+ },
+ "optimized": {
+  "title": "Oxford University Is Older Than the Aztecs",
+  "hook": "Oxford University is older than the Aztec Empire.",
+  "instagram": "Oxford University Is Older Than the Aztecs 🤯\n\nTeaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HistoryFacts #Oxford #Aztec #Education #ScienceFacts #DidYouKnow",
+  "facebook": "Oxford University Is Older Than the Aztecs\n\nTeaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nHad you heard this before? Which history fact should we cover next?\n\n#HistoryFacts #Oxford #Aztec",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HistoryFacts",
+    "#Oxford",
+    "#Aztec"
+   ],
+   "instagram": [
+    "#HistoryFacts",
+    "#Oxford",
+    "#Aztec",
+    "#Education"
+   ],
+   "facebook": [
+    "#HistoryFacts",
+    "#Oxford",
+    "#Aztec"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: University of Oxford: Introduction and history. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "42 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "42 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "44 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

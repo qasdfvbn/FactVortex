@@ -1,0 +1,100 @@
+{
+ "id": "c037-earth-layers",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre",
+  "description": "USGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field; the solid inner core (radius about 1,221 km) exceeds 5,000 °C but stays solid under immense pressure. Layer values in the diagram: 35 + 2,855 + 2,260 + 1,221 = 6,371 km.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Geology #ScienceFacts #Planet\n\nSources:\nUSGS, The interior of the Earth\nEncyclopaedia Britannica, Earth's core and mantle",
+  "tags": [
+   "earth",
+   "geology",
+   "science facts",
+   "planet",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre 🤯\n\nUSGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field;…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #Planet #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre\n\nUSGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field; the solid inner core (radius about 1,221 km) exceeds 5,000 °C but stays solid under immense pressure. Layer values in the diagram: 35 +…\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #Planet"
+ },
+ "optimized": {
+  "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre",
+  "hook": "Dig to Earth's centre: 6,371 kilometres down.",
+  "instagram": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre 🤯\n\nUSGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field;…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #Planet #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre\n\nUSGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field; the solid inner core (radius about 1,221 km) exceeds 5,000 °C but stays solid under immense pressure. Layer values in the diagram: 35 +…\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #Planet",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Geology",
+    "#Planet"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Geology",
+    "#Planet",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Geology",
+    "#Planet"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "58 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "58 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "60 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

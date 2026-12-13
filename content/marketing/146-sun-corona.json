@@ -1,0 +1,100 @@
+{
+ "id": "146-sun-corona",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Sun's Atmosphere Is Hotter Than Its Surface",
+  "description": "The Sun's photosphere is about 5,500°C while the corona exceeds 1 million °C (NASA). The coronal heating problem remains open; candidate mechanisms include magnetic waves and nanoflares. Parker Solar Probe first entered the corona in 2021.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Astronomy #Mystery #Nasa\n\nSources:\nNASA: Parker Solar Probe; NASA (2021) NASA Enters the Solar Atmosphere for the First Time\nNASA Science: The Sun's corona",
+  "tags": [
+   "space",
+   "astronomy",
+   "mystery",
+   "nasa",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Sun's Atmosphere Is Hotter Than Its Surface 🤯\n\nThe Sun's photosphere is about 5,500°C while the corona exceeds 1 million °C (NASA). The coronal heating problem remains open; candidate mechanisms include magnetic waves and nanoflares.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Mystery #Nasa #ScienceFacts #DidYouKnow",
+  "facebook": "The Sun's Atmosphere Is Hotter Than Its Surface\n\nThe Sun's photosphere is about 5,500°C while the corona exceeds 1 million °C (NASA). The coronal heating problem remains open; candidate mechanisms include magnetic waves and nanoflares. Parker Solar Probe first entered the corona in 2021.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Mystery"
+ },
+ "optimized": {
+  "title": "The Sun's Atmosphere Is Hotter Than Its Surface",
+  "hook": "The Sun's outer atmosphere is hundreds of times hotter than its surface.",
+  "instagram": "The Sun's Atmosphere Is Hotter Than Its Surface 🤯\n\nThe Sun's photosphere is about 5,500°C while the corona exceeds 1 million °C (NASA). The coronal heating problem remains open; candidate mechanisms include magnetic waves and nanoflares.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Mystery #Nasa #ScienceFacts #DidYouKnow",
+  "facebook": "The Sun's Atmosphere Is Hotter Than Its Surface\n\nThe Sun's photosphere is about 5,500°C while the corona exceeds 1 million °C (NASA). The coronal heating problem remains open; candidate mechanisms include magnetic waves and nanoflares. Parker Solar Probe first entered the corona in 2021.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Mystery",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Astronomy",
+    "#Mystery"
+   ],
+   "instagram": [
+    "#Space",
+    "#Astronomy",
+    "#Mystery",
+    "#Nasa"
+   ],
+   "facebook": [
+    "#Space",
+    "#Astronomy",
+    "#Mystery"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA: Parker Solar Probe; NASA. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "47 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "47 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "49 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

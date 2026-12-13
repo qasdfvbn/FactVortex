@@ -1,0 +1,101 @@
+{
+ "id": "170-naked-mole-rat-no-oxygen",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen",
+  "description": "Park et al. (Science, 2017) showed naked mole-rats survived 18 minutes of zero oxygen in the lab by switching to fructose-driven anaerobic metabolism, while mice died within about a minute.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Animals #NakedMoleRat #Biology #Oxygen\n\nSources:\nPark T. J. et al. (2017), Fructose-driven glycolysis supports anoxia resistance in the naked mole-rat, Science 356\nUniversity of Illinois Chicago press release, April 2017",
+  "tags": [
+   "animals",
+   "naked mole-rat",
+   "biology",
+   "oxygen",
+   "animal facts",
+   "shorts"
+  ],
+  "instagram": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen 🤯\n\nPark et al. (Science, 2017) showed naked mole-rats survived 18 minutes of zero oxygen in the lab by switching to fructose-driven anaerobic metabolism, while mice died within about a minute.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #NakedMoleRat #Biology #Oxygen #AnimalFacts #ScienceFacts",
+  "facebook": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen\n\nPark et al. (Science, 2017) showed naked mole-rats survived 18 minutes of zero oxygen in the lab by switching to fructose-driven anaerobic metabolism, while mice died within about a minute.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #NakedMoleRat #Biology"
+ },
+ "optimized": {
+  "title": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen",
+  "hook": "This animal survived eighteen minutes with zero oxygen, and walked away unharmed.",
+  "instagram": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen 🤯\n\nPark et al. (Science, 2017) showed naked mole-rats survived 18 minutes of zero oxygen in the lab by switching to fructose-driven anaerobic metabolism, while mice died within about a minute.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #NakedMoleRat #Biology #Oxygen #AnimalFacts #ScienceFacts",
+  "facebook": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen\n\nPark et al. (Science, 2017) showed naked mole-rats survived 18 minutes of zero oxygen in the lab by switching to fructose-driven anaerobic metabolism, while mice died within about a minute.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #NakedMoleRat #Biology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Animals",
+    "#NakedMoleRat",
+    "#Biology"
+   ],
+   "instagram": [
+    "#Animals",
+    "#NakedMoleRat",
+    "#Biology",
+    "#Oxygen",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Animals",
+    "#NakedMoleRat",
+    "#Biology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Park T. J. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "51 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "51 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "53 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

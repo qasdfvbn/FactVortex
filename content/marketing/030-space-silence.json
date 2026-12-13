@@ -1,0 +1,101 @@
+{
+ "id": "030-space-silence",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Space Is Completely Silent",
+  "description": "Sound needs a medium to travel. In the near-vacuum of space there is almost nothing to carry sound waves.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #SpaceFacts #Sound #Physics #Astronomy\n\nSources:\nNASA: Sound in space",
+  "tags": [
+   "space facts",
+   "sound",
+   "physics",
+   "astronomy",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Space Is Completely Silent 🤯\n\nSound needs a medium to travel. In the near-vacuum of space there is almost nothing to carry sound waves.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SpaceFacts #Sound #Physics #Astronomy #ScienceFacts #DidYouKnow",
+  "facebook": "Space Is Completely Silent\n\nSound needs a medium to travel. In the near-vacuum of space there is almost nothing to carry sound waves.\n\nHad you heard this before? Which space fact should we cover next?\n\n#SpaceFacts #Sound #Physics"
+ },
+ "optimized": {
+  "title": "Space Is Completely Silent",
+  "hook": "If a star exploded right next to you in space, you wouldn't hear a thing.",
+  "instagram": "Space Is Completely Silent 🤯\n\nSound needs a medium to travel. In the near-vacuum of space there is almost nothing to carry sound waves.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SpaceFacts #Sound #Physics #Astronomy #ScienceFacts #DidYouKnow",
+  "facebook": "Space Is Completely Silent\n\nSound needs a medium to travel. In the near-vacuum of space there is almost nothing to carry sound waves.\n\nHad you heard this before? Which space fact should we cover next?\n\n#SpaceFacts #Sound #Physics",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SpaceFacts",
+    "#Sound",
+    "#Physics"
+   ],
+   "instagram": [
+    "#SpaceFacts",
+    "#Sound",
+    "#Physics",
+    "#Astronomy"
+   ],
+   "facebook": [
+    "#SpaceFacts",
+    "#Sound",
+    "#Physics"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA: Sound in space. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "26 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "26 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "28 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

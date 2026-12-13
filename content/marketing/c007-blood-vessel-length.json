@@ -1,0 +1,101 @@
+{
+ "id": "c007-blood-vessel-length",
+ "format": "creative",
+ "style": "scale",
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Blood Vessels Could Circle Earth 2.5 Times",
+  "description": "The Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells (about 7.5 micrometres) pass in single file; a human hair is about 70 micrometres thick. Veins have one-way valves; leg muscles squeeze veins to return blood.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Anatomy #Blood #Biology\n\nSources:\nThe Franklin Institute, Blood vessels (about 60,000 miles)\nEncyclopaedia Britannica, Capillary\nEncyclopaedia Britannica, Vein (valves)",
+  "tags": [
+   "human body",
+   "anatomy",
+   "blood",
+   "biology",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Your Blood Vessels Could Circle Earth 2.5 Times 🤯\n\nThe Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Anatomy #Blood #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Your Blood Vessels Could Circle Earth 2.5 Times\n\nThe Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells (about 7.5 micrometres) pass in single file; a human hair is about 70 micrometres thick. Veins have one-way valves; leg muscles squeeze…\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Anatomy #Blood"
+ },
+ "optimized": {
+  "title": "Your Blood Vessels Could Circle Earth 2.5 Times",
+  "hook": "Your blood vessels could circle Earth 2.5 times.",
+  "instagram": "Your Blood Vessels Could Circle Earth 2.5 Times 🤯\n\nThe Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Anatomy #Blood #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Your Blood Vessels Could Circle Earth 2.5 Times\n\nThe Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells (about 7.5 micrometres) pass in single file; a human hair is about 70 micrometres thick. Veins have one-way valves; leg muscles squeeze…\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Anatomy #Blood",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Anatomy",
+    "#Blood"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Anatomy",
+    "#Blood",
+    "#Biology",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Anatomy",
+    "#Blood"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: The Franklin Institute. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "47 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "47 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "49 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

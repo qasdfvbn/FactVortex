@@ -1,0 +1,102 @@
+{
+ "id": "097-woodpecker-tongue",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Woodpecker's Tongue Wraps Around Its Skull",
+  "description": "In woodpeckers, the hyoid apparatus supporting the tongue extends around the back and over the top of the skull, letting the tongue reach deep into holes; many species have barbed tongue tips and sticky saliva. Drumming rates of roughly 15-25 strikes per second are typical.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Woodpecker #Birds #Animals #AnimalFacts\n\nSources:\nCornell Lab of Ornithology, All About Birds: woodpeckers\nJung et al. (2016) Structural analysis of the tongue and hyoid apparatus in a woodpecker, Acta Biomaterialia 37",
+  "tags": [
+   "woodpecker",
+   "birds",
+   "animals",
+   "animal facts",
+   "wildlife",
+   "nature",
+   "shorts"
+  ],
+  "instagram": "A Woodpecker's Tongue Wraps Around Its Skull 🤯\n\nIn woodpeckers, the hyoid apparatus supporting the tongue extends around the back and over the top of the skull, letting the tongue reach deep into holes; many species have barbed tongue tips and sticky saliva. Drumming rates of roughly 15-25 strikes per…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Woodpecker #Birds #Animals #AnimalFacts #Wildlife #Nature",
+  "facebook": "A Woodpecker's Tongue Wraps Around Its Skull\n\nIn woodpeckers, the hyoid apparatus supporting the tongue extends around the back and over the top of the skull, letting the tongue reach deep into holes; many species have barbed tongue tips and sticky saliva. Drumming rates of roughly 15-25 strikes per second are typical.\n\nHad you heard this before? Which woodpecker fact should we cover next?\n\n#Woodpecker #Birds #Animals"
+ },
+ "optimized": {
+  "title": "A Woodpecker's Tongue Wraps Around Its Skull",
+  "hook": "A woodpecker's tongue is so long it wraps around its skull.",
+  "instagram": "A Woodpecker's Tongue Wraps Around Its Skull 🤯\n\nIn woodpeckers, the hyoid apparatus supporting the tongue extends around the back and over the top of the skull, letting the tongue reach deep into holes; many species have barbed tongue tips and sticky saliva. Drumming rates of roughly 15-25 strikes per…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Woodpecker #Birds #Animals #AnimalFacts #Wildlife #Nature",
+  "facebook": "A Woodpecker's Tongue Wraps Around Its Skull\n\nIn woodpeckers, the hyoid apparatus supporting the tongue extends around the back and over the top of the skull, letting the tongue reach deep into holes; many species have barbed tongue tips and sticky saliva. Drumming rates of roughly 15-25 strikes per second are typical.\n\nHad you heard this before? Which woodpecker fact should we cover next?\n\n#Woodpecker #Birds #Animals",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Woodpecker",
+    "#Birds",
+    "#Animals"
+   ],
+   "instagram": [
+    "#Woodpecker",
+    "#Birds",
+    "#Animals",
+    "#AnimalFacts",
+    "#Wildlife"
+   ],
+   "facebook": [
+    "#Woodpecker",
+    "#Birds",
+    "#Animals"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Cornell Lab of Ornithology. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "44 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "44 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "46 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,101 @@
+{
+ "id": "016-everest-growing",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Mount Everest Is Still Growing",
+  "description": "The ongoing collision of the Indian and Eurasian plates continues to uplift the Himalayas by a few millimeters per year. Everest's official height was set at 8,848.86 m in 2020.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #MountEverest #Geology #EarthScience #Himalayas\n\nSources:\nUSGS: Understanding plate motions\nBBC News (2020): Everest height announced",
+  "tags": [
+   "mount everest",
+   "geology",
+   "earth science",
+   "himalayas",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Mount Everest Is Still Growing 🤯\n\nThe ongoing collision of the Indian and Eurasian plates continues to uplift the Himalayas by a few millimeters per year. Everest's official height was set at 8,848.86 m in 2020.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MountEverest #Geology #EarthScience #Himalayas #ScienceFacts #DidYouKnow",
+  "facebook": "Mount Everest Is Still Growing\n\nThe ongoing collision of the Indian and Eurasian plates continues to uplift the Himalayas by a few millimeters per year. Everest's official height was set at 8,848.86 m in 2020.\n\nHad you heard this before? Which mount everest fact should we cover next?\n\n#MountEverest #Geology #EarthScience"
+ },
+ "optimized": {
+  "title": "Mount Everest Is Still Growing",
+  "hook": "Mount Everest is still getting taller.",
+  "instagram": "Mount Everest Is Still Growing 🤯\n\nThe ongoing collision of the Indian and Eurasian plates continues to uplift the Himalayas by a few millimeters per year. Everest's official height was set at 8,848.86 m in 2020.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MountEverest #Geology #EarthScience #Himalayas #ScienceFacts #DidYouKnow",
+  "facebook": "Mount Everest Is Still Growing\n\nThe ongoing collision of the Indian and Eurasian plates continues to uplift the Himalayas by a few millimeters per year. Everest's official height was set at 8,848.86 m in 2020.\n\nHad you heard this before? Which mount everest fact should we cover next?\n\n#MountEverest #Geology #EarthScience",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#MountEverest",
+    "#Geology",
+    "#EarthScience"
+   ],
+   "instagram": [
+    "#MountEverest",
+    "#Geology",
+    "#EarthScience",
+    "#Himalayas"
+   ],
+   "facebook": [
+    "#MountEverest",
+    "#Geology",
+    "#EarthScience"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS: Understanding plate motions. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "30 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "30 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "32 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

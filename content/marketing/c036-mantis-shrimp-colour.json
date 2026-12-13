@@ -1,0 +1,101 @@
+{
+ "id": "c036-mantis-shrimp-colour",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours",
+  "description": "Thoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed a fast recognition-style colour vision.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #MarineLife #Ocean #AnimalFacts #Research\n\nSources:\nThoen H. H. et al. (2014), A different form of color vision in mantis shrimp, Science 343 (University of Queensland)",
+  "tags": [
+   "marine life",
+   "ocean",
+   "animal facts",
+   "research",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours 🤯\n\nThoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MarineLife #Ocean #AnimalFacts #Research #ScienceExplained #ScienceFacts",
+  "facebook": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours\n\nThoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed a fast recognition-style colour vision.\n\nHad you heard this before? Which marine life fact should we cover next?\n\n#MarineLife #Ocean #AnimalFacts"
+ },
+ "optimized": {
+  "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours",
+  "hook": "Mantis shrimp have 12 colour receptors. You have 3.",
+  "instagram": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours 🤯\n\nThoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MarineLife #Ocean #AnimalFacts #Research #ScienceExplained #ScienceFacts",
+  "facebook": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours\n\nThoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed a fast recognition-style colour vision.\n\nHad you heard this before? Which marine life fact should we cover next?\n\n#MarineLife #Ocean #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#MarineLife",
+    "#Ocean",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#MarineLife",
+    "#Ocean",
+    "#AnimalFacts",
+    "#Research",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#MarineLife",
+    "#Ocean",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Thoen H. H. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "64 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "64 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "66 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,107 @@
+{
+ "id": "d19-1-moment-rainforests-wildest-jungles",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches",
+  "description": "The harpy eagle snatches monkeys and sloths straight from the branches. A scene from our documentary Rainforest.\n\nA pair raises just one chick every two to three years, so every young eagle matters.\n\n#HarpyEagle #Sloth #Rainforest #AmazonRainforest #Documentary #FactVortex #Shorts\n\nSources:\nFAO (2020) Global Forest Resources Assessment; Encyclopaedia Britannica: Tropical rainforest; WWF: rainforest biodiversity\nNobre, A. D. (2014) The Future Climate of Amazonia, scientific assessment report (ARA/INPA); Staal et al. (2018) Forest-rainfall cascades buffer against drought across the Amazon, Nature Climate Change 8\nSmithsonian's National Zoo: Jaguar; Hunt, M. et al. / Christiansen & Wroe (2007) Bite forces and evolutionary adaptations to feeding ecology in carnivores, Ecology 88\nDaly, Myers & Whittaker (1987) Further classification of skin alkaloids from neotropical poison frogs, Toxicon 25; Saporito et al. (2004) Formicine ants: an arthropod source for the pumiliotoxin alkaloids of dendrobatid poison frogs, PNAS 101\nSchultz & Brady (2008) Major evolutionary transitions in ant agriculture, PNAS 105; Hölldobler & Wilson (2011) The Leafcutter Ants: Civilization by Instinct\nThe Peregrine Fund: Harpy Eagle (peregrinefund.org); Smithsonian's National Zoo: Harpy Eagle",
+  "tags": [
+   "harpy eagle",
+   "sloth",
+   "rainforest",
+   "amazon rainforest",
+   "jungle",
+   "wildlife",
+   "jaguar",
+   "poison dart frog",
+   "leafcutter ants",
+   "rafflesia",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches 🤯\n\nThe harpy eagle snatches monkeys and sloths straight from the branches. A scene from our documentary Rainforest.\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#HarpyEagle #Sloth #Rainforest #AmazonRainforest #Jungle #Wildlife",
+  "facebook": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches\n\nThe harpy eagle snatches monkeys and sloths straight from the branches. A scene from our documentary Rainforest.\n\n#HarpyEagle #Sloth #Rainforest\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches",
+  "hook": "The harpy eagle snatches monkeys and sloths straight from the branches.",
+  "instagram": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches 🤯\n\nThe harpy eagle snatches monkeys and sloths straight from the branches. A scene from our documentary Rainforest.\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#HarpyEagle #Sloth #Rainforest #AmazonRainforest #Jungle #Wildlife",
+  "facebook": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches\n\nThe harpy eagle snatches monkeys and sloths straight from the branches. A scene from our documentary Rainforest.\n\n#HarpyEagle #Sloth #Rainforest\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HarpyEagle",
+    "#Sloth",
+    "#Rainforest"
+   ],
+   "instagram": [
+    "#HarpyEagle",
+    "#Sloth",
+    "#Rainforest",
+    "#AmazonRainforest",
+    "#Jungle"
+   ],
+   "facebook": [
+    "#HarpyEagle",
+    "#Sloth",
+    "#Rainforest"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: FAO. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "70 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "70 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "72 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

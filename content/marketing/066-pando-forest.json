@@ -1,0 +1,101 @@
+{
+ "id": "066-pando-forest",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "One of the Largest Living Things Is a Forest",
+  "description": "Pando is a clonal quaking aspen colony in Utah: about 47,000 stems from one root system, estimated around 6,000 tonnes.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Pando #Trees #Nature #BiggestOrganism\n\nSources:\nUSDA Forest Service: Pando (Fishlake National Forest)",
+  "tags": [
+   "pando",
+   "trees",
+   "nature",
+   "biggest organism",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "One of the Largest Living Things Is a Forest 🤯\n\nPando is a clonal quaking aspen colony in Utah: about 47,000 stems from one root system, estimated around 6,000 tonnes.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Pando #Trees #Nature #BiggestOrganism #ScienceFacts #DidYouKnow",
+  "facebook": "One of the Largest Living Things Is a Forest\n\nPando is a clonal quaking aspen colony in Utah: about 47,000 stems from one root system, estimated around 6,000 tonnes.\n\nHad you heard this before? Which pando fact should we cover next?\n\n#Pando #Trees #Nature"
+ },
+ "optimized": {
+  "title": "One of the Largest Living Things Is a Forest",
+  "hook": "This entire forest is one living thing.",
+  "instagram": "One of the Largest Living Things Is a Forest 🤯\n\nPando is a clonal quaking aspen colony in Utah: about 47,000 stems from one root system, estimated around 6,000 tonnes.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Pando #Trees #Nature #BiggestOrganism #ScienceFacts #DidYouKnow",
+  "facebook": "One of the Largest Living Things Is a Forest\n\nPando is a clonal quaking aspen colony in Utah: about 47,000 stems from one root system, estimated around 6,000 tonnes.\n\nHad you heard this before? Which pando fact should we cover next?\n\n#Pando #Trees #Nature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Pando",
+    "#Trees",
+    "#Nature"
+   ],
+   "instagram": [
+    "#Pando",
+    "#Trees",
+    "#Nature",
+    "#BiggestOrganism"
+   ],
+   "facebook": [
+    "#Pando",
+    "#Trees",
+    "#Nature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USDA Forest Service: Pando. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "44 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "44 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "46 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,102 @@
+{
+ "id": "101-great-barrier-reef",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Largest Structure Built by Living Things",
+  "description": "The Great Barrier Reef is about 2,300 km long and made of about 2,900 individual reefs and 900 islands (Great Barrier Reef Marine Park Authority). It is built by coral polyps secreting calcium carbonate skeletons and is visible from orbit.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #GreatBarrierReef #CoralReef #Ocean #MarineLife\n\nSources:\nGreat Barrier Reef Marine Park Authority: Reef facts (gbrmpa.gov.au)\nNASA Earth Observatory: Great Barrier Reef",
+  "tags": [
+   "great barrier reef",
+   "coral reef",
+   "ocean",
+   "marine life",
+   "australia",
+   "nature",
+   "shorts"
+  ],
+  "instagram": "The Largest Structure Built by Living Things 🤯\n\nThe Great Barrier Reef is about 2,300 km long and made of about 2,900 individual reefs and 900 islands (Great Barrier Reef Marine Park Authority). It is built by coral polyps secreting calcium carbonate skeletons and is visible from orbit.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#GreatBarrierReef #CoralReef #Ocean #MarineLife #Australia #Nature",
+  "facebook": "The Largest Structure Built by Living Things\n\nThe Great Barrier Reef is about 2,300 km long and made of about 2,900 individual reefs and 900 islands (Great Barrier Reef Marine Park Authority). It is built by coral polyps secreting calcium carbonate skeletons and is visible from orbit.\n\nHad you heard this before? Which great barrier reef fact should we cover next?\n\n#GreatBarrierReef #CoralReef #Ocean"
+ },
+ "optimized": {
+  "title": "The Largest Structure Built by Living Things",
+  "hook": "The largest structure built by living things isn't a city. It's a reef.",
+  "instagram": "The Largest Structure Built by Living Things 🤯\n\nThe Great Barrier Reef is about 2,300 km long and made of about 2,900 individual reefs and 900 islands (Great Barrier Reef Marine Park Authority). It is built by coral polyps secreting calcium carbonate skeletons and is visible from orbit.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#GreatBarrierReef #CoralReef #Ocean #MarineLife #Australia #Nature",
+  "facebook": "The Largest Structure Built by Living Things\n\nThe Great Barrier Reef is about 2,300 km long and made of about 2,900 individual reefs and 900 islands (Great Barrier Reef Marine Park Authority). It is built by coral polyps secreting calcium carbonate skeletons and is visible from orbit.\n\nHad you heard this before? Which great barrier reef fact should we cover next?\n\n#GreatBarrierReef #CoralReef #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#GreatBarrierReef",
+    "#CoralReef",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#GreatBarrierReef",
+    "#CoralReef",
+    "#Ocean",
+    "#MarineLife",
+    "#Australia"
+   ],
+   "facebook": [
+    "#GreatBarrierReef",
+    "#CoralReef",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Great Barrier Reef Marine Park Authority: Reef facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "44 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "44 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "46 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

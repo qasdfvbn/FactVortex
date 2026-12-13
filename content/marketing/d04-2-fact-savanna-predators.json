@@ -1,0 +1,108 @@
+{
+ "id": "d04-2-fact-savanna-predators",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal",
+  "description": "Crocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\nOnce a crocodile grips its prey, it drags it underwater.\n\n#Lion #NileCrocodile #Animals #Savanna #Documentary #FactVortex #Shorts\n\nSources:\nIUCN Red List: Panthera leo, Acinonyx jubatus, Panthera pardus, Crocuta crocuta, Lycaon pictus (iucnredlist.org)\nWilson et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498\nHubel et al. (2016) Energy cost and return for hunting in African wild dogs and cheetahs, Nature Communications 7\nWalker et al. (2017) Sneeze to leave: African wild dogs use variable quorum thresholds, Proc. R. Soc. B 284\nKruuk, H. (1972) The Spotted Hyena: A Study of Predation and Social Behavior, University of Chicago Press\nErickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7",
+  "tags": [
+   "lion",
+   "nile crocodile",
+   "animals",
+   "savanna",
+   "predators",
+   "cheetah",
+   "leopard",
+   "hyena",
+   "african wild dog",
+   "wildlife documentary",
+   "africa",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal 🤯\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #NileCrocodile #Animals #Savanna #Predators #Cheetah",
+  "facebook": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n#Lion #NileCrocodile #Animals\n\n🎬 Watch the full documentary “Kings of the Savanna” on YouTube:\n▶️ https://youtu.be/X-HKS5LLkxg"
+ },
+ "optimized": {
+  "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal",
+  "hook": "Crocodilians have the strongest bite ever measured in a living animal.",
+  "instagram": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal 🤯\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #NileCrocodile #Animals #Savanna #Predators #Cheetah",
+  "facebook": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n#Lion #NileCrocodile #Animals\n\n🎬 Watch the full documentary “Kings of the Savanna” on YouTube:\n▶️ https://youtu.be/X-HKS5LLkxg",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Lion",
+    "#NileCrocodile",
+    "#Animals"
+   ],
+   "instagram": [
+    "#Lion",
+    "#NileCrocodile",
+    "#Animals",
+    "#Savanna",
+    "#Predators"
+   ],
+   "facebook": [
+    "#Lion",
+    "#NileCrocodile",
+    "#Animals"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: IUCN Red List: Panthera leo. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "69 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "69 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "71 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

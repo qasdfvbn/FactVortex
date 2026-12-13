@@ -1,0 +1,108 @@
+{
+ "id": "d17-2-fact-scientific-mysteries",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Many Scientists Doubted That Ball Lightning Was Real",
+  "description": "Many scientists doubted that ball lightning was real. Here is what scientists found.\n\nThen, in 2012, researchers in China studying lightning filmed one by chance, with an instrument that also recorded its light.\n\n#BallLightning #ScienceFacts #ScientificMysteries #UnsolvedMysteries #Documentary #FactVortex #Shorts\n\nSources:\nRubin & Ford (1970) Rotation of the Andromeda Nebula from a spectroscopic survey of emission regions, ApJ 159; Zwicky (1933) Helvetica Physica Acta 6\nPlanck Collaboration (2020) Planck 2018 results VI: cosmological parameters, A&A 641; NASA Science: Dark Energy, Dark Matter (science.nasa.gov)\nRiess et al. (1998) AJ 116; Perlmutter et al. (1999) ApJ 517; Nobel Prize in Physics 2011 (nobelprize.org)\nEhman, J. R. (2011) The Big Ear Wow! Signal: what we know and don't know about it after 33 years (bigear.org); NAAPO / Ohio State University Radio Observatory\nSchmidt, J. (1923) The breeding places of the eel, Phil. Trans. R. Soc. B 211; Wright et al. (2022) First direct evidence of adult European eels migrating to their breeding place in the Sargasso Sea, Scientific Reports 12\nNath et al. (2017) The jellyfish Cassiopea exhibits a sleep-like state, Current Biology 27; Xie et al. (2013) Sleep drives metabolite clearance from the adult brain, Science 342",
+  "tags": [
+   "ball lightning",
+   "science facts",
+   "scientific mysteries",
+   "unsolved mysteries",
+   "dark matter",
+   "dark energy",
+   "wow signal",
+   "eels",
+   "sargasso sea",
+   "sleep",
+   "bird navigation",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Many Scientists Doubted That Ball Lightning Was Real 🤯\n\nMany scientists doubted that ball lightning was real. Here is what scientists found.\n\n🎬 Watch the full documentary “Unsolved” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#BallLightning #ScientificMysteries #UnsolvedMysteries #DarkMatter #DarkEnergy #WowSignal",
+  "facebook": "Many Scientists Doubted That Ball Lightning Was Real\n\nMany scientists doubted that ball lightning was real. Here is what scientists found.\n\n#BallLightning #ScientificMysteries #UnsolvedMysteries\n\n🎬 Watch the full documentary “Unsolved” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Many Scientists Doubted That Ball Lightning Was Real",
+  "hook": "Many scientists doubted that ball lightning was real.",
+  "instagram": "Many Scientists Doubted That Ball Lightning Was Real 🤯\n\nMany scientists doubted that ball lightning was real. Here is what scientists found.\n\n🎬 Watch the full documentary “Unsolved” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#BallLightning #ScientificMysteries #UnsolvedMysteries #DarkMatter #DarkEnergy #WowSignal",
+  "facebook": "Many Scientists Doubted That Ball Lightning Was Real\n\nMany scientists doubted that ball lightning was real. Here is what scientists found.\n\n#BallLightning #ScientificMysteries #UnsolvedMysteries\n\n🎬 Watch the full documentary “Unsolved” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#BallLightning",
+    "#ScientificMysteries",
+    "#UnsolvedMysteries"
+   ],
+   "instagram": [
+    "#BallLightning",
+    "#ScientificMysteries",
+    "#UnsolvedMysteries",
+    "#DarkMatter",
+    "#DarkEnergy"
+   ],
+   "facebook": [
+    "#BallLightning",
+    "#ScientificMysteries",
+    "#UnsolvedMysteries"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Rubin & Ford. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "52 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "52 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "54 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

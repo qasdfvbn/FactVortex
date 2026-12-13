@@ -1,0 +1,100 @@
+{
+ "id": "138-penitentes",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Fields of Ice Spikes Taller Than People",
+  "description": "Penitentes are tall, thin blades of hardened snow or ice formed by sublimation in dry, high-altitude regions such as the Andes above ~4,000 m, reaching from centimetres to over 4-5 m. Moores et al. (2017) proposed giant penitentes on Pluto's Tartarus Dorsa.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #ExtremeNature #NaturalPhenomena #Earth #Geology\n\nSources:\nLliboutry (1954) The origin of penitents, Journal of Glaciology 2\nMoores et al. (2017) Penitentes as the origin of the bladed terrain of Tartarus Dorsa on Pluto, Nature 541",
+  "tags": [
+   "extreme nature",
+   "natural phenomena",
+   "earth",
+   "geology",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Fields of Ice Spikes Taller Than People 🤯\n\nPenitentes are tall, thin blades of hardened snow or ice formed by sublimation in dry, high-altitude regions such as the Andes above ~4,000 m, reaching from centimetres to over 4-5 m. Moores et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ExtremeNature #NaturalPhenomena #Earth #Geology #ScienceFacts #DidYouKnow",
+  "facebook": "Fields of Ice Spikes Taller Than People\n\nPenitentes are tall, thin blades of hardened snow or ice formed by sublimation in dry, high-altitude regions such as the Andes above ~4,000 m, reaching from centimetres to over 4-5 m. Moores et al. (2017) proposed giant penitentes on Pluto's Tartarus Dorsa.\n\nHad you heard this before? Which extreme nature fact should we cover next?\n\n#ExtremeNature #NaturalPhenomena #Earth"
+ },
+ "optimized": {
+  "title": "Fields of Ice Spikes Taller Than People",
+  "hook": "High in the Andes, fields of ice spikes grow taller than people.",
+  "instagram": "Fields of Ice Spikes Taller Than People 🤯\n\nPenitentes are tall, thin blades of hardened snow or ice formed by sublimation in dry, high-altitude regions such as the Andes above ~4,000 m, reaching from centimetres to over 4-5 m. Moores et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ExtremeNature #NaturalPhenomena #Earth #Geology #ScienceFacts #DidYouKnow",
+  "facebook": "Fields of Ice Spikes Taller Than People\n\nPenitentes are tall, thin blades of hardened snow or ice formed by sublimation in dry, high-altitude regions such as the Andes above ~4,000 m, reaching from centimetres to over 4-5 m. Moores et al. (2017) proposed giant penitentes on Pluto's Tartarus Dorsa.\n\nHad you heard this before? Which extreme nature fact should we cover next?\n\n#ExtremeNature #NaturalPhenomena #Earth",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#ExtremeNature",
+    "#NaturalPhenomena",
+    "#Earth"
+   ],
+   "instagram": [
+    "#ExtremeNature",
+    "#NaturalPhenomena",
+    "#Earth",
+    "#Geology"
+   ],
+   "facebook": [
+    "#ExtremeNature",
+    "#NaturalPhenomena",
+    "#Earth"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Lliboutry. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

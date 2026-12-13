@@ -1,0 +1,101 @@
+{
+ "id": "089-sahara-feeds-amazon",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Sahara Desert Fertilises the Amazon",
+  "description": "NASA: Yu et al. (Geophysical Research Letters, 2015) used CALIPSO lidar data to estimate about 182 million tonnes of Saharan dust cross the Atlantic each year, about 27.7 million tonnes settling on the Amazon basin and supplying about 22,000 tonnes of phosphorus, comparable to losses from rain and flooding.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Sahara #Amazon #EarthScience #Nature\n\nSources:\nYu et al. (2015) Geophysical Research Letters 42: 1984-1991\nNASA: NASA Satellite Reveals How Much Saharan Dust Feeds Amazon's Plants",
+  "tags": [
+   "sahara",
+   "amazon",
+   "earth science",
+   "nature",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Sahara Desert Fertilises the Amazon 🤯\n\nNASA: Yu et al. (Geophysical Research Letters, 2015) used CALIPSO lidar data to estimate about 182 million tonnes of Saharan dust cross the Atlantic each year, about 27.7 million tonnes settling on the Amazon basin and supplying about 22,000 tonnes of…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Sahara #Amazon #EarthScience #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "The Sahara Desert Fertilises the Amazon\n\nNASA: Yu et al. (Geophysical Research Letters, 2015) used CALIPSO lidar data to estimate about 182 million tonnes of Saharan dust cross the Atlantic each year, about 27.7 million tonnes settling on the Amazon basin and supplying about 22,000 tonnes of phosphorus, comparable to losses from rain and flooding.\n\nHad you heard this before? Which sahara fact should we cover next?\n\n#Sahara #Amazon #EarthScience"
+ },
+ "optimized": {
+  "title": "The Sahara Desert Fertilises the Amazon",
+  "hook": "The world's biggest desert feeds the world's biggest rainforest.",
+  "instagram": "The Sahara Desert Fertilises the Amazon 🤯\n\nNASA: Yu et al. (Geophysical Research Letters, 2015) used CALIPSO lidar data to estimate about 182 million tonnes of Saharan dust cross the Atlantic each year, about 27.7 million tonnes settling on the Amazon basin and supplying about 22,000 tonnes of…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Sahara #Amazon #EarthScience #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "The Sahara Desert Fertilises the Amazon\n\nNASA: Yu et al. (Geophysical Research Letters, 2015) used CALIPSO lidar data to estimate about 182 million tonnes of Saharan dust cross the Atlantic each year, about 27.7 million tonnes settling on the Amazon basin and supplying about 22,000 tonnes of phosphorus, comparable to losses from rain and flooding.\n\nHad you heard this before? Which sahara fact should we cover next?\n\n#Sahara #Amazon #EarthScience",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Sahara",
+    "#Amazon",
+    "#EarthScience"
+   ],
+   "instagram": [
+    "#Sahara",
+    "#Amazon",
+    "#EarthScience",
+    "#Nature"
+   ],
+   "facebook": [
+    "#Sahara",
+    "#Amazon",
+    "#EarthScience"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Yu et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

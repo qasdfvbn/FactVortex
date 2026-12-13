@@ -1,0 +1,101 @@
+{
+ "id": "088-glowing-waves",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Why Some Beaches Glow Blue at Night",
+  "description": "NOAA Ocean Service: bioluminescent dinoflagellates emit light when disturbed, which is why waves and footprints glow. The 'burglar alarm' hypothesis proposes the flash attracts predators of the plankton's grazers.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Bioluminescence #Ocean #Plankton #Nature\n\nSources:\nNOAA Ocean Service: What is bioluminescence?\nHaddock et al. (2010) Annual Review of Marine Science 2: 443-493",
+  "tags": [
+   "bioluminescence",
+   "ocean",
+   "plankton",
+   "nature",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Why Some Beaches Glow Blue at Night 🤯\n\nNOAA Ocean Service: bioluminescent dinoflagellates emit light when disturbed, which is why waves and footprints glow. The 'burglar alarm' hypothesis proposes the flash attracts predators of the plankton's grazers.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bioluminescence #Ocean #Plankton #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Why Some Beaches Glow Blue at Night\n\nNOAA Ocean Service: bioluminescent dinoflagellates emit light when disturbed, which is why waves and footprints glow. The 'burglar alarm' hypothesis proposes the flash attracts predators of the plankton's grazers.\n\nHad you heard this before? Which bioluminescence fact should we cover next?\n\n#Bioluminescence #Ocean #Plankton"
+ },
+ "optimized": {
+  "title": "Why Some Beaches Glow Blue at Night",
+  "hook": "Some beaches glow electric blue at night.",
+  "instagram": "Why Some Beaches Glow Blue at Night 🤯\n\nNOAA Ocean Service: bioluminescent dinoflagellates emit light when disturbed, which is why waves and footprints glow. The 'burglar alarm' hypothesis proposes the flash attracts predators of the plankton's grazers.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bioluminescence #Ocean #Plankton #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Why Some Beaches Glow Blue at Night\n\nNOAA Ocean Service: bioluminescent dinoflagellates emit light when disturbed, which is why waves and footprints glow. The 'burglar alarm' hypothesis proposes the flash attracts predators of the plankton's grazers.\n\nHad you heard this before? Which bioluminescence fact should we cover next?\n\n#Bioluminescence #Ocean #Plankton",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Bioluminescence",
+    "#Ocean",
+    "#Plankton"
+   ],
+   "instagram": [
+    "#Bioluminescence",
+    "#Ocean",
+    "#Plankton",
+    "#Nature"
+   ],
+   "facebook": [
+    "#Bioluminescence",
+    "#Ocean",
+    "#Plankton"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Service: What is bioluminescence?. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "35 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "35 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "37 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

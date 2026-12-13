@@ -1,0 +1,100 @@
+{
+ "id": "120-seahorse-fathers",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "In Seahorses, the Fathers Give Birth",
+  "description": "In seahorses, pipefish and seadragons (Syngnathidae), males carry the young; seahorse males have a sealed brood pouch with placenta-like tissue that supplies oxygen and nutrients. Broods range from a few to over 1,000 young.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Seahorse #Ocean #MarineLife #Animals\n\nSources:\nWhittington et al. (2015) Seahorse brood pouch transcriptome, BMC Genomics 16\nNatural History Museum: Why do male seahorses get pregnant?",
+  "tags": [
+   "seahorse",
+   "ocean",
+   "marine life",
+   "animals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "In Seahorses, the Fathers Give Birth 🤯\n\nIn seahorses, pipefish and seadragons (Syngnathidae), males carry the young; seahorse males have a sealed brood pouch with placenta-like tissue that supplies oxygen and nutrients. Broods range from a few to over 1,000 young.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Seahorse #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "In Seahorses, the Fathers Give Birth\n\nIn seahorses, pipefish and seadragons (Syngnathidae), males carry the young; seahorse males have a sealed brood pouch with placenta-like tissue that supplies oxygen and nutrients. Broods range from a few to over 1,000 young.\n\nHad you heard this before? Which seahorse fact should we cover next?\n\n#Seahorse #Ocean #MarineLife"
+ },
+ "optimized": {
+  "title": "In Seahorses, the Fathers Give Birth",
+  "hook": "In seahorses, the dads get pregnant.",
+  "instagram": "In Seahorses, the Fathers Give Birth 🤯\n\nIn seahorses, pipefish and seadragons (Syngnathidae), males carry the young; seahorse males have a sealed brood pouch with placenta-like tissue that supplies oxygen and nutrients. Broods range from a few to over 1,000 young.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Seahorse #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "In Seahorses, the Fathers Give Birth\n\nIn seahorses, pipefish and seadragons (Syngnathidae), males carry the young; seahorse males have a sealed brood pouch with placenta-like tissue that supplies oxygen and nutrients. Broods range from a few to over 1,000 young.\n\nHad you heard this before? Which seahorse fact should we cover next?\n\n#Seahorse #Ocean #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Seahorse",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#Seahorse",
+    "#Ocean",
+    "#MarineLife",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Seahorse",
+    "#Ocean",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Whittington et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "36 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "36 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "38 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

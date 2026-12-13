@@ -1,0 +1,99 @@
+{
+ "id": "048-dna-length",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Your DNA Is Surprisingly Long",
+  "description": "Inside most of your body's nucleated cells is roughly two meters of DNA.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Your #Surprisingly #Long #ScienceFacts\n\nSources:\nNational Human Genome Research Institute: Chromatin; Histone",
+  "tags": [
+   "your",
+   "surprisingly",
+   "long",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Your DNA Is Surprisingly Long 🤯\n\nInside most of your body's nucleated cells is roughly two meters of DNA.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Your #Surprisingly #Long #ScienceFacts #DidYouKnow",
+  "facebook": "Your DNA Is Surprisingly Long\n\nInside most of your body's nucleated cells is roughly two meters of DNA.\n\nHad you heard this before? Which your fact should we cover next?\n\n#Your #Surprisingly #Long"
+ },
+ "optimized": {
+  "title": "Your DNA Is Surprisingly Long",
+  "hook": "Inside most of your body's nucleated cells is roughly two meters of DNA.",
+  "instagram": "Your DNA Is Surprisingly Long 🤯\n\nInside most of your body's nucleated cells is roughly two meters of DNA.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Your #Surprisingly #Long #ScienceFacts #DidYouKnow",
+  "facebook": "Your DNA Is Surprisingly Long\n\nInside most of your body's nucleated cells is roughly two meters of DNA.\n\nHad you heard this before? Which your fact should we cover next?\n\n#Your #Surprisingly #Long",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Your",
+    "#Surprisingly",
+    "#Long"
+   ],
+   "instagram": [
+    "#Your",
+    "#Surprisingly",
+    "#Long"
+   ],
+   "facebook": [
+    "#Your",
+    "#Surprisingly",
+    "#Long"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: National Human Genome Research Institute: Chromatin; Histone. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "29 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "29 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "31 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

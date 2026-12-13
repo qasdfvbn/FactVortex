@@ -1,0 +1,101 @@
+{
+ "id": "062-platypus-glow",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Platypuses Glow Under UV Light",
+  "description": "In 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Platypus #AnimalFacts #Australia #Biofluorescence\n\nSources:\nAnich et al. (2020), Mammalia: Biofluorescence in the platypus",
+  "tags": [
+   "platypus",
+   "animal facts",
+   "australia",
+   "biofluorescence",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Platypuses Glow Under UV Light 🤯\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Platypus #AnimalFacts #Australia #Biofluorescence #ScienceFacts #DidYouKnow",
+  "facebook": "Platypuses Glow Under UV Light\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nHad you heard this before? Which platypus fact should we cover next?\n\n#Platypus #AnimalFacts #Australia"
+ },
+ "optimized": {
+  "title": "Platypuses Glow Under UV Light",
+  "hook": "Platypuses glow under ultraviolet light.",
+  "instagram": "Platypuses Glow Under UV Light 🤯\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Platypus #AnimalFacts #Australia #Biofluorescence #ScienceFacts #DidYouKnow",
+  "facebook": "Platypuses Glow Under UV Light\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nHad you heard this before? Which platypus fact should we cover next?\n\n#Platypus #AnimalFacts #Australia",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Platypus",
+    "#AnimalFacts",
+    "#Australia"
+   ],
+   "instagram": [
+    "#Platypus",
+    "#AnimalFacts",
+    "#Australia",
+    "#Biofluorescence"
+   ],
+   "facebook": [
+    "#Platypus",
+    "#AnimalFacts",
+    "#Australia"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Anich et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "30 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "30 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "32 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

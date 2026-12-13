@@ -1,0 +1,100 @@
+{
+ "id": "c018-virus-scale",
+ "format": "creative",
+ "style": "scale",
+ "pattern_ids": [],
+ "original": {
+  "title": "700 Flu Viruses Could Line Up Across One Human Hair",
+  "description": "A human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E. coli is about 2 µm long. The electron microscope was built by Ernst Ruska in 1931 and viruses were first imaged in 1939.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Biology #Viruses #Microbiology #ScienceFacts\n\nSources:\nCDC, Influenza virus structure (about 80-120 nm)\nEncyclopaedia Britannica, Electron microscope (Ruska, 1931)\nEncyclopaedia Britannica, Red blood cell (about 7.5 µm)",
+  "tags": [
+   "biology",
+   "viruses",
+   "microbiology",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "700 Flu Viruses Could Line Up Across One Human Hair 🤯\n\nA human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Biology #Viruses #Microbiology #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "700 Flu Viruses Could Line Up Across One Human Hair\n\nA human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E. coli is about 2 µm long.\n\nHad you heard this before? Which biology fact should we cover next?\n\n#Biology #Viruses #Microbiology"
+ },
+ "optimized": {
+  "title": "700 Flu Viruses Could Line Up Across One Human Hair",
+  "hook": "700 flu viruses could line up across one human hair.",
+  "instagram": "700 Flu Viruses Could Line Up Across One Human Hair 🤯\n\nA human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Biology #Viruses #Microbiology #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "700 Flu Viruses Could Line Up Across One Human Hair\n\nA human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E. coli is about 2 µm long.\n\nHad you heard this before? Which biology fact should we cover next?\n\n#Biology #Viruses #Microbiology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Biology",
+    "#Viruses",
+    "#Microbiology"
+   ],
+   "instagram": [
+    "#Biology",
+    "#Viruses",
+    "#Microbiology",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Biology",
+    "#Viruses",
+    "#Microbiology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: CDC. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "51 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "51 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "53 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

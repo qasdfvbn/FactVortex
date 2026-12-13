@@ -1,0 +1,100 @@
+{
+ "id": "c048-distance-to-horizon",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "The Horizon Is Less Than 5 Kilometres Away",
+  "description": "Distance to the horizon, ignoring refraction, is about 3.57 x the square root of the eye height in metres, in km: 1.7 m gives about 4.7 km; 100 m about 36 km; 555 m (Burj Khalifa observation deck) about 84 km; 11,000 m (airliner) about 374 km. Ships disappearing hull first was noted as evidence for a spherical Earth since antiquity.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #Earth #ScienceFacts #Geography\n\nSources:\nEncyclopaedia Britannica, Horizon\nEncyclopaedia Britannica, Earth's shape: early evidence (ships hull-down)",
+  "tags": [
+   "physics",
+   "earth",
+   "science facts",
+   "geography",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "The Horizon Is Less Than 5 Kilometres Away 🤯\n\nDistance to the horizon, ignoring refraction, is about 3.57 x the square root of the eye height in metres, in km: 1.7 m gives about 4.7 km; 100 m about 36 km; 555 m (Burj Khalifa observation deck) about 84 km; 11,000 m (airliner) about 374 km. Ships…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Earth #Geography #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "The Horizon Is Less Than 5 Kilometres Away\n\nDistance to the horizon, ignoring refraction, is about 3.57 x the square root of the eye height in metres, in km: 1.7 m gives about 4.7 km; 100 m about 36 km; 555 m (Burj Khalifa observation deck) about 84 km; 11,000 m (airliner) about 374 km. Ships disappearing hull first was noted as evidence for a spherical Earth since antiquity.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Earth #Geography"
+ },
+ "optimized": {
+  "title": "The Horizon Is Less Than 5 Kilometres Away",
+  "hook": "The horizon is less than 5 kilometres away.",
+  "instagram": "The Horizon Is Less Than 5 Kilometres Away 🤯\n\nDistance to the horizon, ignoring refraction, is about 3.57 x the square root of the eye height in metres, in km: 1.7 m gives about 4.7 km; 100 m about 36 km; 555 m (Burj Khalifa observation deck) about 84 km; 11,000 m (airliner) about 374 km. Ships…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Earth #Geography #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "The Horizon Is Less Than 5 Kilometres Away\n\nDistance to the horizon, ignoring refraction, is about 3.57 x the square root of the eye height in metres, in km: 1.7 m gives about 4.7 km; 100 m about 36 km; 555 m (Burj Khalifa observation deck) about 84 km; 11,000 m (airliner) about 374 km. Ships disappearing hull first was noted as evidence for a spherical Earth since antiquity.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Earth #Geography",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Earth",
+    "#Geography"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Earth",
+    "#Geography",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Earth",
+    "#Geography"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Encyclopaedia Britannica. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "42 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "42 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "44 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

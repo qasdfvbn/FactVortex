@@ -1,0 +1,100 @@
+{
+ "id": "017-eiffel-summer",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Eiffel Tower Grows in Summer",
+  "description": "According to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #EiffelTower #Physics #Paris #FunFacts\n\nSources:\ntoureiffel.paris: Eiffel Tower facts",
+  "tags": [
+   "eiffel tower",
+   "physics",
+   "paris",
+   "fun facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Eiffel Tower Grows in Summer 🤯\n\nAccording to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#EiffelTower #Physics #Paris #ScienceFacts #DidYouKnow",
+  "facebook": "The Eiffel Tower Grows in Summer\n\nAccording to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nHad you heard this before? Which eiffel tower fact should we cover next?\n\n#EiffelTower #Physics #Paris"
+ },
+ "optimized": {
+  "title": "The Eiffel Tower Grows in Summer",
+  "hook": "The Eiffel Tower gets taller every summer.",
+  "instagram": "The Eiffel Tower Grows in Summer 🤯\n\nAccording to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#EiffelTower #Physics #Paris #ScienceFacts #DidYouKnow",
+  "facebook": "The Eiffel Tower Grows in Summer\n\nAccording to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nHad you heard this before? Which eiffel tower fact should we cover next?\n\n#EiffelTower #Physics #Paris",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#EiffelTower",
+    "#Physics",
+    "#Paris"
+   ],
+   "instagram": [
+    "#EiffelTower",
+    "#Physics",
+    "#Paris"
+   ],
+   "facebook": [
+    "#EiffelTower",
+    "#Physics",
+    "#Paris"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: toureiffel.paris: Eiffel Tower facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "32 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "32 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "34 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

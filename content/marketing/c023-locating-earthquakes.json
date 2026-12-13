@@ -1,0 +1,100 @@
+{
+ "id": "c023-locating-earthquakes",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "How Scientists Find Where an Earthquake Started",
+  "description": "USGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre (triangulation).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Geology #Earthquakes #ScienceFacts\n\nSources:\nUSGS Earthquake Hazards Program, Seismic waves and locating earthquakes\nIRIS (Incorporated Research Institutions for Seismology), How are earthquakes located?",
+  "tags": [
+   "earth",
+   "geology",
+   "earthquakes",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "How Scientists Find Where an Earthquake Started 🤯\n\nUSGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #Earthquakes #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "How Scientists Find Where an Earthquake Started\n\nUSGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre (triangulation).\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #Earthquakes"
+ },
+ "optimized": {
+  "title": "How Scientists Find Where an Earthquake Started",
+  "hook": "Scientists find an earthquake by timing 2 kinds of waves.",
+  "instagram": "How Scientists Find Where an Earthquake Started 🤯\n\nUSGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #Earthquakes #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "How Scientists Find Where an Earthquake Started\n\nUSGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre (triangulation).\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #Earthquakes",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Geology",
+    "#Earthquakes"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Geology",
+    "#Earthquakes",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Geology",
+    "#Earthquakes"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS Earthquake Hazards Program. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "47 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "47 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "49 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

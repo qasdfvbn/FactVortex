@@ -1,0 +1,101 @@
+{
+ "id": "080-hippo-sunscreen",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Hippos Make Their Own Sunscreen",
+  "description": "Full documentary: Kings of the Savanna: How Africa's Predators Really Hunt → https://youtu.be/X-HKS5LLkxg\n\nHippo skin secretes a red-orange fluid. Saikawa et al. (Nature, 2004) identified the pigments hipposudoric acid (red) and norhipposudoric acid (orange); both absorb UV light and the red one inhibited bacteria. Adult hippos weigh about 1.5-3 tonnes.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Hippo #AnimalFacts #Africa #Nature\n\nSources:\nSaikawa et al. (2004) Nature 429: 363, 'The red sweat of the hippopotamus'\nSmithsonian National Zoo: Hippopotamus",
+  "tags": [
+   "hippo",
+   "animal facts",
+   "africa",
+   "nature",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Hippos Make Their Own Sunscreen 🤯\n\nHippo skin secretes a red-orange fluid. Saikawa et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Hippo #AnimalFacts #Africa #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Hippos Make Their Own Sunscreen\n\nHippo skin secretes a red-orange fluid. Saikawa et al. (Nature, 2004) identified the pigments hipposudoric acid (red) and norhipposudoric acid (orange); both absorb UV light and the red one inhibited bacteria.\n\nHad you heard this before? Which hippo fact should we cover next?\n\n#Hippo #AnimalFacts #Africa"
+ },
+ "optimized": {
+  "title": "Hippos Make Their Own Sunscreen",
+  "hook": "Hippos sweat red, and it protects them from the sun.",
+  "instagram": "Hippos Make Their Own Sunscreen 🤯\n\nHippo skin secretes a red-orange fluid. Saikawa et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Hippo #AnimalFacts #Africa #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "Hippos Make Their Own Sunscreen\n\nHippo skin secretes a red-orange fluid. Saikawa et al. (Nature, 2004) identified the pigments hipposudoric acid (red) and norhipposudoric acid (orange); both absorb UV light and the red one inhibited bacteria.\n\nHad you heard this before? Which hippo fact should we cover next?\n\n#Hippo #AnimalFacts #Africa",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Hippo",
+    "#AnimalFacts",
+    "#Africa"
+   ],
+   "instagram": [
+    "#Hippo",
+    "#AnimalFacts",
+    "#Africa",
+    "#Nature"
+   ],
+   "facebook": [
+    "#Hippo",
+    "#AnimalFacts",
+    "#Africa"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Saikawa et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

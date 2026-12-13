@@ -1,0 +1,107 @@
+{
+ "id": "d11-3-teaser-wild-weather",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Wild Weather | Documentary Teaser",
+  "description": "Thunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\nHigh above thunderstorms, scientists have discovered flashes called sprites, red jellyfish-shaped bursts that last only milliseconds.\n\n#Weather #ExtremeWeather #Storms #Thunderstorm #Documentary #FactVortex #Shorts\n\nSources:\nNOAA National Severe Storms Laboratory: thunderstorms, lightning, hail, tornadoes (nssl.noaa.gov/education/svrwx101)\nNOAA National Weather Service: lightning safety, tornado facts, thunder distance (weather.gov)\nWorld Meteorological Organization (2025) WMO certifies new record for longest lightning megaflash, 829 km (wmo.int); WMO Weather and Climate Extremes Archive\nNOAA National Centers for Environmental Information: Vivian, South Dakota hailstone record (2010)\nWurman et al. (2021) Bridge Creek-Moore 1999 and El Reno 2013 tornado wind measurements, Monthly Weather Review / Doppler on Wheels\nNOAA Storm Prediction Center: the Tri-State Tornado of 1925; U.S. tornado climatology",
+  "tags": [
+   "weather",
+   "extreme weather",
+   "storms",
+   "thunderstorm",
+   "earth",
+   "lightning",
+   "tornado",
+   "hurricane",
+   "hail",
+   "extreme nature",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Wild Weather | Documentary Teaser 🤯\n\nThunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Weather #ExtremeWeather #Storms #Thunderstorm #Earth #Lightning",
+  "facebook": "Wild Weather | Documentary Teaser\n\nThunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\n#Weather #ExtremeWeather #Storms\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Wild Weather | Documentary Teaser",
+  "hook": "Earth's weather happens in a surprisingly thin layer of air.",
+  "instagram": "Wild Weather | Documentary Teaser 🤯\n\nThunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Weather #ExtremeWeather #Storms #Thunderstorm #Earth #Lightning",
+  "facebook": "Wild Weather | Documentary Teaser\n\nThunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\n#Weather #ExtremeWeather #Storms\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Weather",
+    "#ExtremeWeather",
+    "#Storms"
+   ],
+   "instagram": [
+    "#Weather",
+    "#ExtremeWeather",
+    "#Storms",
+    "#Thunderstorm",
+    "#Earth"
+   ],
+   "facebook": [
+    "#Weather",
+    "#ExtremeWeather",
+    "#Storms"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA National Severe Storms Laboratory: thunderstorms. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

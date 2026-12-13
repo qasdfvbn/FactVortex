@@ -1,0 +1,101 @@
+{
+ "id": "c047-dog-nose",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "A Dog's Nose Has Up to 300 Million Scent Receptors",
+  "description": "PBS NOVA (2012), Dogs' dazzling sense of smell: dogs have up to 300 million olfactory receptors versus about 6 million in people, and the brain area devoted to analysing smells is proportionally about 40 times greater. Craven et al. (2010, Journal of the Royal Society Interface) showed sniffed air splits into separate respiratory and olfactory paths; dogs exhale through side slits in the nose.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Animals #Dogs #AnimalFacts #Mammals",
+  "tags": [
+   "animals",
+   "dogs",
+   "animal facts",
+   "mammals",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "A Dog's Nose Has Up to 300 Million Scent Receptors 🤯\n\nPBS NOVA (2012), Dogs' dazzling sense of smell: dogs have up to 300 million olfactory receptors versus about 6 million in people, and the brain area devoted to analysing smells is proportionally about 40 times greater. Craven et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Dogs #AnimalFacts #Mammals #ScienceExplained #ScienceFacts",
+  "facebook": "A Dog's Nose Has Up to 300 Million Scent Receptors\n\nPBS NOVA (2012), Dogs' dazzling sense of smell: dogs have up to 300 million olfactory receptors versus about 6 million in people, and the brain area devoted to analysing smells is proportionally about 40 times greater. Craven et al. (2010, Journal of the Royal Society Interface) showed sniffed air splits into separate respiratory and olfactory paths; dogs exhale through side slits in the nose.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Dogs #AnimalFacts"
+ },
+ "optimized": {
+  "title": "A Dog's Nose Has Up to 300 Million Scent Receptors",
+  "hook": "A dog's nose has up to 300 million scent receptors.",
+  "instagram": "A Dog's Nose Has Up to 300 Million Scent Receptors 🤯\n\nPBS NOVA (2012), Dogs' dazzling sense of smell: dogs have up to 300 million olfactory receptors versus about 6 million in people, and the brain area devoted to analysing smells is proportionally about 40 times greater. Craven et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Dogs #AnimalFacts #Mammals #ScienceExplained #ScienceFacts",
+  "facebook": "A Dog's Nose Has Up to 300 Million Scent Receptors\n\nPBS NOVA (2012), Dogs' dazzling sense of smell: dogs have up to 300 million olfactory receptors versus about 6 million in people, and the brain area devoted to analysing smells is proportionally about 40 times greater. Craven et al. (2010, Journal of the Royal Society Interface) showed sniffed air splits into separate respiratory and olfactory paths; dogs exhale through side slits in the nose.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Dogs #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Animals",
+    "#Dogs",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Animals",
+    "#Dogs",
+    "#AnimalFacts",
+    "#Mammals",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Animals",
+    "#Dogs",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: PBS NOVA. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "50 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "50 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "52 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

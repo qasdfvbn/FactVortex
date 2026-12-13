@@ -1,0 +1,101 @@
+{
+ "id": "166-wombat-cube-poop",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Wombats Make Cube-Shaped Poop",
+  "description": "Bare-nosed wombats produce cube-shaped faeces. A 2021 study in Soft Matter (Yang et al.) showed that uneven elasticity of the intestinal wall shapes the cubes; wombats stack them to mark territory.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Animals #Wombat #Mammals #Australia\n\nSources:\nYang P. J. et al. (2021), Intestines of non-uniform stiffness mold the corners of wombat feces, Soft Matter 17\nAustralian Museum: Bare-nosed wombat",
+  "tags": [
+   "animals",
+   "wombat",
+   "mammals",
+   "australia",
+   "animal facts",
+   "shorts"
+  ],
+  "instagram": "Wombats Make Cube-Shaped Poop 🤯\n\nBare-nosed wombats produce cube-shaped faeces. A 2021 study in Soft Matter (Yang et al.) showed that uneven elasticity of the intestinal wall shapes the cubes; wombats stack them to mark territory.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Wombat #Mammals #Australia #AnimalFacts #ScienceFacts",
+  "facebook": "Wombats Make Cube-Shaped Poop\n\nBare-nosed wombats produce cube-shaped faeces. A 2021 study in Soft Matter (Yang et al.) showed that uneven elasticity of the intestinal wall shapes the cubes; wombats stack them to mark territory.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Wombat #Mammals"
+ },
+ "optimized": {
+  "title": "Wombats Make Cube-Shaped Poop",
+  "hook": "Wombats are the only animals known to make cube-shaped poop.",
+  "instagram": "Wombats Make Cube-Shaped Poop 🤯\n\nBare-nosed wombats produce cube-shaped faeces. A 2021 study in Soft Matter (Yang et al.) showed that uneven elasticity of the intestinal wall shapes the cubes; wombats stack them to mark territory.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Wombat #Mammals #Australia #AnimalFacts #ScienceFacts",
+  "facebook": "Wombats Make Cube-Shaped Poop\n\nBare-nosed wombats produce cube-shaped faeces. A 2021 study in Soft Matter (Yang et al.) showed that uneven elasticity of the intestinal wall shapes the cubes; wombats stack them to mark territory.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Wombat #Mammals",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Animals",
+    "#Wombat",
+    "#Mammals"
+   ],
+   "instagram": [
+    "#Animals",
+    "#Wombat",
+    "#Mammals",
+    "#Australia",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Animals",
+    "#Wombat",
+    "#Mammals"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Yang P. J. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "29 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "29 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "31 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

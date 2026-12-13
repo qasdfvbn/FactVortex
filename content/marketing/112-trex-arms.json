@@ -1,0 +1,100 @@
+{
+ "id": "112-trex-arms",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "T. Rex Arms Were Tiny but Strong",
+  "description": "Tyrannosaurus rex forelimbs were about 1 m long. Carpenter & Smith (2001) estimated the biceps could lift about 199 kg. Their function remains debated (prey holding, mating, or vestigial). Padian (2022) suggested reduction limited injuries during group feeding.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dinosaurs #Paleontology #Fossils #Prehistoric\n\nSources:\nCarpenter & Smith (2001) Forelimb osteology and biomechanics of Tyrannosaurus rex, in Mesozoic Vertebrate Life\nPadian (2022) Why tyrannosaurid forelimbs were so short, Acta Palaeontologica Polonica 67",
+  "tags": [
+   "dinosaurs",
+   "paleontology",
+   "fossils",
+   "prehistoric",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "T. Rex Arms Were Tiny but Strong 🤯\n\nTyrannosaurus rex forelimbs were about 1 m long. Carpenter & Smith (2001) estimated the biceps could lift about 199 kg.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Prehistoric #ScienceFacts #DidYouKnow",
+  "facebook": "T. Rex Arms Were Tiny but Strong\n\nTyrannosaurus rex forelimbs were about 1 m long. Carpenter & Smith (2001) estimated the biceps could lift about 199 kg. Their function remains debated (prey holding, mating, or vestigial).\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils"
+ },
+ "optimized": {
+  "title": "T. Rex Arms Were Tiny but Strong",
+  "hook": "T. rex had tiny arms. But they were surprisingly strong.",
+  "instagram": "T. Rex Arms Were Tiny but Strong 🤯\n\nTyrannosaurus rex forelimbs were about 1 m long. Carpenter & Smith (2001) estimated the biceps could lift about 199 kg.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Prehistoric #ScienceFacts #DidYouKnow",
+  "facebook": "T. Rex Arms Were Tiny but Strong\n\nTyrannosaurus rex forelimbs were about 1 m long. Carpenter & Smith (2001) estimated the biceps could lift about 199 kg. Their function remains debated (prey holding, mating, or vestigial).\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils",
+    "#Prehistoric"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Carpenter & Smith. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "32 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "32 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "34 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

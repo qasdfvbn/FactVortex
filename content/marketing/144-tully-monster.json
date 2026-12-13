@@ -1,0 +1,100 @@
+{
+ "id": "144-tully-monster",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Tully Monster: An Animal Scientists Still Argue About",
+  "description": "Tullimonstrum gregarium (~307 million years old, Mazon Creek, Illinois), discovered by Francis Tully in 1955, has a transverse eye bar and a long proboscis ending in a toothed 'claw'. McCoy et al. (2016) argued it was a vertebrate; Mikami et al. (2023) argued it was not.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Fossils #Mystery #Prehistoric #Paleontology\n\nSources:\nMcCoy et al. (2016) The 'Tully monster' is a vertebrate, Nature 532\nMikami et al. (2023) Palaeontology 66",
+  "tags": [
+   "fossils",
+   "mystery",
+   "prehistoric",
+   "paleontology",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Tully Monster: An Animal Scientists Still Argue About 🤯\n\nTullimonstrum gregarium (~307 million years old, Mazon Creek, Illinois), discovered by Francis Tully in 1955, has a transverse eye bar and a long proboscis ending in a toothed 'claw'. McCoy et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fossils #Mystery #Prehistoric #Paleontology #ScienceFacts #DidYouKnow",
+  "facebook": "The Tully Monster: An Animal Scientists Still Argue About\n\nTullimonstrum gregarium (~307 million years old, Mazon Creek, Illinois), discovered by Francis Tully in 1955, has a transverse eye bar and a long proboscis ending in a toothed 'claw'. McCoy et al. (2016) argued it was a vertebrate; Mikami et al.\n\nHad you heard this before? Which fossils fact should we cover next?\n\n#Fossils #Mystery #Prehistoric"
+ },
+ "optimized": {
+  "title": "The Tully Monster: An Animal Scientists Still Argue About",
+  "hook": "Scientists have argued for decades about what this animal was.",
+  "instagram": "The Tully Monster: An Animal Scientists Still Argue About 🤯\n\nTullimonstrum gregarium (~307 million years old, Mazon Creek, Illinois), discovered by Francis Tully in 1955, has a transverse eye bar and a long proboscis ending in a toothed 'claw'. McCoy et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fossils #Mystery #Prehistoric #Paleontology #ScienceFacts #DidYouKnow",
+  "facebook": "The Tully Monster: An Animal Scientists Still Argue About\n\nTullimonstrum gregarium (~307 million years old, Mazon Creek, Illinois), discovered by Francis Tully in 1955, has a transverse eye bar and a long proboscis ending in a toothed 'claw'. McCoy et al. (2016) argued it was a vertebrate; Mikami et al.\n\nHad you heard this before? Which fossils fact should we cover next?\n\n#Fossils #Mystery #Prehistoric",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Fossils",
+    "#Mystery",
+    "#Prehistoric"
+   ],
+   "instagram": [
+    "#Fossils",
+    "#Mystery",
+    "#Prehistoric",
+    "#Paleontology"
+   ],
+   "facebook": [
+    "#Fossils",
+    "#Mystery",
+    "#Prehistoric"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: McCoy et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "57 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "57 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "59 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

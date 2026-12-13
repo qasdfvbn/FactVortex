@@ -1,0 +1,100 @@
+{
+ "id": "c022-how-gps-works",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Phone Finds You by Timing Signals From Space",
+  "description": "GPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3 m) per nanosecond, so a 1 microsecond timing error equals about 300 m.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #Technology #Space #ScienceFacts\n\nSources:\nGPS.gov (U.S. government), GPS space segment and how GPS works\nNIST, speed of light 299,792,458 m/s\nNASA Space Place, What is GPS?",
+  "tags": [
+   "physics",
+   "technology",
+   "space",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Your Phone Finds You by Timing Signals From Space 🤯\n\nGPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Technology #Space #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Your Phone Finds You by Timing Signals From Space\n\nGPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3 m) per nanosecond, so a 1 microsecond timing error equals about 300 m.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Technology #Space"
+ },
+ "optimized": {
+  "title": "Your Phone Finds You by Timing Signals From Space",
+  "hook": "Your phone finds you by timing signals from space.",
+  "instagram": "Your Phone Finds You by Timing Signals From Space 🤯\n\nGPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Technology #Space #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Your Phone Finds You by Timing Signals From Space\n\nGPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3 m) per nanosecond, so a 1 microsecond timing error equals about 300 m.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Technology #Space",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Technology",
+    "#Space"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Technology",
+    "#Space",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Technology",
+    "#Space"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: GPS.gov. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "49 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "49 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "51 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

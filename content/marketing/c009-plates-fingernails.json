@@ -1,0 +1,100 @@
+{
+ "id": "c009-plates-fingernails",
+ "format": "creative",
+ "style": "whiteboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "The Atlantic Ocean Widens About as Fast as Fingernails Grow",
+  "description": "USGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart about 200 million years ago.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Geology #PlateTectonics #ScienceFacts\n\nSources:\nUSGS, This Dynamic Earth: The Story of Plate Tectonics\nUSGS, Understanding plate motions (2 to 15 cm per year)",
+  "tags": [
+   "earth",
+   "geology",
+   "plate tectonics",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "The Atlantic Ocean Widens About as Fast as Fingernails Grow 🤯\n\nUSGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #PlateTectonics #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "The Atlantic Ocean Widens About as Fast as Fingernails Grow\n\nUSGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart about 200 million years ago.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #PlateTectonics"
+ },
+ "optimized": {
+  "title": "The Atlantic Ocean Widens About as Fast as Fingernails Grow",
+  "hook": "The Atlantic Ocean widens every year, about as fast as fingernails grow.",
+  "instagram": "The Atlantic Ocean Widens About as Fast as Fingernails Grow 🤯\n\nUSGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #PlateTectonics #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "The Atlantic Ocean Widens About as Fast as Fingernails Grow\n\nUSGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart about 200 million years ago.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #PlateTectonics",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Geology",
+    "#PlateTectonics"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Geology",
+    "#PlateTectonics",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Geology",
+    "#PlateTectonics"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "59 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "59 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "61 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

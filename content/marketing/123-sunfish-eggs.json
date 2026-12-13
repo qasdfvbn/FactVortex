@@ -1,0 +1,100 @@
+{
+ "id": "123-sunfish-eggs",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "This Fish Lays 300 Million Eggs",
+  "description": "A 1.37 m ocean sunfish (Mola mola) was estimated to carry ~300 million eggs (Schmidt 1921), the most recorded for any vertebrate. Sunfish can exceed 2 tonnes (Sawai et al. 2018, Mola alexandrini). Larvae are ~2.5 mm, and adults may weigh ~60 million times more.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Fish #Ocean #MarineLife #Animals\n\nSources:\nPope et al. (2010) A review of the conservation status of the ocean sunfish, Reviews in Fish Biology and Fisheries 20\nSawai et al. (2018) Journal of Fish Biology 92",
+  "tags": [
+   "fish",
+   "ocean",
+   "marine life",
+   "animals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "This Fish Lays 300 Million Eggs 🤯\n\nA 1.37 m ocean sunfish (Mola mola) was estimated to carry ~300 million eggs (Schmidt 1921), the most recorded for any vertebrate. Sunfish can exceed 2 tonnes (Sawai et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fish #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "This Fish Lays 300 Million Eggs\n\nA 1.37 m ocean sunfish (Mola mola) was estimated to carry ~300 million eggs (Schmidt 1921), the most recorded for any vertebrate. Sunfish can exceed 2 tonnes (Sawai et al. 2018, Mola alexandrini).\n\nHad you heard this before? Which fish fact should we cover next?\n\n#Fish #Ocean #MarineLife"
+ },
+ "optimized": {
+  "title": "This Fish Lays 300 Million Eggs",
+  "hook": "One fish was found carrying about three hundred million eggs.",
+  "instagram": "This Fish Lays 300 Million Eggs 🤯\n\nA 1.37 m ocean sunfish (Mola mola) was estimated to carry ~300 million eggs (Schmidt 1921), the most recorded for any vertebrate. Sunfish can exceed 2 tonnes (Sawai et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fish #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "This Fish Lays 300 Million Eggs\n\nA 1.37 m ocean sunfish (Mola mola) was estimated to carry ~300 million eggs (Schmidt 1921), the most recorded for any vertebrate. Sunfish can exceed 2 tonnes (Sawai et al. 2018, Mola alexandrini).\n\nHad you heard this before? Which fish fact should we cover next?\n\n#Fish #Ocean #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Fish",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#Fish",
+    "#Ocean",
+    "#MarineLife",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Fish",
+    "#Ocean",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Pope et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

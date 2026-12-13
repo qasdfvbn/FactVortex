@@ -1,0 +1,107 @@
+{
+ "id": "d06-3-teaser-ocean-apex-predators",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Apex Predators of the Ocean | Documentary Teaser",
+  "description": "Great white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\nThe leopard seal patrols the edges of the ice, where penguins enter and leave the water.\n\n#Ocean #Predators #LeopardSeal #GreatWhiteShark #Documentary #FactVortex #Shorts\n\nSources:\nNOAA Fisheries: great white shark, killer whale, sperm whale species pages (fisheries.noaa.gov)\nSmithsonian Ocean: sharks and rays, killer whales (ocean.si.edu)\nIUCN Red List: Carcharodon carcharias, Orcinus orca, Hydrurga leptonyx, Physeter macrocephalus\nKalmijn, A. J. (1971) The electric sense of sharks and rays, Journal of Experimental Biology 55\nJorgensen et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9\nPitman & Durban (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales, Marine Mammal Science 28",
+  "tags": [
+   "ocean",
+   "predators",
+   "leopard seal",
+   "great white shark",
+   "orca",
+   "killer whale",
+   "shark",
+   "sperm whale",
+   "marine biology",
+   "ocean documentary",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Apex Predators of the Ocean | Documentary Teaser 🤯\n\nGreat white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Ocean #Predators #LeopardSeal #GreatWhiteShark #Orca #KillerWhale",
+  "facebook": "Apex Predators of the Ocean | Documentary Teaser\n\nGreat white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\n#Ocean #Predators #LeopardSeal\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Apex Predators of the Ocean | Documentary Teaser",
+  "hook": "The ocean covers more than seventy percent of our planet.",
+  "instagram": "Apex Predators of the Ocean | Documentary Teaser 🤯\n\nGreat white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Ocean #Predators #LeopardSeal #GreatWhiteShark #Orca #KillerWhale",
+  "facebook": "Apex Predators of the Ocean | Documentary Teaser\n\nGreat white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\n#Ocean #Predators #LeopardSeal\n\n🎬 Watch the full documentary “Apex Predators of the Ocean” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#Predators",
+    "#LeopardSeal"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#Predators",
+    "#LeopardSeal",
+    "#GreatWhiteShark",
+    "#Orca"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#Predators",
+    "#LeopardSeal"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Fisheries: great white shark. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "48 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "48 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "50 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

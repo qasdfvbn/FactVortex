@@ -8,6 +8,7 @@ msg="$1"
 git config user.name "Fact Vortex Bot"
 git config user.email "actions@users.noreply.github.com"
 python -m growth.inventory >/dev/null 2>&1 || echo "inventory not rebuilt"
+python -m growth.marketing all >/dev/null 2>&1 || echo "marketing packages not rebuilt"
 # Everything the records and the generated reports touch (MONTH_READINESS.md is rebuilt by the
 # inventory; leaving it out kept an unstaged change that blocked every retry).
 add_records() { for p in content CONTENT_CALENDAR.md MONTH_READINESS.md docs/credits research; do
