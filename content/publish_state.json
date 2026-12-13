@@ -169,6 +169,40 @@
    "sha256": "4634790876786f1cf004c80c01e17555712313b0ce9bd7b062c489268b857986",
    "title": "Why Sea Otters Hold Hands"
   },
+  "010-cloud-weight": {
+   "created": "2026-12-13T15:40:06Z",
+   "id": "010-cloud-weight",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Cloud Weighs More Than 100 Elephants\n\nAccording to the USGS, a typical cumulus cloud can hold around 1.1 million pounds (about 500,000 kg) of water.\n\nHad you heard this before? Which cloud fact should we cover next?\n\n#CloudFacts #WeatherFacts #Nature\n\nPhotos via Pixabay: 19168820 (Pixabay Content License); NickyPe (Pixabay Content License); adege (Pixabay Content License); nosolomarcas (Pixabay Content License); gavinllo (Pixabay Content License); RuslanSikunov (Pixabay Content License); Jacques_Barrette (Pixabay Content License)",
+     "last_attempt": "2026-12-13T15:40:48Z",
+     "post_id": "2788979144855236",
+     "status": "published",
+     "updated": "2026-12-13T15:41:22Z",
+     "url": "https://www.facebook.com/reel/2788979144855236/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Cloud Weighs More Than 100 Elephants 🤯\n\nAccording to the USGS, a typical cumulus cloud can hold around 1.1 million pounds (about 500,000 kg) of water.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#CloudFacts #WeatherFacts #Nature #EarthScience #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: 19168820 (Pixabay Content License); NickyPe (Pixabay Content License); adege (Pixabay Content License); nosolomarcas (Pixabay Content License); gavinllo (Pixabay Content License); RuslanSikunov (Pixabay Content License); Jacques_Barrette (Pixabay Content License)",
+     "last_attempt": "2026-12-13T15:40:07Z",
+     "post_id": "18218080528315289",
+     "status": "published",
+     "updated": "2026-12-13T15:40:48Z",
+     "url": "https://www.instagram.com/reel/Dg5ONq9K2fh/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-13T15:40:06Z",
+     "post_id": "oeCQWDtVOQI",
+     "status": "published",
+     "updated": "2026-12-13T15:40:06Z",
+     "url": "https://youtu.be/oeCQWDtVOQI"
+    }
+   },
+   "sha256": "bca0598ce15d61b82f28b2f5f851c56b4d327e9fd0786759c9568fbacc83b5b3",
+   "title": "A Cloud Weighs More Than 100 Elephants"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",

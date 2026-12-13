@@ -1,13 +1,13 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T14:45Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **150**; Short slots without a script: **0**
+- Short scripts in stock: **149**; Short slots without a script: **1**
 - Documentary scripts in stock: **15**; documentary slots without a script: **0**
-- First empty slot: none in this window
+- First empty slot: 2027-01-12 15:40 UTC
 
 | Kind | Status | Count |
 |---|---|---|
@@ -15,13 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Published | 1 |
 | doc-short | Scheduled | 2 |
 | documentary | Script Ready | 15 |
-| short | Script Ready | 150 |
+| short | Missing | 1 |
+| short | Script Ready | 149 |
 
 ## Stage of each item (furthest stage reached)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing |
 |---|---|---|---|---|---|---|---|
-| short | 150 | 0 | 0 | 0 | 0 | 0 | 0 |
+| short | 149 | 0 | 0 | 0 | 0 | 0 | 1 |
 | documentary | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | doc-short | 0 | 1 | 0 | 2 | 1 | 44 | 0 |
 
@@ -30,7 +31,7 @@ _A Short is rendered and checked only in its own run, 40 minutes before its slot
 ## Categories
 
 - Wildlife and Animals: 54
-- Strange Science Facts: 31
+- Strange Science Facts: 30
 - Space and Astronomy: 28
 - Extreme Nature: 21
 - Human Body: 19
@@ -54,7 +55,6 @@ _A Short is rendered and checked only in its own run, 40 minutes before its slot
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
 | Sun 13 Dec | 17:25 | 14:25 | Doc Short | Crocodilians Have the Strongest Bite Ever Measured in a Living Animal (fact) | Published | YouTube, Instagram, Facebook |
-| Sun 13 Dec | 18:40 | 15:40 | Short | A Cloud Weighs More Than 100 Elephants | Script Ready | YouTube, Instagram, Facebook |
 | Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Scheduled | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 03:40 | 00:40 | Short | Butterflies Taste With Their Feet | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 05:40 | 02:40 | Short | Oxford University Is Older Than the Aztecs | Script Ready | YouTube, Instagram, Facebook |
@@ -265,3 +265,4 @@ _A Short is rendered and checked only in its own run, 40 minutes before its slot
 | Tue 12 Jan | 08:55 | 05:55 | Doc Short | How Jaguars Really Hunt (moment) | Planned | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 15:40 | 12:40 | Short | The Most Expensive Object Ever Built | Script Ready | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 17:10 | 14:10 | Doc Short | The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches (fact) | Planned | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

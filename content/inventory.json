@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:45Z",
+ "generated": "2026-12-13T15:41Z",
  "days": 30,
  "items": [
   {
@@ -12,16 +12,6 @@
    "doc": "04-savanna-predators",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-13T15:40:00Z",
-   "kind": "short",
-   "id": "010-cloud-weight",
-   "title": "A Cloud Weighs More Than 100 Elephants",
-   "category": "Strange Science Facts",
-   "status": "Script Ready",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
   },
   {
    "at": "2026-12-13T20:40:00Z",
@@ -2183,18 +2173,27 @@
    "doc": "19-rainforests-wildest-jungles",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-12T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 150,
+    "script ready": 149,
     "video produced": 0,
     "passed review": 0,
     "scheduled": 0,
     "published": 0,
     "planned only": 0,
-    "missing": 0
+    "missing": 1
    },
    "documentary": {
     "script ready": 15,
@@ -2225,16 +2224,17 @@
    "doc-short: Published": 1,
    "doc-short: Scheduled": 2,
    "documentary: Script Ready": 15,
-   "short: Script Ready": 150
+   "short: Missing": 1,
+   "short: Script Ready": 149
   },
-  "short_scripts_in_stock": 150,
+  "short_scripts_in_stock": 149,
   "documentary_scripts_in_stock": 15,
-  "short_scripts_needed": 0,
+  "short_scripts_needed": 1,
   "documentary_scripts_needed": 0,
-  "first_gap": null,
+  "first_gap": "2027-01-12 15:40 UTC",
   "categories": {
    "Wildlife and Animals": 54,
-   "Strange Science Facts": 31,
+   "Strange Science Facts": 30,
    "Space and Astronomy": 28,
    "Extreme Nature": 21,
    "Human Body": 19,
