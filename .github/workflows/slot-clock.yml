@@ -63,6 +63,7 @@ jobs:
           [ "$(recent retry-publish.yml 180)" = 0 ] && gh workflow run retry-publish.yml -R "$REPO" --ref main && echo "retry queue started"
           [ "$(recent prerender.yml 240)" = 0 ] && gh workflow run prerender.yml -R "$REPO" --ref main -f limit=40 && echo "month preparation started"
           [ "$(recent growth-clock.yml 120)" = 0 ] && gh workflow run growth-clock.yml -R "$REPO" --ref main && echo "analytics clock started"
+          [ "$(recent youtube-research.yml 10080)" = 0 ] && gh workflow run youtube-research.yml -R "$REPO" --ref main && echo "weekly video research started"
           true
       - name: Wait for the next slot
         id: wait

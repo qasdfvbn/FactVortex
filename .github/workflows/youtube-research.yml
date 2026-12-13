@@ -1,0 +1,37 @@
+name: Video research (weekly, read-only)
+# Learns general production patterns from public English science videos with the YouTube Data
+# API (metadata only: no frames, audio or transcripts of other channels; see growth/research.py).
+# Read-only on YouTube, publishes nothing, its own concurrency group: it never waits for, cancels
+# or replaces a production or publishing run. Started weekly by the slot clock (cron here is a
+# safety net: GitHub's cron rarely fires in this repository).
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Videos to study"
+        default: "30"
+  schedule:
+    - cron: "41 9 * * 1"
+permissions:
+  contents: write
+concurrency:
+  group: research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt google-api-python-client google-auth
+      - name: Study this week's videos (metadata only)
+        env:
+          YT_ANALYTICS_CLIENT_ID: ${{ secrets.YT_ANALYTICS_CLIENT_ID }}
+          YT_ANALYTICS_CLIENT_SECRET: ${{ secrets.YT_ANALYTICS_CLIENT_SECRET }}
+          YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}
+        run: python -m growth.research --limit "${{ inputs.limit || '30' }}"
+      - name: Save the research notes
+        run: tools/save_state.sh "Video research $(date -u +%G-W%V)"
