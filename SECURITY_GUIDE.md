@@ -8,3 +8,11 @@
 - Third-party code is used only with a compatible licence (MIT skills, OFL fonts); Lemo-Opuscar style docs (CC BY-NC) and watch-video (no licence) are not copied.
 - Workflow permissions are the minimum each job needs (`contents: write` only for saving records; `actions: write` only where a job starts another).
 - Before any commit: `git diff --cached` must contain no secret-looking strings; tests run on every merge.
+
+## Published content protection
+- The publishing OAuth token requests only `youtube.upload` + `youtube.readonly`: it cannot delete
+  or edit videos. Never widen it to `youtube` / `youtube.force-ssl`.
+- The daily video monitor uses the read-only analytics OAuth client and `contents: read`; its alert
+  issue contains public data only (content ID, video ID, reason).
+- No code may delete, hide or unlist a published post (tests/test_published_protection.py).
+  Policy: PUBLISHED_CONTENT_PROTECTION.md.

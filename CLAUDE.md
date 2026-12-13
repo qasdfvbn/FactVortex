@@ -1,5 +1,7 @@
 # Fact Vortex — project notes for Claude
 
+**NEVER delete, hide, unlist or re-upload a published video (YouTube, Instagram, Facebook) for performance, duplicates or strategy; only the owner decides, per video. Read PUBLISHED_CONTENT_PROTECTION.md.**
+
 **Read NEW_CLAUDE_START_HERE.md first** (rules, docs map, commands, merge procedure). Owner reports are in Arabic.
 Project skills: `.claude/skills/fact-vortex-*` (video research, creative styles, marketing, cover engine).
 

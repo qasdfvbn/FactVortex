@@ -1,0 +1,68 @@
+name: Video monitor (read-only)
+# Daily check that every published video is still available. READ-ONLY by design
+# (PUBLISHED_CONTENT_PROTECTION.md): it never deletes, hides, re-uploads or edits anything.
+# It uses the analytics OAuth client (read-only scopes), never the publishing credentials.
+# A problem becomes a job summary + one open issue (public data only: content id, video id, reason).
+# Quota: ~3 units a day (videos.list / playlistItems.list, 50 ids per call).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * *"
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: video-monitor
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q google-api-python-client google-auth google-auth-httplib2
+      - name: Audit (read-only)
+        id: a
+        env:
+          YT_ANALYTICS_CLIENT_ID: ${{ secrets.YT_ANALYTICS_CLIENT_ID }}
+          YT_ANALYTICS_CLIENT_SECRET: ${{ secrets.YT_ANALYTICS_CLIENT_SECRET }}
+          YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: |
+          rc=0; python -m growth.video_audit --json audit.json --summary audit.md || rc=$?
+          cat audit.md >> "$GITHUB_STEP_SUMMARY"
+          python3 -c "import json;r=json.load(open('audit.json'));print('problems='+str(sum(x['action']=='alert' for x in r['rows'])+len(r.get('on_channel_not_recorded',[]))))" >> "$GITHUB_OUTPUT"
+          exit $rc
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with: {name: video-audit, path: "audit.json\naudit.md", retention-days: 90}
+      - name: Alert (issue, public data only)
+        if: always() && steps.a.outputs.problems != '0' && steps.a.outputs.problems != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'EOF' > body.md
+          import json
+          r = json.load(open("audit.json"))
+          print("The daily read-only video monitor found items that need a human look.")
+          print("Nothing was changed automatically (PUBLISHED_CONTENT_PROTECTION.md).\n")
+          print("| Content ID | Video ID | Verified | Reason |\n|---|---|---|---|")
+          for x in r["rows"]:
+              if x["action"] == "alert":
+                  print(f"| {x['content_id']} | {x['video_id']} | {x['verified_status']} | {x['issue']} |")
+          for v in r.get("on_channel_not_recorded", []):
+              print(f"| (no record) | {v} | on channel | uploaded but not in any repository record |")
+          import hashlib
+          sig = hashlib.sha1(json.dumps(sorted([x["video_id"], x["verified_status"]] for x in r["rows"] if x["action"] == "alert") + sorted(r.get("on_channel_not_recorded", []))).encode()).hexdigest()[:12]
+          print(f"\n<!-- sig:{sig} -->")
+          print(f"\nRun: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}")
+          EOF
+          n=$(gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq '[.[]|select(.title=="Video monitor: published videos need a look")][0].number // empty' 2>/dev/null || true)
+          sig=$(grep -o 'sig:[0-9a-f]*' body.md)
+          if [ -n "$n" ] && { gh api "repos/${{ github.repository }}/issues/$n" --jq .body; gh api "repos/${{ github.repository }}/issues/$n/comments?per_page=100" --jq '.[].body'; } | grep -q "$sig"; then echo "same problems as already reported: no new alert"; exit 0; fi
+          if [ -n "$n" ]; then gh api "repos/${{ github.repository }}/issues/$n/comments" -F body=@body.md >/dev/null
+          else gh api "repos/${{ github.repository }}/issues" -f title="Video monitor: published videos need a look" -F body=@body.md >/dev/null; fi
+          echo "alert recorded"
