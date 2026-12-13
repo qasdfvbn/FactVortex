@@ -1,0 +1,51 @@
+{
+ "id": "157-horned-lizard-blood",
+ "title": "The Lizard That Squirts Blood From Its Eyes",
+ "thumbnail_text": [
+  "BLOOD",
+  "FROM ITS EYES"
+ ],
+ "beats": [
+  {
+   "text": "This lizard can squirt blood from its eyes.",
+   "keyword": "EYE BLOOD"
+  },
+  {
+   "text": "When a coyote or fox attacks, some horned lizards raise the blood pressure in their heads.",
+   "keyword": "PRESSURE"
+  },
+  {
+   "text": "Tiny vessels around the eyes burst, firing a stream of blood over a metre.",
+   "keyword": "1+ METRE"
+  },
+  {
+   "text": "Why? The blood tastes foul to dogs and coyotes, who shake their heads and back off.",
+   "keyword": "TASTES FOUL"
+  },
+  {
+   "text": "Hawks, oddly, don't seem to mind it. Follow for one strange fact a day.",
+   "keyword": "NOT HAWKS"
+  }
+ ],
+ "description": "Several horned lizard species (Phrynosoma, e.g. P. cornutum) squirt blood from the eye sinuses at canid predators, up to ~1.2 m; the blood contains chemicals distasteful to canids (Sherbrooke & Middendorf 2001) but is not deployed against birds.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "survival",
+  "adaptation",
+  "animals",
+  "reptiles",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Sherbrooke & Middendorf (2001) Blood-squirting variability in horned lizards, Copeia 2001",
+  "Middendorf & Sherbrooke (1992) Canid elicitation of blood-squirting in a horned lizard, Copeia 1992"
+ ],
+ "media": [
+  "horned lizard",
+  "lizard desert",
+  "coyote",
+  "desert",
+  "lizard close up",
+  "fox"
+ ]
+}

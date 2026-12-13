@@ -1,0 +1,51 @@
+{
+ "id": "123-sunfish-eggs",
+ "title": "This Fish Lays 300 Million Eggs",
+ "thumbnail_text": [
+  "300 MILLION",
+  "EGGS"
+ ],
+ "beats": [
+  {
+   "text": "One fish was found carrying about three hundred million eggs.",
+   "keyword": "300 MILLION"
+  },
+  {
+   "text": "The ocean sunfish is one of the heaviest bony fish in the world, weighing over two tonnes.",
+   "keyword": "2 TONNES"
+  },
+  {
+   "text": "Its babies hatch smaller than a grain of rice.",
+   "keyword": "TINY BABIES"
+  },
+  {
+   "text": "But from that tiny start, a sunfish can grow around sixty million times heavier.",
+   "keyword": "×60 MILLION"
+  },
+  {
+   "text": "That's one of the biggest growth spurts of any animal. Follow for one strange fact a day.",
+   "keyword": "GROWTH SPURT"
+  }
+ ],
+ "description": "A 1.37 m ocean sunfish (Mola mola) was estimated to carry ~300 million eggs (Schmidt 1921), the most recorded for any vertebrate. Sunfish can exceed 2 tonnes (Sawai et al. 2018, Mola alexandrini). Larvae are ~2.5 mm, and adults may weigh ~60 million times more.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "fish",
+  "ocean",
+  "marine life",
+  "animals",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Pope et al. (2010) A review of the conservation status of the ocean sunfish, Reviews in Fish Biology and Fisheries 20",
+  "Sawai et al. (2018) Journal of Fish Biology 92"
+ ],
+ "media": [
+  "ocean sunfish",
+  "mola mola",
+  "sunfish underwater",
+  "fish eggs",
+  "ocean underwater",
+  "open ocean"
+ ]
+}

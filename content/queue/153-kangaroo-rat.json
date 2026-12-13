@@ -1,0 +1,51 @@
+{
+ "id": "153-kangaroo-rat",
+ "title": "Kangaroo Rats Can Live Without Drinking Water",
+ "thumbnail_text": [
+  "NEVER",
+  "DRINKS"
+ ],
+ "beats": [
+  {
+   "text": "This desert animal can live its whole life without drinking water.",
+   "keyword": "NO DRINKING"
+  },
+  {
+   "text": "The kangaroo rat of North America gets water from the dry seeds it eats.",
+   "keyword": "FROM SEEDS"
+  },
+  {
+   "text": "Its body makes water as it digests food.",
+   "keyword": "MAKES WATER"
+  },
+  {
+   "text": "How does it keep it? Super-efficient kidneys make very concentrated urine, and it hides in a cool burrow by day.",
+   "keyword": "SAVING WATER"
+  },
+  {
+   "text": "It can also leap over two metres to escape snakes. Follow for one strange fact a day.",
+   "keyword": "2 M LEAP"
+  }
+ ],
+ "description": "Merriam's and other kangaroo rats (Dipodomys) can survive on dry seeds without free water, relying on metabolic water, highly concentrating kidneys and humid burrows (Schmidt-Nielsen). They can leap up to ~2 m, which helps evade rattlesnakes (Freymiller et al. 2017).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "survival",
+  "adaptation",
+  "animals",
+  "desert",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Schmidt-Nielsen & Schmidt-Nielsen (1951) Water metabolism of desert mammals, Physiological Reviews 32",
+  "Freymiller et al. (2017) Biological Journal of the Linnean Society 122"
+ ],
+ "media": [
+  "kangaroo rat",
+  "desert rodent",
+  "desert night",
+  "seeds",
+  "desert sand dunes",
+  "rattlesnake"
+ ]
+}

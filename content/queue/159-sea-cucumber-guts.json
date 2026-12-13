@@ -1,0 +1,51 @@
+{
+ "id": "159-sea-cucumber-guts",
+ "title": "The Animal That Throws Out Its Insides",
+ "thumbnail_text": [
+  "IT THROWS OUT",
+  "ITS GUTS"
+ ],
+ "beats": [
+  {
+   "text": "When attacked, some sea cucumbers shoot out their own insides.",
+   "keyword": "INSIDES OUT"
+  },
+  {
+   "text": "Sticky threads, or even parts of the gut, burst out to tangle or distract a predator.",
+   "keyword": "STICKY THREADS"
+  },
+  {
+   "text": "Then the sea cucumber crawls away.",
+   "keyword": "ESCAPE"
+  },
+  {
+   "text": "But it doesn't stay damaged: over the next weeks, it regrows what it lost.",
+   "keyword": "REGROWS"
+  },
+  {
+   "text": "Some can even breathe through their rear end. Follow for one strange fact a day.",
+   "keyword": "REAR BREATHING"
+  }
+ ],
+ "description": "Some sea cucumbers expel sticky Cuvierian tubules or eviscerate parts of the gut and respiratory trees when threatened, then regenerate them over weeks (García-Arrarás). Sea cucumbers pump water through the cloaca to 'respiratory trees'.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "survival",
+  "ocean",
+  "marine life",
+  "adaptation",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "García-Arrarás & Greenberg (2001) Visceral regeneration in holothurians, Microscopy Research and Technique 55",
+  "Flammang et al. (2002) Cuvierian tubules of sea cucumbers, Journal of Experimental Biology"
+ ],
+ "media": [
+  "sea cucumber",
+  "sea cucumber underwater",
+  "ocean floor",
+  "coral reef floor",
+  "sea floor creatures",
+  "reef underwater"
+ ]
+}

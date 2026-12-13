@@ -1,0 +1,51 @@
+{
+ "id": "164-sun-losing-mass",
+ "title": "The Sun Loses 4 Million Tonnes Every Second",
+ "thumbnail_text": [
+  "4 MILLION",
+  "TONNES"
+ ],
+ "beats": [
+  {
+   "text": "Every second, the Sun gets about four million tonnes lighter.",
+   "keyword": "4 MILLION TONNES"
+  },
+  {
+   "text": "In its core, hydrogen fuses into helium, and a little mass becomes pure energy.",
+   "keyword": "MASS TO ENERGY"
+  },
+  {
+   "text": "That's Einstein's famous E equals m c squared, at work.",
+   "keyword": "E = mc²"
+  },
+  {
+   "text": "The solar wind carries away even more.",
+   "keyword": "SOLAR WIND"
+  },
+  {
+   "text": "Don't worry: the Sun is so massive it's lost less than a tenth of a percent in billions of years. Follow for one strange fact a day.",
+   "keyword": "NO RUSH"
+  }
+ ],
+ "description": "Nuclear fusion converts about 4 million tonnes of the Sun's mass into energy each second (L/c²); the solar wind removes ~1-1.5 million tonnes more. Over 4.6 billion years the Sun has lost well under 0.1% of its mass.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "astronomy",
+  "physics",
+  "solar system",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: The Sun",
+  "Encyclopaedia Britannica: Sun, energy production"
+ ],
+ "media": [
+  "nasa:Sun",
+  "nasa:solar flare",
+  "nasa:Sun surface",
+  "nasa:solar wind",
+  "sunrise",
+  "nasa:Sun SDO"
+ ]
+}

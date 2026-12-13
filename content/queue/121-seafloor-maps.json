@@ -1,0 +1,51 @@
+{
+ "id": "121-seafloor-maps",
+ "title": "We Have Better Maps of Mars Than Our Ocean Floor",
+ "thumbnail_text": [
+  "MARS IS",
+  "BETTER MAPPED"
+ ],
+ "beats": [
+  {
+   "text": "We have better maps of Mars than of our own seafloor.",
+   "keyword": "MARS VS OCEAN"
+  },
+  {
+   "text": "Mars has no oceans, so satellites can map its whole surface in detail.",
+   "keyword": "NO WATER"
+  },
+  {
+   "text": "But radar can't see through deep water. The seafloor must be mapped by ships with sonar.",
+   "keyword": "SONAR"
+  },
+  {
+   "text": "Only about a quarter of it has been mapped in high detail so far.",
+   "keyword": "~¼ MAPPED"
+  },
+  {
+   "text": "There may be mountains down there that nobody has ever seen. Follow for one strange fact a day.",
+   "keyword": "UNSEEN"
+  }
+ ],
+ "description": "Mars has been mapped globally from orbit (e.g. MRO CTX at ~6 m/pixel). The seafloor must be measured by ship sonar; the Nippon Foundation-GEBCO Seabed 2030 project reported about 26% mapped at high resolution in 2024.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "ocean",
+  "deep sea",
+  "earth",
+  "space",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Seabed 2030 (Nippon Foundation-GEBCO) progress report 2024",
+  "NOAA Ocean Exploration: How much of the ocean has been mapped?"
+ ],
+ "media": [
+  "nasa:Mars surface",
+  "nasa:Mars",
+  "research ship",
+  "deep ocean",
+  "ocean underwater",
+  "sonar map"
+ ]
+}

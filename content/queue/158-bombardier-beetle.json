@@ -1,0 +1,51 @@
+{
+ "id": "158-bombardier-beetle",
+ "title": "The Beetle That Fires Boiling Spray",
+ "thumbnail_text": [
+  "BOILING",
+  "SPRAY"
+ ],
+ "beats": [
+  {
+   "text": "This beetle fires a boiling chemical spray from its rear.",
+   "keyword": "BOILING SPRAY"
+  },
+  {
+   "text": "The bombardier beetle stores two chemicals in separate chambers.",
+   "keyword": "TWO CHEMICALS"
+  },
+  {
+   "text": "When threatened, it mixes them, and a reaction heats them to about one hundred degrees Celsius.",
+   "keyword": "~100°C"
+  },
+  {
+   "text": "And it's precise: the spray comes out in hundreds of tiny pulses per second, and can be aimed.",
+   "keyword": "AIMED PULSES"
+  },
+  {
+   "text": "Swallowed by a toad, it can make the toad throw it back up, alive. Follow for one strange fact a day.",
+   "keyword": "THROWN UP"
+  }
+ ],
+ "description": "Bombardier beetles mix hydroquinones and hydrogen peroxide with enzymes in a reaction chamber, ejecting a ~100°C spray in pulses (~500 per second) that can be aimed (Eisner; Arndt et al. 2015). Sugiura & Sato (2018) showed toads vomit swallowed beetles, which often survive.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "insects",
+  "survival",
+  "adaptation",
+  "animals",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Arndt et al. (2015) Mechanistic origins of bombardier beetle pulse spray, Science 348",
+  "Sugiura & Sato (2018) Successful escape of bombardier beetles from predator digestive systems, Biology Letters 14"
+ ],
+ "media": [
+  "beetle",
+  "beetle close up",
+  "toad",
+  "insect macro",
+  "ground beetle",
+  "frog"
+ ]
+}

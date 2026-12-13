@@ -1,0 +1,51 @@
+{
+ "id": "129-tickle-yourself",
+ "title": "Why You Can't Tickle Yourself",
+ "thumbnail_text": [
+  "YOU CAN'T",
+  "TICKLE YOU"
+ ],
+ "beats": [
+  {
+   "text": "Try it. You can't really tickle yourself.",
+   "keyword": "TRY IT"
+  },
+  {
+   "text": "When you move, your brain predicts exactly what you'll feel.",
+   "keyword": "PREDICTION"
+  },
+  {
+   "text": "A part at the back of your brain, the cerebellum, uses that prediction to tone the feeling down.",
+   "keyword": "CEREBELLUM"
+  },
+  {
+   "text": "Here's the proof: in one experiment, a robot delayed people's own touch by a fraction of a second, and it suddenly felt ticklish.",
+   "keyword": "A ROBOT"
+  },
+  {
+   "text": "Surprise is what makes a tickle. Follow for one strange fact a day.",
+   "keyword": "SURPRISE"
+  }
+ ],
+ "description": "Blakemore, Wolpert & Frith (1998, 2000) showed self-produced touch is perceived as less ticklish because the cerebellum predicts the sensory consequences; introducing a delay of 100-200 ms via a robot made self-touch feel more ticklish.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "brain",
+  "biology",
+  "science facts",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Blakemore, Wolpert & Frith (1998) Central cancellation of self-produced tickle sensation, Nature Neuroscience 1",
+  "Blakemore, Wolpert & Frith (2000) Why can't you tickle yourself? NeuroReport 11"
+ ],
+ "media": [
+  "people laughing",
+  "child laughing",
+  "brain",
+  "feather",
+  "hand touching",
+  "robot arm"
+ ]
+}

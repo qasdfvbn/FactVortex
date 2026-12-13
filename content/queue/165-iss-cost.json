@@ -1,0 +1,51 @@
+{
+ "id": "165-iss-cost",
+ "title": "The Most Expensive Object Ever Built",
+ "thumbnail_text": [
+  "$150",
+  "BILLION"
+ ],
+ "beats": [
+  {
+   "text": "The most expensive single object ever built is flying over your head.",
+   "keyword": "OVERHEAD"
+  },
+  {
+   "text": "The International Space Station cost over one hundred and fifty billion dollars.",
+   "keyword": "$150 BILLION+"
+  },
+  {
+   "text": "It was assembled in orbit, piece by piece, by more than forty launches.",
+   "keyword": "40+ LAUNCHES"
+  },
+  {
+   "text": "How big is it? About the size of an American football field.",
+   "keyword": "A FOOTBALL FIELD"
+  },
+  {
+   "text": "And on a clear night, you can see it with your own eyes. Follow for one strange fact a day.",
+   "keyword": "SEE IT YOURSELF"
+  }
+ ],
+ "description": "The ISS, built by 15 nations, is often cited as the most expensive object ever built (over US$150 billion). Assembly took more than 40 launches (Space Shuttle and Russian rockets) from 1998; it spans about 109 m, roughly an American football field, and is visible to the naked eye.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "nasa",
+  "astronauts",
+  "space facts",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA: International Space Station facts and figures",
+  "NASA Spot the Station (spotthestation.nasa.gov)"
+ ],
+ "media": [
+  "nasa:International Space Station",
+  "nasa:ISS assembly",
+  "nasa:Space Shuttle launch",
+  "nasa:ISS orbit Earth",
+  "night sky satellite",
+  "american football field"
+ ]
+}

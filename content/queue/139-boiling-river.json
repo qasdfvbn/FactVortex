@@ -1,0 +1,51 @@
+{
+ "id": "139-boiling-river",
+ "title": "This River Is Hot Enough to Cook an Animal",
+ "thumbnail_text": [
+  "A BOILING",
+  "RIVER"
+ ],
+ "beats": [
+  {
+   "text": "This river is hot enough to cook an animal.",
+   "keyword": "HOT RIVER"
+  },
+  {
+   "text": "In parts of Peru's Shanay-Timpishka, the water reaches over ninety degrees Celsius.",
+   "keyword": "90°C+"
+  },
+  {
+   "text": "Animals that fall in can die within seconds.",
+   "keyword": "DEADLY"
+  },
+  {
+   "text": "But it isn't heated by a volcano. Rainwater sinks deep underground, heats up, and returns through cracks in the rock.",
+   "keyword": "NO VOLCANO"
+  },
+  {
+   "text": "The local Asháninka people consider the site sacred. Follow for one strange fact a day.",
+   "keyword": "SACRED"
+  }
+ ],
+ "description": "The Shanay-Timpishka river in the Peruvian Amazon reaches temperatures up to ~99°C in places; geoscientist Andrés Ruzo documented it. It is fed by deep-circulating meteoric water along faults, not by a nearby volcano, and is a sacred site.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "extreme nature",
+  "earth",
+  "geology",
+  "natural phenomena",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Ruzo, A. (2016) The Boiling River: Adventure and Discovery in the Amazon, TED Books",
+  "Boiling River Project (boilingriver.org)"
+ ],
+ "media": [
+  "steaming river jungle",
+  "hot spring steam",
+  "amazon rainforest river",
+  "steam water",
+  "rainforest river",
+  "hot spring"
+ ]
+}

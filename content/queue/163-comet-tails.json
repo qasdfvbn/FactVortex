@@ -1,0 +1,51 @@
+{
+ "id": "163-comet-tails",
+ "title": "A Comet's Tail Always Points Away From the Sun",
+ "thumbnail_text": [
+  "TAILS POINT",
+  "AWAY"
+ ],
+ "beats": [
+  {
+   "text": "A comet's tail doesn't trail behind it.",
+   "keyword": "NOT BEHIND"
+  },
+  {
+   "text": "It always points away from the Sun, even when the comet is heading away.",
+   "keyword": "AWAY FROM THE SUN"
+  },
+  {
+   "text": "Sunlight and the solar wind push gas and dust out of the comet's head.",
+   "keyword": "SOLAR WIND"
+  },
+  {
+   "text": "Here's more: many comets have two tails, a straight blue one of gas and a curved white one of dust.",
+   "keyword": "TWO TAILS"
+  },
+  {
+   "text": "Some tails stretch for millions of kilometres. Follow for one strange fact a day.",
+   "keyword": "MILLIONS OF KM"
+  }
+ ],
+ "description": "Comet ion tails are pushed by the solar wind and point directly away from the Sun; dust tails, pushed by radiation pressure, curve along the orbit. Tails can extend tens of millions of kilometres (NASA).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "astronomy",
+  "comets",
+  "solar system",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Comets",
+  "ESA: Comet tails"
+ ],
+ "media": [
+  "nasa:comet",
+  "nasa:comet tail",
+  "comet night sky",
+  "nasa:Comet NEOWISE",
+  "night sky stars",
+  "nasa:Sun solar wind"
+ ]
+}

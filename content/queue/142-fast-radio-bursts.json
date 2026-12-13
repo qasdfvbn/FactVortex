@@ -1,0 +1,51 @@
+{
+ "id": "142-fast-radio-bursts",
+ "title": "Mysterious Flashes From Deep Space",
+ "thumbnail_text": [
+  "COSMIC",
+  "FLASHES"
+ ],
+ "beats": [
+  {
+   "text": "Every day, mysterious flashes of radio waves hit Earth from deep space.",
+   "keyword": "RADIO FLASHES"
+  },
+  {
+   "text": "They're called fast radio bursts, and each lasts just a few thousandths of a second.",
+   "keyword": "MILLISECONDS"
+  },
+  {
+   "text": "In that time, one can release as much energy as the Sun gives off in days or more.",
+   "keyword": "HUGE ENERGY"
+  },
+  {
+   "text": "So what makes them? At least some come from magnetars, dead stars with incredibly strong magnetic fields.",
+   "keyword": "MAGNETARS"
+  },
+  {
+   "text": "But what makes all of them is still unknown. Follow for one strange fact a day.",
+   "keyword": "STILL UNKNOWN"
+  }
+ ],
+ "description": "Fast radio bursts (FRBs), discovered in 2007 (Lorimer et al.), are millisecond radio flashes, mostly from other galaxies; estimates suggest thousands occur across the sky daily. In 2020, an FRB-like burst was detected from the magnetar SGR 1935+2154 in our galaxy. Their full origin is unresolved.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "astronomy",
+  "mystery",
+  "universe",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Lorimer et al. (2007) A bright millisecond radio burst of extragalactic origin, Science 318",
+  "CHIME/FRB Collaboration (2020) A bright millisecond-duration radio burst from a Galactic magnetar, Nature 587"
+ ],
+ "media": [
+  "radio telescope",
+  "radio telescope night",
+  "nasa:magnetar",
+  "night sky stars",
+  "nasa:neutron star",
+  "radio dish"
+ ]
+}

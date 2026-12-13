@@ -1,0 +1,51 @@
+{
+ "id": "145-open-label-placebo",
+ "title": "Placebos Can Work Even When You Know",
+ "thumbnail_text": [
+  "PLACEBO",
+  "PILLS"
+ ],
+ "beats": [
+  {
+   "text": "Sugar pills can help, even when patients know they're sugar pills.",
+   "keyword": "KNOWN PLACEBO"
+  },
+  {
+   "text": "In a 2010 study, people with irritable bowel syndrome were openly given placebo pills.",
+   "keyword": "2010 STUDY"
+  },
+  {
+   "text": "They were told the pills contained no medicine at all.",
+   "keyword": "NO MEDICINE"
+  },
+  {
+   "text": "Yet many reported feeling clearly better than a group given nothing.",
+   "keyword": "FELT BETTER"
+  },
+  {
+   "text": "How the mind does this is still being studied. Follow for one strange fact a day.",
+   "keyword": "STILL STUDIED"
+  }
+ ],
+ "description": "Kaptchuk et al. (2010) gave patients with irritable bowel syndrome 'open-label' placebo pills, told they were inert; they reported greater symptom improvement than a no-treatment group. Later trials found similar effects for some conditions; mechanisms remain under study.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "mystery",
+  "human body",
+  "health",
+  "brain",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "Kaptchuk et al. (2010) Placebos without deception: a randomized controlled trial in irritable bowel syndrome, PLoS ONE 5",
+  "von Wernsdorff et al. (2021) Effects of open-label placebos in clinical trials, Scientific Reports 11"
+ ],
+ "media": [
+  "pills",
+  "pill bottle",
+  "doctor patient",
+  "medicine tablets",
+  "hospital",
+  "brain"
+ ]
+}
