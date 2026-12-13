@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T21:05Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T21:07Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -14,7 +14,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | creative | Script Ready | 60 |
 | doc-short | Published | 1 |
 | doc-short | Ready to Publish | 15 |
-| doc-short | Script Ready | 30 |
+| doc-short | Script Ready | 31 |
 | documentary | Ready to Publish | 4 |
 | documentary | Script Ready | 11 |
 | short | Ready to Publish | 52 |
@@ -27,7 +27,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 90 | 52 | 52 | 52 | 0 | 0 | 0 | 38 |
 | creative | 60 | 0 | 0 | 0 | 0 | 0 | 0 | 60 |
 | documentary | 15 | 4 | 4 | 4 | 0 | 0 | 0 | 11 |
-| doc-short | 46 | 16 | 16 | 16 | 1 | 0 | 0 | 30 |
+| doc-short | 47 | 16 | 16 | 16 | 1 | 0 | 0 | 31 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -35,7 +35,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 53
 - Strange Science Facts: 47
-- Space and Astronomy: 36
+- Space and Astronomy: 37
 - Extreme Nature: 31
 - Human Body: 18
 - Ocean and Deep Sea: 14
@@ -46,7 +46,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Resources (free limits)
 
-- 196 Shorts + 15 documentaries ≈ 73.2 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
+- 197 Shorts + 15 documentaries ≈ 73.5 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
@@ -71,10 +71,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 15 Dec | 09:10 | 06:10 | Doc Short | Our Moon Is the Only Other World Humans Have Walked on (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 15:40 | 12:40 | Creative Short | Three Quarters of Earth's Air Is in Its Lowest Layer | Script Ready | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 18:40 | 15:40 | Short | Mount Everest Is Still Growing | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 21:10 | 18:10 | Doc Short | A Journey Through the Solar System in Real NASA Images – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 21:10 | 18:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 03:40 | 00:40 | Short | The Eiffel Tower Grows in Summer | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 05:40 | 02:40 | Short | Saturn Would Float in Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 07:40 | 04:40 | Creative Short | Below 1,000 Metres the Ocean Gets No Sunlight | Script Ready | YouTube, Instagram, Facebook |
+| Wed 16 Dec | 14:25 | 11:25 | Doc Short | A Journey Through the Solar System in Real NASA Images – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 15:40 | 12:40 | Creative Short | Your Heart Pumps About 7,500 Litres of Blood a Day | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 18:40 | 15:40 | Short | A Blue Whale's Heart Is the Size of a Car | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 23:10 | 20:10 | **Documentary** | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | Ready to Publish | YouTube |

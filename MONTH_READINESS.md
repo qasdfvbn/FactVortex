@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-13T21:05Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-13T21:07Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -26,8 +26,8 @@
 | شورت | 90 | 52 | 52 | 52 | 0 | 0 | 38 |
 | شورت إبداعي | 60 | 0 | 0 | 0 | 0 | 0 | 60 |
 | وثائقي | 15 | 4 | 4 | 4 | 0 | 0 | 11 |
-| مقتطف وثائقي | 46 | 16 | 16 | 16 | 1 | 0 | 30 |
-| **المجموع** | 211 | 72 | 72 | 72 | 1 | 0 | 139 |
+| مقتطف وثائقي | 47 | 16 | 16 | 16 | 1 | 0 | 31 |
+| **المجموع** | 212 | 72 | 72 | 72 | 1 | 0 | 140 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
@@ -47,10 +47,11 @@
 | الثلاثاء 15/12 09:10 | 15/12 06:10 | مقتطف وثائقي | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-1-moment-planets-real-footage.tar (sha256 caac10fb52) | — |
 | الثلاثاء 15/12 15:40 | 15/12 12:40 | شورت إبداعي | c004-atmosphere-layers | Three Quarters of Earth's Air Is in Its Lowest Layer | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 15/12 18:40 | 15/12 15:40 | شورت | 016-everest-growing | Mount Everest Is Still Growing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/016-everest-growing.tar (sha256 b468519d73) | — |
-| الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
+| الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 16/12 03:40 | 16/12 00:40 | شورت | 017-eiffel-summer | The Eiffel Tower Grows in Summer | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/017-eiffel-summer.tar (sha256 ba1c48db11) | — |
 | الأربعاء 16/12 05:40 | 16/12 02:40 | شورت | 018-saturn-floats | Saturn Would Float in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/018-saturn-floats.tar (sha256 3e0579cf38) | — |
 | الأربعاء 16/12 07:40 | 16/12 04:40 | شورت إبداعي | c005-ocean-zones | Below 1,000 Metres the Ocean Gets No Sunlight | نص جاهز (لا ملف بعد) | — | — |
+| الأربعاء 16/12 14:25 | 16/12 11:25 | مقتطف وثائقي | d05-3-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 16/12 15:40 | 16/12 12:40 | شورت إبداعي | c006-heart-pump | Your Heart Pumps About 7,500 Litres of Blood a Day | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 16/12 18:40 | 16/12 15:40 | شورت | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/019-blue-whale-heart.tar (sha256 35a6a77c7c) | — |
 | الأربعاء 16/12 23:10 | 16/12 20:10 | وثائقي | 06-ocean-apex-predators | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/06-ocean-apex-predators.tar (sha256 567ca1c7be) | — |

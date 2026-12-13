@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:05Z",
+ "generated": "2026-12-13T21:07Z",
  "days": 30,
  "items": [
   {
@@ -153,12 +153,12 @@
   {
    "at": "2026-12-15T18:10:00Z",
    "kind": "doc-short",
-   "id": "d05-2-teaser-planets-real-footage",
-   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+   "id": "d05-2-fact-planets-real-footage",
+   "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
    "category": "Space and Astronomy",
    "status": "Script Ready",
    "doc": "05-planets-real-footage",
-   "doc_kind": "teaser",
+   "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
@@ -191,6 +191,17 @@
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2026-12-16T11:25:00Z",
+   "kind": "doc-short",
+   "id": "d05-3-teaser-planets-real-footage",
+   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "teaser",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-16T12:40:00Z",
@@ -2267,18 +2278,18 @@
     "to prepare": 11
    },
    "doc-short": {
-    "script ready": 46,
+    "script ready": 47,
     "video produced": 16,
     "passed review": 16,
     "scheduled": 16,
     "published": 1,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 30
+    "to prepare": 31
    }
   },
   "slots": {
-   "doc-short": 46,
+   "doc-short": 47,
    "short": 90,
    "creative": 60,
    "documentary": 15
@@ -2287,7 +2298,7 @@
    "creative: Script Ready": 60,
    "doc-short: Published": 1,
    "doc-short: Ready to Publish": 15,
-   "doc-short: Script Ready": 30,
+   "doc-short: Script Ready": 31,
    "documentary: Ready to Publish": 4,
    "documentary: Script Ready": 11,
    "short: Ready to Publish": 52,
@@ -2301,7 +2312,7 @@
   "categories": {
    "Wildlife and Animals": 53,
    "Strange Science Facts": 47,
-   "Space and Astronomy": 36,
+   "Space and Astronomy": 37,
    "Extreme Nature": 31,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
@@ -2451,7 +2462,8 @@
     "19-rainforests-wildest-jungles"
    ],
    "doc-short": [
-    "d05-2-teaser-planets-real-footage",
+    "d05-2-fact-planets-real-footage",
+    "d05-3-teaser-planets-real-footage",
     "d09-1-moment-masters-of-disguise",
     "d09-2-fact-masters-of-disguise",
     "d09-3-teaser-masters-of-disguise",
@@ -2486,9 +2498,9 @@
   }
  },
  "resources": {
-  "shorts": 196,
+  "shorts": 197,
   "documentaries": 15,
-  "runner_hours": 73.2,
+  "runner_hours": 73.5,
   "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

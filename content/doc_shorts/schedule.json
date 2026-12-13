@@ -48,9 +48,17 @@
   "platforms": "youtube,instagram,facebook"
  },
  {
-  "id": "d05-2-teaser-planets-real-footage",
-  "script": "content/doc_shorts/05-planets-real-footage/d05-2-teaser-planets-real-footage.json",
+  "id": "d05-2-fact-planets-real-footage",
+  "script": "content/doc_shorts/05-planets-real-footage/d05-2-fact-planets-real-footage.json",
   "at": "2026-12-15T18:10:00Z",
+  "doc": "05-planets-real-footage",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d05-3-teaser-planets-real-footage",
+  "script": "content/doc_shorts/05-planets-real-footage/d05-3-teaser-planets-real-footage.json",
+  "at": "2026-12-16T11:25:00Z",
   "doc": "05-planets-real-footage",
   "kind": "teaser",
   "platforms": "youtube,instagram,facebook"
