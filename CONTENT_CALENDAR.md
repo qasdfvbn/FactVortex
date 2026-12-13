@@ -1,32 +1,30 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T16:57Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **149**; Short slots without a script: **1**
+- Short scripts in stock: **155**; Short slots without a script: **0**
 - Documentary scripts in stock: **15**; documentary slots without a script: **0**
-- First empty slot: 2027-01-12 15:40 UTC
+- First empty slot: none in this window
 
 | Kind | Status | Count |
 |---|---|---|
 | doc-short | Planned | 44 |
-| doc-short | Published | 1 |
-| doc-short | Scheduled | 2 |
+| doc-short | Script Ready | 2 |
 | documentary | Script Ready | 15 |
-| short | Missing | 1 |
-| short | Script Ready | 149 |
+| short | Script Ready | 150 |
 
-## Stage of each item (furthest stage reached)
+## Stage of each item (cumulative)
 
-| Kind | script ready | video produced | passed review | scheduled | published | planned only | missing |
-|---|---|---|---|---|---|---|---|
-| short | 149 | 0 | 0 | 0 | 0 | 0 | 1 |
-| documentary | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| doc-short | 0 | 1 | 0 | 2 | 1 | 44 | 0 |
+| Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
+|---|---|---|---|---|---|---|---|---|
+| short | 150 | 0 | 0 | 0 | 0 | 0 | 0 | 150 |
+| documentary | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
+| doc-short | 2 | 0 | 0 | 0 | 0 | 44 | 0 | 46 |
 
-_A Short is rendered and checked only in its own run, 40 minutes before its slot; a documentary gets a test render the day before and its final render 4 h before release. Until then an item is only a script: the month is complete when these become published, not when scripts exist. "planned only" = documentary Shorts cut from a film after it is released (extra to the daily Shorts)._
+_Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
 ## Categories
 
@@ -43,10 +41,10 @@ _A Short is rendered and checked only in its own run, 40 minutes before its slot
 
 ## Resources (free limits)
 
-- 197 Shorts + 15 documentaries ≈ 73.5 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
+- 196 Shorts + 15 documentaries ≈ 73.2 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
-- YouTube Data API: the Google Cloud project quota (10,000 units/day by default; an upload costs about 1,600 units) is separate from the channel's own upload limit; neither is assumed: a real quotaExceeded / uploadLimitExceeded error moves only that YouTube upload and is logged.
+- YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
 - Pixabay API: 100 requests/minute (24 h cache); NASA and Wikimedia: free, no key.
 - Instagram: 50 API posts per 24 h; Facebook Reels: no practical limit at this volume.
 
@@ -54,12 +52,11 @@ _A Short is rendered and checked only in its own run, 40 minutes before its slot
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 13 Dec | 17:25 | 14:25 | Doc Short | Crocodilians Have the Strongest Bite Ever Measured in a Living Animal (fact) | Published | YouTube, Instagram, Facebook |
-| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Scheduled | YouTube, Instagram, Facebook |
+| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 03:40 | 00:40 | Short | Butterflies Taste With Their Feet | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 05:40 | 02:40 | Short | Oxford University Is Older Than the Aztecs | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 07:40 | 04:40 | Short | Lightning Is Hotter Than the Sun | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Scheduled | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 15:40 | 12:40 | Short | There Are More Trees on Earth Than Stars in Our Galaxy | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 18:40 | 15:40 | Short | A Group of Flamingos Is Called a Flamboyance | Script Ready | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 03:10 | 00:10 | **Documentary** | A Journey Through the Solar System in Real NASA Images | Script Ready | YouTube |
@@ -265,4 +262,4 @@ _A Short is rendered and checked only in its own run, 40 minutes before its slot
 | Tue 12 Jan | 08:55 | 05:55 | Doc Short | How Jaguars Really Hunt (moment) | Planned | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 15:40 | 12:40 | Short | The Most Expensive Object Ever Built | Script Ready | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 17:10 | 14:10 | Doc Short | The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches (fact) | Planned | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 18:40 | 15:40 | Short | Wombats Make Cube-Shaped Poop | Script Ready | YouTube, Instagram, Facebook |

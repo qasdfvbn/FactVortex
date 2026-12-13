@@ -83,6 +83,9 @@ def register(db, state_path=ROOT / "content/publish_state.json"):
             if e.get("status") == "published" and e.get("post_id"):
                 pr = rec["platforms"].setdefault(p, {"snapshots": []})
                 pr.update(post_id=e["post_id"], url=e.get("url"))
+                if e.get("public_at"):     # a documentary uploaded ahead: public at its release time
+                    pr["public_at"] = e["public_at"]
+                    pr["published_at"] = e["public_at"]
                 pr.setdefault("published_at", e.get("updated"))
     return db
 
@@ -347,6 +350,16 @@ def main():
     if channel_due(db, now):
         db["channel"].append(channel_snapshot(clients, now))
         n += 1
+    if "youtube" in clients:   # thumbnail impressions + CTR (YouTube Reporting API, daily reports)
+        try:
+            from . import reach
+            print(reach.update(db, clients["youtube"].creds))
+        except Exception as exc:
+            msg = redact(exc)
+            db.setdefault("reach", {})["status"] = ("YouTube Reporting API is disabled in the analytics "
+                                                    "client's Google Cloud project" if "SERVICE_DISABLED" in msg
+                                                    or "has not been used" in msg else msg[:200])
+            print(f"[reach] not collected: {db['reach']['status']}")
     if store.encrypted:   # comments are personal data: only ever kept encrypted
         try:
             from .comments import update

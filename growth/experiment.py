@@ -19,12 +19,14 @@ ROOT = Path(__file__).resolve().parent.parent
 AGES = ("24h", "72h", "7d")
 MIN_PER_ARM = 5          # documentaries per arm with a 7 d reading before a decision is suggested
 ARM_NAMES = {"A": "23:10 عمّان", "B": "03:10 عمّان"}
+GROUP_NAMES = {**ARM_NAMES, "late": "متأخر عن موعده (خارج المقارنة)"}
 KIND_NAMES = {"documentary": "وثائقيات", "short": "شورتس", "doc_short": "شورتس الوثائقي"}
 
 # What each platform's API gives us, and what it does not (said once, in every report).
 MISSING = {
-    "youtube": ["impressions و CTR (نسبة النقر): غير متاحة في YouTube Analytics API، تُقرأ من YouTube Studio "
-                "(Analytics ← Reach) أو من Reporting API الجماعي",
+    "youtube": ["impressions و CTR: من Reporting API (تقرير channel_reach_basic_a1، تقارير يومية بتوقيت المحيط "
+                "الهادئ، أول تقرير خلال 48 ساعة من إنشاء المهمة، ومعه 30 يومًا سابقة). يظهر الرقم فقط عندما "
+                "تغطي التقارير النافذة كاملة؛ غير ذلك يبقى فارغًا وليس صفرًا",
                 "Shorts: viewed vs swiped away: من YouTube Studio فقط"],
     "instagram": ["منحنى الاحتفاظ ونسبة المشاهدة: غير متاحين في Graph API (متوسط المشاهدة ومجموعها فقط)",
                   "المتابعون من كل ريل: غير متاح لكل ريل"],
@@ -89,6 +91,48 @@ def arms(sched):
     return out
 
 
+ON_TIME_MIN = 10     # public within 10 minutes of the planned time = released at its planned time
+WEEKDAYS_AR = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
+MONTHS_AR = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر",
+             "أكتوبر", "نوفمبر", "ديسمبر"]
+
+
+def both_times(at):
+    """'الثلاثاء 15 ديسمبر 2026، 03:10 بالأردن = الثلاثاء 15 ديسمبر 2026، 00:10 UTC'"""
+    from datetime import timedelta
+    j = at.astimezone(timezone(timedelta(hours=3)))
+    u = at.astimezone(timezone.utc)
+    f = lambda t: f"{WEEKDAYS_AR[t.weekday()]} {t.day} {MONTHS_AR[t.month - 1]} {t.year}، {t:%H:%M}"
+    return f"{f(j)} بالأردن = {f(u)} UTC"
+
+
+def planned_releases(sched):
+    """documentary id -> planned public time (UTC) from the experiment slots."""
+    out = {}
+    for s in (sched.get("documentary_experiment") or {}).get("slots", []):
+        if s.get("doc") and s.get("release_utc"):
+            out[Path(s["doc"]).stem] = datetime.fromisoformat(s["release_utc"].replace("Z", "+00:00"))
+    return out
+
+
+def actual_release(vid, rec):
+    """When the film really became public: YouTube's own publish time when the collector has it,
+    else the release record written at upload (publishAt, or the upload time when it was late)."""
+    yt = (rec.get("platforms") or {}).get("youtube") or {}
+    for v in (yt.get("public_at"), ((rec.get("release") or {}).get("public_at")), _done_public(vid)):
+        if v:
+            return datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+    return None
+
+
+def _done_public(vid):
+    f = ROOT / "content/done" / f"{vid}.json"
+    try:
+        return (json.loads(f.read_text()).get("release") or {}).get("public_at") if f.exists() else None
+    except ValueError:
+        return None
+
+
 def kind_of(vid, rec, docs):
     f = rec.get("features") or {}
     if f.get("doc_kind") or f.get("documentary"):
@@ -102,17 +146,33 @@ def readings(db, sched=None, docs=None):
     """One row per (video, platform): kind, arm, and the five measures at 24 h / 72 h / 7 d."""
     sched = sched if sched is not None else load_schedule()
     docs = docs if docs is not None else doc_ids()
-    arm = arms(sched)
+    arm, planned = arms(sched), planned_releases(sched)
     out = []
     for vid, rec in db.get("videos", {}).items():
         kind = kind_of(vid, rec, docs)
+        timing = {}
+        if kind == "documentary" and vid in planned:
+            act = actual_release(vid, rec)
+            late = round((act - planned[vid]).total_seconds() / 60) if act else None
+            timing = {"planned": planned[vid].strftime("%Y-%m-%dT%H:%MZ"),
+                      "actual": act.strftime("%Y-%m-%dT%H:%MZ") if act else None, "late_min": late,
+                      "on_time": late is not None and abs(late) <= ON_TIME_MIN}
         for p, pr in rec.get("platforms", {}).items():
             row = {"id": vid, "platform": p, "kind": kind, "arm": arm.get(vid) if kind == "documentary" else None,
-                   "url": pr.get("url"), "at": {}}
+                   "url": pr.get("url"), "at": {}, **timing}
+            if kind == "documentary" and timing and not timing["on_time"]:
+                row["arm"] = "late"            # not counted as released at its planned time
             for label in AGES:
                 snap = next((s for s in pr.get("snapshots", []) if s.get("label") == label and s.get("metrics")), None)
                 if snap:
                     row["at"][label] = metrics(p, snap["metrics"])
+                if p == "youtube" and pr.get("post_id"):
+                    # impressions + CTR from the Reporting API: only when its daily reports cover the
+                    # whole window (report days are Pacific time); otherwise absent, never 0
+                    from .reach import window
+                    w = window(db, pr["post_id"], pr.get("published_at"), {"24h": 1, "72h": 3, "7d": 7}[label])
+                    if w:
+                        row["at"].setdefault(label, {}).update(impressions=w["impressions"], ctr=w["ctr"])
             out.append(row)
     return out
 
@@ -143,6 +203,8 @@ def compare(rows, kind, platform, by=None):
 
 def status(rows, sched, now):
     exp = sched.get("documentary_experiment") or {}
+    late = sorted({(r["id"], r.get("planned"), r.get("actual"), r.get("late_min")) for r in rows
+                   if r["kind"] == "documentary" and r["arm"] == "late"}, key=lambda x: str(x[1]))
     n7 = {a: len({r["id"] for r in rows if r["kind"] == "documentary" and r["arm"] == a
                   and r["platform"] == "youtube" and "7d" in r["at"]}) for a in ARM_NAMES}
     end = exp.get("decide_after")
@@ -159,7 +221,8 @@ def status(rows, sched, now):
     else:
         verdict = (f"انتهت المدة لكن البيانات غير كافية (المطلوب {MIN_PER_ARM} وثائقيات لكل موعد بقراءة 7 أيام). "
                    "التوصية: تمديد التجربة أسبوعين بنفس التناوب.")
-    return {"seven_day_per_arm": n7, "over": over, "enough": enough, "verdict": verdict}
+    return {"seven_day_per_arm": n7, "over": over, "enough": enough, "verdict": verdict,
+            "late": [{"id": i, "planned": p, "actual": a, "late_min": m} for i, p, a, m in late]}
 
 
 def build(db, now=None, sched=None, docs=None):
@@ -184,10 +247,15 @@ def arabic(d):
         kind, p = key.split("/")
         lines += ["", f"## {KIND_NAMES[kind]} — {p}"]
         for g, ages in groups.items():
-            name = ARM_NAMES.get(g, "خارج التجربة" if kind == "documentary" else "الكل")
+            name = GROUP_NAMES.get(g, "خارج التجربة" if kind == "documentary" else "الكل")
             for age, ms in ages.items():
                 vals = ", ".join(f"{k}={v[0]} (n={v[1]})" for k, v in ms.items() if k != "videos" and v[0] is not None)
                 lines.append(f"- {name} · {age} · {ms['videos'][0]} فيديو: {vals or 'لا أرقام بعد'}")
+    if d["experiment"].get("late"):
+        lines += ["", "## أفلام نُشرت متأخرة عن موعدها التجريبي (لا تُحسب على موعدها)"]
+        for x in d["experiment"]["late"]:
+            lines.append(f"- {x['id']}: المخطط {x['planned']} UTC، الفعلي {x['actual'] or 'غير معروف'} UTC "
+                         f"({x['late_min'] if x['late_min'] is not None else '?'} دقيقة)")
     lines += ["", "## بيانات غير متاحة من الـ API"]
     for p, items in d["missing"].items():
         lines += [f"- {p}: {i}" for i in items]
