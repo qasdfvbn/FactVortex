@@ -628,7 +628,8 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 frame.unlink(missing_ok=True)
             if why:
                 break
-        if not why and min(dark.values()) > 0.95:
+        if not why and (min(dark.values()) > 0.95 or max(dark.values()) > 0.985):
+            # all dark, or a moment that is black on screen (documentary 05 QC of 13 Dec: 1.3 s black)
             why = "almost entirely black"
         if not why and c.get("_subject"):
             # the frames must show the animal the narration names (a cheetah clip showing a warthog)
@@ -913,7 +914,11 @@ def _download(c, dest: Path, landscape=False) -> bool:
         if landscape and _dark_fraction(im) > 0.93:   # a speck on black reads as a black frame on screen
             print(f"[media] skip {c['title'][:50]}: almost entirely black")
             return False
-        (_focus_crop_land(im) if landscape else _focus_crop(im)).save(dest, quality=93)
+        out = _focus_crop_land(im) if landscape else _focus_crop(im)
+        if _dark_fraction(out) > 0.93:   # the crop kept the black sky around a small planet
+            print(f"[media] skip {c['title'][:50]}: almost entirely black after cropping")
+            return False
+        out.save(dest, quality=93)
     except Exception as exc:
         print(f"[media] skip {c['title'][:50]}: {exc.__class__.__name__}")
         return False

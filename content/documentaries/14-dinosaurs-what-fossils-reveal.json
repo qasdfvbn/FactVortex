@@ -41,7 +41,9 @@
   "Erickson et al. (2004) Gigantism and comparative life-history parameters of tyrannosaurid dinosaurs, Nature 430; Carpenter et al. (2005) Evidence for predator-prey relationships: examples for Allosaurus and Stegosaurus",
   "Xu et al. (2003) Four-winged dinosaurs from China (Microraptor), Nature 421; Natural History Museum: Archaeopteryx",
   "Ibrahim et al. (2020) Tail-propelled aquatic locomotion in a theropod dinosaur, Nature 581",
-  "Encyclopaedia Britannica: dinosaur, Mesozoic era, radiometric dating, Mary Anning"
+  "Encyclopaedia Britannica: dinosaur, Mesozoic era, radiometric dating, Mary Anning",
+  "Natural History Museum London: Trace fossils",
+  "Gignac P. & Erickson G. (2017) The biomechanics behind extreme osteophagy in Tyrannosaurus rex, Scientific Reports 7"
  ],
  "chapters": [
   {
@@ -254,6 +256,14 @@
       "EXPOSED BY",
       "EROSION"
      ]
+    },
+    {
+     "text": "Not every fossil is a bone. Footprints, nests, eggs and even fossilised droppings are called trace fossils. A trackway of footprints can show how fast a dinosaur walked, whether it travelled alone or in a group, and how its weight pressed into the mud, things that a skeleton alone can never tell us.",
+     "media": [
+      "video:badlands",
+      "video:desert cliffs",
+      "video:eroded rocks"
+     ]
     }
    ]
   },
@@ -393,6 +403,14 @@
      "callout": [
       "SOFT TISSUE?"
      ]
+    },
+    {
+     "text": "Scientists estimate that Tyrannosaurus rex could bite with a force of around thirty five thousand newtons, among the strongest bites of any land animal that has ever lived. Its teeth were thick and strong rather than thin like blades, built to crush bone instead of simply slicing through flesh.",
+     "media": [
+      "video:microscope lab",
+      "video:t rex leg bone",
+      "video:scientist microscope"
+     ]
     }
    ]
   },
@@ -463,6 +481,14 @@
      "callout": [
       "A RIVER",
       "MONSTER"
+     ]
+    },
+    {
+     "text": "Stegosaurus and Tyrannosaurus rex are often shown together, but they never met. Stegosaurus lived around one hundred and fifty million years ago, and Tyrannosaurus around sixty six million years ago. That means Tyrannosaurus actually lived closer in time to us than it did to Stegosaurus.",
+     "media": [
+      "Spinosaurus skeleton",
+      "video:river fish",
+      "video:spinosaurus museum"
      ]
     }
    ]

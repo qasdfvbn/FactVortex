@@ -44,7 +44,10 @@
   "Jones & Nishiguchi (2004) Counterillumination in the Hawaiian bobtail squid, Euprymna scolopes, Marine Biology 144",
   "Fennell et al. (2019) Optimizing colour for camouflage and visibility using deep learning, Journal of the Royal Society Interface 16",
   "Mills et al. (2013) Camouflage mismatch in seasonal coat color due to decreased snow duration, PNAS 110",
-  "Natural History Museum (London): stick insects (Phobaeticus chani); Encyclopaedia Britannica: stonefish, flatfish, tawny frogmouth, Kallima"
+  "Natural History Museum (London): stick insects (Phobaeticus chani); Encyclopaedia Britannica: stonefish, flatfish, tawny frogmouth, Kallima",
+  "Hanlon R. (2007) Cephalopod dynamic camouflage, Current Biology 17",
+  "Hughes L. & Westoby M. (1992) Capitula on stick insect eggs and elaiosomes on seeds, Functional Ecology 6",
+  "Smithsonian Ocean: decorator crabs"
  ],
  "chapters": [
   {
@@ -158,6 +161,14 @@
       "A BROKEN",
       "BRANCH"
      ]
+    },
+    {
+     "text": "Decorator crabs build their own disguise. They snip off pieces of seaweed, sponge and other small living things, and fix them onto tiny hooked hairs on their shells. When a decorator crab moves to a new part of the sea floor, it can change its costume, picking new pieces to match its new surroundings.",
+     "media": [
+      "video:tawny frogmouth",
+      "tawny frogmouth",
+      "video:owl branch"
+     ]
     }
    ]
   },
@@ -228,6 +239,14 @@
      "callout": [
       "COLOUR-BLIND",
       "MASTERS OF COLOUR"
+     ]
+    },
+    {
+     "text": "Cuttlefish may be the fastest colour changers of all. Their skin is packed with tiny sacs of pigment called chromatophores, each one controlled by nerves from the brain. By stretching or squeezing them, a cuttlefish can change its whole pattern in less than a second. Strangely, scientists believe cuttlefish are colour blind, yet they still match their surroundings remarkably well.",
+     "media": [
+      "video:cuttlefish eye",
+      "video:cuttlefish reef",
+      "cuttlefish eye"
      ]
     }
    ]

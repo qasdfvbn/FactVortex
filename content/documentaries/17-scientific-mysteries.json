@@ -40,7 +40,10 @@
   "Mouritsen (2018) Long-distance navigation and magnetoreception in migratory animals, Nature 558; Xu et al. (2021) Magnetic sensitivity of cryptochrome 4 from a migratory songbird, Nature 594",
   "Rechtschaffen & Bergmann (1995) Sleep deprivation in the rat by the disk-over-water method, Behavioural Brain Research 69; Engels et al. (2014) Anthropogenic electromagnetic noise disrupts magnetic compass orientation in a migratory bird, Nature 509",
   "ICES / IUCN Red List: European eel (Anguilla anguilla), Critically Endangered (2014, reassessed 2020)",
-  "Naraoka et al. (2023) Soluble organic molecules in samples of the carbonaceous asteroid (162173) Ryugu, Science 379; Bell et al. (2015) Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon, PNAS 112; Miller (1953) A production of amino acids under possible primitive Earth conditions, Science 117"
+  "Naraoka et al. (2023) Soluble organic molecules in samples of the carbonaceous asteroid (162173) Ryugu, Science 379; Bell et al. (2015) Potentially biogenic carbon preserved in a 4.1 billion-year-old zircon, PNAS 112; Miller (1953) A production of amino acids under possible primitive Earth conditions, Science 117",
+  "Cen J., Yuan P., Xue S. (2014) Observation of the optical and spectral characteristics of ball lightning, Physical Review Letters 112",
+  "NASA: Chandra observations of the Bullet Cluster (2006)",
+  "Rattenborg N. et al. (2016) Evidence that birds sleep in mid-flight, Nature Communications 7"
  ],
  "chapters": [
   {
@@ -161,6 +164,14 @@
      "callout": [
       "GRAVITY",
       "BENDS LIGHT"
+     ]
+    },
+    {
+     "text": "Some of the strongest evidence for dark matter comes from the Bullet Cluster, where two huge clusters of galaxies smashed into each other. The hot gas from the two clusters slowed down in the crash, but most of the mass, mapped by the way it bends light, carried straight on. Something invisible had passed through, almost untouched.",
+     "media": [
+      "nasa:gravitational lensing",
+      "nasa:galaxy cluster",
+      "nasa:Einstein ring"
      ]
     }
    ]
@@ -457,6 +468,14 @@
       "NO SINGLE",
       "ANSWER"
      ]
+    },
+    {
+     "text": "Some animals have found strange ways to sleep. Dolphins rest one half of their brain at a time, while the other half stays awake, so they can keep swimming and come up to breathe. Some birds do the same thing during long flights, sleeping for seconds at a time while still in the air.",
+     "media": [
+      "video:cat sleeping",
+      "video:sleeping dog",
+      "video:bird sleeping"
+     ]
     }
    ]
   },
@@ -515,6 +534,14 @@
      "callout": [
       "STILL A",
       "MYSTERY"
+     ]
+    },
+    {
+     "text": "In 2012, scientists studying ordinary lightning on the Qinghai Plateau in China happened to record a ball of light with their instruments. It glowed for more than a second after a lightning strike hit the ground. The light contained silicon, iron and calcium, the same elements found in the soil, supporting the idea that ball lightning forms from vaporised earth.",
+     "media": [
+      "video:lightning",
+      "video:storm night",
+      "video:thunderstorm"
      ]
     }
    ]

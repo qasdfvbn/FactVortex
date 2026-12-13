@@ -40,7 +40,9 @@
   "NASA: South Pole-Aitken basin; lunar maria; why the eclipsed Moon turns red",
   "Laskar, Joutel & Robutel (1993) Stabilization of the Earth's obliquity by the Moon, Nature 361",
   "NASA Artemis program overview (nasa.gov/artemis); NASA: Apollo 8 Earthrise; Saturn V",
-  "ESA: building a lunar base with 3D printing and sintered regolith (esa.int)"
+  "ESA: building a lunar base with 3D printing and sintered regolith (esa.int)",
+  "NASA: Lunar Laser Ranging (Apollo retroreflectors)",
+  "NASA: Apollo Next Generation Sample Analysis (ANGSA), 2022"
  ],
  "chapters": [
   {
@@ -395,6 +397,14 @@
       "EARTHRISE",
       "1968"
      ]
+    },
+    {
+     "text": "The Apollo missions brought back three hundred and eighty two kilograms of Moon rock and soil. Some samples were sealed away on purpose, so that future scientists could study them with better tools. In 2022, NASA opened one of these sealed tubes for the first time, almost fifty years after astronauts had collected it on the Moon.",
+     "media": [
+      "nasa:Earthrise Apollo 8",
+      "nasa:Apollo 8",
+      "nasa:Earth from Moon"
+     ]
     }
    ]
   },
@@ -536,6 +546,14 @@
      "callout": [
       "BLOOD",
       "MOON"
+     ]
+    },
+    {
+     "text": "The Moon is slowly drifting away from us. Scientists know this because they fire laser beams at mirrors left on the Moon by the Apollo astronauts and time how long the light takes to bounce back. The measurements show that the Moon moves about three point eight centimetres farther from Earth every year.",
+     "media": [
+      "video:lunar eclipse",
+      "video:blood moon",
+      "nasa:lunar eclipse"
      ]
     }
    ]

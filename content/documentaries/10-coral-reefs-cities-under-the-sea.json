@@ -42,7 +42,9 @@
   "Hughes et al. (2017) Global warming and recurrent mass bleaching of corals, Nature 543",
   "Simpson et al. (2005) Homeward sound, Science 308; Gordon et al. (2019) Acoustic enrichment can enhance fish community development on degraded coral reef habitat, Nature Communications 10",
   "Souter et al. (2021) Status of Coral Reefs of the World: 2020, Global Coral Reef Monitoring Network (GCRMN) / ICRI",
-  "Encyclopaedia Britannica: clownfish, sea anemone, giant clam, moray eel"
+  "Encyclopaedia Britannica: clownfish, sea anemone, giant clam, moray eel",
+  "Smithsonian Ocean: goby and pistol shrimp partnership",
+  "Australian Museum: Reef stonefish"
  ],
  "chapters": [
   {
@@ -290,6 +292,14 @@
       "CLEANER",
       "SHRIMP"
      ]
+    },
+    {
+     "text": "On sandy parts of the reef, a goby fish and a pistol shrimp share a burrow. The shrimp is almost blind, but it digs and cleans their home without rest, while the goby stands guard at the entrance. The shrimp keeps one antenna touching the fish, and when danger appears, the goby flicks its tail and both dart safely inside.",
+     "media": [
+      "video:cleaner shrimp",
+      "cleaner shrimp",
+      "video:shrimp reef"
+     ]
     }
    ]
   },
@@ -417,6 +427,14 @@
      "callout": [
       "THE OCTOPUS",
       "LEADS"
+     ]
+    },
+    {
+     "text": "The stonefish is the most venomous fish known. It lies perfectly still on the reef, looking just like a lumpy, algae covered rock. Along its back are spines that can inject a powerful venom into anything that steps on it, and when a small fish swims past, the stonefish swallows it in a fraction of a second.",
+     "media": [
+      "video:octopus reef",
+      "video:goatfish",
+      "video:octopus hunting"
      ]
     }
    ]

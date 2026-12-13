@@ -258,7 +258,7 @@ class RealDoc:
         self.doc, self.shots, self.chapters, self.total = doc, shots, chapters, total
         self.caps = ui.Captions(words, W, H, landscape=True)
         self.caps.y = H * 0.905
-        self.photos, self.clips, self.frames = {}, {}, {}
+        self.photos, self.clips, self.frames, self.last_frame = {}, {}, {}, {}
         self.fc1 = font("Anton-Regular.ttf", 72)
         self.fc2 = font("Anton-Regular.ttf", 56)
         self.f_card = font("Anton-Regular.ttf", 110)
@@ -287,6 +287,8 @@ class RealDoc:
     def _shot_frame(self, k, t):
         sh = self.shots[k]
         m = sh["media"]
+        if m["kind"] == "hold":
+            return self._shot_frame(k - 1, t)
         if m["kind"] == "video":
             key = (k, m["path"])
             if key not in self.clips:
@@ -304,7 +306,16 @@ class RealDoc:
                 self.frames[fk] = self.clips[key].next()
             fr = self.frames[fk]
             if fr is not None:
+                self.last_frame[key] = fr
                 return fr
+            # the clip ended before the shot did: hold its last frame (a black frame here failed the
+            # QC of documentary 05 on 13 Dec: 1.3 s black at 6:08)
+            if key in self.last_frame:
+                return self.last_frame[key]
+            if k > 0:                   # the clip gave no frame at all: keep the previous shot on screen
+                print(f"[realdoc] shot {k}: clip {Path(m['path']).name} gave no frames; previous shot held")
+                m["kind"] = "hold"
+                return self._shot_frame(k - 1, t)
             return np.zeros((H, W, 3), np.uint8)
         src = self._photo(k)
         u = clamp((t - sh["start"]) / max(0.5, sh["end"] - sh["start"] + FADE))

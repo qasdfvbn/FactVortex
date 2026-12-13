@@ -39,7 +39,10 @@
   "NIH MedlinePlus: newborn vision, bones in a baby; taste bud renewal (Barlow 2015, Development 142)",
   "NIH National Institute of Diabetes and Digestive and Kidney Diseases: your digestive system and how it works (niddk.nih.gov); NIH: saliva production",
   "Cleveland Clinic and NIH: white blood cells, fever and the immune response",
-  "Kim et al. (2017) Stem cell renewal of skin and gut lining; Harvard Health: skin and the body's largest organ"
+  "Kim et al. (2017) Stem cell renewal of skin and gut lining; Harvard Health: skin and the body's largest organ",
+  "Raichle M. & Gusnard D. (2002) Appraising the brain's energy budget, PNAS 99",
+  "Encyclopaedia Britannica: Stapedius muscle",
+  "National Institutes of Health (MedlinePlus): fingerprints"
  ],
  "chapters": [
   {
@@ -287,6 +290,14 @@
       "NIGHT",
       "CLEANING"
      ]
+    },
+    {
+     "text": "Your brain makes up only about two percent of your body weight, yet it uses around twenty percent of the energy your body burns at rest. Every second, billions of nerve cells send electrical and chemical signals to one another, and that constant activity needs a steady supply of oxygen and sugar from the blood.",
+     "media": [
+      "video:person sleeping",
+      "video:sleeping night",
+      "video:brain activity"
+     ]
     }
    ]
   },
@@ -345,6 +356,14 @@
      "callout": [
       "ALIVE",
       "INSIDE"
+     ]
+    },
+    {
+     "text": "Even before you were born, your fingertips were being shaped. Fingerprints form in the womb, months before birth, as the skin grows and folds under gentle pressure. No two people have ever been found with the same fingerprints, not even identical twins, who share the same genes.",
+     "media": [
+      "video:bone marrow",
+      "video:blood cells microscope",
+      "video:skeleton museum"
      ]
     }
    ]
@@ -474,6 +493,14 @@
      "callout": [
       "GOOSE",
       "BUMPS"
+     ]
+    },
+    {
+     "text": "The smallest muscle in your body is hidden inside your ear. It is called the stapedius, and it is only about one millimetre long. When a very loud sound arrives, it tightens and steadies the stirrup, the smallest bone in the body, helping to protect the delicate inner ear from damage.",
+     "media": [
+      "video:goosebumps",
+      "video:cold person",
+      "video:furry animal"
      ]
     }
    ]

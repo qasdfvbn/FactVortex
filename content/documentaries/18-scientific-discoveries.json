@@ -37,7 +37,10 @@
   "Wegener, A. (1915) Die Entstehung der Kontinente und Ozeane; Vine & Matthews (1963) Magnetic anomalies over oceanic ridges, Nature 199; NASA / USGS: plate motion rates",
   "Penzias & Wilson (1965) A measurement of excess antenna temperature at 4080 Mc/s, ApJ 142; Nobel Prize in Physics 1978",
   "Mayor & Queloz (1995) A Jupiter-mass companion to a solar-type star, Nature 378; Nobel Prize in Physics 2019; NASA Exoplanet Archive (exoplanetarchive.ipac.caltech.edu)",
-  "LIGO Scientific Collaboration and Virgo Collaboration (2016) Observation of gravitational waves from a binary black hole merger, Physical Review Letters 116; Nobel Prize in Physics 2017"
+  "LIGO Scientific Collaboration and Virgo Collaboration (2016) Observation of gravitational waves from a binary black hole merger, Physical Review Letters 116; Nobel Prize in Physics 2017",
+  "World Health Organization: Smallpox eradication (1980)",
+  "NASA: Kepler mission discoveries",
+  "Royal Society: Leeuwenhoek's letters (1683)"
  ],
  "teaser_lines": [
   "When Leeuwenhoek looked at a drop of pond water, he saw something nobody had ever seen: tiny living creatures, swimming and spinning.",
@@ -165,6 +168,14 @@
       "GERMS",
       "CAUSE DISEASE"
      ]
+    },
+    {
+     "text": "Leeuwenhoek even looked at the plaque scraped from his own teeth. In it he saw tiny creatures moving about, which he called animalcules. Today we know he was among the first people ever to see bacteria. He described them in letters to the Royal Society in London, which at first could hardly believe what he reported.",
+     "media": [
+      "video:laboratory petri dish",
+      "video:hospital",
+      "video:bacteria"
+     ]
     }
    ]
   },
@@ -281,6 +292,14 @@
      "callout": [
       "WIPED",
       "OUT"
+     ]
+    },
+    {
+     "text": "Smallpox was one of the deadliest diseases in human history. In the twentieth century alone, it is estimated to have killed around three hundred million people. In 1980, after a worldwide vaccination campaign, the World Health Organization declared that smallpox had been wiped out, the first human disease ever to be eradicated.",
+     "media": [
+      "video:vaccine",
+      "video:vaccination",
+      "video:laboratory vials"
      ]
     }
    ]
@@ -540,6 +559,14 @@
      "callout": [
       "COULD THEY",
       "HOST LIFE?"
+     ]
+    },
+    {
+     "text": "Most planets around other stars are found by watching for tiny dips in starlight. When a planet passes in front of its star, it blocks a little of the light, and telescopes can measure that small fading. NASA's Kepler space telescope used this method to discover more than two thousand six hundred planets.",
+     "media": [
+      "nasa:James Webb Space Telescope",
+      "nasa:exoplanet atmosphere",
+      "nasa:TRAPPIST-1"
      ]
     }
    ]
