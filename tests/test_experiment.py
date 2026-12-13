@@ -61,7 +61,7 @@ def test_no_decision_during_experiment_and_extension_when_thin():
 
 def test_missing_metrics_are_named_not_guessed():
     d = ex.build(db(), datetime(2026, 12, 20, tzinfo=timezone.utc), SCHED, DOCS)
-    assert any("CTR" in m and "YouTube Studio" in m for m in d["missing"]["youtube"])
+    assert any("CTR" in m and "Reporting API" in m and "ليس صفرًا" in m for m in d["missing"]["youtube"])
     # instagram has no retention %: stays None instead of being estimated
     assert d["compare"]["short/instagram"]["all"]["24h"]["retention_pct"] == (None, 0)
     text = ex.arabic(d)
@@ -84,3 +84,38 @@ def test_72h_late_is_marked_missed_not_read():
     assert collect.due(pr, datetime(2026, 12, 5, 6, tzinfo=timezone.utc)) == (None, ["72h"])
     pr["snapshots"].append({"label": "72h", "missed": True})
     assert collect.due(pr, datetime(2026, 12, 8, 1, tzinfo=timezone.utc)) == ("7d", [])
+
+
+def test_both_times_explicit():
+    at = datetime(2026, 12, 15, 0, 10, tzinfo=timezone.utc)
+    assert ex.both_times(at) == "الثلاثاء 15 ديسمبر 2026، 03:10 بالأردن = الثلاثاء 15 ديسمبر 2026، 00:10 UTC"
+    at = datetime(2026, 12, 16, 20, 10, tzinfo=timezone.utc)
+    assert ex.both_times(at).startswith("الأربعاء 16 ديسمبر 2026، 23:10 بالأردن")
+
+
+def test_late_film_is_not_counted_on_its_arm():
+    sched = {"documentary_experiment": {"decide_after": "2027-01-17", "end": "2027-01-10", "slots": [
+        {"arm": "A", "doc": "content/documentaries/06-x.json", "release_utc": "2026-12-16T20:10:00Z"},
+        {"arm": "B", "doc": "content/documentaries/05-y.json", "release_utc": "2026-12-15T00:10:00Z"}]}}
+    d = db()
+    d["videos"]["06-x"]["platforms"]["youtube"]["public_at"] = "2026-12-16T20:10:00Z"      # on time
+    d["videos"]["05-y"]["platforms"]["youtube"]["public_at"] = "2026-12-15T01:40:00Z"      # 90 min late
+    e = ex.build(d, datetime(2026, 12, 20, tzinfo=timezone.utc), sched, DOCS)
+    doc = e["compare"]["documentary/youtube"]
+    assert "A" in doc and "B" not in doc and "late" in doc
+    assert e["experiment"]["late"][0]["id"] == "05-y" and e["experiment"]["late"][0]["late_min"] == 90
+    assert "متأخرة" in ex.arabic(e)
+
+
+def test_reach_parse_and_window_never_zero_fill():
+    from growth import reach
+    csv_text = ("date,channel_id,video_id,video_thumbnail_impressions,video_thumbnail_impressions_ctr\n"
+                "20261215,C,V1,1000,0.05\n20261215,C,V1,1000,0.03\n20261216,C,V1,500,0.02\n")
+    p = reach.parse(csv_text)
+    assert p["V1"]["2026-12-15"] == {"impressions": 2000, "ctr": 0.04}
+    db_ = {"reach": {"days": p, "covered": ["2026-12-15", "2026-12-16"]}}
+    # published 15 Dec 01:00 UTC = 14 Dec Pacific: window starts before the covered days -> None
+    assert reach.window(db_, "V1", "2026-12-15T01:00:00Z", 1) is None
+    assert reach.window(db_, "V1", "2026-12-15T12:00:00Z", 1) == {"impressions": 2000, "ctr": 0.04}
+    assert reach.window(db_, "V1", "2026-12-15T12:00:00Z", 3) is None          # 17 Dec not covered yet
+    assert reach.window(db_, "V2", "2026-12-15T12:00:00Z", 1) is None          # no row: absent, not 0

@@ -1,25 +1,14 @@
 {
- "generated": "2026-12-13T15:41Z",
+ "generated": "2026-12-13T16:57Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-13T14:25:00Z",
-   "kind": "doc-short",
-   "id": "d04-2-fact-savanna-predators",
-   "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "04-savanna-predators",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-13T20:40:00Z",
    "kind": "doc-short",
    "id": "d04-1-moment-savanna-predators",
    "title": "How Lions Really Hunt",
    "category": "Wildlife and Animals",
-   "status": "Scheduled",
+   "status": "Script Ready",
    "doc": "04-savanna-predators",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -60,7 +49,7 @@
    "id": "d04-3-teaser-savanna-predators",
    "title": "Kings of the Savanna | Documentary Teaser",
    "category": "Wildlife and Animals",
-   "status": "Scheduled",
+   "status": "Script Ready",
    "doc": "04-savanna-predators",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2177,23 +2166,25 @@
   {
    "at": "2027-01-12T15:40:00Z",
    "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
+   "id": "166-wombat-cube-poop",
+   "title": "Wombats Make Cube-Shaped Poop",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 149,
+    "script ready": 150,
     "video produced": 0,
     "passed review": 0,
     "scheduled": 0,
     "published": 0,
     "planned only": 0,
-    "missing": 1
+    "missing": 0,
+    "to prepare": 150
    },
    "documentary": {
     "script ready": 15,
@@ -2202,36 +2193,36 @@
     "scheduled": 0,
     "published": 0,
     "planned only": 0,
-    "missing": 0
+    "missing": 0,
+    "to prepare": 15
    },
    "doc-short": {
-    "script ready": 0,
-    "video produced": 1,
+    "script ready": 2,
+    "video produced": 0,
     "passed review": 0,
-    "scheduled": 2,
-    "published": 1,
+    "scheduled": 0,
+    "published": 0,
     "planned only": 44,
-    "missing": 0
+    "missing": 0,
+    "to prepare": 46
    }
   },
   "slots": {
-   "doc-short": 47,
+   "doc-short": 46,
    "short": 150,
    "documentary": 15
   },
   "status": {
    "doc-short: Planned": 44,
-   "doc-short: Published": 1,
-   "doc-short: Scheduled": 2,
+   "doc-short: Script Ready": 2,
    "documentary: Script Ready": 15,
-   "short: Missing": 1,
-   "short: Script Ready": 149
+   "short: Script Ready": 150
   },
-  "short_scripts_in_stock": 149,
+  "short_scripts_in_stock": 155,
   "documentary_scripts_in_stock": 15,
-  "short_scripts_needed": 1,
+  "short_scripts_needed": 0,
   "documentary_scripts_needed": 0,
-  "first_gap": "2027-01-12 15:40 UTC",
+  "first_gap": null,
   "categories": {
    "Wildlife and Animals": 54,
    "Strange Science Facts": 30,
@@ -2246,14 +2237,14 @@
   }
  },
  "resources": {
-  "shorts": 197,
+  "shorts": 196,
   "documentaries": 15,
-  "runner_hours": 73.5,
+  "runner_hours": 73.2,
   "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
-   "YouTube Data API: the Google Cloud project quota (10,000 units/day by default; an upload costs about 1,600 units) is separate from the channel's own upload limit; neither is assumed: a real quotaExceeded / uploadLimitExceeded error moves only that YouTube upload and is logged.",
+   "YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).",
    "Pixabay API: 100 requests/minute (24 h cache); NASA and Wikimedia: free, no key.",
    "Instagram: 50 API posts per 24 h; Facebook Reels: no practical limit at this volume."
   ]

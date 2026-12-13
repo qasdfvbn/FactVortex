@@ -148,7 +148,7 @@ def build(days=30, now=None):
         if e["id"] in known or not (now - dt.timedelta(hours=2) <= at < now + dt.timedelta(days=days)):
             continue
         s = _load(ROOT / e["script"]) or {}
-        st = "Published" if (DONE / f"{e['id']}.json").exists() else "Scheduled"
+        st = _status(e["id"])          # time fixed in the schedule; the file may or may not exist yet
         items.append({"at": at, "kind": "doc-short", "id": e["id"], "title": s.get("title", e["id"]),
                       "category": category(s), "status": st, "doc": e.get("doc"), "doc_kind": e.get("kind"),
                       "platforms": ", ".join(p.capitalize().replace("Youtube", "YouTube") for p in
@@ -199,27 +199,23 @@ def summary(items, sq, dq, used_s, used_d):
 
 
 STAGES = ["script ready", "video produced", "passed review", "scheduled", "published"]
-# inventory status -> the furthest stage reached (one stage per item, never counted twice)
-STAGE_OF = {"Planned": None, "Script Ready": "script ready", "QC Passed": "passed review",
-            "Ready to Publish": "passed review", "Scheduled": "scheduled", "Published": "published"}
 
 
 def stages(items):
-    """Owner's view: how many items of each kind have reached each stage. A Short's video is made
-    and checked only in its own run, 40 minutes before its slot (documentaries: test render the
-    day before, final render 4 h before), so future items honestly stay at "script ready"."""
+    """Owner's view, cumulative: how many items of each kind have reached each stage.
+    A video counts as produced and reviewed only when its final file passed every check and is
+    kept in the ready store (or it is already published); "scheduled" = such a file with its slot.
+    An item that is only a script counts in the first column alone."""
     out = {}
     for kind in ("short", "documentary", "doc-short"):
         mine = [i for i in items if i["kind"] == kind]
-        row = {st: 0 for st in STAGES}
+        has_file = sum(1 for i in mine if i["status"] in ("Ready to Publish", "Published"))
+        row = {"script ready": sum(1 for i in mine if i["status"] not in ("Missing", "Planned")),
+               "video produced": has_file, "passed review": has_file, "scheduled": has_file,
+               "published": sum(1 for i in mine if i["status"] == "Published")}
         row["planned only"] = sum(1 for i in mine if i["status"] == "Planned")
         row["missing"] = sum(1 for i in mine if i["status"] in ("Missing", "Failed"))
-        for i in mine:
-            st = STAGE_OF.get(i["status"])
-            if st:
-                row[st] += 1
-        # "Ready to Publish" has a stored render: produced and reviewed
-        row["video produced"] = sum(1 for i in mine if i["status"] in ("Ready to Publish", "Published"))
+        row["to prepare"] = len(mine) - has_file
         out[kind] = row
     return out
 
@@ -259,15 +255,15 @@ def markdown(inv):
     L += [f"| {k.split(': ')[0]} | {k.split(': ')[1]} | {n} |" for k, n in s["status"].items()]
     st = s.get("stages") or {}
     if st:
-        L += ["", "## Stage of each item (furthest stage reached)", "",
-              "| Kind | " + " | ".join(STAGES) + " | planned only | missing |",
-              "|---|" + "---|" * (len(STAGES) + 2)]
-        L += [f"| {k} | " + " | ".join(str(r[x]) for x in STAGES + ["planned only", "missing"]) + " |"
+        L += ["", "## Stage of each item (cumulative)", "",
+              "| Kind | " + " | ".join(STAGES) + " | planned only | missing | still to prepare |",
+              "|---|" + "---|" * (len(STAGES) + 3)]
+        L += [f"| {k} | " + " | ".join(str(r[x]) for x in STAGES + ["planned only", "missing", "to prepare"]) + " |"
               for k, r in st.items()]
-        L += ["", "_A Short is rendered and checked only in its own run, 40 minutes before its slot; a documentary "
-              "gets a test render the day before and its final render 4 h before release. Until then an item is "
-              "only a script: the month is complete when these become published, not when scripts exist. "
-              "\"planned only\" = documentary Shorts cut from a film after it is released (extra to the daily Shorts)._"]
+        L += ["", "_Final files are rendered ahead by prerender.yml and kept only when every check passes "
+              "(ready store: release \"ready-media\" + content/ready/). The month is prepared when "
+              "\"still to prepare\" is 0; publishing then follows the calendar. Documentary Shorts are extra to "
+              "the 5 daily Shorts; \"planned only\" = their scripts are not written yet._"]
     L += ["", "## Categories", ""] + [f"- {c}: {n}" for c, n in sorted(s["categories"].items(), key=lambda x: -x[1])]
     L += ["", "## Resources (free limits)", "",
           f"- {res['shorts']} Shorts + {res['documentaries']} documentaries ≈ {res['runner_hours']} runner hours, "
@@ -283,8 +279,68 @@ def markdown(inv):
     return "\n".join(L) + "\n"
 
 
+STATUS_AR = {"Script Ready": "نص جاهز (لا ملف بعد)", "Ready to Publish": "ملف نهائي جاهز: اجتاز الفحص ومجدول",
+             "Published": "منشور", "Planned": "مخطط (النص لم يُكتب بعد)", "Missing": "ناقص: يحتاج نصًا",
+             "Failed": "فشل", "QC Passed": "اختبار ناجح (ليس ملفًا نهائيًا)"}
+DAYS_AR = ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
+PLAN_START = "2026-12-13"      # the month being prepared starts here (owner's request of 13 Dec)
+KIND_AR = {"short": "شورت", "documentary": "وثائقي", "doc-short": "مقتطف وثائقي"}
+
+
+def readiness(inv):
+    """MONTH_READINESS.md: every item with its id, topic, status, final file, slot (Jordan + UTC)
+    and its links once published. Generated; nothing in it is typed by hand."""
+    state = (_load(ROOT / "content/publish_state.json") or {}).get("videos", {})
+    s = inv["summary"]["stages"]
+    tot = lambda k: sum(r[k] for r in s.values())
+    L = ["# MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة", "",
+         f"أُنشئ {inv['generated']} من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).", "",
+         "| النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |",
+         "|---|---|---|---|---|---|---|---|"]
+    for k, r in s.items():
+        L.append(f"| {KIND_AR[k]} | {r['script ready']} | {r['video produced']} | {r['passed review']} | "
+                 f"{r['scheduled']} | {r['published']} | {r['planned only']} | {r['to prepare']} |")
+    L.append(f"| **المجموع** | {tot('script ready')} | {tot('video produced')} | {tot('passed review')} | "
+             f"{tot('scheduled')} | {tot('published')} | {tot('planned only')} | {tot('to prepare')} |")
+    L += ["", "\"اجتاز المراجعة\" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو "
+          "(إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.", "",
+          "| موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |",
+          "|---|---|---|---|---|---|---|---|"]
+    for i in inv["items"]:
+        j = i["at"] + dt.timedelta(hours=3)
+        rec = _load(READY / f"{i['id']}.json") if i.get("id") else None
+        file = f"ready-media/{rec['asset']} (sha256 {rec['sha256'][:10]})" if rec and rec.get("asset") else "—"
+        st = STATUS_AR.get(i["status"], i["status"])
+        links = []
+        for p, e in ((state.get(i.get("id") or "") or {}).get("platforms") or {}).items():
+            if e.get("status") == "published" and e.get("url"):
+                links.append(f"[{p}]({e['url']})")
+            elif e.get("status") == "queued":
+                st += f"؛ {p} بالانتظار حتى {e.get('retry_after', '?')} ({e.get('reason') or 'خطأ'})"
+        title = (i.get("title") or "").replace("|", "/")
+        L.append(f"| {DAYS_AR[j.weekday()]} {j:%d/%m %H:%M} | {i['at']:%d/%m %H:%M} | {KIND_AR[i['kind']]} | "
+                 f"{i.get('id') or '—'} | {title} | {st} | {file} | {' '.join(links) or '—'} |")
+    since = PLAN_START
+    pub = []
+    for vid, v in state.items():
+        ps = v.get("platforms") or {}
+        when = min((e.get("updated", "") for e in ps.values() if e.get("status") == "published"), default="")
+        if when >= since:
+            pub.append((when, vid, v.get("title", vid), ps))
+    if pub:
+        L += ["", f"## منشور منذ {since[:10]} (روابط مؤكدة من سجل النشر)", "",
+              "| وقت النشر UTC | المعرّف | العنوان | يوتيوب | إنستغرام | فيسبوك |", "|---|---|---|---|---|---|"]
+        cell = lambda e: (f"[رابط]({e['url']})" if e.get("status") == "published" and e.get("url")
+                          else (e.get("status") or "—") if e else "—")
+        for when, vid, title, ps in sorted(pub):
+            L.append(f"| {when[:16].replace('T', ' ')} | {vid} | {str(title).replace('|', '/')} | "
+                     f"{cell(ps.get('youtube'))} | {cell(ps.get('instagram'))} | {cell(ps.get('facebook'))} |")
+    return "\n".join(L) + "\n"
+
+
 def write(days=30, now=None):
     inv = build(days, now)
+    (ROOT / "MONTH_READINESS.md").write_text(readiness(inv))
     js = dict(inv, items=[dict(i, at=i["at"].strftime("%Y-%m-%dT%H:%M:%SZ")) for i in inv["items"]],
               resources=resources(inv))
     (ROOT / "content/inventory.json").write_text(json.dumps(js, indent=1, ensure_ascii=False) + "\n")

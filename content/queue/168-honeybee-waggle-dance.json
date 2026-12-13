@@ -1,0 +1,52 @@
+{
+ "id": "168-honeybee-waggle-dance",
+ "title": "Honeybees Give Directions by Dancing",
+ "thumbnail_text": [
+  "BEE",
+  "DANCE"
+ ],
+ "beats": [
+  {
+   "text": "Honeybees tell each other where food is by dancing.",
+   "keyword": "A DANCE MAP"
+  },
+  {
+   "text": "A forager runs a figure-eight on the honeycomb and waggles her body in the middle.",
+   "keyword": "THE WAGGLE"
+  },
+  {
+   "text": "So how does a dance become a map?",
+   "keyword": "HOW?"
+  },
+  {
+   "text": "The angle of the waggle points toward the food relative to the Sun, and its length tells the distance.",
+   "keyword": "ANGLE + LENGTH"
+  },
+  {
+   "text": "This discovery won Karl von Frisch a Nobel Prize in 1973. Follow for one strange fact a day.",
+   "keyword": "NOBEL 1973"
+  }
+ ],
+ "description": "The honeybee waggle dance encodes direction (angle relative to the sun) and distance (duration of the waggle run). Karl von Frisch shared the 1973 Nobel Prize in Physiology or Medicine for this work.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "insects",
+  "bees",
+  "honeybee",
+  "animals",
+  "animal facts",
+  "shorts"
+ ],
+ "sources": [
+  "NobelPrize.org: Karl von Frisch, Nobel Prize in Physiology or Medicine 1973",
+  "Seeley T. D., Honeybee Democracy (Princeton University Press)"
+ ],
+ "media": [
+  "honeybee",
+  "bees honeycomb",
+  "bee hive",
+  "bee flower",
+  "beekeeping frame bees",
+  "bees flying"
+ ],
+ "category": "Wildlife and Animals"
+}

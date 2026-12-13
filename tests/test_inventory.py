@@ -28,7 +28,7 @@ def test_stages_never_claim_unmade_videos():
              {"kind": "documentary", "status": "Ready to Publish"}, {"kind": "doc-short", "status": "Planned"},
              {"kind": "doc-short", "status": "Scheduled"}, {"kind": "short", "status": "Missing"}]
     st = inv.stages(items)
-    assert st["short"]["script ready"] == 1 and st["short"]["published"] == 1 and st["short"]["missing"] == 1
+    assert st["short"]["script ready"] == 2 and st["short"]["published"] == 1 and st["short"]["missing"] == 1
     assert st["short"]["video produced"] == 1          # only the published one has a video
     assert st["documentary"]["video produced"] == 1 and st["documentary"]["passed review"] == 1
     assert st["doc-short"]["video produced"] == 0 and st["doc-short"]["planned only"] == 1

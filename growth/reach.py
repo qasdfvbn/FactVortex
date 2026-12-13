@@ -110,7 +110,8 @@ def update(db, creds, svc=None, log=print, create=True):
         if not token:
             break
     new = [x for x in reports if x["id"] not in reach["fetched"]]
-    for rep in sorted(new, key=lambda x: x.get("startTime", "")):
+    # oldest generated first: a backfill report (same day, generated later) replaces the earlier data
+    for rep in sorted(new, key=lambda x: (x.get("createTime", ""), x.get("startTime", ""))):
         data = parse(download(creds, rep["downloadUrl"]))
         for vid, days in data.items():
             reach["days"].setdefault(vid, {}).update(days)
@@ -130,8 +131,10 @@ def window(db, video_id, published_at, days):
     per = (reach.get("days") or {}).get(video_id)
     if not cov or not published_at:
         return None
-    from datetime import date, timedelta
-    start = date.fromisoformat(str(published_at)[:10])
+    from datetime import datetime, timedelta
+    # report days run 00:00-23:59 Pacific Standard Time (UTC-8), per the Reporting API docs
+    pub = datetime.fromisoformat(str(published_at).replace("Z", "+00:00"))
+    start = (pub - timedelta(hours=8)).date()
     end = start + timedelta(days=days - 1)
     if end.isoformat() > cov[1] or start.isoformat() < cov[0]:
         return None                       # not (fully) covered by the downloaded reports yet
