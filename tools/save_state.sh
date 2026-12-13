@@ -8,10 +8,14 @@ msg="$1"
 git config user.name "Fact Vortex Bot"
 git config user.email "actions@users.noreply.github.com"
 python -m growth.inventory >/dev/null 2>&1 || echo "inventory not rebuilt"
-git add content CONTENT_CALENDAR.md docs/credits 2>/dev/null || git add content CONTENT_CALENDAR.md
+# Everything the records and the generated reports touch (MONTH_READINESS.md is rebuilt by the
+# inventory; leaving it out kept an unstaged change that blocked every retry).
+add_records() { for p in content CONTENT_CALENDAR.md MONTH_READINESS.md docs/credits; do
+  [ -e "$p" ] && git add -A -- "$p"; done; return 0; }
+add_records
 git commit -qm "$msg" || exit 0
 for i in 1 2 3 4; do
-  git pull --rebase -q && git push -q && exit 0
+  git pull --rebase --autostash -q && git push -q && exit 0
   git rebase --abort 2>/dev/null || true
   mine=$(mktemp -d)
   git diff --no-renames --name-only --diff-filter=d HEAD~1 HEAD -- content docs/credits > $mine/files
@@ -23,7 +27,7 @@ for i in 1 2 3 4; do
   xargs -r rm -f < $mine/gone
   python -m yt.sync_state $mine/state.json $mine/theirs.json content/publish_state.json
   python -m growth.inventory >/dev/null 2>&1 || true
-  git add content CONTENT_CALENDAR.md docs/credits 2>/dev/null || git add content CONTENT_CALENDAR.md
+  add_records
   git commit -qm "$msg (records merged)" || exit 0
   sleep $((i * 5))
 done
