@@ -16,4 +16,4 @@
 | temporal_flicker | WARN | 40 large brightness jumps (cuts excluded only if <=2) |
 | subject_movement | ok | 4% of sampled intervals nearly static |
 | repeated_footage | ok | 16 near-identical distant frame pairs |
-| caption_sync | ok | 92% words matched by speech recognition, median offset 140 ms |
+| caption_sync | ok | 92% words matched by speech recognition, median offset 141 ms |
