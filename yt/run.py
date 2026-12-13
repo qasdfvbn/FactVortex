@@ -376,12 +376,32 @@ def doc_short_gate(out: Path, script: dict, words=None) -> list:
     return problems
 
 
+def missing_platforms(vid, plats):
+    """Meta platforms asked for that the publishing state does not show as published/skipped."""
+    from social.state import State
+    st = State()
+    out = []
+    for p in plats:
+        if p == "youtube":
+            continue
+        e = (st.data["videos"].get(vid) or {}).get("platforms", {}).get(p, {})
+        if e.get("status") not in ("published", "skipped"):
+            out.append(p)
+    return out
+
+
 def run_script(path: Path, plats, live, yt_done, dry_run):
     """One named script file (documentary Shorts): real footage only, QC, then publish once."""
-    if (DONE / path.name).exists():
-        print(f"[script] {path.name} is already published: nothing to do (no duplicates)")
-        return
     script = json.loads(path.read_text())
+    if (DONE / path.name).exists():
+        left = missing_platforms(script.get("id", path.stem), plats)
+        if "youtube" in plats or not left:
+            print(f"[script] {path.name} is already published: nothing to do (no duplicates)")
+            return
+        # finish only the platforms that never got it (e.g. an Instagram upload that failed);
+        # each one still looks on the platform first, so nothing is posted twice
+        print(f"[script] {path.name} is published; finishing only: {', '.join(left)}")
+        plats, yt_done = left, False
     out, meta = make(path, require_real=True)
     words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
     ok = quality_gate(out, words)
@@ -391,7 +411,7 @@ def run_script(path: Path, plats, live, yt_done, dry_run):
         raise SystemExit("QC failed: not publishing")
     if live or dry_run:
         done = publish(out, meta, path, plats, dry_run)
-        if live and done:              # YouTube done (or not asked for this Short): never again
+        if live and done and not (DONE / path.name).exists():   # YouTube done: never again
             shutil.copy(str(path), DONE / path.name)
             stamp_done(DONE / path.name, script.get("format", "real"))
         if yt_done and not done:
