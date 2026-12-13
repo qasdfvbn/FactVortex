@@ -156,3 +156,36 @@ def test_same_fact_under_another_title_is_a_repeat(tmp_path, monkeypatch):
         shutil.copy("content/done/009-sea-otters-hands.json", done)
         shutil.copy("content/done/036-jellyfish-no-brain.json", done)
         assert not run.is_repeat(Path(f)), f
+
+
+def test_thin_footage_still_gives_three_full_length_shorts(monkeypatch):
+    """13 Dec: in CI the footage check left films 05/08 without a fact Short and the 05/06
+    teasers at 9.5 s and 14.7 s. A relaxed second pass keeps all three at full length."""
+    import json
+    monkeypatch.setattr(d, "video_supply", lambda qs: 2 * len(qs) if len(qs) > 3 else 2)  # one paragraph: 2 clips
+    cfg = d.settings()[0]
+    for f in ("05-planets-real-footage", "06-ocean-apex-predators", "08-volcanoes-earth-on-fire"):
+        doc = json.loads((d.DOCS / f"{f}.json").read_text())
+        ps = d.plan(doc)
+        assert [p["kind"] for p in ps] == ["moment", "fact", "teaser"], f
+        teaser = ps[2]
+        assert sum(d.nwords(b["text"]) for b in teaser["beats"]) >= cfg["min_words"] - 10, f
+
+
+def test_short_planned_teaser_is_written_again(tmp_path, monkeypatch):
+    import json
+    out = tmp_path / "doc_shorts"; (out / "05-x").mkdir(parents=True)
+    monkeypatch.setattr(d, "OUT", out); monkeypatch.setattr(d, "DONE", tmp_path / "done")
+    monkeypatch.setattr(d, "ROOT", tmp_path)
+    good = {"beats": [{"text": "word " * 60}]}
+    (out / "05-x/d05-1-moment-x.json").write_text(json.dumps(good))
+    (out / "05-x/d05-2-teaser-x.json").write_text(json.dumps({"beats": [{"text": "too short " * 10}]}))
+    (out / "schedule.json").write_text(json.dumps([{"id": "d05-1-moment-x"}, {"id": "d05-2-teaser-x"}]))
+    cfg = d.settings()[0]
+    assert d._incomplete("05-x", cfg)
+    assert not (out / "05-x/d05-2-teaser-x.json").exists()
+    assert (out / "05-x/d05-1-moment-x.json").exists()
+    assert [e["id"] for e in json.loads((out / "schedule.json").read_text())] == ["d05-1-moment-x"]
+    (out / "05-x/d05-2-fact-x.json").write_text(json.dumps(good))
+    (out / "05-x/d05-3-teaser-x.json").write_text(json.dumps(good))
+    assert not d._incomplete("05-x", cfg)

@@ -1,0 +1,30 @@
+{
+ "name": "Delivery batch 1 (owner's request of 13 Dec 2026)",
+ "start": "2026-12-14T00:00:00Z",
+ "end": "2027-01-13T00:00:00Z",
+ "start_jordan": "Monday 14 Dec 2026 03:00 (Jordan) = 14 Dec 2026 00:00 UTC",
+ "end_jordan": "Wednesday 13 Jan 2027 03:00 (Jordan) = 13 Jan 2027 00:00 UTC (exclusive)",
+ "targets": {
+  "short": 150,
+  "documentary": 15,
+  "doc-short": 45
+ },
+ "documentaries": [
+  "05-planets-real-footage",
+  "06-ocean-apex-predators",
+  "07-arctic-survivors",
+  "08-volcanoes-earth-on-fire",
+  "10-coral-reefs-cities-under-the-sea",
+  "09-masters-of-disguise",
+  "11-wild-weather",
+  "13-the-moon",
+  "12-great-migrations",
+  "15-human-body-incredible-machine",
+  "14-dinosaurs-what-fossils-reveal",
+  "16-strange-science",
+  "17-scientific-mysteries",
+  "18-scientific-discoveries",
+  "19-rainforests-wildest-jungles"
+ ],
+ "note": "Shorts: the 150 regular slots in [start, end). Documentaries: the 15 releases in it. Documentary Shorts: the 3 Shorts of each of these 15 films (some are released just after the end). Done = a final copy that passed every check is stored (ready-media) or the item is published."
+}

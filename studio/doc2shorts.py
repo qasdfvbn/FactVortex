@@ -422,11 +422,17 @@ def plan_moment(doc, paras, cfg):
 
 
 def plan_fact(doc, paras, cfg, avoid_chapters=()):
-    """Short 2: the most surprising finding (plus the next paragraph for context if short)."""
+    """Short 2: the most surprising finding (plus the next paragraph for context if short).
+    When no finding has 5 matching clips, a second pass accepts 2 (the chapter's fallback footage
+    fills the rest), so every film gets its 3 Shorts."""
+    return _plan_fact(doc, paras, cfg, avoid_chapters, 5) or _plan_fact(doc, paras, cfg, avoid_chapters, 2)
+
+
+def _plan_fact(doc, paras, cfg, avoid_chapters, need):
     last = len(doc["chapters"]) - 1
     cands = [p for p in paras if p["ci"] not in avoid_chapters and 0 < p["ci"] < last]
     for p in sorted(cands, key=lambda p: -p["surprise"]):
-        if not enough_footage([p], 5):
+        if not enough_footage([p], need):
             continue                           # the finding must be shown in real moving footage
         hook = _hook(sentences(p["text"]), p["chapter"],
                      lambda h: len(SURPRISE.findall(h)) * 2 + len(NUMBER.findall(h)) * 2, {sentences(p["text"])[0]})
@@ -477,8 +483,10 @@ def plan_teaser(doc, paras, cfg, avoid=()):
         beats.append(_beat(f"This is {short_title}.", hook_para,
                            short_title.upper() if len(short_title) <= 18 else "NOW ON FACT VORTEX"))
         return {"kind": "teaser", "beats": beats, "chapters": sorted({p["ci"] for _, p in chosen}), "paras": []}
-    for max_w in (14, 18, 22):
-        lines = _teaser_lines(paras, last, avoid, max_w)
+    # strict footage first; a trailer that would run under the minimum length (the 05/06 teasers
+    # of 13 Dec: 9.5 s and 14.7 s) relaxes it to one clip per line
+    for need, max_w in ((3, 14), (3, 18), (3, 22), (1, 18), (1, 22)):
+        lines = _teaser_lines(paras, last, avoid, max_w, need)
         if nwords(hook) + sum(nwords(h) for _, h, _ in lines[:5]) + 6 >= cfg["min_words"]:
             break
     lines = sorted(sorted(lines, key=lambda b: -b[0])[:5], key=lambda b: b[2]["ci"])
@@ -505,7 +513,7 @@ def _chosen_teaser_lines(doc, paras, avoid):
     return out if len(out) >= 4 else []
 
 
-def _teaser_lines(paras, last, avoid, max_w):
+def _teaser_lines(paras, last, avoid, max_w, need=3):
     """One striking stand-alone line per chapter (its best opening sentence)."""
     lines = []
     for ci in range(1, last):
@@ -517,7 +525,7 @@ def _teaser_lines(paras, last, avoid, max_w):
                 h = stand_alone(s, p["chapter"])
                 if not h or not 5 <= nwords(h) <= max_w or loose(h) or LEAN.search(h):
                     continue
-                if not enough_footage([p], 3):
+                if not enough_footage([p], need):
                     continue
                 if s != sentences(p["text"])[0] and not (PRONOUN.match(CONNECTIVE.sub("", s)) and is_named(p["chapter"])):
                     continue
@@ -797,6 +805,27 @@ def films_in(sc, start, end):
     return out
 
 
+def _incomplete(doc_id, cfg):
+    """A film's Shorts need writing again when fewer than 3 exist, or a planned one (never
+    published, no stored final copy) is too short to pass the 18 s minimum. Those are removed
+    (script and schedule entry); good scripts are kept by write()."""
+    folder = OUT / doc_id
+    have = sorted(folder.glob("*.json"))
+    bad = [f for f in have if not (DONE / f.name).exists() and not (ROOT / "content/ready" / f.name).exists()
+           and sum(nwords(b["text"]) for b in json.loads(f.read_text())["beats"]) < cfg["min_words"] - 10]
+    if not bad and len(have) >= 3:
+        return False
+    sched_path = OUT / "schedule.json"
+    if bad and sched_path.exists():
+        gone = {f.stem for f in bad}
+        sched = [e for e in json.loads(sched_path.read_text()) if e["id"] not in gone]
+        sched_path.write_text(json.dumps(sched, indent=1) + "\n")
+    for f in bad:
+        print(f"[doc-shorts] {f.stem}: too short to pass review, written again")
+        f.unlink()
+    return True
+
+
 def prepare(days=30, now=None):
     """Write the three Shorts of every film released in the next `days` days (scripts only; they are
     published after their film is public, and rendered ahead by yt.prerender)."""
@@ -804,7 +833,7 @@ def prepare(days=30, now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     n = 0
     for doc_id, rel in films_in(sc, now - dt.timedelta(hours=2), now + dt.timedelta(days=days)):
-        if (DONE / f"{doc_id}.json").exists() or (OUT / doc_id).exists():
+        if (DONE / f"{doc_id}.json").exists() or (OUT / doc_id).exists() and not _incomplete(doc_id, cfg):
             continue
         print(f"[doc-shorts] {doc_id}: film at {rel:%Y-%m-%d %H:%M} UTC")
         n += len(write(doc_id, rel.strftime("%Y-%m-%dT%H:%M:%SZ"), now=now))

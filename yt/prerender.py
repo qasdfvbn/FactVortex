@@ -21,12 +21,39 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+FAILURES = ROOT / "content/prerender_failures.json"   # {id: {count, reason, last, run}}
+FAIL_DIR = ROOT / "output/_prerender_fail"            # one file per failed item (job artifact)
+MAX_TRIES = 3     # after 3 failed preparations an item is left to the render at its slot (as before)
+
+
+def failures():
+    try:
+        return json.loads(FAILURES.read_text())
+    except Exception:
+        return {}
+
+
+def merge_failures(found_dir, stored_ids, now=None):
+    """Add this run's failures (files from the render jobs) to content/prerender_failures.json;
+    an item stored since then is removed from it."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    db = failures()
+    for f in sorted(Path(found_dir).rglob("*.fail.json")):
+        x = json.loads(f.read_text())
+        e = db.get(x["id"], {"count": 0})
+        db[x["id"]] = {"count": e["count"] + 1, "reason": x.get("reason", "")[:300],
+                       "last": x.get("at") or now.strftime("%Y-%m-%dT%H:%MZ"), "run": x.get("run")}
+    for sid in stored_ids:
+        db.pop(sid, None)
+    FAILURES.write_text(json.dumps(db, indent=1, sort_keys=True) + "\n")
+    return db
 
 
 def plan(limit=20, now=None):
     from growth import inventory
     from . import readystore
-    inv = inventory.build(days=30, now=now)
+    inv = inventory.build(days=31, now=now)
+    tried = failures()
     out = []
     for i in inv["items"]:
         if i["status"] in ("Published", "Missing", "Failed") or not i.get("id"):
@@ -42,6 +69,8 @@ def plan(limit=20, now=None):
             continue
         if readystore.is_ready(json.loads(path.read_text())):
             continue
+        if tried.get(i["id"], {}).get("count", 0) >= MAX_TRIES:
+            continue                       # shown in MONTH_READINESS; the slot job renders it
         out.append({"id": i["id"], "kind": i["kind"], "path": str(path.relative_to(ROOT)),
                     "at": i["at"].strftime("%Y-%m-%dT%H:%M:%SZ")})
         if len(out) >= limit:
@@ -101,6 +130,8 @@ def main():
     p = sub.add_parser("plan")
     p.add_argument("--limit", type=int, default=20)
     p.add_argument("--kinds", default="short,documentary,doc-short")
+    m = sub.add_parser("failures")
+    m.add_argument("found_dir")
     r = sub.add_parser("render")
     r.add_argument("kind", choices=["short", "documentary", "doc-short"])
     r.add_argument("path")
@@ -110,8 +141,22 @@ def main():
         items = [i for i in plan(a.limit * 3) if i["kind"] in kinds][:a.limit]
         print(json.dumps(items))
         return
+    if a.cmd == "failures":
+        stored = [f.stem for f in (ROOT / "content/ready").glob("*.json")]
+        db = merge_failures(a.found_dir, stored)
+        print(f"[prerender] {len(db)} items with failed preparations; "
+              f"{sum(v['count'] >= MAX_TRIES for v in db.values())} left to the slot render")
+        return
     path = ROOT / a.path
-    rec = render_documentary(path) if a.kind == "documentary" else render_short(path, a.kind)
+    try:
+        rec = render_documentary(path) if a.kind == "documentary" else render_short(path, a.kind)
+    except BaseException as exc:          # keep the reason for the report, then fail the job
+        FAIL_DIR.mkdir(parents=True, exist_ok=True)
+        (FAIL_DIR / f"{path.stem}.fail.json").write_text(json.dumps({
+            "id": path.stem, "kind": a.kind, "reason": str(exc) or type(exc).__name__,
+            "at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+            "run": os.environ.get("GITHUB_RUN_ID")}))
+        raise
     print(f"[prerender] stored {rec['id']} ({rec['bytes'] / 1e6:.1f} MB) checks={json.dumps(rec['checks'])}")
 
 
