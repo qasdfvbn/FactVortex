@@ -236,6 +236,40 @@
    },
    "sha256": "3416b8d2dbedf3ea6dc79e3e8fc42559ba4282d4615e8fb35a1597f4186918c8",
    "title": "The Jellyfish That Reverses Aging"
+  },
+  "038-crow-human-faces": {
+   "created": "2026-12-13T00:40:04Z",
+   "id": "038-crow-human-faces",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Crows Remember Human Faces\n\nA crow might remember your face for years.\n\nHad you heard this before? Which crows fact should we cover next?\n\n#Crows #Remember #Human\n\nPhotos via Pixabay: RavendraSingh (Pixabay Content License); BlenderTimer (Pixabay Content License); Alexas_Fotos (Pixabay Content License); omarzahid (Pixabay Content License); Eaktas06 (Pixabay Content License); Aktim (Pixabay Content License)",
+     "last_attempt": "2026-12-13T00:40:32Z",
+     "post_id": "4315288725428287",
+     "status": "published",
+     "updated": "2026-12-13T00:41:03Z",
+     "url": "https://www.facebook.com/reel/4315288725428287/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Crows Remember Human Faces 🤯\n\nA crow might remember your face for years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Crows #Remember #Human #Faces #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: RavendraSingh (Pixabay Content License); BlenderTimer (Pixabay Content License); Alexas_Fotos (Pixabay Content License); omarzahid (Pixabay Content License); Eaktas06 (Pixabay Content License); Aktim (Pixabay Content License)",
+     "last_attempt": "2026-12-13T00:40:05Z",
+     "post_id": "18121603265122278",
+     "status": "published",
+     "updated": "2026-12-13T00:40:32Z",
+     "url": "https://www.instagram.com/reel/Dg3nNN6uFr9/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-13T00:40:04Z",
+     "post_id": "DKttiksv_hk",
+     "status": "published",
+     "updated": "2026-12-13T00:40:04Z",
+     "url": "https://youtu.be/DKttiksv_hk"
+    }
+   },
+   "sha256": "6630608da74aa0fc3dac6d6b8b2551186480e892049115826d8abd5db4d7d2bb",
+   "title": "Crows Remember Human Faces"
   }
  }
 }
