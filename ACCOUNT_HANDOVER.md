@@ -27,3 +27,9 @@ Accounts belong to the owner. This file lists what exists and where, never any v
 
 ## Owner-only tasks
 YouTube channel verification (custom thumbnails), Google Cloud quota requests, Meta app review, changing schedule times, posting replies and pinned comments, adopting marketing proposals.
+
+## Published videos
+- Deleting or hiding a published video is an owner-only action, done by hand in YouTube Studio /
+  Meta Business Suite, per video. No automation does it (PUBLISHED_CONTENT_PROTECTION.md).
+- The "Video monitor (read-only)" workflow opens an issue when a published video is no longer
+  public or available. Look at the issue; nothing has been changed automatically.

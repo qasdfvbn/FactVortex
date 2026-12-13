@@ -1,0 +1,121 @@
+{
+ "note": "YouTube uploads recovered from GitHub Actions logs (line 'Uploaded: https://youtu.be/<id>' and 'privacy=<status>'). Audit input only; nothing here is ever used to change a video.",
+ "uploads": [
+  {
+   "content_id": "001-you-glow",
+   "video_id": "vUnjfNg8NAY",
+   "run_id": 48681280432,
+   "privacy_at_upload": "private",
+   "note": "first pipeline upload; the log shows privacy=private at upload time"
+  },
+  {
+   "content_id": "002-octopus-hearts",
+   "video_id": "3USh_YCe4C8",
+   "run_id": 48684811664,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "003-venus-day",
+   "video_id": "5vw0lI6gkWE",
+   "run_id": 48687022583,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "035-octopus-three-hearts",
+   "video_id": "-aiYcWrbCOA",
+   "run_id": 48791238338,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "004-honey-never-spoils",
+   "video_id": "K8MyDjdru4A",
+   "run_id": 48837048266,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "005-wombat-cubes",
+   "video_id": "CAprXcUwJww",
+   "run_id": 48849782999,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "006-sharks-older-than-trees",
+   "video_id": "-0o3OJW97lI",
+   "run_id": 48881489218,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "007-cleopatra-moon",
+   "video_id": "wEFymAYSK_U",
+   "run_id": 48907426853,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "008-neutron-star-spoon",
+   "video_id": "80SHQyE_nSI",
+   "run_id": 48975306235,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "037-immortal-jellyfish",
+   "video_id": "JC5iqLKeHwE",
+   "run_id": 48992789415,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "009-sea-otters-hands",
+   "video_id": "i2NEkVC8Kg8",
+   "run_id": 49011349589,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "04-savanna-predators",
+   "video_id": "X-HKS5LLkxg",
+   "run_id": 49020553006,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "036-jellyfish-no-brain",
+   "video_id": "Osh_asx83jA",
+   "run_id": 49031630640,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "038-crow-human-faces",
+   "video_id": "DKttiksv_hk",
+   "run_id": 49043187650,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "038-crow-human-faces",
+   "video_id": "TcGj1u45rNs",
+   "run_id": 49043317303,
+   "privacy_at_upload": "public",
+   "note": "second upload of 038 by an overlapping run for the same 00:40 slot; its record save failed (rebase conflict), so no repo record points to it"
+  },
+  {
+   "content_id": "039-gecko-feet",
+   "video_id": "nL_JmYGsgvQ",
+   "run_id": 49054010937,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "d04-2-fact-savanna-predators",
+   "video_id": "7uBciYiPLBs",
+   "run_id": 49116153659,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "010-cloud-weight",
+   "video_id": "oeCQWDtVOQI",
+   "run_id": 49124871463,
+   "privacy_at_upload": "public"
+  },
+  {
+   "content_id": "d04-1-moment-savanna-predators",
+   "video_id": "jhzWLCqPRBo",
+   "run_id": 49155693885,
+   "privacy_at_upload": "public"
+  }
+ ]
+}

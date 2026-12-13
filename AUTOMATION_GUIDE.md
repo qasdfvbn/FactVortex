@@ -28,3 +28,8 @@ Each publishing job saves its records with `tools/save_state.sh` (records merged
 
 ## Restart anything
 If nothing has published for a slot: run `slot-clock.yml` manually on `main`. It restarts the rest.
+
+## Video monitor (read-only)
+`video-monitor.yml`, daily 09:17 UTC (12:17 Jordan) and on demand: checks every published video ID
+against the YouTube API and opens one issue if a video is not public / available. It never deletes,
+hides, re-uploads or edits (PUBLISHED_CONTENT_PROTECTION.md). It does not touch the publishing schedule.

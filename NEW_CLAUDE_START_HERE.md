@@ -5,6 +5,7 @@ published to YouTube, Instagram and Facebook by GitHub Actions. No Claude sessio
 publishing; Claude is only needed for development.
 
 ## Read in this order
+0. **PUBLISHED_CONTENT_PROTECTION.md**: the no-deletion policy and the daily read-only monitor.
 1. **PROJECT_STATUS.md**: what is live today, links, open items.
 2. **PROJECT_MEMORY.md**: decisions and the owner's standing rules (follow them exactly).
 3. **PROJECT_ARCHITECTURE.md**: modules and data flow.
@@ -15,6 +16,8 @@ publishing; Claude is only needed for development.
    CONTENT_CALENDAR.md (generated), DEVELOPMENT_PROGRESS.md (history), ENGINE.md (cinematic studio).
 
 ## Ten rules that matter most
+0. **Never delete, hide, unlist or re-upload published content** (PUBLISHED_CONTENT_PROTECTION.md).
+   Weak numbers are not an error. Only the owner removes a video, by hand, per video.
 1. Never print, log or commit secrets; they live only in GitHub Secrets (SECURITY_GUIDE.md).
 2. Never change publishing times or the 3 real + 2 creative split without the owner's approval.
 3. Never publish the same video twice; keep `is_repeat`, `content/publish_state.json` and caption dedupe.

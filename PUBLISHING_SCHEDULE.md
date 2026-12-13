@@ -22,3 +22,7 @@ Three per film (moment, fact, teaser) about 6, 18 and 36 hours after the film, a
 
 ## Lead times
 Shorts start 40 minutes before their slot, documentary Shorts 50, documentaries 240. A finished video waits and is published at the slot (`SLOT_AT`). A stored ready copy is used when it matches the script.
+
+## Monitoring (no effect on the schedule)
+The daily read-only video monitor runs at 09:17 UTC (12:17 Jordan). It publishes nothing and changes
+no slot.

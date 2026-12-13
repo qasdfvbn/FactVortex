@@ -43,6 +43,9 @@ jobs:
         if: inputs.mode == 'publish' && inputs.confirm != 'PUBLISH'
         run: echo "::error::mode=publish needs confirm=PUBLISH" && exit 1
       - uses: actions/checkout@v5
+        # the branch as it is NOW, not the commit of the dispatch: a run that waited in the
+        # queue must see the records saved meanwhile (else it can publish the same video twice)
+        with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"

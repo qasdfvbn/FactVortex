@@ -35,6 +35,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
+        # the branch as it is NOW, not the commit of the dispatch: a run that waited in the
+        # queue must see the records saved meanwhile (else it can publish the same video twice)
+        with: {ref: "${{ github.ref_name }}"}
       - uses: actions/cache@v5     # the free CLIP model of the shot check (yt/shotcheck.py), ~150 MB
         with:
           path: ~/.cache/shotcheck

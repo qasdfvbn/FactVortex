@@ -10,6 +10,11 @@
 - Creative path proven in CI (dry run 49161634933): creative slot detected, c001 rendered with edge-tts (30 s), QC PASS.
 - YouTube Reporting API: job `channel_reach_basic_a1` created 13 Dec 18:49 UTC; first daily reports expected about 48 h later; impressions/CTR show "not available" until then (never 0).
 
+## Published content protection (13 Dec 2026)
+- Policy: PUBLISHED_CONTENT_PROTECTION.md (no deletion/hiding/re-upload for performance; owner decides per video).
+- Daily read-only monitor: `video-monitor.yml` (09:17 UTC). Audit of all uploads: docs/VIDEO_AUDIT_2026-12-13.md.
+- Duplicate-upload cause fixed: publishing jobs now check out the branch at job start, not the dispatch commit.
+
 ## Delivery batch (14 Dec 2026 03:00 → 13 Jan 2027 03:00 Jordan)
 Targets: 90 real Shorts, 60 creative Shorts, 15 documentaries, 45 documentary Shorts. Live counts: **MONTH_READINESS.md** (https://github.com/qasdfvbn/FactVortex/blob/main/MONTH_READINESS.md), rebuilt on every save. Prerender keeps working through the list in batches of 40 until everything has a checked final copy; items that fail 3 times are listed there and rendered at their slot.
 
