@@ -9,6 +9,16 @@ Automation for the **Fact Vortex** YouTube channel: mind-blowing facts as daily 
 
 Rebuild the brand images: `python -m yt.brand`
 
+## Documentation
+New maintainer or new Claude session: **[NEW_CLAUDE_START_HERE.md](NEW_CLAUDE_START_HERE.md)**.
+Status [PROJECT_STATUS.md](PROJECT_STATUS.md) · decisions [PROJECT_MEMORY.md](PROJECT_MEMORY.md) ·
+architecture [PROJECT_ARCHITECTURE.md](PROJECT_ARCHITECTURE.md) · schedule [PUBLISHING_SCHEDULE.md](PUBLISHING_SCHEDULE.md) ·
+automation [AUTOMATION_GUIDE.md](AUTOMATION_GUIDE.md) · content [CONTENT_STRATEGY.md](CONTENT_STRATEGY.md) ·
+styles [STYLE_GUIDE.md](STYLE_GUIDE.md) · marketing [MARKETING_STRATEGY.md](MARKETING_STRATEGY.md) ·
+research [VIDEO_RESEARCH_GUIDE.md](VIDEO_RESEARCH_GUIDE.md) · recovery [RECOVERY_GUIDE.md](RECOVERY_GUIDE.md) ·
+security [SECURITY_GUIDE.md](SECURITY_GUIDE.md) · accounts [ACCOUNT_HANDOVER.md](ACCOUNT_HANDOVER.md) ·
+cost [COST_REPORT.md](COST_REPORT.md) · month readiness [MONTH_READINESS.md](MONTH_READINESS.md) (generated).
+
 ## Publishing to YouTube, Instagram and Facebook
 
 Every Short is rendered **once**. The same original MP4 goes to YouTube Shorts (`yt/upload.py`),

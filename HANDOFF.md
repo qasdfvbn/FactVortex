@@ -1,7 +1,8 @@
 # HANDOFF — where the work stands (read this first in a new session)
 
-> Current state, tasks and test results: see **DEVELOPMENT_PROGRESS.md** (kept up to date).
-> The sections below are older notes; the schedule is in `schedule.json`.
+> **Start with NEW_CLAUDE_START_HERE.md** (current state: PROJECT_STATUS.md; history: DEVELOPMENT_PROGRESS.md).
+> The sections below are historical notes from 11 Dec 2026; the live schedule is in `schedule.json`
+> and PUBLISHING_SCHEDULE.md.
 
 ## Live automation (GitHub Actions, no Claude session needed)
 - `publishing.json`: shorts=true, documentaries=true (owner approved 2026-12-11).
