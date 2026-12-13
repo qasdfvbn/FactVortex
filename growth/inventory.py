@@ -159,7 +159,10 @@ def build(days=30, now=None):
 
 
 def projected_doc_shorts(doc, release, sc, sched, now, days):
-    """The three Shorts a not-yet-released documentary will get (titles from the planner)."""
+    """The three Shorts a not-yet-released documentary will get (titles from the planner). Films
+    whose Shorts are already written use those scripts (added from the schedule by build())."""
+    if any((DOCSHORTS / doc["id"]).glob("*.json")):
+        return []
     try:
         from studio import doc2shorts
         cfg = {**doc2shorts.DEFAULTS, **(sc.get("doc_shorts") or {})}
@@ -287,6 +290,51 @@ PLAN_START = "2026-12-13"      # the month being prepared starts here (owner's r
 KIND_AR = {"short": "شورت", "documentary": "وثائقي", "doc-short": "مقتطف وثائقي"}
 
 
+def batch(inv):
+    """Counts of the fixed delivery batch (content/batch.json): published or a stored final copy
+    that passed every check = done; the rest is listed with the reason."""
+    b = _load(ROOT / "content/batch.json")
+    if not b:
+        return None
+    start, end = b["start"], b["end"]
+    iso = lambda t: t.strftime("%Y-%m-%dT%H:%M:%SZ")
+    done = {k: [] for k in b["targets"]}
+    todo = {k: [] for k in b["targets"]}
+    seen = set()
+    for f in DONE.glob("*.json"):              # published inside the batch
+        r = _load(f) or {}
+        when = r.get("published_at") or (r.get("release") or {}).get("public_at") or ""
+        sid = r.get("id") or f.stem
+        if sid in b["documentaries"]:
+            done["documentary"].append(sid); seen.add(sid)
+        elif any(sid[:3] == "d" + d[:2] and sid.endswith(d[3:]) for d in b["documentaries"]):
+            done["doc-short"].append(sid); seen.add(sid)
+        elif start <= when < end and not sid.startswith("d"):
+            done["short"].append(sid); seen.add(sid)
+    for i in inv["items"]:
+        sid = i.get("id")
+        if sid in seen:
+            continue
+        if i["kind"] == "short" and not (start <= iso(i["at"]) < end):
+            continue
+        if i["kind"] == "documentary" and sid not in b["documentaries"]:
+            continue
+        if i["kind"] == "doc-short" and i.get("doc") not in b["documentaries"]:
+            continue
+        seen.add(sid)
+        (done if i["status"] in ("Ready to Publish", "Published") else todo)[i["kind"]].append(sid or "—")
+    for doc in b["documentaries"]:            # Shorts of films whose times fall past the window
+        for f in sorted((DOCSHORTS / doc).glob("*.json")):
+            if f.stem in seen:
+                continue
+            seen.add(f.stem)
+            (done if _status(f.stem) in ("Ready to Publish", "Published") else todo)["doc-short"].append(f.stem)
+    return {"start": start, "end": end, "start_jordan": b.get("start_jordan"), "end_jordan": b.get("end_jordan"),
+            "targets": b["targets"], "done": {k: len(v) for k, v in done.items()},
+            "remaining": {k: max(0, b["targets"][k] - len(done[k])) for k in b["targets"]},
+            "not_ready": todo}
+
+
 def readiness(inv):
     """MONTH_READINESS.md: every item with its id, topic, status, final file, slot (Jordan + UTC)
     and its links once published. Generated; nothing in it is typed by hand."""
@@ -294,7 +342,31 @@ def readiness(inv):
     s = inv["summary"]["stages"]
     tot = lambda k: sum(r[k] for r in s.values())
     L = ["# MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة", "",
-         f"أُنشئ {inv['generated']} من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).", "",
+         f"أُنشئ {inv['generated']} من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).", ""]
+    bt = inv.get("batch")
+    if bt:
+        L += ["## دفعة التسليم الحالية", "",
+              f"من الاثنين 14 ديسمبر 2026 الساعة 03:00 بالأردن (= 00:00 UTC) حتى الأربعاء 13 يناير 2027 الساعة 03:00 "
+              f"بالأردن (= 13 يناير 00:00 UTC، غير شامل)، أي 30 يوماً من 14/12/2026 إلى 12/01/2027.", "",
+              "| النوع | المطلوب | جاهز فعلاً (ملف نهائي محفوظ اجتاز الفحص، أو منشور) | المتبقي |", "|---|---|---|---|"]
+        for k in bt["targets"]:
+            L.append(f"| {KIND_AR[k]} | {bt['targets'][k]} | {bt['done'][k]} | {bt['remaining'][k]} |")
+        L += ["", "التجهيز يكتمل عند وجود الملف النهائي لكل قطعة؛ النشر يبقى موزعاً على الجدول.", ""]
+    from yt.prerender import MAX_TRIES, failures
+    fl = failures()
+    pstate = (_load(ROOT / "content/publish_state.json") or {}).get("videos", {})
+    from social.state import MAX_ATTEMPTS
+    exhausted = [(vid, p, e) for vid, v in pstate.items() for p, e in (v.get("platforms") or {}).items()
+                 if e.get("status") in ("failed", "queued", "uncertain") and e.get("attempts", 0) >= MAX_ATTEMPTS]
+    if fl or exhausted:
+        L += ["## أعطال تحتاج انتباهاً", ""]
+        for sid, e in sorted(fl.items()):
+            tag = "استنفد محاولات التجهيز المسبق (سيُنتَج في موعده كالمعتاد)" if e["count"] >= MAX_TRIES else "سيعاد تجهيزه"
+            L.append(f"- تجهيز {sid}: فشل {e['count']} مرة، آخرها {e.get('last', '?')} — {tag}. السبب: {e.get('reason', '')[:160]}")
+        for vid, p, e in exhausted:
+            L.append(f"- نشر {vid} على {p}: استنفد محاولاته ({e.get('attempts')}) — السبب: {str(e.get('error') or e.get('reason') or '')[:160]}")
+        L.append("")
+    L += [
          "| النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |",
          "|---|---|---|---|---|---|---|---|"]
     for k, r in s.items():
@@ -340,6 +412,7 @@ def readiness(inv):
 
 def write(days=30, now=None):
     inv = build(days, now)
+    inv["batch"] = batch(inv)
     (ROOT / "MONTH_READINESS.md").write_text(readiness(inv))
     js = dict(inv, items=[dict(i, at=i["at"].strftime("%Y-%m-%dT%H:%M:%SZ")) for i in inv["items"]],
               resources=resources(inv))

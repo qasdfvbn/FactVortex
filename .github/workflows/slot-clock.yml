@@ -48,6 +48,22 @@ jobs:
           if python3 -c "import json,sys;sys.exit(0 if json.load(open('publishing.json'))['shorts'] else 1)"; then
             gh workflow run make-video.yml -R "$REPO" -f upload=true
           fi
+      - name: Keep the follow-up jobs running (cron does not fire reliably here)
+        # Every round of the clock (at most ~5 h apart) restarts what has not run recently:
+        # the per-platform retry queue, the month preparation (ready store) and the analytics clock.
+        # Each has its own concurrency group: this never touches a publishing run.
+        run: |
+          recent() {  # runs of workflow $1 created in the last $2 minutes, or still running
+            since=$(date -u -d "-$2 minutes" +%Y-%m-%dT%H:%M:%SZ)
+            a=$(gh api "repos/$REPO/actions/workflows/$1/runs?per_page=5&created=>=$since" --jq .total_count 2>/dev/null || echo 1)
+            b=$(gh api "repos/$REPO/actions/workflows/$1/runs?per_page=5&status=in_progress" --jq .total_count 2>/dev/null || echo 1)
+            c=$(gh api "repos/$REPO/actions/workflows/$1/runs?per_page=5&status=queued" --jq .total_count 2>/dev/null || echo 1)
+            echo $((a + b + c))
+          }
+          [ "$(recent retry-publish.yml 180)" = 0 ] && gh workflow run retry-publish.yml -R "$REPO" --ref main && echo "retry queue started"
+          [ "$(recent prerender.yml 240)" = 0 ] && gh workflow run prerender.yml -R "$REPO" --ref main -f limit=40 && echo "month preparation started"
+          [ "$(recent growth-clock.yml 120)" = 0 ] && gh workflow run growth-clock.yml -R "$REPO" --ref main && echo "analytics clock started"
+          true
       - name: Wait for the next slot
         id: wait
         run: |

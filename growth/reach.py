@@ -166,3 +166,35 @@ if __name__ == "__main__":   # python -m growth.reach --check [--create]
     if "--create" in sys.argv and REPORT_TYPE in types and not job:
         job, _ = ensure_job(service(c), True)
         print(f"[reach] job created: {json.dumps({k: job.get(k) for k in ('reportTypeId', 'createTime')})}")
+
+
+def summary(db, titles=None, now=None):
+    """For the (encrypted) dashboard: status, coverage and the delay, per-video impressions and
+    impression-weighted CTR over the covered days. Days not yet reported stay absent (never 0)."""
+    import datetime as dt
+    now = now or dt.datetime.now(dt.timezone.utc)
+    reach = db.get("reach") or {}
+    titles = titles or {}
+    job = reach.get("job") or {}
+    cov = reach.get("covered")
+    if not job:
+        state = "لا توجد مهمة تقرير بعد"
+    elif not cov:
+        ready_at = ""
+        if job.get("created"):
+            c = dt.datetime.fromisoformat(job["created"].replace("Z", "+00:00")[:26].rstrip("Z") + ("" if "+" in job["created"] else "+00:00"))
+            ready_at = f"؛ أول التقارير متوقعة خلال 48 ساعة من إنشاء المهمة ({(c + dt.timedelta(hours=48)):%Y-%m-%d %H:%M} UTC تقريباً)"
+        state = "بانتظار أول تقرير من YouTube" + ready_at
+    else:
+        state = (f"مغطى من {cov[0]} إلى {cov[1]} (كل يوم من 00:00 إلى 23:59 بتوقيت المحيط الهادئ القياسي، UTC-8). "
+                 "الأيام الأحدث لم يصدر تقريرها بعد (تأخير يوم إلى يومين عادة)")
+    rows = []
+    for vid, days in (reach.get("days") or {}).items():
+        imp = sum(x.get("impressions") or 0 for x in days.values())
+        w = sum((x.get("impressions") or 0) * (x.get("ctr") or 0) for x in days.values() if x.get("ctr") is not None)
+        rows.append({"video": titles.get(vid, vid), "impressions": imp,
+                     "ctr": round(w / imp, 2) if imp else None, "days": len(days),
+                     "from": min(days), "to": max(days)})
+    rows.sort(key=lambda r: -r["impressions"])
+    return {"status": reach.get("status"), "state": state, "covered": cov,
+            "job_created": job.get("created"), "videos": rows[:40]}

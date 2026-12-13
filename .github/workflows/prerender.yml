@@ -8,14 +8,15 @@ on:
     inputs:
       limit:
         description: "How many items this run (nearest first)"
-        default: "30"
+        default: "40"
       kinds:
         description: "short,documentary,doc-short"
         default: "short,documentary,doc-short"
   schedule:
-    - cron: "37 1,13 * * *"     # twice a day: keeps the next 30 days ready as the calendar moves
+    - cron: "37 */4 * * *"     # every 4 hours (safety net; a run that stored copies starts the next batch itself)
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: prerender
   cancel-in-progress: false
@@ -50,7 +51,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - id: p
         run: |
-          items=$(python -m yt.prerender plan --limit "${{ inputs.limit || '30' }}" --kinds "${{ inputs.kinds || 'short,documentary,doc-short' }}")
+          items=$(python -m yt.prerender plan --limit "${{ inputs.limit || '40' }}" --kinds "${{ inputs.kinds || 'short,documentary,doc-short' }}")
           echo "items=$items" >> $GITHUB_OUTPUT
           echo "n=$(echo "$items" | python3 -c 'import json,sys;print(len(json.load(sys.stdin)))')" >> $GITHUB_OUTPUT
           echo "$items" | python3 -c 'import json,sys;[print(i["at"], i["kind"], i["id"]) for i in json.load(sys.stdin)]'
@@ -99,6 +100,7 @@ jobs:
           name: ready-${{ matrix.item.id }}
           path: |
             content/ready/${{ matrix.item.id }}.json
+            output/_prerender_fail
             /tmp/pv
           retention-days: 30
           if-no-files-found: ignore
@@ -129,5 +131,18 @@ jobs:
           cp -r /tmp/pv/* /tmp/rp/ 2>/dev/null || true
           cd /tmp/rp && git add -A && git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "ready previews ${{ github.run_id }}" && \
             git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:ready-previews || true
+      - name: Failed preparations (reason, count; 3 failures -> left to the render at the slot)
+        run: python -m yt.prerender failures /tmp/ready
       - name: Save
         run: tools/save_state.sh "Ready - final renders that passed every check"
+      - name: Next batch until the period is prepared
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull -q --rebase --autostash || true
+          stored=$(find /tmp/ready -path "*content/ready/*.json" | wc -l)
+          left=$(python -m yt.prerender plan --limit 1 | python3 -c 'import json,sys;print(len(json.load(sys.stdin)))')
+          echo "stored this run: $stored; items still to prepare: $left"
+          if [ "$stored" -gt 0 ] && [ "$left" -gt 0 ]; then
+            gh workflow run prerender.yml --ref main -f limit=40
+          fi

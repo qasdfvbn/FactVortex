@@ -119,3 +119,15 @@ def test_reach_parse_and_window_never_zero_fill():
     assert reach.window(db_, "V1", "2026-12-15T12:00:00Z", 1) == {"impressions": 2000, "ctr": 0.04}
     assert reach.window(db_, "V1", "2026-12-15T12:00:00Z", 3) is None          # 17 Dec not covered yet
     assert reach.window(db_, "V2", "2026-12-15T12:00:00Z", 1) is None          # no row: absent, not 0
+
+
+def test_reach_summary_waits_and_never_zero():
+    from growth import reach
+    s = reach.summary({"reach": {"job": {"id": "j", "created": "2026-12-13T18:49:30.349642Z"}, "days": {}}})
+    assert "بانتظار" in s["state"] and "2026-12-15" in s["state"] and s["videos"] == []
+    db = {"reach": {"job": {"id": "j"}, "covered": ["2026-12-10", "2026-12-12"], "days": {
+        "abc": {"2026-12-10": {"impressions": 100, "ctr": 5.0}, "2026-12-11": {"impressions": 300, "ctr": 1.0}}}}}
+    s = reach.summary(db, {"abc": "Lions"})
+    assert s["videos"][0] == {"video": "Lions", "impressions": 400, "ctr": 2.0, "days": 2,
+                              "from": "2026-12-10", "to": "2026-12-11"}
+    assert "2026-12-10" in s["state"]

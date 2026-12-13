@@ -98,6 +98,9 @@ function render(d) {
     h += `<section><h2>${label} — مشاهدات يوتيوب عند 24 ساعة</h2>${c.enough ? "" : `<p class="warn">عينة غير كافية للحكم (${c.n} فيديو). لا قرارات بعد.</p>`}
       ${c.groups.length ? table(["المجموعة","عدد الفيديوهات","المتوسط","الوسيط","الدرجة المعدّلة"], c.groups.map(g => [esc(g.group), g.n + (g.enough?"":" ⚠️"), num(g.avg), num(g.median), num(g.score)])) : ""}</section>`;
   }
+  if (d.reach) { const r = d.reach;
+    h += `<section><h2>ظهور الصورة المصغّرة ونسبة النقر (YouTube Reporting API)</h2><p>${esc(r.state)}</p>
+    ${r.videos && r.videos.length ? table(["الفيديو","مرات الظهور","نسبة النقر %","الأيام المغطاة"], r.videos.map(v => [esc(v.video), num(v.impressions), v.ctr == null ? "غير متاح" : v.ctr, `${esc(v.from)} → ${esc(v.to)} (${v.days})`])) : '<p class="sub">لا أرقام بعد. لا يُسجَّل أي يوم غير متاح كصفر.</p>'}</section>`; }
   h += `<section><h2>مواعيد النشر</h2><p>${esc(d.schedule.recommend || d.schedule.why)}</p>
     ${d.schedule.groups.length ? table(["الموعد (UTC)","فيديوهات","متوسط 24 ساعة"], d.schedule.groups.map(g => [esc(g.group), g.n, num(g.avg)])) : ""}</section>`;
   if (d.countries.length) h += `<section><h2>أهم الدول (يوتيوب)</h2>${table(["الدولة","المشاهدات"], d.countries.map(c => [esc(c.country), num(c.views)]))}</section>`;
