@@ -11,6 +11,10 @@
    "keyword": "REAL FOOTAGE"
   },
   {
+   "text": "At the end of a Martian day, the sky does something strange.",
+   "keyword": "BLUE SUNSETS"
+  },
+  {
    "text": "This is A Journey Through the Solar System in Real NASA Images.",
    "keyword": "NOW ON FACT VORTEX"
   },
@@ -19,16 +23,16 @@
    "keyword": "FULL DOCUMENTARY"
   }
  ],
- "description": "A tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\nThis is A Journey Through the Solar System in Real NASA Images.\n\n#SolarSystem #Nasa #RealImages #Planets #Documentary #FactVortex #Shorts",
+ "description": "A tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\nAt the end of a Martian day, the sky does something strange.\n\n#SolarSystem #Nasa #Mars #RealImages #Documentary #FactVortex #Shorts",
  "tags": [
   "solar system",
   "nasa",
+  "mars",
   "real images",
   "planets",
   "space documentary",
   "jupiter",
   "saturn",
-  "mars",
   "venus",
   "neptune",
   "astronomy",
@@ -45,9 +49,11 @@
  ],
  "media": [
   "nasavideo:Earth from space",
-  "nasa:Earth blue marble",
+  "nasa:sunset Mars Curiosity",
+  "nasa:Mars sunset Gale crater",
   "nasavideo:Earth from space",
-  "nasavideo:Earth from space"
+  "nasavideo:International Space Station Earth",
+  "nasavideo:International Space Station Earth"
  ],
  "documentary": {
   "id": "05-planets-real-footage",
@@ -59,7 +65,9 @@
  "doc_short": {
   "kind": "teaser",
   "n": 2,
-  "chapters": []
+  "chapters": [
+   3
+  ]
  },
  "format": "doc-short",
  "publish_at": "2026-12-15T18:10:00Z",

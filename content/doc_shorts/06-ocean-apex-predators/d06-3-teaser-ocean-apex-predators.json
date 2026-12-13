@@ -11,8 +11,16 @@
    "keyword": "70% OF THE PLANET"
   },
   {
+   "text": "The leopard seal patrols the edges of the ice, where penguins enter and leave the water.",
+   "keyword": ""
+  },
+  {
    "text": "Out in the open ocean there is nowhere to hide, and hunting becomes a matter of speed and teamwork.",
    "keyword": ""
+  },
+  {
+   "text": "Some of the ocean's most impressive hunters eat very small prey.",
+   "keyword": "THE BUBBLE NET"
   },
   {
    "text": "This is Apex Predators of the Ocean.",
@@ -23,15 +31,15 @@
    "keyword": "FULL DOCUMENTARY"
   }
  ],
- "description": "Great white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\nOut in the open ocean there is nowhere to hide, and hunting becomes a matter of speed and teamwork.\n\n#Ocean #Predators #GreatWhiteShark #Orca #Documentary #FactVortex #Shorts",
+ "description": "Great white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\nThe leopard seal patrols the edges of the ice, where penguins enter and leave the water.\n\n#Ocean #Predators #LeopardSeal #GreatWhiteShark #Documentary #FactVortex #Shorts",
  "tags": [
   "ocean",
   "predators",
+  "leopard seal",
   "great white shark",
   "orca",
   "killer whale",
   "shark",
-  "leopard seal",
   "sperm whale",
   "marine biology",
   "ocean documentary",
@@ -49,11 +57,15 @@
  "media": [
   "ocean underwater",
   "ocean waves aerial",
-  "sardine school",
+  "gentoo penguins Antarctica",
+  "Adelie penguins ice edge",
   "fish school",
   "ocean open water",
-  "ocean waves aerial",
-  "ocean underwater"
+  "sardine school",
+  "humpback whale breaching",
+  "Megaptera novaeangliae",
+  "ocean underwater",
+  "underwater sunlight rays"
  ],
  "documentary": {
   "id": "06-ocean-apex-predators",
@@ -66,7 +78,9 @@
   "kind": "teaser",
   "n": 3,
   "chapters": [
-   5
+   3,
+   5,
+   6
   ]
  },
  "format": "doc-short",

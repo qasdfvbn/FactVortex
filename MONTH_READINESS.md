@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-13T19:10Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-13T19:21Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -18,8 +18,8 @@
 |---|---|---|---|---|---|---|---|
 | شورت | 150 | 29 | 29 | 29 | 0 | 0 | 121 |
 | وثائقي | 15 | 1 | 1 | 1 | 0 | 0 | 14 |
-| مقتطف وثائقي | 44 | 6 | 6 | 6 | 0 | 0 | 38 |
-| **المجموع** | 209 | 36 | 36 | 36 | 0 | 0 | 173 |
+| مقتطف وثائقي | 46 | 6 | 6 | 6 | 0 | 0 | 40 |
+| **المجموع** | 211 | 36 | 36 | 36 | 0 | 0 | 175 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
@@ -80,10 +80,12 @@
 | الاثنين 21/12 08:55 | 21/12 05:55 | مقتطف وثائقي | d08-1-moment-volcanoes-earth-on-fire | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface | نص جاهز (لا ملف بعد) | — | — |
 | الاثنين 21/12 15:40 | 21/12 12:40 | شورت | 055-water-triple-point | Water Can Boil and Freeze Together | نص جاهز (لا ملف بعد) | — | — |
 | الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
+| الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-fact-volcanoes-earth-on-fire | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago | نص جاهز (لا ملف بعد) | — | — |
 | الاثنين 21/12 18:40 | 21/12 15:40 | شورت | 056-earth-magnetic-shield | The Earth Has a Hidden Magnetic Shield | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 22/12 03:40 | 22/12 00:40 | شورت | 057-roman-concrete | Ancient Romans Made Remarkable Concrete | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 22/12 05:40 | 22/12 02:40 | شورت | 058-underground-fungal-networks | Some Trees Share Resources Underground | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 22/12 07:40 | 22/12 04:40 | شورت | 059-bee-waggle-dance | Bees Give Directions by Dancing | نص جاهز (لا ملف بعد) | — | — |
+| الثلاثاء 22/12 11:10 | 22/12 08:10 | مقتطف وثائقي | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 22/12 15:40 | 22/12 12:40 | شورت | 060-bamboo-growth | This Plant Can Grow Almost a Meter a Day | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 22/12 18:40 | 22/12 15:40 | شورت | 061-owl-neck | Owls Can't Move Their Eyes | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 23/12 03:10 | 23/12 00:10 | وثائقي | 09-masters-of-disguise | Masters of Disguise: The Secret Art of Animal Camouflage | نص جاهز (لا ملف بعد) | — | — |

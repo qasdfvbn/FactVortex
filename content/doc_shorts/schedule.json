@@ -120,6 +120,22 @@
   "platforms": "youtube,instagram,facebook"
  },
  {
+  "id": "d08-2-fact-volcanoes-earth-on-fire",
+  "script": "content/doc_shorts/08-volcanoes-earth-on-fire/d08-2-fact-volcanoes-earth-on-fire.json",
+  "at": "2026-12-21T14:10:00Z",
+  "doc": "08-volcanoes-earth-on-fire",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d08-3-teaser-volcanoes-earth-on-fire",
+  "script": "content/doc_shorts/08-volcanoes-earth-on-fire/d08-3-teaser-volcanoes-earth-on-fire.json",
+  "at": "2026-12-22T08:10:00Z",
+  "doc": "08-volcanoes-earth-on-fire",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
   "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
   "script": "content/doc_shorts/10-coral-reefs-cities-under-the-sea/d10-1-moment-coral-reefs-cities-under-the-sea.json",
   "at": "2026-12-23T06:10:00Z",

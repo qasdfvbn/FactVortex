@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T19:10Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T19:21Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | doc-short | Ready to Publish | 6 |
-| doc-short | Script Ready | 38 |
+| doc-short | Script Ready | 40 |
 | documentary | Ready to Publish | 1 |
 | documentary | Script Ready | 14 |
 | short | Ready to Publish | 29 |
@@ -24,7 +24,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 |---|---|---|---|---|---|---|---|---|
 | short | 150 | 29 | 29 | 29 | 0 | 0 | 0 | 121 |
 | documentary | 15 | 1 | 1 | 1 | 0 | 0 | 0 | 14 |
-| doc-short | 44 | 6 | 6 | 6 | 0 | 0 | 0 | 38 |
+| doc-short | 46 | 6 | 6 | 6 | 0 | 0 | 0 | 40 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -33,7 +33,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 49
 - Strange Science Facts: 36
 - Space and Astronomy: 27
-- Extreme Nature: 22
+- Extreme Nature: 24
 - Human Body: 19
 - Ocean and Deep Sea: 19
 - Dinosaurs: 13
@@ -43,7 +43,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Resources (free limits)
 
-- 194 Shorts + 15 documentaries ≈ 72.8 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
+- 196 Shorts + 15 documentaries ≈ 73.2 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
@@ -109,10 +109,12 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 21 Dec | 08:55 | 05:55 | Doc Short | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface (moment) | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 15:40 | 12:40 | Short | Water Can Boil and Freeze Together | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
+| Mon 21 Dec | 17:10 | 14:10 | Doc Short | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago (fact) | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 18:40 | 15:40 | Short | The Earth Has a Hidden Magnetic Shield | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 03:40 | 00:40 | Short | Ancient Romans Made Remarkable Concrete | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 05:40 | 02:40 | Short | Some Trees Share Resources Underground | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 07:40 | 04:40 | Short | Bees Give Directions by Dancing | Script Ready | YouTube, Instagram, Facebook |
+| Tue 22 Dec | 11:10 | 08:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 15:40 | 12:40 | Short | This Plant Can Grow Almost a Meter a Day | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 18:40 | 15:40 | Short | Owls Can't Move Their Eyes | Script Ready | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 03:10 | 00:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Script Ready | YouTube |

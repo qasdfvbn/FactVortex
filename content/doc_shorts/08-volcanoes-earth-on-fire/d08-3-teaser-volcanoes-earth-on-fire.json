@@ -1,0 +1,95 @@
+{
+ "id": "d08-3-teaser-volcanoes-earth-on-fire",
+ "title": "Earth on Fire | Documentary Teaser",
+ "thumbnail_text": [
+  "MOLTEN ROCK",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Beneath our feet, the Earth is not solid and still.",
+   "keyword": "MOLTEN ROCK"
+  },
+  {
+   "text": "In 2018, the Kilauea volcano on Hawaii's Big Island poured out lava for three months.",
+   "keyword": "700+ HOMES"
+  },
+  {
+   "text": "In the year 79, pyroclastic flows from Mount Vesuvius buried the Roman towns of Pompeii and Herculaneum.",
+   "keyword": "POMPEII AD 79"
+  },
+  {
+   "text": "For months afterwards, ash high in the atmosphere turned sunsets around the world a vivid red.",
+   "keyword": ""
+  },
+  {
+   "text": "Some volcanic dangers are invisible.",
+   "keyword": "INVISIBLE DANGER"
+  },
+  {
+   "text": "This is Earth on Fire.",
+   "keyword": "EARTH ON FIRE"
+  },
+  {
+   "text": "Watch the complete film on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Rivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\nIn 2018, the Kilauea volcano on Hawaii's Big Island poured out lava for three months.\n\n#Volcano #Lava #Earth #Hawaii #Documentary #FactVortex #Shorts",
+ "tags": [
+  "volcano",
+  "lava",
+  "earth",
+  "hawaii",
+  "volcanoes",
+  "eruption",
+  "extreme nature",
+  "geology",
+  "natural phenomena",
+  "iceland",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "USGS Volcano Hazards Program: volcano types, lava, pyroclastic flows, Kilauea 2018, Yellowstone (usgs.gov/programs/VHP)",
+  "Smithsonian Institution Global Volcanism Program (volcano.si.edu)",
+  "NASA Earth Observatory: Pinatubo, Hunga Tonga-Hunga Ha'apai (earthobservatory.nasa.gov)",
+  "Self et al. (1996) The atmospheric impact of the 1991 Mount Pinatubo eruption, USGS / PHIVOLCS, Fire and Mud",
+  "Oppenheimer (2003) Climatic, environmental and human consequences of the largest known historic eruption: Tambora volcano (Indonesia) 1815, Progress in Physical Geography 27",
+  "Winchester (2003) Krakatoa: The Day the World Exploded; Royal Society Krakatoa Committee report (1888)"
+ ],
+ "media": [
+  "lava flow",
+  "magma",
+  "lava entering sea",
+  "lava ocean",
+  "Pompeii ruins",
+  "Pompeii",
+  "Vesuvius",
+  "sunset sky",
+  "red sunset",
+  "fumarole",
+  "volcano eruption",
+  "magma"
+ ],
+ "documentary": {
+  "id": "08-volcanoes-earth-on-fire",
+  "title": "Earth on Fire: The Power of Volcanoes",
+  "short_title": "Earth on Fire",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-22T08:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

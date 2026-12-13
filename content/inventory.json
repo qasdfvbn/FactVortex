@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:10Z",
+ "generated": "2026-12-13T19:21Z",
  "days": 30,
  "items": [
   {
@@ -359,8 +359,8 @@
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.5,
-   "sources": 12
+   "minutes": 9.2,
+   "sources": 14
   },
   {
    "at": "2026-12-19T00:40:00Z",
@@ -503,8 +503,8 @@
    "category": "Extreme Nature",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.2,
-   "sources": 11
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2026-12-21T00:40:00Z",
@@ -569,6 +569,17 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
+   "at": "2026-12-21T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d08-2-fact-volcanoes-earth-on-fire",
+   "title": "Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "doc": "08-volcanoes-earth-on-fire",
+   "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
    "at": "2026-12-21T15:40:00Z",
    "kind": "short",
    "id": "056-earth-magnetic-shield",
@@ -609,6 +620,17 @@
    "sources": 2
   },
   {
+   "at": "2026-12-22T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d08-3-teaser-volcanoes-earth-on-fire",
+   "title": "Earth on Fire | Documentary Teaser",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "doc": "08-volcanoes-earth-on-fire",
+   "doc_kind": "teaser",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
    "at": "2026-12-22T12:40:00Z",
    "kind": "short",
    "id": "060-bamboo-growth",
@@ -636,8 +658,8 @@
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.5,
-   "sources": 12
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2026-12-23T00:40:00Z",
@@ -780,8 +802,8 @@
    "category": "Ocean and Deep Sea",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.6,
-   "sources": 13
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2026-12-25T00:40:00Z",
@@ -924,8 +946,8 @@
    "category": "Extreme Nature",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.6,
-   "sources": 14
+   "minutes": 9.3,
+   "sources": 16
   },
   {
    "at": "2026-12-27T00:40:00Z",
@@ -1068,8 +1090,8 @@
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.6,
-   "sources": 14
+   "minutes": 9.4,
+   "sources": 17
   },
   {
    "at": "2026-12-29T00:40:00Z",
@@ -1212,8 +1234,8 @@
    "category": "Space and Astronomy",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.5,
-   "sources": 12
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2026-12-31T00:40:00Z",
@@ -1356,8 +1378,8 @@
    "category": "Dinosaurs",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.5,
-   "sources": 13
+   "minutes": 9.5,
+   "sources": 15
   },
   {
    "at": "2027-01-02T00:40:00Z",
@@ -1500,8 +1522,8 @@
    "category": "Human Body",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.3,
-   "sources": 12
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-04T00:40:00Z",
@@ -1644,8 +1666,8 @@
    "category": "Strange Science Facts",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.3,
-   "sources": 13
+   "minutes": 9.4,
+   "sources": 16
   },
   {
    "at": "2027-01-06T00:40:00Z",
@@ -1788,8 +1810,8 @@
    "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.2,
-   "sources": 11
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2027-01-08T00:40:00Z",
@@ -1932,8 +1954,8 @@
    "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.1,
-   "sources": 8
+   "minutes": 9.2,
+   "sources": 11
   },
   {
    "at": "2027-01-10T00:40:00Z",
@@ -2076,8 +2098,8 @@
    "category": "Wildlife and Animals",
    "status": "Script Ready",
    "platforms": "YouTube",
-   "minutes": 8.2,
-   "sources": 12
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-12T00:40:00Z",
@@ -2175,24 +2197,24 @@
     "to prepare": 14
    },
    "doc-short": {
-    "script ready": 44,
+    "script ready": 46,
     "video produced": 6,
     "passed review": 6,
     "scheduled": 6,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 38
+    "to prepare": 40
    }
   },
   "slots": {
-   "doc-short": 44,
+   "doc-short": 46,
    "short": 150,
    "documentary": 15
   },
   "status": {
    "doc-short: Ready to Publish": 6,
-   "doc-short: Script Ready": 38,
+   "doc-short: Script Ready": 40,
    "documentary: Ready to Publish": 1,
    "documentary: Script Ready": 14,
    "short: Ready to Publish": 29,
@@ -2207,7 +2229,7 @@
    "Wildlife and Animals": 49,
    "Strange Science Facts": 36,
    "Space and Astronomy": 27,
-   "Extreme Nature": 22,
+   "Extreme Nature": 24,
    "Human Body": 19,
    "Ocean and Deep Sea": 19,
    "Animal Survival": 10,
@@ -2383,6 +2405,8 @@
     "d07-3-teaser-arctic-survivors",
     "d08-1-moment-volcanoes-earth-on-fire",
     "d08-2-teaser-volcanoes-earth-on-fire",
+    "d08-2-fact-volcanoes-earth-on-fire",
+    "d08-3-teaser-volcanoes-earth-on-fire",
     "d10-1-moment-coral-reefs-cities-under-the-sea",
     "d10-2-fact-coral-reefs-cities-under-the-sea",
     "d10-3-teaser-coral-reefs-cities-under-the-sea",
@@ -2420,9 +2444,9 @@
   }
  },
  "resources": {
-  "shorts": 194,
+  "shorts": 196,
   "documentaries": 15,
-  "runner_hours": 72.8,
+  "runner_hours": 73.2,
   "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
