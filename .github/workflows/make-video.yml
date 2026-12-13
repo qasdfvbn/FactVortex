@@ -118,7 +118,24 @@ jobs:
           python -m growth.inventory || echo "inventory not rebuilt"
           git add content CONTENT_CALENDAR.md
           git commit -m "Published $(ls -t content/done | head -1)" || exit 0
-          git pull --rebase -q && git push
+          for i in 1 2 3; do
+            git pull --rebase -q && git push && exit 0
+            # another job saved its record at the same moment: keep both records, never lose a publish
+            git rebase --abort 2>/dev/null || true
+            mine=$(mktemp -d); git diff --no-renames --name-only --diff-filter=d HEAD~1 HEAD -- content > $mine/files
+            git diff --no-renames --name-only --diff-filter=D HEAD~1 HEAD -- content > $mine/gone
+            cp content/publish_state.json $mine/state.json
+            tar -cf $mine/files.tar -T $mine/files 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main && cp content/publish_state.json $mine/theirs.json
+            tar -xf $mine/files.tar 2>/dev/null || true
+            xargs -r rm -f < $mine/gone          # a published script leaves the queue
+            python -m yt.sync_state $mine/state.json $mine/theirs.json content/publish_state.json
+            python -m growth.inventory >/dev/null 2>&1 || true
+            git add content CONTENT_CALENDAR.md
+            git commit -qm "Published $(ls -t content/done | head -1) (records merged)" || exit 0
+            sleep $((i * 5))
+          done
+          exit 1
       - name: Make sure the analytics clock is running
         if: always() && (github.event_name == 'schedule' || inputs.upload)
         env:
