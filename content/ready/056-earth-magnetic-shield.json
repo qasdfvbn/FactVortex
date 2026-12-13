@@ -1,0 +1,18 @@
+{
+ "id": "056-earth-magnetic-shield",
+ "kind": "short",
+ "asset": "056-earth-magnetic-shield.tar",
+ "sha256": "9b4870b4726d7b548c2b99a1f454dad0e3bdd0768ee7f00a54bb07be0c20ad6d",
+ "bytes": 22190080,
+ "video_key": "3552ff92114a4b33fb2f",
+ "qc": "PASS",
+ "rendered": "2026-12-13T19:57:39Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 9
+ },
+ "artifact": true
+}

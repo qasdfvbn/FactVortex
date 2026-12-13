@@ -1,0 +1,18 @@
+{
+ "id": "052-moon-moving-away",
+ "kind": "short",
+ "asset": "052-moon-moving-away.tar",
+ "sha256": "b91bec8588dd4e7db61be7827d35f46afe17ac294c81fafc05f439ab41aa6c19",
+ "bytes": 12339200,
+ "video_key": "c36b537802d075c11342",
+ "qc": "PASS",
+ "rendered": "2026-12-13T19:40:18Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 9
+ },
+ "artifact": true
+}

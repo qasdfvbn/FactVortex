@@ -1,0 +1,19 @@
+{
+ "id": "d07-2-fact-arctic-survivors",
+ "kind": "doc-short",
+ "asset": "d07-2-fact-arctic-survivors.tar",
+ "sha256": "a94ffe292ddd48a1cae9f2fd3cfeb3630372462ccae8f4e7ca4c80f7284b6a91",
+ "bytes": 29020160,
+ "video_key": "9fe07458e24e0b846173",
+ "qc": "PASS",
+ "rendered": "2026-12-13T19:28:38Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 9,
+  "video_shots": 9
+ },
+ "artifact": true
+}

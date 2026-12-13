@@ -1,0 +1,18 @@
+{
+ "id": "070-glass-myth",
+ "kind": "short",
+ "asset": "070-glass-myth.tar",
+ "sha256": "5fa6f7faffdabd9a2c73e4b14ae5de4bd9ce5b0200a4d28c4118ae2ee3fbb411",
+ "bytes": 18944000,
+ "video_key": "db5213786c4162068dff",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:49:12Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 13,
+  "video_shots": 13
+ },
+ "artifact": true
+}

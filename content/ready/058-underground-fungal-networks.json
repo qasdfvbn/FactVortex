@@ -1,0 +1,18 @@
+{
+ "id": "058-underground-fungal-networks",
+ "kind": "short",
+ "asset": "058-underground-fungal-networks.tar",
+ "sha256": "77bdf8c9016441af10c6a89f740d30e2dcbd184042377969e1ed5bc89d8db04b",
+ "bytes": 35450880,
+ "video_key": "db4d062f323ca9e0341d",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:04:22Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}

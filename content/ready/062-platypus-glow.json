@@ -1,0 +1,18 @@
+{
+ "id": "062-platypus-glow",
+ "kind": "short",
+ "asset": "062-platypus-glow.tar",
+ "sha256": "c5a947ad72dd56086365249146f19acefb0cfa368b64ddae9bca43f72b56917c",
+ "bytes": 12523520,
+ "video_key": "3dd3a9d8066b3a541622",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:14:47Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 7,
+  "video_shots": 0
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d10-2-fact-coral-reefs-cities-under-the-sea",
+ "kind": "doc-short",
+ "asset": "d10-2-fact-coral-reefs-cities-under-the-sea.tar",
+ "sha256": "1d077c0c8e706af41c94cd2d0129a442e6c8f164d11e09abc58f2638c86e577c",
+ "bytes": 38789120,
+ "video_key": "cf7d70d7da5daac5fdb1",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:31:41Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}

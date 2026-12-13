@@ -1,0 +1,18 @@
+{
+ "id": "063-cats-sweet",
+ "kind": "short",
+ "asset": "063-cats-sweet.tar",
+ "sha256": "0672d8579d5885bb85539c05e6079b8450e58153c34d542a79a8e758b5a38664",
+ "bytes": 20264960,
+ "video_key": "3e86cc9cba8c0a40920b",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:17:30Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 9
+ },
+ "artifact": true
+}

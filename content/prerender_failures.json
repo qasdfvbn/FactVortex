@@ -1,0 +1,20 @@
+{
+ "046-bone-remodeling": {
+  "count": 1,
+  "last": "2026-12-13T19:28Z",
+  "reason": "[prerender] 046-bone-remodeling: checks failed, nothing stored: {'studio_qc': 'PASS', 'voice': 'espeak-ng', 'sources': 6, 'video_shots': 2}",
+  "run": "49152255802"
+ },
+ "05-planets-real-footage": {
+  "count": 1,
+  "last": "2026-12-13T20:54Z",
+  "reason": "[prerender] 05-planets-real-footage: not stored (QC report is not PASS)",
+  "run": "49152255802"
+ },
+ "d05-2-teaser-planets-real-footage": {
+  "count": 1,
+  "last": "2026-12-13T19:22Z",
+  "reason": "[prerender] d05-2-teaser-planets-real-footage: not enough accurate real footage",
+  "run": "49152255802"
+ }
+}

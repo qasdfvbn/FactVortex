@@ -1,0 +1,18 @@
+{
+ "id": "069-half-microbe",
+ "kind": "short",
+ "asset": "069-half-microbe.tar",
+ "sha256": "09e459cf4cc1944d878cdf77e4caf1151f34abc6a2bdb7b9f3598392a3aa8635",
+ "bytes": 19722240,
+ "video_key": "760b15957433f9e2be56",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:37:28Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 3
+ },
+ "artifact": true
+}

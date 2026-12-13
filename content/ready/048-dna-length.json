@@ -1,0 +1,18 @@
+{
+ "id": "048-dna-length",
+ "kind": "short",
+ "asset": "048-dna-length.tar",
+ "sha256": "044c62ce6bd53b04ab0e3f0029840d99002da8849bb517daf2549f00c14bf099",
+ "bytes": 20623360,
+ "video_key": "c6c83e0c4958f45cc596",
+ "qc": "PASS",
+ "rendered": "2026-12-13T19:32:46Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 2
+ },
+ "artifact": true
+}

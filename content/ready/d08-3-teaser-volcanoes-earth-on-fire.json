@@ -1,0 +1,19 @@
+{
+ "id": "d08-3-teaser-volcanoes-earth-on-fire",
+ "kind": "doc-short",
+ "asset": "d08-3-teaser-volcanoes-earth-on-fire.tar",
+ "sha256": "98f0a52705239cb907eccd58bc5fee55be88fff321823f334215ba603b0ef4d0",
+ "bytes": 24156160,
+ "video_key": "8da64c2927a02217aae7",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:07:03Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12
+ },
+ "artifact": true
+}

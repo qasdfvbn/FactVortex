@@ -1,0 +1,19 @@
+{
+ "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
+ "kind": "doc-short",
+ "asset": "d10-1-moment-coral-reefs-cities-under-the-sea.tar",
+ "sha256": "4b9679e9b60af725ec84800aaf667f518ba73c1bdea9c7b5b3d05549ed9a228d",
+ "bytes": 40099840,
+ "video_key": "6110fda0b2b14c4436e1",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:25:14Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 13,
+  "video_shots": 13
+ },
+ "artifact": true
+}

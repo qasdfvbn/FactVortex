@@ -1,0 +1,15 @@
+{
+ "id": "08-volcanoes-earth-on-fire",
+ "kind": "documentary",
+ "asset": "08-volcanoes-earth-on-fire.tar",
+ "sha256": "01fc8ad915ecfd0f7820e953fbbcd7a9f6f737b67341a71ceb0075e7446e3b94",
+ "bytes": 576675840,
+ "video_key": "b424edad7f052348185a",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:53:19Z",
+ "run": "49152255802",
+ "checks": {
+  "documentary_qc": "QC PASS, 545s, natural voice"
+ },
+ "artifact": true
+}

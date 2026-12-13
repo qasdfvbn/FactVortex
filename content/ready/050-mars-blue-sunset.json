@@ -1,0 +1,18 @@
+{
+ "id": "050-mars-blue-sunset",
+ "kind": "short",
+ "asset": "050-mars-blue-sunset.tar",
+ "sha256": "c5cff52822850ea4c02d4c64e5dd428549be7d299dbda2140bd8da627f5af7dd",
+ "bytes": 9615360,
+ "video_key": "fa2fb3c3aed3286ba37b",
+ "qc": "PASS",
+ "rendered": "2026-12-13T19:33:15Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 1
+ },
+ "artifact": true
+}

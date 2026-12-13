@@ -1,0 +1,18 @@
+{
+ "id": "064-dolphin-names",
+ "kind": "short",
+ "asset": "064-dolphin-names.tar",
+ "sha256": "80670aa85c4556c76b08b27840193c493d397dd4678dcb330d9819f44212fd8e",
+ "bytes": 23644160,
+ "video_key": "cca1e03dd704286d4ee9",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:18:58Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 8,
+  "video_shots": 4
+ },
+ "artifact": true
+}

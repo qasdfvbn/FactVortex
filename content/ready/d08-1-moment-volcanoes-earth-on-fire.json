@@ -1,0 +1,19 @@
+{
+ "id": "d08-1-moment-volcanoes-earth-on-fire",
+ "kind": "doc-short",
+ "asset": "d08-1-moment-volcanoes-earth-on-fire.tar",
+ "sha256": "5e9c8cdf36d522d9d28031b728ac5656109d657121e8bdde0f9f2721e18cd7d1",
+ "bytes": 39331840,
+ "video_key": "b271b3320de69f4acc41",
+ "qc": "PASS",
+ "rendered": "2026-12-13T19:50:38Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12
+ },
+ "artifact": true
+}

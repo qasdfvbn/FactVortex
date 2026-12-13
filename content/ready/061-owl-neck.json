@@ -1,0 +1,18 @@
+{
+ "id": "061-owl-neck",
+ "kind": "short",
+ "asset": "061-owl-neck.tar",
+ "sha256": "91fa56e4c9a80e3ae5ef2eb8fe67b3af0a8c22f8050337002016291da52a0b7a",
+ "bytes": 19107840,
+ "video_key": "6bde5001606653ab2262",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:11:39Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 9
+ },
+ "artifact": true
+}

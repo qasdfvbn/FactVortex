@@ -1,0 +1,15 @@
+{
+ "id": "09-masters-of-disguise",
+ "kind": "documentary",
+ "asset": "09-masters-of-disguise.tar",
+ "sha256": "266a1fc897cb48433505bd11ab9c3fa35c52fc9a78cbc8a51f6e2ddb5558017f",
+ "bytes": 478126080,
+ "video_key": "d64ad8360231d12412b4",
+ "qc": "PASS",
+ "rendered": "2026-12-13T21:05:13Z",
+ "run": "49152255802",
+ "checks": {
+  "documentary_qc": "QC PASS, 514s, natural voice"
+ },
+ "artifact": true
+}

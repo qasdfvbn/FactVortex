@@ -1,0 +1,18 @@
+{
+ "id": "065-rats-laugh",
+ "kind": "short",
+ "asset": "065-rats-laugh.tar",
+ "sha256": "8270b353f0acc590861cc625e33ae5caa9d8f7e6aabd58d85b11d140892ea0fd",
+ "bytes": 13086720,
+ "video_key": "66aba68892926e8a2ef4",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:22:21Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 8,
+  "video_shots": 1
+ },
+ "artifact": true
+}

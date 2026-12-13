@@ -1,0 +1,18 @@
+{
+ "id": "060-bamboo-growth",
+ "kind": "short",
+ "asset": "060-bamboo-growth.tar",
+ "sha256": "44ae1e2043701bbdaf10a46bdd05a0f5eb75a5fcb265720bb7e97c79d8656403",
+ "bytes": 35020800,
+ "video_key": "a2514db4ab1eef9500c7",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:09:19Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 7
+ },
+ "artifact": true
+}

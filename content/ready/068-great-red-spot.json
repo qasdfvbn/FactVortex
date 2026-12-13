@@ -1,0 +1,18 @@
+{
+ "id": "068-great-red-spot",
+ "kind": "short",
+ "asset": "068-great-red-spot.tar",
+ "sha256": "0737f438c736f391ac2d844b3724f9377cc80e273702532ff630366cd434baf4",
+ "bytes": 12349440,
+ "video_key": "22104c4f4ad0acf93b7c",
+ "qc": "PASS",
+ "rendered": "2026-12-13T20:45:35Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 7,
+  "video_shots": 7
+ },
+ "artifact": true
+}

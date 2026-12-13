@@ -1,0 +1,18 @@
+{
+ "id": "055-water-triple-point",
+ "kind": "short",
+ "asset": "055-water-triple-point.tar",
+ "sha256": "2e92c50f0ca67d16315eac265445ba3c3a99aec06be5e5756837de9e0eb7482b",
+ "bytes": 19077120,
+ "video_key": "b7b4d01136b8cd34eda8",
+ "qc": "PASS",
+ "rendered": "2026-12-13T19:50:42Z",
+ "run": "49152255802",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}
