@@ -672,19 +672,15 @@ def free_time(target, sc, cfg, taken=(), earliest=None, max_hours=None):
 
 def reschedule_youtube(sid, reason, now=None):
     """A real YouTube limit stopped the upload of documentary Short `sid`: move its YouTube part to
-    the first free time after the limit lifts (API quota: midnight Pacific = 08:00 UTC; the
-    channel's own upload limit: 24 h later), keep Instagram/Facebook as they are, log the reason
+    the first free time after the limit lifts (rate limit: 15 min; daily API quota: midnight
+    Pacific; the channel's own upload limit: 24 h later), keep Instagram/Facebook as they are, log the reason
     in the schedule. Returns the new UTC time."""
     cfg, sc = settings()
     now = now or dt.datetime.now(dt.timezone.utc)
     sched_path = OUT / "schedule.json"
     sched = json.loads(sched_path.read_text()) if sched_path.exists() else []
-    if reason == "uploadLimitExceeded":
-        after = now + dt.timedelta(hours=24)
-    else:
-        after = dt.datetime(now.year, now.month, now.day, 8, 15, tzinfo=dt.timezone.utc)
-        if after <= now:
-            after += dt.timedelta(days=1)
+    from yt.upload import retry_after      # rate limit: minutes; daily quota: after midnight PT;
+    after = retry_after(reason, now)        # the channel's own upload limit: 24 h
     taken = [_parse(e["at"]) for e in sched if e.get("id") != sid]
     at = None
     for h in range(0, 48, 6):                       # first free time from the reset on
@@ -699,6 +695,24 @@ def reschedule_youtube(sid, reason, now=None):
                                         "reason": reason, "moved_from": entry["at"],
                                         "to": at.strftime("%Y-%m-%dT%H:%M:%SZ")})
     entry["at"], entry["platforms"] = at.strftime("%Y-%m-%dT%H:%M:%SZ"), "youtube"
+    sched.sort(key=lambda e: e["at"])
+    sched_path.write_text(json.dumps(sched, indent=1) + "\n")
+    return at
+
+
+def postpone(sid, hours=6, reason="documentary not public yet", now=None):
+    """Move a documentary Short (all platforms) `hours` later: its film is not public yet."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    sched_path = OUT / "schedule.json"
+    sched = json.loads(sched_path.read_text()) if sched_path.exists() else []
+    entry = next((e for e in sched if e.get("id") == sid), None)
+    if entry is None:
+        return None
+    at = max(_parse(entry["at"]), now) + dt.timedelta(hours=hours)
+    entry.setdefault("log", []).append({"at": now.strftime("%Y-%m-%dT%H:%MZ"), "event": "postponed",
+                                        "reason": reason, "moved_from": entry["at"],
+                                        "to": at.strftime("%Y-%m-%dT%H:%M:%SZ")})
+    entry["at"] = at.strftime("%Y-%m-%dT%H:%M:%SZ")
     sched.sort(key=lambda e: e["at"])
     sched_path.write_text(json.dumps(sched, indent=1) + "\n")
     return at
@@ -744,6 +758,12 @@ def write(doc_id, release, video_id=None, now=None):
         if (DONE / path.name).exists():
             print(f"[doc-shorts] {s['id']}: already published, kept as is")
             continue
+        if path.exists():
+            # planned (and maybe rendered) ahead: keep its narration and footage plan, so the checked
+            # copy stays valid; only the film's link and the release time are brought up to date
+            old = json.loads(path.read_text())
+            old["documentary"].update({k: v for k, v in s["documentary"].items() if v is not None})
+            s = old
         s["publish_at"] = at.strftime("%Y-%m-%dT%H:%M:%SZ")
         # every documentary Short goes to all three platforms. A real YouTube limit error at upload
         # time moves only its YouTube part (reschedule_youtube); no fixed daily count is assumed
@@ -761,9 +781,41 @@ def write(doc_id, release, video_id=None, now=None):
     return written
 
 
+def films_in(sc, start, end):
+    """[(doc_id, release)] for every documentary release in [start, end): the film named by the
+    experiment slot, else the next real film in file order that is not named elsewhere."""
+    named = {Path(s["doc"]).stem for s in (sc.get("documentary_experiment") or {}).get("slots", []) if s.get("doc")}
+    rest = [f.stem for f in sorted(DOCS.glob("*.json"))
+            if f.stem not in named and not (DONE / f.name).exists()
+            and json.loads(f.read_text()).get("engine") == "real"]
+    out = []
+    for r in docslots.releases(sc, start, end):
+        if r["doc"]:
+            out.append((Path(r["doc"]).stem, r["at"]))
+        elif rest:
+            out.append((rest.pop(0), r["at"]))
+    return out
+
+
+def prepare(days=30, now=None):
+    """Write the three Shorts of every film released in the next `days` days (scripts only; they are
+    published after their film is public, and rendered ahead by yt.prerender)."""
+    cfg, sc = settings()
+    now = now or dt.datetime.now(dt.timezone.utc)
+    n = 0
+    for doc_id, rel in films_in(sc, now - dt.timedelta(hours=2), now + dt.timedelta(days=days)):
+        if (DONE / f"{doc_id}.json").exists() or (OUT / doc_id).exists():
+            continue
+        print(f"[doc-shorts] {doc_id}: film at {rel:%Y-%m-%d %H:%M} UTC")
+        n += len(write(doc_id, rel.strftime("%Y-%m-%dT%H:%M:%SZ"), now=now))
+    return n
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
+    pr = sub.add_parser("prepare")
+    pr.add_argument("--days", type=int, default=30)
     p = sub.add_parser("plan")
     p.add_argument("--doc", required=True)
     p.add_argument("--release", help="documentary release time, UTC ISO (default: now)")
@@ -772,6 +824,9 @@ def main():
     cfg, _ = settings()
     if not cfg.get("enabled", True):
         print("[doc-shorts] disabled in schedule.json")
+        return
+    if a.cmd == "prepare":
+        print(f"[doc-shorts] {prepare(a.days)} documentary Short scripts written")
         return
     rel = a.release or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     write(a.doc, rel, a.video_id)

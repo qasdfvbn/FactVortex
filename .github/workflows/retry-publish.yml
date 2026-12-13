@@ -1,0 +1,63 @@
+name: Retry missing platforms (YouTube queue + Instagram/Facebook)
+# Finishes only the platform that is missing, with the exact file that passed the checks:
+#  * YouTube: uploads queued after a rate limit (15 min), the daily quota (after midnight Pacific)
+#    or the channel's upload limit (24 h) - yt/ytretry.py;
+#  * Instagram / Facebook: failed or uncertain posts - social.publish --retry.
+# Every try looks on the platform first, so a publish whose result was not saved is recorded, not
+# repeated. One copy runs at a time (its own group: it never waits for or cancels a production run).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 8 * * *"      # just after the daily quota resets (midnight Pacific)
+    - cron: "53 */3 * * *"
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: publish-retry
+  cancel-in-progress: false
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - name: Anything to retry?
+        id: due
+        run: |
+          python3 - <<'PY' >> $GITHUB_OUTPUT
+          import json, datetime as dt
+          from social.state import State
+          s = State()
+          now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          yt = list(s.youtube_due(now)); meta = list(s.retryable())
+          print(f"go={'true' if yt or meta else 'false'}")
+          PY
+          cat $GITHUB_OUTPUT
+      - name: YouTube queue (YouTube only)
+        if: steps.due.outputs.go == 'true'
+        run: python -m yt.ytretry
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Instagram / Facebook retries (failed platform only)
+        if: always() && steps.due.outputs.go == 'true'
+        run: |
+          plats=$(python3 -c "import json;f=json.load(open('publishing.json'));print(','.join(p for p in ('instagram','facebook') if f.get(p)))")
+          [ -n "$plats" ] || { echo "Meta publishing is off in publishing.json"; exit 0; }
+          python -m social.publish --retry --platforms "$plats"
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          GH_TOKEN: ${{ github.token }}
+      - name: Save the records
+        if: always() && steps.due.outputs.go == 'true'
+        run: tools/save_state.sh "Retried missing platforms"

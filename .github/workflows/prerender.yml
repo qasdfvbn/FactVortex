@@ -1,0 +1,133 @@
+name: Prepare the month (render ahead, check, store)
+# Renders the nearest scheduled items that have no final copy yet, runs every check, and keeps
+# the copies that pass in the ready store (release "ready-media" + content/ready/<id>.json).
+# Publishes nothing and changes no publishing time: the job at each slot uses the stored copy.
+# Its own concurrency group: it never waits for, cancels or replaces a publishing run.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many items this run (nearest first)"
+        default: "30"
+      kinds:
+        description: "short,documentary,doc-short"
+        default: "short,documentary,doc-short"
+  schedule:
+    - cron: "37 1,13 * * *"     # twice a day: keeps the next 30 days ready as the calendar moves
+permissions:
+  contents: write
+concurrency:
+  group: prerender
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - name: Scripts of the documentary Shorts of the coming films (footage-aware selection)
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: python -m studio.doc2shorts prepare --days 30
+      - name: Save
+        run: tools/save_state.sh "Documentary Short scripts for the coming films"
+  plan:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      items: ${{ steps.p.outputs.items }}
+      n: ${{ steps.p.outputs.n }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - id: p
+        run: |
+          items=$(python -m yt.prerender plan --limit "${{ inputs.limit || '30' }}" --kinds "${{ inputs.kinds || 'short,documentary,doc-short' }}")
+          echo "items=$items" >> $GITHUB_OUTPUT
+          echo "n=$(echo "$items" | python3 -c 'import json,sys;print(len(json.load(sys.stdin)))')" >> $GITHUB_OUTPUT
+          echo "$items" | python3 -c 'import json,sys;[print(i["at"], i["kind"], i["id"]) for i in json.load(sys.stdin)]'
+  render:
+    needs: plan
+    if: needs.plan.outputs.n != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 6          # Pixabay allows 100 requests/minute: a few renders at a time
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.items) }}
+    name: ${{ matrix.item.kind }} ${{ matrix.item.id }}
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/cache@v5
+        with:
+          path: ~/.cache/shotcheck
+          key: shotcheck-clip-b32-q
+      - uses: actions/cache@v5
+        with:
+          path: .cache/pixabay
+          key: pixabay-pre-${{ matrix.item.id }}-${{ github.run_id }}
+          restore-keys: pixabay-
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
+      - name: Render, check, store
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: python -m yt.prerender render "${{ matrix.item.kind }}" "${{ matrix.item.path }}"
+      - name: Review frames (branch "ready-previews")
+        if: always()
+        run: |
+          v=output/${{ matrix.item.id }}/video.mp4; [ -f "$v" ] || exit 0
+          mkdir -p /tmp/pv/${{ matrix.item.id }}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$v")
+          for f in 0.05 0.25 0.45 0.65 0.85; do ffmpeg -loglevel error -y -ss $(python3 -c "print($d*$f)") -i "$v" -frames:v 1 -vf scale=360:-2 /tmp/pv/${{ matrix.item.id }}/f_$f.jpg; done
+          cp output/${{ matrix.item.id }}/qc.md /tmp/pv/${{ matrix.item.id }}/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: ready-${{ matrix.item.id }}
+          path: |
+            content/ready/${{ matrix.item.id }}.json
+            /tmp/pv
+          retention-days: 30
+          if-no-files-found: ignore
+  save:
+    needs: render
+    if: always() && needs.render.result != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: ready-*
+          path: /tmp/ready
+      - name: Records of the stored copies
+        run: |
+          mkdir -p content/ready
+          find /tmp/ready -path "*content/ready/*.json" -exec cp {} content/ready/ \;
+          ls content/ready | wc -l
+      - name: Review frames to branch "ready-previews"
+        run: |
+          mkdir -p /tmp/pv && find /tmp/ready -type d -path "*/pv/*" -maxdepth 4 -exec cp -r {} /tmp/pv/ \; 2>/dev/null || true
+          git clone -q --depth 1 -b ready-previews "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/rp 2>/dev/null || { mkdir -p /tmp/rp && cd /tmp/rp && git init -q -b ready-previews; }
+          cp -r /tmp/pv/* /tmp/rp/ 2>/dev/null || true
+          cd /tmp/rp && git add -A && git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "ready previews ${{ github.run_id }}" && \
+            git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:ready-previews || true
+      - name: Save
+        run: tools/save_state.sh "Ready - final renders that passed every check"

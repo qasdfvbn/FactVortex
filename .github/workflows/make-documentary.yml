@@ -23,7 +23,8 @@ permissions:
   actions: read
 
 concurrency:
-  group: make-video   # shares the slot with Shorts so uploads never overlap
+  # its own group per film: a Short, a test or another film can never cancel or replace it
+  group: publish-doc-${{ inputs.doc || inputs.publish_at || 'next' }}
   cancel-in-progress: false
 
 jobs:
@@ -73,12 +74,20 @@ jobs:
           python-version: "3.12"
       - if: steps.pick.outputs.go == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
-      - name: Find a ready, QC-passed render (today's pre-test, same code and script)
+      - name: Find a ready, QC-passed render (ready store, else today's pre-test with the same code and script)
         id: ready
         if: steps.pick.outputs.go == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           id=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "${{ steps.pick.outputs.doc }}")
           echo "id=$id" >> $GITHUB_OUTPUT
+          # final copy rendered ahead (prerender.yml): checksum-verified, same narration and footage plan
+          if python3 -c "
+          import json,sys; from pathlib import Path; from yt import readystore
+          d=json.load(open(sys.argv[1])); sys.exit(0 if readystore.fetch(d, Path('ready')/d['id']) else 1)" "${{ steps.pick.outputs.doc }}"; then
+            echo "ready copy: ready store"; exit 0
+          fi
           since=$(date -u -d '-30 hours' +%Y-%m-%dT%H:%M:%SZ)
           for run in $(gh api "repos/${{ github.repository }}/actions/workflows/doc-pretest.yml/runs?status=success&branch=main&per_page=5&created=>=$since" --jq '.workflow_runs[].id'); do
             sha=$(gh api repos/${{ github.repository }}/actions/runs/$run --jq .head_sha)
@@ -113,6 +122,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PUBLISH_AT: ${{ inputs.publish_at }}
+          GH_TOKEN: ${{ github.token }}   # ready store: keep the checked film for a YouTube retry
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # real HD/4K stock video (never logged)
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}   # optional: real stock video; skipped when absent
       - name: Full video, thumbnail, description, sources and QC report (artifact, 30 days)
@@ -151,6 +161,4 @@ jobs:
           if python3 -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if d.get('engine')=='real' and d.get('youtube_id') else 1)" "content/done/$id.json" 2>/dev/null; then
             python -m studio.doc2shorts plan --doc "$id" --release "${PUBLISH_AT:-$(date -u +%Y-%m-%dT%H:%M:%SZ)}" || echo "documentary Shorts not planned (the film itself is published)"
           fi
-          python -m growth.inventory || echo "inventory not rebuilt"
-          git add content CONTENT_CALENDAR.md docs/credits 2>/dev/null || git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
-          git pull --rebase -q && git push
+          tools/save_state.sh "Published documentary $(basename ${{ steps.pick.outputs.doc }})"

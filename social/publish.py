@@ -302,13 +302,19 @@ def publish_meta(vid, video, script, platforms=META, dry_run=False, state=None, 
     return res
 
 
-def record_youtube(vid, title, url=None, error=None, state=None):
+def record_youtube(vid, title, url=None, error=None, state=None, retry_at=None, reason=None, kind=None,
+                   **extra):
+    """YouTube result in the per-platform record. A failure with retry_at is kept in YouTube's own
+    queue ("queued"): only YouTube is tried again later, the other platforms are not touched."""
     state = state or State()
     state.video(vid, title=title)
     if url:
         state.attempt(vid, "youtube")
-        return state.mark(vid, "youtube", "published", url=url, post_id=url.rsplit("/", 1)[-1])
+        return state.mark(vid, "youtube", "published", url=url, post_id=url.rsplit("/", 1)[-1], **extra)
     state.attempt(vid, "youtube")
+    if retry_at:
+        return state.mark(vid, "youtube", "queued", error=redact(error or "unknown")[:300], reason=reason,
+                          kind=kind, retry_after=retry_at.strftime("%Y-%m-%dT%H:%M:%SZ"), **extra)
     return state.mark(vid, "youtube", "failed", error=redact(error or "unknown")[:300])
 
 
@@ -357,12 +363,18 @@ def cleanup(vid, state):
         state.save()
 
 
-def _script_for(vid):
-    for d in ("content/done", "content/cinematic", "content/queue"):
+def script_path_for(vid):
+    for d in ("content/done", "content/cinematic", "content/queue", "content/documentaries"):
         f = ROOT / d / f"{vid}.json"
         if f.exists():
-            return json.loads(f.read_text())
-    return None
+            return f
+    hit = sorted((ROOT / "content/doc_shorts").glob(f"*/{vid}.json"))
+    return hit[0] if hit else None
+
+
+def _script_for(vid):
+    f = script_path_for(vid)
+    return json.loads(f.read_text()) if f else None
 
 
 def after_render(vid, video, script, platforms, dry_run=False, log=print):

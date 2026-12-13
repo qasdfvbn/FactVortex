@@ -102,12 +102,45 @@ def upload(video: Path, meta: dict, thumbnail: Path | None = None) -> str:
     return vid
 
 
+# Official YouTube Data API quota (developers.google.com/youtube/v3/determine_quota_cost, read
+# 2026-12-13 from the runner): videos.insert has its own bucket, 1 unit per call, default 100 uploads
+# per day and 100 per minute per project; every other method shares 10,000 units per day; quotas
+# reset at midnight Pacific time. The project's real numbers are on the Quotas page of the Google
+# Cloud console (not readable with our tokens). The CHANNEL's own upload limit is separate.
 LIMIT_REASONS = {
-    "quotaExceeded": "Google Cloud project API quota used up (resets at midnight Pacific time)",
-    "dailyLimitExceeded": "Google Cloud project daily API limit reached (resets at midnight Pacific time)",
-    "rateLimitExceeded": "too many API requests in a short time",
+    "quotaExceeded": "Google Cloud project daily quota used up (resets at midnight Pacific time)",
+    "dailyLimitExceeded": "Google Cloud project daily limit reached (resets at midnight Pacific time)",
+    "uploadRateLimitExceeded": "too many uploads in a short time (per-minute upload rate)",
+    "userRateLimitExceeded": "too many requests in a short time (per-user rate)",
+    "rateLimitExceeded": "too many requests in a short time (rate limit, not the daily quota)",
     "uploadLimitExceeded": "the CHANNEL's own upload limit (set by YouTube for the channel, not the API quota)",
 }
+KIND = {"quotaExceeded": "daily_quota", "dailyLimitExceeded": "daily_quota",
+        "uploadRateLimitExceeded": "rate", "userRateLimitExceeded": "rate", "rateLimitExceeded": "rate",
+        "uploadLimitExceeded": "channel_limit"}
+
+
+def retry_after(reason, now=None):
+    """When a failed YouTube upload may be tried again, by the kind of limit:
+    a rate limit after 15 minutes; the daily quota after the next midnight Pacific time (+15 min);
+    the channel's upload limit after 24 hours; any other error after 30 minutes."""
+    import datetime as dt
+    now = now or dt.datetime.now(dt.timezone.utc)
+    kind = KIND.get(reason)
+    if kind == "rate":
+        return now + dt.timedelta(minutes=15)
+    if kind == "daily_quota":
+        try:
+            from zoneinfo import ZoneInfo
+            pt = now.astimezone(ZoneInfo("America/Los_Angeles"))
+            nxt = (pt + dt.timedelta(days=1)).replace(hour=0, minute=15, second=0, microsecond=0)
+            return nxt.astimezone(dt.timezone.utc)
+        except Exception:                    # no tz data: 08:15 UTC is midnight PST + 15 min
+            t = now.replace(hour=8, minute=15, second=0, microsecond=0)
+            return t if t > now else t + dt.timedelta(days=1)
+    if kind == "channel_limit":
+        return now + dt.timedelta(hours=24)
+    return now + dt.timedelta(minutes=30)
 
 
 def limit_reason(exc):
@@ -118,7 +151,8 @@ def limit_reason(exc):
         if isinstance(part, bytes):
             part = part.decode("utf-8", "ignore")
         text += f" {part}"
-    for r in LIMIT_REASONS:
+    # longest names first: "uploadRateLimitExceeded" also contains "rateLimitExceeded"
+    for r in sorted(LIMIT_REASONS, key=len, reverse=True):
         if r in text:
             return r
     return None
