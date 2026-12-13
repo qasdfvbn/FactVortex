@@ -6,7 +6,8 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
 
 ## Live publishing (must keep working)
 - `slot-clock.yml` reads `schedule.json` from main: Shorts 00:40, 02:40, 04:40, 12:40, 15:40 UTC
-  (03:40, 05:40, 07:40, 15:40, 18:40 Jordan); documentaries from `yt/docslots.py`: the 4-week
+  (03:40, 05:40, 07:40, 15:40, 18:40 Jordan); from 14 Dec 04:40 UTC the 04:40 and 12:40 slots are
+  creative Shorts (`studio/creative.py`, fallback to real footage), the other three real footage; documentaries from `yt/docslots.py`: the 4-week
   release-time experiment (14 Dec - 10 Jan, 23:10 vs 03:10 Jordan, alternating, every weekday in
   each arm, one film every 2 days), then the base rule (20:10 UTC every 2 days). `auto: false`:
   nothing changes the schedule by itself; the owner decides after 17 Jan (or extends).
@@ -113,7 +114,19 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
   run 49016740377. Documentary 06 (ocean) accuracy fixes: run 49016772865.
 - Actions on Node 24 (`chore/actions-node24`): dry-run test 49020394945.
 
+## 13 Dec 2026 (evening): master development prompt, stages 1-5
+- Research: `growth/research.py` + weekly `youtube-research.yml` + `research/youtube-learning/` library (metadata only).
+- Creative engine: `studio/creative.py` (whiteboard, chalkboard, cutaway, radar, scale, investigation), 60 sourced
+  scripts `content/creative/c001-c060`, slot routing `yt/creative_slots.py`, fallback to real Shorts, prerender kind
+  `creative`, batch 90 real + 60 creative. Local frame sheets checked; QC motion fixed (camera push-in + moving
+  backgrounds); CI dry run 49161634933: edge-tts 30 s, QC PASS.
+- Marketing + covers: `growth/marketing.py` (proposals in `content/marketing`, nothing applied automatically),
+  `studio/covers.py` (vertical cover + QA). Docs: STYLE_GUIDE, MARKETING_STRATEGY and the handover set
+  (NEW_CLAUDE_START_HERE.md first). Tests: 165 passed.
+- Ready-copy publish proof at a real slot (run 49155693885): d04-1 on YouTube, Instagram and Facebook.
+
 ## Next
+0. Development is paused until the owner asks for more (master prompt). Automation continues on its own.
 1. Script engine: hook / open loop / rehook / payoff / CTA structure checks for new scripts.
 2. Content inventory: 100 Short ideas, 70 ready Short scripts, 15 documentary ideas,
    8 documentary scripts (14 days of publishing in stock).

@@ -1,5 +1,8 @@
 # Fact Vortex — project notes for Claude
 
+**Read NEW_CLAUDE_START_HERE.md first** (rules, docs map, commands, merge procedure). Owner reports are in Arabic.
+Project skills: `.claude/skills/fact-vortex-*` (video research, creative styles, marketing, cover engine).
+
 - Channel: Fact Vortex (YouTube Shorts, English, general audience, faceless, mind-blowing facts).
 - Voice profile for all yt-* skills: `.claude/youtube/voice.md` (use this instead of
   `~/.claude/youtube/voice.md`).
