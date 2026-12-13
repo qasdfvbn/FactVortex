@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T13:15Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T13:57Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -43,25 +43,25 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 |---|---|---|---|---|---|---|
 | Sun 13 Dec | 17:25 | 14:25 | Doc Short | Crocodilians Have the Strongest Bite Ever Measured in a Living Animal (fact) | Scheduled | YouTube, Instagram, Facebook |
 | Sun 13 Dec | 18:40 | 15:40 | Short | A Cloud Weighs More Than 100 Elephants | Script Ready | YouTube, Instagram, Facebook |
-| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Scheduled | Instagram, Facebook |
+| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Scheduled | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 03:40 | 00:40 | Short | Butterflies Taste With Their Feet | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 05:40 | 02:40 | Short | Oxford University Is Older Than the Aztecs | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 07:40 | 04:40 | Short | Lightning Is Hotter Than the Sun | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Scheduled | Instagram, Facebook |
+| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Scheduled | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 15:40 | 12:40 | Short | There Are More Trees on Earth Than Stars in Our Galaxy | Script Ready | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 18:40 | 15:40 | Short | A Group of Flamingos Is Called a Flamboyance | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 23:10 | 20:10 | **Documentary** | A Journey Through the Solar System in Real NASA Images | Script Ready | YouTube |
+| Tue 15 Dec | 03:10 | 00:10 | **Documentary** | A Journey Through the Solar System in Real NASA Images | Script Ready | YouTube |
 | Tue 15 Dec | 03:40 | 00:40 | Short | Mount Everest Is Still Growing | Script Ready | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 05:40 | 02:40 | Short | The Eiffel Tower Grows in Summer | Script Ready | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 07:40 | 04:40 | Short | Saturn Would Float in Water | Script Ready | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 08:55 | 05:55 | Doc Short | Jupiter Spins Faster than Any Other Planet (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Tue 15 Dec | 09:10 | 06:10 | Doc Short | Jupiter Spins Faster than Any Other Planet (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 15 Dec | 15:40 | 12:40 | Short | A Blue Whale's Heart Is the Size of a Car | Script Ready | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 17:10 | 14:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 15 Dec | 18:40 | 15:40 | Short | This Shrimp's Snap Is Almost as Hot as the Sun | Script Ready | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 21:10 | 18:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 16 Dec | 03:40 | 00:40 | Short | This Tiny Animal Survived Outer Space | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 05:40 | 02:40 | Short | Half Your Oxygen Comes From the Ocean | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 07:40 | 04:40 | Short | A Hummingbird's Heart Beats 1,200 Times a Minute | Script Ready | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 11:10 | 08:10 | Doc Short | A Journey Through the Solar System in Real NASA Images – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Wed 16 Dec | 14:25 | 11:25 | Doc Short | A Journey Through the Solar System in Real NASA Images – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 16 Dec | 15:40 | 12:40 | Short | The Sunlight You See Is 8 Minutes Old | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 18:40 | 15:40 | Short | This Shrimp Punches Like a Bullet | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 23:10 | 20:10 | **Documentary** | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | Script Ready | YouTube |
@@ -78,18 +78,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Fri 18 Dec | 11:10 | 08:10 | Doc Short | Apex Predators of the Ocean – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Fri 18 Dec | 15:40 | 12:40 | Short | Elephants Can Hear With Their Feet | Script Ready | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 18:40 | 15:40 | Short | The Frog That Freezes Solid | Script Ready | YouTube, Instagram, Facebook |
-| Fri 18 Dec | 23:10 | 20:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Script Ready | YouTube |
+| Sat 19 Dec | 03:10 | 00:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Script Ready | YouTube |
 | Sat 19 Dec | 03:40 | 00:40 | Short | Axolotls Can Regrow Body Parts | Script Ready | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 05:40 | 02:40 | Short | A Fish That Makes Its Own Electricity | Script Ready | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 07:40 | 04:40 | Short | The Truth About Chameleon Colors | Script Ready | YouTube, Instagram, Facebook |
-| Sat 19 Dec | 08:55 | 05:55 | Doc Short | How Arctic Foxes Really Hunt (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Sat 19 Dec | 09:10 | 06:10 | Doc Short | How Arctic Foxes Really Hunt (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sat 19 Dec | 15:40 | 12:40 | Short | The Bird That Mimics Machines | Script Ready | YouTube, Instagram, Facebook |
-| Sat 19 Dec | 17:10 | 14:10 | Doc Short | The Polar Bear Is the Largest Land Carnivore on Earth (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sat 19 Dec | 18:40 | 15:40 | Short | Your Brain Runs on 20 Watts | Script Ready | YouTube, Instagram, Facebook |
+| Sat 19 Dec | 21:10 | 18:10 | Doc Short | The Polar Bear Is the Largest Land Carnivore on Earth (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 20 Dec | 03:40 | 00:40 | Short | Your Bones Are Constantly Rebuilding | Script Ready | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 05:40 | 02:40 | Short | Why Your Brain Has a Blind Spot | Script Ready | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 07:40 | 04:40 | Short | Your DNA Is Surprisingly Long | Script Ready | YouTube, Instagram, Facebook |
-| Sun 20 Dec | 11:10 | 08:10 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Sun 20 Dec | 14:25 | 11:25 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 20 Dec | 15:40 | 12:40 | Short | Mars Has Blue Sunsets | Script Ready | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 18:40 | 15:40 | Short | It May Rain Diamonds on Other Planets | Script Ready | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 23:10 | 20:10 | **Documentary** | Earth on Fire: The Power of Volcanoes | Script Ready | YouTube |
@@ -106,18 +106,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Tue 22 Dec | 11:10 | 08:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 22 Dec | 15:40 | 12:40 | Short | This Plant Can Grow Almost a Meter a Day | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 18:40 | 15:40 | Short | Owls Can't Move Their Eyes | Script Ready | YouTube, Instagram, Facebook |
-| Tue 22 Dec | 23:10 | 20:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Script Ready | YouTube |
+| Wed 23 Dec | 03:10 | 00:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Script Ready | YouTube |
 | Wed 23 Dec | 03:40 | 00:40 | Short | Platypuses Glow Under UV Light | Script Ready | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 05:40 | 02:40 | Short | Cats Can't Taste Sweet | Script Ready | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 07:40 | 04:40 | Short | Dolphins Have Names | Script Ready | YouTube, Instagram, Facebook |
-| Wed 23 Dec | 08:55 | 05:55 | Doc Short | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Wed 23 Dec | 09:10 | 06:10 | Doc Short | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 23 Dec | 15:40 | 12:40 | Short | Rats Laugh When You Tickle Them | Script Ready | YouTube, Instagram, Facebook |
-| Wed 23 Dec | 17:10 | 14:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 23 Dec | 18:40 | 15:40 | Short | One of the Largest Living Things Is a Forest | Script Ready | YouTube, Instagram, Facebook |
+| Wed 23 Dec | 21:10 | 18:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Thu 24 Dec | 03:40 | 00:40 | Short | The Tallest Volcano in the Solar System | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 05:40 | 02:40 | Short | A Storm Bigger Than Earth | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 07:40 | 04:40 | Short | You're About Half Microbe | Script Ready | YouTube, Instagram, Facebook |
-| Thu 24 Dec | 11:10 | 08:10 | Doc Short | Masters of Disguise – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Thu 24 Dec | 14:25 | 11:25 | Doc Short | Masters of Disguise – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Thu 24 Dec | 15:40 | 12:40 | Short | Old Windows Don't Prove Glass Is Liquid | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 18:40 | 15:40 | Short | The Only Mammals That Truly Fly | Script Ready | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 23:10 | 20:10 | **Documentary** | Cities Under the Sea: The Hidden Life of Coral Reefs | Script Ready | YouTube |
@@ -134,18 +134,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Sat 26 Dec | 11:10 | 08:10 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sat 26 Dec | 15:40 | 12:40 | Short | Hippos Make Their Own Sunscreen | Script Ready | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 18:40 | 15:40 | Short | Orca Families Speak Their Own Dialects | Script Ready | YouTube, Instagram, Facebook |
-| Sat 26 Dec | 23:10 | 20:10 | **Documentary** | Wild Weather: The Science of Earth's Most Powerful Storms | Script Ready | YouTube |
+| Sun 27 Dec | 03:10 | 00:10 | **Documentary** | Wild Weather: The Science of Earth's Most Powerful Storms | Script Ready | YouTube |
 | Sun 27 Dec | 03:40 | 00:40 | Short | Sea Turtles Navigate With Earth's Magnetic Field | Script Ready | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 05:40 | 02:40 | Short | The Bird That Flies to the Moon and Back | Script Ready | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 07:40 | 04:40 | Short | Humpback Whales Hunt With Nets Made of Bubbles | Script Ready | YouTube, Instagram, Facebook |
-| Sun 27 Dec | 08:55 | 05:55 | Doc Short | Tornadoes Produce the Fastest Winds on Earth's Surface (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Sun 27 Dec | 09:10 | 06:10 | Doc Short | Tornadoes Produce the Fastest Winds on Earth's Surface (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 27 Dec | 15:40 | 12:40 | Short | This Moon May Hold More Water Than Earth | Script Ready | YouTube, Instagram, Facebook |
-| Sun 27 Dec | 17:10 | 14:10 | Doc Short | Hurricanes Can Be Enormous (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 27 Dec | 18:40 | 15:40 | Short | Birds Are Living Dinosaurs | Script Ready | YouTube, Instagram, Facebook |
+| Sun 27 Dec | 21:10 | 18:10 | Doc Short | Hurricanes Can Be Enormous (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 28 Dec | 03:40 | 00:40 | Short | Why Auroras Glow Green and Red | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 05:40 | 02:40 | Short | Why Some Beaches Glow Blue at Night | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 07:40 | 04:40 | Short | The Sahara Desert Fertilises the Amazon | Script Ready | YouTube, Instagram, Facebook |
-| Mon 28 Dec | 11:10 | 08:10 | Doc Short | Wild Weather – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Mon 28 Dec | 14:25 | 11:25 | Doc Short | Wild Weather – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 28 Dec | 15:40 | 12:40 | Short | The Fish That Shoots Insects Out of the Air | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 18:40 | 15:40 | Short | A Camel's Hump Is Full of Fat, Not Water | Script Ready | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 23:10 | 20:10 | **Documentary** | The Great Migrations: Epic Journeys of the Animal Kingdom | Script Ready | YouTube |
@@ -162,18 +162,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Wed 30 Dec | 15:40 | 12:40 | Short | The Crushing Pressure at the Bottom of the Ocean | Script Ready | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 18:40 | 15:40 | Short | The Largest Structure Built by Living Things | Script Ready | YouTube, Instagram, Facebook |
-| Wed 30 Dec | 23:10 | 20:10 | **Documentary** | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | Script Ready | YouTube |
+| Thu 31 Dec | 03:10 | 00:10 | **Documentary** | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | Script Ready | YouTube |
 | Thu 31 Dec | 03:40 | 00:40 | Short | Saturn's Rings Are Thinner Than a Building | Script Ready | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 05:40 | 02:40 | Short | Astronauts See 16 Sunrises Every Day | Script Ready | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 07:40 | 04:40 | Short | Your Body Makes Millions of Blood Cells Every Second | Script Ready | YouTube, Instagram, Facebook |
-| Thu 31 Dec | 08:55 | 05:55 | Doc Short | Between 1969 and 1972, Twelve Astronauts Walked on the Moon (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Thu 31 Dec | 09:10 | 06:10 | Doc Short | Between 1969 and 1972, Twelve Astronauts Walked on the Moon (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Thu 31 Dec | 15:40 | 12:40 | Short | The Hottest Place Ever Measured on Earth | Script Ready | YouTube, Instagram, Facebook |
-| Thu 31 Dec | 17:10 | 14:10 | Doc Short | The Moon Has Almost No Atmosphere (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Thu 31 Dec | 18:40 | 15:40 | Short | Scientists Still Don't Know Why We Yawn | Script Ready | YouTube, Instagram, Facebook |
+| Thu 31 Dec | 21:10 | 18:10 | Doc Short | The Moon Has Almost No Atmosphere (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Fri 01 Jan | 03:40 | 00:40 | Short | The Accident That Saved Millions of Lives | Script Ready | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 05:40 | 02:40 | Short | Honeybees Air-Condition Their Hive | Script Ready | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 07:40 | 04:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Script Ready | YouTube, Instagram, Facebook |
-| Fri 01 Jan | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Fri 01 Jan | 14:25 | 11:25 | Doc Short | The Moon – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Fri 01 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 23:10 | 20:10 | **Documentary** | Dinosaurs: What the Fossils Really Reveal | Script Ready | YouTube |
@@ -190,18 +190,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Sun 03 Jan | 11:10 | 08:10 | Doc Short | Dinosaurs – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Sun 03 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Sun 03 Jan | 23:10 | 20:10 | **Documentary** | The Human Body: The Incredible Machine Inside You | Script Ready | YouTube |
+| Mon 04 Jan | 03:10 | 00:10 | **Documentary** | The Human Body: The Incredible Machine Inside You | Script Ready | YouTube |
 | Mon 04 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 08:55 | 05:55 | Doc Short | Your First Line of Defence Is Your Skin, Your Body's Largest Organ (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Mon 04 Jan | 09:10 | 06:10 | Doc Short | Your First Line of Defence Is Your Skin, Your Body's Largest Organ (moment) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 04 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 17:10 | 14:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Mon 04 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 21:10 | 18:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 05 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 11:10 | 08:10 | Doc Short | The Human Body – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
+| Tue 05 Jan | 14:25 | 11:25 | Doc Short | The Human Body – Documentary Teaser (teaser) | Planned | Instagram, Facebook (+ YouTube when the daily API quota allows) |
 | Tue 05 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
@@ -215,7 +215,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Thu 07 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
-| Thu 07 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Fri 08 Jan | 03:10 | 00:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Fri 08 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 08 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 08 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

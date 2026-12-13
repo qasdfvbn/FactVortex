@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:15Z",
+ "generated": "2026-12-13T13:57Z",
  "days": 30,
  "items": [
   {
@@ -32,7 +32,7 @@
    "status": "Scheduled",
    "doc": "04-savanna-predators",
    "doc_kind": "moment",
-   "platforms": "Instagram, Facebook"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-14T00:40:00Z",
@@ -73,7 +73,7 @@
    "status": "Scheduled",
    "doc": "04-savanna-predators",
    "doc_kind": "teaser",
-   "platforms": "Instagram, Facebook"
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2026-12-14T12:40:00Z",
@@ -96,7 +96,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-14T20:10:00Z",
+   "at": "2026-12-15T00:10:00Z",
    "kind": "documentary",
    "id": "05-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images",
@@ -137,7 +137,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-15T05:55:00Z",
+   "at": "2026-12-15T06:10:00Z",
    "kind": "doc-short",
    "id": "d05-1-moment-planets-real-footage",
    "title": "Jupiter Spins Faster than Any Other Planet",
@@ -158,17 +158,6 @@
    "sources": 2
   },
   {
-   "at": "2026-12-15T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d05-2-fact-planets-real-footage",
-   "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
-   "category": "Space and Astronomy",
-   "status": "Planned",
-   "doc": "05-planets-real-footage",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-15T15:40:00Z",
    "kind": "short",
    "id": "020-pistol-shrimp",
@@ -177,6 +166,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-15T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d05-2-fact-planets-real-footage",
+   "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-16T00:40:00Z",
@@ -209,7 +209,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-16T08:10:00Z",
+   "at": "2026-12-16T11:25:00Z",
    "kind": "doc-short",
    "id": "d05-3-teaser-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
@@ -384,7 +384,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-18T20:10:00Z",
+   "at": "2026-12-19T00:10:00Z",
    "kind": "documentary",
    "id": "07-arctic-survivors",
    "title": "Frozen Kingdom: How Animals Survive the Arctic",
@@ -425,7 +425,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T05:55:00Z",
+   "at": "2026-12-19T06:10:00Z",
    "kind": "doc-short",
    "id": "d07-1-moment-arctic-survivors",
    "title": "How Arctic Foxes Really Hunt",
@@ -446,17 +446,6 @@
    "sources": 1
   },
   {
-   "at": "2026-12-19T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d07-2-fact-arctic-survivors",
-   "title": "The Polar Bear Is the Largest Land Carnivore on Earth",
-   "category": "Wildlife and Animals",
-   "status": "Planned",
-   "doc": "07-arctic-survivors",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-19T15:40:00Z",
    "kind": "short",
    "id": "045-brain-energy",
@@ -465,6 +454,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
+  },
+  {
+   "at": "2026-12-19T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d07-2-fact-arctic-survivors",
+   "title": "The Polar Bear Is the Largest Land Carnivore on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "07-arctic-survivors",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-20T00:40:00Z",
@@ -497,7 +497,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-20T08:10:00Z",
+   "at": "2026-12-20T11:25:00Z",
    "kind": "doc-short",
    "id": "d07-3-teaser-arctic-survivors",
    "title": "Frozen Kingdom | Documentary Teaser",
@@ -672,7 +672,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-22T20:10:00Z",
+   "at": "2026-12-23T00:10:00Z",
    "kind": "documentary",
    "id": "09-masters-of-disguise",
    "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
@@ -713,7 +713,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-23T05:55:00Z",
+   "at": "2026-12-23T06:10:00Z",
    "kind": "doc-short",
    "id": "d09-1-moment-masters-of-disguise",
    "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
@@ -734,17 +734,6 @@
    "sources": 2
   },
   {
-   "at": "2026-12-23T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d09-2-fact-masters-of-disguise",
-   "title": "The True Masters of Colour Change Live in the Sea",
-   "category": "Wildlife and Animals",
-   "status": "Planned",
-   "doc": "09-masters-of-disguise",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-23T15:40:00Z",
    "kind": "short",
    "id": "066-pando-forest",
@@ -753,6 +742,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
+  },
+  {
+   "at": "2026-12-23T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d09-2-fact-masters-of-disguise",
+   "title": "The True Masters of Colour Change Live in the Sea",
+   "category": "Wildlife and Animals",
+   "status": "Planned",
+   "doc": "09-masters-of-disguise",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-24T00:40:00Z",
@@ -785,7 +785,7 @@
    "sources": 1
   },
   {
-   "at": "2026-12-24T08:10:00Z",
+   "at": "2026-12-24T11:25:00Z",
    "kind": "doc-short",
    "id": "d09-3-teaser-masters-of-disguise",
    "title": "Masters of Disguise | Documentary Teaser",
@@ -960,7 +960,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-26T20:10:00Z",
+   "at": "2026-12-27T00:10:00Z",
    "kind": "documentary",
    "id": "11-wild-weather",
    "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
@@ -1001,7 +1001,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-27T05:55:00Z",
+   "at": "2026-12-27T06:10:00Z",
    "kind": "doc-short",
    "id": "d11-1-moment-wild-weather",
    "title": "Tornadoes Produce the Fastest Winds on Earth's Surface",
@@ -1022,17 +1022,6 @@
    "sources": 3
   },
   {
-   "at": "2026-12-27T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d11-2-fact-wild-weather",
-   "title": "Hurricanes Can Be Enormous",
-   "category": "Extreme Nature",
-   "status": "Planned",
-   "doc": "11-wild-weather",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-27T15:40:00Z",
    "kind": "short",
    "id": "086-birds-are-dinosaurs",
@@ -1041,6 +1030,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2026-12-27T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d11-2-fact-wild-weather",
+   "title": "Hurricanes Can Be Enormous",
+   "category": "Extreme Nature",
+   "status": "Planned",
+   "doc": "11-wild-weather",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2026-12-28T00:40:00Z",
@@ -1073,7 +1073,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-28T08:10:00Z",
+   "at": "2026-12-28T11:25:00Z",
    "kind": "doc-short",
    "id": "d11-3-teaser-wild-weather",
    "title": "Wild Weather | Documentary Teaser",
@@ -1248,7 +1248,7 @@
    "sources": 2
   },
   {
-   "at": "2026-12-30T20:10:00Z",
+   "at": "2026-12-31T00:10:00Z",
    "kind": "documentary",
    "id": "13-the-moon",
    "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
@@ -1289,7 +1289,7 @@
    "sources": 3
   },
   {
-   "at": "2026-12-31T05:55:00Z",
+   "at": "2026-12-31T06:10:00Z",
    "kind": "doc-short",
    "id": "d13-1-moment-the-moon",
    "title": "Between 1969 and 1972, Twelve Astronauts Walked on the Moon",
@@ -1310,17 +1310,6 @@
    "sources": 3
   },
   {
-   "at": "2026-12-31T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d13-2-fact-the-moon",
-   "title": "The Moon Has Almost No Atmosphere",
-   "category": "Space and Astronomy",
-   "status": "Planned",
-   "doc": "13-the-moon",
-   "doc_kind": "fact",
-   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
    "at": "2026-12-31T15:40:00Z",
    "kind": "short",
    "id": "106-why-we-yawn",
@@ -1329,6 +1318,17 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2026-12-31T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d13-2-fact-the-moon",
+   "title": "The Moon Has Almost No Atmosphere",
+   "category": "Space and Astronomy",
+   "status": "Planned",
+   "doc": "13-the-moon",
+   "doc_kind": "fact",
+   "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
   },
   {
    "at": "2027-01-01T00:40:00Z",
@@ -1361,7 +1361,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-01T08:10:00Z",
+   "at": "2027-01-01T11:25:00Z",
    "kind": "doc-short",
    "id": "d13-3-teaser-the-moon",
    "title": "The Moon | Documentary Teaser",
@@ -1524,7 +1524,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-03T20:10:00Z",
+   "at": "2027-01-04T00:10:00Z",
    "kind": "documentary",
    "id": "15-human-body-incredible-machine",
    "title": "The Human Body: The Incredible Machine Inside You",
@@ -1562,7 +1562,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-04T05:55:00Z",
+   "at": "2027-01-04T06:10:00Z",
    "kind": "doc-short",
    "id": "d15-1-moment-human-body-incredible-machine",
    "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
@@ -1582,7 +1582,16 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-04T14:10:00Z",
+   "at": "2027-01-04T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-04T18:10:00Z",
    "kind": "doc-short",
    "id": "d15-2-fact-human-body-incredible-machine",
    "title": "An Adult Skeleton Has 206 Bones",
@@ -1591,15 +1600,6 @@
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "fact",
    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"
-  },
-  {
-   "at": "2027-01-04T15:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-05T00:40:00Z",
@@ -1629,7 +1629,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-05T08:10:00Z",
+   "at": "2027-01-05T11:25:00Z",
    "kind": "doc-short",
    "id": "d15-3-teaser-human-body-incredible-machine",
    "title": "The Human Body | Documentary Teaser",
@@ -1757,7 +1757,7 @@
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
-   "at": "2027-01-07T20:10:00Z",
+   "at": "2027-01-08T00:10:00Z",
    "kind": "documentary",
    "id": null,
    "title": "— documentary script needed —",

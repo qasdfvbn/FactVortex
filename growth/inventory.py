@@ -174,7 +174,7 @@ def projected_doc_shorts(doc, release, sc, sched, now, days):
         s = doc2shorts.to_script(doc, p, n, None)
         out.append({"at": at, "kind": "doc-short", "id": s["id"], "title": s["title"], "category": category(doc),
                     "status": "Planned", "doc": doc["id"], "doc_kind": p["kind"],
-                    "platforms": "Instagram, Facebook (+ YouTube when the daily API quota allows)"})
+                    "platforms": "YouTube, Instagram, Facebook"})
     return out
 
 
@@ -209,7 +209,7 @@ def resources(inv):
         "notes": [
             "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
             "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
-            "YouTube Data API: 10,000 units/day by default, an upload costs 1,600: about six uploads a day.",
+            "YouTube Data API: the Google Cloud project quota (10,000 units/day by default; an upload costs about 1,600 units) is separate from the channel's own upload limit; neither is assumed: a real quotaExceeded / uploadLimitExceeded error moves only that YouTube upload and is logged.",
             "Pixabay API: 100 requests/minute (24 h cache); NASA and Wikimedia: free, no key.",
             "Instagram: 50 API posts per 24 h; Facebook Reels: no practical limit at this volume.",
         ],

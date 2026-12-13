@@ -8,3 +8,4 @@ edge-tts>=7.0
 faster-whisper==1.2.1
 rembg==2.0.91
 onnxruntime>=1.20
+tokenizers>=0.15
