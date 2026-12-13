@@ -1,0 +1,81 @@
+{
+ "id": "d11-2-fact-wild-weather",
+ "title": "Lightning Can Travel Astonishing Distances",
+ "thumbnail_text": [
+  "829 KM",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Lightning can travel astonishing distances.",
+   "keyword": "829 KM"
+  },
+  {
+   "text": "In 2025, the World Meteorological Organization certified a single flash that stretched eight hundred and twenty nine kilometres across the skies of the United States, a record.",
+   "keyword": ""
+  },
+  {
+   "text": "And lightning can strike far from the storm that made it.",
+   "keyword": "WHEN THUNDER"
+  },
+  {
+   "text": "That is why weather services warn: when thunder roars, go indoors.",
+   "keyword": ""
+  },
+  {
+   "text": "Watch the complete film on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Lightning can travel astonishing distances. Here is what scientists found.\n\nIn 2025, the World Meteorological Organization certified a single flash that stretched eight hundred and twenty nine kilometres across the skies of the United States, a record.\n\n#Weather #ExtremeWeather #Storms #Lightning #Documentary #FactVortex #Shorts",
+ "tags": [
+  "weather",
+  "extreme weather",
+  "storms",
+  "lightning",
+  "thunderstorm",
+  "tornado",
+  "hurricane",
+  "hail",
+  "extreme nature",
+  "earth",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Severe Storms Laboratory: thunderstorms, lightning, hail, tornadoes (nssl.noaa.gov/education/svrwx101)",
+  "NOAA National Weather Service: lightning safety, tornado facts, thunder distance (weather.gov)",
+  "World Meteorological Organization (2025) WMO certifies new record for longest lightning megaflash, 829 km (wmo.int); WMO Weather and Climate Extremes Archive",
+  "NOAA National Centers for Environmental Information: Vivian, South Dakota hailstone record (2010)",
+  "Wurman et al. (2021) Bridge Creek-Moore 1999 and El Reno 2013 tornado wind measurements, Monthly Weather Review / Doppler on Wheels",
+  "NOAA Storm Prediction Center: the Tri-State Tornado of 1925; U.S. tornado climatology"
+ ],
+ "media": [
+  "lightning storm",
+  "lightning across sky",
+  "lightning storm",
+  "lightning panorama",
+  "dark storm clouds",
+  "storm approaching",
+  "storm approaching",
+  "storm",
+  "lightning panorama"
+ ],
+ "documentary": {
+  "id": "11-wild-weather",
+  "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+  "short_title": "Wild Weather",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   2
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-27T18:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

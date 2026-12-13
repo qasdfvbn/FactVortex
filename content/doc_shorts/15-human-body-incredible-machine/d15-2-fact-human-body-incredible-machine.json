@@ -1,0 +1,81 @@
+{
+ "id": "d15-2-fact-human-body-incredible-machine",
+ "title": "An Adult Skeleton Has 206 Bones",
+ "thumbnail_text": [
+  "~300",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "An adult skeleton has two hundred and six bones.",
+   "keyword": "~300"
+  },
+  {
+   "text": "But a newborn baby has around three hundred, and many of them fuse together as the child grows.",
+   "keyword": ""
+  },
+  {
+   "text": "The smallest bone in your body is the stirrup, deep inside your ear.",
+   "keyword": "3 MM THE STIRRUP"
+  },
+  {
+   "text": "It is about three millimetres long, and it helps carry sound to your inner ear.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "An adult skeleton has two hundred and six bones. Here is what scientists found.\n\nBut a newborn baby has around three hundred, and many of them fuse together as the child grows.\n\n#HumanBody #Bones #Anatomy #Biology #Documentary #FactVortex #Shorts",
+ "tags": [
+  "human body",
+  "bones",
+  "anatomy",
+  "biology",
+  "heart",
+  "brain",
+  "lungs",
+  "immune system",
+  "sleep",
+  "health",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Sender, Fuchs & Milo (2016) Revised estimates for the number of human and bacteria cells in the body, PLoS Biology 14",
+  "American Heart Association: how the heart works; NIH National Heart, Lung, and Blood Institute: how the heart and lungs work (nhlbi.nih.gov)",
+  "Azevedo et al. (2009) Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513",
+  "Encyclopaedia Britannica: human skeleton, stapes, muscles, nervous system conduction velocity, small intestine, skin",
+  "Weibel (2009) What makes a good lung?, Swiss Medical Weekly 139 (alveolar surface area)",
+  "Kandel et al. Principles of Neural Science (nerve conduction velocities up to about 120 m/s)"
+ ],
+ "media": [
+  "skeleton",
+  "x-ray",
+  "skeleton",
+  "baby",
+  "x-ray skull",
+  "ear close up",
+  "ear close up",
+  "stapes bone",
+  "baby"
+ ],
+ "documentary": {
+  "id": "15-human-body-incredible-machine",
+  "title": "The Human Body: The Incredible Machine Inside You",
+  "short_title": "The Human Body",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   4
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-02T14:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

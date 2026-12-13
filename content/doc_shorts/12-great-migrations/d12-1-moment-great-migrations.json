@@ -1,0 +1,81 @@
+{
+ "id": "d12-1-moment-great-migrations",
+ "title": "Wildebeest Are Chasing Fresh Grass",
+ "thumbnail_text": [
+  "FOLLOWING THE",
+  "RAIN"
+ ],
+ "beats": [
+  {
+   "text": "Wildebeest are chasing fresh grass.",
+   "keyword": "FOLLOWING THE RAIN"
+  },
+  {
+   "text": "The herds seem to sense distant rainfall and move towards the green growth that follows it.",
+   "keyword": ""
+  },
+  {
+   "text": "Early in the year, the herds gather on the southern plains, where about half a million calves are born within just a few weeks.",
+   "keyword": "~500,000 CALVES"
+  },
+  {
+   "text": "A newborn calf can stand within minutes and run with the herd soon after.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Wildebeest are chasing fresh grass. A scene from our documentary The Great Migrations.\n\nEarly in the year, the herds gather on the southern plains, where about half a million calves are born within just a few weeks.\n\n#Wildebeest #AnimalMigration #Migration #Serengeti #Documentary #FactVortex #Shorts",
+ "tags": [
+  "wildebeest",
+  "animal migration",
+  "migration",
+  "serengeti",
+  "monarch butterfly",
+  "red crabs",
+  "salmon",
+  "humpback whale",
+  "bar-tailed godwit",
+  "wildlife",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Tanzania National Parks / Serengeti Wildebeest Migration; Hopcraft et al. (2015) Why are wildebeest the most abundant herbivore in the Serengeti ecosystem?, Serengeti IV (University of Chicago Press)",
+  "Encyclopaedia Britannica: wildebeest, monarch butterfly, salmon, European eel",
+  "U.S. Forest Service and Monarch Joint Venture: monarch butterfly migration; Reppert & de Roode (2018) Demystifying monarch butterfly migration, Current Biology 28",
+  "Parks Australia: Christmas Island red crab migration (parksaustralia.gov.au)",
+  "Dittman & Quinn (1996) Homing in Pacific salmon: mechanisms and ecological basis, Journal of Experimental Biology 199",
+  "Guinness World Records / Global Flyway Network (2022): bar-tailed godwit 234684, 13,560 km non-stop flight, Alaska to Tasmania"
+ ],
+ "media": [
+  "wildebeest grazing",
+  "serengeti grass",
+  "wildebeest grazing",
+  "wildebeest calf",
+  "wildebeest calf",
+  "wildebeest herd plains",
+  "wildebeest calf",
+  "wildebeest calf",
+  "rain savanna"
+ ],
+ "documentary": {
+  "id": "12-great-migrations",
+  "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+  "short_title": "The Great Migrations",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   1
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-31T06:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

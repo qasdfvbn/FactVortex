@@ -1,0 +1,101 @@
+{
+ "id": "d12-3-teaser-great-migrations",
+ "title": "The Great Migrations | Documentary Teaser",
+ "thumbnail_text": [
+  "ON THE",
+  "MOVE"
+ ],
+ "beats": [
+  {
+   "text": "Every year, billions of animals set out on journeys across continents and oceans.",
+   "keyword": "ON THE MOVE"
+  },
+  {
+   "text": "The most dangerous moment comes at the rivers.",
+   "keyword": "THE RIVER CROSSING"
+  },
+  {
+   "text": "Some of the most surprising travellers weigh less than a gram.",
+   "keyword": "UNDER ONE GRAM"
+  },
+  {
+   "text": "The journey upstream is brutal.",
+   "keyword": "LEAPING WATERFALLS"
+  },
+  {
+   "text": "For centuries, Europeans wondered where eels came from, because no one ever found their eggs.",
+   "keyword": "THE EEL MYSTERY"
+  },
+  {
+   "text": "How animals navigate is one of the great puzzles of biology.",
+   "keyword": "A NAVIGATION"
+  },
+  {
+   "text": "This is The Great Migrations.",
+   "keyword": "NOW ON FACT VORTEX"
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Millions of wildebeest crossing crocodile rivers, butterflies flying thousands of kilometres to a forest they have never seen, a bird that flies for eleven days without landing.\n\nSome of the most surprising travellers weigh less than a gram.\n\n#AnimalMigration #Migration #Animals #Wildebeest #Documentary #FactVortex #Shorts",
+ "tags": [
+  "animal migration",
+  "migration",
+  "animals",
+  "wildebeest",
+  "serengeti",
+  "monarch butterfly",
+  "red crabs",
+  "salmon",
+  "humpback whale",
+  "bar-tailed godwit",
+  "wildlife",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Tanzania National Parks / Serengeti Wildebeest Migration; Hopcraft et al. (2015) Why are wildebeest the most abundant herbivore in the Serengeti ecosystem?, Serengeti IV (University of Chicago Press)",
+  "Encyclopaedia Britannica: wildebeest, monarch butterfly, salmon, European eel",
+  "U.S. Forest Service and Monarch Joint Venture: monarch butterfly migration; Reppert & de Roode (2018) Demystifying monarch butterfly migration, Current Biology 28",
+  "Parks Australia: Christmas Island red crab migration (parksaustralia.gov.au)",
+  "Dittman & Quinn (1996) Homing in Pacific salmon: mechanisms and ecological basis, Journal of Experimental Biology 199",
+  "Guinness World Records / Global Flyway Network (2022): bar-tailed godwit 234684, 13,560 km non-stop flight, Alaska to Tasmania"
+ ],
+ "media": [
+  "wildebeest migration",
+  "flock of birds sky",
+  "crocodile river",
+  "monarch butterfly",
+  "butterfly flying",
+  "waterfall salmon",
+  "eel",
+  "atlantic ocean",
+  "night sky",
+  "flock sky",
+  "birds migrating",
+  "flock of birds sky"
+ ],
+ "documentary": {
+  "id": "12-great-migrations",
+  "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+  "short_title": "The Great Migrations",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   1,
+   2,
+   5,
+   6,
+   8
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-01T11:25:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

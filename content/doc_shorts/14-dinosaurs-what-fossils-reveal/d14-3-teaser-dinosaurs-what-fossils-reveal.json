@@ -1,0 +1,88 @@
+{
+ "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
+ "title": "Dinosaurs | Documentary Teaser",
+ "thumbnail_text": [
+  "160 MILLION",
+  "YEARS"
+ ],
+ "beats": [
+  {
+   "text": "For more than one hundred and sixty million years, dinosaurs dominated life on land.",
+   "keyword": "160 MILLION YEARS"
+  },
+  {
+   "text": "Becoming a fossil is extremely rare.",
+   "keyword": "BURIED QUICKLY"
+  },
+  {
+   "text": "Under powerful microscopes, scientists can even see the tiny structures that held pigment in fossil feathers.",
+   "keyword": "THE REAL COLOURS"
+  },
+  {
+   "text": "Sixty six million years ago, an asteroid about ten kilometres wide struck what is now Mexico's Yucatán Peninsula.",
+   "keyword": "180 KM CRATER"
+  },
+  {
+   "text": "This is Dinosaurs.",
+   "keyword": "DINOSAURS"
+  },
+  {
+   "text": "Don't miss the full documentary on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Feathered dinosaurs, caring parents, giants heavier than ten elephants and the asteroid that ended it all.\n\nUnder powerful microscopes, scientists can even see the tiny structures that held pigment in fossil feathers.\n\n#Dinosaurs #Dinosaur #Fossils #FeatheredDinosaurs #Documentary #FactVortex #Shorts",
+ "tags": [
+  "dinosaurs",
+  "dinosaur",
+  "fossils",
+  "feathered dinosaurs",
+  "birds are dinosaurs",
+  "asteroid",
+  "t rex",
+  "paleontology",
+  "chicxulub",
+  "prehistoric",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Natural History Museum (London): dinosaur directory, Megalosaurus, Richard Owen and the naming of Dinosauria (nhm.ac.uk)",
+  "Smithsonian National Museum of Natural History: Deep Time hall, T. rex, sauropods (naturalhistory.si.edu)",
+  "Field Museum (Chicago): SUE the T. rex (fieldmuseum.org)",
+  "Carballido et al. (2017) A new giant titanosaur sheds light on body mass evolution among sauropod dinosaurs, Proceedings of the Royal Society B 284",
+  "Bates & Falkingham (2012) Estimating maximum bite performance in Tyrannosaurus rex using multi-body dynamics, Biology Letters 8",
+  "Chen, Dong & Zhen (1998) An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China, Nature 391; Zhang et al. (2010) Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds, Nature 463"
+ ],
+ "media": [
+  "dinosaur skeleton museum",
+  "badlands",
+  "rock layers",
+  "microscope",
+  "striped tail",
+  "Yucatan coast",
+  "meteor",
+  "nasa:Chicxulub crater",
+  "badlands",
+  "dinosaur skeleton museum"
+ ],
+ "documentary": {
+  "id": "14-dinosaurs-what-fossils-reveal",
+  "title": "Dinosaurs: What the Fossils Really Reveal",
+  "short_title": "Dinosaurs",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   2,
+   6,
+   8
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-05T11:25:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

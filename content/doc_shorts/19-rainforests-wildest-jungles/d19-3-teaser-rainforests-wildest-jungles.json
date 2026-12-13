@@ -1,0 +1,97 @@
+{
+ "id": "d19-3-teaser-rainforests-wildest-jungles",
+ "title": "Rainforest | Documentary Teaser",
+ "thumbnail_text": [
+  "~6% OF",
+  "LAND"
+ ],
+ "beats": [
+  {
+   "text": "Rainforests are hot, wet and alive with sound.",
+   "keyword": "~6% OF LAND"
+  },
+  {
+   "text": "Rainforests cover only about six percent of Earth's land, yet they are home to around half of all the land animals and plants on the planet.",
+   "keyword": "~6% OF LAND"
+  },
+  {
+   "text": "Scientists estimate that the Amazon rainforest releases around twenty billion tonnes of water into the air every day.",
+   "keyword": "20 BILLION"
+  },
+  {
+   "text": "The golden poison frog of Colombia carries enough toxin to kill about ten people.",
+   "keyword": "10 PEOPLE"
+  },
+  {
+   "text": "Rafflesia, the largest single flower in the world, can grow about a metre across.",
+   "keyword": "~1 METRE ACROSS"
+  },
+  {
+   "text": "This is Rainforest.",
+   "keyword": "RAINFOREST"
+  },
+  {
+   "text": "Don't miss the full documentary on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Rivers that flow through the sky, frogs carrying some of the strongest poisons in nature, ants that have farmed for millions of years and an eagle with talons as long as a bear's claws.\n\nScientists estimate that the Amazon rainforest releases around twenty billion tonnes of water into the air every day.\n\n#Rainforest #AmazonRainforest #PoisonDartFrog #Rafflesia #Documentary #FactVortex #Shorts",
+ "tags": [
+  "rainforest",
+  "amazon rainforest",
+  "poison dart frog",
+  "rafflesia",
+  "animals",
+  "jungle",
+  "wildlife",
+  "jaguar",
+  "leafcutter ants",
+  "harpy eagle",
+  "sloth",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "FAO (2020) Global Forest Resources Assessment; Encyclopaedia Britannica: Tropical rainforest; WWF: rainforest biodiversity",
+  "Nobre, A. D. (2014) The Future Climate of Amazonia, scientific assessment report (ARA/INPA); Staal et al. (2018) Forest-rainfall cascades buffer against drought across the Amazon, Nature Climate Change 8",
+  "Smithsonian's National Zoo: Jaguar; Hunt, M. et al. / Christiansen & Wroe (2007) Bite forces and evolutionary adaptations to feeding ecology in carnivores, Ecology 88",
+  "Daly, Myers & Whittaker (1987) Further classification of skin alkaloids from neotropical poison frogs, Toxicon 25; Saporito et al. (2004) Formicine ants: an arthropod source for the pumiliotoxin alkaloids of dendrobatid poison frogs, PNAS 101",
+  "Schultz & Brady (2008) Major evolutionary transitions in ant agriculture, PNAS 105; Hölldobler & Wilson (2011) The Leafcutter Ants: Civilization by Instinct",
+  "The Peregrine Fund: Harpy Eagle (peregrinefund.org); Smithsonian's National Zoo: Harpy Eagle"
+ ],
+ "media": [
+  "rainforest aerial",
+  "jungle canopy",
+  "rainforest aerial",
+  "amazon rainforest",
+  "clouds over forest",
+  "rainforest mist",
+  "amazon rainforest aerial",
+  "yellow frog",
+  "golden poison frog",
+  "Rafflesia arnoldii",
+  "rainforest borneo",
+  "amazon rainforest",
+  "rainforest aerial"
+ ],
+ "documentary": {
+  "id": "19-rainforests-wildest-jungles",
+  "title": "Rainforest: Inside the Wildest Places on Earth",
+  "short_title": "Rainforest",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   0,
+   2,
+   4,
+   9
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-13T08:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

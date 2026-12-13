@@ -1,13 +1,13 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-13T16:57Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-13T17:20Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
 | شورت | 150 | 0 | 0 | 0 | 0 | 0 | 150 |
 | وثائقي | 15 | 0 | 0 | 0 | 0 | 0 | 15 |
-| مقتطف وثائقي | 2 | 0 | 0 | 0 | 0 | 44 | 46 |
-| **المجموع** | 167 | 0 | 0 | 0 | 0 | 44 | 211 |
+| مقتطف وثائقي | 4 | 0 | 0 | 0 | 0 | 44 | 48 |
+| **المجموع** | 169 | 0 | 0 | 0 | 0 | 44 | 213 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
@@ -28,6 +28,7 @@
 | الثلاثاء 15/12 15:40 | 15/12 12:40 | شورت | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 15/12 18:40 | 15/12 15:40 | شورت | 020-pistol-shrimp | This Shrimp's Snap Is Almost as Hot as the Sun | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | مخطط (النص لم يُكتب بعد) | — | — |
+| الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 16/12 03:40 | 16/12 00:40 | شورت | 021-tardigrades-space | This Tiny Animal Survived Outer Space | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 16/12 05:40 | 16/12 02:40 | شورت | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 16/12 07:40 | 16/12 04:40 | شورت | 023-hummingbird-heart | A Hummingbird's Heart Beats 1,200 Times a Minute | نص جاهز (لا ملف بعد) | — | — |
@@ -69,6 +70,7 @@
 | الاثنين 21/12 08:55 | 21/12 05:55 | مقتطف وثائقي | d08-1-moment-volcanoes-earth-on-fire | The Hunga Tonga Volcano in the South Pacific Erupted Underwater | مخطط (النص لم يُكتب بعد) | — | — |
 | الاثنين 21/12 15:40 | 21/12 12:40 | شورت | 055-water-triple-point | Water Can Boil and Freeze Together | نص جاهز (لا ملف بعد) | — | — |
 | الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-fact-volcanoes-earth-on-fire | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago | مخطط (النص لم يُكتب بعد) | — | — |
+| الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
 | الاثنين 21/12 18:40 | 21/12 15:40 | شورت | 056-earth-magnetic-shield | The Earth Has a Hidden Magnetic Shield | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 22/12 03:40 | 22/12 00:40 | شورت | 057-roman-concrete | Ancient Romans Made Remarkable Concrete | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 22/12 05:40 | 22/12 02:40 | شورت | 058-underground-fungal-networks | Some Trees Share Resources Underground | نص جاهز (لا ملف بعد) | — | — |

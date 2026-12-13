@@ -1,5 +1,13 @@
 [
  {
+  "id": "d04-2-fact-savanna-predators",
+  "script": "content/doc_shorts/04-savanna-predators/d04-2-fact-savanna-predators.json",
+  "at": "2026-12-13T14:25:00Z",
+  "doc": "04-savanna-predators",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
   "id": "d04-1-moment-savanna-predators",
   "script": "content/doc_shorts/04-savanna-predators/d04-1-moment-savanna-predators.json",
   "at": "2026-12-13T20:40:00Z",
@@ -16,14 +24,6 @@
   ]
  },
  {
-  "id": "d04-2-fact-savanna-predators",
-  "script": "content/doc_shorts/04-savanna-predators/d04-2-fact-savanna-predators.json",
-  "at": "2026-12-13T14:25:00Z",
-  "doc": "04-savanna-predators",
-  "kind": "fact",
-  "platforms": "youtube,instagram,facebook"
- },
- {
   "id": "d04-3-teaser-savanna-predators",
   "script": "content/doc_shorts/04-savanna-predators/d04-3-teaser-savanna-predators.json",
   "at": "2026-12-14T08:30:00Z",
@@ -38,5 +38,349 @@
     "from": "instagram,facebook"
    }
   ]
+ },
+ {
+  "id": "d05-1-moment-planets-real-footage",
+  "script": "content/doc_shorts/05-planets-real-footage/d05-1-moment-planets-real-footage.json",
+  "at": "2026-12-15T06:10:00Z",
+  "doc": "05-planets-real-footage",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d05-2-teaser-planets-real-footage",
+  "script": "content/doc_shorts/05-planets-real-footage/d05-2-teaser-planets-real-footage.json",
+  "at": "2026-12-15T18:10:00Z",
+  "doc": "05-planets-real-footage",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d06-1-moment-ocean-apex-predators",
+  "script": "content/doc_shorts/06-ocean-apex-predators/d06-1-moment-ocean-apex-predators.json",
+  "at": "2026-12-17T05:55:00Z",
+  "doc": "06-ocean-apex-predators",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d06-2-fact-ocean-apex-predators",
+  "script": "content/doc_shorts/06-ocean-apex-predators/d06-2-fact-ocean-apex-predators.json",
+  "at": "2026-12-17T14:10:00Z",
+  "doc": "06-ocean-apex-predators",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d06-3-teaser-ocean-apex-predators",
+  "script": "content/doc_shorts/06-ocean-apex-predators/d06-3-teaser-ocean-apex-predators.json",
+  "at": "2026-12-18T08:10:00Z",
+  "doc": "06-ocean-apex-predators",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d07-1-moment-arctic-survivors",
+  "script": "content/doc_shorts/07-arctic-survivors/d07-1-moment-arctic-survivors.json",
+  "at": "2026-12-19T06:10:00Z",
+  "doc": "07-arctic-survivors",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d07-2-fact-arctic-survivors",
+  "script": "content/doc_shorts/07-arctic-survivors/d07-2-fact-arctic-survivors.json",
+  "at": "2026-12-19T18:10:00Z",
+  "doc": "07-arctic-survivors",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d07-3-teaser-arctic-survivors",
+  "script": "content/doc_shorts/07-arctic-survivors/d07-3-teaser-arctic-survivors.json",
+  "at": "2026-12-20T11:25:00Z",
+  "doc": "07-arctic-survivors",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d08-1-moment-volcanoes-earth-on-fire",
+  "script": "content/doc_shorts/08-volcanoes-earth-on-fire/d08-1-moment-volcanoes-earth-on-fire.json",
+  "at": "2026-12-21T05:55:00Z",
+  "doc": "08-volcanoes-earth-on-fire",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d08-2-teaser-volcanoes-earth-on-fire",
+  "script": "content/doc_shorts/08-volcanoes-earth-on-fire/d08-2-teaser-volcanoes-earth-on-fire.json",
+  "at": "2026-12-21T14:10:00Z",
+  "doc": "08-volcanoes-earth-on-fire",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
+  "script": "content/doc_shorts/10-coral-reefs-cities-under-the-sea/d10-1-moment-coral-reefs-cities-under-the-sea.json",
+  "at": "2026-12-23T06:10:00Z",
+  "doc": "10-coral-reefs-cities-under-the-sea",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d10-2-fact-coral-reefs-cities-under-the-sea",
+  "script": "content/doc_shorts/10-coral-reefs-cities-under-the-sea/d10-2-fact-coral-reefs-cities-under-the-sea.json",
+  "at": "2026-12-23T18:10:00Z",
+  "doc": "10-coral-reefs-cities-under-the-sea",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
+  "script": "content/doc_shorts/10-coral-reefs-cities-under-the-sea/d10-3-teaser-coral-reefs-cities-under-the-sea.json",
+  "at": "2026-12-24T11:25:00Z",
+  "doc": "10-coral-reefs-cities-under-the-sea",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d09-1-moment-masters-of-disguise",
+  "script": "content/doc_shorts/09-masters-of-disguise/d09-1-moment-masters-of-disguise.json",
+  "at": "2026-12-25T05:55:00Z",
+  "doc": "09-masters-of-disguise",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d09-2-fact-masters-of-disguise",
+  "script": "content/doc_shorts/09-masters-of-disguise/d09-2-fact-masters-of-disguise.json",
+  "at": "2026-12-25T14:10:00Z",
+  "doc": "09-masters-of-disguise",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d09-3-teaser-masters-of-disguise",
+  "script": "content/doc_shorts/09-masters-of-disguise/d09-3-teaser-masters-of-disguise.json",
+  "at": "2026-12-26T08:10:00Z",
+  "doc": "09-masters-of-disguise",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d11-1-moment-wild-weather",
+  "script": "content/doc_shorts/11-wild-weather/d11-1-moment-wild-weather.json",
+  "at": "2026-12-27T06:10:00Z",
+  "doc": "11-wild-weather",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d11-2-fact-wild-weather",
+  "script": "content/doc_shorts/11-wild-weather/d11-2-fact-wild-weather.json",
+  "at": "2026-12-27T18:10:00Z",
+  "doc": "11-wild-weather",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d11-3-teaser-wild-weather",
+  "script": "content/doc_shorts/11-wild-weather/d11-3-teaser-wild-weather.json",
+  "at": "2026-12-28T11:25:00Z",
+  "doc": "11-wild-weather",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d13-1-moment-the-moon",
+  "script": "content/doc_shorts/13-the-moon/d13-1-moment-the-moon.json",
+  "at": "2026-12-29T05:55:00Z",
+  "doc": "13-the-moon",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d13-2-fact-the-moon",
+  "script": "content/doc_shorts/13-the-moon/d13-2-fact-the-moon.json",
+  "at": "2026-12-29T14:10:00Z",
+  "doc": "13-the-moon",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d13-3-teaser-the-moon",
+  "script": "content/doc_shorts/13-the-moon/d13-3-teaser-the-moon.json",
+  "at": "2026-12-30T08:10:00Z",
+  "doc": "13-the-moon",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d12-1-moment-great-migrations",
+  "script": "content/doc_shorts/12-great-migrations/d12-1-moment-great-migrations.json",
+  "at": "2026-12-31T06:10:00Z",
+  "doc": "12-great-migrations",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d12-2-fact-great-migrations",
+  "script": "content/doc_shorts/12-great-migrations/d12-2-fact-great-migrations.json",
+  "at": "2026-12-31T18:10:00Z",
+  "doc": "12-great-migrations",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d12-3-teaser-great-migrations",
+  "script": "content/doc_shorts/12-great-migrations/d12-3-teaser-great-migrations.json",
+  "at": "2027-01-01T11:25:00Z",
+  "doc": "12-great-migrations",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d15-1-moment-human-body-incredible-machine",
+  "script": "content/doc_shorts/15-human-body-incredible-machine/d15-1-moment-human-body-incredible-machine.json",
+  "at": "2027-01-02T05:55:00Z",
+  "doc": "15-human-body-incredible-machine",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d15-2-fact-human-body-incredible-machine",
+  "script": "content/doc_shorts/15-human-body-incredible-machine/d15-2-fact-human-body-incredible-machine.json",
+  "at": "2027-01-02T14:10:00Z",
+  "doc": "15-human-body-incredible-machine",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d15-3-teaser-human-body-incredible-machine",
+  "script": "content/doc_shorts/15-human-body-incredible-machine/d15-3-teaser-human-body-incredible-machine.json",
+  "at": "2027-01-03T08:10:00Z",
+  "doc": "15-human-body-incredible-machine",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
+  "script": "content/doc_shorts/14-dinosaurs-what-fossils-reveal/d14-1-moment-dinosaurs-what-fossils-reveal.json",
+  "at": "2027-01-04T06:10:00Z",
+  "doc": "14-dinosaurs-what-fossils-reveal",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d14-2-fact-dinosaurs-what-fossils-reveal",
+  "script": "content/doc_shorts/14-dinosaurs-what-fossils-reveal/d14-2-fact-dinosaurs-what-fossils-reveal.json",
+  "at": "2027-01-04T18:10:00Z",
+  "doc": "14-dinosaurs-what-fossils-reveal",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
+  "script": "content/doc_shorts/14-dinosaurs-what-fossils-reveal/d14-3-teaser-dinosaurs-what-fossils-reveal.json",
+  "at": "2027-01-05T11:25:00Z",
+  "doc": "14-dinosaurs-what-fossils-reveal",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d16-1-moment-strange-science",
+  "script": "content/doc_shorts/16-strange-science/d16-1-moment-strange-science.json",
+  "at": "2027-01-06T05:55:00Z",
+  "doc": "16-strange-science",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d16-2-fact-strange-science",
+  "script": "content/doc_shorts/16-strange-science/d16-2-fact-strange-science.json",
+  "at": "2027-01-06T14:10:00Z",
+  "doc": "16-strange-science",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d16-3-teaser-strange-science",
+  "script": "content/doc_shorts/16-strange-science/d16-3-teaser-strange-science.json",
+  "at": "2027-01-07T08:10:00Z",
+  "doc": "16-strange-science",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d17-1-moment-scientific-mysteries",
+  "script": "content/doc_shorts/17-scientific-mysteries/d17-1-moment-scientific-mysteries.json",
+  "at": "2027-01-08T06:10:00Z",
+  "doc": "17-scientific-mysteries",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d17-2-fact-scientific-mysteries",
+  "script": "content/doc_shorts/17-scientific-mysteries/d17-2-fact-scientific-mysteries.json",
+  "at": "2027-01-08T18:10:00Z",
+  "doc": "17-scientific-mysteries",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d17-3-teaser-scientific-mysteries",
+  "script": "content/doc_shorts/17-scientific-mysteries/d17-3-teaser-scientific-mysteries.json",
+  "at": "2027-01-09T11:25:00Z",
+  "doc": "17-scientific-mysteries",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d18-1-moment-scientific-discoveries",
+  "script": "content/doc_shorts/18-scientific-discoveries/d18-1-moment-scientific-discoveries.json",
+  "at": "2027-01-10T05:55:00Z",
+  "doc": "18-scientific-discoveries",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d18-2-fact-scientific-discoveries",
+  "script": "content/doc_shorts/18-scientific-discoveries/d18-2-fact-scientific-discoveries.json",
+  "at": "2027-01-10T14:10:00Z",
+  "doc": "18-scientific-discoveries",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d18-3-teaser-scientific-discoveries",
+  "script": "content/doc_shorts/18-scientific-discoveries/d18-3-teaser-scientific-discoveries.json",
+  "at": "2027-01-11T08:10:00Z",
+  "doc": "18-scientific-discoveries",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d19-1-moment-rainforests-wildest-jungles",
+  "script": "content/doc_shorts/19-rainforests-wildest-jungles/d19-1-moment-rainforests-wildest-jungles.json",
+  "at": "2027-01-12T05:55:00Z",
+  "doc": "19-rainforests-wildest-jungles",
+  "kind": "moment",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d19-2-fact-rainforests-wildest-jungles",
+  "script": "content/doc_shorts/19-rainforests-wildest-jungles/d19-2-fact-rainforests-wildest-jungles.json",
+  "at": "2027-01-12T14:10:00Z",
+  "doc": "19-rainforests-wildest-jungles",
+  "kind": "fact",
+  "platforms": "youtube,instagram,facebook"
+ },
+ {
+  "id": "d19-3-teaser-rainforests-wildest-jungles",
+  "script": "content/doc_shorts/19-rainforests-wildest-jungles/d19-3-teaser-rainforests-wildest-jungles.json",
+  "at": "2027-01-13T08:10:00Z",
+  "doc": "19-rainforests-wildest-jungles",
+  "kind": "teaser",
+  "platforms": "youtube,instagram,facebook"
  }
 ]

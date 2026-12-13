@@ -1,0 +1,95 @@
+{
+ "id": "d13-3-teaser-the-moon",
+ "title": "The Moon | Documentary Teaser",
+ "thumbnail_text": [
+  "OUR COMPANION",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "For as long as humans have looked up, the Moon has been there.",
+   "keyword": "OUR COMPANION"
+  },
+  {
+   "text": "Tidal locking is common in our solar system.",
+   "keyword": "THE SOLAR SYSTEM"
+  },
+  {
+   "text": "The dark patches that make the face of the man in the Moon are plains of ancient lava.",
+   "keyword": "SEAS OF LAVA"
+  },
+  {
+   "text": "During a total lunar eclipse, Earth passes directly between the Sun and the Moon.",
+   "keyword": "BLOOD MOON"
+  },
+  {
+   "text": "For a long time, scientists believed the Moon was bone dry.",
+   "keyword": "BONE DRY?"
+  },
+  {
+   "text": "This is The Moon.",
+   "keyword": "THE MOON"
+  },
+  {
+   "text": "Watch the complete film on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "How did the Moon form? Why do we always see the same side? What did the Apollo astronauts find, and why are nations racing back to its south pole? This documentary uses real NASA images and footage to reveal the secrets of the world closest to our own.\n\nFor a long time, scientists believed the Moon was bone dry.\n\n#Moon #TheMoon #Lunar #FarSideOfTheMoon #Documentary #FactVortex #Shorts",
+ "tags": [
+  "moon",
+  "the moon",
+  "lunar",
+  "far side of the moon",
+  "apollo",
+  "apollo 11",
+  "nasa",
+  "space",
+  "astronomy",
+  "artemis",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Moon facts, formation, temperature, water, moonquakes (science.nasa.gov/moon)",
+  "NASA: Apollo program, Apollo 11 mission overview, lunar sample collection (nasa.gov)",
+  "Canup & Asphaug (2001) Origin of the Moon in a giant impact near the end of the Earth's formation, Nature 412",
+  "NASA Lunar Reconnaissance Orbiter (LRO) and LCROSS (2009) water ice results; Colaprete et al. (2010) Detection of water in the LCROSS ejecta plume, Science 330",
+  "Honniball et al. (2021) Molecular water detected on the sunlit Moon by SOFIA, Nature Astronomy 5",
+  "Luna 3 (1959) first images of the lunar far side; CNSA Chang'e 4 (2019) first far-side landing; Chang'e 6 (2024) first far-side sample return"
+ ],
+ "media": [
+  "full moon",
+  "nasa:full Moon",
+  "nasa:Europa",
+  "nasa:lunar maria",
+  "full moon close",
+  "nasa:Sea of Tranquility",
+  "lunar eclipse",
+  "nasa:lunar eclipse",
+  "nasa:Moon",
+  "nasa:Lunar Reconnaissance Orbiter",
+  "moon rising",
+  "nasa:full Moon"
+ ],
+ "documentary": {
+  "id": "13-the-moon",
+  "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+  "short_title": "The Moon",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   2,
+   3,
+   6,
+   7
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-30T08:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

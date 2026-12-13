@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T16:57Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T17:20Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | doc-short | Planned | 44 |
-| doc-short | Script Ready | 2 |
+| doc-short | Script Ready | 4 |
 | documentary | Script Ready | 15 |
 | short | Script Ready | 150 |
 
@@ -22,7 +22,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 |---|---|---|---|---|---|---|---|---|
 | short | 150 | 0 | 0 | 0 | 0 | 0 | 0 | 150 |
 | documentary | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
-| doc-short | 2 | 0 | 0 | 0 | 0 | 44 | 0 | 46 |
+| doc-short | 4 | 0 | 0 | 0 | 0 | 44 | 0 | 48 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -30,8 +30,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 54
 - Strange Science Facts: 30
-- Space and Astronomy: 28
-- Extreme Nature: 21
+- Space and Astronomy: 29
+- Extreme Nature: 22
 - Human Body: 19
 - Ocean and Deep Sea: 19
 - Dinosaurs: 13
@@ -41,7 +41,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Resources (free limits)
 
-- 196 Shorts + 15 documentaries ≈ 73.2 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
+- 198 Shorts + 15 documentaries ≈ 73.7 runner hours, ≈ 11.9 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
@@ -67,6 +67,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 15 Dec | 15:40 | 12:40 | Short | A Blue Whale's Heart Is the Size of a Car | Script Ready | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 18:40 | 15:40 | Short | This Shrimp's Snap Is Almost as Hot as the Sun | Script Ready | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 21:10 | 18:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Planned | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 21:10 | 18:10 | Doc Short | A Journey Through the Solar System in Real NASA Images – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 03:40 | 00:40 | Short | This Tiny Animal Survived Outer Space | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 05:40 | 02:40 | Short | Half Your Oxygen Comes From the Ocean | Script Ready | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 07:40 | 04:40 | Short | A Hummingbird's Heart Beats 1,200 Times a Minute | Script Ready | YouTube, Instagram, Facebook |
@@ -108,6 +109,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 21 Dec | 08:55 | 05:55 | Doc Short | The Hunga Tonga Volcano in the South Pacific Erupted Underwater (moment) | Planned | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 15:40 | 12:40 | Short | Water Can Boil and Freeze Together | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago (fact) | Planned | YouTube, Instagram, Facebook |
+| Mon 21 Dec | 17:10 | 14:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 18:40 | 15:40 | Short | The Earth Has a Hidden Magnetic Shield | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 03:40 | 00:40 | Short | Ancient Romans Made Remarkable Concrete | Script Ready | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 05:40 | 02:40 | Short | Some Trees Share Resources Underground | Script Ready | YouTube, Instagram, Facebook |

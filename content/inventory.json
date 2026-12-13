@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:57Z",
+ "generated": "2026-12-13T17:20Z",
  "days": 30,
  "items": [
   {
@@ -155,6 +155,17 @@
    "status": "Planned",
    "doc": "05-planets-real-footage",
    "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-15T18:10:00Z",
+   "kind": "doc-short",
+   "id": "d05-2-teaser-planets-real-footage",
+   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+   "category": "Space and Astronomy",
+   "status": "Script Ready",
+   "doc": "05-planets-real-footage",
+   "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
@@ -577,6 +588,17 @@
    "status": "Planned",
    "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "fact",
+   "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2026-12-21T14:10:00Z",
+   "kind": "doc-short",
+   "id": "d08-2-teaser-volcanoes-earth-on-fire",
+   "title": "Earth on Fire | Documentary Teaser",
+   "category": "Extreme Nature",
+   "status": "Script Ready",
+   "doc": "08-volcanoes-earth-on-fire",
+   "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
   },
   {
@@ -2197,24 +2219,24 @@
     "to prepare": 15
    },
    "doc-short": {
-    "script ready": 2,
+    "script ready": 4,
     "video produced": 0,
     "passed review": 0,
     "scheduled": 0,
     "published": 0,
     "planned only": 44,
     "missing": 0,
-    "to prepare": 46
+    "to prepare": 48
    }
   },
   "slots": {
-   "doc-short": 46,
+   "doc-short": 48,
    "short": 150,
    "documentary": 15
   },
   "status": {
    "doc-short: Planned": 44,
-   "doc-short: Script Ready": 2,
+   "doc-short: Script Ready": 4,
    "documentary: Script Ready": 15,
    "short: Script Ready": 150
   },
@@ -2226,8 +2248,8 @@
   "categories": {
    "Wildlife and Animals": 54,
    "Strange Science Facts": 30,
-   "Space and Astronomy": 28,
-   "Extreme Nature": 21,
+   "Space and Astronomy": 29,
+   "Extreme Nature": 22,
    "Human Body": 19,
    "Ocean and Deep Sea": 19,
    "Dinosaurs": 13,
@@ -2237,10 +2259,10 @@
   }
  },
  "resources": {
-  "shorts": 196,
+  "shorts": 198,
   "documentaries": 15,
-  "runner_hours": 73.2,
-  "artifact_gb": 11.8,
+  "runner_hours": 73.7,
+  "artifact_gb": 11.9,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",

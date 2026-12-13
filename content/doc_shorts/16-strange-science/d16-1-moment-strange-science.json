@@ -1,0 +1,87 @@
+{
+ "id": "d16-1-moment-strange-science",
+ "title": "Soil Bacteria Make the Smell of Rain on Purpose",
+ "thumbnail_text": [
+  "INVITATION",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Soil bacteria make the smell of rain on purpose.",
+   "keyword": "INVITATION"
+  },
+  {
+   "text": "In 2020, scientists found that geosmin attracts tiny animals called springtails.",
+   "keyword": ""
+  },
+  {
+   "text": "They eat the bacteria and carry their spores away, helping them spread.",
+   "keyword": ""
+  },
+  {
+   "text": "The smell of rain may be a dinner invitation.",
+   "keyword": ""
+  },
+  {
+   "text": "When raindrops hit dry ground, they trap tiny pockets of air that rise and burst like bubbles in a glass of champagne, flinging scent and particles into the air.",
+   "keyword": "LIKE CHAMPAGNE"
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Soil bacteria make the smell of rain on purpose. A scene from our documentary Strange Science.\n\nIn 2020, scientists found that geosmin attracts tiny animals called springtails.\n\n#ScienceFacts #StrangeScience #NaturalPhenomena #Petrichor #Documentary #FactVortex #Shorts",
+ "tags": [
+  "science facts",
+  "strange science",
+  "natural phenomena",
+  "petrichor",
+  "bioluminescence",
+  "fireflies",
+  "murmuration",
+  "singing sand dunes",
+  "sailing stones",
+  "blood falls",
+  "lake natron",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Bear & Thomas (1964) Nature of argillaceous odour, Nature 201; Joung & Buie (2015) Aerosol generation by raindrop impact on soil, Nature Communications 6",
+  "Becher et al. (2020) Developmentally regulated volatiles geosmin and 2-methylisoborneol attract a soil arthropod to Streptomyces bacteria, Nature Microbiology 5",
+  "Martini & Haddock (2017) Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait, Scientific Reports 7",
+  "U.S. National Park Service: Synchronous fireflies, Great Smoky Mountains National Park (nps.gov/grsm)",
+  "Ballerini et al. (2008) Interaction ruling animal collective behavior depends on topological rather than metric distance, PNAS 105; Cavagna et al. (2010) Scale-free correlations in starling flocks, PNAS 107",
+  "Andreotti (2004) The song of dunes as a wave-particle mode locking, Physical Review Letters 93; Vriend et al. (2007) Solving the mystery of booming sand dunes, Geophysical Research Letters 34"
+ ],
+ "media": [
+  "springtail",
+  "soil macro",
+  "springtail",
+  "springtail",
+  "insects soil",
+  "insects soil",
+  "raindrop slow motion",
+  "bubbles",
+  "rain splash",
+  "springtail"
+ ],
+ "documentary": {
+  "id": "16-strange-science",
+  "title": "Strange Science: Nature's Weirdest Phenomena Explained",
+  "short_title": "Strange Science",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   1
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-06T05:55:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "d09-1-moment-masters-of-disguise",
+ "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
+ "thumbnail_text": [
+  "A FLOWER",
+  "THAT EATS"
+ ],
+ "beats": [
+  {
+   "text": "The orchid mantis of Southeast Asia looks like a pink and white flower.",
+   "keyword": "A FLOWER THAT EATS"
+  },
+  {
+   "text": "In experiments, it attracted more pollinating insects than real flowers did.",
+   "keyword": ""
+  },
+  {
+   "text": "The visitors that came closest became its meal.",
+   "keyword": ""
+  },
+  {
+   "text": "Leaf insects are flat and green, with veins and even brown edges that look like bite marks.",
+   "keyword": "A PERFECT"
+  },
+  {
+   "text": "The dead leaf butterfly of Asia is brightly coloured on top, but when it closes its wings, it looks exactly like a dry, brown leaf.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "The orchid mantis of Southeast Asia looks like a pink and white flower. A scene from our documentary Masters of Disguise.\n\nIn experiments, it attracted more pollinating insects than real flowers did.\n\n#StickInsect #LeafInsect #OrchidMantis #Camouflage #Documentary #FactVortex #Shorts",
+ "tags": [
+  "stick insect",
+  "leaf insect",
+  "orchid mantis",
+  "camouflage",
+  "animal camouflage",
+  "chameleon",
+  "cuttlefish",
+  "octopus",
+  "glass frog",
+  "flounder",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Stevens & Merilaita (2009) Animal camouflage: current issues and new perspectives, Philosophical Transactions of the Royal Society B 364",
+  "Teyssier et al. (2015) Photonic crystals cause active colour change in chameleons, Nature Communications 6",
+  "Hanlon (2007) Cephalopod dynamic camouflage, Current Biology 17; Marshall & Messenger (1996) Colour-blind camouflage, Nature 382",
+  "Norman, Finn & Tregenza (2001) Dynamic mimicry in an Indo-Malayan octopus, Proceedings of the Royal Society B 268",
+  "O'Hanlon et al. (2014) Pollinator deception in the orchid mantis, The American Naturalist 183",
+  "Caro et al. (2019) Benefits of zebra stripes: behaviour of tabanid flies around zebras and horses, PLoS ONE 14"
+ ],
+ "media": [
+  "orchid mantis",
+  "orchid mantis",
+  "orchid mantis",
+  "praying mantis",
+  "praying mantis",
+  "butterfly wings closed",
+  "dead leaf butterfly",
+  "leaf insect",
+  "butterfly wings closed",
+  "dead leaf butterfly",
+  "leaf insect",
+  "orchid mantis"
+ ],
+ "documentary": {
+  "id": "09-masters-of-disguise",
+  "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+  "short_title": "Masters of Disguise",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   4
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-25T05:55:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

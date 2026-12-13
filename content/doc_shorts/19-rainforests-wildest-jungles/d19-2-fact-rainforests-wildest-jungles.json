@@ -1,0 +1,83 @@
+{
+ "id": "d19-2-fact-rainforests-wildest-jungles",
+ "title": "A Rainforest Is Built in Layers",
+ "thumbnail_text": [
+  "60+ METRES",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "A rainforest is built in layers.",
+   "keyword": "60+ METRES"
+  },
+  {
+   "text": "The tallest trees, called emergents, break through the top of the forest, some reaching more than sixty metres high.",
+   "keyword": ""
+  },
+  {
+   "text": "Below them lies the canopy, a dense green roof where most of the forest's life is found.",
+   "keyword": "LIFE IN THE CANOPY"
+  },
+  {
+   "text": "Many animals here are born, feed and die without ever touching the ground.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "A rainforest is built in layers. Here is what scientists found.\n\nThe tallest trees, called emergents, break through the top of the forest, some reaching more than sixty metres high.\n\n#Rainforest #AmazonRainforest #Animals #Jungle #Documentary #FactVortex #Shorts",
+ "tags": [
+  "rainforest",
+  "amazon rainforest",
+  "animals",
+  "jungle",
+  "wildlife",
+  "jaguar",
+  "poison dart frog",
+  "leafcutter ants",
+  "harpy eagle",
+  "sloth",
+  "rafflesia",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "FAO (2020) Global Forest Resources Assessment; Encyclopaedia Britannica: Tropical rainforest; WWF: rainforest biodiversity",
+  "Nobre, A. D. (2014) The Future Climate of Amazonia, scientific assessment report (ARA/INPA); Staal et al. (2018) Forest-rainfall cascades buffer against drought across the Amazon, Nature Climate Change 8",
+  "Smithsonian's National Zoo: Jaguar; Hunt, M. et al. / Christiansen & Wroe (2007) Bite forces and evolutionary adaptations to feeding ecology in carnivores, Ecology 88",
+  "Daly, Myers & Whittaker (1987) Further classification of skin alkaloids from neotropical poison frogs, Toxicon 25; Saporito et al. (2004) Formicine ants: an arthropod source for the pumiliotoxin alkaloids of dendrobatid poison frogs, PNAS 101",
+  "Schultz & Brady (2008) Major evolutionary transitions in ant agriculture, PNAS 105; Hölldobler & Wilson (2011) The Leafcutter Ants: Civilization by Instinct",
+  "The Peregrine Fund: Harpy Eagle (peregrinefund.org); Smithsonian's National Zoo: Harpy Eagle"
+ ],
+ "media": [
+  "emergent tree",
+  "tall rainforest trees",
+  "emergent tree",
+  "rainforest aerial",
+  "monkeys canopy",
+  "rainforest canopy",
+  "canopy birds",
+  "monkeys canopy",
+  "rainforest canopy",
+  "emergent tree"
+ ],
+ "documentary": {
+  "id": "19-rainforests-wildest-jungles",
+  "title": "Rainforest: Inside the Wildest Places on Earth",
+  "short_title": "Rainforest",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   1
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-12T14:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

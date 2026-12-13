@@ -1,0 +1,82 @@
+{
+ "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
+ "title": "Not Every Dinosaur Was Huge",
+ "thumbnail_text": [
+  "FOUR WINGS",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Not every dinosaur was huge.",
+   "keyword": "FOUR WINGS"
+  },
+  {
+   "text": "Microraptor was about the size of a crow, with feathered wings on both its arms and its legs.",
+   "keyword": ""
+  },
+  {
+   "text": "And Spinosaurus, a giant predator with a tall sail on its back, may have spent much of its life in rivers hunting fish.",
+   "keyword": "A RIVER MONSTER"
+  },
+  {
+   "text": "Fossils of its paddle-like tail suggest it swam, though scientists still debate how well.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Not every dinosaur was huge. A scene from our documentary Dinosaurs.\n\nFossils of its paddle-like tail suggest it swam, though scientists still debate how well.\n\n#Dinosaurs #Dinosaur #Fossils #FeatheredDinosaurs #Documentary #FactVortex #Shorts",
+ "tags": [
+  "dinosaurs",
+  "dinosaur",
+  "fossils",
+  "feathered dinosaurs",
+  "birds are dinosaurs",
+  "t rex",
+  "paleontology",
+  "asteroid",
+  "chicxulub",
+  "prehistoric",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Natural History Museum (London): dinosaur directory, Megalosaurus, Richard Owen and the naming of Dinosauria (nhm.ac.uk)",
+  "Smithsonian National Museum of Natural History: Deep Time hall, T. rex, sauropods (naturalhistory.si.edu)",
+  "Field Museum (Chicago): SUE the T. rex (fieldmuseum.org)",
+  "Carballido et al. (2017) A new giant titanosaur sheds light on body mass evolution among sauropod dinosaurs, Proceedings of the Royal Society B 284",
+  "Bates & Falkingham (2012) Estimating maximum bite performance in Tyrannosaurus rex using multi-body dynamics, Biology Letters 8",
+  "Chen, Dong & Zhen (1998) An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China, Nature 391; Zhang et al. (2010) Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds, Nature 463"
+ ],
+ "media": [
+  "Microraptor fossil",
+  "crow flying",
+  "Microraptor fossil",
+  "feathers",
+  "river fish",
+  "Spinosaurus skeleton",
+  "spinosaurus museum",
+  "river fish",
+  "Spinosaurus skeleton",
+  "Microraptor fossil"
+ ],
+ "documentary": {
+  "id": "14-dinosaurs-what-fossils-reveal",
+  "title": "Dinosaurs: What the Fossils Really Reveal",
+  "short_title": "Dinosaurs",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   5
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-04T06:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

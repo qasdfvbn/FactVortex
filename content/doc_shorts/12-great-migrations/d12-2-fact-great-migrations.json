@@ -1,0 +1,82 @@
+{
+ "id": "d12-2-fact-great-migrations",
+ "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red",
+ "thumbnail_text": [
+  "TENS OF",
+  "MILLIONS"
+ ],
+ "beats": [
+  {
+   "text": "On Christmas Island in the Indian Ocean, the forest floor turns red.",
+   "keyword": "TENS OF MILLIONS"
+  },
+  {
+   "text": "When the wet season begins, tens of millions of red crabs leave the forest and march towards the sea.",
+   "keyword": ""
+  },
+  {
+   "text": "They cross roads, gardens and cliffs.",
+   "keyword": "CRAB BRIDGES"
+  },
+  {
+   "text": "Islanders close roads, and special tunnels and bridges have been built so the crabs can pass safely.",
+   "keyword": ""
+  },
+  {
+   "text": "Think that's incredible? Watch the full documentary.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "On Christmas Island in the Indian Ocean, the forest floor turns red. Here is what scientists found.\n\nWhen the wet season begins, tens of millions of red crabs leave the forest and march towards the sea.\n\n#RedCrabs #AnimalMigration #Migration #Wildebeest #Documentary #FactVortex #Shorts",
+ "tags": [
+  "red crabs",
+  "animal migration",
+  "migration",
+  "wildebeest",
+  "serengeti",
+  "monarch butterfly",
+  "salmon",
+  "humpback whale",
+  "bar-tailed godwit",
+  "wildlife",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Tanzania National Parks / Serengeti Wildebeest Migration; Hopcraft et al. (2015) Why are wildebeest the most abundant herbivore in the Serengeti ecosystem?, Serengeti IV (University of Chicago Press)",
+  "Encyclopaedia Britannica: wildebeest, monarch butterfly, salmon, European eel",
+  "U.S. Forest Service and Monarch Joint Venture: monarch butterfly migration; Reppert & de Roode (2018) Demystifying monarch butterfly migration, Current Biology 28",
+  "Parks Australia: Christmas Island red crab migration (parksaustralia.gov.au)",
+  "Dittman & Quinn (1996) Homing in Pacific salmon: mechanisms and ecological basis, Journal of Experimental Biology 199",
+  "Guinness World Records / Global Flyway Network (2022): bar-tailed godwit 234684, 13,560 km non-stop flight, Alaska to Tasmania"
+ ],
+ "media": [
+  "red crabs",
+  "crabs walking",
+  "crabs walking",
+  "Christmas Island red crab",
+  "red crabs",
+  "red crab",
+  "crabs road",
+  "red crab",
+  "red crab bridge",
+  "red crabs"
+ ],
+ "documentary": {
+  "id": "12-great-migrations",
+  "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+  "short_title": "The Great Migrations",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   4
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-31T18:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

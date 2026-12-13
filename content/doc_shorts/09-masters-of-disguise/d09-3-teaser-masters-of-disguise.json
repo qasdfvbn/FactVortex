@@ -1,0 +1,98 @@
+{
+ "id": "d09-3-teaser-masters-of-disguise",
+ "title": "Masters of Disguise | Documentary Teaser",
+ "thumbnail_text": [
+  "NOW YOU",
+  "SEE ME"
+ ],
+ "beats": [
+  {
+   "text": "In nature, being seen can mean being eaten.",
+   "keyword": "NOW YOU SEE ME"
+  },
+  {
+   "text": "On land, the tawny frogmouth of Australia does the same in the trees.",
+   "keyword": "A BROKEN BRANCH"
+  },
+  {
+   "text": "Cuttlefish appear to be colour-blind.",
+   "keyword": "MASTERS OF COLOUR"
+  },
+  {
+   "text": "Many stick insects can even reproduce without males, laying eggs that hatch into daughters.",
+   "keyword": "EGGS LIKE SEEDS"
+  },
+  {
+   "text": "Some butterflies and moths carry eyespots on their wings.",
+   "keyword": "FLASHING EYES"
+  },
+  {
+   "text": "The ultimate disguise is to be almost invisible.",
+   "keyword": "SEE-THROUGH SKIN"
+  },
+  {
+   "text": "This is Masters of Disguise.",
+   "keyword": "NOW ON FACT VORTEX"
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Colour-changing cuttlefish, insects that look exactly like sticks and leaves, frogs you can see straight through.\n\nOn land, the tawny frogmouth of Australia does the same in the trees.\n\n#Cuttlefish #StickInsect #LeafInsect #GlassFrog #Documentary #FactVortex #Shorts",
+ "tags": [
+  "cuttlefish",
+  "stick insect",
+  "leaf insect",
+  "glass frog",
+  "camouflage",
+  "animal camouflage",
+  "chameleon",
+  "octopus",
+  "orchid mantis",
+  "flounder",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Stevens & Merilaita (2009) Animal camouflage: current issues and new perspectives, Philosophical Transactions of the Royal Society B 364",
+  "Teyssier et al. (2015) Photonic crystals cause active colour change in chameleons, Nature Communications 6",
+  "Hanlon (2007) Cephalopod dynamic camouflage, Current Biology 17; Marshall & Messenger (1996) Colour-blind camouflage, Nature 382",
+  "Norman, Finn & Tregenza (2001) Dynamic mimicry in an Indo-Malayan octopus, Proceedings of the Royal Society B 268",
+  "O'Hanlon et al. (2014) Pollinator deception in the orchid mantis, The American Naturalist 183",
+  "Caro et al. (2019) Benefits of zebra stripes: behaviour of tabanid flies around zebras and horses, PLoS ONE 14"
+ ],
+ "media": [
+  "chameleon",
+  "tawny frogmouth",
+  "tawny frogmouth",
+  "cuttlefish eye",
+  "ants carrying seeds",
+  "stick insect eggs",
+  "peacock butterfly",
+  "glass frog",
+  "stick insect",
+  "chameleon"
+ ],
+ "documentary": {
+  "id": "09-masters-of-disguise",
+  "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+  "short_title": "Masters of Disguise",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   1,
+   2,
+   4,
+   6,
+   7
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-26T08:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "d05-1-moment-planets-real-footage",
+ "title": "Our Moon Is the Only Other World Humans Have Walked on",
+ "thumbnail_text": [
+  "12 PEOPLE",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Our Moon is the only other world humans have walked on.",
+   "keyword": "12 PEOPLE"
+  },
+  {
+   "text": "Twelve astronauts explored its surface during the Apollo missions between 1969 and 1972.",
+   "keyword": ""
+  },
+  {
+   "text": "The Moon spins exactly once for every trip around the Earth, so it always shows us the same face.",
+   "keyword": "ALWAYS THE"
+  },
+  {
+   "text": "Its gravity pulls on our oceans, raising the tides that rise and fall along every coastline.",
+   "keyword": ""
+  },
+  {
+   "text": "The full adventure awaits on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Our Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\nTwelve astronauts explored its surface during the Apollo missions between 1969 and 1972.\n\n#SolarSystem #Planets #SpaceDocumentary #Nasa #Documentary #FactVortex #Shorts",
+ "tags": [
+  "solar system",
+  "planets",
+  "space documentary",
+  "nasa",
+  "jupiter",
+  "saturn",
+  "mars",
+  "venus",
+  "neptune",
+  "astronomy",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Solar System Exploration: planet fact sheets (science.nasa.gov/solar-system)",
+  "NASA Space Science Data Coordinated Archive: Planetary Fact Sheet (nssdc.gsfc.nasa.gov)",
+  "NASA Solar Dynamics Observatory mission pages",
+  "NASA MESSENGER mission: Mercury results",
+  "NASA/JPL Magellan mission: Venus radar mapping",
+  "NASA Mars Exploration: Curiosity and Perseverance rover missions"
+ ],
+ "media": [
+  "nasavideo:Apollo 11",
+  "nasa:Apollo 17 Moon surface",
+  "nasa:Apollo 17 Moon surface",
+  "nasa:Apollo 11 Aldrin",
+  "nasa:full moon",
+  "nasa:Moon Lunar Reconnaissance Orbiter",
+  "nasa:Moon far side",
+  "nasa:full moon",
+  "nasa:Moon Lunar Reconnaissance Orbiter",
+  "nasavideo:Apollo 11"
+ ],
+ "documentary": {
+  "id": "05-planets-real-footage",
+  "title": "A Journey Through the Solar System in Real NASA Images",
+  "short_title": "A Journey Through the Solar System in Real NASA Images",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   2
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-15T06:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

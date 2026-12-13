@@ -1,0 +1,88 @@
+{
+ "id": "d08-1-moment-volcanoes-earth-on-fire",
+ "title": "Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface",
+ "thumbnail_text": [
+  "A NEW",
+  "ISLAND"
+ ],
+ "beats": [
+  {
+   "text": "Sometimes an underwater volcano grows tall enough to break the surface.",
+   "keyword": "A NEW ISLAND"
+  },
+  {
+   "text": "In 1963, a new island called Surtsey rose out of the sea off the coast of Iceland.",
+   "keyword": ""
+  },
+  {
+   "text": "Within a few years, plants and birds had arrived.",
+   "keyword": ""
+  },
+  {
+   "text": "On the deep sea floor, volcanic heat creates hydrothermal vents.",
+   "keyword": "LIFE WITHOUT"
+  },
+  {
+   "text": "Water hotter than three hundred degrees gushes out, black with minerals, yet it is surrounded by giant tube worms, crabs and shrimp that live without any sunlight at all.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Sometimes an underwater volcano grows tall enough to break the surface. A scene from our documentary Earth on Fire.\n\nIn 1963, a new island called Surtsey rose out of the sea off the coast of Iceland.\n\n#Volcano #Iceland #Volcanoes #Lava #Documentary #FactVortex #Shorts",
+ "tags": [
+  "volcano",
+  "iceland",
+  "volcanoes",
+  "lava",
+  "eruption",
+  "extreme nature",
+  "earth",
+  "geology",
+  "natural phenomena",
+  "hawaii",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "USGS Volcano Hazards Program: volcano types, lava, pyroclastic flows, Kilauea 2018, Yellowstone (usgs.gov/programs/VHP)",
+  "Smithsonian Institution Global Volcanism Program (volcano.si.edu)",
+  "NASA Earth Observatory: Pinatubo, Hunga Tonga-Hunga Ha'apai (earthobservatory.nasa.gov)",
+  "Self et al. (1996) The atmospheric impact of the 1991 Mount Pinatubo eruption, USGS / PHIVOLCS, Fire and Mud",
+  "Oppenheimer (2003) Climatic, environmental and human consequences of the largest known historic eruption: Tambora volcano (Indonesia) 1815, Progress in Physical Geography 27",
+  "Winchester (2003) Krakatoa: The Day the World Exploded; Royal Society Krakatoa Committee report (1888)"
+ ],
+ "media": [
+  "Surtsey",
+  "island aerial",
+  "island aerial",
+  "volcanic island",
+  "Surtsey",
+  "island aerial",
+  "hydrothermal vent",
+  "giant tube worms",
+  "giant tube worms",
+  "black smoker",
+  "hydrothermal vent",
+  "island aerial"
+ ],
+ "documentary": {
+  "id": "08-volcanoes-earth-on-fire",
+  "title": "Earth on Fire: The Power of Volcanoes",
+  "short_title": "Earth on Fire",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   5
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-21T05:55:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

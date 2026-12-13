@@ -1,0 +1,86 @@
+{
+ "id": "d11-3-teaser-wild-weather",
+ "title": "Wild Weather | Documentary Teaser",
+ "thumbnail_text": [
+  "LAYER OF",
+  "AIR"
+ ],
+ "beats": [
+  {
+   "text": "Earth's weather happens in a surprisingly thin layer of air.",
+   "keyword": "LAYER OF AIR"
+  },
+  {
+   "text": "Every thunderstorm begins with warm, moist air rising.",
+   "keyword": "RISING WARM AIR"
+  },
+  {
+   "text": "The calm of the eye can be deceptive.",
+   "keyword": "A DECEPTIVE CALM"
+  },
+  {
+   "text": "High above thunderstorms, scientists have discovered flashes called sprites, red jellyfish-shaped bursts that last only milliseconds.",
+   "keyword": "RED SPRITES"
+  },
+  {
+   "text": "This is Wild Weather.",
+   "keyword": "WILD WEATHER"
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Thunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\nHigh above thunderstorms, scientists have discovered flashes called sprites, red jellyfish-shaped bursts that last only milliseconds.\n\n#Weather #ExtremeWeather #Storms #Thunderstorm #Documentary #FactVortex #Shorts",
+ "tags": [
+  "weather",
+  "extreme weather",
+  "storms",
+  "thunderstorm",
+  "earth",
+  "lightning",
+  "tornado",
+  "hurricane",
+  "hail",
+  "extreme nature",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Severe Storms Laboratory: thunderstorms, lightning, hail, tornadoes (nssl.noaa.gov/education/svrwx101)",
+  "NOAA National Weather Service: lightning safety, tornado facts, thunder distance (weather.gov)",
+  "World Meteorological Organization (2025) WMO certifies new record for longest lightning megaflash, 829 km (wmo.int); WMO Weather and Climate Extremes Archive",
+  "NOAA National Centers for Environmental Information: Vivian, South Dakota hailstone record (2010)",
+  "Wurman et al. (2021) Bridge Creek-Moore 1999 and El Reno 2013 tornado wind measurements, Monthly Weather Review / Doppler on Wheels",
+  "NOAA Storm Prediction Center: the Tri-State Tornado of 1925; U.S. tornado climatology"
+ ],
+ "media": [
+  "clouds timelapse",
+  "earth atmosphere from space",
+  "cumulus cloud",
+  "calm after storm",
+  "nasa:sprite lightning ISS",
+  "nasa:red sprite",
+  "clouds timelapse",
+  "sky from airplane"
+ ],
+ "documentary": {
+  "id": "11-wild-weather",
+  "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+  "short_title": "Wild Weather",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   1,
+   5,
+   6
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-28T11:25:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

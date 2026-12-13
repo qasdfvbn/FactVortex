@@ -1,0 +1,102 @@
+{
+ "id": "d15-1-moment-human-body-incredible-machine",
+ "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
+ "thumbnail_text": [
+  "THE LARGEST",
+  "ORGAN"
+ ],
+ "beats": [
+  {
+   "text": "Your first line of defence is your skin, your body's largest organ.",
+   "keyword": "THE LARGEST ORGAN"
+  },
+  {
+   "text": "In an adult, it covers about two square metres and weighs several kilograms.",
+   "keyword": ""
+  },
+  {
+   "text": "Every day, your body is attacked by bacteria and viruses.",
+   "keyword": "AN ARMY INSIDE YOU"
+  },
+  {
+   "text": "Your immune system fights back with an army of white blood cells.",
+   "keyword": ""
+  },
+  {
+   "text": "Some swallow invaders whole.",
+   "keyword": "IMMUNE MEMORY"
+  },
+  {
+   "text": "Others make antibodies that lock onto a specific germ.",
+   "keyword": ""
+  },
+  {
+   "text": "And some remember it for years, so that next time, the body can respond much faster.",
+   "keyword": ""
+  },
+  {
+   "text": "This memory is what vaccines train.",
+   "keyword": ""
+  },
+  {
+   "text": "The full adventure awaits on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Your first line of defence is your skin, your body's largest organ. A scene from our documentary The Human Body.\n\nIn an adult, it covers about two square metres and weighs several kilograms.\n\n#HumanBody #ImmuneSystem #Anatomy #Biology #Documentary #FactVortex #Shorts",
+ "tags": [
+  "human body",
+  "immune system",
+  "anatomy",
+  "biology",
+  "heart",
+  "brain",
+  "bones",
+  "lungs",
+  "sleep",
+  "health",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Sender, Fuchs & Milo (2016) Revised estimates for the number of human and bacteria cells in the body, PLoS Biology 14",
+  "American Heart Association: how the heart works; NIH National Heart, Lung, and Blood Institute: how the heart and lungs work (nhlbi.nih.gov)",
+  "Azevedo et al. (2009) Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513",
+  "Encyclopaedia Britannica: human skeleton, stapes, muscles, nervous system conduction velocity, small intestine, skin",
+  "Weibel (2009) What makes a good lung?, Swiss Medical Weekly 139 (alveolar surface area)",
+  "Kandel et al. Principles of Neural Science (nerve conduction velocities up to about 120 m/s)"
+ ],
+ "media": [
+  "skin close up",
+  "skin macro",
+  "skin macro",
+  "hand skin",
+  "bacteria microscope",
+  "white blood cells",
+  "white blood cells",
+  "virus microscope",
+  "vaccine",
+  "immune cell",
+  "microscope lab",
+  "immune cell",
+  "immune cell",
+  "hand skin"
+ ],
+ "documentary": {
+  "id": "15-human-body-incredible-machine",
+  "title": "The Human Body: The Incredible Machine Inside You",
+  "short_title": "The Human Body",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   8
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-02T05:55:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

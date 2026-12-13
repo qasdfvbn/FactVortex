@@ -1,0 +1,67 @@
+{
+ "id": "d05-2-teaser-planets-real-footage",
+ "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+ "thumbnail_text": [
+  "REAL FOOTAGE",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Real images. Real footage.",
+   "keyword": "REAL FOOTAGE"
+  },
+  {
+   "text": "This is A Journey Through the Solar System in Real NASA Images.",
+   "keyword": "NOW ON FACT VORTEX"
+  },
+  {
+   "text": "Don't miss the full documentary on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "A tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\nThis is A Journey Through the Solar System in Real NASA Images.\n\n#SolarSystem #Nasa #RealImages #Planets #Documentary #FactVortex #Shorts",
+ "tags": [
+  "solar system",
+  "nasa",
+  "real images",
+  "planets",
+  "space documentary",
+  "jupiter",
+  "saturn",
+  "mars",
+  "venus",
+  "neptune",
+  "astronomy",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Solar System Exploration: planet fact sheets (science.nasa.gov/solar-system)",
+  "NASA Space Science Data Coordinated Archive: Planetary Fact Sheet (nssdc.gsfc.nasa.gov)",
+  "NASA Solar Dynamics Observatory mission pages",
+  "NASA MESSENGER mission: Mercury results",
+  "NASA/JPL Magellan mission: Venus radar mapping",
+  "NASA Mars Exploration: Curiosity and Perseverance rover missions"
+ ],
+ "media": [
+  "nasavideo:Earth from space",
+  "nasa:Earth blue marble",
+  "nasavideo:Earth from space",
+  "nasavideo:Earth from space"
+ ],
+ "documentary": {
+  "id": "05-planets-real-footage",
+  "title": "A Journey Through the Solar System in Real NASA Images",
+  "short_title": "A Journey Through the Solar System in Real NASA Images",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 2,
+  "chapters": []
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-15T18:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

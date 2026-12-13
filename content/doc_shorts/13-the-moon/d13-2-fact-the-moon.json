@@ -1,0 +1,80 @@
+{
+ "id": "d13-2-fact-the-moon",
+ "title": "Many Living Things Keep Time by the Moon",
+ "thumbnail_text": [
+  "LIVING BY",
+  "THE MOON"
+ ],
+ "beats": [
+  {
+   "text": "Many living things keep time by the Moon.",
+   "keyword": "LIVING BY THE MOON"
+  },
+  {
+   "text": "Corals spawn, crabs migrate and some insects find their way by moonlight.",
+   "keyword": ""
+  },
+  {
+   "text": "The Moon may also help steady our planet.",
+   "keyword": "A STEADY PLANET"
+  },
+  {
+   "text": "Its pull helps keep the tilt of Earth's axis stable, which keeps our seasons from swinging wildly over long periods of time.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Many living things keep time by the Moon. Here is what scientists found.\n\nCorals spawn, crabs migrate and some insects find their way by moonlight.\n\n#Moon #TheMoon #FarSideOfTheMoon #Apollo #Documentary #FactVortex #Shorts",
+ "tags": [
+  "moon",
+  "the moon",
+  "far side of the moon",
+  "apollo",
+  "apollo 11",
+  "nasa",
+  "space",
+  "astronomy",
+  "lunar",
+  "artemis",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Moon facts, formation, temperature, water, moonquakes (science.nasa.gov/moon)",
+  "NASA: Apollo program, Apollo 11 mission overview, lunar sample collection (nasa.gov)",
+  "Canup & Asphaug (2001) Origin of the Moon in a giant impact near the end of the Earth's formation, Nature 412",
+  "NASA Lunar Reconnaissance Orbiter (LRO) and LCROSS (2009) water ice results; Colaprete et al. (2010) Detection of water in the LCROSS ejecta plume, Science 330",
+  "Honniball et al. (2021) Molecular water detected on the sunlit Moon by SOFIA, Nature Astronomy 5",
+  "Luna 3 (1959) first images of the lunar far side; CNSA Chang'e 4 (2019) first far-side landing; Chang'e 6 (2024) first far-side sample return"
+ ],
+ "media": [
+  "moonlight sea",
+  "crabs beach",
+  "moonlight sea",
+  "nasa:Earth from space",
+  "seasons timelapse",
+  "nasa:Earth from space",
+  "nasa:Earth and Moon",
+  "crabs beach"
+ ],
+ "documentary": {
+  "id": "13-the-moon",
+  "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+  "short_title": "The Moon",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   6
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-29T14:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

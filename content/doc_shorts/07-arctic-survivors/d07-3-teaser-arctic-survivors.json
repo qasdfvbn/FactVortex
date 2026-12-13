@@ -1,0 +1,95 @@
+{
+ "id": "d07-3-teaser-arctic-survivors",
+ "title": "Frozen Kingdom | Documentary Teaser",
+ "thumbnail_text": [
+  "BELOW MINUS",
+  "40°C"
+ ],
+ "beats": [
+  {
+   "text": "At the top of the world, winter can last most of the year.",
+   "keyword": "BELOW MINUS 40°C"
+  },
+  {
+   "text": "Polar bears live on the sea ice and hunt seals.",
+   "keyword": ""
+  },
+  {
+   "text": "The arctic fox's winter coat is one of the warmest of any mammal.",
+   "keyword": "WARM AT -40°C"
+  },
+  {
+   "text": "Reindeer's eyes change colour with the seasons.",
+   "keyword": "GOLD TO BLUE EYES"
+  },
+  {
+   "text": "Ringed seals keep breathing holes open all winter, scratching at the ice with the strong claws on their flippers.",
+   "keyword": "SECRET SNOW LAIRS"
+  },
+  {
+   "text": "This is Frozen Kingdom.",
+   "keyword": "FROZEN KINGDOM"
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Polar bears, arctic foxes, musk oxen, reindeer and walruses live where winter lasts most of the year and the sun can disappear for weeks.\n\nPolar bears live on the sea ice and hunt seals.\n\n#Arctic #PolarBear #ArcticFox #Reindeer #Documentary #FactVortex #Shorts",
+ "tags": [
+  "arctic",
+  "polar bear",
+  "arctic fox",
+  "reindeer",
+  "musk ox",
+  "walrus",
+  "arctic tern",
+  "snowy owl",
+  "animal survival",
+  "wildlife documentary",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "IUCN Red List: Ursus maritimus, Vulpes lagopus, Odobenus rosmarus, Ovibos moschatus, Rangifer tarandus",
+  "Polar Bears International and WWF Arctic species pages (polarbearsinternational.org, arcticwwf.org)",
+  "Scholander et al. (1950) Body insulation of some arctic and tropical mammals and birds, Biological Bulletin 99",
+  "Stokkan et al. (2013) Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer, Proc. R. Soc. B 280",
+  "Egevang et al. (2010) Tracking of Arctic terns reveals longest animal migration, PNAS 107",
+  "Durner et al. (2011) Consequences of long-distance swimming and travel over deep-water pack ice for a female polar bear, Polar Biology 34"
+ ],
+ "media": [
+  "arctic landscape",
+  "snow tundra",
+  "polar bear hunting",
+  "seal ice",
+  "arctic fox fur",
+  "arctic fox winter",
+  "reindeer close up",
+  "Pusa hispida",
+  "ringed seal",
+  "seal on ice",
+  "iceberg",
+  "snow tundra"
+ ],
+ "documentary": {
+  "id": "07-arctic-survivors",
+  "title": "Frozen Kingdom: How Animals Survive the Arctic",
+  "short_title": "Frozen Kingdom",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   1,
+   2,
+   4,
+   6
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-20T11:25:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

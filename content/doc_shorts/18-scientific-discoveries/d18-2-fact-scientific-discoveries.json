@@ -1,0 +1,84 @@
+{
+ "id": "d18-2-fact-scientific-discoveries",
+ "title": "Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours",
+ "thumbnail_text": [
+  "THE FIRST",
+  "ONE"
+ ],
+ "beats": [
+  {
+   "text": "Until 1995, nobody knew for sure whether other stars had planets like ours.",
+   "keyword": "THE FIRST ONE"
+  },
+  {
+   "text": "Then two Swiss astronomers, Michel Mayor and Didier Queloz, found one around a Sun-like star called 51 Pegasi.",
+   "keyword": ""
+  },
+  {
+   "text": "It was a giant planet orbiting so close to its star that its year lasts just over four days.",
+   "keyword": "A 4-DAY YEAR"
+  },
+  {
+   "text": "Nobody had expected such a world to exist, and many astronomers at first doubted the result.",
+   "keyword": ""
+  },
+  {
+   "text": "Watch the complete film on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Until 1995, nobody knew for sure whether other stars had planets like ours. Here is what scientists found.\n\nThen two Swiss astronomers, Michel Mayor and Didier Queloz, found one around a Sun-like star called 51 Pegasi.\n\n#ScienceFacts #ScientificDiscoveries #HistoryOfScience #Microscope #Documentary #FactVortex #Shorts",
+ "tags": [
+  "science facts",
+  "scientific discoveries",
+  "history of science",
+  "microscope",
+  "x-rays",
+  "vaccine",
+  "smallpox",
+  "dna",
+  "rosalind franklin",
+  "plate tectonics",
+  "cosmic microwave background",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Lane, N. (2015) The unseen world: reflections on Leeuwenhoek (1677) 'Concerning little animals', Phil. Trans. R. Soc. B 370",
+  "Röntgen, W. C. (1895) Über eine neue Art von Strahlen; Nobel Prize in Physics 1901 (nobelprize.org)",
+  "Riedel, S. (2005) Edward Jenner and the history of smallpox and vaccination, Proc. Bayl. Univ. Med. Cent. 18; WHO (1980) declaration of smallpox eradication",
+  "Franklin & Gosling (1953) Molecular configuration in sodium thymonucleate, Nature 171; Watson & Crick (1953) Nature 171",
+  "Wegener, A. (1915) Die Entstehung der Kontinente und Ozeane; Vine & Matthews (1963) Magnetic anomalies over oceanic ridges, Nature 199; NASA / USGS: plate motion rates",
+  "Penzias & Wilson (1965) A measurement of excess antenna temperature at 4080 Mc/s, ApJ 142; Nobel Prize in Physics 1978"
+ ],
+ "media": [
+  "night sky stars",
+  "nasa:star",
+  "nasa:star",
+  "observatory",
+  "night sky stars",
+  "nasa:Jupiter",
+  "nasa:hot Jupiter",
+  "nasa:exoplanet",
+  "nasa:Jupiter",
+  "nasa:hot Jupiter",
+  "observatory"
+ ],
+ "documentary": {
+  "id": "18-scientific-discoveries",
+  "title": "Eureka: Discoveries That Changed How We See the Universe",
+  "short_title": "Eureka",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   7
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2027-01-10T14:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

@@ -1,0 +1,89 @@
+{
+ "id": "d06-1-moment-ocean-apex-predators",
+ "title": "The Great White's Senses Are Astonishing",
+ "thumbnail_text": [
+  "ELECTRICITY",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "The great white's senses are astonishing.",
+   "keyword": "ELECTRICITY"
+  },
+  {
+   "text": "Sharks can detect tiny amounts of blood in the water, feel vibrations through a line of sensors along their bodies, and sense the weak electric fields produced by the muscles of living animals.",
+   "keyword": ""
+  },
+  {
+   "text": "Those electric sensors, called the ampullae of Lorenzini, are tiny jelly-filled pores on the snout.",
+   "keyword": ""
+  },
+  {
+   "text": "They let a shark find prey hidden under sand, or guide its final strike when it can barely see.",
+   "keyword": ""
+  },
+  {
+   "text": "Sometimes the impact launches both shark and seal right out of the water.",
+   "keyword": ""
+  },
+  {
+   "text": "The full adventure awaits on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "The great white's senses are astonishing. A scene from our documentary Apex Predators of the Ocean.\n\nSharks can detect tiny amounts of blood in the water, feel vibrations through a line of sensors along their bodies, and sense the weak electric fields produced by the muscles of living animals.\n\n#GreatWhiteShark #Shark #LeopardSeal #Animals #Documentary #FactVortex #Shorts",
+ "tags": [
+  "great white shark",
+  "shark",
+  "leopard seal",
+  "animals",
+  "ocean",
+  "predators",
+  "orca",
+  "killer whale",
+  "sperm whale",
+  "marine biology",
+  "ocean documentary",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Fisheries: great white shark, killer whale, sperm whale species pages (fisheries.noaa.gov)",
+  "Smithsonian Ocean: sharks and rays, killer whales (ocean.si.edu)",
+  "IUCN Red List: Carcharodon carcharias, Orcinus orca, Hydrurga leptonyx, Physeter macrocephalus",
+  "Kalmijn, A. J. (1971) The electric sense of sharks and rays, Journal of Experimental Biology 55",
+  "Jorgensen et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9",
+  "Pitman & Durban (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales, Marine Mammal Science 28"
+ ],
+ "media": [
+  "great white shark",
+  "great white shark close up",
+  "great white shark",
+  "Carcharodon carcharias head",
+  "great white shark",
+  "Carcharodon carcharias head",
+  "Carcharodon carcharias head",
+  "great white shark close up",
+  "great white shark",
+  "great white shark breaching",
+  "seals swimming",
+  "Carcharodon carcharias head"
+ ],
+ "documentary": {
+  "id": "06-ocean-apex-predators",
+  "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep",
+  "short_title": "Apex Predators of the Ocean",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   1
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-17T05:55:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

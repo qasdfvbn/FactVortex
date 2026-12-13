@@ -1,0 +1,77 @@
+{
+ "id": "d11-1-moment-wild-weather",
+ "title": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth",
+ "thumbnail_text": [
+  "~2,000 STORMS",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "At any moment, around two thousand thunderstorms are rumbling somewhere on Earth.",
+   "keyword": "~2,000 STORMS"
+  },
+  {
+   "text": "Inside the strongest storms, updrafts can rush upwards at more than one hundred kilometres per hour, strong enough to hold heavy hailstones up in the air.",
+   "keyword": "100+ KM/H UPDRAFTS"
+  },
+  {
+   "text": "When the rising air hits the top of the lower atmosphere, it spreads out sideways, giving the cloud its flat, anvil-shaped top.",
+   "keyword": "THE ANVIL"
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "At any moment, around two thousand thunderstorms are rumbling somewhere on Earth. A scene from our documentary Wild Weather.\n\nInside the strongest storms, updrafts can rush upwards at more than one hundred kilometres per hour, strong enough to hold heavy hailstones up in the air.\n\n#Storms #Thunderstorm #Hail #Earth #Documentary #FactVortex #Shorts",
+ "tags": [
+  "storms",
+  "thunderstorm",
+  "hail",
+  "earth",
+  "weather",
+  "extreme weather",
+  "lightning",
+  "tornado",
+  "hurricane",
+  "extreme nature",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA National Severe Storms Laboratory: thunderstorms, lightning, hail, tornadoes (nssl.noaa.gov/education/svrwx101)",
+  "NOAA National Weather Service: lightning safety, tornado facts, thunder distance (weather.gov)",
+  "World Meteorological Organization (2025) WMO certifies new record for longest lightning megaflash, 829 km (wmo.int); WMO Weather and Climate Extremes Archive",
+  "NOAA National Centers for Environmental Information: Vivian, South Dakota hailstone record (2010)",
+  "Wurman et al. (2021) Bridge Creek-Moore 1999 and El Reno 2013 tornado wind measurements, Monthly Weather Review / Doppler on Wheels",
+  "NOAA Storm Prediction Center: the Tri-State Tornado of 1925; U.S. tornado climatology"
+ ],
+ "media": [
+  "thunderstorm",
+  "thunderstorm",
+  "updraft",
+  "towering cloud",
+  "storm updraft timelapse",
+  "anvil cloud",
+  "thunderstorm sunset",
+  "anvil cloud",
+  "thunderstorm"
+ ],
+ "documentary": {
+  "id": "11-wild-weather",
+  "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+  "short_title": "Wild Weather",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   1
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-27T06:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

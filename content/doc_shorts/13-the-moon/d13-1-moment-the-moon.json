@@ -1,0 +1,89 @@
+{
+ "id": "d13-1-moment-the-moon",
+ "title": "Look at the Moon Through Binoculars, and You Can See Its Scars",
+ "thumbnail_text": [
+  "BILLIONS OF",
+  "YEARS"
+ ],
+ "beats": [
+  {
+   "text": "Look at the Moon through binoculars, and you can see its scars.",
+   "keyword": "BILLIONS OF YEARS"
+  },
+  {
+   "text": "Without wind, rain or moving continents to wipe them away, craters from billions of years of impacts are still there.",
+   "keyword": ""
+  },
+  {
+   "text": "The largest, the South Pole-Aitken basin, is about two and a half thousand kilometres wide, one of the biggest known impact craters in the solar system.",
+   "keyword": "2,500 KM CRATER"
+  },
+  {
+   "text": "Some craters are surrounded by bright rays of rock splashed out for hundreds of kilometres.",
+   "keyword": "TYCHO RAYS"
+  },
+  {
+   "text": "At full moon, the rays around the crater Tycho can be seen from Earth with binoculars.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Look at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\nThe largest, the South Pole-Aitken basin, is about two and a half thousand kilometres wide, one of the biggest known impact craters in the solar system.\n\n#Moon #TheMoon #FarSideOfTheMoon #Apollo #Documentary #FactVortex #Shorts",
+ "tags": [
+  "moon",
+  "the moon",
+  "far side of the moon",
+  "apollo",
+  "apollo 11",
+  "nasa",
+  "space",
+  "astronomy",
+  "lunar",
+  "artemis",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Moon facts, formation, temperature, water, moonquakes (science.nasa.gov/moon)",
+  "NASA: Apollo program, Apollo 11 mission overview, lunar sample collection (nasa.gov)",
+  "Canup & Asphaug (2001) Origin of the Moon in a giant impact near the end of the Earth's formation, Nature 412",
+  "NASA Lunar Reconnaissance Orbiter (LRO) and LCROSS (2009) water ice results; Colaprete et al. (2010) Detection of water in the LCROSS ejecta plume, Science 330",
+  "Honniball et al. (2021) Molecular water detected on the sunlit Moon by SOFIA, Nature Astronomy 5",
+  "Luna 3 (1959) first images of the lunar far side; CNSA Chang'e 4 (2019) first far-side landing; Chang'e 6 (2024) first far-side sample return"
+ ],
+ "media": [
+  "moon telescope",
+  "nasa:Tycho crater",
+  "nasa:Tycho crater",
+  "nasa:Moon craters",
+  "moon telescope",
+  "nasa:lunar crater",
+  "nasa:Moon south pole",
+  "nasa:South Pole-Aitken basin",
+  "full moon",
+  "nasa:crater rays",
+  "nasa:crater rays",
+  "nasa:Tycho crater",
+  "moon telescope"
+ ],
+ "documentary": {
+  "id": "13-the-moon",
+  "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+  "short_title": "The Moon",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   3
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-29T05:55:00Z",
+ "platforms": "youtube,instagram,facebook"
+}

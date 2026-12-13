@@ -1,0 +1,88 @@
+{
+ "id": "d07-1-moment-arctic-survivors",
+ "title": "How Arctic Foxes Really Hunt",
+ "thumbnail_text": [
+  "HUNTS BY",
+  "SOUND"
+ ],
+ "beats": [
+  {
+   "text": "The arctic fox hunts by ear.",
+   "keyword": "HUNTS BY SOUND"
+  },
+  {
+   "text": "The fox listens for lemmings moving under the snow, then leaps high and dives head first to pin its prey through the crust.",
+   "keyword": ""
+  },
+  {
+   "text": "Its coat changes with the seasons.",
+   "keyword": "EVERY SEASON"
+  },
+  {
+   "text": "Most arctic foxes are white in winter and brown or grey in summer, so they stay hidden all year round.",
+   "keyword": ""
+  },
+  {
+   "text": "When food runs out, some foxes follow polar bears far out onto the sea ice, feeding on the leftovers of their seal kills.",
+   "keyword": ""
+  },
+  {
+   "text": "The full adventure awaits on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "The arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\nThe fox listens for lemmings moving under the snow, then leaps high and dives head first to pin its prey through the crust.\n\n#Arctic #PolarBear #ArcticFox #Reindeer #Documentary #FactVortex #Shorts",
+ "tags": [
+  "arctic",
+  "polar bear",
+  "arctic fox",
+  "reindeer",
+  "musk ox",
+  "walrus",
+  "arctic tern",
+  "snowy owl",
+  "animal survival",
+  "wildlife documentary",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "IUCN Red List: Ursus maritimus, Vulpes lagopus, Odobenus rosmarus, Ovibos moschatus, Rangifer tarandus",
+  "Polar Bears International and WWF Arctic species pages (polarbearsinternational.org, arcticwwf.org)",
+  "Scholander et al. (1950) Body insulation of some arctic and tropical mammals and birds, Biological Bulletin 99",
+  "Stokkan et al. (2013) Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer, Proc. R. Soc. B 280",
+  "Egevang et al. (2010) Tracking of Arctic terns reveals longest animal migration, PNAS 107",
+  "Durner et al. (2011) Consequences of long-distance swimming and travel over deep-water pack ice for a female polar bear, Polar Biology 34"
+ ],
+ "media": [
+  "arctic fox hunting",
+  "fox jumping snow",
+  "arctic fox hunting",
+  "fox mousing",
+  "arctic fox brown",
+  "arctic fox",
+  "arctic fox brown",
+  "arctic fox summer",
+  "arctic fox walking",
+  "arctic fox sea ice",
+  "arctic fox ice",
+  "fox mousing"
+ ],
+ "documentary": {
+  "id": "07-arctic-survivors",
+  "title": "Frozen Kingdom: How Animals Survive the Arctic",
+  "short_title": "Frozen Kingdom",
+  "youtube_id": null,
+  "url": null
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   2
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-19T06:10:00Z",
+ "platforms": "youtube,instagram,facebook"
+}
