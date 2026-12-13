@@ -18,7 +18,8 @@ from social.graph import Graph, MetaError, redact
 from .store import Store
 
 ROOT = Path(__file__).resolve().parent.parent
-SNAPS = [("1h", 1), ("6h", 6), ("24h", 24), ("48h", 48), ("7d", 168)]
+SNAPS = [("1h", 1), ("6h", 6), ("24h", 24), ("48h", 48), ("72h", 72), ("7d", 168)]
+LATE_72H = 96   # a "72h" reading taken after 96 h would not compare with the others
 NOW = lambda: datetime.now(timezone.utc)
 
 
@@ -124,7 +125,12 @@ def due(pr, now):
         return None, []
     age = (now - pub).total_seconds() / 3600
     taken = {s["label"] for s in pr["snapshots"]}
-    reached = [(l, h) for l, h in SNAPS if age >= h and l not in taken]
+    # never go back in time: labels below the last one already taken are not taken any more
+    last = max((h for l, h in SNAPS if l in taken), default=0)
+    reached = [(l, h) for l, h in SNAPS if age >= h and l not in taken and h > last]
+    # 72 h was added later: a video already well past it gets it marked missed, not a late reading
+    if reached and reached[-1][0] == "72h" and age > LATE_72H:
+        return None, ["72h"]
     if not reached:
         return None, []
     label = reached[-1][0]
@@ -374,6 +380,17 @@ def write_reports(store, db, now):
                 r["text"] = report.arabic(d)
         d["reports"] = [r for r in reps if r["kind"] == "weekly"][-8:] + [r for r in reps if r["kind"] == "daily"][-14:]
         d["weekly_preview"] = report.arabic(d, weekly=True)
+        try:   # release-time experiment: like-for-like comparison, report only (no schedule change)
+            from . import experiment
+            e = experiment.build(db, now)
+            d["experiment"] = e
+            if now.weekday() == 0 and not any(r["date"] == today and r["kind"] == "experiment" for r in reps):
+                reps.append({"date": today, "kind": "experiment", "text": experiment.arabic(e)})
+            d["experiment_report"] = experiment.arabic(e)
+            d["reports"] += [r for r in reps if r["kind"] == "experiment"][-6:]
+            print(experiment.public_summary(e))
+        except Exception as exc:
+            print(f"[experiment] skipped: {redact(exc)[:200]}")
         store.save(db)
         (store.dir / "dashboard.enc").write_text(json.dumps(encrypt(d, store.passphrase)))
     except Exception as exc:  # reports must never stop data collection

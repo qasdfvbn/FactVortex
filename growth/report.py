@@ -216,7 +216,7 @@ def build(db, now=None):
     for p in NAMES:
         mine = [r for r in with_views if r["platform"] == p]
         top += sorted(mine, key=lambda r: -r["views"])[:3]
-        weak += sorted([r for r in mine if r["age_label"] in ("48h", "7d")], key=lambda r: r["views"])[:3]
+        weak += sorted([r for r in mine if r["age_label"] in ("48h", "72h", "7d")], key=lambda r: r["views"])[:3]
     return {"generated": now.strftime("%Y-%m-%dT%H:%MZ"), "totals": platform_totals(rs),
             "followers": followers(db), "top": top, "weak": weak,
             "topics": compare(rs, "topic"), "series": compare(rs, "series"),

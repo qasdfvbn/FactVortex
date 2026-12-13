@@ -60,7 +60,16 @@ def classify(status, payload) -> MetaError:
     err = (payload or {}).get("error") if isinstance(payload, dict) else None
     if not err:
         kind = "rate" if status == 429 else "transient" if status and status >= 500 else "permanent"
-        return MetaError(f"HTTP {status}", kind, status=status)
+        msg = f"HTTP {status}"
+        # rupload.facebook.com answers {"debug_info": {"retriable", "type", "message"}}, not "error"
+        di = payload.get("debug_info") if isinstance(payload, dict) else None
+        if isinstance(di, dict):
+            msg += f": {di.get('type') or ''} {di.get('message') or ''}".rstrip()
+            if di.get("retriable"):
+                kind = "transient"
+        elif isinstance(payload, dict) and payload.get("raw"):
+            msg += f": {payload['raw'][:160]}"
+        return MetaError(msg, kind, status=status)
     code, sub = err.get("code"), err.get("error_subcode")
     msg = err.get("error_user_msg") or err.get("message") or "unknown error"
     if code in AUTH_CODES or sub in (458, 459, 460, 463, 464, 467):

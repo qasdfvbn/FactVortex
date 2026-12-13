@@ -54,7 +54,14 @@ def publish(g, ig_id, video, caption, log=print, sleep=time.sleep, clock=time.mo
                caption=caption, share_to_feed="true")
     cid = c["id"]
     log(f"   [instagram] container {cid}")
-    up = g.rupload("ig-api-upload", cid, video)
+    try:
+        up = g.rupload("ig-api-upload", cid, video)
+    except MetaError as e:
+        # nothing is published until media_publish: a failed upload is safe to try again later
+        # with a new container (the run keeps the MP4 for that), so it is never "permanent"
+        if e.kind == "permanent":
+            e.kind = "transient"
+        raise
     if not up.get("success", True):
         raise MetaError(f"upload not accepted: {up}", "transient")
     log("   [instagram] uploaded, waiting for processing…")
