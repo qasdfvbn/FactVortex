@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T14:23Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T14:33Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -16,16 +16,28 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | documentary | Script Ready | 15 |
 | short | Script Ready | 150 |
 
+## Stage of each item (furthest stage reached)
+
+| Kind | script ready | video produced | passed review | scheduled | published | planned only | missing |
+|---|---|---|---|---|---|---|---|
+| short | 150 | 0 | 0 | 0 | 0 | 0 | 0 |
+| documentary | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| doc-short | 0 | 0 | 0 | 3 | 0 | 44 | 0 |
+
+_A Short is rendered and checked only in its own run, 40 minutes before its slot; a documentary gets a test render the day before and its final render 4 h before release. Until then an item is only a script: the month is complete when these become published, not when scripts exist. "planned only" = documentary Shorts cut from a film after it is released (extra to the daily Shorts)._
+
 ## Categories
 
-- Wildlife and Animals: 57
-- Strange Science Facts: 44
-- Space and Astronomy: 30
-- Ocean and Deep Sea: 22
+- Wildlife and Animals: 54
+- Strange Science Facts: 31
+- Space and Astronomy: 28
 - Extreme Nature: 21
-- Human Body: 21
-- Dinosaurs: 14
-- Animal Survival: 3
+- Human Body: 19
+- Ocean and Deep Sea: 19
+- Dinosaurs: 13
+- Scientific Mysteries: 10
+- Extraordinary Scientific Discoveries: 10
+- Animal Survival: 7
 
 ## Resources (free limits)
 

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:23Z",
+ "generated": "2026-12-13T14:33Z",
  "days": 30,
  "items": [
   {
@@ -1818,7 +1818,7 @@
    "kind": "short",
    "id": "141-cat-purr",
    "title": "We Still Don't Fully Know Why Cats Purr",
-   "category": "Wildlife and Animals",
+   "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1828,7 +1828,7 @@
    "kind": "documentary",
    "id": "17-scientific-mysteries",
    "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
-   "category": "Strange Science Facts",
+   "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube",
    "minutes": 8.2,
@@ -1839,7 +1839,7 @@
    "kind": "short",
    "id": "142-fast-radio-bursts",
    "title": "Mysterious Flashes From Deep Space",
-   "category": "Space and Astronomy",
+   "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1849,7 +1849,7 @@
    "kind": "short",
    "id": "143-wrinkly-fingers",
    "title": "Why Fingers Wrinkle in Water",
-   "category": "Human Body",
+   "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1859,7 +1859,7 @@
    "kind": "short",
    "id": "144-tully-monster",
    "title": "The Tully Monster: An Animal Scientists Still Argue About",
-   "category": "Dinosaurs",
+   "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1869,7 +1869,7 @@
    "kind": "doc-short",
    "id": "d17-1-moment-scientific-mysteries",
    "title": "The Brain Clears Away Waste Much Faster During Sleep than When Awake",
-   "category": "Strange Science Facts",
+   "category": "Scientific Mysteries",
    "status": "Planned",
    "doc": "17-scientific-mysteries",
    "doc_kind": "moment",
@@ -1880,7 +1880,7 @@
    "kind": "short",
    "id": "145-open-label-placebo",
    "title": "Placebos Can Work Even When You Know",
-   "category": "Human Body",
+   "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1890,7 +1890,7 @@
    "kind": "short",
    "id": "146-sun-corona",
    "title": "The Sun's Atmosphere Is Hotter Than Its Surface",
-   "category": "Space and Astronomy",
+   "category": "Scientific Mysteries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1900,7 +1900,7 @@
    "kind": "doc-short",
    "id": "d17-2-fact-scientific-mysteries",
    "title": "Many Scientists Doubted That Ball Lightning Was Real",
-   "category": "Strange Science Facts",
+   "category": "Scientific Mysteries",
    "status": "Planned",
    "doc": "17-scientific-mysteries",
    "doc_kind": "fact",
@@ -1911,7 +1911,7 @@
    "kind": "short",
    "id": "147-microwave-chocolate",
    "title": "The Microwave Oven Was Invented by Accident",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1921,7 +1921,7 @@
    "kind": "short",
    "id": "148-velcro-burrs",
    "title": "Velcro Was Inspired by a Dog Walk",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1931,7 +1931,7 @@
    "kind": "short",
    "id": "149-coelacanth",
    "title": "A Fish Thought Extinct for 66 Million Years",
-   "category": "Ocean and Deep Sea",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1941,7 +1941,7 @@
    "kind": "doc-short",
    "id": "d17-3-teaser-scientific-mysteries",
    "title": "Unsolved | Documentary Teaser",
-   "category": "Strange Science Facts",
+   "category": "Scientific Mysteries",
    "status": "Planned",
    "doc": "17-scientific-mysteries",
    "doc_kind": "teaser",
@@ -1952,7 +1952,7 @@
    "kind": "short",
    "id": "150-graphene-sticky-tape",
    "title": "A Nobel Prize Discovery Made With Sticky Tape",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1962,7 +1962,7 @@
    "kind": "short",
    "id": "151-super-glue",
    "title": "Super Glue Was a Failed Invention",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1972,7 +1972,7 @@
    "kind": "documentary",
    "id": "18-scientific-discoveries",
    "title": "Eureka: Discoveries That Changed How We See the Universe",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube",
    "minutes": 8.1,
@@ -1983,7 +1983,7 @@
    "kind": "short",
    "id": "152-teflon-accident",
    "title": "Your Non-Stick Pan Began as a Failed Experiment",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2013,7 +2013,7 @@
    "kind": "doc-short",
    "id": "d18-1-moment-scientific-discoveries",
    "title": "Smallpox Was One of the Deadliest Diseases in Human History",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Planned",
    "doc": "18-scientific-discoveries",
    "doc_kind": "moment",
@@ -2024,7 +2024,7 @@
    "kind": "short",
    "id": "155-hagfish-slime",
    "title": "When a Shark Bites a Hagfish, Its Mouth Fills With Slime",
-   "category": "Ocean and Deep Sea",
+   "category": "Animal Survival",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2034,7 +2034,7 @@
    "kind": "doc-short",
    "id": "d18-2-fact-scientific-discoveries",
    "title": "Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Planned",
    "doc": "18-scientific-discoveries",
    "doc_kind": "fact",
@@ -2045,7 +2045,7 @@
    "kind": "short",
    "id": "156-opossum-plays-dead",
    "title": "When an Opossum Plays Dead, It Isn't Choosing To",
-   "category": "Wildlife and Animals",
+   "category": "Animal Survival",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2065,7 +2065,7 @@
    "kind": "short",
    "id": "158-bombardier-beetle",
    "title": "The Beetle That Fires Boiling Spray",
-   "category": "Wildlife and Animals",
+   "category": "Animal Survival",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2075,7 +2075,7 @@
    "kind": "short",
    "id": "159-sea-cucumber-guts",
    "title": "The Animal That Throws Out Its Insides",
-   "category": "Ocean and Deep Sea",
+   "category": "Animal Survival",
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2085,7 +2085,7 @@
    "kind": "doc-short",
    "id": "d18-3-teaser-scientific-discoveries",
    "title": "Eureka | Documentary Teaser",
-   "category": "Strange Science Facts",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Planned",
    "doc": "18-scientific-discoveries",
    "doc_kind": "teaser",
@@ -2186,6 +2186,35 @@
   }
  ],
  "summary": {
+  "stages": {
+   "short": {
+    "script ready": 150,
+    "video produced": 0,
+    "passed review": 0,
+    "scheduled": 0,
+    "published": 0,
+    "planned only": 0,
+    "missing": 0
+   },
+   "documentary": {
+    "script ready": 15,
+    "video produced": 0,
+    "passed review": 0,
+    "scheduled": 0,
+    "published": 0,
+    "planned only": 0,
+    "missing": 0
+   },
+   "doc-short": {
+    "script ready": 0,
+    "video produced": 0,
+    "passed review": 0,
+    "scheduled": 3,
+    "published": 0,
+    "planned only": 44,
+    "missing": 0
+   }
+  },
   "slots": {
    "doc-short": 47,
    "short": 150,
@@ -2203,14 +2232,16 @@
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Wildlife and Animals": 57,
-   "Strange Science Facts": 44,
-   "Space and Astronomy": 30,
+   "Wildlife and Animals": 54,
+   "Strange Science Facts": 31,
+   "Space and Astronomy": 28,
    "Extreme Nature": 21,
-   "Human Body": 21,
-   "Ocean and Deep Sea": 22,
-   "Dinosaurs": 14,
-   "Animal Survival": 3
+   "Human Body": 19,
+   "Ocean and Deep Sea": 19,
+   "Dinosaurs": 13,
+   "Scientific Mysteries": 10,
+   "Extraordinary Scientific Discoveries": 10,
+   "Animal Survival": 7
   }
  },
  "resources": {
@@ -2218,7 +2249,6 @@
   "documentaries": 15,
   "runner_hours": 73.5,
   "artifact_gb": 11.8,
-  "youtube_uploads_per_day_max": 6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
