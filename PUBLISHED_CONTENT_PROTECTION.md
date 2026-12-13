@@ -58,4 +58,7 @@ for it.
   No code ever deleted or hid a video. Found: `001-you-glow` was uploaded **private** on 11 Dec
   (first pipeline test, the privacy setting of that day); `038-crow-human-faces` was uploaded
   twice (13 Dec 00:41 and 00:44 UTC) because a queued run checked out the old dispatch commit;
-  fixed by the fresh checkout above. Neither video was deleted or changed.
+  fixed by the fresh checkout above. The second copy (TcGj1u45rNs) no longer exists on YouTube
+  (verified 13 Dec ~21:20 UTC); no repository code can delete videos, so it was removed outside the
+  code (YouTube enforcement or YouTube Studio; the notice, if any, is in Studio / the channel email).
+  The first copy (DKttiksv_hk) and all other 17 uploads are public.
