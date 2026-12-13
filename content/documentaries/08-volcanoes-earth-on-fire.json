@@ -38,7 +38,10 @@
   "Kling et al. (1987) The 1986 Lake Nyos gas disaster in Cameroon, West Africa, Science 236",
   "Eurocontrol (2010) Ash-cloud of April and May 2010: impact on air traffic",
   "Orkustofnun, National Energy Authority of Iceland: geothermal energy (nea.is)",
-  "USGS: Mount St Helens 1980, Nevado del Ruiz 1985 lahars, Kilauea Iki 1959, Mauna Kea; NOAA Ocean Exploration: hydrothermal vents"
+  "USGS: Mount St Helens 1980, Nevado del Ruiz 1985 lahars, Kilauea Iki 1959, Mauna Kea; NOAA Ocean Exploration: hydrothermal vents",
+  "USGS: Mid-ocean ridges and sea-floor spreading",
+  "USGS Volcano Hazards Program: How volcanoes are monitored",
+  "USGS Hawaiian Volcano Observatory: Pele's hair and Pele's tears"
  ],
  "chapters": [
   {
@@ -163,6 +166,14 @@
      "callout": [
       "NEW LAND",
       "BEING BORN"
+     ]
+    },
+    {
+     "text": "When lava fountains are caught by the wind, the molten rock can be stretched into fine golden threads of volcanic glass, thinner than a human hair. In Hawaii they are called Pele's hair, after the goddess of volcanoes. Tiny drops of the same lava cool into shiny black beads known as Pele's tears.",
+     "media": [
+      "video:lava sea steam",
+      "video:lava ocean entry",
+      "lava meets ocean"
      ]
     }
    ]
@@ -428,6 +439,14 @@
       "57 KM",
       "HIGH"
      ]
+    },
+    {
+     "text": "Most of the volcanic activity on Earth happens where no one can see it, along the mid-ocean ridges. This chain of underwater mountains runs for more than sixty thousand kilometres around the planet. There the sea floor is slowly pulling apart, and fresh lava rises to fill the gap, building new ocean crust year after year.",
+     "media": [
+      "Hunga Tonga eruption",
+      "video:volcano plume",
+      "video:ocean eruption"
+     ]
     }
    ]
   },
@@ -545,6 +564,14 @@
      "callout": [
       "CONSTANTLY",
       "MONITORED"
+     ]
+    },
+    {
+     "text": "Today, the most dangerous volcanoes are watched around the clock. Seismometers listen for the small earthquakes that happen as magma moves underground. Satellites measure the ground as it swells by just a few centimetres, and sensors sniff the air for changes in volcanic gases. Together, these warning signs can give people days or weeks to leave before an eruption.",
+     "media": [
+      "video:hot spring",
+      "video:Yellowstone geyser",
+      "Yellowstone"
      ]
     }
    ]

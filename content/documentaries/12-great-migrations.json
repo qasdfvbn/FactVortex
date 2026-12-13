@@ -42,7 +42,10 @@
   "Anderson (2009) Do dragonflies migrate across the western Indian Ocean?, Journal of Tropical Ecology 25; Hobson et al. (2012) Isotopic evidence for globe skimmer migration, PLoS ONE 7",
   "Joly et al. (2019) Longest terrestrial migrations and movements around the world, Scientific Reports 9; NOAA Fisheries: gray whale",
   "Cornell Lab of Ornithology, All About Birds: ruby-throated hummingbird; Hedenström et al. (2016) Annual 10-month aerial life phase in the common swift, Current Biology 26",
-  "Wilcove & Wikelski (2008) Going, going, gone: is animal migration disappearing?, PLoS Biology 6"
+  "Wilcove & Wikelski (2008) Going, going, gone: is animal migration disappearing?, PLoS Biology 6",
+  "Egevang C. et al. (2010) Tracking of Arctic terns reveals longest animal migration, PNAS 107",
+  "NOAA Fisheries: Humpback whale",
+  "Loss S. R. et al. (2014) Bird-building collisions in the United States, The Condor 116"
  ],
  "chapters": [
   {
@@ -549,6 +552,14 @@
       "TWO YEARS",
       "IN THE AIR"
      ]
+    },
+    {
+     "text": "The arctic tern makes the longest migration of any animal. Every year it flies from the Arctic to the Antarctic and back again, following a winding route that can add up to more than seventy thousand kilometres. Over a lifetime of thirty years, a single tern may fly a distance equal to going to the Moon and back three times.",
+     "media": [
+      "video:swift bird",
+      "video:swifts flying",
+      "common swift"
+     ]
     }
    ]
   },
@@ -690,6 +701,14 @@
      "callout": [
       "A CONNECTED",
       "PLANET"
+     ]
+    },
+    {
+     "text": "Migrating birds now face dangers made by people. Many travel at night, and bright city lights can pull them off course. In the United States alone, scientists estimate that hundreds of millions of birds die every year after flying into buildings. Simply switching off unnecessary lights during the migration seasons can save many of them.",
+     "media": [
+      "video:wildebeest migration",
+      "video:flock sunset",
+      "video:whale tail"
      ]
     }
    ]

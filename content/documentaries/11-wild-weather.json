@@ -42,7 +42,9 @@
   "USGS Water Science School: the water cycle, evaporation (usgs.gov)",
   "IPCC (2021) Sixth Assessment Report, Working Group I, Chapter 11: Weather and climate extreme events in a changing climate",
   "NOAA: Typhoon Tip (1979), largest tropical cyclone on record; NWS: haboobs; NOAA SPC: Enhanced Fujita scale",
-  "NOAA Aircraft Operations Center: Hurricane Hunters; WMO Global Observing System: radiosondes"
+  "NOAA Aircraft Operations Center: Hurricane Hunters; WMO Global Observing System: radiosondes",
+  "NOAA National Severe Storms Laboratory: Lightning basics",
+  "NOAA Space Weather Prediction Center: Aurora"
  ],
  "chapters": [
   {
@@ -242,6 +244,14 @@
      "callout": [
       "WHEN THUNDER ROARS,",
       "GO INDOORS"
+     ]
+    },
+    {
+     "text": "A single bolt of lightning heats the air around it to around thirty thousand degrees Celsius, several times hotter than the surface of the Sun. The air expands so suddenly that it sends out a shock wave, and that is the thunder we hear. Count the seconds between flash and thunder: every three seconds means the storm is roughly one kilometre away.",
+     "media": [
+      "video:storm approaching",
+      "video:dark storm clouds",
+      "storm"
      ]
     }
    ]
@@ -523,6 +533,14 @@
      "callout": [
       "BALL",
       "LIGHTNING"
+     ]
+    },
+    {
+     "text": "Some of the strangest skies are not caused by weather at all. The northern and southern lights appear when particles from the Sun crash into gases high in our atmosphere. Oxygen glows green and red, and nitrogen adds blue and purple. The lights dance in great curtains, often more than one hundred kilometres above the ground.",
+     "media": [
+      "video:lightning night",
+      "video:storm at night",
+      "video:glowing sky"
      ]
     }
    ]

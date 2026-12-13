@@ -43,7 +43,10 @@
   "NOAA / Met Office: how rainbows form, secondary rainbows and Alexander's dark band; Encyclopaedia Britannica: rainbow",
   "Smithsonian Magazine and NPS Death Valley: Racetrack Playa; Antarctic Treaty / NSF: Taylor Glacier Blood Falls",
   "Hofmann et al. (2015) Hair ice on rotten wood: microscopic and fungal origins, Biogeosciences 12; Wegener (1918) Haareis auf morschem Holz, Die Naturwissenschaften 6",
-  "Sarfati, Hayes & Peleg (2021) Self-organization in natural swarms of Photinus carolinus synchronous fireflies, Science Advances 7"
+  "Sarfati, Hayes & Peleg (2021) Self-organization in natural swarms of Photinus carolinus synchronous fireflies, Science Advances 7",
+  "Encyclopaedia Britannica: Bioluminescence (luciferin and luciferase)",
+  "Smithsonian Ocean: Bioluminescence and red deep-sea animals",
+  "Smithsonian National Zoo: Why are flamingos pink?"
  ],
  "chapters": [
   {
@@ -207,6 +210,14 @@
       "~75%",
       "GLOW"
      ]
+    },
+    {
+     "text": "Almost all of the living light in the sea is blue or green. These colours travel farthest through seawater, while red light fades away within a few metres. That is why so many deep sea animals are red. In the darkness below, red looks black, making them almost invisible to the creatures around them.",
+     "media": [
+      "video:deep sea creatures",
+      "video:jellyfish glowing",
+      "video:deep ocean"
+     ]
     }
    ]
   },
@@ -265,6 +276,14 @@
      "callout": [
       "TOGETHER,",
       "IN TIME"
+     ]
+    },
+    {
+     "text": "A firefly's light comes from a chemical reaction inside its body. A substance called luciferin reacts with oxygen, helped by an enzyme called luciferase, and the energy is released as light. Very little of that energy is wasted as heat, so the glow is often called cold light. Each species has its own flash pattern, a code for finding a mate.",
+     "media": [
+      "video:fireflies",
+      "video:fireflies night forest",
+      "video:glowing insects"
      ]
     }
    ]
@@ -594,6 +613,14 @@
      "callout": [
       "A FLAMINGO",
       "NURSERY"
+     ]
+    },
+    {
+     "text": "Flamingos are not born pink. Their chicks are grey and white. The pink colour comes from their food: the algae and tiny shrimp they filter from the water contain natural pigments called carotenoids. As the birds digest their meals, the pigments build up in their feathers, legs and skin, turning them pink.",
+     "media": [
+      "video:flamingos",
+      "video:lesser flamingos",
+      "video:flamingo flock"
      ]
     }
    ]

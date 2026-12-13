@@ -41,7 +41,10 @@
   "Currie et al. (1999) Fungus-growing ants use antibiotic-producing bacteria to control garden parasites, Nature 398",
   "Royal Botanic Gardens, Kew: Rafflesia arnoldii; Encyclopaedia Britannica: Rafflesia",
   "FAO & FILAC (2021) Forest governance by indigenous and tribal peoples",
-  "Global Forest Watch / University of Maryland: tropical primary forest loss (globalforestwatch.org)"
+  "Global Forest Watch / University of Maryland: tropical primary forest loss (globalforestwatch.org)",
+  "Smithsonian: Morpho butterfly structural colour",
+  "Yu H. et al. (2015) The fertilizing role of African dust in the Amazon rainforest, Geophysical Research Letters 42",
+  "Encyclopaedia Britannica: Brazil nut"
  ],
  "teaser_lines": [
   "Rainforests cover only about six percent of Earth's land, yet they are home to around half of all the land animals and plants on the planet.",
@@ -212,6 +215,14 @@
      "callout": [
       "THE FOREST",
       "MAKES RAIN"
+     ]
+    },
+    {
+     "text": "Every year, winds carry millions of tonnes of dust from the Sahara Desert across the Atlantic Ocean. Some of it falls on the Amazon rainforest, bringing phosphorus, a nutrient that the heavy rains constantly wash out of the soil. In a way, the largest hot desert on Earth helps to feed the largest rainforest.",
+     "media": [
+      "video:tropical rain",
+      "video:rain forest",
+      "video:storm clouds"
      ]
     }
    ]
@@ -390,6 +401,14 @@
       "FARMING FOR",
       "MILLIONS OF YEARS"
      ]
+    },
+    {
+     "text": "The Brazil nut tree depends on its neighbours. Its heavy flowers can only be opened by large, strong bees. Its hard seed pods are cracked open by agoutis, rodents with teeth sharp enough to gnaw through them. Agoutis bury some of the nuts to eat later, and the ones they forget grow into new trees.",
+     "media": [
+      "video:leafcutter ant nest",
+      "video:ants",
+      "video:ants macro"
+     ]
     }
    ]
   },
@@ -507,6 +526,14 @@
      "callout": [
       "EATING",
       "CLAY"
+     ]
+    },
+    {
+     "text": "Some of the brightest colours in the rainforest are not made by pigment at all. The dazzling blue of a morpho butterfly comes from tiny ridges on the scales of its wings. Their shape reflects blue light and cancels out other colours, so the wings shimmer and flash as the butterfly flaps through the forest.",
+     "media": [
+      "video:macaws clay lick",
+      "video:macaws",
+      "video:scarlet macaw"
      ]
     }
    ]

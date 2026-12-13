@@ -39,7 +39,9 @@
   "Nweeia et al. (2014) Sensory ability in the narwhal tooth organ system, The Anatomical Record 297",
   "Larson et al. (2014) Wood frog adaptations to overwintering in Alaska, Journal of Comparative Physiology B 184",
   "Krebs (2011) Of lemmings and snowshoe hares: the ecology of northern Canada, Proc. R. Soc. B 278",
-  "NOAA Arctic Report Card (arctic.noaa.gov)"
+  "NOAA Arctic Report Card (arctic.noaa.gov)",
+  "Polar Bears International: polar bear skin and fat",
+  "Hogg C. et al. (2011) Arctic reindeer extend their visual range into the ultraviolet, Journal of Experimental Biology 214"
  ],
  "chapters": [
   {
@@ -160,6 +162,14 @@
      "callout": [
       "CUBS BORN",
       "IN THE DARK"
+     ]
+    },
+    {
+     "text": "Beneath that thick coat, a polar bear's skin is actually black, which helps it absorb warmth from the sun. Under the skin lies a layer of fat that can be more than ten centimetres thick. It keeps the bear warm in freezing water and stores energy for the long months when hunting is hard.",
+     "media": [
+      "video:polar bear cubs",
+      "polar bear mother cubs",
+      "video:polar bear family"
      ]
     }
    ]
@@ -365,6 +375,14 @@
      "callout": [
       "CLICKING",
       "KNEES"
+     ]
+    },
+    {
+     "text": "Reindeer have a remarkable way of seeing in the dark polar winter. Their eyes can detect ultraviolet light, which most mammals cannot see. Against the bright snow, lichen and the fur of wolves absorb ultraviolet light and stand out as dark shapes, helping the reindeer find food and spot danger in the dim winter light.",
+     "media": [
+      "video:reindeer herd snow",
+      "reindeer walking snow",
+      "video:reindeer migration"
      ]
     }
    ]
