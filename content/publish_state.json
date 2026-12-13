@@ -319,12 +319,13 @@
      "url": "https://www.facebook.com/reel/1842074717003984/"
     },
     "instagram": {
-     "attempts": 1,
-     "caption": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal 🤯\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #NileCrocodile #Animals #Savanna #Predators #Cheetah\n\nPhotos via Pixabay & Wikimedia Commons: VarietycinemaProduction (Pixabay Content License); EclipseChasers (Pixabay Content License); NTbk (Pixabay Content License); dianakuehn30010 (Pixabay Content License); BAIDOU9 (Pixabay Content License); ENakhim (Pixabay Content License); Wiz Science™ (CC BY 3.0)",
-     "error": "permanent: HTTP 400",
-     "last_attempt": "2026-12-13T14:25:04Z",
-     "status": "blocked",
-     "updated": "2026-12-13T14:25:40Z"
+     "attempts": 2,
+     "caption": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal 🤯\n\nCrocodilians have the strongest bite ever measured in a living animal. Here is what scientists found.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #NileCrocodile #Animals #Savanna #Predators #Cheetah\n\nPhotos via Pixabay & Wikimedia Commons: VarietycinemaProduction (Pixabay Content License); EclipseChasers (Pixabay Content License); BAIDOU9 (Pixabay Content License); ENakhim (Pixabay Content License); Steve Slater (CC BY 2.0); Kandukuru Nagarjun from Bangalore, India (CC BY 2.0); Esin Üstün from Istanbul, Turkey (CC BY 2.0); Wiz Science™ (CC BY 3.0)",
+     "last_attempt": "2026-12-13T14:44:56Z",
+     "post_id": "18014908457777022",
+     "status": "published",
+     "updated": "2026-12-13T14:45:34Z",
+     "url": "https://www.instagram.com/reel/Dg5H5QwOEhy/"
     },
     "youtube": {
      "attempts": 1,
@@ -335,7 +336,7 @@
      "url": "https://youtu.be/7uBciYiPLBs"
     }
    },
-   "sha256": "4b32d9f2567a2f9445f4e1d191400f0fa16182bca8b3816a3854cd968ca82c74",
+   "sha256": "a3d37a468cf088af0916b6b70f08ed136bf0ecb9210a034abce73ea265c2f7a4",
    "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal"
   }
  }
