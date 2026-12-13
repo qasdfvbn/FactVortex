@@ -34,6 +34,10 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
+      - uses: actions/cache@v5     # the free CLIP model of the shot check (yt/shotcheck.py), ~150 MB
+        with:
+          path: ~/.cache/shotcheck
+          key: shotcheck-clip-b32-q
       - id: pick
         run: |
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['documentaries']).lower())")

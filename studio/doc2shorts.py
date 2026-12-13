@@ -398,6 +398,14 @@ def plan_moment(doc, paras, cfg):
                                 and not stand_alone(sentences(x["text"])[0], x["chapter"]))
             sents = [(s, para) for s in ps[ps.index(hook[2]) + 1:]] + \
                     [(s, x) for x in run[k + 1:] for s in sentences(x["text"])]
+            # still short: the chapter's next paragraphs keep the story in order; earlier ones last
+            nxt = paras[paras.index(run[-1]) + 1:]
+            for x in nxt:
+                if nwords(hook[1]) + sum(nwords(s) for s, _ in sents) >= cfg["min_words"]:
+                    break
+                if x["ci"] != para["ci"] or not ok(x):
+                    break
+                sents += [(s, x) for s in sentences(x["text"])]
             if nwords(hook[1]) + sum(nwords(s) for s, _ in sents) < cfg["min_words"]:
                 sents += [(s, x) for x in run[:k] if ok(x) for s in sentences(x["text"])]
     shown = {b["keyword"] for b in beats}

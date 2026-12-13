@@ -3,7 +3,7 @@
 A free CLIP model (Xenova/clip-vit-base-patch32, quantized ONNX, ~150 MB, CPU via onnxruntime;
 downloaded once from Hugging Face and cached) scores each checked frame against "a photo of a
 <animal>" and a list of look-alikes and empty scenes. A frame passes when the named animal is the
-best label or has at least MIN_PROB; a clip passes when most checked frames pass.
+best label or has at least MIN_PROB; a clip passes only when every checked frame passes.
 
 Only animal subjects are checked (abstract subjects such as "pressure" cannot be judged this way).
 When the model cannot be loaded the check says so and does not block (the review blocklist and
@@ -124,11 +124,12 @@ def check(frames, subject):
         sc = frame_scores(f, subject)
         best = max(sc, key=sc.get)
         mine = sc[f"a {subject}"]
-        ok = best == f"a {subject}" or mine >= MIN_PROB
+        ok = bool(best == f"a {subject}" or mine >= MIN_PROB)
         passes += ok
         notes.append(f"{subject} {mine:.2f}" + ("" if ok else f" < {best[2:] if best.startswith('a ') else best} {sc[best]:.2f}"))
-    ok = passes * 2 > len(frames)
-    return ok, "; ".join(notes)
+    # every checked frame must show the animal (a clip that wanders off it, like the crocodile clip
+    # whose middle showed only the riverbed, is not used)
+    return bool(frames) and passes == len(frames), "; ".join(notes)
 
 
 if __name__ == "__main__":
