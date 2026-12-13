@@ -25,7 +25,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: make-video        # never at the same time as a scheduled slot (same video, same state)
+  # same group as make-video for this video: never two runs of one video at the same time
+  group: publish-${{ inputs.id || 'meta-retry' }}
   cancel-in-progress: false
 
 jobs:
