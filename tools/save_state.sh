@@ -10,7 +10,7 @@ git config user.email "actions@users.noreply.github.com"
 python -m growth.inventory >/dev/null 2>&1 || echo "inventory not rebuilt"
 # Everything the records and the generated reports touch (MONTH_READINESS.md is rebuilt by the
 # inventory; leaving it out kept an unstaged change that blocked every retry).
-add_records() { for p in content CONTENT_CALENDAR.md MONTH_READINESS.md docs/credits; do
+add_records() { for p in content CONTENT_CALENDAR.md MONTH_READINESS.md docs/credits research; do
   [ -e "$p" ] && git add -A -- "$p"; done; return 0; }
 add_records
 git commit -qm "$msg" || exit 0
@@ -18,7 +18,7 @@ for i in 1 2 3 4; do
   git pull --rebase --autostash -q && git push -q && exit 0
   git rebase --abort 2>/dev/null || true
   mine=$(mktemp -d)
-  git diff --no-renames --name-only --diff-filter=d HEAD~1 HEAD -- content docs/credits > $mine/files
+  git diff --no-renames --name-only --diff-filter=d HEAD~1 HEAD -- content docs/credits research MONTH_READINESS.md > $mine/files
   git diff --no-renames --name-only --diff-filter=D HEAD~1 HEAD -- content > $mine/gone
   cp content/publish_state.json $mine/state.json 2>/dev/null || echo '{"videos": {}}' > $mine/state.json
   tar -cf $mine/files.tar -T $mine/files 2>/dev/null || true
