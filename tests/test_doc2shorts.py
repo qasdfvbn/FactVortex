@@ -189,3 +189,19 @@ def test_short_planned_teaser_is_written_again(tmp_path, monkeypatch):
     (out / "05-x/d05-2-fact-x.json").write_text(json.dumps(good))
     (out / "05-x/d05-3-teaser-x.json").write_text(json.dumps(good))
     assert not d._incomplete("05-x", cfg)
+
+
+def test_nasa_material_counts_as_footage(monkeypatch):
+    monkeypatch.setenv("PIXABAY_API_KEY", "x")
+    assert d.video_supply(["nasa:Jupiter Juno", "nasa:Saturn Cassini"]) is None    # never "0 clips"
+
+
+def test_replanned_film_keeps_one_short_per_kind(tmp_path, monkeypatch):
+    import json
+    out = tmp_path / "doc_shorts"; (out / "08-v").mkdir(parents=True)
+    monkeypatch.setattr(d, "OUT", out); monkeypatch.setattr(d, "DONE", tmp_path / "done")
+    monkeypatch.setattr(d, "ROOT", tmp_path)
+    good = json.dumps({"beats": [{"text": "word " * 60}]})
+    for n in ("d08-1-moment-v", "d08-2-fact-v", "d08-2-teaser-v", "d08-3-teaser-v"):
+        (out / f"08-v/{n}.json").write_text(good)
+    assert d._incomplete("08-v", d.settings()[0])           # two teasers: planned again
