@@ -372,6 +372,40 @@
    },
    "sha256": "a3d37a468cf088af0916b6b70f08ed136bf0ecb9210a034abce73ea265c2f7a4",
    "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal"
+  },
+  "d04-1-moment-savanna-predators": {
+   "created": "2026-12-13T20:40:04Z",
+   "id": "d04-1-moment-savanna-predators",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "How Lions Really Hunt\n\nDespite the male's famous mane, most of the hunting is done by the lionesses. A scene from our documentary Kings of the Savanna.\n\n#Lion #Savanna #Predators\n\n🎬 Watch the full documentary “Kings of the Savanna” on YouTube:\n▶️ https://youtu.be/X-HKS5LLkxg\n\nPhotos via Pixabay: NickyPe (Pixabay Content License); RoyBuri (Pixabay Content License); quantumfieldcoach (Pixabay Content License); ahrordzon (Pixabay Content License); u_7ifvkc4oku (Pixabay Content License); KunalKapoor7 (Pixabay Content License); Thamnt_68690 (Pixabay Content License); NguyenTham_NTB (Pixabay Content License)",
+     "last_attempt": "2026-12-13T20:40:37Z",
+     "post_id": "1472397831730695",
+     "status": "published",
+     "updated": "2026-12-13T20:41:06Z",
+     "url": "https://www.facebook.com/reel/1472397831730695/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "How Lions Really Hunt 🤯\n\nDespite the male's famous mane, most of the hunting is done by the lionesses. A scene from our documentary Kings of the Savanna.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #Savanna #Predators #Cheetah #Leopard #Hyena\n\nPhotos via Pixabay: NickyPe (Pixabay Content License); RoyBuri (Pixabay Content License); quantumfieldcoach (Pixabay Content License); ahrordzon (Pixabay Content License); u_7ifvkc4oku (Pixabay Content License); KunalKapoor7 (Pixabay Content License); Thamnt_68690 (Pixabay Content License); NguyenTham_NTB (Pixabay Content License)",
+     "last_attempt": "2026-12-13T20:40:05Z",
+     "post_id": "18154951222569721",
+     "status": "published",
+     "updated": "2026-12-13T20:40:37Z",
+     "url": "https://www.instagram.com/reel/Dg5wiU2N3Sa/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-13T20:40:04Z",
+     "post_id": "jhzWLCqPRBo",
+     "status": "published",
+     "updated": "2026-12-13T20:40:04Z",
+     "url": "https://youtu.be/jhzWLCqPRBo"
+    }
+   },
+   "sha256": "0755eea89e54e6b1654112c62c095c7d4f69c83d5d6ee631c620faf9d907609e",
+   "title": "How Lions Really Hunt"
   }
  }
 }

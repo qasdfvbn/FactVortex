@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-13T20:16Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-13T20:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -18,14 +18,14 @@
 |---|---|---|---|---|---|---|---|
 | شورت | 150 | 29 | 29 | 29 | 0 | 0 | 121 |
 | وثائقي | 15 | 1 | 1 | 1 | 0 | 0 | 14 |
-| مقتطف وثائقي | 46 | 6 | 6 | 6 | 0 | 0 | 40 |
-| **المجموع** | 211 | 36 | 36 | 36 | 0 | 0 | 175 |
+| مقتطف وثائقي | 46 | 6 | 6 | 6 | 1 | 0 | 40 |
+| **المجموع** | 211 | 36 | 36 | 36 | 1 | 0 | 175 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 13/12 23:40 | 13/12 20:40 | مقتطف وثائقي | d04-1-moment-savanna-predators | How Lions Really Hunt | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d04-1-moment-savanna-predators.tar (sha256 e861db157a) | — |
+| الأحد 13/12 23:40 | 13/12 20:40 | مقتطف وثائقي | d04-1-moment-savanna-predators | How Lions Really Hunt | منشور | — | [facebook](https://www.facebook.com/reel/1472397831730695/) [instagram](https://www.instagram.com/reel/Dg5wiU2N3Sa/) [youtube](https://youtu.be/jhzWLCqPRBo) |
 | الاثنين 14/12 03:40 | 14/12 00:40 | شورت | 011-butterflies-taste-feet | Butterflies Taste With Their Feet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/011-butterflies-taste-feet.tar (sha256 f6ef8e43ff) | — |
 | الاثنين 14/12 05:40 | 14/12 02:40 | شورت | 012-oxford-aztecs | Oxford University Is Older Than the Aztecs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/012-oxford-aztecs.tar (sha256 ed74e2d8c5) | — |
 | الاثنين 14/12 07:40 | 14/12 04:40 | شورت | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/013-lightning-hotter-sun.tar (sha256 8da3535356) | — |
@@ -245,3 +245,4 @@
 | 2026-12-13 02:40 | 039-gecko-feet | How Geckos Walk on Ceilings | [رابط](https://youtu.be/nL_JmYGsgvQ) | [رابط](https://www.instagram.com/reel/Dg308f_q_s7/) | [رابط](https://www.facebook.com/reel/1171226898822502/) |
 | 2026-12-13 14:25 | d04-2-fact-savanna-predators | Crocodilians Have the Strongest Bite Ever Measured in a Living Animal | [رابط](https://youtu.be/7uBciYiPLBs) | [رابط](https://www.instagram.com/reel/Dg5H5QwOEhy/) | [رابط](https://www.facebook.com/reel/1842074717003984/) |
 | 2026-12-13 15:40 | 010-cloud-weight | A Cloud Weighs More Than 100 Elephants | [رابط](https://youtu.be/oeCQWDtVOQI) | [رابط](https://www.instagram.com/reel/Dg5ONq9K2fh/) | [رابط](https://www.facebook.com/reel/2788979144855236/) |
+| 2026-12-13 20:40 | d04-1-moment-savanna-predators | How Lions Really Hunt | [رابط](https://youtu.be/jhzWLCqPRBo) | [رابط](https://www.instagram.com/reel/Dg5wiU2N3Sa/) | [رابط](https://www.facebook.com/reel/1472397831730695/) |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:16Z",
+ "generated": "2026-12-13T20:41Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d04-1-moment-savanna-predators",
    "title": "How Lions Really Hunt",
    "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "04-savanna-predators",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2201,7 +2201,7 @@
     "video produced": 6,
     "passed review": 6,
     "scheduled": 6,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 40
@@ -2213,7 +2213,8 @@
    "documentary": 15
   },
   "status": {
-   "doc-short: Ready to Publish": 6,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 5,
    "doc-short: Script Ready": 40,
    "documentary: Ready to Publish": 1,
    "documentary: Script Ready": 14,

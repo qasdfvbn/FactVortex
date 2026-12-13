@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T20:16Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T20:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,7 +11,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Ready to Publish | 6 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 5 |
 | doc-short | Script Ready | 40 |
 | documentary | Ready to Publish | 1 |
 | documentary | Script Ready | 14 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 |---|---|---|---|---|---|---|---|---|
 | short | 150 | 29 | 29 | 29 | 0 | 0 | 0 | 121 |
 | documentary | 15 | 1 | 1 | 1 | 0 | 0 | 0 | 14 |
-| doc-short | 46 | 6 | 6 | 6 | 0 | 0 | 0 | 40 |
+| doc-short | 46 | 6 | 6 | 6 | 1 | 0 | 0 | 40 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Published | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 03:40 | 00:40 | Short | Butterflies Taste With Their Feet | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 05:40 | 02:40 | Short | Oxford University Is Older Than the Aztecs | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 07:40 | 04:40 | Short | Lightning Is Hotter Than the Sun | Ready to Publish | YouTube, Instagram, Facebook |
