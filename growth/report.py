@@ -15,8 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_GROUP, MIN_TOTAL, EXPLORE, SHRINK = 5, 20, 0.2, 5
-SLOTS_UTC = ["00:40", "12:40", "15:40", "18:40", "21:40"]
-DOC_SLOTS = "الخميس والأحد 15:10 UTC"
+SLOTS_UTC = ["00:40", "02:40", "15:40", "18:40", "22:40"]   # fallback; schedule.json wins
+DOC_SLOTS = "كل يومين 20:10 UTC"
 NAMES = {"youtube": "يوتيوب", "instagram": "إنستغرام", "facebook": "فيسبوك"}
 YPP = {"subs": 1000, "watch_hours": 4000, "shorts_views_90d": 10_000_000,
        "lower_subs": 500, "lower_watch_hours": 3000, "lower_shorts_views_90d": 3_000_000}
@@ -73,7 +73,8 @@ def rows(db):
                         "avg_pct": m.get("averageViewPercentage"), "completion": m.get("completion_ratio"),
                         "subs_gained": m.get("subscribersGained"), "followers_from_video": m.get("post_video_followers"),
                         "age_label": (last or {}).get("label"), "topic": f.get("topic"), "series": f.get("series"),
-                        "cinematic": f.get("cinematic"), "cta": f.get("cta")})
+                        "cinematic": f.get("cinematic"), "cta": f.get("cta"),
+                        "doc_kind": f.get("doc_kind"), "documentary": f.get("documentary")})
     return out
 
 
@@ -224,6 +225,10 @@ def build(db, now=None):
             "comments": sorted([c for c in db.get("comments", {}).values() if c.get("status") == "pending"],
                                key=lambda c: c.get("at") or "", reverse=True)[:50],
             "cta": compare(rs, "cta", metric="subs_gained"),
+            # which kind of documentary Short works best (moment / fact / teaser), same 24 h age,
+            # groups below the minimum sample are shown but not ranked
+            "doc_shorts": {"views": compare(rs, "doc_kind"), "retention": compare(rs, "doc_kind", metric="avg_pct"),
+                           "subs": compare(rs, "doc_kind", metric="subs_gained")},
             "costs": "0$ — GitHub Actions للمستودع العام وواجهات YouTube وMeta وWikipedia مجانية؛ لا خدمات مدفوعة",
             "videos": rs}
 
@@ -250,6 +255,16 @@ def arabic(d, weekly=False):
             if not c["enough"]:
                 L.append(f"- بيانات غير كافية للحكم ({c['n']} فيديو؛ المطلوب {MIN_TOTAL}). لا قرارات بعد.")
             L += [f"- {g['group']}: متوسط {g['avg']} ({g['n']} فيديو){'' if g['enough'] else ' — عينة صغيرة'}" for g in c["groups"][:8]]
+        ds = d.get("doc_shorts") or {}
+        if ds and ds["views"]["n"]:
+            names = {"moment": "المشهد المثير", "fact": "المعلومة المدهشة", "teaser": "الإعلان التشويقي"}
+            L += ["", "## شورتس الوثائقيات (يوتيوب عند 24 ساعة)"]
+            if not ds["views"]["enough"]:
+                L.append(f"- بيانات غير كافية للحكم ({ds['views']['n']} فيديو). لا قرارات بعد.")
+            ret = {g["group"]: g for g in ds["retention"]["groups"]}
+            L += [f"- {names.get(g['group'], g['group'])}: متوسط {g['avg']} مشاهدة"
+                  + (f"، نسبة المشاهدة {ret[g['group']]['avg']}%" if g["group"] in ret else "")
+                  + f" ({g['n']} فيديو){'' if g['enough'] else ' — عينة صغيرة'}" for g in ds["views"]["groups"]]
         L += ["", "## مواعيد النشر", f"- {d['schedule']['recommend'] or d['schedule']['why']}"]
         m = d["monetization"]
         if m:

@@ -1,0 +1,57 @@
+{
+ "id": "085-europa-ocean",
+ "title": "This Moon May Hold More Water Than Earth",
+ "thumbnail_text": [
+  "2X",
+  "EARTH'S WATER"
+ ],
+ "beats": [
+  {
+   "text": "Jupiter's moon Europa may hold twice the water of Earth's oceans.",
+   "keyword": "2X OUR OCEANS"
+  },
+  {
+   "text": "Europa is covered in ice, cracked into long brown lines.",
+   "keyword": "ICE SHELL"
+  },
+  {
+   "text": "But under that shell, scientists think there's a salty ocean of liquid water.",
+   "keyword": "HIDDEN OCEAN"
+  },
+  {
+   "text": "The clue came from its magnetic field, measured by the Galileo spacecraft.",
+   "keyword": "GALILEO CLUE"
+  },
+  {
+   "text": "NASA's Europa Clipper is now on its way to check if it could support life.",
+   "keyword": "EUROPA CLIPPER"
+  },
+  {
+   "text": "An ocean world, hiding in plain sight. Follow for one real fact a day.",
+   "keyword": "OCEAN WORLD"
+  }
+ ],
+ "description": "NASA: Europa likely has a global salty ocean beneath its icy shell, with perhaps twice the water of Earth's oceans. Galileo magnetometer data (Kivelson et al., Science 2000) indicated a conducting subsurface ocean. Europa Clipper launched in October 2024.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "europa",
+  "jupiter",
+  "space facts",
+  "planets",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Europa",
+  "Kivelson et al. (2000) Science 289: 1340-1343",
+  "NASA: Europa Clipper mission"
+ ],
+ "media": [
+  "nasa:Europa",
+  "nasa:Europa Galileo",
+  "nasa:Europa Juno",
+  "nasa:Jupiter Juno",
+  "nasa:Europa Clipper",
+  "nasa:Europa ice surface"
+ ]
+}

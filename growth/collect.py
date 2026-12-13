@@ -60,7 +60,10 @@ def features(s):
             "words": len(narr.split()), "sentences": len(sents), "cinematic": bool(s.get("shots")),
             "scenes": [sh.get("scene") for sh in s.get("shots", [])][:12], "ambience": s.get("ambience"),
             "priority": s.get("priority", 1), "series": s.get("series"), "experiment": s.get("experiment"),
-            "topic": s.get("topic") or (s.get("tags") or [""])[0], "cta": s.get("cta_variant")}
+            "topic": s.get("topic") or (s.get("tags") or [""])[0], "cta": s.get("cta_variant"),
+            # documentary Shorts: which film they come from and which of the three kinds they are
+            "doc_kind": (s.get("doc_short") or {}).get("kind"),
+            "documentary": (s.get("documentary") or {}).get("id")}
 
 
 def register(db, state_path=ROOT / "content/publish_state.json"):

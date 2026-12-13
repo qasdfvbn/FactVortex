@@ -1,0 +1,53 @@
+{
+ "id": "090-archerfish-spit",
+ "title": "The Fish That Shoots Insects Out of the Air",
+ "thumbnail_text": [
+  "SHOOTS",
+  "INSECTS"
+ ],
+ "beats": [
+  {
+   "text": "Archerfish shoot insects out of the air with a jet of water.",
+   "keyword": "WATER JET"
+  },
+  {
+   "text": "Archerfish live in mangroves and rivers in Southeast Asia and northern Australia.",
+   "keyword": "MANGROVES"
+  },
+  {
+   "text": "Here's the trick: it presses its tongue against a groove in its mouth to form a tube, then squeezes.",
+   "keyword": "WATER GUN"
+  },
+  {
+   "text": "Adults can hit a bug on a leaf more than a metre above the water, and the insect falls straight in.",
+   "keyword": "1+ METRE"
+  },
+  {
+   "text": "They even correct for the bending of light at the water's surface when they aim. Follow for one strange fact a day.",
+   "keyword": "AIMS THROUGH WATER"
+  }
+ ],
+ "description": "Archerfish (Toxotes) form a gun barrel between a groove in the roof of the mouth and the tongue, and spit jets that knock insects off vegetation; adults can hit prey well over 1 m above the surface and compensate for refraction at the air-water interface (Schuster et al., Current Biology, 2006; Vailati et al., Physical Review Fluids, 2012).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "archerfish",
+  "fish",
+  "animal facts",
+  "animals",
+  "wildlife",
+  "nature",
+  "shorts"
+ ],
+ "sources": [
+  "Schuster et al. (2006) Animal cognition: how archer fish learn to down rapidly moving targets, Current Biology 16",
+  "Vailati, Zinnato & Cerbino (2012) How archer fish achieve a powerful impact, PLoS ONE 7",
+  "Encyclopaedia Britannica: Archerfish"
+ ],
+ "media": [
+  "archerfish",
+  "Toxotes jaculatrix",
+  "archer fish shooting water",
+  "mangrove fish",
+  "fish underwater",
+  "insect on leaf"
+ ]
+}

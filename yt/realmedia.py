@@ -26,6 +26,9 @@ NASA = "https://images-api.nasa.gov/search"
 
 OK_LICENSE = re.compile(r"^(public domain|pd[\s-]|pd$|cc0|cc[\s-]by[\s-]\d|cc[\s-]by \d|attribution$)", re.I)
 BAD_LICENSE = re.compile(r"\b(sa|nc|nd|share ?alike|gfdl)\b", re.I)
+# museum specimen photos: a catalogue number "(AM MA120955-1)" or a taxonomic authority "(Linnaeus, 1758)"
+SPECIMEN = re.compile(r"\((?:AM|NHM|NHMUK|USNM|MCZ|FMNH|ROM|NMNH|MNHN|ZMB|RMNH|MVZ|CAS|LACM|YPM|AMNH)[ _:-]?[A-Z]*[ _:-]?\d+|"
+                      r"\([A-Z][a-zé]+(?: (?:&|and|et) [A-Z][a-z]+)?,? 1[789]\d\d\)")
 BAD_TITLE = re.compile(r"\b(maps?|diagrams?|charts?|graphs?|logos?|drawings?|illustrations?|sketch(es)?|stamps?|"
                        r"coins?|posters?|paintings?|engravings?|plates?|svg|icons?|screenshots?|text|scheme|"
                        r"schema|labels?|labell?ed|annotated|infographics?|cartoons?|clipart|book|page|"
@@ -141,7 +144,7 @@ def commons(query, limit=25, landscape=False, video=False):
             continue
         elif landscape and (w < 1600 or w / max(1, h) < 1.2 and w < 2400):
             continue
-        if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats):
+        if not license_ok(lic) or BAD_TITLE.search(title) or BAD_CATS.search(cats) or SPECIMEN.search(title):
             continue
         if not relevant(query, title, cats, strict=video):
             continue
@@ -157,7 +160,18 @@ def commons(query, limit=25, landscape=False, video=False):
             continue
         if not species_ok(query, title + " " + cats):
             continue
-        out.append({"url": ii["url"] if video else (ii.get("thumburl") or ii["url"]), "page": ii.get("descriptionurl", ""),
+        if video and landscape and w / max(1, h) < 1.3:
+            continue
+        if video and re.search(r"\b(animation|animated|visuali[sz]ation|simulation|rendering|render|concept|cgi|"
+                               r"artist|illustration|model|3d|blender|game|gameplay|timelapse of map|tutorial)\b",
+                               title + " " + cats, re.I):
+            continue
+        url = ii.get("thumburl") or ii["url"]
+        if video:   # Commons' own transcode (smaller, plays everywhere); the original is the fallback
+            name = ii["url"].rsplit("/", 1)[-1]
+            url = (ii["url"].replace("/wikipedia/commons/", "/wikipedia/commons/transcoded/", 1)
+                   + f"/{name}.{'1080p' if h >= 1080 else '720p'}.vp9.webm")
+        out.append({"url": url, "orig": ii["url"] if video else None, "page": ii.get("descriptionurl", ""),
                     "kind": "video" if video else "photo",
                     "title": title.replace("File:", ""), "author": _clean((md.get("Artist") or {}).get("value")) or "unknown",
                     "license": lic, "source": "Wikimedia Commons"})
@@ -236,7 +250,10 @@ BAD_TAGS = re.compile(r"\b(animation|animated|cartoon|anime|3d|render(ing)?|cgi|
                       r"loop(able)?|vj|abstract|background|particles?|fractal|digital|virtual|game|toy|plush|"
                       r"zoo|captivity|captive|falconry|enclosure|cage|aquarium|exhibit|visitors?|hoop|training|tricks?|"
                       r"performance|show|dolphinarium|marine park|sea ?world|pool|fishing|fisherm[ae]n|caught|angling|"
-                      r"surf(er|ing)|wind ?surf\w*|kite ?surf\w*|tourists?|circus|statue|sculpture|drawing|painting)\b", re.I)
+                      r"surf(er|ing)|wind ?surf\w*|kite ?surf\w*|tourists?|circus|statue|sculpture|drawing|painting|"
+                      r"food|seafood|cooking|cooked|kitchen|chef|recipe|ingredients?|grill(ed|ing)?|barbecue|bbq|skewers?|"
+                      r"fried|boiling|saucepan|cutting board|knife|sashimi|sushi|dish|meal|cuisine|restaurant|pickled|"
+                      r"rollmop|canned|fillet|frozen food|soap bubbles?|bird feeder|birdseed)\b", re.I)
 LATIN = {"panthera leo": "lion", "acinonyx jubatus": "cheetah", "panthera pardus": "leopard",
          "crocuta crocuta": "hyena", "lycaon pictus": "african wild dog", "crocodylus niloticus": "crocodile",
          "syncerus caffer": "buffalo", "orcinus orca": "orca", "carcharodon carcharias": "white shark",
@@ -306,7 +323,44 @@ def _pixabay_search(q, portrait=False):
     return hits
 
 
+PARTS = {"feet", "foot", "tube", "toe", "toes", "pads", "claw", "claws", "beak", "bill", "leg", "legs", "neck", "nose",
+         "mouth", "gills", "gill", "shell", "scales", "feathers", "feather", "fur", "paw", "paws", "horn", "horns",
+         "tusk", "tusks", "tongue", "teeth", "tooth", "jaw", "whiskers", "spines", "tentacles", "suckers", "body",
+         "tide", "pool", "pools", "rock", "rocks", "shore", "beach", "coast", "sand", "seabed", "bottom", "surface",
+         "flow", "eruption", "comb", "grove", "crater", "field", "plains", "close", "up", "timelapse", "time", "lapse", "footage", "shot", "view", "4k", "hd"}
+
+
+ANIMALS = set("""owl owls falcon falcons hawk eagle eagles kestrel tern terns gull gulls albatross penguin penguins
+flamingo flamingos hummingbird hummingbirds crow crows raven parrot parrots heron ostrich emu cassowary pigeon
+duck grebe lyrebird woodpecker vulture shark sharks whale whales dolphin dolphins orca orcas seal seals sealion
+walrus otter otters turtle turtles tortoise crocodile crocodiles alligator lizard gecko chameleon iguana snake
+python cobra frog frogs toad axolotl salamander newt fish starfish seastar jellyfish octopus squid cuttlefish crab
+lobster shrimp krill coral urchin ray manta eel seahorse lion lions lioness tiger leopard cheetah jaguar puma
+lynx hyena hyenas dog dogs wolf wolves fox elephant elephants giraffe giraffes zebra zebras hippo hippopotamus
+rhino rhinoceros buffalo wildebeest gazelle antelope impala deer moose bear bears panda koala kangaroo wombat
+sloth sloths monkey gorilla chimpanzee orangutan bat bats rat rats mouse squirrel beaver platypus camel horse
+butterfly butterflies moth bee bees wasp ant ants beetle spider tardigrade worm snail""".split())
+
+
 def _subject_core(words):
+    """(subject word, words that must all be in the tags).
+
+    When the query names an animal, the animal is the subject: "great horned owl" -> owl (not
+    "horned": no horned rhinos, poppies or grebes); the naming word right before it is kept for
+    species precision ("horned owl", "emperor penguin", but just "elephant" for "african elephant").
+    Otherwise the first meaningful word is the subject, with the second for precision."""
+    joined = " ".join(words)
+    for key, val in SPECIES.items():      # compound names: "tiger shark", "leopard seal", "white shark"
+        if re.search(rf"\b{re.escape(key)}s?\b", joined):
+            vw = val.split()
+            return vw[-1], [w for w in vw if w not in ("african", "great", "common")] or vw[-1:]
+    for k, w in enumerate(words):
+        if w in ANIMALS:
+            core = [w]
+            prev = words[k - 1] if k else ""
+            if prev and prev not in STOP and prev not in SUBJ_STOP and prev not in GENERIC and len(prev) > 2:
+                core = [prev, w]
+            return w, core
     subj = next((w for w in words if w not in SUBJ_STOP and len(w) > 2), words[0] if words else "")
     # species precision: "emperor penguin" needs both words (no king penguins, no emperor angelfish),
     # "peregrine falcon" both (no kestrels or eagles); "jellyfish underwater" just the animal
@@ -323,7 +377,11 @@ SPECIES = {"great white shark": "white shark", "white shark": "white shark", "ti
            "king penguin": "king penguin", "peregrine": "peregrine falcon", "bottlenose": "bottlenose dolphin",
            "wild dog": "african wild dog", "painted dog": "african wild dog", "snow leopard": "snow leopard",
            "polar bear": "polar bear", "brown bear": "brown bear", "grizzly": "grizzly bear", "giant squid": "giant squid",
-           "manta": "manta ray", "sea otter": "sea otter", "sea turtle": "sea turtle", "green turtle": "sea turtle"}
+           "manta": "manta ray", "sea otter": "sea otter", "sea turtle": "sea turtle", "green turtle": "sea turtle",
+           "sea star": "starfish", "seastar": "starfish", "bubble net": "humpback whale", "sea lion": "sea lion",
+           "water bear": "tardigrade", "reef shark": "reef shark", "blue shark": "blue shark",
+           "whitetip": "whitetip shark", "lemon shark": "lemon shark", "bull shark": "bull shark",
+           "electric eel": "electric eel", "mantis shrimp": "mantis shrimp", "pistol shrimp": "pistol shrimp"}
 
 
 SHOW = re.compile(r"sea ?world|marineland|loro parque|dolphinarium|circus|\bshow\b", re.I)
@@ -355,6 +413,16 @@ def subject_of(term):
     return subj
 
 
+def blocked_clips():
+    """Clip ids rejected after a visual review (wrong subject in frame, burned-in logos...), never used again.
+    content/footage_blocklist.json: {"pixabay": {"<id>": "reason"}, "urls": {"<url>": "reason"}}."""
+    try:
+        b = json.loads((ROOT / "content" / "footage_blocklist.json").read_text())
+    except (OSError, ValueError):
+        return set(), set()
+    return {str(k) for k in b.get("pixabay", {})}, set(b.get("urls", {}))
+
+
 def pixabay(term, portrait=False, limit=12):
     """Real (non-animated) Pixabay video clips for a query, HD/4K, subject-checked against tags.
     Pixabay content licence: free for commercial use, no attribution required (credited anyway)."""
@@ -368,12 +436,16 @@ def pixabay(term, portrait=False, limit=12):
             break
     subj, core = _subject_core(words)
     out, why = [], {}
+    block_ids, _ = blocked_clips()
 
     def rej(r):
         why[r] = why.get(r, 0) + 1
 
     for h in hits:
         tags = h.get("tags", "")
+        if str(h.get("id", "")) in block_ids:
+            rej("reviewed-out")
+            continue
         if h.get("type", "film") != "film":
             rej("type:" + str(h.get("type")))
             continue
@@ -454,6 +526,9 @@ def _stream(url, dest: Path, cap=220e6) -> bool:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Api-User-Agent": UA})
             with urllib.request.urlopen(req, timeout=120) as r, open(dest, "wb") as f:
+                size = int(r.headers.get("Content-Length") or 0)
+                if size > cap:             # decided from the header: no time spent on a file we would drop
+                    raise ValueError(f"file too large ({size / 1e6:.0f} MB)")
                 n = 0
                 while True:
                     b = r.read(1 << 20)
@@ -497,16 +572,25 @@ def _frame_stats(path):
     return flat > 0.8 and colours < 40
 
 
+def _dark_fraction(im):
+    """Share of near-black pixels (what ffmpeg's blackdetect counts as black)."""
+    import numpy as np
+    a = np.asarray(im.convert("L").resize((320, 180)))
+    return float((a < 16).mean())
+
+
 def download_video(c, dest: Path, min_seconds=3.0) -> bool:
     """Fetch a clip, check it decodes (>= 720p, long enough) and that sample frames are clean real
     footage (no readable text/watermarks, not flat cartoon graphics)."""
     import subprocess
+    if c.get("url") in blocked_clips()[1] or c.get("page") in blocked_clips()[1]:
+        return False
     raw = dest.with_suffix(".src")
-    if not _stream(c["url"], raw):
+    if not _stream(c["url"], raw, cap=150e6) and not (c.get("orig") and _stream(c["orig"], raw, cap=150e6)):
         return False
     try:
         pr = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
-                                        "stream=width,height:format=duration", "-of", "json", str(raw)],
+                                        "stream=width,height,r_frame_rate:format=duration", "-of", "json", str(raw)],
                                        capture_output=True, text=True, timeout=60).stdout or "{}")
         st = (pr.get("streams") or [{}])[0]
         dur = float((pr.get("format") or {}).get("duration") or 0)
@@ -515,7 +599,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
             raw.unlink()
             return False
         from PIL import Image
-        why = ""
+        why, dark = "", {}
         for i, at in enumerate((0.2, 0.5, 0.8)):
             frame = dest.with_suffix(f".probe{i}.jpg")
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * at:.2f}", "-i", str(raw), "-frames:v", "1",
@@ -524,6 +608,7 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 why = "no frame"
                 break
             im = Image.open(frame).convert("RGB")
+            dark[at] = _dark_fraction(im)
             why = _looks_bad(im) or ("flat graphics (cartoon/animation)" if _frame_stats(frame) else "")
             if i == 1 and not why:
                 c["probe"] = str(frame)       # middle frame kept for the subject-aware crop
@@ -531,14 +616,23 @@ def download_video(c, dest: Path, min_seconds=3.0) -> bool:
                 frame.unlink(missing_ok=True)
             if why:
                 break
+        if not why and min(dark.values()) > 0.95:
+            why = "almost entirely black"
         if why:
             print(f"[media] skip clip {c['title'][:40]}: {why}")
             raw.unlink()
             Path(c.pop("probe", "") or "/nonexistent").unlink(missing_ok=True)
             return False
         raw.rename(dest)
+        # brightest checked moment: shots start around it (no black lead-ins or empty starfields)
+        c["best_at"] = min(dark, key=lambda k: (dark[k] > 0.85, abs(k - 0.5)))
         c["duration"] = dur
         c["width"], c["height"] = st.get("width"), st.get("height")
+        try:
+            num, den = (st.get("r_frame_rate") or "30/1").split("/")
+            c["fps"] = float(num) / float(den or 1)
+        except Exception:
+            c["fps"] = 30.0
         return True
     except Exception as exc:
         print(f"[media] skip clip {c['title'][:40]}: {exc.__class__.__name__}")
@@ -557,6 +651,117 @@ def crop_info(probe):
         return {"cx": x, "fit": _focus_x.peak < 1.6}
     except Exception:
         return {"cx": None, "fit": True}
+
+
+SLOW_FPS = 47.0      # clips shot at 50/60 fps play in smooth slow motion
+SLOW_SPEED = 0.6
+
+
+def _clarity(path):
+    try:
+        m = json.loads(Path(str(path) + ".json").read_text())
+        return -1.0 if m.get("fit") else float(m.get("clarity", 0)) * (1.15 if m.get("speed", 1) < 1 else 1.0)
+    except Exception:
+        return -1.0
+
+
+def strongest_first(picked, shot_queries):
+    """The opening shot is the clearest real video of the main subject (clear subject band; slow
+    motion counts extra), so the first second is strong. Only the first query's subject qualifies,
+    so the hook never shows something the narration is not talking about."""
+    if not picked:
+        return picked
+    subj = subject_of(shot_queries[0]) if shot_queries else None
+    same = [i for i, p in enumerate(picked[:8]) if p.suffix == ".mp4" and
+            (i == 0 or (subj and subject_of(shot_queries[i]) == subj))]
+    if not same:
+        return picked
+    best = max(same, key=lambda i: _clarity(picked[i]))
+    if best and _clarity(picked[best]) > _clarity(picked[0]) + 0.15:
+        picked = list(picked)
+        picked[0], picked[best] = picked[best], picked[0]
+    return picked
+
+
+def shot_meta(c, dest, start=None, length=6.0):
+    """Sidecar for a portrait video shot: where to start, playback speed and the tracked crop path."""
+    d = c.get("duration") or 0
+    if start is None:   # around the checked frame where the subject was seen
+        at = c.get("best_at", 0.5)
+        start = max(0.0, min(d * at - 1.5, d - 5))
+    speed = SLOW_SPEED if (c.get("fps") or 30) >= SLOW_FPS else 1.0
+    tr = track(dest, start, min(length, max(1.0, d - start)))
+    return {"start": round(start, 2), "speed": speed, "aspect": round((c.get("width") or 16) / (c.get("height") or 9), 4),
+            "cx": tr["track"][0][1] if tr["track"] else None, **tr}
+
+
+def track(path, start, length, aspect=9 / 16, fps=4.0):
+    """Smart subject tracking for portrait reframing of a landscape clip.
+
+    Samples the stretch [start, start+length] at `fps`, scores every column by saliency (colour
+    contrast and edges) plus local motion (frame difference minus the global camera motion), finds
+    the best 9:16 band in each sample and smooths the band position into a camera path with a
+    limited pan speed. Returns {"track": [[t, x_frac], ...], "fit": bool, "clarity": float}:
+    x_frac is the band's left edge as a fraction of the width; fit=True only when no band clearly
+    holds the subject (then the whole frame is shown over a blurred copy).
+    """
+    import subprocess
+    import numpy as np
+    from scipy.ndimage import gaussian_filter, median_filter
+    sw = 192
+    try:
+        pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                             "stream=width,height", "-of", "csv=p=0", str(path)], capture_output=True, text=True,
+                            timeout=30).stdout.strip().split(",")
+        w0, h0 = int(pr[0]), int(pr[1])
+        sh = max(2, int(round(h0 * sw / w0 / 2)) * 2)
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{max(0.0, start):.2f}", "-t", f"{length:.2f}",
+                              "-i", str(path), "-vf", f"fps={fps},scale={sw}:{sh}", "-f", "rawvideo",
+                              "-pix_fmt", "rgb24", "-"], capture_output=True, timeout=120).stdout
+    except Exception:
+        return {"track": None, "fit": True, "clarity": 0.0}
+    n = len(raw) // (sw * sh * 3)
+    if n < 1:
+        return {"track": None, "fit": True, "clarity": 0.0}
+    fr = np.frombuffer(raw[: n * sw * sh * 3], np.uint8).reshape(n, sh, sw, 3).astype(np.float32)
+    cw = h0 * aspect * sw / w0                       # portrait band width in sample px
+    win = max(1, min(sw, int(round(cw))))
+    if win >= sw:
+        return {"track": [[0.0, 0.0]], "fit": False, "clarity": 9.0}
+    ysm = np.linspace(0.7, 1.0, sh)[:, None]        # captions sit low: lower rows count a little less
+    xs, peaks = [], []
+    prev = None
+    for k in range(n):
+        a = fr[k]
+        bg = gaussian_filter(a, (8, 8, 0))
+        sal = np.abs(a - a.reshape(-1, 3).mean(0)).sum(2) * 0.5 + np.abs(a - bg).sum(2)
+        g = a.mean(2)
+        edges = np.hypot(np.diff(g, axis=1, append=g[:, -1:]), np.diff(g, axis=0, append=g[-1:]))
+        sal = sal + edges * 1.5
+        col = (sal * ysm).sum(0)
+        col = col / (col.mean() + 1e-6)
+        if prev is not None:
+            mot = np.abs(g - prev)
+            mot = np.clip(mot - np.median(mot), 0, None)       # remove global change (camera pan, flicker)
+            mc = (mot * ysm).sum(0)
+            if mc.sum() > 1e-3:
+                col = col + 2.0 * mc / (mc.mean() + 1e-6)      # the moving animal wins over busy background
+        prev = g
+        sums = np.convolve(col, np.ones(win), "valid")
+        xs.append(float(np.argmax(sums)))
+        peaks.append(float(sums.max() / (sums.mean() + 1e-6)))
+    xs = np.array(xs)
+    if len(xs) >= 3:
+        xs = median_filter(xs, size=3, mode="nearest")           # ignore one-sample jumps
+    # camera path: critically damped follow with a pan-speed limit (no jitter, no whip pans)
+    vmax = 0.12 * sw / fps                                     # at most 12% of the width per second
+    path_, x = [], xs[0]
+    for xt in xs:
+        x = x + float(np.clip(0.5 * (xt - x), -vmax, vmax))
+        path_.append(x)
+    clarity = float(np.median(peaks))
+    track_ = [[round(k / fps, 2), round(min(max(0.0, px), sw - win) / sw, 4)] for k, px in enumerate(path_)]
+    return {"track": track_, "fit": clarity < 1.08, "clarity": round(clarity, 2)}
 
 
 def crop_x(probe):
@@ -665,6 +870,8 @@ def _looks_bad(im) -> str:
 
 
 def _download(c, dest: Path, landscape=False) -> bool:
+    if c.get("url") in blocked_clips()[1] or c.get("page") in blocked_clips()[1]:
+        return False
     data = _get(c["url"])
     if not data or data[:3] != b"\xff\xd8\xff":
         return False
@@ -684,6 +891,9 @@ def _download(c, dest: Path, landscape=False) -> bool:
             return False
         if landscape and im.width < 1600:
             return False
+        if landscape and _dark_fraction(im) > 0.93:   # a speck on black reads as a black frame on screen
+            print(f"[media] skip {c['title'][:50]}: almost entirely black")
+            return False
         (_focus_crop_land(im) if landscape else _focus_crop(im)).save(dest, quality=93)
     except Exception as exc:
         print(f"[media] skip {c['title'][:50]}: {exc.__class__.__name__}")
@@ -691,9 +901,12 @@ def _download(c, dest: Path, landscape=False) -> bool:
     return True
 
 
+WORDS_PER_SHOT = 6.5   # ~2.4 s of narration at ~2.7 words/s: a new shot every 1.5-3 s
+
+
 def shots_for(script) -> list:
-    """Number of shots per beat."""
-    return [2 if len(b["text"].split()) >= SHOTS_LONG_BEAT else 1 for b in script["beats"]]
+    """Number of shots per beat: the cut follows the narration, one shot per ~2.4 s (1 to 3 per beat)."""
+    return [max(1, min(3, round(len(b["text"].split()) / WORDS_PER_SHOT))) for b in script["beats"]]
 
 
 SPACE = re.compile(r"\b(outer space|nasa|planets?|mars|martian|venus|jupiter|saturn|uranus|neptune|pluto|lunar|"
@@ -726,13 +939,13 @@ def make_scenes(script, folder: Path):
             if q.startswith("nasa:"):
                 pools[q] = nasa(q[5:].strip(), video=True) + nasa(q[5:].strip())
             elif space or SPACE.search(q):
-                pools[q] = nasa(q, video=True) + commons(q)
+                pools[q] = nasa(q, video=True) + commons(q, limit=15, video=True) + commons(q)
             else:
                 own = pixabay(q, portrait=True)
                 subj = subject_of(q)
                 more = [c for c in (pixabay(subj, portrait=True, limit=20) if subj and subj != _pixabay_query(q) else [])
                         if c["url"] not in {o["url"] for o in own}]
-                pools[q] = own + more + commons(q)
+                pools[q] = own + more + commons(q, limit=15, video=True) + commons(q)
             print(f"[media] '{q}': {len(pools[q])} usable ({sum(c.get('kind') == 'video' for c in pools[q])} video)")
         return pools[q]
 
@@ -753,10 +966,7 @@ def make_scenes(script, folder: Path):
                 dest = folder / f"shot_{n:02d}.mp4"
                 ok = download_video(c, dest, min_seconds=4.0)
                 if ok:
-                    d = c.get("duration") or 0
-                    dest.with_name(dest.name + ".json").write_text(json.dumps(
-                        # start around the checked middle frame, where the subject was seen
-                        dict(crop_info(c.get("probe")), start=round(max(0.0, min(d / 2 - 1.5, d - 5)), 2))))
+                    dest.with_name(dest.name + ".json").write_text(json.dumps(shot_meta(c, dest)))
             else:
                 dest = folder / f"shot_{n:02d}.jpg"
                 ok = _download(c, dest)
@@ -785,19 +995,21 @@ def make_scenes(script, folder: Path):
             if not alt.exists():
                 alt.symlink_to(dest.name)
             meta = json.loads(dest.with_name(dest.name + ".json").read_text())
-            meta["start"] = round(max(0.0, meta.get("start", 0) - 5) if meta.get("start", 0) >= 6
-                                  else min(cr["duration"] - 4, meta.get("start", 0) + 5), 2)
-            alt.with_name(alt.name + ".json").write_text(json.dumps(meta))
+            st = round(max(0.0, meta.get("start", 0) - 5) if meta.get("start", 0) >= 6
+                       else min(cr["duration"] - 4, meta.get("start", 0) + 5), 2)
+            alt.with_name(alt.name + ".json").write_text(json.dumps(shot_meta(cr, dest, start=st)))
             picks.append((99, qi, alt, None))
     picks.sort(key=lambda x: (x[0], x[1]))       # query order within each round, as the script runs
     picked = [p[2] for p in picks]
     credits = [p[3] for p in picks if p[3]]
+    picked = strongest_first(picked, [queries[p[1]] for p in picks])
     if len(picked) < max(4, len(counts) - 1):
         print(f"[media] only {len(picked)}/{need} shots; not enough for a real-media Short")
         return None, credits
     # not enough unique photos: drop second shots first, then reuse (never back to back)
-    while sum(counts) > len(picked) and 2 in counts:
-        counts[len(counts) - 1 - counts[::-1].index(2)] = 1
+    while sum(counts) > len(picked) and max(counts) > 1:
+        k = len(counts) - 1 - counts[::-1].index(max(counts))
+        counts[k] -= 1
     out, i = [], 0
     for n in counts:
         shots = []

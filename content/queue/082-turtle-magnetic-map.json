@@ -1,0 +1,56 @@
+{
+ "id": "082-turtle-magnetic-map",
+ "title": "Sea Turtles Navigate With Earth's Magnetic Field",
+ "thumbnail_text": [
+  "MAGNETIC",
+  "MAP"
+ ],
+ "beats": [
+  {
+   "text": "A baby sea turtle carries a map it has never seen.",
+   "keyword": "HIDDEN MAP"
+  },
+  {
+   "text": "Hatchlings sense the strength and angle of Earth's magnetic field.",
+   "keyword": "MAGNETIC SENSE"
+  },
+  {
+   "text": "And every stretch of coast has its own magnetic signature.",
+   "keyword": "SIGNATURE"
+  },
+  {
+   "text": "So years later, females find their way back to nest near the beach where they hatched.",
+   "keyword": "BACK HOME"
+  },
+  {
+   "text": "Researchers saw nesting sites shift as the magnetic field slowly drifted.",
+   "keyword": "FIELD DRIFT"
+  },
+  {
+   "text": "A compass built into a turtle. Follow for one real fact a day.",
+   "keyword": "LIVING COMPASS"
+  }
+ ],
+ "description": "Loggerhead sea turtles detect magnetic field intensity and inclination and use them to navigate; females return to nest near their natal beach. Brothers & Lohmann (Current Biology, 2015) linked nesting density shifts to changes in the magnetic field.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "sea turtle",
+  "ocean",
+  "animal facts",
+  "navigation",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Brothers & Lohmann (2015) Current Biology 25: 392-396",
+  "Lohmann et al. (2001) Nature 414: 166 (magnetic map in sea turtles)"
+ ],
+ "media": [
+  "Caretta caretta",
+  "sea turtle swimming",
+  "loggerhead turtle",
+  "turtle hatchlings beach",
+  "green sea turtle",
+  "sea turtle underwater"
+ ]
+}

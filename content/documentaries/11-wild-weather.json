@@ -1,0 +1,661 @@
+{
+ "id": "11-wild-weather",
+ "engine": "real",
+ "series": "extreme-nature",
+ "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+ "thumbnail_text": [
+  "WILD",
+  "WEATHER"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "Thunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy. This documentary uses real footage to explain how extreme weather works and how scientists learned to forecast it.",
+ "tags": [
+  "weather",
+  "extreme weather",
+  "storms",
+  "thunderstorm",
+  "lightning",
+  "tornado",
+  "hurricane",
+  "hail",
+  "extreme nature",
+  "earth",
+  "meteorology",
+  "science documentary",
+  "nature documentary",
+  "science"
+ ],
+ "sources": [
+  "NOAA National Severe Storms Laboratory: thunderstorms, lightning, hail, tornadoes (nssl.noaa.gov/education/svrwx101)",
+  "NOAA National Weather Service: lightning safety, tornado facts, thunder distance (weather.gov)",
+  "World Meteorological Organization (2025) WMO certifies new record for longest lightning megaflash, 829 km (wmo.int); WMO Weather and Climate Extremes Archive",
+  "NOAA National Centers for Environmental Information: Vivian, South Dakota hailstone record (2010)",
+  "Wurman et al. (2021) Bridge Creek-Moore 1999 and El Reno 2013 tornado wind measurements, Monthly Weather Review / Doppler on Wheels",
+  "NOAA Storm Prediction Center: the Tri-State Tornado of 1925; U.S. tornado climatology",
+  "NOAA National Hurricane Center: Hurricane Patricia (2015) tropical cyclone report; hurricane structure",
+  "NOAA Atlantic Oceanographic and Meteorological Laboratory: Hurricane FAQ (energy release of a hurricane)",
+  "NASA: red sprites photographed from the International Space Station (earthobservatory.nasa.gov)",
+  "Bauer, Thorpe & Brunet (2015) The quiet revolution of numerical weather prediction, Nature 525",
+  "USGS Water Science School: the water cycle, evaporation (usgs.gov)",
+  "IPCC (2021) Sixth Assessment Report, Working Group I, Chapter 11: Weather and climate extreme events in a changing climate",
+  "NOAA: Typhoon Tip (1979), largest tropical cyclone on record; NWS: haboobs; NOAA SPC: Enhanced Fujita scale",
+  "NOAA Aircraft Operations Center: Hurricane Hunters; WMO Global Observing System: radiosondes"
+ ],
+ "chapters": [
+  {
+   "title": "The Restless Sky",
+   "ambience": "air",
+   "fallback": [
+    "storm clouds",
+    "dramatic sky",
+    "weather timelapse"
+   ],
+   "paragraphs": [
+    {
+     "text": "Earth's weather happens in a surprisingly thin layer of air. Almost all of it lies within about twelve kilometres of the ground, thinner, compared to the planet, than the skin of an apple.",
+     "media": [
+      "video:clouds timelapse",
+      "video:sky from airplane",
+      "earth atmosphere from space"
+     ],
+     "callout": [
+      "A THIN",
+      "LAYER OF AIR"
+     ]
+    },
+    {
+     "text": "The engine that drives it is the Sun. It heats the Earth unevenly, warming the tropics more than the poles and land faster than the sea. Air and water move to even out the difference, and that movement is weather.",
+     "media": [
+      "video:sun clouds",
+      "video:clouds moving",
+      "video:ocean sun"
+     ],
+     "callout": [
+      "THE SUN",
+      "IS THE ENGINE"
+     ]
+    },
+    {
+     "text": "Every year, around half a million cubic kilometres of water evaporate from the oceans and land, rise into the sky and fall again as rain and snow. That endless cycle is the fuel of every storm.",
+     "media": [
+      "video:ocean evaporation",
+      "video:rain clouds",
+      "video:rain on sea"
+     ],
+     "callout": [
+      "THE FUEL",
+      "OF STORMS"
+     ]
+    },
+    {
+     "text": "Most days, it brings gentle rain and passing clouds. But sometimes the atmosphere unleashes forces strong enough to flatten forests and reshape coastlines. This is the science of Earth's wildest weather.",
+     "media": [
+      "video:storm clouds",
+      "video:dramatic sky",
+      "video:storm timelapse"
+     ],
+     "callout": [
+      "EARTH'S",
+      "WILDEST WEATHER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Towers of Cloud",
+   "ambience": "air",
+   "fallback": [
+    "thunderstorm",
+    "cumulonimbus",
+    "storm clouds timelapse"
+   ],
+   "paragraphs": [
+    {
+     "text": "Every thunderstorm begins with warm, moist air rising. As it climbs, it cools, and its water vapour condenses into cloud, releasing heat that pushes the air even higher.",
+     "media": [
+      "video:cumulus clouds timelapse",
+      "video:clouds forming",
+      "cumulus cloud"
+     ],
+     "callout": [
+      "RISING",
+      "WARM AIR"
+     ]
+    },
+    {
+     "text": "The result can be a cumulonimbus cloud, a tower that can rise more than twelve kilometres, higher than Mount Everest. A large thunderstorm can hold hundreds of thousands of tonnes of water.",
+     "media": [
+      "video:cumulonimbus",
+      "video:storm cloud timelapse",
+      "cumulonimbus"
+     ],
+     "callout": [
+      "TALLER THAN",
+      "EVEREST"
+     ]
+    },
+    {
+     "text": "Inside the strongest storms, updrafts can rush upwards at more than one hundred kilometres per hour, strong enough to hold heavy hailstones up in the air.",
+     "media": [
+      "video:storm updraft timelapse",
+      "video:towering cloud",
+      "updraft"
+     ],
+     "callout": [
+      "100+ KM/H",
+      "UPDRAFTS"
+     ]
+    },
+    {
+     "text": "When the rising air hits the top of the lower atmosphere, it spreads out sideways, giving the cloud its flat, anvil-shaped top.",
+     "media": [
+      "video:anvil cloud",
+      "video:thunderstorm sunset",
+      "anvil cloud"
+     ],
+     "callout": [
+      "THE",
+      "ANVIL"
+     ]
+    },
+    {
+     "text": "At any moment, around two thousand thunderstorms are rumbling somewhere on Earth.",
+     "media": [
+      "video:thunderstorm",
+      "video:storm night",
+      "thunderstorm"
+     ],
+     "callout": [
+      "~2,000 STORMS",
+      "RIGHT NOW"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lightning",
+   "ambience": "rain",
+   "fallback": [
+    "lightning",
+    "lightning strike",
+    "lightning storm"
+   ],
+   "paragraphs": [
+    {
+     "text": "Inside a storm cloud, tiny ice crystals and soft hail called graupel collide in the violent updrafts. The collisions separate electric charge, with positive charge collecting at the top of the cloud and negative charge lower down.",
+     "media": [
+      "video:lightning in clouds",
+      "video:storm cloud lightning",
+      "lightning cloud"
+     ],
+     "callout": [
+      "ICE",
+      "COLLISIONS"
+     ]
+    },
+    {
+     "text": "When the charge becomes too great, it discharges as lightning. Most flashes never touch the ground, leaping instead within the cloud or between clouds.",
+     "media": [
+      "video:lightning",
+      "video:intracloud lightning",
+      "lightning sky"
+     ],
+     "callout": [
+      "MOST NEVER",
+      "TOUCH THE GROUND"
+     ]
+    },
+    {
+     "text": "Thunder is the sound of air exploding outward as the lightning heats it in a fraction of a second. Because sound is slower than light, you can estimate the distance: about three seconds between flash and thunder for every kilometre.",
+     "media": [
+      "video:lightning strike",
+      "video:lightning night",
+      "lightning strike"
+     ],
+     "callout": [
+      "3 SECONDS",
+      "PER KILOMETRE"
+     ]
+    },
+    {
+     "text": "Lightning can travel astonishing distances. In 2025, the World Meteorological Organization certified a single flash that stretched eight hundred and twenty nine kilometres across the skies of the United States, a record.",
+     "media": [
+      "video:lightning storm",
+      "video:lightning across sky",
+      "lightning panorama"
+     ],
+     "callout": [
+      "829 KM",
+      "IN ONE FLASH"
+     ]
+    },
+    {
+     "text": "And lightning can strike far from the storm that made it. That is why weather services warn: when thunder roars, go indoors.",
+     "media": [
+      "video:storm approaching",
+      "video:dark storm clouds",
+      "storm"
+     ],
+     "callout": [
+      "WHEN THUNDER ROARS,",
+      "GO INDOORS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ice From the Sky",
+   "ambience": "rain",
+   "fallback": [
+    "hail",
+    "hailstorm",
+    "hailstones"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some storms throw ice. Hailstones form when strong updrafts carry raindrops high into freezing parts of the cloud.",
+     "media": [
+      "video:hail",
+      "video:hailstorm",
+      "hailstones"
+     ],
+     "callout": [
+      "ICE",
+      "FROM THE SKY"
+     ]
+    },
+    {
+     "text": "Each stone may ride up and down several times, adding a new layer of ice on every trip, like the rings of an onion. Cut one open, and you can often see the layers.",
+     "media": [
+      "video:hailstones close up",
+      "video:hail falling",
+      "hailstone layers"
+     ],
+     "callout": [
+      "LAYERS",
+      "LIKE AN ONION"
+     ]
+    },
+    {
+     "text": "The stronger the updraft, the longer the stone stays aloft, and the bigger it grows. In 2010, a hailstone that fell in Vivian, South Dakota, measured twenty centimetres across and weighed nearly one kilogram, the largest ever recorded in the United States.",
+     "media": [
+      "video:large hail",
+      "video:hail damage",
+      "giant hailstone"
+     ],
+     "callout": [
+      "20 CM",
+      "HAILSTONE"
+     ]
+    },
+    {
+     "text": "Large hail can fall at more than one hundred kilometres per hour, smashing windows, crops and cars.",
+     "media": [
+      "video:hail on car",
+      "video:hail storm street",
+      "hail damage"
+     ],
+     "callout": [
+      "100+ KM/H"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tornadoes",
+   "ambience": "air",
+   "fallback": [
+    "tornado",
+    "funnel cloud",
+    "supercell"
+   ],
+   "paragraphs": [
+    {
+     "text": "The most violent storms are supercells: thunderstorms with a rotating updraft. Under the right conditions, that rotation can tighten into a tornado, a spinning column of air connecting the cloud to the ground.",
+     "media": [
+      "video:supercell",
+      "video:rotating storm",
+      "supercell"
+     ],
+     "callout": [
+      "SUPERCELL"
+     ]
+    },
+    {
+     "text": "The United States has more tornadoes than any other country, around twelve hundred a year, many of them in the region of the central plains known as Tornado Alley.",
+     "media": [
+      "video:tornado",
+      "video:tornado plains",
+      "tornado"
+     ],
+     "callout": [
+      "~1,200",
+      "A YEAR"
+     ]
+    },
+    {
+     "text": "Tornadoes produce the fastest winds on Earth's surface. Mobile Doppler radars, driven close to the storms by scientists, have measured winds of more than four hundred and eighty kilometres per hour inside the strongest tornadoes.",
+     "media": [
+      "video:tornado funnel",
+      "video:storm chasers",
+      "doppler radar truck"
+     ],
+     "callout": [
+      "480+ KM/H",
+      "WINDS"
+     ]
+    },
+    {
+     "text": "Scientists rate tornadoes on the Enhanced Fujita scale, from EF0 to EF5, by studying the damage they leave behind.",
+     "media": [
+      "video:tornado damage",
+      "video:storm damage",
+      "tornado damage survey"
+     ],
+     "callout": [
+      "EF0 TO EF5"
+     ]
+    },
+    {
+     "text": "Most tornadoes last only a few minutes. But in 1925, the Tri-State Tornado tore across Missouri, Illinois and Indiana for about three and a half hours, travelling more than three hundred kilometres. It remains the deadliest tornado in American history.",
+     "media": [
+      "video:tornado damage",
+      "video:destroyed houses",
+      "tornado aftermath"
+     ],
+     "callout": [
+      "3.5 HOURS",
+      "ON THE GROUND"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hurricanes",
+   "ambience": "rain",
+   "fallback": [
+    "hurricane",
+    "hurricane from space",
+    "storm waves"
+   ],
+   "paragraphs": [
+    {
+     "text": "The largest storms on Earth form over warm tropical oceans. In the Atlantic they are called hurricanes, in the western Pacific typhoons, and in the Indian Ocean cyclones. They are all the same kind of storm.",
+     "media": [
+      "video:hurricane from space",
+      "nasa:hurricane from space",
+      "video:hurricane satellite"
+     ],
+     "callout": [
+      "SAME STORM,",
+      "THREE NAMES"
+     ]
+    },
+    {
+     "text": "They feed on warm water. As moist air rises and condenses, it releases enormous heat. Scientists estimate that a mature hurricane releases more energy as heat every day than humanity uses in a whole year.",
+     "media": [
+      "video:hurricane waves",
+      "video:storm ocean",
+      "video:hurricane palm trees"
+     ],
+     "callout": [
+      "MORE ENERGY",
+      "THAN HUMANITY USES"
+     ]
+    },
+    {
+     "text": "Earth's rotation sets them spinning, anticlockwise in the northern hemisphere and clockwise in the south. At the centre is the eye, an area of calm, sometimes clear sky, surrounded by the eyewall, where the winds are fiercest.",
+     "media": [
+      "nasa:hurricane eye",
+      "video:hurricane eye",
+      "hurricane eye from space"
+     ],
+     "callout": [
+      "THE",
+      "EYE"
+     ]
+    },
+    {
+     "text": "Hurricanes can be enormous. The largest ever recorded, Typhoon Tip in 1979, had gale-force winds across an area about two thousand two hundred kilometres wide.",
+     "media": [
+      "nasa:typhoon from space",
+      "video:hurricane clouds",
+      "video:storm satellite"
+     ],
+     "callout": [
+      "2,200 KM",
+      "WIDE"
+     ]
+    },
+    {
+     "text": "In 2015, Hurricane Patricia, off the coast of Mexico, reached sustained winds of about three hundred and forty five kilometres per hour, the strongest ever reliably measured in a hurricane.",
+     "media": [
+      "nasa:Hurricane Patricia",
+      "video:hurricane wind",
+      "video:strong wind trees"
+     ],
+     "callout": [
+      "345 KM/H",
+      "PATRICIA"
+     ]
+    },
+    {
+     "text": "Often the deadliest part of a hurricane is not the wind, but the storm surge: a wall of seawater pushed ashore by the storm, which can flood the coast within minutes.",
+     "media": [
+      "video:storm surge",
+      "video:flood",
+      "video:big waves coast"
+     ],
+     "callout": [
+      "STORM",
+      "SURGE"
+     ]
+    },
+    {
+     "text": "The calm of the eye can be deceptive. As it passes overhead, the storm seems to be over, but soon the other side of the eyewall arrives, with winds blowing just as hard from the opposite direction.",
+     "media": [
+      "video:calm after storm",
+      "video:hurricane palm trees",
+      "video:storm clouds"
+     ],
+     "callout": [
+      "A DECEPTIVE",
+      "CALM"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Strange Skies",
+   "ambience": "air",
+   "fallback": [
+    "waterspout",
+    "red sprite",
+    "mammatus clouds"
+   ],
+   "paragraphs": [
+    {
+     "text": "Weather can also be strange and beautiful. Waterspouts are spinning columns of air over water, and most form in fair weather beneath growing clouds.",
+     "media": [
+      "video:waterspout",
+      "waterspout",
+      "video:waterspout sea"
+     ],
+     "callout": [
+      "WATER",
+      "SPOUTS"
+     ]
+    },
+    {
+     "text": "In deserts, cold winds rushing out of a thunderstorm can lift walls of dust more than a kilometre high. These rolling dust storms are called haboobs.",
+     "media": [
+      "video:dust storm",
+      "video:sandstorm",
+      "haboob"
+     ],
+     "callout": [
+      "WALLS",
+      "OF DUST"
+     ]
+    },
+    {
+     "text": "High above thunderstorms, scientists have discovered flashes called sprites, red jellyfish-shaped bursts that last only milliseconds. Astronauts on the International Space Station have photographed them from above.",
+     "media": [
+      "nasa:red sprite",
+      "nasa:sprite lightning ISS",
+      "nasa:lightning from space"
+     ],
+     "callout": [
+      "RED",
+      "SPRITES"
+     ]
+    },
+    {
+     "text": "Then there is ball lightning, glowing spheres reported to float through the air during storms. For centuries, witnesses described it, but scientists still do not agree on what causes it.",
+     "media": [
+      "video:lightning night",
+      "video:storm at night",
+      "video:glowing sky"
+     ],
+     "callout": [
+      "BALL",
+      "LIGHTNING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Predicting the Storm",
+   "ambience": "air",
+   "fallback": [
+    "weather satellite",
+    "weather balloon",
+    "radar"
+   ],
+   "paragraphs": [
+    {
+     "text": "For most of history, storms arrived without warning. Today, a global network watches the sky around the clock.",
+     "media": [
+      "video:weather station",
+      "video:satellite earth",
+      "nasa:weather satellite"
+     ],
+     "callout": [
+      "WATCHING",
+      "THE SKY"
+     ]
+    },
+    {
+     "text": "Twice a day, hundreds of weather balloons are launched at the same moment around the world, carrying instruments up through the atmosphere. Satellites image clouds from space, and radars track rain and wind.",
+     "media": [
+      "video:weather balloon",
+      "weather balloon launch",
+      "video:radar"
+     ],
+     "callout": [
+      "BALLOONS",
+      "TWICE A DAY"
+     ]
+    },
+    {
+     "text": "Doppler radar measures not only where rain is falling but how it is moving. It can reveal the rotation inside a storm before a tornado forms, often giving people precious minutes of warning.",
+     "media": [
+      "video:radar",
+      "video:weather radar screen",
+      "doppler radar"
+     ],
+     "callout": [
+      "PRECIOUS",
+      "MINUTES"
+     ]
+    },
+    {
+     "text": "Some scientists go straight into the storm. Hurricane hunter aircraft fly through the eyewall to drop instruments that measure wind, pressure and temperature on the way down.",
+     "media": [
+      "Hurricane Hunters aircraft",
+      "video:airplane storm",
+      "video:hurricane eye"
+     ],
+     "callout": [
+      "HURRICANE",
+      "HUNTERS"
+     ]
+    },
+    {
+     "text": "All this data feeds supercomputers that simulate the atmosphere. Forecasts have improved by about one day every decade, so today's forecasts for five days ahead are as good as forecasts for just a few days ahead used to be.",
+     "media": [
+      "video:supercomputer",
+      "video:data center",
+      "video:weather map"
+     ],
+     "callout": [
+      "+1 DAY",
+      "EVERY DECADE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Living With the Storm",
+   "ambience": "rain",
+   "fallback": [
+    "rain",
+    "storm",
+    "rainbow"
+   ],
+   "paragraphs": [
+    {
+     "text": "Storms can be destructive, but they are also essential. They carry heat away from the tropics, bring rain to farms and refill rivers and reservoirs.",
+     "media": [
+      "video:rain field",
+      "video:river",
+      "video:rain"
+     ],
+     "callout": [
+      "STORMS",
+      "BRING LIFE"
+     ]
+    },
+    {
+     "text": "Lightning even helps feed the planet. Its heat breaks apart nitrogen in the air, forming compounds that rain carries down to fertilise the soil.",
+     "media": [
+      "video:lightning field",
+      "video:rain plants",
+      "video:green field rain"
+     ],
+     "callout": [
+      "LIGHTNING",
+      "FERTILISES"
+     ]
+    },
+    {
+     "text": "Extreme weather is also changing. Warmer air can hold about seven percent more water vapour for every degree Celsius, and scientists have measured heavier downpours in many parts of the world.",
+     "media": [
+      "video:heavy rain",
+      "video:flood street",
+      "video:rain storm"
+     ],
+     "callout": [
+      "+7% WATER",
+      "PER °C"
+     ]
+    },
+    {
+     "text": "The more we understand the sky, the better we can live with it. And when the next storm rolls in, it will still be one of the most powerful and beautiful sights on Earth.",
+     "media": [
+      "video:storm sunset",
+      "video:rainbow",
+      "video:lightning storm"
+     ],
+     "callout": [
+      "THE POWER",
+      "OF THE SKY"
+     ]
+    }
+   ]
+  }
+ ]
+}

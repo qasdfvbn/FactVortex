@@ -29,11 +29,26 @@ def topic(script):
     return t or "science"
 
 
+def documentary_line(script, platform):
+    """Call to watch the full film. Instagram captions cannot hold clickable links, so there the
+    film is named and the channel pointed to; Facebook posts get the real YouTube link."""
+    d = script.get("documentary") or {}
+    if not d.get("title"):
+        return ""
+    name = d.get("short_title") or d["title"]
+    if platform == "facebook" and d.get("url"):
+        return f"🎬 Watch the full documentary “{name}” on YouTube:\n▶️ {d['url']}"
+    return f"🎬 Watch the full documentary “{name}” on the Fact Vortex YouTube channel."
+
+
 def instagram(script) -> str:
     hook = script["title"].strip()
     body = _first_sentences(script.get("description") or script.get("narration", ""))
     tags = hashtags(script, 6, ("#ScienceFacts", "#DidYouKnow"))
     cta = f"Follow {HANDLE} for one mind-blowing fact every day. Save this one for later."
+    if script.get("documentary"):
+        tags = hashtags(script, 6, ("#Documentary", "#FactVortex"))
+        cta = documentary_line(script, "instagram") + f"\nFollow {HANDLE} for more."
     cred = f"\n\n{script['_photo_credits']}" if script.get("_photo_credits") else ""
     head = f"{hook} 🤯\n\n{body}\n\n{cta}\n\n{' '.join(tags)}"
     return (head[:IG_MAX - len(cred)] + cred)[:IG_MAX]
@@ -45,6 +60,9 @@ def facebook(script) -> str:
     q = script.get("question") or f"Had you heard this before? Which {topic(script)} fact should we cover next?"
     tags = hashtags(script, 3, ("#ScienceFacts",))
     cred = f"\n\n{script['_photo_credits']}" if script.get("_photo_credits") else ""
+    if script.get("documentary"):
+        tags = hashtags(script, 3, ("#Documentary",))
+        return (f"{title}\n\n{body}\n\n{' '.join(tags)}\n\n{documentary_line(script, 'facebook')}" + cred)[:FB_MAX]
     return (f"{title}\n\n{body}\n\n{q}\n\n{' '.join(tags)}" + cred)[:FB_MAX]
 
 

@@ -1,0 +1,52 @@
+{
+ "id": "102-saturn-rings-thin",
+ "title": "Saturn's Rings Are Thinner Than a Building",
+ "thumbnail_text": [
+  "THINNER THAN",
+  "A BUILDING"
+ ],
+ "beats": [
+  {
+   "text": "Saturn's rings are 280,000 kilometres wide. And about 10 metres thick.",
+   "keyword": "WIDE BUT THIN"
+  },
+  {
+   "text": "That's wider than twenty Earths placed side by side.",
+   "keyword": "20 EARTHS"
+  },
+  {
+   "text": "Yet in most places they're thinner than a ten-storey building is tall.",
+   "keyword": "10 METRES"
+  },
+  {
+   "text": "Here's why they shine: they're made of billions of chunks of ice, from dust grains to house-sized blocks.",
+   "keyword": "ICE CHUNKS"
+  },
+  {
+   "text": "And they may not last forever. Some ice is slowly raining down onto Saturn. Follow for one strange fact a day.",
+   "keyword": "RING RAIN"
+  }
+ ],
+ "description": "NASA: Saturn's main rings extend about 282,000 km across (Earth is about 12,742 km wide) yet are typically about 10 m thick. The rings are mostly water ice; Cassini and ground observations show material falling into Saturn ('ring rain').\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "saturn",
+  "space",
+  "planets",
+  "astronomy",
+  "nasa",
+  "science facts",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science: Saturn's rings (science.nasa.gov)",
+  "NASA: NASA Research Reveals Saturn is Losing its Rings at 'Worst-Case-Scenario' Rate (2018)"
+ ],
+ "media": [
+  "nasa:Saturn rings Cassini",
+  "Saturn planet",
+  "nasa:Saturn",
+  "planet rings",
+  "space stars",
+  "nasa:Cassini Saturn rings"
+ ]
+}

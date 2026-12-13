@@ -39,14 +39,14 @@ jobs:
           on=$(python3 -c "import json;print(str(json.load(open('publishing.json'))['documentaries']).lower())")
           doc="${{ inputs.doc }}"
           if [ -z "$doc" ]; then
-            # real-footage documentaries first, then any other unpublished one
+            # the next unpublished real-footage documentary, in file order
             for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || \
               { python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('engine')=='real' else 1)" "$f" && { doc=$f; break; }; }; done
-            [ -n "$doc" ] || for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || { doc=$f; break; }; done
+            # only real-footage films are published automatically (never the older animated engines)
           fi
           go=true
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$on" != "true" ]; then go=false; echo "Documentary publishing paused (publishing.json)"; fi
-          if [ -z "$doc" ]; then go=false; echo "No unpublished documentary"; fi
+          if [ -z "$doc" ]; then go=false; echo "No unpublished real-footage documentary"; fi
           # one documentary per release: an earlier successful upload run for the same day means
           # this run is a duplicate (a restarted clock, a manual click): never publish twice
           if [ "$go" = true ] && [ -z "${{ inputs.doc }}" ] && { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.upload }}" = "true" ]; }; then
@@ -131,7 +131,15 @@ jobs:
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" cinematic-previews
       - name: Mark documentary as published
         if: steps.pick.outputs.go == 'true' && (github.event_name == 'schedule' || inputs.upload)
+        env:
+          PUBLISH_AT: ${{ inputs.publish_at }}
         run: |
           git config user.name "Fact Vortex Bot"; git config user.email "actions@users.noreply.github.com"
-          git add content docs/credits 2>/dev/null || git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
+          # Documentary to Shorts: plan the film's three Shorts (released ~6, 18 and 36 h later by the slot clock)
+          id=$(basename "${{ steps.pick.outputs.doc }}" .json)
+          if python3 -c "import json,sys;d=json.load(open(sys.argv[1]));sys.exit(0 if d.get('engine')=='real' and d.get('youtube_id') else 1)" "content/done/$id.json" 2>/dev/null; then
+            python -m studio.doc2shorts plan --doc "$id" --release "${PUBLISH_AT:-$(date -u +%Y-%m-%dT%H:%M:%SZ)}" || echo "documentary Shorts not planned (the film itself is published)"
+          fi
+          python -m growth.inventory || echo "inventory not rebuilt"
+          git add content CONTENT_CALENDAR.md docs/credits 2>/dev/null || git add content; git commit -m "Published documentary $(basename ${{ steps.pick.outputs.doc }})" || exit 0
           git pull --rebase -q && git push

@@ -1,0 +1,683 @@
+{
+ "id": "15-human-body-incredible-machine",
+ "engine": "real",
+ "series": "human-body",
+ "title": "The Human Body: The Incredible Machine Inside You",
+ "thumbnail_text": [
+  "THE MACHINE",
+  "INSIDE YOU"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "A heart that never rests, a brain with tens of billions of nerve cells, bones stronger than concrete for their weight and a body that repairs itself every day. This documentary uses real footage and microscope imagery to explore how the human body works, and the surprising things scientists have discovered about it.",
+ "tags": [
+  "human body",
+  "anatomy",
+  "biology",
+  "heart",
+  "brain",
+  "bones",
+  "lungs",
+  "immune system",
+  "sleep",
+  "health",
+  "medicine",
+  "science documentary",
+  "science"
+ ],
+ "sources": [
+  "Sender, Fuchs & Milo (2016) Revised estimates for the number of human and bacteria cells in the body, PLoS Biology 14",
+  "American Heart Association: how the heart works; NIH National Heart, Lung, and Blood Institute: how the heart and lungs work (nhlbi.nih.gov)",
+  "Azevedo et al. (2009) Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513",
+  "Encyclopaedia Britannica: human skeleton, stapes, muscles, nervous system conduction velocity, small intestine, skin",
+  "Weibel (2009) What makes a good lung?, Swiss Medical Weekly 139 (alveolar surface area)",
+  "Kandel et al. Principles of Neural Science (nerve conduction velocities up to about 120 m/s)",
+  "Michalopoulos (2007) Liver regeneration, Journal of Cellular Physiology 213",
+  "Xie et al. (2013) Sleep drives metabolite clearance from the adult brain, Science 342",
+  "NIH MedlinePlus: newborn vision, bones in a baby; taste bud renewal (Barlow 2015, Development 142)",
+  "NIH National Institute of Diabetes and Digestive and Kidney Diseases: your digestive system and how it works (niddk.nih.gov); NIH: saliva production",
+  "Cleveland Clinic and NIH: white blood cells, fever and the immune response",
+  "Kim et al. (2017) Stem cell renewal of skin and gut lining; Harvard Health: skin and the body's largest organ"
+ ],
+ "chapters": [
+  {
+   "title": "The Machine Inside You",
+   "ambience": "air",
+   "fallback": [
+    "human body",
+    "people walking",
+    "heartbeat"
+   ],
+   "paragraphs": [
+    {
+     "text": "Right now, without you thinking about it, your heart is beating. Your lungs are filling with air, and billions of messages are racing through your nerves.",
+     "media": [
+      "video:person breathing",
+      "video:people walking city",
+      "video:runner"
+     ],
+     "callout": [
+      "RIGHT NOW,",
+      "INSIDE YOU"
+     ]
+    },
+    {
+     "text": "Your body is built from around thirty trillion cells, of hundreds of different kinds, all working together without a single conscious instruction from you.",
+     "media": [
+      "video:cells microscope",
+      "video:microscope",
+      "video:human cells"
+     ],
+     "callout": [
+      "~30 TRILLION",
+      "CELLS"
+     ]
+    },
+    {
+     "text": "It is the most complex machine you will ever own, and it came without a manual. This is the story of how it works.",
+     "media": [
+      "video:person stretching",
+      "video:athlete",
+      "video:human eye close up"
+     ],
+     "callout": [
+      "NO",
+      "MANUAL"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Heart",
+   "ambience": "air",
+   "fallback": [
+    "heartbeat",
+    "heart monitor",
+    "runner"
+   ],
+   "paragraphs": [
+    {
+     "text": "Your heart is a muscle about the size of your fist. It beats around one hundred thousand times a day, every day of your life, without ever stopping to rest.",
+     "media": [
+      "video:heart monitor",
+      "video:heartbeat",
+      "video:fist"
+     ],
+     "callout": [
+      "100,000",
+      "BEATS A DAY"
+     ]
+    },
+    {
+     "text": "With each beat it pushes blood through a network of vessels so long that, laid end to end, they would stretch for tens of thousands of kilometres.",
+     "media": [
+      "video:blood vessels",
+      "video:blood flow",
+      "video:veins hand"
+     ],
+     "callout": [
+      "TENS OF THOUSANDS",
+      "OF KILOMETRES"
+     ]
+    },
+    {
+     "text": "In a single day, a resting heart pumps around seven thousand litres of blood, enough to fill a small swimming pool in about a week.",
+     "media": [
+      "video:heart beating",
+      "video:swimming pool",
+      "video:blood cells"
+     ],
+     "callout": [
+      "~7,000 LITRES",
+      "A DAY"
+     ]
+    },
+    {
+     "text": "Over an average lifetime, the heart beats more than two and a half billion times.",
+     "media": [
+      "video:heartbeat monitor",
+      "video:elderly person",
+      "video:heart rate"
+     ],
+     "callout": [
+      "2.5 BILLION",
+      "BEATS"
+     ]
+    },
+    {
+     "text": "The heart even has its own electrical system. A small cluster of cells, the heart's natural pacemaker, fires a pulse that spreads across the muscle and makes it contract. That is why a heart can keep beating for a short time even outside the body.",
+     "media": [
+      "video:ecg monitor",
+      "video:heart rate monitor",
+      "video:electrocardiogram"
+     ],
+     "callout": [
+      "ITS OWN",
+      "PACEMAKER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Breath of Life",
+   "ambience": "air",
+   "fallback": [
+    "breathing",
+    "lungs",
+    "runner breathing"
+   ],
+   "paragraphs": [
+    {
+     "text": "You breathe more than twenty thousand times a day. Each breath travels down your windpipe into two lungs, through branching tubes that get smaller and smaller.",
+     "media": [
+      "video:person breathing",
+      "video:breath cold air",
+      "video:runner breathing"
+     ],
+     "callout": [
+      "20,000+",
+      "BREATHS A DAY"
+     ]
+    },
+    {
+     "text": "At the end of the branches are hundreds of millions of tiny air sacs called alveoli. Spread out flat, their surface would cover around seventy square metres, roughly the floor of a small apartment.",
+     "media": [
+      "video:lungs",
+      "video:alveoli microscope",
+      "video:apartment"
+     ],
+     "callout": [
+      "~70 M²",
+      "OF LUNG SURFACE"
+     ]
+    },
+    {
+     "text": "There, oxygen passes into the blood, and carbon dioxide passes out, across walls thinner than a soap bubble.",
+     "media": [
+      "video:soap bubble",
+      "video:blood cells",
+      "video:breathing out"
+     ],
+     "callout": [
+      "THINNER THAN",
+      "A BUBBLE"
+     ]
+    },
+    {
+     "text": "You can hold your breath, but not forever. It is not a lack of oxygen that forces you to breathe again, but a build-up of carbon dioxide, which your brain detects and responds to.",
+     "media": [
+      "video:underwater swimmer",
+      "video:freediver",
+      "video:holding breath"
+     ],
+     "callout": [
+      "THE REAL",
+      "ALARM"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Brain",
+   "ambience": "air",
+   "fallback": [
+    "brain scan",
+    "neurons",
+    "thinking person"
+   ],
+   "paragraphs": [
+    {
+     "text": "Inside your skull sits about one and a half kilograms of soft tissue that holds your memories, your personality and every thought you have ever had.",
+     "media": [
+      "video:brain scan",
+      "video:mri scan",
+      "video:thinking person"
+     ],
+     "callout": [
+      "1.5 KG",
+      "OF YOU"
+     ]
+    },
+    {
+     "text": "Your brain contains around eighty six billion nerve cells, called neurons. Each one can connect with thousands of others, forming a network of trillions of connections.",
+     "media": [
+      "video:neurons",
+      "video:neuron microscope",
+      "video:network lights"
+     ],
+     "callout": [
+      "86 BILLION",
+      "NEURONS"
+     ]
+    },
+    {
+     "text": "No two brains are wired exactly alike. Every time you learn something new, connections between neurons strengthen or change, physically reshaping your brain.",
+     "media": [
+      "video:neurons connecting",
+      "video:student learning",
+      "video:brain network"
+     ],
+     "callout": [
+      "LEARNING",
+      "RESHAPES YOU"
+     ]
+    },
+    {
+     "text": "Signals race along the fastest nerve fibres at up to about one hundred and twenty metres per second, more than four hundred kilometres per hour. That is how you can pull your hand away from something hot before you even feel the pain.",
+     "media": [
+      "video:hand touching",
+      "video:reflex",
+      "video:fast motion"
+     ],
+     "callout": [
+      "UP TO",
+      "430 KM/H"
+     ]
+    },
+    {
+     "text": "The brain is never fully switched off. Even while you sleep, it is busy sorting memories and, as experiments in animals suggest, flushing away waste that builds up during the day.",
+     "media": [
+      "video:person sleeping",
+      "video:sleeping night",
+      "video:brain activity"
+     ],
+     "callout": [
+      "NIGHT",
+      "CLEANING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Living Skeleton",
+   "ambience": "air",
+   "fallback": [
+    "skeleton",
+    "x-ray",
+    "bones"
+   ],
+   "paragraphs": [
+    {
+     "text": "An adult skeleton has two hundred and six bones. But a newborn baby has around three hundred, and many of them fuse together as the child grows.",
+     "media": [
+      "video:skeleton",
+      "video:x-ray",
+      "video:baby"
+     ],
+     "callout": [
+      "~300",
+      "BONES AT BIRTH"
+     ]
+    },
+    {
+     "text": "The smallest bone in your body is the stirrup, deep inside your ear. It is about three millimetres long, and it helps carry sound to your inner ear.",
+     "media": [
+      "video:ear close up",
+      "video:x-ray skull",
+      "stapes bone"
+     ],
+     "callout": [
+      "3 MM",
+      "THE STIRRUP"
+     ]
+    },
+    {
+     "text": "The longest and strongest is the thigh bone. For its weight, bone is remarkably strong, and the thigh bone can withstand forces many times a person's body weight when they run and jump.",
+     "media": [
+      "video:runner legs",
+      "video:athlete jumping",
+      "video:x-ray leg"
+     ],
+     "callout": [
+      "THE",
+      "THIGH BONE"
+     ]
+    },
+    {
+     "text": "Bones are not dry and dead, like the ones in a museum. They are living tissue, full of blood vessels and nerves, and the marrow inside many of them makes millions of new blood cells every second.",
+     "media": [
+      "video:bone marrow",
+      "video:blood cells microscope",
+      "video:skeleton museum"
+     ],
+     "callout": [
+      "ALIVE",
+      "INSIDE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Food Factory",
+   "ambience": "air",
+   "fallback": [
+    "eating",
+    "food",
+    "microscope"
+   ],
+   "paragraphs": [
+    {
+     "text": "From the moment you take a bite, digestion begins. Saliva starts breaking down starches in your mouth, and your body makes up to about one and a half litres of it every day.",
+     "media": [
+      "video:eating food",
+      "video:person eating",
+      "video:bread"
+     ],
+     "callout": [
+      "UP TO 1.5 L",
+      "OF SALIVA A DAY"
+     ]
+    },
+    {
+     "text": "In the stomach, acid and enzymes churn food into a thick liquid. Then it moves into the small intestine, a coiled tube about six metres long, where most nutrients are absorbed.",
+     "media": [
+      "video:stomach",
+      "video:food digestion",
+      "video:intestine"
+     ],
+     "callout": [
+      "6 METRES",
+      "OF INTESTINE"
+     ]
+    },
+    {
+     "text": "Its inner wall is covered in millions of tiny finger-like folds called villi, which give it an enormous surface for soaking up nutrients.",
+     "media": [
+      "video:villi microscope",
+      "video:microscope",
+      "video:intestine lining"
+     ],
+     "callout": [
+      "MILLIONS",
+      "OF VILLI"
+     ]
+    },
+    {
+     "text": "In the large intestine live trillions of bacteria. They help break down fibre, make some vitamins and even help train your immune system.",
+     "media": [
+      "video:bacteria microscope",
+      "video:gut bacteria",
+      "video:healthy food"
+     ],
+     "callout": [
+      "TRILLIONS",
+      "OF HELPERS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Muscles and Movement",
+   "ambience": "air",
+   "fallback": [
+    "athlete",
+    "muscles",
+    "runner"
+   ],
+   "paragraphs": [
+    {
+     "text": "More than six hundred muscles move your body. They work by pulling, never pushing, which is why they come in pairs: one bends a joint, and the other straightens it.",
+     "media": [
+      "video:athlete muscles",
+      "video:arm flex",
+      "video:gymnast"
+     ],
+     "callout": [
+      "600+",
+      "MUSCLES"
+     ]
+    },
+    {
+     "text": "Some you control, like the muscles in your arms and legs. Others, like those in your heart, stomach and blood vessels, work on their own.",
+     "media": [
+      "video:runner",
+      "video:heart beating",
+      "video:stomach"
+     ],
+     "callout": [
+      "AUTOPILOT"
+     ]
+    },
+    {
+     "text": "Even a simple smile uses several muscles in your face, and taking a single step involves dozens of muscles coordinated in perfect timing.",
+     "media": [
+      "video:smiling face",
+      "video:walking feet",
+      "video:people smiling"
+     ],
+     "callout": [
+      "ONE STEP,",
+      "DOZENS OF MUSCLES"
+     ]
+    },
+    {
+     "text": "Some of the busiest muscles move your eyes. They shift your gaze many thousands of times a day, in tiny rapid jumps that you never notice.",
+     "media": [
+      "video:eye movement",
+      "video:eye close up",
+      "video:reading"
+     ],
+     "callout": [
+      "THE BUSIEST",
+      "MUSCLES"
+     ]
+    },
+    {
+     "text": "When you get cold, tiny muscles at the base of your hairs contract, giving you goosebumps. In our furry ancestors, this fluffed up their fur to trap warmth. In us, it is a leftover from that past.",
+     "media": [
+      "video:goosebumps",
+      "video:cold person",
+      "video:furry animal"
+     ],
+     "callout": [
+      "GOOSE",
+      "BUMPS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Your Senses",
+   "ambience": "air",
+   "fallback": [
+    "human eye",
+    "ear",
+    "taste"
+   ],
+   "paragraphs": [
+    {
+     "text": "Your eyes do not really see; your brain does. Light hits millions of light-sensitive cells at the back of the eye, and the brain turns their signals into the picture you experience.",
+     "media": [
+      "video:human eye close up",
+      "video:eye macro",
+      "video:pupil"
+     ],
+     "callout": [
+      "THE BRAIN",
+      "SEES"
+     ]
+    },
+    {
+     "text": "With three types of colour-sensing cells, most people can tell apart around a million different shades of colour.",
+     "media": [
+      "video:colorful",
+      "video:rainbow colors",
+      "video:paint colors"
+     ],
+     "callout": [
+      "~1 MILLION",
+      "COLOURS"
+     ]
+    },
+    {
+     "text": "Newborn babies can only focus clearly on things about twenty to thirty centimetres away, roughly the distance to a parent's face while being held.",
+     "media": [
+      "video:newborn baby",
+      "video:mother baby",
+      "video:baby eyes"
+     ],
+     "callout": [
+      "20-30 CM",
+      "VISION"
+     ]
+    },
+    {
+     "text": "Your ears do more than hear. Fluid-filled loops deep in your inner ear sense every tilt and turn of your head, keeping you balanced.",
+     "media": [
+      "video:ear close up",
+      "video:balance gymnast",
+      "video:person balancing"
+     ],
+     "callout": [
+      "THE BALANCE",
+      "SENSE"
+     ]
+    },
+    {
+     "text": "Your taste buds are replaced every couple of weeks, and much of what we call taste is actually smell. That is why food seems bland when you have a blocked nose.",
+     "media": [
+      "video:tongue",
+      "video:eating food",
+      "video:smelling food"
+     ],
+     "callout": [
+      "TASTE IS",
+      "MOSTLY SMELL"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Defence and Repair",
+   "ambience": "air",
+   "fallback": [
+    "white blood cells",
+    "microscope",
+    "healing"
+   ],
+   "paragraphs": [
+    {
+     "text": "Your first line of defence is your skin, your body's largest organ. In an adult, it covers about two square metres and weighs several kilograms.",
+     "media": [
+      "video:skin close up",
+      "video:hand skin",
+      "video:skin macro"
+     ],
+     "callout": [
+      "THE LARGEST",
+      "ORGAN"
+     ]
+    },
+    {
+     "text": "Every day, your body is attacked by bacteria and viruses. Your immune system fights back with an army of white blood cells.",
+     "media": [
+      "video:white blood cells",
+      "video:bacteria microscope",
+      "video:virus microscope"
+     ],
+     "callout": [
+      "AN ARMY",
+      "INSIDE YOU"
+     ]
+    },
+    {
+     "text": "Some swallow invaders whole. Others make antibodies that lock onto a specific germ. And some remember it for years, so that next time, the body can respond much faster. This memory is what vaccines train.",
+     "media": [
+      "video:immune cell",
+      "video:microscope lab",
+      "video:vaccine"
+     ],
+     "callout": [
+      "IMMUNE",
+      "MEMORY"
+     ]
+    },
+    {
+     "text": "A fever is not just a symptom. Raising your temperature can help the immune system work better and make life harder for some germs.",
+     "media": [
+      "video:thermometer",
+      "video:sick person",
+      "video:fever"
+     ],
+     "callout": [
+      "FEVER",
+      "FIGHTS BACK"
+     ]
+    },
+    {
+     "text": "The body also repairs itself constantly. The lining of your gut and the outer layer of your skin are renewed all the time, and the liver can regrow to its full size even after a large part of it has been removed.",
+     "media": [
+      "video:skin close up",
+      "video:healing wound",
+      "video:liver"
+     ],
+     "callout": [
+      "THE LIVER",
+      "GROWS BACK"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A Masterpiece",
+   "ambience": "air",
+   "fallback": [
+    "people",
+    "human",
+    "sunrise"
+   ],
+   "paragraphs": [
+    {
+     "text": "Your body is not a finished product. Cells are dying and being replaced every second, and the body you have today is not made of exactly the same material as the one you had a few years ago.",
+     "media": [
+      "video:people crowd",
+      "video:time lapse people",
+      "video:cells dividing"
+     ],
+     "callout": [
+      "ALWAYS",
+      "RENEWING"
+     ]
+    },
+    {
+     "text": "And every human body began the same way: as a single cell, smaller than the full stop at the end of a sentence.",
+     "media": [
+      "video:cell division",
+      "video:embryo",
+      "video:baby"
+     ],
+     "callout": [
+      "ONE",
+      "CELL"
+     ]
+    },
+    {
+     "text": "It needs sleep, movement, good food and water to keep running. Give it those, and it can keep working for a century or more.",
+     "media": [
+      "video:healthy food",
+      "video:drinking water",
+      "video:person sleeping"
+     ],
+     "callout": [
+      "LOOK AFTER",
+      "IT"
+     ]
+    },
+    {
+     "text": "So the next time you take a breath, or feel your heartbeat, remember: inside you is the most remarkable machine on Earth, and it is working for you every second of your life.",
+     "media": [
+      "video:person breathing",
+      "video:sunrise person",
+      "video:heartbeat"
+     ],
+     "callout": [
+      "THE MOST REMARKABLE",
+      "MACHINE"
+     ]
+    }
+   ]
+  }
+ ]
+}

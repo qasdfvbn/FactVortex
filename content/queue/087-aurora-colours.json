@@ -1,0 +1,56 @@
+{
+ "id": "087-aurora-colours",
+ "title": "Why Auroras Glow Green and Red",
+ "thumbnail_text": [
+  "GREEN",
+  "= OXYGEN"
+ ],
+ "beats": [
+  {
+   "text": "The green in the northern lights is oxygen.",
+   "keyword": "OXYGEN GREEN"
+  },
+  {
+   "text": "Charged particles from the Sun pour along Earth's magnetic field toward the poles.",
+   "keyword": "SOLAR WIND"
+  },
+  {
+   "text": "They slam into the upper atmosphere and make gases glow, like a neon sign.",
+   "keyword": "NEON SKY"
+  },
+  {
+   "text": "But the colour depends on height: oxygen glows green, and red very high up.",
+   "keyword": "HEIGHT = COLOUR"
+  },
+  {
+   "text": "Nitrogen adds blue and purple at the lower edge.",
+   "keyword": "NITROGEN BLUE"
+  },
+  {
+   "text": "The night sky is a chemistry lesson. Follow for one real fact a day.",
+   "keyword": "SKY CHEMISTRY"
+  }
+ ],
+ "description": "NASA and NOAA Space Weather Prediction Center: auroras form when energetic particles guided by Earth's magnetic field excite atmospheric gases. Atomic oxygen gives green (about 100-300 km altitude) and red (above about 300 km); nitrogen gives blue and purple.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "aurora",
+  "northern lights",
+  "space weather",
+  "science facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Space Weather Prediction Center: Aurora",
+  "NASA: Auroras"
+ ],
+ "media": [
+  "aurora borealis",
+  "northern lights timelapse",
+  "aurora Norway",
+  "nasa:aurora from ISS",
+  "aurora over mountains",
+  "aurora australis"
+ ]
+}

@@ -61,7 +61,43 @@ def check(script, queue_ctas=None):
     cta = CTA.search(beats[-1]["text"]).group(0).strip() if beats and CTA.search(beats[-1]["text"]) else None
     if cta and queue_ctas and queue_ctas[cta.lower()] > 3:
         add("warn", "cta", f"same call to action used {queue_ctas[cta.lower()]} times: “{cta}”")
+    for lvl, name, detail in structure(beats):
+        add(lvl, name, detail)
     return {"id": script.get("id"), "ok": not any(i["level"] == "fail" for i in issues), "issues": issues}
+
+
+REHOOK = re.compile(r"^(but|and yet|yet|here'?s|now|so|still|even|that'?s|what|why|how|the twist|it gets|"
+                    r"wait|turns out|instead|and it)\b|\?$", re.I)
+FILLER = re.compile(r"\b(in this video|today we|let'?s talk|did you know that|have you ever wondered|"
+                    r"basically|literally|as you can see|without further ado)\b", re.I)
+
+
+def structure(beats):
+    """Short-form structure: a hook that lands in the first ~2.5 s (<= 14 words, no intro filler),
+    a rehook / pattern interrupt in the middle (a turn: "But...", "Here's...", a question), a payoff
+    after it and one CTA at the end. Returns warnings (never blocks publishing on its own)."""
+    out = []
+    if not beats:
+        return out
+    texts = [b.get("text", "") for b in beats]
+    hook = texts[0]
+    if len(hook.split()) > 14:
+        out.append(("warn", "structure", f"hook too long ({len(hook.split())} words): open with the fact"))
+    for t in texts:
+        if FILLER.search(t):
+            out.append(("warn", "structure", f"filler: “{FILLER.search(t).group(0)}”"))
+    mid = texts[1:-1]
+    if len(mid) >= 3 and not any(REHOOK.search(t.strip()) for t in mid[1:]):
+        out.append(("warn", "structure", "no rehook / turn in the middle (\"But...\", \"Here's...\", a question)"))
+    if len(texts) >= 3 and len(texts[-2].split()) < 4:
+        out.append(("warn", "structure", "weak payoff before the CTA"))
+    seen = set()
+    for t in texts:
+        k = " ".join(sorted(w for w in re.findall(r"[a-z]{4,}", t.lower())))
+        if k and k in seen:
+            out.append(("warn", "structure", "repeated sentence"))
+        seen.add(k)
+    return out
 
 
 def queue_ctas(folder="queue"):

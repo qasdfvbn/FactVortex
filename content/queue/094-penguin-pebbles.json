@@ -1,0 +1,53 @@
+{
+ "id": "094-penguin-pebbles",
+ "title": "Some Penguins Propose With Pebbles",
+ "thumbnail_text": [
+  "PEBBLE",
+  "PROPOSAL"
+ ],
+ "beats": [
+  {
+   "text": "Some penguins court their partners with a pebble.",
+   "keyword": "PEBBLE PROPOSAL"
+  },
+  {
+   "text": "Gentoo and Adélie penguins build their nests out of stones.",
+   "keyword": "STONE NESTS"
+  },
+  {
+   "text": "A male searches the beach for a good pebble and offers it to a female.",
+   "keyword": "THE GIFT"
+  },
+  {
+   "text": "But stones are so valuable that penguins often steal them from their neighbours' nests.",
+   "keyword": "PEBBLE THIEVES"
+  },
+  {
+   "text": "A high nest of stones keeps the eggs above meltwater and mud. Follow for one strange fact a day.",
+   "keyword": "DRY EGGS"
+  }
+ ],
+ "description": "Gentoo and Adélie penguins build nests of stones; males present pebbles during courtship, and stone theft between neighbours is common (Hunter & Davis, The Auk, 1998). Raised stone nests keep eggs out of meltwater.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "penguin",
+  "birds",
+  "antarctica",
+  "animals",
+  "animal facts",
+  "wildlife",
+  "shorts"
+ ],
+ "sources": [
+  "Hunter & Davis (1998) Female Adélie penguins acquire nest material from extrapair males, The Auk 115",
+  "Australian Antarctic Division: Adélie penguins",
+  "British Antarctic Survey: Gentoo penguin"
+ ],
+ "media": [
+  "gentoo penguin",
+  "penguin pebble",
+  "penguin colony",
+  "Adelie penguin",
+  "Pygoscelis papua",
+  "penguins Antarctica"
+ ]
+}

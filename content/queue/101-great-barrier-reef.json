@@ -1,0 +1,52 @@
+{
+ "id": "101-great-barrier-reef",
+ "title": "The Largest Structure Built by Living Things",
+ "thumbnail_text": [
+  "BUILT BY",
+  "LIVING THINGS"
+ ],
+ "beats": [
+  {
+   "text": "The largest structure built by living things isn't a city. It's a reef.",
+   "keyword": "THE LARGEST"
+  },
+  {
+   "text": "The Great Barrier Reef stretches about two thousand three hundred kilometres along Australia.",
+   "keyword": "2,300 KM"
+  },
+  {
+   "text": "It's made of almost three thousand separate reefs, built by tiny coral animals.",
+   "keyword": "2,900 REEFS"
+  },
+  {
+   "text": "Here's the amazing part: each coral polyp is often smaller than a fingernail.",
+   "keyword": "TINY BUILDERS"
+  },
+  {
+   "text": "Over thousands of years, their limestone skeletons piled up into something visible from space. Follow for one strange fact a day.",
+   "keyword": "SEEN FROM SPACE"
+  }
+ ],
+ "description": "The Great Barrier Reef is about 2,300 km long and made of about 2,900 individual reefs and 900 islands (Great Barrier Reef Marine Park Authority). It is built by coral polyps secreting calcium carbonate skeletons and is visible from orbit.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "great barrier reef",
+  "coral reef",
+  "ocean",
+  "marine life",
+  "australia",
+  "nature",
+  "shorts"
+ ],
+ "sources": [
+  "Great Barrier Reef Marine Park Authority: Reef facts (gbrmpa.gov.au)",
+  "NASA Earth Observatory: Great Barrier Reef"
+ ],
+ "media": [
+  "great barrier reef aerial",
+  "coral reef underwater",
+  "coral polyps",
+  "reef fish",
+  "nasa:Great Barrier Reef from space",
+  "coral reef"
+ ]
+}

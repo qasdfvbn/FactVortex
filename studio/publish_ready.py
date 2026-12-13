@@ -56,10 +56,10 @@ def main():
     page.parent.mkdir(parents=True, exist_ok=True)
     page.write_text(credits_html(doc, json.loads((d / "credits.json").read_text())))
     from yt.upload import upload
-    upload(d / "video.mp4", json.loads((d / "meta.json").read_text()), d / "thumbnail.png")
+    vid = upload(d / "video.mp4", json.loads((d / "meta.json").read_text()), d / "thumbnail.png")
     done = ROOT / "content" / "done"
     done.mkdir(exist_ok=True)
-    (done / doc_path.name).write_text(doc_path.read_text())
+    (done / doc_path.name).write_text(json.dumps(dict(doc, youtube_id=vid), indent=1, ensure_ascii=False) + "\n")
 
 
 if __name__ == "__main__":

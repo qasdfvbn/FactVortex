@@ -1,0 +1,731 @@
+{
+ "id": "14-dinosaurs-what-fossils-reveal",
+ "engine": "real",
+ "series": "dinosaurs",
+ "title": "Dinosaurs: What the Fossils Really Reveal",
+ "thumbnail_text": [
+  "WHAT FOSSILS",
+  "REVEAL"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "Feathered dinosaurs, caring parents, giants heavier than ten elephants and the asteroid that ended it all. This documentary uses real fossils, museum specimens and living animals to show what scientists have actually discovered about dinosaurs, and why some of them never really disappeared.",
+ "tags": [
+  "dinosaurs",
+  "dinosaur",
+  "fossils",
+  "t rex",
+  "paleontology",
+  "feathered dinosaurs",
+  "birds are dinosaurs",
+  "asteroid",
+  "chicxulub",
+  "prehistoric",
+  "natural history museum",
+  "science documentary",
+  "history documentary",
+  "science"
+ ],
+ "sources": [
+  "Natural History Museum (London): dinosaur directory, Megalosaurus, Richard Owen and the naming of Dinosauria (nhm.ac.uk)",
+  "Smithsonian National Museum of Natural History: Deep Time hall, T. rex, sauropods (naturalhistory.si.edu)",
+  "Field Museum (Chicago): SUE the T. rex (fieldmuseum.org)",
+  "Carballido et al. (2017) A new giant titanosaur sheds light on body mass evolution among sauropod dinosaurs, Proceedings of the Royal Society B 284",
+  "Bates & Falkingham (2012) Estimating maximum bite performance in Tyrannosaurus rex using multi-body dynamics, Biology Letters 8",
+  "Chen, Dong & Zhen (1998) An exceptionally well-preserved theropod dinosaur from the Yixian Formation of China, Nature 391; Zhang et al. (2010) Fossilized melanosomes and the colour of Cretaceous dinosaurs and birds, Nature 463",
+  "Horner & Makela (1979) Nest of juveniles provides evidence of family structure among dinosaurs, Nature 282; Norell et al. (1995) A nesting dinosaur, Nature 378",
+  "Schweitzer et al. (2005) Soft-tissue vessels and cellular preservation in Tyrannosaurus rex, Science 307",
+  "Alvarez et al. (1980) Extraterrestrial cause for the Cretaceous-Tertiary extinction, Science 208; Schulte et al. (2010) The Chicxulub asteroid impact and mass extinction at the Cretaceous-Paleogene boundary, Science 327",
+  "Erickson et al. (2004) Gigantism and comparative life-history parameters of tyrannosaurid dinosaurs, Nature 430; Carpenter et al. (2005) Evidence for predator-prey relationships: examples for Allosaurus and Stegosaurus",
+  "Xu et al. (2003) Four-winged dinosaurs from China (Microraptor), Nature 421; Natural History Museum: Archaeopteryx",
+  "Ibrahim et al. (2020) Tail-propelled aquatic locomotion in a theropod dinosaur, Nature 581",
+  "Encyclopaedia Britannica: dinosaur, Mesozoic era, radiometric dating, Mary Anning"
+ ],
+ "chapters": [
+  {
+   "title": "Giants in the Rocks",
+   "ambience": "air",
+   "fallback": [
+    "dinosaur skeleton museum",
+    "fossil",
+    "badlands"
+   ],
+   "paragraphs": [
+    {
+     "text": "For more than one hundred and sixty million years, dinosaurs dominated life on land. Then, sixty six million years ago, almost all of them vanished.",
+     "media": [
+      "video:dinosaur skeleton museum",
+      "video:t rex skeleton",
+      "video:badlands"
+     ],
+     "callout": [
+      "160 MILLION",
+      "YEARS"
+     ]
+    },
+    {
+     "text": "No human ever saw a living Tyrannosaurus or Triceratops. Everything we know about them comes from clues left in the rocks: bones, teeth, eggs, footprints and even skin impressions.",
+     "media": [
+      "video:fossil bones",
+      "video:dinosaur fossil",
+      "dinosaur footprint"
+     ],
+     "callout": [
+      "CLUES IN",
+      "THE ROCKS"
+     ]
+    },
+    {
+     "text": "Every fossil is a message from a lost world, and reading those messages has become one of the most exciting detective stories in science.",
+     "media": [
+      "video:fossil close up",
+      "video:paleontologist brush",
+      "video:dinosaur bones"
+     ],
+     "callout": [
+      "A DETECTIVE",
+      "STORY"
+     ]
+    },
+    {
+     "text": "And those clues have revealed a world far stranger than the old movies imagined. This is what the fossils really tell us.",
+     "media": [
+      "video:museum dinosaur",
+      "video:fossil close up",
+      "video:dinosaur skeleton"
+     ],
+     "callout": [
+      "WHAT THE FOSSILS",
+      "REALLY REVEAL"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Discovering Dinosaurs",
+   "ambience": "air",
+   "fallback": [
+    "fossil",
+    "paleontologist",
+    "museum"
+   ],
+   "paragraphs": [
+    {
+     "text": "People have found giant bones for thousands of years, and some may have inspired legends of dragons and griffins.",
+     "media": [
+      "video:fossil bones",
+      "video:old bones",
+      "dinosaur bone"
+     ],
+     "callout": [
+      "DRAGON",
+      "BONES?"
+     ]
+    },
+    {
+     "text": "The first dinosaur to be scientifically named was Megalosaurus, described in England in 1824 from a jaw and a few bones.",
+     "media": [
+      "Megalosaurus jaw",
+      "video:fossil jaw",
+      "video:museum fossil"
+     ],
+     "callout": [
+      "MEGALOSAURUS",
+      "1824"
+     ]
+    },
+    {
+     "text": "In 1842, the anatomist Richard Owen realised these animals belonged to a group of their own. He called them dinosaurs, from Greek words meaning terrible lizards.",
+     "media": [
+      "Richard Owen",
+      "video:museum hall",
+      "video:dinosaur skeleton museum"
+     ],
+     "callout": [
+      "TERRIBLE",
+      "LIZARDS"
+     ]
+    },
+    {
+     "text": "Around the same time, Mary Anning, a fossil hunter on England's south coast, uncovered spectacular marine reptiles, helping to convince scientists that whole groups of animals had once lived and then disappeared.",
+     "media": [
+      "Mary Anning",
+      "video:Jurassic Coast cliffs",
+      "video:fossil beach"
+     ],
+     "callout": [
+      "MARY",
+      "ANNING"
+     ]
+    },
+    {
+     "text": "Today, palaeontologists name new dinosaur species at a rate of dozens every year, and they are found on every continent, including Antarctica.",
+     "media": [
+      "video:paleontologist digging",
+      "video:fossil excavation",
+      "video:desert dig"
+     ],
+     "callout": [
+      "EVERY",
+      "CONTINENT"
+     ]
+    },
+    {
+     "text": "Some of the richest fossil beds lie in harsh, empty places: the Gobi Desert of Mongolia, the badlands of Montana and the windswept plains of Patagonia.",
+     "media": [
+      "video:Gobi desert",
+      "video:badlands Montana",
+      "video:Patagonia"
+     ],
+     "callout": [
+      "DESERTS AND",
+      "BADLANDS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How a Fossil Is Made",
+   "ambience": "air",
+   "fallback": [
+    "fossil",
+    "rock layers",
+    "canyon"
+   ],
+   "paragraphs": [
+    {
+     "text": "Becoming a fossil is extremely rare. An animal usually has to be buried quickly, in mud, sand or volcanic ash, before scavengers and decay destroy it.",
+     "media": [
+      "video:river mud",
+      "video:sand dunes",
+      "video:rock layers"
+     ],
+     "callout": [
+      "BURIED",
+      "QUICKLY"
+     ]
+    },
+    {
+     "text": "Over millions of years, minerals in groundwater seep into the bones and slowly replace them, turning them into stone.",
+     "media": [
+      "video:fossil close up",
+      "video:rock texture",
+      "video:canyon layers"
+     ],
+     "callout": [
+      "BONE",
+      "TO STONE"
+     ]
+    },
+    {
+     "text": "Scientists date fossils by the rocks around them. Layers of volcanic ash contain natural radioactive elements that decay at a steady rate, working like a clock that has been ticking since the ash fell.",
+     "media": [
+      "video:rock layers canyon",
+      "video:volcanic ash",
+      "video:geologist"
+     ],
+     "callout": [
+      "A NATURAL",
+      "CLOCK"
+     ]
+    },
+    {
+     "text": "Fossils are not only bones. Footprints, eggs, nests, skin impressions and even fossilised dung, called coprolites, all preserve clues about how dinosaurs lived.",
+     "media": [
+      "video:dinosaur footprint",
+      "video:fossil eggs",
+      "coprolite"
+     ],
+     "callout": [
+      "EVEN",
+      "FOSSIL DUNG"
+     ]
+    },
+    {
+     "text": "Most fossils are found when erosion exposes them, in deserts, badlands and cliffs where rock is constantly being worn away.",
+     "media": [
+      "video:badlands",
+      "video:desert cliffs",
+      "video:eroded rocks"
+     ],
+     "callout": [
+      "EXPOSED BY",
+      "EROSION"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Real Giants",
+   "ambience": "air",
+   "fallback": [
+    "sauropod skeleton",
+    "dinosaur skeleton museum",
+    "giant bones"
+   ],
+   "paragraphs": [
+    {
+     "text": "The largest animals ever to walk the Earth were the long-necked dinosaurs called sauropods.",
+     "media": [
+      "video:sauropod skeleton",
+      "video:diplodocus skeleton",
+      "video:dinosaur skeleton museum"
+     ],
+     "callout": [
+      "SAUROPODS"
+     ]
+    },
+    {
+     "text": "Patagotitan, discovered in Argentina, was about thirty seven metres long and is estimated to have weighed around sixty tonnes, as much as ten African elephants.",
+     "media": [
+      "Patagotitan skeleton",
+      "video:giant dinosaur skeleton",
+      "video:elephants"
+     ],
+     "callout": [
+      "~60 TONNES",
+      "= 10 ELEPHANTS"
+     ]
+    },
+    {
+     "text": "How could such giants exist? Part of the answer lies in their bones. Like birds, many sauropods had bones filled with air spaces connected to their lungs, making their skeletons lighter than they look.",
+     "media": [
+      "video:dinosaur vertebrae",
+      "video:bird skeleton",
+      "video:sauropod neck"
+     ],
+     "callout": [
+      "AIR-FILLED",
+      "BONES"
+     ]
+    },
+    {
+     "text": "Their long necks let them feed over a huge area without moving their enormous bodies, sweeping across treetops or low plants like a living crane.",
+     "media": [
+      "video:giraffe eating",
+      "video:sauropod skeleton neck",
+      "video:forest canopy"
+     ],
+     "callout": [
+      "A LIVING",
+      "CRANE"
+     ]
+    },
+    {
+     "text": "Remarkably, these giants hatched from eggs not much bigger than a grapefruit, and they grew incredibly fast to reach their enormous size.",
+     "media": [
+      "video:dinosaur eggs",
+      "titanosaur eggs",
+      "video:fossil egg"
+     ],
+     "callout": [
+      "FROM A",
+      "SMALL EGG"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Tyrant King",
+   "ambience": "air",
+   "fallback": [
+    "t rex skeleton",
+    "t rex skull",
+    "dinosaur teeth"
+   ],
+   "paragraphs": [
+    {
+     "text": "Tyrannosaurus rex was one of the largest meat-eating land animals ever. Adults were around twelve metres long and probably weighed eight tonnes or more.",
+     "media": [
+      "video:t rex skeleton",
+      "video:t rex museum",
+      "t rex skeleton"
+     ],
+     "callout": [
+      "12 METRES",
+      "8+ TONNES"
+     ]
+    },
+    {
+     "text": "Its teeth were the size of bananas, and computer models suggest it had one of the strongest bites of any land animal, strong enough to crush bone.",
+     "media": [
+      "video:t rex skull",
+      "video:t rex teeth",
+      "t rex tooth"
+     ],
+     "callout": [
+      "BONE-CRUSHING",
+      "BITE"
+     ]
+    },
+    {
+     "text": "Young tyrannosaurs grew fast. Studies of growth rings in their bones suggest that during their teenage years they put on about two kilograms a day.",
+     "media": [
+      "video:t rex bone",
+      "video:bone cross section",
+      "video:t rex juvenile skeleton"
+     ],
+     "callout": [
+      "+2 KG",
+      "A DAY"
+     ]
+    },
+    {
+     "text": "One of the most complete skeletons ever found is a T. rex named Sue, discovered in South Dakota in 1990. Her bones show healed injuries and signs of disease, a record of a hard life.",
+     "media": [
+      "Sue T rex Field Museum",
+      "video:t rex skeleton museum",
+      "video:fossil bones"
+     ],
+     "callout": [
+      "SUE"
+     ]
+    },
+    {
+     "text": "In 2005, scientists studying a T. rex leg bone found something astonishing inside: soft, flexible structures that looked like blood vessels. How such material could survive for so long is still being studied.",
+     "media": [
+      "video:microscope lab",
+      "video:t rex leg bone",
+      "video:scientist microscope"
+     ],
+     "callout": [
+      "SOFT TISSUE?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Horns, Plates and Armour",
+   "ambience": "air",
+   "fallback": [
+    "triceratops skeleton",
+    "stegosaurus skeleton",
+    "ankylosaurus"
+   ],
+   "paragraphs": [
+    {
+     "text": "Plant-eaters had their own defences. Triceratops carried three horns and a great bony frill, and its skull alone could be more than two metres long.",
+     "media": [
+      "video:triceratops skeleton",
+      "triceratops skull",
+      "video:triceratops museum"
+     ],
+     "callout": [
+      "THREE",
+      "HORNS"
+     ]
+    },
+    {
+     "text": "Ankylosaurs were covered in plates of bony armour, like living tanks, and some swung a heavy club of bone at the end of their tails.",
+     "media": [
+      "ankylosaurus skeleton",
+      "video:ankylosaurus fossil",
+      "video:armadillo"
+     ],
+     "callout": [
+      "LIVING",
+      "TANKS"
+     ]
+    },
+    {
+     "text": "Stegosaurus had two rows of tall plates along its back and long spikes on its tail. One fossil of the predator Allosaurus has a wound in a tail bone that matches the shape of a Stegosaurus spike.",
+     "media": [
+      "video:stegosaurus skeleton",
+      "stegosaurus tail spikes",
+      "allosaurus skeleton"
+     ],
+     "callout": [
+      "A SPIKE",
+      "WOUND"
+     ]
+    },
+    {
+     "text": "Not every dinosaur was huge. Microraptor was about the size of a crow, with feathered wings on both its arms and its legs.",
+     "media": [
+      "Microraptor fossil",
+      "video:crow flying",
+      "video:feathers"
+     ],
+     "callout": [
+      "FOUR",
+      "WINGS"
+     ]
+    },
+    {
+     "text": "And Spinosaurus, a giant predator with a tall sail on its back, may have spent much of its life in rivers hunting fish. Fossils of its paddle-like tail suggest it swam, though scientists still debate how well.",
+     "media": [
+      "Spinosaurus skeleton",
+      "video:river fish",
+      "video:spinosaurus museum"
+     ],
+     "callout": [
+      "A RIVER",
+      "MONSTER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Feathers and Colours",
+   "ambience": "forest",
+   "fallback": [
+    "feather",
+    "bird",
+    "fossil feather"
+   ],
+   "paragraphs": [
+    {
+     "text": "In 1996, a fossil from China changed how we picture dinosaurs. Sinosauropteryx, a small meat-eater, was covered in simple, hair-like feathers.",
+     "media": [
+      "Sinosauropteryx fossil",
+      "video:feathers",
+      "video:fossil slab"
+     ],
+     "callout": [
+      "FEATHERED",
+      "DINOSAURS"
+     ]
+    },
+    {
+     "text": "Since then, feathers have been found on many kinds of dinosaurs. Some had fluffy coats for warmth, and others had long, showy feathers on their arms and tails.",
+     "media": [
+      "video:bird feathers",
+      "video:feather close up",
+      "video:peacock feathers"
+     ],
+     "callout": [
+      "FLUFF AND",
+      "SHOW"
+     ]
+    },
+    {
+     "text": "The link had been hinted at much earlier. Archaeopteryx, discovered in Germany in 1861, had feathers and wings like a bird, but also teeth, clawed fingers and a long bony tail.",
+     "media": [
+      "Archaeopteryx fossil",
+      "video:fossil slab",
+      "video:bird wing"
+     ],
+     "callout": [
+      "ARCHAEOPTERYX",
+      "1861"
+     ]
+    },
+    {
+     "text": "Under powerful microscopes, scientists can even see the tiny structures that held pigment in fossil feathers. From them, they worked out that Sinosauropteryx had a reddish-brown tail with pale stripes.",
+     "media": [
+      "video:microscope",
+      "video:feather microscope",
+      "video:striped tail"
+     ],
+     "callout": [
+      "THE REAL",
+      "COLOURS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dinosaur Families",
+   "ambience": "air",
+   "fallback": [
+    "dinosaur eggs",
+    "bird nest",
+    "nest eggs"
+   ],
+   "paragraphs": [
+    {
+     "text": "All dinosaurs hatched from eggs, and fossils show that many of them cared for their young.",
+     "media": [
+      "video:dinosaur eggs fossil",
+      "video:bird nest eggs",
+      "dinosaur eggs"
+     ],
+     "callout": [
+      "CARING",
+      "PARENTS"
+     ]
+    },
+    {
+     "text": "In Montana in the 1970s, palaeontologists found nesting grounds of a duck-billed dinosaur, with nests full of babies too young to have left. They named it Maiasaura, the good mother lizard.",
+     "media": [
+      "Maiasaura nest",
+      "video:nesting colony birds",
+      "video:fossil nest"
+     ],
+     "callout": [
+      "THE GOOD",
+      "MOTHER LIZARD"
+     ]
+    },
+    {
+     "text": "Oviraptor, whose name means egg thief, was first found near a nest of eggs and was assumed to have been stealing them. Decades later, fossils showed these dinosaurs sitting on their own nests, arms spread over the eggs like a brooding bird.",
+     "media": [
+      "Oviraptor nest fossil",
+      "video:bird brooding",
+      "video:hen on nest"
+     ],
+     "callout": [
+      "NOT A THIEF,",
+      "A PARENT"
+     ]
+    },
+    {
+     "text": "Fossil footprints tell family stories too. Trackways show some dinosaurs walking together in groups, with smaller footprints in the middle, perhaps young ones protected by adults.",
+     "media": [
+      "video:dinosaur footprints",
+      "dinosaur trackway",
+      "video:footprints rock"
+     ],
+     "callout": [
+      "WALKING",
+      "TOGETHER"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Day the Sky Fell",
+   "ambience": "air",
+   "fallback": [
+    "asteroid crater",
+    "meteor",
+    "volcano"
+   ],
+   "paragraphs": [
+    {
+     "text": "Sixty six million years ago, an asteroid about ten kilometres wide struck what is now Mexico's Yucatán Peninsula. It left a crater, called Chicxulub, about one hundred and eighty kilometres across, now buried under younger rock.",
+     "media": [
+      "nasa:Chicxulub crater",
+      "video:meteor",
+      "video:Yucatan coast"
+     ],
+     "callout": [
+      "CHICXULUB",
+      "180 KM CRATER"
+     ]
+    },
+    {
+     "text": "The first clue came from a thin layer of clay found around the world, unusually rich in iridium, an element rare on Earth's surface but common in asteroids.",
+     "media": [
+      "K-Pg boundary clay",
+      "video:rock layers",
+      "video:geologist rock"
+     ],
+     "callout": [
+      "THE IRIDIUM",
+      "LAYER"
+     ]
+    },
+    {
+     "text": "The impact triggered fires, tsunamis and a cloud of dust and gas that darkened the sky. Plants struggled to grow, food chains collapsed, and about three quarters of all species on Earth died out.",
+     "media": [
+      "video:forest fire",
+      "video:dark sky",
+      "video:tsunami waves"
+     ],
+     "callout": [
+      "~75% OF SPECIES",
+      "GONE"
+     ]
+    },
+    {
+     "text": "Massive volcanic eruptions in India, which were happening at the same time, may have added to the stress. But the asteroid delivered the final blow.",
+     "media": [
+      "video:lava flow",
+      "video:volcano eruption",
+      "Deccan Traps"
+     ],
+     "callout": [
+      "THE FINAL",
+      "BLOW"
+     ]
+    },
+    {
+     "text": "The survivors were mostly small animals that could burrow, swim or live on seeds and scraps: early mammals, birds, crocodiles, turtles and frogs.",
+     "media": [
+      "video:small mammal",
+      "video:turtle",
+      "video:crocodile"
+     ],
+     "callout": [
+      "THE",
+      "SURVIVORS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dinosaurs Among Us",
+   "ambience": "forest",
+   "fallback": [
+    "birds",
+    "chicken",
+    "ostrich"
+   ],
+   "paragraphs": [
+    {
+     "text": "Not all dinosaurs died. One group survived: small, feathered dinosaurs that could fly. Today, we call them birds.",
+     "media": [
+      "video:birds flying",
+      "video:bird close up",
+      "video:flock of birds"
+     ],
+     "callout": [
+      "BIRDS ARE",
+      "DINOSAURS"
+     ]
+    },
+    {
+     "text": "Birds share many features with their extinct relatives: hollow bones, wishbones, feathers, and the way they lay and care for eggs. Look closely at a chicken's feet or an ostrich's legs, and you can see the dinosaur.",
+     "media": [
+      "video:chicken feet",
+      "video:ostrich running",
+      "video:cassowary"
+     ],
+     "callout": [
+      "THE DINOSAUR",
+      "IN A CHICKEN"
+     ]
+    },
+    {
+     "text": "Apart from other birds, their closest living relatives are crocodiles, survivors from an even older branch of the same family tree.",
+     "media": [
+      "video:crocodile",
+      "video:alligator",
+      "video:crocodile eye"
+     ],
+     "callout": [
+      "COUSINS:",
+      "CROCODILES"
+     ]
+    },
+    {
+     "text": "With more than ten thousand species, birds are among the most successful animals on the planet. In a sense, the age of dinosaurs never ended.",
+     "media": [
+      "video:parrots",
+      "video:eagle flying",
+      "video:hummingbird"
+     ],
+     "callout": [
+      "10,000+",
+      "SPECIES"
+     ]
+    },
+    {
+     "text": "Every year, new fossils are discovered and old ideas are overturned. The story of the dinosaurs is still being written, one bone at a time.",
+     "media": [
+      "video:paleontologist digging",
+      "video:fossil excavation",
+      "video:dinosaur skeleton museum"
+     ],
+     "callout": [
+      "STILL BEING",
+      "WRITTEN"
+     ]
+    }
+   ]
+  }
+ ]
+}

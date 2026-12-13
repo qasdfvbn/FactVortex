@@ -1,0 +1,52 @@
+{
+ "id": "108-bees-air-conditioning",
+ "title": "Honeybees Air-Condition Their Hive",
+ "thumbnail_text": [
+  "BEE",
+  "AIR CON"
+ ],
+ "beats": [
+  {
+   "text": "Honeybees keep their nursery at about thirty five degrees, whatever the weather.",
+   "keyword": "35°C"
+  },
+  {
+   "text": "On hot days, worker bees line up at the entrance and fan their wings to pull air through.",
+   "keyword": "FANNING"
+  },
+  {
+   "text": "But fanning isn't always enough, so others bring back water and spread it inside, so it evaporates and cools the comb.",
+   "keyword": "WATER COOLING"
+  },
+  {
+   "text": "And when it's cold, here's the trick: they shiver their flight muscles to make heat, without flapping their wings.",
+   "keyword": "SHIVERING"
+  },
+  {
+   "text": "A whole colony works together like one living thermostat. Follow for one strange fact a day.",
+   "keyword": "LIVING THERMOSTAT"
+  }
+ ],
+ "description": "Honeybee colonies regulate brood temperature at about 32-36 °C. Workers cool the nest by fanning and by collecting water for evaporative cooling, and heat it by isometric contraction of their flight muscles ('shivering') (Seeley, The Wisdom of the Hive; Jones & Oldroyd, 2006).\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "honeybee",
+  "bees",
+  "insects",
+  "animals",
+  "animal facts",
+  "nature",
+  "shorts"
+ ],
+ "sources": [
+  "Jones & Oldroyd (2006) Nest thermoregulation in social insects, Advances in Insect Physiology 33",
+  "Stabentheiner, Kovac & Brodschneider (2010) Honeybee colony thermoregulation, PLoS ONE 5"
+ ],
+ "media": [
+  "honeybees hive",
+  "bees honeycomb",
+  "bee entrance hive",
+  "beehive",
+  "Apis mellifera",
+  "bees flying"
+ ]
+}

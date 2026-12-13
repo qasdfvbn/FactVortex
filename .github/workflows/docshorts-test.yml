@@ -1,0 +1,133 @@
+name: Documentary Shorts test render (no upload)
+
+# Renders the three Shorts planned from a documentary (content/doc_shorts/<doc>/) with the
+# real-footage engine, in parallel. Never uploads: dry-run only (captions for every platform are
+# printed). Each full video (with thumbnail, metadata, credits and QC report) is kept as a 30-day
+# artifact; frames go to branch docshort-previews.
+on:
+  push:
+    branches: [feature/shorts-real]
+    paths: ["studio/doc2shorts.py", "content/doc_shorts/**", ".github/workflows/docshorts-test.yml"]
+  workflow_dispatch:
+    inputs:
+      doc:
+        description: "Documentary id (its Shorts must be planned in content/doc_shorts/<id>/)"
+        default: "04-savanna-predators"
+      replan:
+        description: "Plan the three Shorts again first (with the footage check) and commit them"
+        type: boolean
+        default: false
+      release:
+        description: "With replan: the film's release time, UTC ISO"
+        required: false
+      video_id:
+        description: "With replan: the film's YouTube id"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: docshorts-test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.l.outputs.ids }}
+      doc: ${{ steps.l.outputs.doc }}
+      sha: ${{ steps.l.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v5
+      - if: inputs.replan
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Plan again with the footage check
+        if: inputs.replan
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          pip install -q -r requirements.txt
+          python -m studio.doc2shorts plan --doc "${{ inputs.doc }}" --release "${{ inputs.release }}" ${{ inputs.video_id && format('--video-id {0}', inputs.video_id) || '' }}
+          git config user.name "Fact Vortex Bot"; git config user.email "actions@users.noreply.github.com"
+          git add content/doc_shorts && git commit -qm "Documentary Shorts planned with the footage check: ${{ inputs.doc }}" && git push -q || echo "plan unchanged"
+      - id: l
+        run: |
+          echo "sha=$(git rev-parse HEAD)" >> $GITHUB_OUTPUT
+          doc="${{ inputs.doc || '04-savanna-predators' }}"
+          echo "ids=$(ls content/doc_shorts/$doc/*.json | xargs -n1 basename | sed 's/\.json$//' | jq -R . | jq -sc .)" >> $GITHUB_OUTPUT
+          echo "doc=$doc" >> $GITHUB_OUTPUT
+  render:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        id: ${{ fromJSON(needs.list.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ needs.list.outputs.sha }}
+      - uses: actions/cache@v5
+        with:
+          path: .cache/pixabay
+          key: pixabay-${{ matrix.id }}-${{ github.run_id }}
+          restore-keys: pixabay-
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr && pip install -q -r requirements.txt -r requirements-studio.txt
+      - name: Render (dry run, nothing published)
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: python -m yt.run --script "content/doc_shorts/${{ needs.list.outputs.doc }}/${{ matrix.id }}.json" --dry-run --platforms youtube,instagram,facebook
+      - name: Collect
+        if: always()
+        run: |
+          d=output/${{ matrix.id }}; p=/tmp/pv/${{ matrix.id }}; mkdir -p $p /tmp/art
+          cp $d/meta.json $d/qc.md $d/photos/credits.json $p/ 2>/dev/null || true
+          cp $d/video.mp4 $d/thumbnail.png $d/meta.json $d/qc.md /tmp/art/ 2>/dev/null || true
+          cp $d/photos/credits.json /tmp/art/ 2>/dev/null || true
+          v=$d/video.mp4; [ -f $v ] || exit 0
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $v); echo "$dur" > $p/duration.txt
+          python3 - "$d" > $p/footage.txt <<'PY' || true
+          import sys, glob, json
+          d = sys.argv[1]
+          v = len(glob.glob(d + "/photos/shot_*.mp4")); ph = len(glob.glob(d + "/photos/shot_*.jpg"))
+          print(f"video shots {v}, photo shots {ph}, video share {100 * v / max(1, v + ph):.0f}%")
+          PY
+          for f in $(seq 0.02 0.06 0.99); do ffmpeg -loglevel error -y -ss $(python3 -c "print($dur*$f)") -i $v -frames:v 1 -vf scale=360:-2 $p/f_$f.jpg; done
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: docshort-${{ matrix.id }}
+          path: /tmp/art
+          retention-days: 30
+          compression-level: 0
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: preview-${{ matrix.id }}
+          path: /tmp/pv
+          retention-days: 3
+
+  previews:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: preview-*
+          merge-multiple: true
+          path: /tmp/pv
+      - name: Frames to branch docshort-previews
+        run: |
+          cd /tmp/pv && git init -q -b docshort-previews && git add -A
+          git -c user.name="Fact Vortex Bot" -c user.email="actions@users.noreply.github.com" commit -qm "doc-short preview ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" docshort-previews

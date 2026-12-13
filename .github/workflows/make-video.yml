@@ -25,6 +25,9 @@ on:
       slot_at:
         description: "Publish time, UTC ISO: render + QC now, publish at this time (blank = publish when ready)"
         required: false
+      script:
+        description: "Script file to render instead of the queue (documentary Shorts: content/doc_shorts/...)"
+        required: false
 
 permissions:
   contents: write
@@ -63,7 +66,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 espeak-ng tesseract-ocr
       - run: pip install -q -r requirements.txt -r requirements-studio.txt
       - name: Render${{ (github.event_name == 'schedule' || inputs.upload) && ' and upload' || '' }}
-        run: python -m yt.run ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }} --platforms "${{ inputs.platforms || 'auto' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python -m yt.run ${{ (github.event_name == 'schedule' || inputs.upload) && '--upload' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }} ${{ inputs.script && format('--script "{0}"', inputs.script) || '' }} --platforms "${{ inputs.platforms || 'auto' }}" ${{ inputs.dry_run && '--dry-run' || '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -112,7 +115,8 @@ jobs:
         run: |
           git config user.name "Fact Vortex Bot"
           git config user.email "actions@users.noreply.github.com"
-          git add content
+          python -m growth.inventory || echo "inventory not rebuilt"
+          git add content CONTENT_CALENDAR.md
           git commit -m "Published $(ls -t content/done | head -1)" || exit 0
           git pull --rebase -q && git push
       - name: Make sure the analytics clock is running

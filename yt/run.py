@@ -138,6 +138,7 @@ def make(path: Path, require_real: bool = False):
     meta = metadata.build(script)
     if script.get("_real_media") and credits:
         meta["description"] = (meta["description"] + "\n\n" + realmedia.credit_lines(credits))[:4900]
+    meta["description"] = metadata.finish_description(script, meta["description"])
     (out / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
     print("[done]", out / "video.mp4")
     return out, meta
@@ -280,6 +281,60 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
     return yt_ok
 
 
+def doc_short_gate(out: Path, script: dict, words=None) -> list:
+    """Extra checks for a documentary Short: 20-40 s (18-45 s accepted), the call to the full film
+    in the description with the film's real link when it is published, mostly moving footage."""
+    import subprocess
+    problems = []
+    try:
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                    str(out / "video.mp4")], capture_output=True, text=True).stdout.strip())
+    except ValueError:
+        dur = 0.0
+    if not 18 <= dur <= 45:
+        problems.append(f"duration {dur:.1f}s outside 18-45 s")
+    meta = json.loads((out / "meta.json").read_text())
+    d = script.get("documentary") or {}
+    if "Watch the full documentary" not in meta["description"]:
+        problems.append("description lacks the call to watch the full documentary")
+    if d.get("url") and d["url"] not in meta["description"]:
+        problems.append("description lacks the documentary link")
+    if d.get("url") and not re.fullmatch(r"https://youtu\.be/[A-Za-z0-9_-]{11}", d["url"]):
+        problems.append(f"documentary link looks wrong: {d['url']}")
+    cred = out / "photos" / "credits.json"
+    if cred.exists():
+        c = json.loads(cred.read_text())
+        nv = sum(x.get("kind") == "video" for x in c)
+        print(f"[doc-short] {dur:.1f}s, {nv}/{len(c)} credited sources are video")
+        if any(not x.get("license") for x in c):
+            problems.append("a source without a licence")
+    for p in problems:
+        print(f"[doc-short] FAIL: {p}")
+    return problems
+
+
+def run_script(path: Path, plats, live, yt_done, dry_run):
+    """One named script file (documentary Shorts): real footage only, QC, then publish once."""
+    if (DONE / path.name).exists():
+        print(f"[script] {path.name} is already published: nothing to do (no duplicates)")
+        return
+    script = json.loads(path.read_text())
+    out, meta = make(path, require_real=True)
+    words = json.loads((out / "voice.words.json").read_text()) if (out / "voice.words.json").exists() else None
+    ok = quality_gate(out, words)
+    if script.get("documentary"):
+        ok = not doc_short_gate(out, script, words) and ok
+    if not ok:
+        raise SystemExit("QC failed: not publishing")
+    if live or dry_run:
+        done = publish(out, meta, path, plats, dry_run)
+        if live and done:              # YouTube done (or not asked for this Short): never again
+            shutil.copy(str(path), DONE / path.name)
+            stamp_done(DONE / path.name, script.get("format", "real"))
+        if yt_done and not done:
+            raise SystemExit("YouTube upload failed (other platforms ran independently)")
+
+
 def make_cinematic(path: Path):
     """Cinematic engine (studio/). Returns (out_dir, meta) or None if QC failed."""
     import subprocess
@@ -304,11 +359,14 @@ def main():
     ap.add_argument("--id")
     ap.add_argument("--platforms", default="auto", help="auto | comma list of youtube,instagram,facebook")
     ap.add_argument("--dry-run", action="store_true", help="render and check, publish nothing")
+    ap.add_argument("--script", help="render (and publish) this script file, e.g. a documentary Short")
     a = ap.parse_args()
     plats = platforms(a.platforms)
     live = a.upload and not a.dry_run
     yt_done = live and "youtube" in plats   # the script counts as done only after YouTube
     DONE.mkdir(exist_ok=True)
+    if a.script:
+        return run_script(Path(a.script), plats, live, yt_done, a.dry_run)
     # 0) every Short is a real-footage mini documentary. A script that cannot be made (no accurate
     #    footage, QC fail) is parked and the next real script is tried; the animated engine is only an
     #    emergency fallback so a slot is never left empty.

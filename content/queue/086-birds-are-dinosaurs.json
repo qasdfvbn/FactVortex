@@ -1,0 +1,56 @@
+{
+ "id": "086-birds-are-dinosaurs",
+ "title": "Birds Are Living Dinosaurs",
+ "thumbnail_text": [
+  "LIVING",
+  "DINOSAURS"
+ ],
+ "beats": [
+  {
+   "text": "Dinosaurs are still alive, and you've probably seen one today.",
+   "keyword": "STILL ALIVE"
+  },
+  {
+   "text": "Birds descend from small feathered theropods, the group that includes T. rex.",
+   "keyword": "THEROPODS"
+  },
+  {
+   "text": "Fossils from China show feathered dinosaurs that weren't birds at all.",
+   "keyword": "FEATHERED"
+  },
+  {
+   "text": "So when the asteroid hit 66 million years ago, one branch survived.",
+   "keyword": "ONE BRANCH"
+  },
+  {
+   "text": "That's why scientists call birds avian dinosaurs.",
+   "keyword": "AVIAN DINOSAURS"
+  },
+  {
+   "text": "Next time a pigeon walks past, look at its feet. Follow for one real fact a day.",
+   "keyword": "LOOK AT ITS FEET"
+  }
+ ],
+ "description": "Birds evolved from theropod dinosaurs; non-avian dinosaurs died out about 66 million years ago. Feathered non-avian dinosaurs such as Sinosauropteryx were found in Liaoning, China. Natural History Museum (London) and Smithsonian explain why birds are classed as avian dinosaurs.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "dinosaurs",
+  "birds",
+  "evolution",
+  "science facts",
+  "science facts",
+  "facts",
+  "shorts"
+ ],
+ "sources": [
+  "Natural History Museum (London): How dinosaurs evolved into birds",
+  "Smithsonian National Museum of Natural History: Dinosaurs and birds"
+ ],
+ "media": [
+  "ostrich running",
+  "cassowary",
+  "emu",
+  "pigeon walking",
+  "heron",
+  "bird feet close up"
+ ]
+}
