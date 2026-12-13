@@ -5,10 +5,22 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
 (the repository is public).
 
 ## Live publishing (must keep working)
-- `slot-clock.yml` reads `schedule.json` from main: Shorts 00:40, 02:40, 15:40, 18:40, 22:40;
-  a documentary at 20:10 every 2 days from 2026-12-12 (`make-documentary.yml -f upload=true`).
-- `publishing.json`: all flags on (YouTube, Instagram, Facebook Shorts; YouTube documentaries).
-- Duplicate protection: `content/done/`, `is_repeat()` topic check, per-platform publish state.
+- `slot-clock.yml` reads `schedule.json` from main: Shorts 00:40, 02:40, 04:40, 12:40, 15:40 UTC
+  (03:40, 05:40, 07:40, 15:40, 18:40 Jordan); documentaries from `yt/docslots.py`: the 4-week
+  release-time experiment (14 Dec - 10 Jan, 23:10 vs 03:10 Jordan, alternating, every weekday in
+  each arm, one film every 2 days), then the base rule (20:10 UTC every 2 days). `auto: false`:
+  nothing changes the schedule by itself; the owner decides after 17 Jan (or extends).
+- Documentary Shorts (moment / fact / teaser) are extra to the 5 daily Shorts, on YouTube,
+  Instagram and Facebook, released after their film is public.
+- `publishing.json`: all flags on; `instagram_shares_to_facebook: false` (set true only if the
+  Instagram account auto-shares Reels to the Page; then the direct Facebook post is skipped).
+- Duplicate protection: `content/done/`, `is_repeat()` topic check, per-platform publish state with
+  post id + URL, a look on the platform (by caption / title) before every post, YouTube recent
+  uploads checked by title before an upload.
+- YouTube limits: API quota errors (quotaExceeded / dailyLimitExceeded / rateLimitExceeded) and the
+  channel's uploadLimitExceeded are told apart (`yt/upload.py limit_reason`); a documentary Short
+  hit by one is moved (only its YouTube upload) and the reason is logged
+  (`studio/doc2shorts.py reschedule_youtube`). No fixed daily cap is assumed.
 - Rollback: every change lands on main as a `--no-ff` merge commit; `git revert -m 1 <merge>`
   undoes one feature without touching the rest.
 
@@ -48,6 +60,21 @@ continues from "Next". Times are UTC. Never put secrets, tokens or private analy
   free accurate footage is rare (axolotl, starfish, falcon): accurate photos are used instead.
 - 2026-12-12 Documentary 06 test 49016772865: QC PASS, 504 s, natural voice, 55.6% video; found
   museum jaws, food footage, soap bubbles, a bird feeder -> fixed on feature/shorts-real.
+
+- 2026-12-13 Release-time experiment + docslots (merged 3b64ec4): 14 planned releases, Jordan
+  midnight crossing handled (03:10 Jordan on the night of D = 00:10 UTC on D+1), 15 schedule tests.
+- 2026-12-13 Shot check (`yt/shotcheck.py`, free CLIP ViT-B/32 on CPU): every checked frame of a
+  clip must show the named animal. Test 49119547749: 14/14 as expected (the two known wrong clips
+  - cheetah->warthog, crocodile - rejected; 12 correct clips kept).
+- 2026-12-13 Documentaries 16-19 (1,230-1,251 words each) and Shorts 110-165 (56 new, 8 themes):
+  0 content-QC failures, 0 repeats. Each documentary plans 3 Shorts (56-98 words).
+- 2026-12-13 Measurement: 72 h snapshot; `growth/experiment.py` compares documentaries with
+  documentaries, Shorts with Shorts, documentary Shorts with documentary Shorts, per platform and
+  per experiment arm at 24 h / 72 h / 7 d (encrypted dashboard; the public log shows counts only).
+  Missing from the APIs: YouTube impressions + CTR (YouTube Studio), IG/FB retention curves.
+- 2026-12-13 Instagram upload errors now keep their real reason (rupload `debug_info`) and a failed
+  upload is retried later with the stored MP4 (nothing is published before media_publish).
+  Cause found on the Savanna fact Short (run 49116153659): IG answered "HTTP 400" with no reason.
 
 ## In progress
 - Documentary to Shorts engine (`studio/doc2shorts.py`, settings `doc_shorts` in schedule.json):
