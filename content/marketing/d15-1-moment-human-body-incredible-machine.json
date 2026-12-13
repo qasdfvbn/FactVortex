@@ -1,0 +1,107 @@
+{
+ "id": "d15-1-moment-human-body-incredible-machine",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
+  "description": "Your first line of defence is your skin, your body's largest organ. A scene from our documentary The Human Body.\n\nIn an adult, it covers about two square metres and weighs several kilograms.\n\n#HumanBody #ImmuneSystem #Anatomy #Biology #Documentary #FactVortex #Shorts\n\nSources:\nSender, Fuchs & Milo (2016) Revised estimates for the number of human and bacteria cells in the body, PLoS Biology 14\nAmerican Heart Association: how the heart works; NIH National Heart, Lung, and Blood Institute: how the heart and lungs work (nhlbi.nih.gov)\nAzevedo et al. (2009) Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, Journal of Comparative Neurology 513\nEncyclopaedia Britannica: human skeleton, stapes, muscles, nervous system conduction velocity, small intestine, skin\nWeibel (2009) What makes a good lung?, Swiss Medical Weekly 139 (alveolar surface area)\nKandel et al. Principles of Neural Science (nerve conduction velocities up to about 120 m/s)",
+  "tags": [
+   "human body",
+   "immune system",
+   "anatomy",
+   "biology",
+   "heart",
+   "brain",
+   "bones",
+   "lungs",
+   "sleep",
+   "health",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ 🤯\n\nYour first line of defence is your skin, your body's largest organ. A scene from our documentary The Human Body.\n\n🎬 Watch the full documentary “The Human Body” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#HumanBody #ImmuneSystem #Anatomy #Biology #Heart #Brain",
+  "facebook": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ\n\nYour first line of defence is your skin, your body's largest organ. A scene from our documentary The Human Body.\n\n#HumanBody #ImmuneSystem #Anatomy\n\n🎬 Watch the full documentary “The Human Body” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
+  "hook": "Your first line of defence is your skin, your body's largest organ.",
+  "instagram": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ 🤯\n\nYour first line of defence is your skin, your body's largest organ. A scene from our documentary The Human Body.\n\n🎬 Watch the full documentary “The Human Body” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#HumanBody #ImmuneSystem #Anatomy #Biology #Heart #Brain",
+  "facebook": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ\n\nYour first line of defence is your skin, your body's largest organ. A scene from our documentary The Human Body.\n\n#HumanBody #ImmuneSystem #Anatomy\n\n🎬 Watch the full documentary “The Human Body” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#ImmuneSystem",
+    "#Anatomy"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#ImmuneSystem",
+    "#Anatomy",
+    "#Biology",
+    "#Heart"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#ImmuneSystem",
+    "#Anatomy"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Sender. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "66 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "66 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "68 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

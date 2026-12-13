@@ -1,0 +1,101 @@
+{
+ "id": "c001-bat-echolocation",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "How Bats Hunt in Total Darkness Using Echoes",
+  "description": "Many bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms. In the final 'feeding buzz' some bats call up to about 200 times per second.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Bats #Echolocation #AnimalFacts #ScienceExplained\n\nSources:\nGriffin D. R. (1958), Listening in the Dark, Yale University Press\nEncyclopaedia Britannica, Echolocation (bats: rate of pulses rises to about 200 per second in the terminal buzz)\nSpeed of sound in air at 20 °C, 343 m/s (round trip 6.8 m / 343 m/s = 19.8 ms)",
+  "tags": [
+   "bats",
+   "echolocation",
+   "animal facts",
+   "science explained",
+   "biology",
+   "shorts"
+  ],
+  "instagram": "How Bats Hunt in Total Darkness Using Echoes 🤯\n\nMany bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Echolocation #AnimalFacts #ScienceExplained #Biology #ScienceFacts",
+  "facebook": "How Bats Hunt in Total Darkness Using Echoes\n\nMany bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms. In the final 'feeding buzz' some bats call up to about 200 times per second.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Echolocation #AnimalFacts"
+ },
+ "optimized": {
+  "title": "How Bats Hunt in Total Darkness Using Echoes",
+  "hook": "Bats hunt in total darkness using echoes.",
+  "instagram": "How Bats Hunt in Total Darkness Using Echoes 🤯\n\nMany bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Echolocation #AnimalFacts #ScienceExplained #Biology #ScienceFacts",
+  "facebook": "How Bats Hunt in Total Darkness Using Echoes\n\nMany bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms. In the final 'feeding buzz' some bats call up to about 200 times per second.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Echolocation #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Bats",
+    "#Echolocation",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Bats",
+    "#Echolocation",
+    "#AnimalFacts",
+    "#ScienceExplained",
+    "#Biology"
+   ],
+   "facebook": [
+    "#Bats",
+    "#Echolocation",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Griffin D. R.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "44 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "44 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "46 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

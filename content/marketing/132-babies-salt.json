@@ -1,0 +1,100 @@
+{
+ "id": "132-babies-salt",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Newborn Babies Can't Taste Salt",
+  "description": "Newborns show preference for sweet and rejection of bitter and sour, but are indifferent to salt; preference for salty water emerges around 4 months (Beauchamp, Cowart & Moran 1986), likely reflecting postnatal maturation of salt taste.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Body #Biology #Brain\n\nSources:\nBeauchamp, Cowart & Moran (1986) Developmental changes in salt acceptability in human infants, Developmental Psychobiology 19\nMennella (2014) Ontogeny of taste preferences, American Journal of Clinical Nutrition 99",
+  "tags": [
+   "human body",
+   "body",
+   "biology",
+   "brain",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Newborn Babies Can't Taste Salt 🤯\n\nNewborns show preference for sweet and rejection of bitter and sour, but are indifferent to salt; preference for salty water emerges around 4 months (Beauchamp, Cowart & Moran 1986), likely reflecting postnatal maturation of salt taste.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Biology #Brain #ScienceFacts #DidYouKnow",
+  "facebook": "Newborn Babies Can't Taste Salt\n\nNewborns show preference for sweet and rejection of bitter and sour, but are indifferent to salt; preference for salty water emerges around 4 months (Beauchamp, Cowart & Moran 1986), likely reflecting postnatal maturation of salt taste.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Biology"
+ },
+ "optimized": {
+  "title": "Newborn Babies Can't Taste Salt",
+  "hook": "Newborn babies can't taste salt.",
+  "instagram": "Newborn Babies Can't Taste Salt 🤯\n\nNewborns show preference for sweet and rejection of bitter and sour, but are indifferent to salt; preference for salty water emerges around 4 months (Beauchamp, Cowart & Moran 1986), likely reflecting postnatal maturation of salt taste.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Biology #Brain #ScienceFacts #DidYouKnow",
+  "facebook": "Newborn Babies Can't Taste Salt\n\nNewborns show preference for sweet and rejection of bitter and sour, but are indifferent to salt; preference for salty water emerges around 4 months (Beauchamp, Cowart & Moran 1986), likely reflecting postnatal maturation of salt taste.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Biology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Body",
+    "#Biology"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Body",
+    "#Biology",
+    "#Brain"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Body",
+    "#Biology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Beauchamp. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

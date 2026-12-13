@@ -1,0 +1,100 @@
+{
+ "id": "141-cat-purr",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "We Still Don't Fully Know Why Cats Purr",
+  "description": "Purring is produced by rapid twitching of laryngeal muscles at roughly 20-30 Hz (Remmers & Gautier 1972). Cats purr in contentment and in stress, injury and parturition. The hypothesis that purr frequencies aid healing (von Muggenthaler 2001) is unproven.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Cats #Animals #Mystery #Mammals\n\nSources:\nRemmers & Gautier (1972) Neural and mechanical mechanisms of feline purring, Respiration Physiology 16\nvon Muggenthaler (2001) The felid purr: a healing mechanism? Journal of the Acoustical Society of America 110",
+  "tags": [
+   "cats",
+   "animals",
+   "mystery",
+   "mammals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "We Still Don't Fully Know Why Cats Purr 🤯\n\nPurring is produced by rapid twitching of laryngeal muscles at roughly 20-30 Hz (Remmers & Gautier 1972). Cats purr in contentment and in stress, injury and parturition.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Cats #Animals #Mystery #Mammals #ScienceFacts #DidYouKnow",
+  "facebook": "We Still Don't Fully Know Why Cats Purr\n\nPurring is produced by rapid twitching of laryngeal muscles at roughly 20-30 Hz (Remmers & Gautier 1972). Cats purr in contentment and in stress, injury and parturition. The hypothesis that purr frequencies aid healing (von Muggenthaler 2001) is unproven.\n\nHad you heard this before? Which cats fact should we cover next?\n\n#Cats #Animals #Mystery"
+ },
+ "optimized": {
+  "title": "We Still Don't Fully Know Why Cats Purr",
+  "hook": "Scientists still don't fully understand why cats purr.",
+  "instagram": "We Still Don't Fully Know Why Cats Purr 🤯\n\nPurring is produced by rapid twitching of laryngeal muscles at roughly 20-30 Hz (Remmers & Gautier 1972). Cats purr in contentment and in stress, injury and parturition.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Cats #Animals #Mystery #Mammals #ScienceFacts #DidYouKnow",
+  "facebook": "We Still Don't Fully Know Why Cats Purr\n\nPurring is produced by rapid twitching of laryngeal muscles at roughly 20-30 Hz (Remmers & Gautier 1972). Cats purr in contentment and in stress, injury and parturition. The hypothesis that purr frequencies aid healing (von Muggenthaler 2001) is unproven.\n\nHad you heard this before? Which cats fact should we cover next?\n\n#Cats #Animals #Mystery",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Cats",
+    "#Animals",
+    "#Mystery"
+   ],
+   "instagram": [
+    "#Cats",
+    "#Animals",
+    "#Mystery",
+    "#Mammals"
+   ],
+   "facebook": [
+    "#Cats",
+    "#Animals",
+    "#Mystery"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Remmers & Gautier. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

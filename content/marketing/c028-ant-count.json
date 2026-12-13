@@ -1,0 +1,101 @@
+{
+ "id": "c028-ant-count",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "There Are About 20 Quadrillion Ants on Earth",
+  "description": "Schultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al. 2018, PNAS); they call the estimate conservative. 20 x 10^15 / 8 billion people = 2.5 million ants per person.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Animals #Insects #AnimalFacts #Research\n\nSources:\nSchultheiss P. et al. (2022), The abundance, biomass, and distribution of ants on Earth, PNAS 119\nBar-On Y. M. et al. (2018), The biomass distribution on Earth, PNAS 115",
+  "tags": [
+   "animals",
+   "insects",
+   "animal facts",
+   "research",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "There Are About 20 Quadrillion Ants on Earth 🤯\n\nSchultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Research #ScienceExplained #ScienceFacts",
+  "facebook": "There Are About 20 Quadrillion Ants on Earth\n\nSchultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al. 2018, PNAS); they call the estimate conservative.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts"
+ },
+ "optimized": {
+  "title": "There Are About 20 Quadrillion Ants on Earth",
+  "hook": "There are about 20 quadrillion ants on Earth.",
+  "instagram": "There Are About 20 Quadrillion Ants on Earth 🤯\n\nSchultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Research #ScienceExplained #ScienceFacts",
+  "facebook": "There Are About 20 Quadrillion Ants on Earth\n\nSchultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al. 2018, PNAS); they call the estimate conservative.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts",
+    "#Research",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Animals",
+    "#Insects",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Schultheiss P. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "44 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "44 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "46 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

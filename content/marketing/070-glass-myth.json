@@ -1,0 +1,99 @@
+{
+ "id": "070-glass-myth",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Old Windows Don't Prove Glass Is Liquid",
+  "description": "Medieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Glass #Myths #Physics #ScienceFacts\n\nSources:\nZanotto (1998), American Journal of Physics: Do cathedral glasses flow?",
+  "tags": [
+   "glass",
+   "myths",
+   "physics",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Old Windows Don't Prove Glass Is Liquid 🤯\n\nMedieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Glass #Myths #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "Old Windows Don't Prove Glass Is Liquid\n\nMedieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nHad you heard this before? Which glass fact should we cover next?\n\n#Glass #Myths #Physics"
+ },
+ "optimized": {
+  "title": "Old Windows Don't Prove Glass Is Liquid",
+  "hook": "You may have heard that glass is a slow-flowing liquid.",
+  "instagram": "Old Windows Don't Prove Glass Is Liquid 🤯\n\nMedieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Glass #Myths #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "Old Windows Don't Prove Glass Is Liquid\n\nMedieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nHad you heard this before? Which glass fact should we cover next?\n\n#Glass #Myths #Physics",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Glass",
+    "#Myths",
+    "#Physics"
+   ],
+   "instagram": [
+    "#Glass",
+    "#Myths",
+    "#Physics"
+   ],
+   "facebook": [
+    "#Glass",
+    "#Myths",
+    "#Physics"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Zanotto. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

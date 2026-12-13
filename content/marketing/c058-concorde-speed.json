@@ -1,0 +1,100 @@
+{
+ "id": "c058-concorde-speed",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "Concorde Flew at About Twice the Speed of Sound",
+  "description": "Speed of sound in air at 20 °C: 343 m/s (1,235 km/h). Concorde cruised at Mach 2.04, about 2,179 km/h, crossing London to New York in about 3.5 hours, and retired in 2003 (Encyclopaedia Britannica). Airliners cruise around 900 km/h. The ISS moves at about 28,000 km/h (NASA), about 28,000 / 1,235 = 23 times the speed of sound in air.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #Aviation #Speed #ScienceFacts\n\nSources:\nEncyclopaedia Britannica, Concorde (Mach 2.04; retired 2003)\nNASA, International Space Station facts (28,000 km/h)",
+  "tags": [
+   "physics",
+   "aviation",
+   "speed",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Concorde Flew at About Twice the Speed of Sound 🤯\n\nSpeed of sound in air at 20 °C: 343 m/s (1,235 km/h). Concorde cruised at Mach 2.04, about 2,179 km/h, crossing London to New York in about 3.5 hours, and retired in 2003 (Encyclopaedia Britannica).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Aviation #Speed #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Concorde Flew at About Twice the Speed of Sound\n\nSpeed of sound in air at 20 °C: 343 m/s (1,235 km/h). Concorde cruised at Mach 2.04, about 2,179 km/h, crossing London to New York in about 3.5 hours, and retired in 2003 (Encyclopaedia Britannica). Airliners cruise around 900 km/h.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Aviation #Speed"
+ },
+ "optimized": {
+  "title": "Concorde Flew at About Twice the Speed of Sound",
+  "hook": "Concorde flew at about twice the speed of sound.",
+  "instagram": "Concorde Flew at About Twice the Speed of Sound 🤯\n\nSpeed of sound in air at 20 °C: 343 m/s (1,235 km/h). Concorde cruised at Mach 2.04, about 2,179 km/h, crossing London to New York in about 3.5 hours, and retired in 2003 (Encyclopaedia Britannica).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Aviation #Speed #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Concorde Flew at About Twice the Speed of Sound\n\nSpeed of sound in air at 20 °C: 343 m/s (1,235 km/h). Concorde cruised at Mach 2.04, about 2,179 km/h, crossing London to New York in about 3.5 hours, and retired in 2003 (Encyclopaedia Britannica). Airliners cruise around 900 km/h.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Aviation #Speed",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Aviation",
+    "#Speed"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Aviation",
+    "#Speed",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Aviation",
+    "#Speed"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Encyclopaedia Britannica. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "47 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "47 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "49 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

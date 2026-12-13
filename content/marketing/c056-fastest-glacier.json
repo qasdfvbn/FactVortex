@@ -1,0 +1,101 @@
+{
+ "id": "c056-fastest-glacier",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "A Greenland Glacier Once Moved 46 Metres a Day",
+  "description": "Joughin et al. (2014, The Cryosphere): Jakobshavn Isbrae (Sermeq Kujalleq) reached about 46 m per day in summer 2012, the fastest flow recorded for a glacier; it drains about 6.5 percent of the Greenland Ice Sheet (NASA). Many valley glaciers move under about 1 m per day. Khazendar et al. (2019, Nature Geoscience) linked its later slowdown to cooler ocean water.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Ice #Glaciers #Climate\n\nSources:\nJoughin I. et al. (2014), Brief communication: Further summer speedup of Jakobshavn Isbrae, The Cryosphere 8\nNASA Earth Observatory, Jakobshavn glacier\nKhazendar A. et al. (2019), Interruption of two decades of Jakobshavn Isbrae acceleration, Nature Geoscience 12",
+  "tags": [
+   "earth",
+   "ice",
+   "glaciers",
+   "climate",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "A Greenland Glacier Once Moved 46 Metres a Day 🤯\n\nJoughin et al. (2014, The Cryosphere): Jakobshavn Isbrae (Sermeq Kujalleq) reached about 46 m per day in summer 2012, the fastest flow recorded for a glacier; it drains about 6.5 percent of the Greenland Ice Sheet (NASA).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Ice #Glaciers #Climate #ScienceExplained #ScienceFacts",
+  "facebook": "A Greenland Glacier Once Moved 46 Metres a Day\n\nJoughin et al. (2014, The Cryosphere): Jakobshavn Isbrae (Sermeq Kujalleq) reached about 46 m per day in summer 2012, the fastest flow recorded for a glacier; it drains about 6.5 percent of the Greenland Ice Sheet (NASA). Many valley glaciers move under about 1 m per day.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Ice #Glaciers"
+ },
+ "optimized": {
+  "title": "A Greenland Glacier Once Moved 46 Metres a Day",
+  "hook": "A Greenland glacier once moved 46 metres a day.",
+  "instagram": "A Greenland Glacier Once Moved 46 Metres a Day 🤯\n\nJoughin et al. (2014, The Cryosphere): Jakobshavn Isbrae (Sermeq Kujalleq) reached about 46 m per day in summer 2012, the fastest flow recorded for a glacier; it drains about 6.5 percent of the Greenland Ice Sheet (NASA).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Ice #Glaciers #Climate #ScienceExplained #ScienceFacts",
+  "facebook": "A Greenland Glacier Once Moved 46 Metres a Day\n\nJoughin et al. (2014, The Cryosphere): Jakobshavn Isbrae (Sermeq Kujalleq) reached about 46 m per day in summer 2012, the fastest flow recorded for a glacier; it drains about 6.5 percent of the Greenland Ice Sheet (NASA). Many valley glaciers move under about 1 m per day.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Ice #Glaciers",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Ice",
+    "#Glaciers"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Ice",
+    "#Glaciers",
+    "#Climate",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Ice",
+    "#Glaciers"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Joughin I. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

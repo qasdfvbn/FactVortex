@@ -1,0 +1,100 @@
+{
+ "id": "c013-blue-sky",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "The Sky Is Blue Because Air Scatters Blue Light Most",
+  "description": "Rayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red; less violet in sunlight and the eye's lower sensitivity to violet explain why the sky is not violet.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #ScienceFacts #Sky #Light\n\nSources:\nNASA Space Place, Why is the sky blue?\nEncyclopaedia Britannica, Rayleigh scattering",
+  "tags": [
+   "physics",
+   "science facts",
+   "sky",
+   "light",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "The Sky Is Blue Because Air Scatters Blue Light Most 🤯\n\nRayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red;…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Sky #Light #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "The Sky Is Blue Because Air Scatters Blue Light Most\n\nRayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red; less violet in sunlight and the eye's lower sensitivity to violet explain why the sky is not violet.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Sky #Light"
+ },
+ "optimized": {
+  "title": "The Sky Is Blue Because Air Scatters Blue Light Most",
+  "hook": "The sky is blue because air scatters blue light more than red.",
+  "instagram": "The Sky Is Blue Because Air Scatters Blue Light Most 🤯\n\nRayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red;…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Sky #Light #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "The Sky Is Blue Because Air Scatters Blue Light Most\n\nRayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red; less violet in sunlight and the eye's lower sensitivity to violet explain why the sky is not violet.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Sky #Light",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Sky",
+    "#Light"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Sky",
+    "#Light",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Sky",
+    "#Light"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Space Place. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "52 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "52 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "54 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,107 @@
+{
+ "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Cities Under the Sea | Documentary Teaser",
+  "description": "Coral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\nIn 2016 and 2017, back-to-back heatwaves bleached large parts of the Great Barrier Reef.\n\n#CoralReef #CoralReefs #Ocean #SeaTurtle #Documentary #FactVortex #Shorts\n\nSources:\nNOAA Ocean Service and NOAA Coral Reef Conservation Program: coral reef facts, zooxanthellae, bleaching (oceanservice.noaa.gov, coralreef.noaa.gov)\nNOAA (2024) NOAA confirms 4th global coral bleaching event (noaa.gov, 15 April 2024)\nGreat Barrier Reef Marine Park Authority: coral spawning, reef facts (gbrmpa.gov.au)\nSmithsonian Ocean: corals, parrotfish, giant clams (ocean.si.edu)\nKohda et al. (2019) If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?, PLoS Biology 17\nBshary et al. (2006) Interspecific communicative and coordinated hunting between groupers and giant moray eels in the Red Sea, PLoS Biology 4",
+  "tags": [
+   "coral reef",
+   "coral reefs",
+   "ocean",
+   "sea turtle",
+   "great barrier reef",
+   "marine life",
+   "clownfish",
+   "parrotfish",
+   "cleaner wrasse",
+   "reef shark",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Cities Under the Sea | Documentary Teaser 🤯\n\nCoral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#CoralReef #CoralReefs #Ocean #SeaTurtle #GreatBarrierReef #MarineLife",
+  "facebook": "Cities Under the Sea | Documentary Teaser\n\nCoral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\n#CoralReef #CoralReefs #Ocean\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Cities Under the Sea | Documentary Teaser",
+  "hook": "Coral reefs cover far less than one percent of the ocean floor.",
+  "instagram": "Cities Under the Sea | Documentary Teaser 🤯\n\nCoral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#CoralReef #CoralReefs #Ocean #SeaTurtle #GreatBarrierReef #MarineLife",
+  "facebook": "Cities Under the Sea | Documentary Teaser\n\nCoral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\n#CoralReef #CoralReefs #Ocean\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#CoralReef",
+    "#CoralReefs",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#CoralReef",
+    "#CoralReefs",
+    "#Ocean",
+    "#SeaTurtle",
+    "#GreatBarrierReef"
+   ],
+   "facebook": [
+    "#CoralReef",
+    "#CoralReefs",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Service and NOAA Coral Reef Conservation Program: coral reef facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "41 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "41 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "43 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

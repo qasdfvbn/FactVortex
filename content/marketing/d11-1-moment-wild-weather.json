@@ -1,0 +1,107 @@
+{
+ "id": "d11-1-moment-wild-weather",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth",
+  "description": "At any moment, around two thousand thunderstorms are rumbling somewhere on Earth. A scene from our documentary Wild Weather.\n\nInside the strongest storms, updrafts can rush upwards at more than one hundred kilometres per hour, strong enough to hold heavy hailstones up in the air.\n\n#Storms #Thunderstorm #Hail #Earth #Documentary #FactVortex #Shorts\n\nSources:\nNOAA National Severe Storms Laboratory: thunderstorms, lightning, hail, tornadoes (nssl.noaa.gov/education/svrwx101)\nNOAA National Weather Service: lightning safety, tornado facts, thunder distance (weather.gov)\nWorld Meteorological Organization (2025) WMO certifies new record for longest lightning megaflash, 829 km (wmo.int); WMO Weather and Climate Extremes Archive\nNOAA National Centers for Environmental Information: Vivian, South Dakota hailstone record (2010)\nWurman et al. (2021) Bridge Creek-Moore 1999 and El Reno 2013 tornado wind measurements, Monthly Weather Review / Doppler on Wheels\nNOAA Storm Prediction Center: the Tri-State Tornado of 1925; U.S. tornado climatology",
+  "tags": [
+   "storms",
+   "thunderstorm",
+   "hail",
+   "earth",
+   "weather",
+   "extreme weather",
+   "lightning",
+   "tornado",
+   "hurricane",
+   "extreme nature",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth 🤯\n\nAt any moment, around two thousand thunderstorms are rumbling somewhere on Earth. A scene from our documentary Wild Weather.\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Storms #Thunderstorm #Hail #Earth #Weather #ExtremeWeather",
+  "facebook": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth\n\nAt any moment, around two thousand thunderstorms are rumbling somewhere on Earth. A scene from our documentary Wild Weather.\n\n#Storms #Thunderstorm #Hail\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth",
+  "hook": "At any moment, around two thousand thunderstorms are rumbling somewhere on Earth.",
+  "instagram": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth 🤯\n\nAt any moment, around two thousand thunderstorms are rumbling somewhere on Earth. A scene from our documentary Wild Weather.\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Storms #Thunderstorm #Hail #Earth #Weather #ExtremeWeather",
+  "facebook": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth\n\nAt any moment, around two thousand thunderstorms are rumbling somewhere on Earth. A scene from our documentary Wild Weather.\n\n#Storms #Thunderstorm #Hail\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Storms",
+    "#Thunderstorm",
+    "#Hail"
+   ],
+   "instagram": [
+    "#Storms",
+    "#Thunderstorm",
+    "#Hail",
+    "#Earth",
+    "#Weather"
+   ],
+   "facebook": [
+    "#Storms",
+    "#Thunderstorm",
+    "#Hail"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA National Severe Storms Laboratory: thunderstorms. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": false,
+   "detail": "73 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "73 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "75 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

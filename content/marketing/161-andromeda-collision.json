@@ -1,0 +1,100 @@
+{
+ "id": "161-andromeda-collision",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Our Galaxy Is on a Collision Course",
+  "description": "Andromeda (M31) approaches the Milky Way at ~110 km/s. Van der Marel et al. (2012, 2019) predicted a merger in ~4.5 billion years; Sawala et al. (2025) found only about a 50% chance of merger within 10 billion years. Stellar collisions would be extremely rare.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Astronomy #Galaxies #Universe\n\nSources:\nvan der Marel et al. (2012) The M31 velocity vector III, The Astrophysical Journal 753\nSawala et al. (2025) No certainty of a Milky Way-Andromeda collision, Nature Astronomy",
+  "tags": [
+   "space",
+   "astronomy",
+   "galaxies",
+   "universe",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Our Galaxy Is on a Collision Course 🤯\n\nAndromeda (M31) approaches the Milky Way at ~110 km/s. Van der Marel et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Galaxies #Universe #ScienceFacts #DidYouKnow",
+  "facebook": "Our Galaxy Is on a Collision Course\n\nAndromeda (M31) approaches the Milky Way at ~110 km/s. Van der Marel et al. (2012, 2019) predicted a merger in ~4.5 billion years; Sawala et al.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Galaxies"
+ },
+ "optimized": {
+  "title": "Our Galaxy Is on a Collision Course",
+  "hook": "Our galaxy is heading for a collision with Andromeda.",
+  "instagram": "Our Galaxy Is on a Collision Course 🤯\n\nAndromeda (M31) approaches the Milky Way at ~110 km/s. Van der Marel et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Galaxies #Universe #ScienceFacts #DidYouKnow",
+  "facebook": "Our Galaxy Is on a Collision Course\n\nAndromeda (M31) approaches the Milky Way at ~110 km/s. Van der Marel et al. (2012, 2019) predicted a merger in ~4.5 billion years; Sawala et al.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Galaxies",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Astronomy",
+    "#Galaxies"
+   ],
+   "instagram": [
+    "#Space",
+    "#Astronomy",
+    "#Galaxies",
+    "#Universe"
+   ],
+   "facebook": [
+    "#Space",
+    "#Astronomy",
+    "#Galaxies"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: van der Marel et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "35 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "35 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "37 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

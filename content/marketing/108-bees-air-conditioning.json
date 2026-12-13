@@ -1,0 +1,102 @@
+{
+ "id": "108-bees-air-conditioning",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Honeybees Air-Condition Their Hive",
+  "description": "Honeybee colonies regulate brood temperature at about 32-36 °C. Workers cool the nest by fanning and by collecting water for evaporative cooling, and heat it by isometric contraction of their flight muscles ('shivering') (Seeley, The Wisdom of the Hive; Jones & Oldroyd, 2006).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Honeybee #Bees #Insects #Animals\n\nSources:\nJones & Oldroyd (2006) Nest thermoregulation in social insects, Advances in Insect Physiology 33\nStabentheiner, Kovac & Brodschneider (2010) Honeybee colony thermoregulation, PLoS ONE 5",
+  "tags": [
+   "honeybee",
+   "bees",
+   "insects",
+   "animals",
+   "animal facts",
+   "nature",
+   "shorts"
+  ],
+  "instagram": "Honeybees Air-Condition Their Hive 🤯\n\nHoneybee colonies regulate brood temperature at about 32-36 °C. Workers cool the nest by fanning and by collecting water for evaporative cooling, and heat it by isometric contraction of their flight muscles ('shivering') (Seeley, The Wisdom of the Hive; Jones…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Honeybee #Bees #Insects #Animals #AnimalFacts #Nature",
+  "facebook": "Honeybees Air-Condition Their Hive\n\nHoneybee colonies regulate brood temperature at about 32-36 °C. Workers cool the nest by fanning and by collecting water for evaporative cooling, and heat it by isometric contraction of their flight muscles ('shivering') (Seeley, The Wisdom of the Hive; Jones & Oldroyd, 2006).\n\nHad you heard this before? Which honeybee fact should we cover next?\n\n#Honeybee #Bees #Insects"
+ },
+ "optimized": {
+  "title": "Honeybees Air-Condition Their Hive",
+  "hook": "Honeybees keep their nursery at about thirty five degrees, whatever the weather.",
+  "instagram": "Honeybees Air-Condition Their Hive 🤯\n\nHoneybee colonies regulate brood temperature at about 32-36 °C. Workers cool the nest by fanning and by collecting water for evaporative cooling, and heat it by isometric contraction of their flight muscles ('shivering') (Seeley, The Wisdom of the Hive; Jones…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Honeybee #Bees #Insects #Animals #AnimalFacts #Nature",
+  "facebook": "Honeybees Air-Condition Their Hive\n\nHoneybee colonies regulate brood temperature at about 32-36 °C. Workers cool the nest by fanning and by collecting water for evaporative cooling, and heat it by isometric contraction of their flight muscles ('shivering') (Seeley, The Wisdom of the Hive; Jones & Oldroyd, 2006).\n\nHad you heard this before? Which honeybee fact should we cover next?\n\n#Honeybee #Bees #Insects",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Honeybee",
+    "#Bees",
+    "#Insects"
+   ],
+   "instagram": [
+    "#Honeybee",
+    "#Bees",
+    "#Insects",
+    "#Animals",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Honeybee",
+    "#Bees",
+    "#Insects"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Jones & Oldroyd. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

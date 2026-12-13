@@ -1,0 +1,100 @@
+{
+ "id": "114-dinosaur-mummy",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "This Dinosaur Fossil Still Has Its Skin and Last Meal",
+  "description": "Borealopelta markmitchelli, a nodosaur, was discovered in 2011 at the Suncor Millennium Mine, Alberta, and is displayed at the Royal Tyrrell Museum. Brown et al. (2017) found evidence of reddish-brown countershading; Brown et al. (2020) identified ferns as its last meal (~110 million years ago).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dinosaurs #Paleontology #Fossils #Discovery\n\nSources:\nBrown et al. (2017) An exceptionally preserved three-dimensional armored dinosaur reveals insights into coloration and Cretaceous predator-prey dynamics, Current Biology 27\nBrown et al. (2020) Royal Society Open Science 7",
+  "tags": [
+   "dinosaurs",
+   "paleontology",
+   "fossils",
+   "discovery",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "This Dinosaur Fossil Still Has Its Skin and Last Meal 🤯\n\nBorealopelta markmitchelli, a nodosaur, was discovered in 2011 at the Suncor Millennium Mine, Alberta, and is displayed at the Royal Tyrrell Museum. Brown et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Discovery #ScienceFacts #DidYouKnow",
+  "facebook": "This Dinosaur Fossil Still Has Its Skin and Last Meal\n\nBorealopelta markmitchelli, a nodosaur, was discovered in 2011 at the Suncor Millennium Mine, Alberta, and is displayed at the Royal Tyrrell Museum. Brown et al. (2017) found evidence of reddish-brown countershading; Brown et al.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils"
+ },
+ "optimized": {
+  "title": "This Dinosaur Fossil Still Has Its Skin and Last Meal",
+  "hook": "This dinosaur fossil still has its skin, and its last meal.",
+  "instagram": "This Dinosaur Fossil Still Has Its Skin and Last Meal 🤯\n\nBorealopelta markmitchelli, a nodosaur, was discovered in 2011 at the Suncor Millennium Mine, Alberta, and is displayed at the Royal Tyrrell Museum. Brown et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Discovery #ScienceFacts #DidYouKnow",
+  "facebook": "This Dinosaur Fossil Still Has Its Skin and Last Meal\n\nBorealopelta markmitchelli, a nodosaur, was discovered in 2011 at the Suncor Millennium Mine, Alberta, and is displayed at the Royal Tyrrell Museum. Brown et al. (2017) found evidence of reddish-brown countershading; Brown et al.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils",
+    "#Discovery"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Brown et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "53 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "53 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "55 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

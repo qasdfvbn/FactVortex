@@ -1,0 +1,101 @@
+{
+ "id": "c039-highest-flying-birds",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "A Vulture Once Hit a Plane 11,300 Metres Up",
+  "description": "Laybourne (1974, Wilson Bulletin) identified a Rüppell's vulture that struck an aircraft at 11,300 m (37,000 ft) over Ivory Coast in 1973, the highest bird altitude recorded. Bishop et al. (2015, Science) tracked bar-headed geese crossing the Himalayas up to 7,290 m, where air pressure and oxygen are about half of sea level; their haemoglobin has high oxygen affinity. Everest is 8,849 m.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Birds #Animals #AnimalFacts #Migration\n\nSources:\nLaybourne R. C. (1974), Collision between a vulture and an aircraft at an altitude of 37,000 feet, Wilson Bulletin 86\nBishop C. M. et al. (2015), The roller coaster flight strategy of bar-headed geese, Science 347",
+  "tags": [
+   "birds",
+   "animals",
+   "animal facts",
+   "migration",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "A Vulture Once Hit a Plane 11,300 Metres Up 🤯\n\nLaybourne (1974, Wilson Bulletin) identified a Rüppell's vulture that struck an aircraft at 11,300 m (37,000 ft) over Ivory Coast in 1973, the highest bird altitude recorded. Bishop et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Birds #Animals #AnimalFacts #Migration #ScienceExplained #ScienceFacts",
+  "facebook": "A Vulture Once Hit a Plane 11,300 Metres Up\n\nLaybourne (1974, Wilson Bulletin) identified a Rüppell's vulture that struck an aircraft at 11,300 m (37,000 ft) over Ivory Coast in 1973, the highest bird altitude recorded. Bishop et al. (2015, Science) tracked bar-headed geese crossing the Himalayas up to 7,290 m, where air pressure and oxygen are about half of sea level; their haemoglobin has high oxygen affinity.\n\nHad you heard this before? Which birds fact should we cover next?\n\n#Birds #Animals #AnimalFacts"
+ },
+ "optimized": {
+  "title": "A Vulture Once Hit a Plane 11,300 Metres Up",
+  "hook": "A vulture once hit a plane 11,300 metres up.",
+  "instagram": "A Vulture Once Hit a Plane 11,300 Metres Up 🤯\n\nLaybourne (1974, Wilson Bulletin) identified a Rüppell's vulture that struck an aircraft at 11,300 m (37,000 ft) over Ivory Coast in 1973, the highest bird altitude recorded. Bishop et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Birds #Animals #AnimalFacts #Migration #ScienceExplained #ScienceFacts",
+  "facebook": "A Vulture Once Hit a Plane 11,300 Metres Up\n\nLaybourne (1974, Wilson Bulletin) identified a Rüppell's vulture that struck an aircraft at 11,300 m (37,000 ft) over Ivory Coast in 1973, the highest bird altitude recorded. Bishop et al. (2015, Science) tracked bar-headed geese crossing the Himalayas up to 7,290 m, where air pressure and oxygen are about half of sea level; their haemoglobin has high oxygen affinity.\n\nHad you heard this before? Which birds fact should we cover next?\n\n#Birds #Animals #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Birds",
+    "#Animals",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Birds",
+    "#Animals",
+    "#AnimalFacts",
+    "#Migration",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Birds",
+    "#Animals",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Laybourne R. C.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

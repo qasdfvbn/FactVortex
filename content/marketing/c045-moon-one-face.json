@@ -1,0 +1,101 @@
+{
+ "id": "c045-moon-one-face",
+ "format": "creative",
+ "style": "whiteboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "We Only Ever See One Side of the Moon",
+  "description": "NASA: the Moon rotates once per orbit (27.3 days) because Earth's tides slowed its spin until it became tidally locked; slight wobbles (libration) let us see about 59 percent of its surface over time. The far side receives as much sunlight as the near side.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Moon #Astronomy #Physics\n\nSources:\nNASA Science, Moon: Tidal locking\nNASA Science, Earth's Moon facts (libration, 59 percent)",
+  "tags": [
+   "space",
+   "moon",
+   "astronomy",
+   "physics",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "We Only Ever See One Side of the Moon 🤯\n\nNASA: the Moon rotates once per orbit (27.3 days) because Earth's tides slowed its spin until it became tidally locked; slight wobbles (libration) let us see about 59 percent of its surface over time. The far side receives as much sunlight as the near side.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Moon #Astronomy #Physics #ScienceExplained #ScienceFacts",
+  "facebook": "We Only Ever See One Side of the Moon\n\nNASA: the Moon rotates once per orbit (27.3 days) because Earth's tides slowed its spin until it became tidally locked; slight wobbles (libration) let us see about 59 percent of its surface over time. The far side receives as much sunlight as the near side.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Moon #Astronomy"
+ },
+ "optimized": {
+  "title": "We Only Ever See One Side of the Moon",
+  "hook": "We only ever see one side of the Moon.",
+  "instagram": "We Only Ever See One Side of the Moon 🤯\n\nNASA: the Moon rotates once per orbit (27.3 days) because Earth's tides slowed its spin until it became tidally locked; slight wobbles (libration) let us see about 59 percent of its surface over time. The far side receives as much sunlight as the near side.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Moon #Astronomy #Physics #ScienceExplained #ScienceFacts",
+  "facebook": "We Only Ever See One Side of the Moon\n\nNASA: the Moon rotates once per orbit (27.3 days) because Earth's tides slowed its spin until it became tidally locked; slight wobbles (libration) let us see about 59 percent of its surface over time. The far side receives as much sunlight as the near side.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Moon #Astronomy",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Moon",
+    "#Astronomy"
+   ],
+   "instagram": [
+    "#Space",
+    "#Moon",
+    "#Astronomy",
+    "#Physics",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Moon",
+    "#Astronomy"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

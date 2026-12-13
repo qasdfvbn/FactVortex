@@ -1,0 +1,101 @@
+{
+ "id": "c019-lituya-bay-wave",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "A Wave in Alaska Reached 524 Metres Up a Mountain",
+  "description": "USGS: on 9 July 1958 a magnitude 7.8 earthquake on the Fairweather fault triggered a rockslide into Lituya Bay, Alaska; the resulting wave ran up to 524 m (1,720 ft) on the opposite slope, stripping the forest, the highest wave run-up ever recorded. For comparison, the Empire State Building is 443 m to its tip and the Eiffel Tower about 330 m.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #NaturalPhenomena #Tsunami #Geology\n\nSources:\nUSGS, The 1958 Lituya Bay landslide and tsunami (run-up 1,720 ft / 524 m)\nAlaska Earthquake Center, University of Alaska Fairbanks, Lituya Bay 1958",
+  "tags": [
+   "earth",
+   "natural phenomena",
+   "tsunami",
+   "geology",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "A Wave in Alaska Reached 524 Metres Up a Mountain 🤯\n\nUSGS: on 9 July 1958 a magnitude 7.8 earthquake on the Fairweather fault triggered a rockslide into Lituya Bay, Alaska; the resulting wave ran up to 524 m (1,720 ft) on the opposite slope, stripping the forest, the highest wave run-up ever recorded. For…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #NaturalPhenomena #Tsunami #Geology #ScienceExplained #ScienceFacts",
+  "facebook": "A Wave in Alaska Reached 524 Metres Up a Mountain\n\nUSGS: on 9 July 1958 a magnitude 7.8 earthquake on the Fairweather fault triggered a rockslide into Lituya Bay, Alaska; the resulting wave ran up to 524 m (1,720 ft) on the opposite slope, stripping the forest, the highest wave run-up ever recorded. For comparison, the Empire State Building is 443 m to its tip and the Eiffel Tower about 330 m.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #NaturalPhenomena #Tsunami"
+ },
+ "optimized": {
+  "title": "A Wave in Alaska Reached 524 Metres Up a Mountain",
+  "hook": "In 1958, a wave in Alaska ran 524 metres up a mountain.",
+  "instagram": "A Wave in Alaska Reached 524 Metres Up a Mountain 🤯\n\nUSGS: on 9 July 1958 a magnitude 7.8 earthquake on the Fairweather fault triggered a rockslide into Lituya Bay, Alaska; the resulting wave ran up to 524 m (1,720 ft) on the opposite slope, stripping the forest, the highest wave run-up ever recorded. For…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #NaturalPhenomena #Tsunami #Geology #ScienceExplained #ScienceFacts",
+  "facebook": "A Wave in Alaska Reached 524 Metres Up a Mountain\n\nUSGS: on 9 July 1958 a magnitude 7.8 earthquake on the Fairweather fault triggered a rockslide into Lituya Bay, Alaska; the resulting wave ran up to 524 m (1,720 ft) on the opposite slope, stripping the forest, the highest wave run-up ever recorded. For comparison, the Empire State Building is 443 m to its tip and the Eiffel Tower about 330 m.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #NaturalPhenomena #Tsunami",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#NaturalPhenomena",
+    "#Tsunami"
+   ],
+   "instagram": [
+    "#Earth",
+    "#NaturalPhenomena",
+    "#Tsunami",
+    "#Geology",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#NaturalPhenomena",
+    "#Tsunami"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "49 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "49 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "51 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

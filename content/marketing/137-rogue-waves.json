@@ -1,0 +1,100 @@
+{
+ "id": "137-rogue-waves",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Sailors' Walls of Water Turned Out to Be Real",
+  "description": "The Draupner wave, measured by a laser sensor on the Draupner platform (North Sea) on 1 January 1995, had a crest-to-trough height of about 25.6 m when the significant wave height was ~12 m. It confirmed the existence of rogue waves.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Ocean #Weather #ExtremeNature #NaturalPhenomena\n\nSources:\nHaver (2004) A possible freak wave event measured at the Draupner jacket, Rogue Waves 2004\nMcAllister et al. (2019) Laboratory recreation of the Draupner wave, Journal of Fluid Mechanics 860",
+  "tags": [
+   "ocean",
+   "weather",
+   "extreme nature",
+   "natural phenomena",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Sailors' Walls of Water Turned Out to Be Real 🤯\n\nThe Draupner wave, measured by a laser sensor on the Draupner platform (North Sea) on 1 January 1995, had a crest-to-trough height of about 25.6 m when the significant wave height was ~12 m. It confirmed the existence of rogue waves.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Weather #ExtremeNature #NaturalPhenomena #ScienceFacts #DidYouKnow",
+  "facebook": "Sailors' Walls of Water Turned Out to Be Real\n\nThe Draupner wave, measured by a laser sensor on the Draupner platform (North Sea) on 1 January 1995, had a crest-to-trough height of about 25.6 m when the significant wave height was ~12 m. It confirmed the existence of rogue waves.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Weather #ExtremeNature"
+ },
+ "optimized": {
+  "title": "Sailors' Walls of Water Turned Out to Be Real",
+  "hook": "Sailors told of walls of water out of nowhere. Scientists didn't believe them.",
+  "instagram": "Sailors' Walls of Water Turned Out to Be Real 🤯\n\nThe Draupner wave, measured by a laser sensor on the Draupner platform (North Sea) on 1 January 1995, had a crest-to-trough height of about 25.6 m when the significant wave height was ~12 m. It confirmed the existence of rogue waves.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Weather #ExtremeNature #NaturalPhenomena #ScienceFacts #DidYouKnow",
+  "facebook": "Sailors' Walls of Water Turned Out to Be Real\n\nThe Draupner wave, measured by a laser sensor on the Draupner platform (North Sea) on 1 January 1995, had a crest-to-trough height of about 25.6 m when the significant wave height was ~12 m. It confirmed the existence of rogue waves.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Weather #ExtremeNature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#Weather",
+    "#ExtremeNature"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#Weather",
+    "#ExtremeNature",
+    "#NaturalPhenomena"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#Weather",
+    "#ExtremeNature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Haver. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "45 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "45 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "47 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

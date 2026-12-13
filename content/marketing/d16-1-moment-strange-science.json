@@ -1,0 +1,108 @@
+{
+ "id": "d16-1-moment-strange-science",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Soil Bacteria Make the Smell of Rain on Purpose",
+  "description": "Soil bacteria make the smell of rain on purpose. A scene from our documentary Strange Science.\n\nIn 2020, scientists found that geosmin attracts tiny animals called springtails.\n\n#ScienceFacts #StrangeScience #NaturalPhenomena #Petrichor #Documentary #FactVortex #Shorts\n\nSources:\nBear & Thomas (1964) Nature of argillaceous odour, Nature 201; Joung & Buie (2015) Aerosol generation by raindrop impact on soil, Nature Communications 6\nBecher et al. (2020) Developmentally regulated volatiles geosmin and 2-methylisoborneol attract a soil arthropod to Streptomyces bacteria, Nature Microbiology 5\nMartini & Haddock (2017) Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait, Scientific Reports 7\nU.S. National Park Service: Synchronous fireflies, Great Smoky Mountains National Park (nps.gov/grsm)\nBallerini et al. (2008) Interaction ruling animal collective behavior depends on topological rather than metric distance, PNAS 105; Cavagna et al. (2010) Scale-free correlations in starling flocks, PNAS 107\nAndreotti (2004) The song of dunes as a wave-particle mode locking, Physical Review Letters 93; Vriend et al. (2007) Solving the mystery of booming sand dunes, Geophysical Research Letters 34",
+  "tags": [
+   "science facts",
+   "strange science",
+   "natural phenomena",
+   "petrichor",
+   "bioluminescence",
+   "fireflies",
+   "murmuration",
+   "singing sand dunes",
+   "sailing stones",
+   "blood falls",
+   "lake natron",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Soil Bacteria Make the Smell of Rain on Purpose 🤯\n\nSoil bacteria make the smell of rain on purpose. A scene from our documentary Strange Science.\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#StrangeScience #NaturalPhenomena #Petrichor #Bioluminescence #Fireflies #Murmuration",
+  "facebook": "Soil Bacteria Make the Smell of Rain on Purpose\n\nSoil bacteria make the smell of rain on purpose. A scene from our documentary Strange Science.\n\n#StrangeScience #NaturalPhenomena #Petrichor\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Soil Bacteria Make the Smell of Rain on Purpose",
+  "hook": "Soil bacteria make the smell of rain on purpose.",
+  "instagram": "Soil Bacteria Make the Smell of Rain on Purpose 🤯\n\nSoil bacteria make the smell of rain on purpose. A scene from our documentary Strange Science.\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#StrangeScience #NaturalPhenomena #Petrichor #Bioluminescence #Fireflies #Murmuration",
+  "facebook": "Soil Bacteria Make the Smell of Rain on Purpose\n\nSoil bacteria make the smell of rain on purpose. A scene from our documentary Strange Science.\n\n#StrangeScience #NaturalPhenomena #Petrichor\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#StrangeScience",
+    "#NaturalPhenomena",
+    "#Petrichor"
+   ],
+   "instagram": [
+    "#StrangeScience",
+    "#NaturalPhenomena",
+    "#Petrichor",
+    "#Bioluminescence",
+    "#Fireflies"
+   ],
+   "facebook": [
+    "#StrangeScience",
+    "#NaturalPhenomena",
+    "#Petrichor"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Bear & Thomas. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "47 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "47 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "49 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

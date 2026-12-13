@@ -1,0 +1,100 @@
+{
+ "id": "113-antarctic-dinosaurs",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Dinosaurs Lived in Antarctica",
+  "description": "Cryolophosaurus ellioti (Early Jurassic, ~190 million years ago) was found in 1990-91 on Mount Kirkpatrick, Antarctica. Jurassic Antarctica had no ice sheet and supported forests but still had polar darkness. Dinosaur fossils are known from all seven continents.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dinosaurs #Paleontology #Fossils #Antarctica\n\nSources:\nHammer & Hickerson (1994) A crested theropod dinosaur from Antarctica, Science 264\nSmith et al. (2007) Zoological Journal of the Linnean Society 151",
+  "tags": [
+   "dinosaurs",
+   "paleontology",
+   "fossils",
+   "antarctica",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Dinosaurs Lived in Antarctica 🤯\n\nCryolophosaurus ellioti (Early Jurassic, ~190 million years ago) was found in 1990-91 on Mount Kirkpatrick, Antarctica. Jurassic Antarctica had no ice sheet and supported forests but still had polar darkness.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Antarctica #ScienceFacts #DidYouKnow",
+  "facebook": "Dinosaurs Lived in Antarctica\n\nCryolophosaurus ellioti (Early Jurassic, ~190 million years ago) was found in 1990-91 on Mount Kirkpatrick, Antarctica. Jurassic Antarctica had no ice sheet and supported forests but still had polar darkness. Dinosaur fossils are known from all seven continents.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils"
+ },
+ "optimized": {
+  "title": "Dinosaurs Lived in Antarctica",
+  "hook": "Dinosaurs once lived in Antarctica.",
+  "instagram": "Dinosaurs Lived in Antarctica 🤯\n\nCryolophosaurus ellioti (Early Jurassic, ~190 million years ago) was found in 1990-91 on Mount Kirkpatrick, Antarctica. Jurassic Antarctica had no ice sheet and supported forests but still had polar darkness.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Antarctica #ScienceFacts #DidYouKnow",
+  "facebook": "Dinosaurs Lived in Antarctica\n\nCryolophosaurus ellioti (Early Jurassic, ~190 million years ago) was found in 1990-91 on Mount Kirkpatrick, Antarctica. Jurassic Antarctica had no ice sheet and supported forests but still had polar darkness. Dinosaur fossils are known from all seven continents.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils",
+    "#Antarctica"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Hammer & Hickerson. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "29 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "29 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "31 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

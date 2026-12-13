@@ -1,0 +1,107 @@
+{
+ "id": "d05-1-moment-planets-real-footage",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Our Moon Is the Only Other World Humans Have Walked on",
+  "description": "Our Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\nTwelve astronauts explored its surface during the Apollo missions between 1969 and 1972.\n\n#SolarSystem #Planets #SpaceDocumentary #Nasa #Documentary #FactVortex #Shorts\n\nSources:\nNASA Solar System Exploration: planet fact sheets (science.nasa.gov/solar-system)\nNASA Space Science Data Coordinated Archive: Planetary Fact Sheet (nssdc.gsfc.nasa.gov)\nNASA Solar Dynamics Observatory mission pages\nNASA MESSENGER mission: Mercury results\nNASA/JPL Magellan mission: Venus radar mapping\nNASA Mars Exploration: Curiosity and Perseverance rover missions",
+  "tags": [
+   "solar system",
+   "planets",
+   "space documentary",
+   "nasa",
+   "jupiter",
+   "saturn",
+   "mars",
+   "venus",
+   "neptune",
+   "astronomy",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Our Moon Is the Only Other World Humans Have Walked on 🤯\n\nOur Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#SolarSystem #Planets #SpaceDocumentary #Nasa #Jupiter #Saturn",
+  "facebook": "Our Moon Is the Only Other World Humans Have Walked on\n\nOur Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\n#SolarSystem #Planets #SpaceDocumentary\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Our Moon Is the Only Other World Humans Have Walked on",
+  "hook": "Our Moon is the only other world humans have walked on.",
+  "instagram": "Our Moon Is the Only Other World Humans Have Walked on 🤯\n\nOur Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#SolarSystem #Planets #SpaceDocumentary #Nasa #Jupiter #Saturn",
+  "facebook": "Our Moon Is the Only Other World Humans Have Walked on\n\nOur Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\n#SolarSystem #Planets #SpaceDocumentary\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SolarSystem",
+    "#Planets",
+    "#SpaceDocumentary"
+   ],
+   "instagram": [
+    "#SolarSystem",
+    "#Planets",
+    "#SpaceDocumentary",
+    "#Nasa",
+    "#Jupiter"
+   ],
+   "facebook": [
+    "#SolarSystem",
+    "#Planets",
+    "#SpaceDocumentary"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Solar System Exploration: planet fact sheets. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "54 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "54 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "56 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

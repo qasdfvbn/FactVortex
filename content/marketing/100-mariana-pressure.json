@@ -1,0 +1,102 @@
+{
+ "id": "100-mariana-pressure",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Crushing Pressure at the Bottom of the Ocean",
+  "description": "The Challenger Deep in the Mariana Trench is about 10,935 m deep; pressure there is about 1,086 bar, over 1,000 times sea-level atmospheric pressure (NOAA). Snailfish have been filmed below 8,000 m and amphipods live at the bottom; only a few dozen people have reached the Challenger Deep.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #MarianaTrench #DeepSea #Ocean #MarineLife\n\nSources:\nNOAA Ocean Exploration: How deep is the ocean? / Mariana Trench\nJamieson et al. (2023) Fish of the hadal zone, Minderoo-UWA Deep Sea Research Centre",
+  "tags": [
+   "mariana trench",
+   "deep sea",
+   "ocean",
+   "marine life",
+   "earth",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Crushing Pressure at the Bottom of the Ocean 🤯\n\nThe Challenger Deep in the Mariana Trench is about 10,935 m deep; pressure there is about 1,086 bar, over 1,000 times sea-level atmospheric pressure (NOAA). Snailfish have been filmed below 8,000 m and amphipods live at the bottom; only a few dozen people…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MarianaTrench #DeepSea #Ocean #MarineLife #Earth #ScienceFacts",
+  "facebook": "The Crushing Pressure at the Bottom of the Ocean\n\nThe Challenger Deep in the Mariana Trench is about 10,935 m deep; pressure there is about 1,086 bar, over 1,000 times sea-level atmospheric pressure (NOAA). Snailfish have been filmed below 8,000 m and amphipods live at the bottom; only a few dozen people have reached the Challenger Deep.\n\nHad you heard this before? Which mariana trench fact should we cover next?\n\n#MarianaTrench #DeepSea #Ocean"
+ },
+ "optimized": {
+  "title": "The ocean's deepest point has 1,000 times more pressure",
+  "hook": "The ocean's deepest point has 1,000 times more pressure.",
+  "instagram": "The ocean's deepest point has 1,000 times more pressure 🤯\n\nThe Challenger Deep in the Mariana Trench is about 10,935 m deep; pressure there is about 1,086 bar, over 1,000 times sea-level atmospheric pressure (NOAA). Snailfish have been filmed below 8,000 m and amphipods live at the bottom; only a few dozen people…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MarianaTrench #DeepSea #Ocean #MarineLife #Earth #ScienceFacts",
+  "facebook": "The ocean's deepest point has 1,000 times more pressure\n\nThe Challenger Deep in the Mariana Trench is about 10,935 m deep; pressure there is about 1,086 bar, over 1,000 times sea-level atmospheric pressure (NOAA). Snailfish have been filmed below 8,000 m and amphipods live at the bottom; only a few dozen people have reached the Challenger Deep.\n\nHad you heard this before? Which mariana trench fact should we cover next?\n\n#MarianaTrench #DeepSea #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#MarianaTrench",
+    "#DeepSea",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#MarianaTrench",
+    "#DeepSea",
+    "#Ocean",
+    "#MarineLife",
+    "#Earth"
+   ],
+   "facebook": [
+    "#MarianaTrench",
+    "#DeepSea",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Exploration: How deep is the ocean? / Mariana Trench. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "55 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "55 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "57 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

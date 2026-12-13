@@ -1,0 +1,101 @@
+{
+ "id": "032-goldfish-memory-myth",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Goldfish Don't Have 3-Second Memories",
+  "description": "Research on goldfish learning and memory shows they can retain learned behaviours for months.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #GoldfishFacts #AnimalFacts #Myths #Pets\n\nSources:\nUniversity of Plymouth goldfish lever-training study (2003), reported by BBC News",
+  "tags": [
+   "goldfish facts",
+   "animal facts",
+   "myths",
+   "pets",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Goldfish Don't Have 3-Second Memories 🤯\n\nResearch on goldfish learning and memory shows they can retain learned behaviours for months.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#GoldfishFacts #AnimalFacts #Myths #Pets #ScienceFacts #DidYouKnow",
+  "facebook": "Goldfish Don't Have 3-Second Memories\n\nResearch on goldfish learning and memory shows they can retain learned behaviours for months.\n\nHad you heard this before? Which goldfish fact should we cover next?\n\n#GoldfishFacts #AnimalFacts #Myths"
+ },
+ "optimized": {
+  "title": "Goldfish Don't Have 3-Second Memories",
+  "hook": "Goldfish do not have three second memories.",
+  "instagram": "Goldfish Don't Have 3-Second Memories 🤯\n\nResearch on goldfish learning and memory shows they can retain learned behaviours for months.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#GoldfishFacts #AnimalFacts #Myths #Pets #ScienceFacts #DidYouKnow",
+  "facebook": "Goldfish Don't Have 3-Second Memories\n\nResearch on goldfish learning and memory shows they can retain learned behaviours for months.\n\nHad you heard this before? Which goldfish fact should we cover next?\n\n#GoldfishFacts #AnimalFacts #Myths",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#GoldfishFacts",
+    "#AnimalFacts",
+    "#Myths"
+   ],
+   "instagram": [
+    "#GoldfishFacts",
+    "#AnimalFacts",
+    "#Myths",
+    "#Pets"
+   ],
+   "facebook": [
+    "#GoldfishFacts",
+    "#AnimalFacts",
+    "#Myths"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: University of Plymouth goldfish lever-training study. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

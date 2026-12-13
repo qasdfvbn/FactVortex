@@ -1,0 +1,101 @@
+{
+ "id": "024-sunlight-8-minutes",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Sunlight You See Is 8 Minutes Old",
+  "description": "Sunlight takes about 8 minutes and 20 seconds to travel the roughly 150 million km from the Sun to Earth.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #SunFacts #SpaceFacts #Light #Astronomy\n\nSources:\nNASA Space Place: How far away is the Sun?",
+  "tags": [
+   "sun facts",
+   "space facts",
+   "light",
+   "astronomy",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Sunlight You See Is 8 Minutes Old 🤯\n\nSunlight takes about 8 minutes and 20 seconds to travel the roughly 150 million km from the Sun to Earth.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SunFacts #SpaceFacts #Light #Astronomy #ScienceFacts #DidYouKnow",
+  "facebook": "The Sunlight You See Is 8 Minutes Old\n\nSunlight takes about 8 minutes and 20 seconds to travel the roughly 150 million km from the Sun to Earth.\n\nHad you heard this before? Which sun fact should we cover next?\n\n#SunFacts #SpaceFacts #Light"
+ },
+ "optimized": {
+  "title": "The Sunlight You See Is 8 Minutes Old",
+  "hook": "When you look at the Sun, you're seeing the past.",
+  "instagram": "The Sunlight You See Is 8 Minutes Old 🤯\n\nSunlight takes about 8 minutes and 20 seconds to travel the roughly 150 million km from the Sun to Earth.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SunFacts #SpaceFacts #Light #Astronomy #ScienceFacts #DidYouKnow",
+  "facebook": "The Sunlight You See Is 8 Minutes Old\n\nSunlight takes about 8 minutes and 20 seconds to travel the roughly 150 million km from the Sun to Earth.\n\nHad you heard this before? Which sun fact should we cover next?\n\n#SunFacts #SpaceFacts #Light",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SunFacts",
+    "#SpaceFacts",
+    "#Light"
+   ],
+   "instagram": [
+    "#SunFacts",
+    "#SpaceFacts",
+    "#Light",
+    "#Astronomy"
+   ],
+   "facebook": [
+    "#SunFacts",
+    "#SpaceFacts",
+    "#Light"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Space Place: How far away is the Sun?. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

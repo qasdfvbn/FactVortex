@@ -1,0 +1,107 @@
+{
+ "id": "d04-1-moment-savanna-predators",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "How Lions Really Hunt",
+  "description": "Despite the male's famous mane, most of the hunting is done by the lionesses. A scene from our documentary Kings of the Savanna.\n\nThey need to get within about thirty metres before they rush, so most hunts happen at dusk, at night, or in tall grass.\n\n#Lion #Savanna #Predators #Cheetah #Documentary #FactVortex #Shorts\n\nSources:\nIUCN Red List: Panthera leo, Acinonyx jubatus, Panthera pardus, Crocuta crocuta, Lycaon pictus (iucnredlist.org)\nWilson et al. (2013) Locomotion dynamics of hunting in wild cheetahs, Nature 498\nHubel et al. (2016) Energy cost and return for hunting in African wild dogs and cheetahs, Nature Communications 7\nWalker et al. (2017) Sneeze to leave: African wild dogs use variable quorum thresholds, Proc. R. Soc. B 284\nKruuk, H. (1972) The Spotted Hyena: A Study of Predation and Social Behavior, University of Chicago Press\nErickson et al. (2012) Insights into the ecology and evolutionary success of crocodilians revealed through bite-force testing, PLoS ONE 7",
+  "tags": [
+   "lion",
+   "savanna",
+   "predators",
+   "cheetah",
+   "leopard",
+   "hyena",
+   "african wild dog",
+   "nile crocodile",
+   "wildlife documentary",
+   "africa",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "How Lions Really Hunt 🤯\n\nDespite the male's famous mane, most of the hunting is done by the lionesses. A scene from our documentary Kings of the Savanna.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #Savanna #Predators #Cheetah #Leopard #Hyena",
+  "facebook": "How Lions Really Hunt\n\nDespite the male's famous mane, most of the hunting is done by the lionesses. A scene from our documentary Kings of the Savanna.\n\n#Lion #Savanna #Predators\n\n🎬 Watch the full documentary “Kings of the Savanna” on YouTube:\n▶️ https://youtu.be/X-HKS5LLkxg"
+ },
+ "optimized": {
+  "title": "How Lions Really Hunt",
+  "hook": "Despite the male's famous mane, most of the hunting is done by the lionesses.",
+  "instagram": "How Lions Really Hunt 🤯\n\nDespite the male's famous mane, most of the hunting is done by the lionesses. A scene from our documentary Kings of the Savanna.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Lion #Savanna #Predators #Cheetah #Leopard #Hyena",
+  "facebook": "How Lions Really Hunt\n\nDespite the male's famous mane, most of the hunting is done by the lionesses. A scene from our documentary Kings of the Savanna.\n\n#Lion #Savanna #Predators\n\n🎬 Watch the full documentary “Kings of the Savanna” on YouTube:\n▶️ https://youtu.be/X-HKS5LLkxg",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Lion",
+    "#Savanna",
+    "#Predators"
+   ],
+   "instagram": [
+    "#Lion",
+    "#Savanna",
+    "#Predators",
+    "#Cheetah",
+    "#Leopard"
+   ],
+   "facebook": [
+    "#Lion",
+    "#Savanna",
+    "#Predators"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: IUCN Red List: Panthera leo. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "21 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "21 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "23 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

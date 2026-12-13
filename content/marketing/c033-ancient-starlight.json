@@ -1,0 +1,101 @@
+{
+ "id": "c033-ancient-starlight",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "You Can See Light That Left 2.5 Million Years Ago",
+  "description": "NASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the brightest star in the night sky, is about 8.6 light-years away.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Astronomy #Stars #Universe\n\nSources:\nNASA Science, Andromeda galaxy (M31), about 2.5 million light-years\nNASA, Alpha Centauri (4.37 light-years)\nEncyclopaedia Britannica, Sirius (8.6 light-years)",
+  "tags": [
+   "space",
+   "astronomy",
+   "stars",
+   "universe",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "You Can See Light That Left 2.5 Million Years Ago 🤯\n\nNASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Stars #Universe #ScienceExplained #ScienceFacts",
+  "facebook": "You Can See Light That Left 2.5 Million Years Ago\n\nNASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the brightest star in the night sky, is about 8.6 light-years away.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Stars"
+ },
+ "optimized": {
+  "title": "You Can See Light That Left 2.5 Million Years Ago",
+  "hook": "You can see light that left 2.5 million years ago.",
+  "instagram": "You Can See Light That Left 2.5 Million Years Ago 🤯\n\nNASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Stars #Universe #ScienceExplained #ScienceFacts",
+  "facebook": "You Can See Light That Left 2.5 Million Years Ago\n\nNASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the brightest star in the night sky, is about 8.6 light-years away.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Stars",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Astronomy",
+    "#Stars"
+   ],
+   "instagram": [
+    "#Space",
+    "#Astronomy",
+    "#Stars",
+    "#Universe",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Astronomy",
+    "#Stars"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "49 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "49 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "51 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

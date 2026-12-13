@@ -1,0 +1,107 @@
+{
+ "id": "d18-1-moment-scientific-discoveries",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Smallpox Was One of the Deadliest Diseases in Human History",
+  "description": "Smallpox was one of the deadliest diseases in human history. A scene from our documentary Eureka.\n\nIn 1796, the doctor Edward Jenner tested the idea.\n\n#Vaccine #Smallpox #ScientificDiscoveries #HistoryOfScience #Documentary #FactVortex #Shorts\n\nSources:\nLane, N. (2015) The unseen world: reflections on Leeuwenhoek (1677) 'Concerning little animals', Phil. Trans. R. Soc. B 370\nRöntgen, W. C. (1895) Über eine neue Art von Strahlen; Nobel Prize in Physics 1901 (nobelprize.org)\nRiedel, S. (2005) Edward Jenner and the history of smallpox and vaccination, Proc. Bayl. Univ. Med. Cent. 18; WHO (1980) declaration of smallpox eradication\nFranklin & Gosling (1953) Molecular configuration in sodium thymonucleate, Nature 171; Watson & Crick (1953) Nature 171\nWegener, A. (1915) Die Entstehung der Kontinente und Ozeane; Vine & Matthews (1963) Magnetic anomalies over oceanic ridges, Nature 199; NASA / USGS: plate motion rates\nPenzias & Wilson (1965) A measurement of excess antenna temperature at 4080 Mc/s, ApJ 142; Nobel Prize in Physics 1978",
+  "tags": [
+   "vaccine",
+   "smallpox",
+   "scientific discoveries",
+   "history of science",
+   "microscope",
+   "x-rays",
+   "dna",
+   "rosalind franklin",
+   "plate tectonics",
+   "cosmic microwave background",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Smallpox Was One of the Deadliest Diseases in Human History 🤯\n\nSmallpox was one of the deadliest diseases in human history. A scene from our documentary Eureka.\n\n🎬 Watch the full documentary “Eureka” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Vaccine #Smallpox #ScientificDiscoveries #HistoryOfScience #Microscope #XRays",
+  "facebook": "Smallpox Was One of the Deadliest Diseases in Human History\n\nSmallpox was one of the deadliest diseases in human history. A scene from our documentary Eureka.\n\n#Vaccine #Smallpox #ScientificDiscoveries\n\n🎬 Watch the full documentary “Eureka” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Smallpox Was One of the Deadliest Diseases in Human History",
+  "hook": "Smallpox was one of the deadliest diseases in human history.",
+  "instagram": "Smallpox Was One of the Deadliest Diseases in Human History 🤯\n\nSmallpox was one of the deadliest diseases in human history. A scene from our documentary Eureka.\n\n🎬 Watch the full documentary “Eureka” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Vaccine #Smallpox #ScientificDiscoveries #HistoryOfScience #Microscope #XRays",
+  "facebook": "Smallpox Was One of the Deadliest Diseases in Human History\n\nSmallpox was one of the deadliest diseases in human history. A scene from our documentary Eureka.\n\n#Vaccine #Smallpox #ScientificDiscoveries\n\n🎬 Watch the full documentary “Eureka” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Vaccine",
+    "#Smallpox",
+    "#ScientificDiscoveries"
+   ],
+   "instagram": [
+    "#Vaccine",
+    "#Smallpox",
+    "#ScientificDiscoveries",
+    "#HistoryOfScience",
+    "#Microscope"
+   ],
+   "facebook": [
+    "#Vaccine",
+    "#Smallpox",
+    "#ScientificDiscoveries"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Lane. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "59 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "59 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "61 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

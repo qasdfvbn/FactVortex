@@ -1,0 +1,101 @@
+{
+ "id": "021-tardigrades-space",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "This Tiny Animal Survived Outer Space",
+  "description": "In the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Tardigrade #WaterBear #SpaceFacts #AnimalFacts\n\nSources:\nJönsson et al., Current Biology (2008)",
+  "tags": [
+   "tardigrade",
+   "water bear",
+   "space facts",
+   "animal facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "This Tiny Animal Survived Outer Space 🤯\n\nIn the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Tardigrade #WaterBear #SpaceFacts #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "This Tiny Animal Survived Outer Space\n\nIn the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nHad you heard this before? Which tardigrade fact should we cover next?\n\n#Tardigrade #WaterBear #SpaceFacts"
+ },
+ "optimized": {
+  "title": "This Tiny Animal Survived Outer Space",
+  "hook": "This tiny animal survived the vacuum of outer space.",
+  "instagram": "This Tiny Animal Survived Outer Space 🤯\n\nIn the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Tardigrade #WaterBear #SpaceFacts #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "This Tiny Animal Survived Outer Space\n\nIn the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nHad you heard this before? Which tardigrade fact should we cover next?\n\n#Tardigrade #WaterBear #SpaceFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Tardigrade",
+    "#WaterBear",
+    "#SpaceFacts"
+   ],
+   "instagram": [
+    "#Tardigrade",
+    "#WaterBear",
+    "#SpaceFacts",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Tardigrade",
+    "#WaterBear",
+    "#SpaceFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Jönsson et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

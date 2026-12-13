@@ -1,0 +1,100 @@
+{
+ "id": "127-earwax-genes",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Earwax Type Is in Your Genes",
+  "description": "Earwax type is determined by a single-nucleotide polymorphism (538G>A) in ABCC11; the dry type is common in East Asia and rare in European and African populations (Yoshiura et al. 2006). The same variant reduces underarm odour (Martin et al. 2010).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Body #Biology #Genetics\n\nSources:\nYoshiura et al. (2006) A SNP in the ABCC11 gene is the determinant of human earwax type, Nature Genetics 38\nMartin et al. (2010) Journal of Investigative Dermatology 130",
+  "tags": [
+   "human body",
+   "body",
+   "biology",
+   "genetics",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Your Earwax Type Is in Your Genes 🤯\n\nEarwax type is determined by a single-nucleotide polymorphism (538G>A) in ABCC11; the dry type is common in East Asia and rare in European and African populations (Yoshiura et al. 2006).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Biology #Genetics #ScienceFacts #DidYouKnow",
+  "facebook": "Your Earwax Type Is in Your Genes\n\nEarwax type is determined by a single-nucleotide polymorphism (538G>A) in ABCC11; the dry type is common in East Asia and rare in European and African populations (Yoshiura et al. 2006). The same variant reduces underarm odour (Martin et al.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Biology"
+ },
+ "optimized": {
+  "title": "Your Earwax Type Is in Your Genes",
+  "hook": "Your earwax is either wet or dry. And it's in your genes.",
+  "instagram": "Your Earwax Type Is in Your Genes 🤯\n\nEarwax type is determined by a single-nucleotide polymorphism (538G>A) in ABCC11; the dry type is common in East Asia and rare in European and African populations (Yoshiura et al. 2006).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Biology #Genetics #ScienceFacts #DidYouKnow",
+  "facebook": "Your Earwax Type Is in Your Genes\n\nEarwax type is determined by a single-nucleotide polymorphism (538G>A) in ABCC11; the dry type is common in East Asia and rare in European and African populations (Yoshiura et al. 2006). The same variant reduces underarm odour (Martin et al.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Biology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Body",
+    "#Biology"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Body",
+    "#Biology",
+    "#Genetics"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Body",
+    "#Biology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Yoshiura et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,100 @@
+{
+ "id": "140-chimborazo",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Everest Isn't the Closest Point to Space",
+  "description": "Earth is an oblate spheroid, bulging at the equator. The summit of Chimborazo (Ecuador, 1°S, 6,263 m) is about 6,384 km from Earth's centre, roughly 2 km farther than Everest's summit (8,849 m above sea level, 28°N).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #ExtremeNature #Earth #Geology #Mountains\n\nSources:\nNOAA Ocean Service: What is the highest point on Earth as measured from Earth's center?\nInstituto Geográfico Militar Ecuador (2016) Chimborazo survey",
+  "tags": [
+   "extreme nature",
+   "earth",
+   "geology",
+   "mountains",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Everest Isn't the Closest Point to Space 🤯\n\nEarth is an oblate spheroid, bulging at the equator. The summit of Chimborazo (Ecuador, 1°S, 6,263 m) is about 6,384 km from Earth's centre, roughly 2 km farther than Everest's summit (8,849 m above sea level, 28°N).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ExtremeNature #Earth #Geology #Mountains #ScienceFacts #DidYouKnow",
+  "facebook": "Everest Isn't the Closest Point to Space\n\nEarth is an oblate spheroid, bulging at the equator. The summit of Chimborazo (Ecuador, 1°S, 6,263 m) is about 6,384 km from Earth's centre, roughly 2 km farther than Everest's summit (8,849 m above sea level, 28°N).\n\nHad you heard this before? Which extreme nature fact should we cover next?\n\n#ExtremeNature #Earth #Geology"
+ },
+ "optimized": {
+  "title": "Everest Isn't the Closest Point to Space",
+  "hook": "The point on Earth farthest from its centre isn't Everest.",
+  "instagram": "Everest Isn't the Closest Point to Space 🤯\n\nEarth is an oblate spheroid, bulging at the equator. The summit of Chimborazo (Ecuador, 1°S, 6,263 m) is about 6,384 km from Earth's centre, roughly 2 km farther than Everest's summit (8,849 m above sea level, 28°N).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ExtremeNature #Earth #Geology #Mountains #ScienceFacts #DidYouKnow",
+  "facebook": "Everest Isn't the Closest Point to Space\n\nEarth is an oblate spheroid, bulging at the equator. The summit of Chimborazo (Ecuador, 1°S, 6,263 m) is about 6,384 km from Earth's centre, roughly 2 km farther than Everest's summit (8,849 m above sea level, 28°N).\n\nHad you heard this before? Which extreme nature fact should we cover next?\n\n#ExtremeNature #Earth #Geology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#ExtremeNature",
+    "#Earth",
+    "#Geology"
+   ],
+   "instagram": [
+    "#ExtremeNature",
+    "#Earth",
+    "#Geology",
+    "#Mountains"
+   ],
+   "facebook": [
+    "#ExtremeNature",
+    "#Earth",
+    "#Geology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Service: What is the highest point on Earth as measured from Earth's center?. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "40 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "40 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "42 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

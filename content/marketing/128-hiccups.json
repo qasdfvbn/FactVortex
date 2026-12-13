@@ -1,0 +1,100 @@
+{
+ "id": "128-hiccups",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Why Do We Hiccup? Scientists Still Aren't Sure",
+  "description": "A hiccup (singultus) is an involuntary contraction of the diaphragm followed by closure of the glottis about 35 ms later. Fetuses hiccup from the first trimester. Hypotheses include removing air from the stomach in nursing mammals (Howes 2012) and a relic of gill ventilation (Straus et al. 2003); none is proven.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Body #Mystery #Biology\n\nSources:\nHowes (2012) Hiccups: a new explanation for the mysterious reflex, BioEssays 34\nStraus et al. (2003) A phylogenetic hypothesis for the origin of hiccough, BioEssays 25",
+  "tags": [
+   "human body",
+   "body",
+   "mystery",
+   "biology",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Why Do We Hiccup? Scientists Still Aren't Sure 🤯\n\nA hiccup (singultus) is an involuntary contraction of the diaphragm followed by closure of the glottis about 35 ms later. Fetuses hiccup from the first trimester.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Mystery #Biology #ScienceFacts #DidYouKnow",
+  "facebook": "Why Do We Hiccup? Scientists Still Aren't Sure\n\nA hiccup (singultus) is an involuntary contraction of the diaphragm followed by closure of the glottis about 35 ms later. Fetuses hiccup from the first trimester. Hypotheses include removing air from the stomach in nursing mammals (Howes 2012) and a relic of gill ventilation (Straus et al.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Mystery"
+ },
+ "optimized": {
+  "title": "Why Do We Hiccup? Scientists Still Aren't Sure",
+  "hook": "Nobody is completely sure why we hiccup.",
+  "instagram": "Why Do We Hiccup? Scientists Still Aren't Sure 🤯\n\nA hiccup (singultus) is an involuntary contraction of the diaphragm followed by closure of the glottis about 35 ms later. Fetuses hiccup from the first trimester.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Body #Mystery #Biology #ScienceFacts #DidYouKnow",
+  "facebook": "Why Do We Hiccup? Scientists Still Aren't Sure\n\nA hiccup (singultus) is an involuntary contraction of the diaphragm followed by closure of the glottis about 35 ms later. Fetuses hiccup from the first trimester. Hypotheses include removing air from the stomach in nursing mammals (Howes 2012) and a relic of gill ventilation (Straus et al.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Body #Mystery",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Body",
+    "#Mystery"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Body",
+    "#Mystery",
+    "#Biology"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Body",
+    "#Mystery"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Howes. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

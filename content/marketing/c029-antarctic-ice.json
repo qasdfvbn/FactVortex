@@ -1,0 +1,101 @@
+{
+ "id": "c029-antarctic-ice",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres",
+  "description": "British Antarctic Survey (Bedmap2, Fretwell et al. 2013): the Antarctic ice sheet holds enough ice to raise global sea level by about 58 m; its mean thickness is 1,937 m and maximum 4,897 m. NSIDC: Antarctica holds about 90 percent of the world's ice and about 70 percent of its fresh water. NASA Vital Signs (GRACE): Antarctica has lost about 150 billion tonnes of ice per year since 2002.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Antarctica #Climate #Ice\n\nSources:\nFretwell P. et al. (2013), Bedmap2, The Cryosphere 7 (British Antarctic Survey)\nNSIDC, Quick facts on ice sheets\nNASA Vital Signs, Ice sheets (about 150 billion tonnes per year)",
+  "tags": [
+   "earth",
+   "antarctica",
+   "climate",
+   "ice",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres 🤯\n\nBritish Antarctic Survey (Bedmap2, Fretwell et al. 2013): the Antarctic ice sheet holds enough ice to raise global sea level by about 58 m; its mean thickness is 1,937 m and maximum 4,897 m.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Antarctica #Climate #Ice #ScienceExplained #ScienceFacts",
+  "facebook": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres\n\nBritish Antarctic Survey (Bedmap2, Fretwell et al. 2013): the Antarctic ice sheet holds enough ice to raise global sea level by about 58 m; its mean thickness is 1,937 m and maximum 4,897 m. NSIDC: Antarctica holds about 90 percent of the world's ice and about 70 percent of its fresh water.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Antarctica #Climate"
+ },
+ "optimized": {
+  "title": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres",
+  "hook": "If Antarctica's ice melted, seas would rise about 58 metres.",
+  "instagram": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres 🤯\n\nBritish Antarctic Survey (Bedmap2, Fretwell et al. 2013): the Antarctic ice sheet holds enough ice to raise global sea level by about 58 m; its mean thickness is 1,937 m and maximum 4,897 m.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Antarctica #Climate #Ice #ScienceExplained #ScienceFacts",
+  "facebook": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres\n\nBritish Antarctic Survey (Bedmap2, Fretwell et al. 2013): the Antarctic ice sheet holds enough ice to raise global sea level by about 58 m; its mean thickness is 1,937 m and maximum 4,897 m. NSIDC: Antarctica holds about 90 percent of the world's ice and about 70 percent of its fresh water.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Antarctica #Climate",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Antarctica",
+    "#Climate"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Antarctica",
+    "#Climate",
+    "#Ice",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Antarctica",
+    "#Climate"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Fretwell P. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "59 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "59 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "61 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

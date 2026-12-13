@@ -1,0 +1,99 @@
+{
+ "id": "078-earth-core-heat",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Earth's Core Is as Hot as the Sun's Surface",
+  "description": "Earth's inner core is estimated at about 5,200 °C, comparable to the Sun's surface (~5,500 °C), and stays solid because of enormous pressure.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Earth #EarthSCore #Geology #ScienceFacts\n\nSources:\nUSGS / Encyclopaedia Britannica: Earth's core\nAnzellini et al. (2013), Science: melting of iron at Earth's inner core boundary",
+  "tags": [
+   "earth",
+   "earth's core",
+   "geology",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Earth's Core Is as Hot as the Sun's Surface 🤯\n\nEarth's inner core is estimated at about 5,200 °C, comparable to the Sun's surface (~5,500 °C), and stays solid because of enormous pressure.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #EarthSCore #Geology #ScienceFacts #DidYouKnow",
+  "facebook": "Earth's Core Is as Hot as the Sun's Surface\n\nEarth's inner core is estimated at about 5,200 °C, comparable to the Sun's surface (~5,500 °C), and stays solid because of enormous pressure.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #EarthSCore #Geology"
+ },
+ "optimized": {
+  "title": "Earth's Core Is as Hot as the Sun's Surface",
+  "hook": "The center of the Earth is about as hot as the surface of the Sun.",
+  "instagram": "Earth's Core Is as Hot as the Sun's Surface 🤯\n\nEarth's inner core is estimated at about 5,200 °C, comparable to the Sun's surface (~5,500 °C), and stays solid because of enormous pressure.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #EarthSCore #Geology #ScienceFacts #DidYouKnow",
+  "facebook": "Earth's Core Is as Hot as the Sun's Surface\n\nEarth's inner core is estimated at about 5,200 °C, comparable to the Sun's surface (~5,500 °C), and stays solid because of enormous pressure.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #EarthSCore #Geology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#EarthSCore",
+    "#Geology"
+   ],
+   "instagram": [
+    "#Earth",
+    "#EarthSCore",
+    "#Geology"
+   ],
+   "facebook": [
+    "#Earth",
+    "#EarthSCore",
+    "#Geology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS / Encyclopaedia Britannica: Earth's core. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "43 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "43 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "45 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

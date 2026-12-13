@@ -1,0 +1,107 @@
+{
+ "id": "d13-3-teaser-the-moon",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Moon | Documentary Teaser",
+  "description": "How did the Moon form? Why do we always see the same side? What did the Apollo astronauts find, and why are nations racing back to its south pole? This documentary uses real NASA images and footage to reveal the secrets of the world closest to our own.\n\nFor a long time, scientists believed the Moon was bone dry.\n\n#Moon #TheMoon #Lunar #FarSideOfTheMoon #Documentary #FactVortex #Shorts\n\nSources:\nNASA Science: Moon facts, formation, temperature, water, moonquakes (science.nasa.gov/moon)\nNASA: Apollo program, Apollo 11 mission overview, lunar sample collection (nasa.gov)\nCanup & Asphaug (2001) Origin of the Moon in a giant impact near the end of the Earth's formation, Nature 412\nNASA Lunar Reconnaissance Orbiter (LRO) and LCROSS (2009) water ice results; Colaprete et al. (2010) Detection of water in the LCROSS ejecta plume, Science 330\nHonniball et al. (2021) Molecular water detected on the sunlit Moon by SOFIA, Nature Astronomy 5\nLuna 3 (1959) first images of the lunar far side; CNSA Chang'e 4 (2019) first far-side landing; Chang'e 6 (2024) first far-side sample return",
+  "tags": [
+   "moon",
+   "the moon",
+   "lunar",
+   "far side of the moon",
+   "apollo",
+   "apollo 11",
+   "nasa",
+   "space",
+   "astronomy",
+   "artemis",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "The Moon | Documentary Teaser 🤯\n\nHow did the Moon form? Why do we always see the same side?\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Moon #TheMoon #Lunar #FarSideOfTheMoon #Apollo #Apollo11",
+  "facebook": "The Moon | Documentary Teaser\n\nHow did the Moon form? Why do we always see the same side? What did the Apollo astronauts find, and why are nations racing back to its south pole?\n\n#Moon #TheMoon #Lunar\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "The Moon | Documentary Teaser",
+  "hook": "For as long as humans have looked up, the Moon has been there.",
+  "instagram": "The Moon | Documentary Teaser 🤯\n\nHow did the Moon form? Why do we always see the same side?\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Moon #TheMoon #Lunar #FarSideOfTheMoon #Apollo #Apollo11",
+  "facebook": "The Moon | Documentary Teaser\n\nHow did the Moon form? Why do we always see the same side? What did the Apollo astronauts find, and why are nations racing back to its south pole?\n\n#Moon #TheMoon #Lunar\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Moon",
+    "#TheMoon",
+    "#Lunar"
+   ],
+   "instagram": [
+    "#Moon",
+    "#TheMoon",
+    "#Lunar",
+    "#FarSideOfTheMoon",
+    "#Apollo"
+   ],
+   "facebook": [
+    "#Moon",
+    "#TheMoon",
+    "#Lunar"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science: Moon facts. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "29 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "29 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "31 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

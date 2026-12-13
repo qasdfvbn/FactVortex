@@ -1,0 +1,101 @@
+{
+ "id": "c054-earth-closest-in-january",
+ "format": "creative",
+ "style": "whiteboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Earth Is Closest to the Sun in January",
+  "description": "NASA: Earth reaches perihelion (about 147.1 million km) in early January and aphelion (about 152.1 million km) in early July; seasons are caused by the 23.4 degree tilt of Earth's axis, which changes the Sun's height and day length, so the Southern Hemisphere has summer in December.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Earth #Seasons #Astronomy\n\nSources:\nNASA Space Place, What causes the seasons?\nNASA Goddard, Earth fact sheet (perihelion 147.1, aphelion 152.1 million km; obliquity 23.44 degrees)",
+  "tags": [
+   "space",
+   "earth",
+   "seasons",
+   "astronomy",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Earth Is Closest to the Sun in January 🤯\n\nNASA: Earth reaches perihelion (about 147.1 million km) in early January and aphelion (about 152.1 million km) in early July; seasons are caused by the 23.4 degree tilt of Earth's axis, which changes the Sun's height and day length, so the Southern Hemisphere…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Earth #Seasons #Astronomy #ScienceExplained #ScienceFacts",
+  "facebook": "Earth Is Closest to the Sun in January\n\nNASA: Earth reaches perihelion (about 147.1 million km) in early January and aphelion (about 152.1 million km) in early July; seasons are caused by the 23.4 degree tilt of Earth's axis, which changes the Sun's height and day length, so the Southern Hemisphere has summer in December.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Earth #Seasons"
+ },
+ "optimized": {
+  "title": "Earth Is Closest to the Sun in January",
+  "hook": "Earth is closest to the Sun in January.",
+  "instagram": "Earth Is Closest to the Sun in January 🤯\n\nNASA: Earth reaches perihelion (about 147.1 million km) in early January and aphelion (about 152.1 million km) in early July; seasons are caused by the 23.4 degree tilt of Earth's axis, which changes the Sun's height and day length, so the Southern Hemisphere…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Earth #Seasons #Astronomy #ScienceExplained #ScienceFacts",
+  "facebook": "Earth Is Closest to the Sun in January\n\nNASA: Earth reaches perihelion (about 147.1 million km) in early January and aphelion (about 152.1 million km) in early July; seasons are caused by the 23.4 degree tilt of Earth's axis, which changes the Sun's height and day length, so the Southern Hemisphere has summer in December.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Earth #Seasons",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Earth",
+    "#Seasons"
+   ],
+   "instagram": [
+    "#Space",
+    "#Earth",
+    "#Seasons",
+    "#Astronomy",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Earth",
+    "#Seasons"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Space Place. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "38 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "38 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "40 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

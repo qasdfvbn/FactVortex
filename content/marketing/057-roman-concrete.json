@@ -1,0 +1,101 @@
+{
+ "id": "057-roman-concrete",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Ancient Romans Made Remarkable Concrete",
+  "description": "Some ancient Roman concrete structures have survived for nearly two thousand years.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Ancient #Romans #Made #Remarkable\n\nSources:\nSeymour et al. (2023), Science Advances (MIT): hot mixing and self-healing Roman concrete",
+  "tags": [
+   "ancient",
+   "romans",
+   "made",
+   "remarkable",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Ancient Romans Made Remarkable Concrete 🤯\n\nSome ancient Roman concrete structures have survived for nearly two thousand years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ancient #Romans #Made #Remarkable #ScienceFacts #DidYouKnow",
+  "facebook": "Ancient Romans Made Remarkable Concrete\n\nSome ancient Roman concrete structures have survived for nearly two thousand years.\n\nHad you heard this before? Which ancient fact should we cover next?\n\n#Ancient #Romans #Made"
+ },
+ "optimized": {
+  "title": "Ancient Romans Made Remarkable Concrete",
+  "hook": "Some ancient Roman concrete structures have survived for nearly two thousand years.",
+  "instagram": "Ancient Romans Made Remarkable Concrete 🤯\n\nSome ancient Roman concrete structures have survived for nearly two thousand years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ancient #Romans #Made #Remarkable #ScienceFacts #DidYouKnow",
+  "facebook": "Ancient Romans Made Remarkable Concrete\n\nSome ancient Roman concrete structures have survived for nearly two thousand years.\n\nHad you heard this before? Which ancient fact should we cover next?\n\n#Ancient #Romans #Made",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ancient",
+    "#Romans",
+    "#Made"
+   ],
+   "instagram": [
+    "#Ancient",
+    "#Romans",
+    "#Made",
+    "#Remarkable"
+   ],
+   "facebook": [
+    "#Ancient",
+    "#Romans",
+    "#Made"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Seymour et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

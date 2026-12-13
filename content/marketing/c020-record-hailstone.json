@@ -1,0 +1,101 @@
+{
+ "id": "c020-record-hailstone",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "The Biggest Hailstone on Record Was 20 Centimetres Wide",
+  "description": "NOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100 mph (160 km/h) or more.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Weather #Hail #Storms #NaturalPhenomena\n\nSources:\nNOAA National Centers for Environmental Information, State climate extremes: record hailstone, Vivian SD 2010\nNOAA SciJinks, How does hail form?\nNOAA National Severe Storms Laboratory, Hail basics",
+  "tags": [
+   "weather",
+   "hail",
+   "storms",
+   "natural phenomena",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "The Biggest Hailstone on Record Was 20 Centimetres Wide 🤯\n\nNOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hail #Storms #NaturalPhenomena #ScienceExplained #ScienceFacts",
+  "facebook": "The Biggest Hailstone on Record Was 20 Centimetres Wide\n\nNOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100 mph (160 km/h) or more.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hail #Storms"
+ },
+ "optimized": {
+  "title": "The Biggest Hailstone on Record Was 20 Centimetres Wide",
+  "hook": "The biggest hailstone on record was 20 centimetres wide.",
+  "instagram": "The Biggest Hailstone on Record Was 20 Centimetres Wide 🤯\n\nNOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hail #Storms #NaturalPhenomena #ScienceExplained #ScienceFacts",
+  "facebook": "The Biggest Hailstone on Record Was 20 Centimetres Wide\n\nNOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100 mph (160 km/h) or more.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hail #Storms",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Weather",
+    "#Hail",
+    "#Storms"
+   ],
+   "instagram": [
+    "#Weather",
+    "#Hail",
+    "#Storms",
+    "#NaturalPhenomena",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Weather",
+    "#Hail",
+    "#Storms"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA National Centers for Environmental Information. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "55 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "55 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "57 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,101 @@
+{
+ "id": "c040-venus-hotter-than-mercury",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "Venus Is Hotter Than Mercury, Though Farther From the Sun",
+  "description": "NASA: Venus' surface is about 465 °C everywhere, day and night, hot enough to melt lead (327 °C), due to a runaway greenhouse effect in its thick carbon dioxide atmosphere with surface pressure about 92 times Earth's. Mercury, closest to the Sun, reaches about 430 °C by day and drops to about -180 °C at night.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Planets #Venus #SolarSystem\n\nSources:\nNASA Science, Venus: Facts (465 °C, pressure about 92 times Earth's)\nNASA Science, Mercury: Facts (430 °C day, -180 °C night)",
+  "tags": [
+   "space",
+   "planets",
+   "venus",
+   "solar system",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Venus Is Hotter Than Mercury, Though Farther From the Sun 🤯\n\nNASA: Venus' surface is about 465 °C everywhere, day and night, hot enough to melt lead (327 °C), due to a runaway greenhouse effect in its thick carbon dioxide atmosphere with surface pressure about 92 times Earth's. Mercury, closest to the Sun, reaches…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Planets #Venus #SolarSystem #ScienceExplained #ScienceFacts",
+  "facebook": "Venus Is Hotter Than Mercury, Though Farther From the Sun\n\nNASA: Venus' surface is about 465 °C everywhere, day and night, hot enough to melt lead (327 °C), due to a runaway greenhouse effect in its thick carbon dioxide atmosphere with surface pressure about 92 times Earth's. Mercury, closest to the Sun, reaches about 430 °C by day and drops to about -180 °C at night.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Planets #Venus"
+ },
+ "optimized": {
+  "title": "Venus Is Hotter Than Mercury, Though Farther From the Sun",
+  "hook": "Venus beats Mercury as the hottest planet.",
+  "instagram": "Venus Is Hotter Than Mercury, Though Farther From the Sun 🤯\n\nNASA: Venus' surface is about 465 °C everywhere, day and night, hot enough to melt lead (327 °C), due to a runaway greenhouse effect in its thick carbon dioxide atmosphere with surface pressure about 92 times Earth's. Mercury, closest to the Sun, reaches…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Planets #Venus #SolarSystem #ScienceExplained #ScienceFacts",
+  "facebook": "Venus Is Hotter Than Mercury, Though Farther From the Sun\n\nNASA: Venus' surface is about 465 °C everywhere, day and night, hot enough to melt lead (327 °C), due to a runaway greenhouse effect in its thick carbon dioxide atmosphere with surface pressure about 92 times Earth's. Mercury, closest to the Sun, reaches about 430 °C by day and drops to about -180 °C at night.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Planets #Venus",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Planets",
+    "#Venus"
+   ],
+   "instagram": [
+    "#Space",
+    "#Planets",
+    "#Venus",
+    "#SolarSystem",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Planets",
+    "#Venus"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "57 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "57 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "59 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

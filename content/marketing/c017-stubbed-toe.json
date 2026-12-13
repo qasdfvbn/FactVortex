@@ -1,0 +1,101 @@
+{
+ "id": "c017-stubbed-toe",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Why You Feel a Stubbed Toe Twice",
+  "description": "Pain travels on two kinds of nerve fibres (Purves et al., Neuroscience; Encyclopaedia Britannica): thin myelinated A-delta fibres conduct at about 5 to 30 m/s and carry sharp first pain; unmyelinated C fibres conduct at about 0.5 to 2 m/s and carry the slower, dull second pain. Over about 1.5 m from toe to brain, a 1 m/s signal takes about 1.5 s.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Brain #Nerves #Biology\n\nSources:\nPurves D. et al., Neuroscience, Nociceptors (A-delta 5-30 m/s, C fibres 0.5-2 m/s), NCBI Bookshelf\nEncyclopaedia Britannica, Pain (first and second pain)",
+  "tags": [
+   "human body",
+   "brain",
+   "nerves",
+   "biology",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Why You Feel a Stubbed Toe Twice 🤯\n\nPain travels on two kinds of nerve fibres (Purves et al., Neuroscience; Encyclopaedia Britannica): thin myelinated A-delta fibres conduct at about 5 to 30 m/s and carry sharp first pain; unmyelinated C fibres conduct at about 0.5 to 2 m/s and carry the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Brain #Nerves #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Why You Feel a Stubbed Toe Twice\n\nPain travels on two kinds of nerve fibres (Purves et al., Neuroscience; Encyclopaedia Britannica): thin myelinated A-delta fibres conduct at about 5 to 30 m/s and carry sharp first pain; unmyelinated C fibres conduct at about 0.5 to 2 m/s and carry the slower, dull second pain. Over about 1.5 m from toe to brain, a 1 m/s signal takes about 1.5 s.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Brain #Nerves"
+ },
+ "optimized": {
+  "title": "Stub your toe, and you feel 2 pains",
+  "hook": "Stub your toe, and you feel 2 pains.",
+  "instagram": "Stub your toe, and you feel 2 pains 🤯\n\nPain travels on two kinds of nerve fibres (Purves et al., Neuroscience; Encyclopaedia Britannica): thin myelinated A-delta fibres conduct at about 5 to 30 m/s and carry sharp first pain; unmyelinated C fibres conduct at about 0.5 to 2 m/s and carry the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Brain #Nerves #Biology #ScienceExplained #ScienceFacts",
+  "facebook": "Stub your toe, and you feel 2 pains\n\nPain travels on two kinds of nerve fibres (Purves et al., Neuroscience; Encyclopaedia Britannica): thin myelinated A-delta fibres conduct at about 5 to 30 m/s and carry sharp first pain; unmyelinated C fibres conduct at about 0.5 to 2 m/s and carry the slower, dull second pain. Over about 1.5 m from toe to brain, a 1 m/s signal takes about 1.5 s.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Brain #Nerves",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Brain",
+    "#Nerves"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Brain",
+    "#Nerves",
+    "#Biology",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Brain",
+    "#Nerves"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: Purves D. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "35 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "35 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "37 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

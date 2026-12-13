@@ -1,0 +1,103 @@
+{
+ "id": "081-orca-dialects",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Orca Families Speak Their Own Dialects",
+  "description": "Resident killer whales in the North Pacific have pod-specific call repertoires (dialects) learned from relatives; pods sharing calls form acoustic clans (Ford, 1991, Canadian Journal of Zoology). NOAA Fisheries describes how researchers identify pods by their calls.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Orca #KillerWhale #Ocean #AnimalFacts\n\nSources:\nFord, J.K.B. (1991) Canadian Journal of Zoology 69: 1454-1483\nNOAA Fisheries: Killer Whale",
+  "tags": [
+   "orca",
+   "killer whale",
+   "ocean",
+   "animal facts",
+   "whales",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Orca Families Speak Their Own Dialects 🤯\n\nResident killer whales in the North Pacific have pod-specific call repertoires (dialects) learned from relatives; pods sharing calls form acoustic clans (Ford, 1991, Canadian Journal of Zoology). NOAA Fisheries describes how researchers identify pods by their…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Orca #KillerWhale #Ocean #AnimalFacts #Whales #ScienceFacts",
+  "facebook": "Orca Families Speak Their Own Dialects\n\nResident killer whales in the North Pacific have pod-specific call repertoires (dialects) learned from relatives; pods sharing calls form acoustic clans (Ford, 1991, Canadian Journal of Zoology). NOAA Fisheries describes how researchers identify pods by their calls.\n\nHad you heard this before? Which orca fact should we cover next?\n\n#Orca #KillerWhale #Ocean"
+ },
+ "optimized": {
+  "title": "Orca Families Speak Their Own Dialects",
+  "hook": "Orca families have accents.",
+  "instagram": "Orca Families Speak Their Own Dialects 🤯\n\nResident killer whales in the North Pacific have pod-specific call repertoires (dialects) learned from relatives; pods sharing calls form acoustic clans (Ford, 1991, Canadian Journal of Zoology). NOAA Fisheries describes how researchers identify pods by their…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Orca #KillerWhale #Ocean #AnimalFacts #Whales #ScienceFacts",
+  "facebook": "Orca Families Speak Their Own Dialects\n\nResident killer whales in the North Pacific have pod-specific call repertoires (dialects) learned from relatives; pods sharing calls form acoustic clans (Ford, 1991, Canadian Journal of Zoology). NOAA Fisheries describes how researchers identify pods by their calls.\n\nHad you heard this before? Which orca fact should we cover next?\n\n#Orca #KillerWhale #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Orca",
+    "#KillerWhale",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#Orca",
+    "#KillerWhale",
+    "#Ocean",
+    "#AnimalFacts",
+    "#Whales"
+   ],
+   "facebook": [
+    "#Orca",
+    "#KillerWhale",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Ford. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "38 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "38 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "40 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

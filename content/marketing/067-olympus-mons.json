@@ -1,0 +1,101 @@
+{
+ "id": "067-olympus-mons",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Tallest Volcano in the Solar System",
+  "description": "Olympus Mons on Mars is about 22 km high (about 2.5 times Everest's height above sea level) and around 600 km wide.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Mars #SpaceFacts #Volcano #OlympusMons\n\nSources:\nNASA Science: Olympus Mons",
+  "tags": [
+   "mars",
+   "space facts",
+   "volcano",
+   "olympus mons",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Tallest Volcano in the Solar System 🤯\n\nOlympus Mons on Mars is about 22 km high (about 2.5 times Everest's height above sea level) and around 600 km wide.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Mars #SpaceFacts #Volcano #OlympusMons #ScienceFacts #DidYouKnow",
+  "facebook": "The Tallest Volcano in the Solar System\n\nOlympus Mons on Mars is about 22 km high (about 2.5 times Everest's height above sea level) and around 600 km wide.\n\nHad you heard this before? Which mars fact should we cover next?\n\n#Mars #SpaceFacts #Volcano"
+ },
+ "optimized": {
+  "title": "The Tallest Volcano in the Solar System",
+  "hook": "The tallest volcano we know of is on Mars.",
+  "instagram": "The Tallest Volcano in the Solar System 🤯\n\nOlympus Mons on Mars is about 22 km high (about 2.5 times Everest's height above sea level) and around 600 km wide.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Mars #SpaceFacts #Volcano #OlympusMons #ScienceFacts #DidYouKnow",
+  "facebook": "The Tallest Volcano in the Solar System\n\nOlympus Mons on Mars is about 22 km high (about 2.5 times Everest's height above sea level) and around 600 km wide.\n\nHad you heard this before? Which mars fact should we cover next?\n\n#Mars #SpaceFacts #Volcano",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Mars",
+    "#SpaceFacts",
+    "#Volcano"
+   ],
+   "instagram": [
+    "#Mars",
+    "#SpaceFacts",
+    "#Volcano",
+    "#OlympusMons"
+   ],
+   "facebook": [
+    "#Mars",
+    "#SpaceFacts",
+    "#Volcano"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science: Olympus Mons. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "39 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "39 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "41 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

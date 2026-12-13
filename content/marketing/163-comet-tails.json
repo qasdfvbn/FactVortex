@@ -1,0 +1,100 @@
+{
+ "id": "163-comet-tails",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Comet's Tail Always Points Away From the Sun",
+  "description": "Comet ion tails are pushed by the solar wind and point directly away from the Sun; dust tails, pushed by radiation pressure, curve along the orbit. Tails can extend tens of millions of kilometres (NASA).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Astronomy #Comets #SolarSystem\n\nSources:\nNASA Science: Comets\nESA: Comet tails",
+  "tags": [
+   "space",
+   "astronomy",
+   "comets",
+   "solar system",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "A Comet's Tail Always Points Away From the Sun 🤯\n\nComet ion tails are pushed by the solar wind and point directly away from the Sun; dust tails, pushed by radiation pressure, curve along the orbit. Tails can extend tens of millions of kilometres (NASA).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Comets #SolarSystem #ScienceFacts #DidYouKnow",
+  "facebook": "A Comet's Tail Always Points Away From the Sun\n\nComet ion tails are pushed by the solar wind and point directly away from the Sun; dust tails, pushed by radiation pressure, curve along the orbit. Tails can extend tens of millions of kilometres (NASA).\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Comets"
+ },
+ "optimized": {
+  "title": "A Comet's Tail Always Points Away From the Sun",
+  "hook": "A comet's tail doesn't trail behind it.",
+  "instagram": "A Comet's Tail Always Points Away From the Sun 🤯\n\nComet ion tails are pushed by the solar wind and point directly away from the Sun; dust tails, pushed by radiation pressure, curve along the orbit. Tails can extend tens of millions of kilometres (NASA).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Comets #SolarSystem #ScienceFacts #DidYouKnow",
+  "facebook": "A Comet's Tail Always Points Away From the Sun\n\nComet ion tails are pushed by the solar wind and point directly away from the Sun; dust tails, pushed by radiation pressure, curve along the orbit. Tails can extend tens of millions of kilometres (NASA).\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Comets",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Astronomy",
+    "#Comets"
+   ],
+   "instagram": [
+    "#Space",
+    "#Astronomy",
+    "#Comets",
+    "#SolarSystem"
+   ],
+   "facebook": [
+    "#Space",
+    "#Astronomy",
+    "#Comets"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science: Comets. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

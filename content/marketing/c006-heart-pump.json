@@ -1,0 +1,101 @@
+{
+ "id": "c006-heart-pump",
+ "format": "creative",
+ "style": "whiteboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Heart Pumps About 7,500 Litres of Blood a Day",
+  "description": "Texas Heart Institute: the heart pumps about 2,000 gallons (about 7,500 litres) of blood a day and beats about 100,000 times a day. American Heart Association: about 2.5 billion beats in an average lifetime. The 'lub-dub' sounds are made by the heart valves closing.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Heart #Anatomy #Health\n\nSources:\nTexas Heart Institute, Heart Information Center: heart facts\nAmerican Heart Association, About the heart (2.5 billion beats)\nNIH National Heart, Lung, and Blood Institute, How the heart works (heart valves and chambers)",
+  "tags": [
+   "human body",
+   "heart",
+   "anatomy",
+   "health",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Your Heart Pumps About 7,500 Litres of Blood a Day 🤯\n\nTexas Heart Institute: the heart pumps about 2,000 gallons (about 7,500 litres) of blood a day and beats about 100,000 times a day. American Heart Association: about 2.5 billion beats in an average lifetime.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Heart #Anatomy #Health #ScienceExplained #ScienceFacts",
+  "facebook": "Your Heart Pumps About 7,500 Litres of Blood a Day\n\nTexas Heart Institute: the heart pumps about 2,000 gallons (about 7,500 litres) of blood a day and beats about 100,000 times a day. American Heart Association: about 2.5 billion beats in an average lifetime. The 'lub-dub' sounds are made by the heart valves closing.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Heart #Anatomy"
+ },
+ "optimized": {
+  "title": "Your Heart Pumps About 7,500 Litres of Blood a Day",
+  "hook": "Your heart pumps about 7,500 litres of blood every single day.",
+  "instagram": "Your Heart Pumps About 7,500 Litres of Blood a Day 🤯\n\nTexas Heart Institute: the heart pumps about 2,000 gallons (about 7,500 litres) of blood a day and beats about 100,000 times a day. American Heart Association: about 2.5 billion beats in an average lifetime.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Heart #Anatomy #Health #ScienceExplained #ScienceFacts",
+  "facebook": "Your Heart Pumps About 7,500 Litres of Blood a Day\n\nTexas Heart Institute: the heart pumps about 2,000 gallons (about 7,500 litres) of blood a day and beats about 100,000 times a day. American Heart Association: about 2.5 billion beats in an average lifetime. The 'lub-dub' sounds are made by the heart valves closing.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Heart #Anatomy",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Heart",
+    "#Anatomy"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Heart",
+    "#Anatomy",
+    "#Health",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Heart",
+    "#Anatomy"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Texas Heart Institute. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "50 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "50 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "52 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

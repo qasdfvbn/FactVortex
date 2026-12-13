@@ -1,0 +1,100 @@
+{
+ "id": "159-sea-cucumber-guts",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Animal That Throws Out Its Insides",
+  "description": "Some sea cucumbers expel sticky Cuvierian tubules or eviscerate parts of the gut and respiratory trees when threatened, then regenerate them over weeks (García-Arrarás). Sea cucumbers pump water through the cloaca to 'respiratory trees'.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Survival #Ocean #MarineLife #Adaptation\n\nSources:\nGarcía-Arrarás & Greenberg (2001) Visceral regeneration in holothurians, Microscopy Research and Technique 55\nFlammang et al. (2002) Cuvierian tubules of sea cucumbers, Journal of Experimental Biology",
+  "tags": [
+   "survival",
+   "ocean",
+   "marine life",
+   "adaptation",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Animal That Throws Out Its Insides 🤯\n\nSome sea cucumbers expel sticky Cuvierian tubules or eviscerate parts of the gut and respiratory trees when threatened, then regenerate them over weeks (García-Arrarás). Sea cucumbers pump water through the cloaca to 'respiratory trees'.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Ocean #MarineLife #Adaptation #ScienceFacts #DidYouKnow",
+  "facebook": "The Animal That Throws Out Its Insides\n\nSome sea cucumbers expel sticky Cuvierian tubules or eviscerate parts of the gut and respiratory trees when threatened, then regenerate them over weeks (García-Arrarás). Sea cucumbers pump water through the cloaca to 'respiratory trees'.\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Ocean #MarineLife"
+ },
+ "optimized": {
+  "title": "The Animal That Throws Out Its Insides",
+  "hook": "When attacked, some sea cucumbers shoot out their own insides.",
+  "instagram": "The Animal That Throws Out Its Insides 🤯\n\nSome sea cucumbers expel sticky Cuvierian tubules or eviscerate parts of the gut and respiratory trees when threatened, then regenerate them over weeks (García-Arrarás). Sea cucumbers pump water through the cloaca to 'respiratory trees'.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Ocean #MarineLife #Adaptation #ScienceFacts #DidYouKnow",
+  "facebook": "The Animal That Throws Out Its Insides\n\nSome sea cucumbers expel sticky Cuvierian tubules or eviscerate parts of the gut and respiratory trees when threatened, then regenerate them over weeks (García-Arrarás). Sea cucumbers pump water through the cloaca to 'respiratory trees'.\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Ocean #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Survival",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#Survival",
+    "#Ocean",
+    "#MarineLife",
+    "#Adaptation"
+   ],
+   "facebook": [
+    "#Survival",
+    "#Ocean",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: García-Arrarás & Greenberg. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "38 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "38 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "40 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,100 @@
+{
+ "id": "c043-why-ice-floats",
+ "format": "creative",
+ "style": "cutaway",
+ "pattern_ids": [],
+ "original": {
+  "title": "Ice Floats Because Water Expands When It Freezes",
+  "description": "Encyclopaedia Britannica / USGS: ice has a density of about 0.917 g/cm³, versus about 1.0 for liquid water, because water expands by about 9 percent (1 / 0.917 = 1.09) as hydrogen bonds lock molecules into an open lattice; about 90 percent of an iceberg's volume floats below the sea surface. Floating ice insulates lakes so they freeze from the top down.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Physics #Water #Ice #ScienceFacts\n\nSources:\nUSGS Water Science School, Ice floats on water\nEncyclopaedia Britannica, Ice (density 0.917)\nNOAA, How much of an iceberg is below the water?",
+  "tags": [
+   "physics",
+   "water",
+   "ice",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Ice Floats Because Water Expands When It Freezes 🤯\n\nEncyclopaedia Britannica / USGS: ice has a density of about 0.917 g/cm³, versus about 1.0 for liquid water, because water expands by about 9 percent (1 / 0.917 = 1.09) as hydrogen bonds lock molecules into an open lattice; about 90 percent of an iceberg's…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Water #Ice #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Ice Floats Because Water Expands When It Freezes\n\nEncyclopaedia Britannica / USGS: ice has a density of about 0.917 g/cm³, versus about 1.0 for liquid water, because water expands by about 9 percent (1 / 0.917 = 1.09) as hydrogen bonds lock molecules into an open lattice; about 90 percent of an iceberg's volume floats below the sea surface. Floating ice insulates lakes so they freeze from the top down.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Water #Ice"
+ },
+ "optimized": {
+  "title": "Ice Floats Because Water Expands When It Freezes",
+  "hook": "Ice floats because it's lighter than water.",
+  "instagram": "Ice Floats Because Water Expands When It Freezes 🤯\n\nEncyclopaedia Britannica / USGS: ice has a density of about 0.917 g/cm³, versus about 1.0 for liquid water, because water expands by about 9 percent (1 / 0.917 = 1.09) as hydrogen bonds lock molecules into an open lattice; about 90 percent of an iceberg's…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Water #Ice #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Ice Floats Because Water Expands When It Freezes\n\nEncyclopaedia Britannica / USGS: ice has a density of about 0.917 g/cm³, versus about 1.0 for liquid water, because water expands by about 9 percent (1 / 0.917 = 1.09) as hydrogen bonds lock molecules into an open lattice; about 90 percent of an iceberg's volume floats below the sea surface. Floating ice insulates lakes so they freeze from the top down.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Water #Ice",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Physics",
+    "#Water",
+    "#Ice"
+   ],
+   "instagram": [
+    "#Physics",
+    "#Water",
+    "#Ice",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Physics",
+    "#Water",
+    "#Ice"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS Water Science School. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "48 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "48 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "50 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

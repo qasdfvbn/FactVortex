@@ -1,0 +1,102 @@
+{
+ "id": "093-owl-silent-flight",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "How Owls Fly in Total Silence",
+  "description": "Owl flight feathers have a serrated leading edge (comb), a soft fringed trailing edge and a velvety surface that together reduce aerodynamic noise; described by Graham (1934) and studied since for low-noise fans and turbine blades.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Owl #Birds #AnimalFacts #Animals\n\nSources:\nGraham, R. R. (1934) The silent flight of owls, Journal of the Royal Aeronautical Society 38\nLilley, G. M. (1998) A study of the silent flight of the owl, AIAA Paper 98-2340",
+  "tags": [
+   "owl",
+   "birds",
+   "animal facts",
+   "animals",
+   "wildlife",
+   "nature",
+   "shorts"
+  ],
+  "instagram": "How Owls Fly in Total Silence 🤯\n\nOwl flight feathers have a serrated leading edge (comb), a soft fringed trailing edge and a velvety surface that together reduce aerodynamic noise; described by Graham (1934) and studied since for low-noise fans and turbine blades.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Owl #Birds #AnimalFacts #Animals #Wildlife #Nature",
+  "facebook": "How Owls Fly in Total Silence\n\nOwl flight feathers have a serrated leading edge (comb), a soft fringed trailing edge and a velvety surface that together reduce aerodynamic noise; described by Graham (1934) and studied since for low-noise fans and turbine blades.\n\nHad you heard this before? Which owl fact should we cover next?\n\n#Owl #Birds #AnimalFacts"
+ },
+ "optimized": {
+  "title": "How Owls Fly in Total Silence",
+  "hook": "Owls can fly right past you in total silence.",
+  "instagram": "How Owls Fly in Total Silence 🤯\n\nOwl flight feathers have a serrated leading edge (comb), a soft fringed trailing edge and a velvety surface that together reduce aerodynamic noise; described by Graham (1934) and studied since for low-noise fans and turbine blades.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Owl #Birds #AnimalFacts #Animals #Wildlife #Nature",
+  "facebook": "How Owls Fly in Total Silence\n\nOwl flight feathers have a serrated leading edge (comb), a soft fringed trailing edge and a velvety surface that together reduce aerodynamic noise; described by Graham (1934) and studied since for low-noise fans and turbine blades.\n\nHad you heard this before? Which owl fact should we cover next?\n\n#Owl #Birds #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Owl",
+    "#Birds",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Owl",
+    "#Birds",
+    "#AnimalFacts",
+    "#Animals",
+    "#Wildlife"
+   ],
+   "facebook": [
+    "#Owl",
+    "#Birds",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Graham. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "29 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "29 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "31 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

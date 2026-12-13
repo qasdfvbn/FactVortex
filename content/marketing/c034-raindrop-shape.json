@@ -1,0 +1,100 @@
+{
+ "id": "c034-raindrop-shape",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "Raindrops Aren't Shaped Like Tears",
+  "description": "USGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for drizzle-size drops and about 9 m/s for the largest raindrops.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Weather #Physics #Rain #ScienceFacts\n\nSources:\nUSGS Water Science School, The shape of a raindrop\nGunn R. and Kinzer G. D. (1949), The terminal velocity of fall for water droplets in stagnant air, Journal of Meteorology 6",
+  "tags": [
+   "weather",
+   "physics",
+   "rain",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Raindrops Aren't Shaped Like Tears 🤯\n\nUSGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Physics #Rain #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Raindrops Aren't Shaped Like Tears\n\nUSGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for drizzle-size drops and about 9 m/s for the largest raindrops.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Physics #Rain"
+ },
+ "optimized": {
+  "title": "Raindrops Aren't Shaped Like Tears",
+  "hook": "Raindrops aren't shaped like tears.",
+  "instagram": "Raindrops Aren't Shaped Like Tears 🤯\n\nUSGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Physics #Rain #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Raindrops Aren't Shaped Like Tears\n\nUSGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for drizzle-size drops and about 9 m/s for the largest raindrops.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Physics #Rain",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Weather",
+    "#Physics",
+    "#Rain"
+   ],
+   "instagram": [
+    "#Weather",
+    "#Physics",
+    "#Rain",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Weather",
+    "#Physics",
+    "#Rain"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: USGS Water Science School. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

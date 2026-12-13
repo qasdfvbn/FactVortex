@@ -1,0 +1,101 @@
+{
+ "id": "c044-flying-on-titan",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "On Saturn's Moon Titan, You Could Fly by Flapping Wings",
+  "description": "NASA: Titan's surface pressure is about 1.5 times Earth's and its gravity about 1.35 m/s² (about one seventh of Earth's 9.81), so a person with wings attached could fly; it is the only moon with a dense atmosphere and has lakes of liquid methane and ethane. NASA's Dragonfly rotorcraft is planned to launch in July 2028.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Space #Saturn #Moons #Nasa\n\nSources:\nNASA Science, Titan: Facts\nNASA, Dragonfly mission (launch planned 2028)",
+  "tags": [
+   "space",
+   "saturn",
+   "moons",
+   "nasa",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "On Saturn's Moon Titan, You Could Fly by Flapping Wings 🤯\n\nNASA: Titan's surface pressure is about 1.5 times Earth's and its gravity about 1.35 m/s² (about one seventh of Earth's 9.81), so a person with wings attached could fly; it is the only moon with a dense atmosphere and has lakes of liquid methane and ethane.…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Saturn #Moons #Nasa #ScienceExplained #ScienceFacts",
+  "facebook": "On Saturn's Moon Titan, You Could Fly by Flapping Wings\n\nNASA: Titan's surface pressure is about 1.5 times Earth's and its gravity about 1.35 m/s² (about one seventh of Earth's 9.81), so a person with wings attached could fly; it is the only moon with a dense atmosphere and has lakes of liquid methane and ethane. NASA's Dragonfly rotorcraft is planned to launch in July 2028.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Saturn #Moons"
+ },
+ "optimized": {
+  "title": "On Saturn's Moon Titan, You Could Fly by Flapping Wings",
+  "hook": "On Titan, you could fly by flapping wings.",
+  "instagram": "On Saturn's Moon Titan, You Could Fly by Flapping Wings 🤯\n\nNASA: Titan's surface pressure is about 1.5 times Earth's and its gravity about 1.35 m/s² (about one seventh of Earth's 9.81), so a person with wings attached could fly; it is the only moon with a dense atmosphere and has lakes of liquid methane and ethane.…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Saturn #Moons #Nasa #ScienceExplained #ScienceFacts",
+  "facebook": "On Saturn's Moon Titan, You Could Fly by Flapping Wings\n\nNASA: Titan's surface pressure is about 1.5 times Earth's and its gravity about 1.35 m/s² (about one seventh of Earth's 9.81), so a person with wings attached could fly; it is the only moon with a dense atmosphere and has lakes of liquid methane and ethane. NASA's Dragonfly rotorcraft is planned to launch in July 2028.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Saturn #Moons",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Space",
+    "#Saturn",
+    "#Moons"
+   ],
+   "instagram": [
+    "#Space",
+    "#Saturn",
+    "#Moons",
+    "#Nasa",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Space",
+    "#Saturn",
+    "#Moons"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "55 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "55 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "57 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

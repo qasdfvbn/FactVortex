@@ -1,0 +1,101 @@
+{
+ "id": "072-starfish-no-blood",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Starfish Have No Blood",
+  "description": "Sea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Starfish #SeaStar #Ocean #AnimalFacts\n\nSources:\nNOAA Ocean Service: Is a starfish a fish?\nSmithsonian Ocean: Sea Stars",
+  "tags": [
+   "starfish",
+   "sea star",
+   "ocean",
+   "animal facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Starfish Have No Blood 🤯\n\nSea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Starfish #SeaStar #Ocean #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Starfish Have No Blood\n\nSea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nHad you heard this before? Which starfish fact should we cover next?\n\n#Starfish #SeaStar #Ocean"
+ },
+ "optimized": {
+  "title": "Starfish Have No Blood",
+  "hook": "Starfish have no blood.",
+  "instagram": "Starfish Have No Blood 🤯\n\nSea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Starfish #SeaStar #Ocean #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Starfish Have No Blood\n\nSea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nHad you heard this before? Which starfish fact should we cover next?\n\n#Starfish #SeaStar #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Starfish",
+    "#SeaStar",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#Starfish",
+    "#SeaStar",
+    "#Ocean",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Starfish",
+    "#SeaStar",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Service: Is a starfish a fish?. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "22 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "22 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "24 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

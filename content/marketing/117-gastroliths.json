@@ -1,0 +1,100 @@
+{
+ "id": "117-gastroliths",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Some Dinosaurs Swallowed Stones",
+  "description": "Gastroliths have been found with the skeletons of some dinosaurs (e.g. Psittacosaurus, some sauropods and ornithomimosaurs). Modern birds such as chickens and ostriches use grit in the gizzard. Wings (2007) argued sauropod gastroliths were too few to act as a gizzard mill.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dinosaurs #Paleontology #Fossils #Birds\n\nSources:\nWings (2007) A review of gastrolith function with implications for fossil vertebrates, Acta Palaeontologica Polonica 52\nNatural History Museum: gastroliths",
+  "tags": [
+   "dinosaurs",
+   "paleontology",
+   "fossils",
+   "birds",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Some Dinosaurs Swallowed Stones 🤯\n\nGastroliths have been found with the skeletons of some dinosaurs (e.g. Psittacosaurus, some sauropods and ornithomimosaurs).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Birds #ScienceFacts #DidYouKnow",
+  "facebook": "Some Dinosaurs Swallowed Stones\n\nGastroliths have been found with the skeletons of some dinosaurs (e.g. Psittacosaurus, some sauropods and ornithomimosaurs). Modern birds such as chickens and ostriches use grit in the gizzard.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils"
+ },
+ "optimized": {
+  "title": "Some Dinosaurs Swallowed Stones",
+  "hook": "Some dinosaurs swallowed stones on purpose.",
+  "instagram": "Some Dinosaurs Swallowed Stones 🤯\n\nGastroliths have been found with the skeletons of some dinosaurs (e.g. Psittacosaurus, some sauropods and ornithomimosaurs).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Birds #ScienceFacts #DidYouKnow",
+  "facebook": "Some Dinosaurs Swallowed Stones\n\nGastroliths have been found with the skeletons of some dinosaurs (e.g. Psittacosaurus, some sauropods and ornithomimosaurs). Modern birds such as chickens and ostriches use grit in the gizzard.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils",
+    "#Birds"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Wings. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

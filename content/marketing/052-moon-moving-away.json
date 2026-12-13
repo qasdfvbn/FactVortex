@@ -1,0 +1,99 @@
+{
+ "id": "052-moon-moving-away",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Moon Is Moving Away",
+  "description": "The Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Moon #Moving #Away #ScienceFacts\n\nSources:\nNASA: Lunar Laser Ranging; Apollo retroreflectors",
+  "tags": [
+   "moon",
+   "moving",
+   "away",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Moon Is Moving Away 🤯\n\nThe Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Moon #Moving #Away #ScienceFacts #DidYouKnow",
+  "facebook": "The Moon Is Moving Away\n\nThe Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nHad you heard this before? Which moon fact should we cover next?\n\n#Moon #Moving #Away"
+ },
+ "optimized": {
+  "title": "The Moon Is Moving Away",
+  "hook": "The Moon is slowly moving away from Earth at about 3.8 centimeters every year.",
+  "instagram": "The Moon Is Moving Away 🤯\n\nThe Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Moon #Moving #Away #ScienceFacts #DidYouKnow",
+  "facebook": "The Moon Is Moving Away\n\nThe Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nHad you heard this before? Which moon fact should we cover next?\n\n#Moon #Moving #Away",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Moon",
+    "#Moving",
+    "#Away"
+   ],
+   "instagram": [
+    "#Moon",
+    "#Moving",
+    "#Away"
+   ],
+   "facebook": [
+    "#Moon",
+    "#Moving",
+    "#Away"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA: Lunar Laser Ranging; Apollo retroreflectors. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "23 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "23 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "25 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

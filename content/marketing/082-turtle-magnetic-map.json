@@ -1,0 +1,101 @@
+{
+ "id": "082-turtle-magnetic-map",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Sea Turtles Navigate With Earth's Magnetic Field",
+  "description": "Loggerhead sea turtles detect magnetic field intensity and inclination and use them to navigate; females return to nest near their natal beach. Brothers & Lohmann (Current Biology, 2015) linked nesting density shifts to changes in the magnetic field.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #SeaTurtle #Ocean #AnimalFacts #Navigation\n\nSources:\nBrothers & Lohmann (2015) Current Biology 25: 392-396\nLohmann et al. (2001) Nature 414: 166 (magnetic map in sea turtles)",
+  "tags": [
+   "sea turtle",
+   "ocean",
+   "animal facts",
+   "navigation",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Sea Turtles Navigate With Earth's Magnetic Field 🤯\n\nLoggerhead sea turtles detect magnetic field intensity and inclination and use them to navigate; females return to nest near their natal beach. Brothers & Lohmann (Current Biology, 2015) linked nesting density shifts to changes in the magnetic field.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SeaTurtle #Ocean #AnimalFacts #Navigation #ScienceFacts #DidYouKnow",
+  "facebook": "Sea Turtles Navigate With Earth's Magnetic Field\n\nLoggerhead sea turtles detect magnetic field intensity and inclination and use them to navigate; females return to nest near their natal beach. Brothers & Lohmann (Current Biology, 2015) linked nesting density shifts to changes in the magnetic field.\n\nHad you heard this before? Which sea turtle fact should we cover next?\n\n#SeaTurtle #Ocean #AnimalFacts"
+ },
+ "optimized": {
+  "title": "Sea Turtles Navigate With Earth's Magnetic Field",
+  "hook": "A baby sea turtle carries a map it has never seen.",
+  "instagram": "Sea Turtles Navigate With Earth's Magnetic Field 🤯\n\nLoggerhead sea turtles detect magnetic field intensity and inclination and use them to navigate; females return to nest near their natal beach. Brothers & Lohmann (Current Biology, 2015) linked nesting density shifts to changes in the magnetic field.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SeaTurtle #Ocean #AnimalFacts #Navigation #ScienceFacts #DidYouKnow",
+  "facebook": "Sea Turtles Navigate With Earth's Magnetic Field\n\nLoggerhead sea turtles detect magnetic field intensity and inclination and use them to navigate; females return to nest near their natal beach. Brothers & Lohmann (Current Biology, 2015) linked nesting density shifts to changes in the magnetic field.\n\nHad you heard this before? Which sea turtle fact should we cover next?\n\n#SeaTurtle #Ocean #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SeaTurtle",
+    "#Ocean",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#SeaTurtle",
+    "#Ocean",
+    "#AnimalFacts",
+    "#Navigation"
+   ],
+   "facebook": [
+    "#SeaTurtle",
+    "#Ocean",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Brothers & Lohmann. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "48 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "48 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "50 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

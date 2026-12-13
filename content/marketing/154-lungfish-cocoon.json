@@ -1,0 +1,100 @@
+{
+ "id": "154-lungfish-cocoon",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Fish That Survives Years Without Water",
+  "description": "African lungfish (Protopterus) aestivate in dried mud inside a mucus cocoon, breathing air through an opening, with greatly reduced metabolism; aestivation can last months to several years.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Survival #Adaptation #Fish #Animals\n\nSources:\nChew et al. (2004) African lungfish aestivation, Journal of Experimental Biology\nSmithsonian National Zoo: African lungfish",
+  "tags": [
+   "survival",
+   "adaptation",
+   "fish",
+   "animals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Fish That Survives Years Without Water 🤯\n\nAfrican lungfish (Protopterus) aestivate in dried mud inside a mucus cocoon, breathing air through an opening, with greatly reduced metabolism; aestivation can last months to several years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Adaptation #Fish #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "The Fish That Survives Years Without Water\n\nAfrican lungfish (Protopterus) aestivate in dried mud inside a mucus cocoon, breathing air through an opening, with greatly reduced metabolism; aestivation can last months to several years.\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Adaptation #Fish"
+ },
+ "optimized": {
+  "title": "The Fish That Survives Years Without Water",
+  "hook": "This fish can survive for years without water.",
+  "instagram": "The Fish That Survives Years Without Water 🤯\n\nAfrican lungfish (Protopterus) aestivate in dried mud inside a mucus cocoon, breathing air through an opening, with greatly reduced metabolism; aestivation can last months to several years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Adaptation #Fish #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "The Fish That Survives Years Without Water\n\nAfrican lungfish (Protopterus) aestivate in dried mud inside a mucus cocoon, breathing air through an opening, with greatly reduced metabolism; aestivation can last months to several years.\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Adaptation #Fish",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Survival",
+    "#Adaptation",
+    "#Fish"
+   ],
+   "instagram": [
+    "#Survival",
+    "#Adaptation",
+    "#Fish",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Survival",
+    "#Adaptation",
+    "#Fish"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Chew et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "42 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "42 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "44 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

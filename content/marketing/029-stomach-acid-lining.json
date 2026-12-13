@@ -1,0 +1,101 @@
+{
+ "id": "029-stomach-acid-lining",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Stomach Makes a New Lining Every Few Days",
+  "description": "Gastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #HumanBodyFacts #Stomach #Biology #HealthFacts\n\nSources:\nBritannica: Stomach\nCleveland Clinic: Stomach acid",
+  "tags": [
+   "human body facts",
+   "stomach",
+   "biology",
+   "health facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Your Stomach Makes a New Lining Every Few Days 🤯\n\nGastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBodyFacts #Stomach #Biology #HealthFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Your Stomach Makes a New Lining Every Few Days\n\nGastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBodyFacts #Stomach #Biology"
+ },
+ "optimized": {
+  "title": "Your Stomach Makes a New Lining Every Few Days",
+  "hook": "Your stomach acid is strong enough to dissolve some metals.",
+  "instagram": "Your Stomach Makes a New Lining Every Few Days 🤯\n\nGastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBodyFacts #Stomach #Biology #HealthFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Your Stomach Makes a New Lining Every Few Days\n\nGastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBodyFacts #Stomach #Biology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBodyFacts",
+    "#Stomach",
+    "#Biology"
+   ],
+   "instagram": [
+    "#HumanBodyFacts",
+    "#Stomach",
+    "#Biology",
+    "#HealthFacts"
+   ],
+   "facebook": [
+    "#HumanBodyFacts",
+    "#Stomach",
+    "#Biology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Britannica: Stomach. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "46 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "46 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "48 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

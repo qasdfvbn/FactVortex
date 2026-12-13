@@ -1,0 +1,98 @@
+{
+ "id": "151-super-glue",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Super Glue Was a Failed Invention",
+  "description": "Harry Coover discovered cyanoacrylates in 1942 while seeking clear plastics for gun sights and rejected them as too sticky; in 1951 a colleague's experiment glued expensive refractometer prisms together and Coover recognised an adhesive, sold from 1958. Cyanoacrylates polymerise with traces of water; medical versions close wounds.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Discovery #Chemistry #Inventions #ScienceFacts\n\nSources:\nSmithsonian Magazine / Lemelson-MIT: Harry Coover\nAmerican Chemical Society: cyanoacrylate chemistry",
+  "tags": [
+   "discovery",
+   "chemistry",
+   "inventions",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Super Glue Was a Failed Invention 🤯\n\nHarry Coover discovered cyanoacrylates in 1942 while seeking clear plastics for gun sights and rejected them as too sticky; in 1951 a colleague's experiment glued expensive refractometer prisms together and Coover recognised an adhesive, sold from 1958.…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Discovery #Chemistry #Inventions #ScienceFacts #DidYouKnow",
+  "facebook": "Super Glue Was a Failed Invention\n\nHarry Coover discovered cyanoacrylates in 1942 while seeking clear plastics for gun sights and rejected them as too sticky; in 1951 a colleague's experiment glued expensive refractometer prisms together and Coover recognised an adhesive, sold from 1958. Cyanoacrylates polymerise with traces of water; medical versions close wounds.\n\nHad you heard this before? Which discovery fact should we cover next?\n\n#Discovery #Chemistry #Inventions"
+ },
+ "optimized": {
+  "title": "Super Glue Was a Failed Invention",
+  "hook": "Super glue was discovered by accident, twice.",
+  "instagram": "Super Glue Was a Failed Invention 🤯\n\nHarry Coover discovered cyanoacrylates in 1942 while seeking clear plastics for gun sights and rejected them as too sticky; in 1951 a colleague's experiment glued expensive refractometer prisms together and Coover recognised an adhesive, sold from 1958.…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Discovery #Chemistry #Inventions #ScienceFacts #DidYouKnow",
+  "facebook": "Super Glue Was a Failed Invention\n\nHarry Coover discovered cyanoacrylates in 1942 while seeking clear plastics for gun sights and rejected them as too sticky; in 1951 a colleague's experiment glued expensive refractometer prisms together and Coover recognised an adhesive, sold from 1958. Cyanoacrylates polymerise with traces of water; medical versions close wounds.\n\nHad you heard this before? Which discovery fact should we cover next?\n\n#Discovery #Chemistry #Inventions",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Discovery",
+    "#Chemistry",
+    "#Inventions"
+   ],
+   "instagram": [
+    "#Discovery",
+    "#Chemistry",
+    "#Inventions"
+   ],
+   "facebook": [
+    "#Discovery",
+    "#Chemistry",
+    "#Inventions"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Smithsonian Magazine / Lemelson-MIT: Harry Coover. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "33 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "33 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "35 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,100 @@
+{
+ "id": "110-argentinosaurus",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "One of the Biggest Animals Ever to Walk the Earth",
+  "description": "Argentinosaurus huinculensis (Late Cretaceous, ~95 million years ago, Argentina) is known from a few vertebrae, ribs and limb bones; estimates put it at roughly 30-35 m and 65-75 tonnes. An African elephant weighs about 6-7 tonnes. One dorsal vertebra is about 1.6 m tall.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dinosaurs #Paleontology #Fossils #Prehistoric\n\nSources:\nBonaparte & Coria (1993) Ameghiniana 30\nNatural History Museum (London): Argentinosaurus\nCarballido et al. (2017) Proc. R. Soc. B 284",
+  "tags": [
+   "dinosaurs",
+   "paleontology",
+   "fossils",
+   "prehistoric",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "One of the Biggest Animals Ever to Walk the Earth 🤯\n\nArgentinosaurus huinculensis (Late Cretaceous, ~95 million years ago, Argentina) is known from a few vertebrae, ribs and limb bones; estimates put it at roughly 30-35 m and 65-75 tonnes. An African elephant weighs about 6-7 tonnes.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Prehistoric #ScienceFacts #DidYouKnow",
+  "facebook": "One of the Biggest Animals Ever to Walk the Earth\n\nArgentinosaurus huinculensis (Late Cretaceous, ~95 million years ago, Argentina) is known from a few vertebrae, ribs and limb bones; estimates put it at roughly 30-35 m and 65-75 tonnes. An African elephant weighs about 6-7 tonnes. One dorsal vertebra is about 1.6 m tall.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils"
+ },
+ "optimized": {
+  "title": "One of the Biggest Animals Ever to Walk the Earth",
+  "hook": "This dinosaur may have weighed as much as ten elephants.",
+  "instagram": "One of the Biggest Animals Ever to Walk the Earth 🤯\n\nArgentinosaurus huinculensis (Late Cretaceous, ~95 million years ago, Argentina) is known from a few vertebrae, ribs and limb bones; estimates put it at roughly 30-35 m and 65-75 tonnes. An African elephant weighs about 6-7 tonnes.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dinosaurs #Paleontology #Fossils #Prehistoric #ScienceFacts #DidYouKnow",
+  "facebook": "One of the Biggest Animals Ever to Walk the Earth\n\nArgentinosaurus huinculensis (Late Cretaceous, ~95 million years ago, Argentina) is known from a few vertebrae, ribs and limb bones; estimates put it at roughly 30-35 m and 65-75 tonnes. An African elephant weighs about 6-7 tonnes. One dorsal vertebra is about 1.6 m tall.\n\nHad you heard this before? Which dinosaurs fact should we cover next?\n\n#Dinosaurs #Paleontology #Fossils",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ],
+   "instagram": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils",
+    "#Prehistoric"
+   ],
+   "facebook": [
+    "#Dinosaurs",
+    "#Paleontology",
+    "#Fossils"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Bonaparte & Coria. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "49 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "49 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "51 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

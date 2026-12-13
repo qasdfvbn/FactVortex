@@ -1,0 +1,108 @@
+{
+ "id": "d16-2-fact-strange-science",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Hair Ice Puzzled Scientists for a Century",
+  "description": "Hair ice puzzled scientists for a century. Here is what scientists found.\n\nIn 2015, researchers proved him right.\n\n#HairIce #StrangeScience #NaturalPhenomena #Petrichor #Documentary #FactVortex #Shorts\n\nSources:\nBear & Thomas (1964) Nature of argillaceous odour, Nature 201; Joung & Buie (2015) Aerosol generation by raindrop impact on soil, Nature Communications 6\nBecher et al. (2020) Developmentally regulated volatiles geosmin and 2-methylisoborneol attract a soil arthropod to Streptomyces bacteria, Nature Microbiology 5\nMartini & Haddock (2017) Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait, Scientific Reports 7\nU.S. National Park Service: Synchronous fireflies, Great Smoky Mountains National Park (nps.gov/grsm)\nBallerini et al. (2008) Interaction ruling animal collective behavior depends on topological rather than metric distance, PNAS 105; Cavagna et al. (2010) Scale-free correlations in starling flocks, PNAS 107\nAndreotti (2004) The song of dunes as a wave-particle mode locking, Physical Review Letters 93; Vriend et al. (2007) Solving the mystery of booming sand dunes, Geophysical Research Letters 34",
+  "tags": [
+   "hair ice",
+   "strange science",
+   "natural phenomena",
+   "petrichor",
+   "bioluminescence",
+   "fireflies",
+   "murmuration",
+   "singing sand dunes",
+   "sailing stones",
+   "blood falls",
+   "lake natron",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Hair Ice Puzzled Scientists for a Century 🤯\n\nHair ice puzzled scientists for a century. Here is what scientists found.\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#HairIce #StrangeScience #NaturalPhenomena #Petrichor #Bioluminescence #Fireflies",
+  "facebook": "Hair Ice Puzzled Scientists for a Century\n\nHair ice puzzled scientists for a century. Here is what scientists found.\n\n#HairIce #StrangeScience #NaturalPhenomena\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Hair Ice Puzzled Scientists for a Century",
+  "hook": "Hair ice puzzled scientists for a century.",
+  "instagram": "Hair Ice Puzzled Scientists for a Century 🤯\n\nHair ice puzzled scientists for a century. Here is what scientists found.\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#HairIce #StrangeScience #NaturalPhenomena #Petrichor #Bioluminescence #Fireflies",
+  "facebook": "Hair Ice Puzzled Scientists for a Century\n\nHair ice puzzled scientists for a century. Here is what scientists found.\n\n#HairIce #StrangeScience #NaturalPhenomena\n\n🎬 Watch the full documentary “Strange Science” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HairIce",
+    "#StrangeScience",
+    "#NaturalPhenomena"
+   ],
+   "instagram": [
+    "#HairIce",
+    "#StrangeScience",
+    "#NaturalPhenomena",
+    "#Petrichor",
+    "#Bioluminescence"
+   ],
+   "facebook": [
+    "#HairIce",
+    "#StrangeScience",
+    "#NaturalPhenomena"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Bear & Thomas. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "41 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "41 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "43 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

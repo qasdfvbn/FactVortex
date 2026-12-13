@@ -1,0 +1,100 @@
+{
+ "id": "145-open-label-placebo",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Placebos Can Work Even When You Know",
+  "description": "Kaptchuk et al. (2010) gave patients with irritable bowel syndrome 'open-label' placebo pills, told they were inert; they reported greater symptom improvement than a no-treatment group. Later trials found similar effects for some conditions; mechanisms remain under study.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Mystery #HumanBody #Health #Brain\n\nSources:\nKaptchuk et al. (2010) Placebos without deception: a randomized controlled trial in irritable bowel syndrome, PLoS ONE 5\nvon Wernsdorff et al. (2021) Effects of open-label placebos in clinical trials, Scientific Reports 11",
+  "tags": [
+   "mystery",
+   "human body",
+   "health",
+   "brain",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Placebos Can Work Even When You Know 🤯\n\nKaptchuk et al. (2010) gave patients with irritable bowel syndrome 'open-label' placebo pills, told they were inert; they reported greater symptom improvement than a no-treatment group.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Mystery #HumanBody #Health #Brain #ScienceFacts #DidYouKnow",
+  "facebook": "Placebos Can Work Even When You Know\n\nKaptchuk et al. (2010) gave patients with irritable bowel syndrome 'open-label' placebo pills, told they were inert; they reported greater symptom improvement than a no-treatment group. Later trials found similar effects for some conditions; mechanisms remain under study.\n\nHad you heard this before? Which mystery fact should we cover next?\n\n#Mystery #HumanBody #Health"
+ },
+ "optimized": {
+  "title": "Placebos Can Work Even When You Know",
+  "hook": "Sugar pills can help, even when patients know they're sugar pills.",
+  "instagram": "Placebos Can Work Even When You Know 🤯\n\nKaptchuk et al. (2010) gave patients with irritable bowel syndrome 'open-label' placebo pills, told they were inert; they reported greater symptom improvement than a no-treatment group.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Mystery #HumanBody #Health #Brain #ScienceFacts #DidYouKnow",
+  "facebook": "Placebos Can Work Even When You Know\n\nKaptchuk et al. (2010) gave patients with irritable bowel syndrome 'open-label' placebo pills, told they were inert; they reported greater symptom improvement than a no-treatment group. Later trials found similar effects for some conditions; mechanisms remain under study.\n\nHad you heard this before? Which mystery fact should we cover next?\n\n#Mystery #HumanBody #Health",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Mystery",
+    "#HumanBody",
+    "#Health"
+   ],
+   "instagram": [
+    "#Mystery",
+    "#HumanBody",
+    "#Health",
+    "#Brain"
+   ],
+   "facebook": [
+    "#Mystery",
+    "#HumanBody",
+    "#Health"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Kaptchuk et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "36 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "36 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "38 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

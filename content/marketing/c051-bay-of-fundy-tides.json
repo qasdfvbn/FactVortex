@@ -1,0 +1,101 @@
+{
+ "id": "c051-bay-of-fundy-tides",
+ "format": "creative",
+ "style": "chalkboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres",
+  "description": "NOAA: the Moon's gravity raises two tidal bulges that Earth rotates through; the Sun's tide-generating force is about 46 percent of the Moon's; spring tides occur at new and full Moon. Fisheries and Oceans Canada / NOAA: the Bay of Fundy has the highest tides in the world, up to 16 m, amplified by resonance of the bay; many coasts have ranges of about 1 to 2 m.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Ocean #Tides #Moon #Sea\n\nSources:\nNOAA Tides and Currents, Tides and water levels tutorial (Sun 46 percent)\nNOAA Ocean Service, Where is the highest tide? (Bay of Fundy, about 16 m)",
+  "tags": [
+   "ocean",
+   "tides",
+   "moon",
+   "sea",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres 🤯\n\nNOAA: the Moon's gravity raises two tidal bulges that Earth rotates through; the Sun's tide-generating force is about 46 percent of the Moon's; spring tides occur at new and full Moon. Fisheries and Oceans Canada / NOAA: the Bay of Fundy has the highest tides…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Tides #Moon #Sea #ScienceExplained #ScienceFacts",
+  "facebook": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres\n\nNOAA: the Moon's gravity raises two tidal bulges that Earth rotates through; the Sun's tide-generating force is about 46 percent of the Moon's; spring tides occur at new and full Moon. Fisheries and Oceans Canada / NOAA: the Bay of Fundy has the highest tides in the world, up to 16 m, amplified by resonance of the bay; many coasts have ranges of about 1 to 2 m.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Tides #Moon"
+ },
+ "optimized": {
+  "title": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres",
+  "hook": "Tides in the Bay of Fundy rise up to 16 metres.",
+  "instagram": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres 🤯\n\nNOAA: the Moon's gravity raises two tidal bulges that Earth rotates through; the Sun's tide-generating force is about 46 percent of the Moon's; spring tides occur at new and full Moon. Fisheries and Oceans Canada / NOAA: the Bay of Fundy has the highest tides…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Ocean #Tides #Moon #Sea #ScienceExplained #ScienceFacts",
+  "facebook": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres\n\nNOAA: the Moon's gravity raises two tidal bulges that Earth rotates through; the Sun's tide-generating force is about 46 percent of the Moon's; spring tides occur at new and full Moon. Fisheries and Oceans Canada / NOAA: the Bay of Fundy has the highest tides in the world, up to 16 m, amplified by resonance of the bay; many coasts have ranges of about 1 to 2 m.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#Ocean #Tides #Moon",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Ocean",
+    "#Tides",
+    "#Moon"
+   ],
+   "instagram": [
+    "#Ocean",
+    "#Tides",
+    "#Moon",
+    "#Sea",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Ocean",
+    "#Tides",
+    "#Moon"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Tides and Currents. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "51 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "51 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "53 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

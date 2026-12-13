@@ -1,0 +1,101 @@
+{
+ "id": "041-axolotl-regeneration",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Axolotls Can Regrow Body Parts",
+  "description": "Imagine losing an arm and growing it back.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Axolotls #Regrow #Body #Parts\n\nSources:\nNational Institutes of Health: axolotl limb regeneration research",
+  "tags": [
+   "axolotls",
+   "regrow",
+   "body",
+   "parts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Axolotls Can Regrow Body Parts 🤯\n\nImagine losing an arm and growing it back.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Axolotls #Regrow #Body #Parts #ScienceFacts #DidYouKnow",
+  "facebook": "Axolotls Can Regrow Body Parts\n\nImagine losing an arm and growing it back.\n\nHad you heard this before? Which axolotls fact should we cover next?\n\n#Axolotls #Regrow #Body"
+ },
+ "optimized": {
+  "title": "Axolotls Can Regrow Body Parts",
+  "hook": "Imagine losing an arm and growing it back.",
+  "instagram": "Axolotls Can Regrow Body Parts 🤯\n\nImagine losing an arm and growing it back.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Axolotls #Regrow #Body #Parts #ScienceFacts #DidYouKnow",
+  "facebook": "Axolotls Can Regrow Body Parts\n\nImagine losing an arm and growing it back.\n\nHad you heard this before? Which axolotls fact should we cover next?\n\n#Axolotls #Regrow #Body",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Axolotls",
+    "#Regrow",
+    "#Body"
+   ],
+   "instagram": [
+    "#Axolotls",
+    "#Regrow",
+    "#Body",
+    "#Parts"
+   ],
+   "facebook": [
+    "#Axolotls",
+    "#Regrow",
+    "#Body"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: National Institutes of Health: axolotl limb regeneration research. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "30 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "30 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "32 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

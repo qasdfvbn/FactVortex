@@ -1,0 +1,101 @@
+{
+ "id": "171-antarctica-desert",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Largest Desert on Earth Is Covered in Ice",
+  "description": "Deserts are defined by low precipitation. Antarctica (~14 million km²) receives on average about 166 mm of water-equivalent a year and far less in its interior, making it the largest desert; the McMurdo Dry Valleys are among the driest places on Earth.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #ExtremeNature #Antarctica #Earth #Geology\n\nSources:\nBritish Antarctic Survey: Antarctic climate\nNASA Earth Observatory: McMurdo Dry Valleys\nNational Geographic: Desert definition",
+  "tags": [
+   "extreme nature",
+   "antarctica",
+   "earth",
+   "geology",
+   "weather",
+   "shorts"
+  ],
+  "instagram": "The Largest Desert on Earth Is Covered in Ice 🤯\n\nDeserts are defined by low precipitation. Antarctica (~14 million km²) receives on average about 166 mm of water-equivalent a year and far less in its interior, making it the largest desert; the McMurdo Dry Valleys are among the driest places on Earth.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ExtremeNature #Antarctica #Earth #Geology #Weather #ScienceFacts",
+  "facebook": "The Largest Desert on Earth Is Covered in Ice\n\nDeserts are defined by low precipitation. Antarctica (~14 million km²) receives on average about 166 mm of water-equivalent a year and far less in its interior, making it the largest desert; the McMurdo Dry Valleys are among the driest places on Earth.\n\nHad you heard this before? Which extreme nature fact should we cover next?\n\n#ExtremeNature #Antarctica #Earth"
+ },
+ "optimized": {
+  "title": "The Largest Desert on Earth Is Covered in Ice",
+  "hook": "The largest desert on Earth is not the Sahara. It is Antarctica.",
+  "instagram": "The Largest Desert on Earth Is Covered in Ice 🤯\n\nDeserts are defined by low precipitation. Antarctica (~14 million km²) receives on average about 166 mm of water-equivalent a year and far less in its interior, making it the largest desert; the McMurdo Dry Valleys are among the driest places on Earth.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ExtremeNature #Antarctica #Earth #Geology #Weather #ScienceFacts",
+  "facebook": "The Largest Desert on Earth Is Covered in Ice\n\nDeserts are defined by low precipitation. Antarctica (~14 million km²) receives on average about 166 mm of water-equivalent a year and far less in its interior, making it the largest desert; the McMurdo Dry Valleys are among the driest places on Earth.\n\nHad you heard this before? Which extreme nature fact should we cover next?\n\n#ExtremeNature #Antarctica #Earth",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#ExtremeNature",
+    "#Antarctica",
+    "#Earth"
+   ],
+   "instagram": [
+    "#ExtremeNature",
+    "#Antarctica",
+    "#Earth",
+    "#Geology",
+    "#Weather"
+   ],
+   "facebook": [
+    "#ExtremeNature",
+    "#Antarctica",
+    "#Earth"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: British Antarctic Survey: Antarctic climate. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "45 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "45 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "47 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

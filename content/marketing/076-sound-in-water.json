@@ -1,0 +1,101 @@
+{
+ "id": "076-sound-in-water",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Sound Travels 4 Times Faster in Water",
+  "description": "Sound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Sound #Physics #Ocean #Whales\n\nSources:\nNOAA Ocean Explorer: How does sound travel in the ocean?\nDiscovery of Sound in the Sea (University of Rhode Island)",
+  "tags": [
+   "sound",
+   "physics",
+   "ocean",
+   "whales",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Sound Travels 4 Times Faster in Water 🤯\n\nSound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Sound #Physics #Ocean #Whales #ScienceFacts #DidYouKnow",
+  "facebook": "Sound Travels 4 Times Faster in Water\n\nSound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nHad you heard this before? Which sound fact should we cover next?\n\n#Sound #Physics #Ocean"
+ },
+ "optimized": {
+  "title": "Sound Travels 4 Times Faster in Water",
+  "hook": "Sound travels more than four times faster in water than in air.",
+  "instagram": "Sound Travels 4 Times Faster in Water 🤯\n\nSound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Sound #Physics #Ocean #Whales #ScienceFacts #DidYouKnow",
+  "facebook": "Sound Travels 4 Times Faster in Water\n\nSound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nHad you heard this before? Which sound fact should we cover next?\n\n#Sound #Physics #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Sound",
+    "#Physics",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#Sound",
+    "#Physics",
+    "#Ocean",
+    "#Whales"
+   ],
+   "facebook": [
+    "#Sound",
+    "#Physics",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NOAA Ocean Explorer: How does sound travel in the ocean?. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

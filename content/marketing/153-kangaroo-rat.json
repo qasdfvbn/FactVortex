@@ -1,0 +1,100 @@
+{
+ "id": "153-kangaroo-rat",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Kangaroo Rats Can Live Without Drinking Water",
+  "description": "Merriam's and other kangaroo rats (Dipodomys) can survive on dry seeds without free water, relying on metabolic water, highly concentrating kidneys and humid burrows (Schmidt-Nielsen). They can leap up to ~2 m, which helps evade rattlesnakes (Freymiller et al. 2017).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Survival #Adaptation #Animals #Desert\n\nSources:\nSchmidt-Nielsen & Schmidt-Nielsen (1951) Water metabolism of desert mammals, Physiological Reviews 32\nFreymiller et al. (2017) Biological Journal of the Linnean Society 122",
+  "tags": [
+   "survival",
+   "adaptation",
+   "animals",
+   "desert",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Kangaroo Rats Can Live Without Drinking Water 🤯\n\nMerriam's and other kangaroo rats (Dipodomys) can survive on dry seeds without free water, relying on metabolic water, highly concentrating kidneys and humid burrows (Schmidt-Nielsen). They can leap up to ~2 m, which helps evade rattlesnakes (Freymiller et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Adaptation #Animals #Desert #ScienceFacts #DidYouKnow",
+  "facebook": "Kangaroo Rats Can Live Without Drinking Water\n\nMerriam's and other kangaroo rats (Dipodomys) can survive on dry seeds without free water, relying on metabolic water, highly concentrating kidneys and humid burrows (Schmidt-Nielsen). They can leap up to ~2 m, which helps evade rattlesnakes (Freymiller et al. 2017).\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Adaptation #Animals"
+ },
+ "optimized": {
+  "title": "Kangaroo Rats Can Live Without Drinking Water",
+  "hook": "This desert animal can live its whole life without drinking water.",
+  "instagram": "Kangaroo Rats Can Live Without Drinking Water 🤯\n\nMerriam's and other kangaroo rats (Dipodomys) can survive on dry seeds without free water, relying on metabolic water, highly concentrating kidneys and humid burrows (Schmidt-Nielsen). They can leap up to ~2 m, which helps evade rattlesnakes (Freymiller et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Survival #Adaptation #Animals #Desert #ScienceFacts #DidYouKnow",
+  "facebook": "Kangaroo Rats Can Live Without Drinking Water\n\nMerriam's and other kangaroo rats (Dipodomys) can survive on dry seeds without free water, relying on metabolic water, highly concentrating kidneys and humid burrows (Schmidt-Nielsen). They can leap up to ~2 m, which helps evade rattlesnakes (Freymiller et al. 2017).\n\nHad you heard this before? Which survival fact should we cover next?\n\n#Survival #Adaptation #Animals",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Survival",
+    "#Adaptation",
+    "#Animals"
+   ],
+   "instagram": [
+    "#Survival",
+    "#Adaptation",
+    "#Animals",
+    "#Desert"
+   ],
+   "facebook": [
+    "#Survival",
+    "#Adaptation",
+    "#Animals"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Schmidt-Nielsen & Schmidt-Nielsen. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "45 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "45 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "47 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

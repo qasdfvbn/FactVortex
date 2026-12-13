@@ -1,0 +1,102 @@
+{
+ "id": "103-iss-16-sunrises",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Astronauts See 16 Sunrises Every Day",
+  "description": "NASA: the ISS orbits Earth about every 90 minutes at roughly 28,000 km/h (17,500 mph), so crews see about 16 sunrises and 16 sunsets per day. The station runs on Coordinated Universal Time (GMT).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #SpaceStation #Iss #Astronauts #Space\n\nSources:\nNASA: International Space Station facts and figures (nasa.gov)\nNASA: A day in the life aboard the International Space Station",
+  "tags": [
+   "space station",
+   "iss",
+   "astronauts",
+   "space",
+   "nasa",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Astronauts See 16 Sunrises Every Day 🤯\n\nNASA: the ISS orbits Earth about every 90 minutes at roughly 28,000 km/h (17,500 mph), so crews see about 16 sunrises and 16 sunsets per day. The station runs on Coordinated Universal Time (GMT).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SpaceStation #Iss #Astronauts #Space #Nasa #ScienceFacts",
+  "facebook": "Astronauts See 16 Sunrises Every Day\n\nNASA: the ISS orbits Earth about every 90 minutes at roughly 28,000 km/h (17,500 mph), so crews see about 16 sunrises and 16 sunsets per day. The station runs on Coordinated Universal Time (GMT).\n\nHad you heard this before? Which space station fact should we cover next?\n\n#SpaceStation #Iss #Astronauts"
+ },
+ "optimized": {
+  "title": "Astronauts See 16 Sunrises Every Day",
+  "hook": "Astronauts on the International Space Station see about sixteen sunrises every day.",
+  "instagram": "Astronauts See 16 Sunrises Every Day 🤯\n\nNASA: the ISS orbits Earth about every 90 minutes at roughly 28,000 km/h (17,500 mph), so crews see about 16 sunrises and 16 sunsets per day. The station runs on Coordinated Universal Time (GMT).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#SpaceStation #Iss #Astronauts #Space #Nasa #ScienceFacts",
+  "facebook": "Astronauts See 16 Sunrises Every Day\n\nNASA: the ISS orbits Earth about every 90 minutes at roughly 28,000 km/h (17,500 mph), so crews see about 16 sunrises and 16 sunsets per day. The station runs on Coordinated Universal Time (GMT).\n\nHad you heard this before? Which space station fact should we cover next?\n\n#SpaceStation #Iss #Astronauts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SpaceStation",
+    "#Iss",
+    "#Astronauts"
+   ],
+   "instagram": [
+    "#SpaceStation",
+    "#Iss",
+    "#Astronauts",
+    "#Space",
+    "#Nasa"
+   ],
+   "facebook": [
+    "#SpaceStation",
+    "#Iss",
+    "#Astronauts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA: International Space Station facts and figures. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "36 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "36 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "38 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,101 @@
+{
+ "id": "083-arctic-tern-migration",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Bird That Flies to the Moon and Back",
+  "description": "Geolocator tracking (Egevang et al., PNAS 2010) measured Arctic tern round-trip migrations averaging about 70,900 km per year, following an S-shaped route with prevailing winds; over a ~30-year lifespan that is roughly 2.4 million km, about three Moon round trips (384,400 km each way). Arctic terns weigh about 86-127 grams (about 100 grams on average).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #ArcticTern #BirdFacts #Migration #AnimalFacts\n\nSources:\nEgevang et al. (2010) PNAS 107: 2078-2081\nCornell Lab of Ornithology: Arctic Tern",
+  "tags": [
+   "arctic tern",
+   "bird facts",
+   "migration",
+   "animal facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Bird That Flies to the Moon and Back 🤯\n\nGeolocator tracking (Egevang et al., PNAS 2010) measured Arctic tern round-trip migrations averaging about 70,900 km per year, following an S-shaped route with prevailing winds; over a ~30-year lifespan that is roughly 2.4 million km, about three Moon round…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ArcticTern #BirdFacts #Migration #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "The Bird That Flies to the Moon and Back\n\nGeolocator tracking (Egevang et al., PNAS 2010) measured Arctic tern round-trip migrations averaging about 70,900 km per year, following an S-shaped route with prevailing winds; over a ~30-year lifespan that is roughly 2.4 million km, about three Moon round trips (384,400 km each way). Arctic terns weigh about 86-127 grams (about 100 grams on average).\n\nHad you heard this before? Which arctic tern fact should we cover next?\n\n#ArcticTern #BirdFacts #Migration"
+ },
+ "optimized": {
+  "title": "This small bird flies about 70,900 kilometres a year",
+  "hook": "This small bird flies about 70,900 kilometres a year.",
+  "instagram": "This small bird flies about 70,900 kilometres a year 🤯\n\nGeolocator tracking (Egevang et al., PNAS 2010) measured Arctic tern round-trip migrations averaging about 70,900 km per year, following an S-shaped route with prevailing winds; over a ~30-year lifespan that is roughly 2.4 million km, about three Moon round…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ArcticTern #BirdFacts #Migration #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "This small bird flies about 70,900 kilometres a year\n\nGeolocator tracking (Egevang et al., PNAS 2010) measured Arctic tern round-trip migrations averaging about 70,900 km per year, following an S-shaped route with prevailing winds; over a ~30-year lifespan that is roughly 2.4 million km, about three Moon round trips (384,400 km each way). Arctic terns weigh about 86-127 grams (about 100 grams on average).\n\nHad you heard this before? Which arctic tern fact should we cover next?\n\n#ArcticTern #BirdFacts #Migration",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#ArcticTern",
+    "#BirdFacts",
+    "#Migration"
+   ],
+   "instagram": [
+    "#ArcticTern",
+    "#BirdFacts",
+    "#Migration",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#ArcticTern",
+    "#BirdFacts",
+    "#Migration"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: Egevang et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "52 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "52 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "54 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

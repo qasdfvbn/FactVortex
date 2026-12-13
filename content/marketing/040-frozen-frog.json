@@ -1,0 +1,101 @@
+{
+ "id": "040-frozen-frog",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Frog That Freezes Solid",
+  "description": "During winter, a wood frog can survive with much of the water in its body frozen.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Frog #That #Freezes #Solid\n\nSources:\nNational Park Service: Wood Frog (Denali)",
+  "tags": [
+   "frog",
+   "that",
+   "freezes",
+   "solid",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Frog That Freezes Solid 🤯\n\nDuring winter, a wood frog can survive with much of the water in its body frozen.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Frog #That #Freezes #Solid #ScienceFacts #DidYouKnow",
+  "facebook": "The Frog That Freezes Solid\n\nDuring winter, a wood frog can survive with much of the water in its body frozen.\n\nHad you heard this before? Which frog fact should we cover next?\n\n#Frog #That #Freezes"
+ },
+ "optimized": {
+  "title": "The Frog That Freezes Solid",
+  "hook": "During winter, a wood frog can survive with much of the water in its body frozen.",
+  "instagram": "The Frog That Freezes Solid 🤯\n\nDuring winter, a wood frog can survive with much of the water in its body frozen.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Frog #That #Freezes #Solid #ScienceFacts #DidYouKnow",
+  "facebook": "The Frog That Freezes Solid\n\nDuring winter, a wood frog can survive with much of the water in its body frozen.\n\nHad you heard this before? Which frog fact should we cover next?\n\n#Frog #That #Freezes",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Frog",
+    "#That",
+    "#Freezes"
+   ],
+   "instagram": [
+    "#Frog",
+    "#That",
+    "#Freezes",
+    "#Solid"
+   ],
+   "facebook": [
+    "#Frog",
+    "#That",
+    "#Freezes"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: National Park Service: Wood Frog. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "27 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "27 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "29 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

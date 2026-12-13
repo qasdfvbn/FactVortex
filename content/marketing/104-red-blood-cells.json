@@ -1,0 +1,101 @@
+{
+ "id": "104-red-blood-cells",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Your Body Makes Millions of Blood Cells Every Second",
+  "description": "Adults produce roughly 2-2.5 million red blood cells per second (about 200 billion per day) in red bone marrow, mainly in flat bones such as the pelvis, vertebrae, ribs and skull. Red blood cells live about 120 days, have no nucleus and are removed by macrophages in the spleen and liver; estimates suggest a cell completes around 150,000-170,000 circuits.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #HumanBody #Blood #Biology #Health\n\nSources:\nSender, Fuchs & Milo (2016) Revised estimates for the number of human and bacteria cells in the body, PLoS Biology 14\nHiggins (2015) Red blood cell population dynamics, Clinics in Laboratory Medicine 35\nEncyclopaedia Britannica: Red blood cell",
+  "tags": [
+   "human body",
+   "blood",
+   "biology",
+   "health",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Your Body Makes Millions of Blood Cells Every Second 🤯\n\nAdults produce roughly 2-2.5 million red blood cells per second (about 200 billion per day) in red bone marrow, mainly in flat bones such as the pelvis, vertebrae, ribs and skull. Red blood cells live about 120 days, have no nucleus and are removed by…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Blood #Biology #Health #ScienceFacts #DidYouKnow",
+  "facebook": "Your Body Makes Millions of Blood Cells Every Second\n\nAdults produce roughly 2-2.5 million red blood cells per second (about 200 billion per day) in red bone marrow, mainly in flat bones such as the pelvis, vertebrae, ribs and skull. Red blood cells live about 120 days, have no nucleus and are removed by macrophages in the spleen and liver; estimates suggest a cell completes around 150,000-170,000 circuits.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Blood #Biology"
+ },
+ "optimized": {
+  "title": "Your Body Makes Millions of Blood Cells Every Second",
+  "hook": "Your body makes over two million new red blood cells every second.",
+  "instagram": "Your Body Makes Millions of Blood Cells Every Second 🤯\n\nAdults produce roughly 2-2.5 million red blood cells per second (about 200 billion per day) in red bone marrow, mainly in flat bones such as the pelvis, vertebrae, ribs and skull. Red blood cells live about 120 days, have no nucleus and are removed by…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Blood #Biology #Health #ScienceFacts #DidYouKnow",
+  "facebook": "Your Body Makes Millions of Blood Cells Every Second\n\nAdults produce roughly 2-2.5 million red blood cells per second (about 200 billion per day) in red bone marrow, mainly in flat bones such as the pelvis, vertebrae, ribs and skull. Red blood cells live about 120 days, have no nucleus and are removed by macrophages in the spleen and liver; estimates suggest a cell completes around 150,000-170,000 circuits.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Blood #Biology",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Blood",
+    "#Biology"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Blood",
+    "#Biology",
+    "#Health"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Blood",
+    "#Biology"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Sender. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "52 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "52 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "54 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

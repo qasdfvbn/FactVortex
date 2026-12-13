@@ -28,11 +28,11 @@ VIDEO_FIELDS = ("id", "beats", "media", "thumbnail_text", "shots", "ambience", "
                 "series_style", "style")
 FILES = {
     "short": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "qc.json", "voice.engine",
-              "voice.words.json", "script.used.json", "photos/credits.json"],
+              "voice.words.json", "script.used.json", "photos/credits.json", "cover.png", "cover.json"],
     "creative": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "qc.json", "voice.engine",
-                 "voice.words.json", "script.used.json", "photos/credits.json"],
+                 "voice.words.json", "script.used.json", "photos/credits.json", "cover.png", "cover.json"],
     "doc-short": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "qc.json", "voice.engine",
-                  "voice.words.json", "script.used.json", "photos/credits.json"],
+                  "voice.words.json", "script.used.json", "photos/credits.json", "cover.png", "cover.json"],
     "documentary": ["video.mp4", "thumbnail.png", "meta.json", "qc.md", "manifest.json", "credits.json",
                     "chapters.txt"],
 }

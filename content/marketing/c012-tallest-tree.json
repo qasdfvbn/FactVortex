@@ -1,0 +1,101 @@
+{
+ "id": "c012-tallest-tree",
+ "format": "creative",
+ "style": "investigation",
+ "pattern_ids": [],
+ "original": {
+  "title": "The Tallest Known Tree Is Taller Than the Statue of Liberty",
+  "description": "Hyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m. Koch et al. (2004, Nature) estimated the maximum tree height at about 122 to 130 m, limited by lifting water against gravity and friction.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Trees #Nature #Plants #Discovery\n\nSources:\nKoch G. W. et al. (2004), The limits to tree height, Nature 428\nSave the Redwoods League, Hyperion (115.6 m, 2006)\nNational Park Service, Statue of Liberty statistics (93 m with pedestal)",
+  "tags": [
+   "trees",
+   "nature",
+   "plants",
+   "discovery",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "The Tallest Known Tree Is Taller Than the Statue of Liberty 🤯\n\nHyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Trees #Nature #Plants #Discovery #ScienceExplained #ScienceFacts",
+  "facebook": "The Tallest Known Tree Is Taller Than the Statue of Liberty\n\nHyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m. Koch et al.\n\nHad you heard this before? Which trees fact should we cover next?\n\n#Trees #Nature #Plants"
+ },
+ "optimized": {
+  "title": "The Tallest Known Tree Is Taller Than the Statue of Liberty",
+  "hook": "The tallest known living tree is taller than the Statue of Liberty.",
+  "instagram": "The Tallest Known Tree Is Taller Than the Statue of Liberty 🤯\n\nHyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Trees #Nature #Plants #Discovery #ScienceExplained #ScienceFacts",
+  "facebook": "The Tallest Known Tree Is Taller Than the Statue of Liberty\n\nHyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m. Koch et al.\n\nHad you heard this before? Which trees fact should we cover next?\n\n#Trees #Nature #Plants",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Trees",
+    "#Nature",
+    "#Plants"
+   ],
+   "instagram": [
+    "#Trees",
+    "#Nature",
+    "#Plants",
+    "#Discovery",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Trees",
+    "#Nature",
+    "#Plants"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Koch G. W. et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "59 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "59 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "61 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

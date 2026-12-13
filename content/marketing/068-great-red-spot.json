@@ -1,0 +1,101 @@
+{
+ "id": "068-great-red-spot",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Storm Bigger Than Earth",
+  "description": "Jupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Jupiter #SpaceFacts #Planets #Storm\n\nSources:\nNASA Science: Jupiter's Great Red Spot",
+  "tags": [
+   "jupiter",
+   "space facts",
+   "planets",
+   "storm",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "A Storm Bigger Than Earth 🤯\n\nJupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Jupiter #SpaceFacts #Planets #Storm #ScienceFacts #DidYouKnow",
+  "facebook": "A Storm Bigger Than Earth\n\nJupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nHad you heard this before? Which jupiter fact should we cover next?\n\n#Jupiter #SpaceFacts #Planets"
+ },
+ "optimized": {
+  "title": "A Storm Bigger Than Earth",
+  "hook": "Jupiter has a storm bigger than the whole Earth.",
+  "instagram": "A Storm Bigger Than Earth 🤯\n\nJupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Jupiter #SpaceFacts #Planets #Storm #ScienceFacts #DidYouKnow",
+  "facebook": "A Storm Bigger Than Earth\n\nJupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nHad you heard this before? Which jupiter fact should we cover next?\n\n#Jupiter #SpaceFacts #Planets",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Jupiter",
+    "#SpaceFacts",
+    "#Planets"
+   ],
+   "instagram": [
+    "#Jupiter",
+    "#SpaceFacts",
+    "#Planets",
+    "#Storm"
+   ],
+   "facebook": [
+    "#Jupiter",
+    "#SpaceFacts",
+    "#Planets"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Science: Jupiter's Great Red Spot. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "25 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "25 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "27 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

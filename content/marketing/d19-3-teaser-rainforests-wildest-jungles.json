@@ -1,0 +1,108 @@
+{
+ "id": "d19-3-teaser-rainforests-wildest-jungles",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Rainforest | Documentary Teaser",
+  "description": "Rivers that flow through the sky, frogs carrying some of the strongest poisons in nature, ants that have farmed for millions of years and an eagle with talons as long as a bear's claws.\n\nScientists estimate that the Amazon rainforest releases around twenty billion tonnes of water into the air every day.\n\n#Rainforest #AmazonRainforest #PoisonDartFrog #Rafflesia #Documentary #FactVortex #Shorts\n\nSources:\nFAO (2020) Global Forest Resources Assessment; Encyclopaedia Britannica: Tropical rainforest; WWF: rainforest biodiversity\nNobre, A. D. (2014) The Future Climate of Amazonia, scientific assessment report (ARA/INPA); Staal et al. (2018) Forest-rainfall cascades buffer against drought across the Amazon, Nature Climate Change 8\nSmithsonian's National Zoo: Jaguar; Hunt, M. et al. / Christiansen & Wroe (2007) Bite forces and evolutionary adaptations to feeding ecology in carnivores, Ecology 88\nDaly, Myers & Whittaker (1987) Further classification of skin alkaloids from neotropical poison frogs, Toxicon 25; Saporito et al. (2004) Formicine ants: an arthropod source for the pumiliotoxin alkaloids of dendrobatid poison frogs, PNAS 101\nSchultz & Brady (2008) Major evolutionary transitions in ant agriculture, PNAS 105; Hölldobler & Wilson (2011) The Leafcutter Ants: Civilization by Instinct\nThe Peregrine Fund: Harpy Eagle (peregrinefund.org); Smithsonian's National Zoo: Harpy Eagle",
+  "tags": [
+   "rainforest",
+   "amazon rainforest",
+   "poison dart frog",
+   "rafflesia",
+   "animals",
+   "jungle",
+   "wildlife",
+   "jaguar",
+   "leafcutter ants",
+   "harpy eagle",
+   "sloth",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Rainforest | Documentary Teaser 🤯\n\nRivers that flow through the sky, frogs carrying some of the strongest poisons in nature, ants that have farmed for millions of years and an eagle with talons as long as a bear's claws.\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Rainforest #AmazonRainforest #PoisonDartFrog #Rafflesia #Animals #Jungle",
+  "facebook": "Rainforest | Documentary Teaser\n\nRivers that flow through the sky, frogs carrying some of the strongest poisons in nature, ants that have farmed for millions of years and an eagle with talons as long as a bear's claws.\n\n#Rainforest #AmazonRainforest #PoisonDartFrog\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Rainforest | Documentary Teaser",
+  "hook": "Rainforests are hot, wet and alive with sound.",
+  "instagram": "Rainforest | Documentary Teaser 🤯\n\nRivers that flow through the sky, frogs carrying some of the strongest poisons in nature, ants that have farmed for millions of years and an eagle with talons as long as a bear's claws.\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Rainforest #AmazonRainforest #PoisonDartFrog #Rafflesia #Animals #Jungle",
+  "facebook": "Rainforest | Documentary Teaser\n\nRivers that flow through the sky, frogs carrying some of the strongest poisons in nature, ants that have farmed for millions of years and an eagle with talons as long as a bear's claws.\n\n#Rainforest #AmazonRainforest #PoisonDartFrog\n\n🎬 Watch the full documentary “Rainforest” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Rainforest",
+    "#AmazonRainforest",
+    "#PoisonDartFrog"
+   ],
+   "instagram": [
+    "#Rainforest",
+    "#AmazonRainforest",
+    "#PoisonDartFrog",
+    "#Rafflesia",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Rainforest",
+    "#AmazonRainforest",
+    "#PoisonDartFrog"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: FAO. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

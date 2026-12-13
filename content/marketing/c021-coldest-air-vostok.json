@@ -1,0 +1,101 @@
+{
+ "id": "c021-coldest-air-vostok",
+ "format": "creative",
+ "style": "radar",
+ "pattern_ids": [],
+ "original": {
+  "title": "Antarctica's Air Once Got Colder Than Dry Ice",
+  "description": "WMO: the lowest air temperature measured at a ground station is -89.2 °C, at Vostok, Antarctica (elevation 3,488 m), on 21 July 1983. Dry ice sublimes at -78.5 °C. Scambos et al. (2018, Geophysical Research Letters) used satellite data to find snow surface temperatures near -98 °C in hollows on the East Antarctic plateau.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Antarctica #Weather #ExtremeNature\n\nSources:\nWorld Meteorological Organization, Weather and Climate Extremes Archive (Vostok -89.2 °C, 1983)\nScambos T. A. et al. (2018), Ultralow surface temperatures in East Antarctica, Geophysical Research Letters\nEncyclopaedia Britannica, Dry ice (-78.5 °C)",
+  "tags": [
+   "earth",
+   "antarctica",
+   "weather",
+   "extreme nature",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Antarctica's Air Once Got Colder Than Dry Ice 🤯\n\nWMO: the lowest air temperature measured at a ground station is -89.2 °C, at Vostok, Antarctica (elevation 3,488 m), on 21 July 1983. Dry ice sublimes at -78.5 °C.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Antarctica #Weather #ExtremeNature #ScienceExplained #ScienceFacts",
+  "facebook": "Antarctica's Air Once Got Colder Than Dry Ice\n\nWMO: the lowest air temperature measured at a ground station is -89.2 °C, at Vostok, Antarctica (elevation 3,488 m), on 21 July 1983. Dry ice sublimes at -78.5 °C. Scambos et al.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Antarctica #Weather"
+ },
+ "optimized": {
+  "title": "Antarctica's Air Once Got Colder Than Dry Ice",
+  "hook": "Antarctica's air once got colder than dry ice.",
+  "instagram": "Antarctica's Air Once Got Colder Than Dry Ice 🤯\n\nWMO: the lowest air temperature measured at a ground station is -89.2 °C, at Vostok, Antarctica (elevation 3,488 m), on 21 July 1983. Dry ice sublimes at -78.5 °C.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Antarctica #Weather #ExtremeNature #ScienceExplained #ScienceFacts",
+  "facebook": "Antarctica's Air Once Got Colder Than Dry Ice\n\nWMO: the lowest air temperature measured at a ground station is -89.2 °C, at Vostok, Antarctica (elevation 3,488 m), on 21 July 1983. Dry ice sublimes at -78.5 °C. Scambos et al.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Antarctica #Weather",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Antarctica",
+    "#Weather"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Antarctica",
+    "#Weather",
+    "#ExtremeNature",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Antarctica",
+    "#Weather"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: World Meteorological Organization. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "45 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "45 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "47 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

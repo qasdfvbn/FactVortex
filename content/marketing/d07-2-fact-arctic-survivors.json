@@ -1,0 +1,108 @@
+{
+ "id": "d07-2-fact-arctic-survivors",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Many Arctic Birds Do Not Stay for the Winter",
+  "description": "Many Arctic birds do not stay for the winter. Here is what scientists found.\n\nTiny tracking devices showed that terns fly from the Arctic to the Antarctic and back every year, an average round trip of about seventy thousand kilometres.\n\n#Arctic #ArcticTern #Animals #PolarBear #Documentary #FactVortex #Shorts\n\nSources:\nIUCN Red List: Ursus maritimus, Vulpes lagopus, Odobenus rosmarus, Ovibos moschatus, Rangifer tarandus\nPolar Bears International and WWF Arctic species pages (polarbearsinternational.org, arcticwwf.org)\nScholander et al. (1950) Body insulation of some arctic and tropical mammals and birds, Biological Bulletin 99\nStokkan et al. (2013) Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer, Proc. R. Soc. B 280\nEgevang et al. (2010) Tracking of Arctic terns reveals longest animal migration, PNAS 107\nDurner et al. (2011) Consequences of long-distance swimming and travel over deep-water pack ice for a female polar bear, Polar Biology 34",
+  "tags": [
+   "arctic",
+   "arctic tern",
+   "animals",
+   "polar bear",
+   "arctic fox",
+   "reindeer",
+   "musk ox",
+   "walrus",
+   "snowy owl",
+   "animal survival",
+   "wildlife documentary",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "Many Arctic Birds Do Not Stay for the Winter 🤯\n\nMany Arctic birds do not stay for the winter. Here is what scientists found.\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Arctic #ArcticTern #Animals #PolarBear #ArcticFox #Reindeer",
+  "facebook": "Many Arctic Birds Do Not Stay for the Winter\n\nMany Arctic birds do not stay for the winter. Here is what scientists found.\n\n#Arctic #ArcticTern #Animals\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "Many Arctic Birds Do Not Stay for the Winter",
+  "hook": "Many Arctic birds do not stay for the winter.",
+  "instagram": "Many Arctic Birds Do Not Stay for the Winter 🤯\n\nMany Arctic birds do not stay for the winter. Here is what scientists found.\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Arctic #ArcticTern #Animals #PolarBear #ArcticFox #Reindeer",
+  "facebook": "Many Arctic Birds Do Not Stay for the Winter\n\nMany Arctic birds do not stay for the winter. Here is what scientists found.\n\n#Arctic #ArcticTern #Animals\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Arctic",
+    "#ArcticTern",
+    "#Animals"
+   ],
+   "instagram": [
+    "#Arctic",
+    "#ArcticTern",
+    "#Animals",
+    "#PolarBear",
+    "#ArcticFox"
+   ],
+   "facebook": [
+    "#Arctic",
+    "#ArcticTern",
+    "#Animals"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: IUCN Red List: Ursus maritimus. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "44 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "44 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "46 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

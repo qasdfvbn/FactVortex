@@ -1,0 +1,101 @@
+{
+ "id": "053-time-dilation",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Time Moves Differently in Space",
+  "description": "Time doesn't pass at exactly the same rate everywhere.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Time #Moves #Differently #Space\n\nSources:\nNIST: time and relativity; Ashby (2003), Living Reviews in Relativity: Relativity in GPS",
+  "tags": [
+   "time",
+   "moves",
+   "differently",
+   "space",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Time Moves Differently in Space 🤯\n\nTime doesn't pass at exactly the same rate everywhere.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Time #Moves #Differently #Space #ScienceFacts #DidYouKnow",
+  "facebook": "Time Moves Differently in Space\n\nTime doesn't pass at exactly the same rate everywhere.\n\nHad you heard this before? Which time fact should we cover next?\n\n#Time #Moves #Differently"
+ },
+ "optimized": {
+  "title": "Time Moves Differently in Space",
+  "hook": "Time doesn't pass at exactly the same rate everywhere.",
+  "instagram": "Time Moves Differently in Space 🤯\n\nTime doesn't pass at exactly the same rate everywhere.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Time #Moves #Differently #Space #ScienceFacts #DidYouKnow",
+  "facebook": "Time Moves Differently in Space\n\nTime doesn't pass at exactly the same rate everywhere.\n\nHad you heard this before? Which time fact should we cover next?\n\n#Time #Moves #Differently",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Time",
+    "#Moves",
+    "#Differently"
+   ],
+   "instagram": [
+    "#Time",
+    "#Moves",
+    "#Differently",
+    "#Space"
+   ],
+   "facebook": [
+    "#Time",
+    "#Moves",
+    "#Differently"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NIST: time and relativity; Ashby. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

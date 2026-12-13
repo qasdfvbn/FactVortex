@@ -1,0 +1,102 @@
+{
+ "id": "105-death-valley-heat",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Hottest Place Ever Measured on Earth",
+  "description": "The World Meteorological Organization recognises 56.7 °C (134 °F), measured at Furnace Creek, Death Valley, on 10 July 1913, as the highest recorded air temperature (some researchers dispute it). Badwater Basin is about 86 m below sea level; sinking, compressed air and surrounding mountain ranges trap heat. Summer overnight lows can exceed 35 °C (U.S. National Park Service).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #DeathValley #Desert #ExtremeWeather #Earth\n\nSources:\nWorld Meteorological Organization: World Weather and Climate Extremes Archive\nU.S. National Park Service: Death Valley weather (nps.gov/deva)\nNOAA National Centers for Environmental Information: global temperature extremes",
+  "tags": [
+   "death valley",
+   "desert",
+   "extreme weather",
+   "earth",
+   "nature",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Hottest Place Ever Measured on Earth 🤯\n\nThe World Meteorological Organization recognises 56.7 °C (134 °F), measured at Furnace Creek, Death Valley, on 10 July 1913, as the highest recorded air temperature (some researchers dispute it). Badwater Basin is about 86 m below sea level; sinking,…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#DeathValley #Desert #ExtremeWeather #Earth #Nature #ScienceFacts",
+  "facebook": "The Hottest Place Ever Measured on Earth\n\nThe World Meteorological Organization recognises 56.7 °C (134 °F), measured at Furnace Creek, Death Valley, on 10 July 1913, as the highest recorded air temperature (some researchers dispute it). Badwater Basin is about 86 m below sea level; sinking, compressed air and surrounding mountain ranges trap heat. Summer overnight lows can exceed 35 °C (U.S.\n\nHad you heard this before? Which death valley fact should we cover next?\n\n#DeathValley #Desert #ExtremeWeather"
+ },
+ "optimized": {
+  "title": "Death Valley once hit 56.7 degrees Celsius",
+  "hook": "Death Valley once hit 56.7 degrees Celsius.",
+  "instagram": "Death Valley once hit 56.7 degrees Celsius 🤯\n\nThe World Meteorological Organization recognises 56.7 °C (134 °F), measured at Furnace Creek, Death Valley, on 10 July 1913, as the highest recorded air temperature (some researchers dispute it). Badwater Basin is about 86 m below sea level; sinking,…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#DeathValley #Desert #ExtremeWeather #Earth #Nature #ScienceFacts",
+  "facebook": "Death Valley once hit 56.7 degrees Celsius\n\nThe World Meteorological Organization recognises 56.7 °C (134 °F), measured at Furnace Creek, Death Valley, on 10 July 1913, as the highest recorded air temperature (some researchers dispute it). Badwater Basin is about 86 m below sea level; sinking, compressed air and surrounding mountain ranges trap heat. Summer overnight lows can exceed 35 °C (U.S.\n\nHad you heard this before? Which death valley fact should we cover next?\n\n#DeathValley #Desert #ExtremeWeather",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#DeathValley",
+    "#Desert",
+    "#ExtremeWeather"
+   ],
+   "instagram": [
+    "#DeathValley",
+    "#Desert",
+    "#ExtremeWeather",
+    "#Earth",
+    "#Nature"
+   ],
+   "facebook": [
+    "#DeathValley",
+    "#Desert",
+    "#ExtremeWeather"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: World Meteorological Organization: World Weather and Climate Extremes Archive. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "42 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "42 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "44 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

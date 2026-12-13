@@ -1,0 +1,101 @@
+{
+ "id": "019-blue-whale-heart",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Blue Whale's Heart Is the Size of a Car",
+  "description": "A blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #BlueWhale #AnimalFacts #OceanFacts #MarineBiology\n\nSources:\nRoyal Ontario Museum: Blue whale heart\nGoldbogen et al., PNAS (2019)",
+  "tags": [
+   "blue whale",
+   "animal facts",
+   "ocean facts",
+   "marine biology",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "A Blue Whale's Heart Is the Size of a Car 🤯\n\nA blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#BlueWhale #AnimalFacts #OceanFacts #MarineBiology #ScienceFacts #DidYouKnow",
+  "facebook": "A Blue Whale's Heart Is the Size of a Car\n\nA blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nHad you heard this before? Which blue whale fact should we cover next?\n\n#BlueWhale #AnimalFacts #OceanFacts"
+ },
+ "optimized": {
+  "title": "A Blue Whale's Heart Is the Size of a Car",
+  "hook": "A blue whale's heart is about the size of a small car.",
+  "instagram": "A Blue Whale's Heart Is the Size of a Car 🤯\n\nA blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#BlueWhale #AnimalFacts #OceanFacts #MarineBiology #ScienceFacts #DidYouKnow",
+  "facebook": "A Blue Whale's Heart Is the Size of a Car\n\nA blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nHad you heard this before? Which blue whale fact should we cover next?\n\n#BlueWhale #AnimalFacts #OceanFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#BlueWhale",
+    "#AnimalFacts",
+    "#OceanFacts"
+   ],
+   "instagram": [
+    "#BlueWhale",
+    "#AnimalFacts",
+    "#OceanFacts",
+    "#MarineBiology"
+   ],
+   "facebook": [
+    "#BlueWhale",
+    "#AnimalFacts",
+    "#OceanFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Royal Ontario Museum: Blue whale heart. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "41 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "41 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "43 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

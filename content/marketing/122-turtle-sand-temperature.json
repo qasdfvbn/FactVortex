@@ -1,0 +1,100 @@
+{
+ "id": "122-turtle-sand-temperature",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Sand Temperature Decides If Turtles Are Boys or Girls",
+  "description": "Sea turtles have temperature-dependent sex determination; the pivotal temperature is near 29°C, warmer incubation producing females. Jensen et al. (2018) found that 99% of young green turtles from the warm northern Great Barrier Reef rookeries were female.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Turtles #Ocean #MarineLife #Animals\n\nSources:\nJensen et al. (2018) Environmental warming and feminization of one of the largest sea turtle populations in the world, Current Biology 28\nNOAA Fisheries: sea turtle sex determination",
+  "tags": [
+   "turtles",
+   "ocean",
+   "marine life",
+   "animals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Sand Temperature Decides If Turtles Are Boys or Girls 🤯\n\nSea turtles have temperature-dependent sex determination; the pivotal temperature is near 29°C, warmer incubation producing females. Jensen et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Turtles #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "Sand Temperature Decides If Turtles Are Boys or Girls\n\nSea turtles have temperature-dependent sex determination; the pivotal temperature is near 29°C, warmer incubation producing females. Jensen et al. (2018) found that 99% of young green turtles from the warm northern Great Barrier Reef rookeries were female.\n\nHad you heard this before? Which turtles fact should we cover next?\n\n#Turtles #Ocean #MarineLife"
+ },
+ "optimized": {
+  "title": "Sand Temperature Decides If Turtles Are Boys or Girls",
+  "hook": "Hot sand makes girls. Cool sand makes boys. In sea turtles.",
+  "instagram": "Sand Temperature Decides If Turtles Are Boys or Girls 🤯\n\nSea turtles have temperature-dependent sex determination; the pivotal temperature is near 29°C, warmer incubation producing females. Jensen et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Turtles #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "Sand Temperature Decides If Turtles Are Boys or Girls\n\nSea turtles have temperature-dependent sex determination; the pivotal temperature is near 29°C, warmer incubation producing females. Jensen et al. (2018) found that 99% of young green turtles from the warm northern Great Barrier Reef rookeries were female.\n\nHad you heard this before? Which turtles fact should we cover next?\n\n#Turtles #Ocean #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Turtles",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#Turtles",
+    "#Ocean",
+    "#MarineLife",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Turtles",
+    "#Ocean",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Jensen et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "53 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "53 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "55 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

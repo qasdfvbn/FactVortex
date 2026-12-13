@@ -1,0 +1,101 @@
+{
+ "id": "073-emperor-penguin-dive",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Penguins Dive Deeper Than Submarines Once Did",
+  "description": "Emperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Penguin #EmperorPenguin #Antarctica #BirdFacts\n\nSources:\nWienecke et al. (2007), Polar Biology: extreme dives by emperor penguins (564 m)\nPonganis et al. (2007): emperor penguin dive physiology",
+  "tags": [
+   "penguin",
+   "emperor penguin",
+   "antarctica",
+   "bird facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Penguins Dive Deeper Than Submarines Once Did 🤯\n\nEmperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Penguin #EmperorPenguin #Antarctica #BirdFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Penguins Dive Deeper Than Submarines Once Did\n\nEmperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nHad you heard this before? Which penguin fact should we cover next?\n\n#Penguin #EmperorPenguin #Antarctica"
+ },
+ "optimized": {
+  "title": "Emperor penguins can dive more than 500 meters deep",
+  "hook": "Emperor penguins can dive more than 500 meters deep.",
+  "instagram": "Emperor penguins can dive more than 500 meters deep 🤯\n\nEmperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Penguin #EmperorPenguin #Antarctica #BirdFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Emperor penguins can dive more than 500 meters deep\n\nEmperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nHad you heard this before? Which penguin fact should we cover next?\n\n#Penguin #EmperorPenguin #Antarctica",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Penguin",
+    "#EmperorPenguin",
+    "#Antarctica"
+   ],
+   "instagram": [
+    "#Penguin",
+    "#EmperorPenguin",
+    "#Antarctica",
+    "#BirdFacts"
+   ],
+   "facebook": [
+    "#Penguin",
+    "#EmperorPenguin",
+    "#Antarctica"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": true,
+  "instagram": true,
+  "facebook": true
+ },
+ "pinned_comment": {
+  "text": "Source: Wienecke et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "51 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "51 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "53 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

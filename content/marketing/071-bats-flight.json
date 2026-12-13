@@ -1,0 +1,101 @@
+{
+ "id": "071-bats-flight",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Only Mammals That Truly Fly",
+  "description": "Bats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Bats #Mammals #AnimalFacts #Flight\n\nSources:\nSmithsonian National Zoo: Bats\nBat Conservation International",
+  "tags": [
+   "bats",
+   "mammals",
+   "animal facts",
+   "flight",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "The Only Mammals That Truly Fly 🤯\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Mammals #AnimalFacts #Flight #ScienceFacts #DidYouKnow",
+  "facebook": "The Only Mammals That Truly Fly\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Mammals #AnimalFacts"
+ },
+ "optimized": {
+  "title": "The Only Mammals That Truly Fly",
+  "hook": "Bats are the only mammals that can truly fly.",
+  "instagram": "The Only Mammals That Truly Fly 🤯\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Mammals #AnimalFacts #Flight #ScienceFacts #DidYouKnow",
+  "facebook": "The Only Mammals That Truly Fly\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Mammals #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Bats",
+    "#Mammals",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Bats",
+    "#Mammals",
+    "#AnimalFacts",
+    "#Flight"
+   ],
+   "facebook": [
+    "#Bats",
+    "#Mammals",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Smithsonian National Zoo: Bats. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

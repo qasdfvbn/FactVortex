@@ -1,0 +1,108 @@
+{
+ "id": "d05-2-teaser-planets-real-footage",
+ "format": "doc-short",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+  "description": "A tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\nAt the end of a Martian day, the sky does something strange.\n\n#SolarSystem #Nasa #Mars #RealImages #Documentary #FactVortex #Shorts\n\nSources:\nNASA Solar System Exploration: planet fact sheets (science.nasa.gov/solar-system)\nNASA Space Science Data Coordinated Archive: Planetary Fact Sheet (nssdc.gsfc.nasa.gov)\nNASA Solar Dynamics Observatory mission pages\nNASA MESSENGER mission: Mercury results\nNASA/JPL Magellan mission: Venus radar mapping\nNASA Mars Exploration: Curiosity and Perseverance rover missions",
+  "tags": [
+   "solar system",
+   "nasa",
+   "mars",
+   "real images",
+   "planets",
+   "space documentary",
+   "jupiter",
+   "saturn",
+   "venus",
+   "neptune",
+   "astronomy",
+   "documentary",
+   "shorts"
+  ],
+  "instagram": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser 🤯\n\nA tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#SolarSystem #Nasa #Mars #RealImages #Planets #SpaceDocumentary",
+  "facebook": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser\n\nA tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\n#SolarSystem #Nasa #Mars\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel."
+ },
+ "optimized": {
+  "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
+  "hook": "Real images. Real footage.",
+  "instagram": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser 🤯\n\nA tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#SolarSystem #Nasa #Mars #RealImages #Planets #SpaceDocumentary",
+  "facebook": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser\n\nA tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\n#SolarSystem #Nasa #Mars\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#SolarSystem",
+    "#Nasa",
+    "#Mars"
+   ],
+   "instagram": [
+    "#SolarSystem",
+    "#Nasa",
+    "#Mars",
+    "#RealImages",
+    "#Planets"
+   ],
+   "facebook": [
+    "#SolarSystem",
+    "#Nasa",
+    "#Mars"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NASA Solar System Exploration: planet fact sheets. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": false,
+   "detail": "75 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": false,
+   "detail": "75 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "77 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "6 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

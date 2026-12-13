@@ -1,0 +1,101 @@
+{
+ "id": "051-diamond-rain",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "It May Rain Diamonds on Other Planets",
+  "description": "Deep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Rain #Diamonds #Other #Planets\n\nSources:\nSLAC National Accelerator Laboratory: diamond rain experiments (Kraus et al. 2017; He et al. 2022)",
+  "tags": [
+   "rain",
+   "diamonds",
+   "other",
+   "planets",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "It May Rain Diamonds on Other Planets 🤯\n\nDeep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Rain #Diamonds #Other #Planets #ScienceFacts #DidYouKnow",
+  "facebook": "It May Rain Diamonds on Other Planets\n\nDeep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.\n\nHad you heard this before? Which rain fact should we cover next?\n\n#Rain #Diamonds #Other"
+ },
+ "optimized": {
+  "title": "It May Rain Diamonds on Other Planets",
+  "hook": "Deep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.",
+  "instagram": "It May Rain Diamonds on Other Planets 🤯\n\nDeep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Rain #Diamonds #Other #Planets #ScienceFacts #DidYouKnow",
+  "facebook": "It May Rain Diamonds on Other Planets\n\nDeep inside planets like Neptune and Uranus, diamonds might form under extreme pressure.\n\nHad you heard this before? Which rain fact should we cover next?\n\n#Rain #Diamonds #Other",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Rain",
+    "#Diamonds",
+    "#Other"
+   ],
+   "instagram": [
+    "#Rain",
+    "#Diamonds",
+    "#Other",
+    "#Planets"
+   ],
+   "facebook": [
+    "#Rain",
+    "#Diamonds",
+    "#Other"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: SLAC National Accelerator Laboratory: diamond rain experiments. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "37 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "37 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "39 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

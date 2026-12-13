@@ -1,0 +1,101 @@
+{
+ "id": "065-rats-laugh",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Rats Laugh When You Tickle Them",
+  "description": "Rats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Rats #AnimalFacts #AnimalBehavior #Science\n\nSources:\nPanksepp & Burgdorf (2000), Behavioural Brain Research\nIshiyama & Brecht (2016), Science: neural correlates of ticklishness in rats",
+  "tags": [
+   "rats",
+   "animal facts",
+   "animal behavior",
+   "science",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Rats Laugh When You Tickle Them 🤯\n\nRats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Rats #AnimalFacts #AnimalBehavior #Science #ScienceFacts #DidYouKnow",
+  "facebook": "Rats Laugh When You Tickle Them\n\nRats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nHad you heard this before? Which rats fact should we cover next?\n\n#Rats #AnimalFacts #AnimalBehavior"
+ },
+ "optimized": {
+  "title": "Rats Laugh When You Tickle Them",
+  "hook": "Rats laugh when they're tickled.",
+  "instagram": "Rats Laugh When You Tickle Them 🤯\n\nRats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Rats #AnimalFacts #AnimalBehavior #Science #ScienceFacts #DidYouKnow",
+  "facebook": "Rats Laugh When You Tickle Them\n\nRats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nHad you heard this before? Which rats fact should we cover next?\n\n#Rats #AnimalFacts #AnimalBehavior",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Rats",
+    "#AnimalFacts",
+    "#AnimalBehavior"
+   ],
+   "instagram": [
+    "#Rats",
+    "#AnimalFacts",
+    "#AnimalBehavior",
+    "#Science"
+   ],
+   "facebook": [
+    "#Rats",
+    "#AnimalFacts",
+    "#AnimalBehavior"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Panksepp & Burgdorf. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "31 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "31 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "33 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

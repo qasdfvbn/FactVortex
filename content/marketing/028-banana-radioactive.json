@@ -1,0 +1,101 @@
+{
+ "id": "028-banana-radioactive",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Bananas Are Slightly Radioactive",
+  "description": "Bananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #BananaFacts #Radiation #FoodFacts #Physics\n\nSources:\nUS EPA: Radiation in food",
+  "tags": [
+   "banana facts",
+   "radiation",
+   "food facts",
+   "physics",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Bananas Are Slightly Radioactive 🤯\n\nBananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#BananaFacts #Radiation #FoodFacts #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "Bananas Are Slightly Radioactive\n\nBananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nHad you heard this before? Which banana fact should we cover next?\n\n#BananaFacts #Radiation #FoodFacts"
+ },
+ "optimized": {
+  "title": "Bananas Are Slightly Radioactive",
+  "hook": "Bananas are slightly radioactive.",
+  "instagram": "Bananas Are Slightly Radioactive 🤯\n\nBananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#BananaFacts #Radiation #FoodFacts #Physics #ScienceFacts #DidYouKnow",
+  "facebook": "Bananas Are Slightly Radioactive\n\nBananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nHad you heard this before? Which banana fact should we cover next?\n\n#BananaFacts #Radiation #FoodFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#BananaFacts",
+    "#Radiation",
+    "#FoodFacts"
+   ],
+   "instagram": [
+    "#BananaFacts",
+    "#Radiation",
+    "#FoodFacts",
+    "#Physics"
+   ],
+   "facebook": [
+    "#BananaFacts",
+    "#Radiation",
+    "#FoodFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: US EPA: Radiation in food. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "32 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "32 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "34 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

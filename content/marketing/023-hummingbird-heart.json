@@ -1,0 +1,101 @@
+{
+ "id": "023-hummingbird-heart",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
+  "description": "Hummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Hummingbird #BirdFacts #AnimalFacts #Nature\n\nSources:\nSmithsonian's National Zoo: Hummingbirds\nAudubon: Hummingbird facts",
+  "tags": [
+   "hummingbird",
+   "bird facts",
+   "animal facts",
+   "nature",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "A Hummingbird's Heart Beats 1,200 Times a Minute 🤯\n\nHummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Hummingbird #BirdFacts #AnimalFacts #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "A Hummingbird's Heart Beats 1,200 Times a Minute\n\nHummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nHad you heard this before? Which hummingbird fact should we cover next?\n\n#Hummingbird #BirdFacts #AnimalFacts"
+ },
+ "optimized": {
+  "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
+  "hook": "A hummingbird's heart can beat over 1,200 times a minute.",
+  "instagram": "A Hummingbird's Heart Beats 1,200 Times a Minute 🤯\n\nHummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Hummingbird #BirdFacts #AnimalFacts #Nature #ScienceFacts #DidYouKnow",
+  "facebook": "A Hummingbird's Heart Beats 1,200 Times a Minute\n\nHummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nHad you heard this before? Which hummingbird fact should we cover next?\n\n#Hummingbird #BirdFacts #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Hummingbird",
+    "#BirdFacts",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Hummingbird",
+    "#BirdFacts",
+    "#AnimalFacts",
+    "#Nature"
+   ],
+   "facebook": [
+    "#Hummingbird",
+    "#BirdFacts",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Smithsonian's National Zoo: Hummingbirds. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "48 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "48 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "50 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

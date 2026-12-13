@@ -1,0 +1,99 @@
+{
+ "id": "069-half-microbe",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "You're About Half Microbe",
+  "description": "A 2016 estimate puts the ratio of bacterial to human cells at roughly 1.3:1 (about 38 trillion bacteria and 30 trillion human cells).\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #HumanBody #Microbiome #Bacteria #ScienceFacts\n\nSources:\nSender, Fuchs & Milo (2016), PLoS Biology: Revised estimates for the number of human and bacteria cells",
+  "tags": [
+   "human body",
+   "microbiome",
+   "bacteria",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "You're About Half Microbe 🤯\n\nA 2016 estimate puts the ratio of bacterial to human cells at roughly 1.3:1 (about 38 trillion bacteria and 30 trillion human cells).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Microbiome #Bacteria #ScienceFacts #DidYouKnow",
+  "facebook": "You're About Half Microbe\n\nA 2016 estimate puts the ratio of bacterial to human cells at roughly 1.3:1 (about 38 trillion bacteria and 30 trillion human cells).\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Microbiome #Bacteria"
+ },
+ "optimized": {
+  "title": "You're About Half Microbe",
+  "hook": "You might be about half microbe.",
+  "instagram": "You're About Half Microbe 🤯\n\nA 2016 estimate puts the ratio of bacterial to human cells at roughly 1.3:1 (about 38 trillion bacteria and 30 trillion human cells).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Microbiome #Bacteria #ScienceFacts #DidYouKnow",
+  "facebook": "You're About Half Microbe\n\nA 2016 estimate puts the ratio of bacterial to human cells at roughly 1.3:1 (about 38 trillion bacteria and 30 trillion human cells).\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Microbiome #Bacteria",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#HumanBody",
+    "#Microbiome",
+    "#Bacteria"
+   ],
+   "instagram": [
+    "#HumanBody",
+    "#Microbiome",
+    "#Bacteria"
+   ],
+   "facebook": [
+    "#HumanBody",
+    "#Microbiome",
+    "#Bacteria"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Sender. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "25 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "25 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "27 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

@@ -1,0 +1,100 @@
+{
+ "id": "124-dolphin-half-sleep",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Dolphins Sleep With Half Their Brain",
+  "description": "Bottlenose dolphins show unihemispheric slow-wave sleep: one hemisphere sleeps while the other stays awake, with the eye opposite the awake hemisphere open (Mukhametov 1984; Rattenborg et al. 2000). Frigatebirds sleep one hemisphere at a time in flight (Rattenborg et al. 2016).\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Dolphins #Ocean #MarineLife #Animals\n\nSources:\nRattenborg, Amlaner & Lima (2000) Neuroscience & Biobehavioral Reviews 24\nRattenborg et al. (2016) Evidence that birds sleep in mid-flight, Nature Communications 7",
+  "tags": [
+   "dolphins",
+   "ocean",
+   "marine life",
+   "animals",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "Dolphins Sleep With Half Their Brain 🤯\n\nBottlenose dolphins show unihemispheric slow-wave sleep: one hemisphere sleeps while the other stays awake, with the eye opposite the awake hemisphere open (Mukhametov 1984; Rattenborg et al. 2000).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dolphins #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "Dolphins Sleep With Half Their Brain\n\nBottlenose dolphins show unihemispheric slow-wave sleep: one hemisphere sleeps while the other stays awake, with the eye opposite the awake hemisphere open (Mukhametov 1984; Rattenborg et al. 2000). Frigatebirds sleep one hemisphere at a time in flight (Rattenborg et al.\n\nHad you heard this before? Which dolphins fact should we cover next?\n\n#Dolphins #Ocean #MarineLife"
+ },
+ "optimized": {
+  "title": "Dolphins Sleep With Half Their Brain",
+  "hook": "Dolphins sleep with one half of their brain at a time.",
+  "instagram": "Dolphins Sleep With Half Their Brain 🤯\n\nBottlenose dolphins show unihemispheric slow-wave sleep: one hemisphere sleeps while the other stays awake, with the eye opposite the awake hemisphere open (Mukhametov 1984; Rattenborg et al. 2000).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dolphins #Ocean #MarineLife #Animals #ScienceFacts #DidYouKnow",
+  "facebook": "Dolphins Sleep With Half Their Brain\n\nBottlenose dolphins show unihemispheric slow-wave sleep: one hemisphere sleeps while the other stays awake, with the eye opposite the awake hemisphere open (Mukhametov 1984; Rattenborg et al. 2000). Frigatebirds sleep one hemisphere at a time in flight (Rattenborg et al.\n\nHad you heard this before? Which dolphins fact should we cover next?\n\n#Dolphins #Ocean #MarineLife",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dolphins",
+    "#Ocean",
+    "#MarineLife"
+   ],
+   "instagram": [
+    "#Dolphins",
+    "#Ocean",
+    "#MarineLife",
+    "#Animals"
+   ],
+   "facebook": [
+    "#Dolphins",
+    "#Ocean",
+    "#MarineLife"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Rattenborg. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "36 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "36 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "38 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

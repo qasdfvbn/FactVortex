@@ -1,0 +1,101 @@
+{
+ "id": "055-water-triple-point",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Water Can Boil and Freeze Together",
+  "description": "Under very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Water #Boil #Freeze #Together\n\nSources:\nNIST: triple point of water (0.01 °C, 611.657 Pa)",
+  "tags": [
+   "water",
+   "boil",
+   "freeze",
+   "together",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Water Can Boil and Freeze Together 🤯\n\nUnder very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Water #Boil #Freeze #Together #ScienceFacts #DidYouKnow",
+  "facebook": "Water Can Boil and Freeze Together\n\nUnder very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nHad you heard this before? Which water fact should we cover next?\n\n#Water #Boil #Freeze"
+ },
+ "optimized": {
+  "title": "Water Can Boil and Freeze Together",
+  "hook": "Under very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.",
+  "instagram": "Water Can Boil and Freeze Together 🤯\n\nUnder very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Water #Boil #Freeze #Together #ScienceFacts #DidYouKnow",
+  "facebook": "Water Can Boil and Freeze Together\n\nUnder very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nHad you heard this before? Which water fact should we cover next?\n\n#Water #Boil #Freeze",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Water",
+    "#Boil",
+    "#Freeze"
+   ],
+   "instagram": [
+    "#Water",
+    "#Boil",
+    "#Freeze",
+    "#Together"
+   ],
+   "facebook": [
+    "#Water",
+    "#Boil",
+    "#Freeze"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: NIST: triple point of water. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "34 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "34 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": false,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "36 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "1 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": false,
+ "applied": false
+}

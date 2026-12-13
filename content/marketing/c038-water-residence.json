@@ -1,0 +1,100 @@
+{
+ "id": "c038-water-residence",
+ "format": "creative",
+ "style": "whiteboard",
+ "pattern_ids": [],
+ "original": {
+  "title": "Water Stays in the Air for Only About 9 Days",
+  "description": "Average residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about 20,000 years.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Earth #Water #Weather #ScienceFacts\n\nSources:\nPidwirny M., Fundamentals of Physical Geography, The hydrologic cycle (University of British Columbia Okanagan)\nUSGS Water Science School, The water cycle",
+  "tags": [
+   "earth",
+   "water",
+   "weather",
+   "science facts",
+   "science explained",
+   "shorts"
+  ],
+  "instagram": "Water Stays in the Air for Only About 9 Days 🤯\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Water #Weather #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Water Stays in the Air for Only About 9 Days\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about 20,000 years.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Water #Weather"
+ },
+ "optimized": {
+  "title": "Water Stays in the Air for Only About 9 Days",
+  "hook": "Water stays in the air just 9 days.",
+  "instagram": "Water Stays in the Air for Only About 9 Days 🤯\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Water #Weather #ScienceExplained #ScienceFacts #DidYouKnow",
+  "facebook": "Water Stays in the Air for Only About 9 Days\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about 20,000 years.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Water #Weather",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Earth",
+    "#Water",
+    "#Weather"
+   ],
+   "instagram": [
+    "#Earth",
+    "#Water",
+    "#Weather",
+    "#ScienceExplained"
+   ],
+   "facebook": [
+    "#Earth",
+    "#Water",
+    "#Weather"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Pidwirny M.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "44 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "44 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "46 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

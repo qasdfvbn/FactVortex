@@ -1,0 +1,101 @@
+{
+ "id": "064-dolphin-names",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "Dolphins Have Names",
+  "description": "Bottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nFollow Fact Vortex for one strange fact a day. 🌀\n\n#shorts #Dolphin #Dolphins #Ocean #AnimalFacts\n\nSources:\nKing & Janik (2013), PNAS: Bottlenose dolphins can use learned vocal labels\nBruck (2013), Proc. R. Soc. B: decades-long social memory in dolphins",
+  "tags": [
+   "dolphin",
+   "dolphins",
+   "ocean",
+   "animal facts",
+   "science facts",
+   "facts",
+   "shorts"
+  ],
+  "instagram": "Dolphins Have Names 🤯\n\nBottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dolphin #Dolphins #Ocean #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Dolphins Have Names\n\nBottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nHad you heard this before? Which dolphin fact should we cover next?\n\n#Dolphin #Dolphins #Ocean"
+ },
+ "optimized": {
+  "title": "Dolphins Have Names",
+  "hook": "Dolphins call each other by name.",
+  "instagram": "Dolphins Have Names 🤯\n\nBottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dolphin #Dolphins #Ocean #AnimalFacts #ScienceFacts #DidYouKnow",
+  "facebook": "Dolphins Have Names\n\nBottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nHad you heard this before? Which dolphin fact should we cover next?\n\n#Dolphin #Dolphins #Ocean",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Dolphin",
+    "#Dolphins",
+    "#Ocean"
+   ],
+   "instagram": [
+    "#Dolphin",
+    "#Dolphins",
+    "#Ocean",
+    "#AnimalFacts"
+   ],
+   "facebook": [
+    "#Dolphin",
+    "#Dolphins",
+    "#Ocean"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: King & Janik. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "19 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "19 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "21 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

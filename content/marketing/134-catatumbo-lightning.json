@@ -1,0 +1,100 @@
+{
+ "id": "134-catatumbo-lightning",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "The Place With the Most Lightning on Earth",
+  "description": "Lake Maracaibo, Venezuela, has the highest lightning flash rate density on Earth (~233 flashes/km²/year; Albrecht et al. 2016) with storms on about 260 nights a year (the 'Catatumbo lightning'), driven by lake breezes meeting mountain winds.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Weather #NaturalPhenomena #ExtremeNature #Earth\n\nSources:\nAlbrecht et al. (2016) Where are the lightning hotspots on Earth? Bulletin of the American Meteorological Society 97\nNASA Earth Observatory: Lake Maracaibo lightning",
+  "tags": [
+   "weather",
+   "natural phenomena",
+   "extreme nature",
+   "earth",
+   "science facts",
+   "shorts"
+  ],
+  "instagram": "The Place With the Most Lightning on Earth 🤯\n\nLake Maracaibo, Venezuela, has the highest lightning flash rate density on Earth (~233 flashes/km²/year; Albrecht et al. 2016) with storms on about 260 nights a year (the 'Catatumbo lightning'), driven by lake breezes meeting mountain winds.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #NaturalPhenomena #ExtremeNature #Earth #ScienceFacts #DidYouKnow",
+  "facebook": "The Place With the Most Lightning on Earth\n\nLake Maracaibo, Venezuela, has the highest lightning flash rate density on Earth (~233 flashes/km²/year; Albrecht et al. 2016) with storms on about 260 nights a year (the 'Catatumbo lightning'), driven by lake breezes meeting mountain winds.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #NaturalPhenomena #ExtremeNature"
+ },
+ "optimized": {
+  "title": "The Place With the Most Lightning on Earth",
+  "hook": "One lake in Venezuela gets more lightning than anywhere on Earth.",
+  "instagram": "The Place With the Most Lightning on Earth 🤯\n\nLake Maracaibo, Venezuela, has the highest lightning flash rate density on Earth (~233 flashes/km²/year; Albrecht et al. 2016) with storms on about 260 nights a year (the 'Catatumbo lightning'), driven by lake breezes meeting mountain winds.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #NaturalPhenomena #ExtremeNature #Earth #ScienceFacts #DidYouKnow",
+  "facebook": "The Place With the Most Lightning on Earth\n\nLake Maracaibo, Venezuela, has the highest lightning flash rate density on Earth (~233 flashes/km²/year; Albrecht et al. 2016) with storms on about 260 nights a year (the 'Catatumbo lightning'), driven by lake breezes meeting mountain winds.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #NaturalPhenomena #ExtremeNature",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Weather",
+    "#NaturalPhenomena",
+    "#ExtremeNature"
+   ],
+   "instagram": [
+    "#Weather",
+    "#NaturalPhenomena",
+    "#ExtremeNature",
+    "#Earth"
+   ],
+   "facebook": [
+    "#Weather",
+    "#NaturalPhenomena",
+    "#ExtremeNature"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: Albrecht et al.. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "42 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "42 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "44 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "2 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}

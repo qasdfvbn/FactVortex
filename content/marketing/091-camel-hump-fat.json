@@ -1,0 +1,102 @@
+{
+ "id": "091-camel-hump-fat",
+ "format": "real",
+ "style": null,
+ "pattern_ids": [],
+ "original": {
+  "title": "A Camel's Hump Is Full of Fat, Not Water",
+  "description": "A camel's hump stores fat (up to about 35 kg in a dromedary), not water. Camel red blood cells are oval, which helps them circulate when the blood thickens during dehydration. Camels can drink over 100 litres in about 10 minutes and tolerate losing roughly 25% of body water.\n\nFollow Fact Vortex for one real fact a day.\n\n#shorts #Camel #Desert #AnimalFacts #Animals\n\nSources:\nSan Diego Zoo Wildlife Alliance: Dromedary camel (animals.sandiegozoo.org)\nEncyclopaedia Britannica: Camel\nSchmidt-Nielsen, K. (1959) The physiology of the camel, Scientific American 201",
+  "tags": [
+   "camel",
+   "desert",
+   "animal facts",
+   "animals",
+   "wildlife",
+   "nature",
+   "shorts"
+  ],
+  "instagram": "A Camel's Hump Is Full of Fat, Not Water 🤯\n\nA camel's hump stores fat (up to about 35 kg in a dromedary), not water. Camel red blood cells are oval, which helps them circulate when the blood thickens during dehydration.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Camel #Desert #AnimalFacts #Animals #Wildlife #Nature",
+  "facebook": "A Camel's Hump Is Full of Fat, Not Water\n\nA camel's hump stores fat (up to about 35 kg in a dromedary), not water. Camel red blood cells are oval, which helps them circulate when the blood thickens during dehydration. Camels can drink over 100 litres in about 10 minutes and tolerate losing roughly 25% of body water.\n\nHad you heard this before? Which camel fact should we cover next?\n\n#Camel #Desert #AnimalFacts"
+ },
+ "optimized": {
+  "title": "A Camel's Hump Is Full of Fat, Not Water",
+  "hook": "A camel's hump isn't full of water. It's full of fat.",
+  "instagram": "A Camel's Hump Is Full of Fat, Not Water 🤯\n\nA camel's hump stores fat (up to about 35 kg in a dromedary), not water. Camel red blood cells are oval, which helps them circulate when the blood thickens during dehydration.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Camel #Desert #AnimalFacts #Animals #Wildlife #Nature",
+  "facebook": "A Camel's Hump Is Full of Fat, Not Water\n\nA camel's hump stores fat (up to about 35 kg in a dromedary), not water. Camel red blood cells are oval, which helps them circulate when the blood thickens during dehydration. Camels can drink over 100 litres in about 10 minutes and tolerate losing roughly 25% of body water.\n\nHad you heard this before? Which camel fact should we cover next?\n\n#Camel #Desert #AnimalFacts",
+  "hashtags": {
+   "youtube": [
+    "#shorts",
+    "#Camel",
+    "#Desert",
+    "#AnimalFacts"
+   ],
+   "instagram": [
+    "#Camel",
+    "#Desert",
+    "#AnimalFacts",
+    "#Animals",
+    "#Wildlife"
+   ],
+   "facebook": [
+    "#Camel",
+    "#Desert",
+    "#AnimalFacts"
+   ]
+  },
+  "cta": "Follow for one strange fact a day."
+ },
+ "changed": {
+  "title": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "pinned_comment": {
+  "text": "Source: San Diego Zoo Wildlife Alliance: Dromedary camel. Which fact should we explain next?",
+  "status": "pending",
+  "note": "suggestion only: the owner posts and pins it by hand"
+ },
+ "qa": [
+  {
+   "check": "title_length",
+   "ok": true,
+   "detail": "40 chars (YouTube max 100; aim <= 70)"
+  },
+  {
+   "check": "title_visible",
+   "ok": true,
+   "detail": "40 chars (Shorts feed shows about 60)"
+  },
+  {
+   "check": "no_clickbait",
+   "ok": true,
+   "detail": "no hype words"
+  },
+  {
+   "check": "delivers_title",
+   "ok": true,
+   "detail": "the narration says what the title promises"
+  },
+  {
+   "check": "numbers_sourced",
+   "ok": true,
+   "detail": "every number in the title is in the sources"
+  },
+  {
+   "check": "ig_first_line",
+   "ok": true,
+   "detail": "42 chars before 'more'"
+  },
+  {
+   "check": "sources",
+   "ok": true,
+   "detail": "3 source(s)"
+  },
+  {
+   "check": "content_qc",
+   "ok": true,
+   "detail": "pass"
+  }
+ ],
+ "qa_ok": true,
+ "applied": false
+}
