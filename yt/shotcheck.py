@@ -28,6 +28,8 @@ OTHERS = ["warthog", "antelope", "gazelle", "lion", "cheetah", "leopard", "hyena
           "dog", "cat", "cow", "horse", "deer", "bear", "monkey", "rodent", "person"]
 SCENES = ["an empty landscape with no animals", "a dry riverbed", "muddy water", "grass and trees",
           "the sky", "text and logos on a screen"]
+BIRDS = {"falcon", "hawk", "kestrel", "parrot", "crow", "raven", "flamingo", "hummingbird", "lyrebird",
+         "albatross", "pelican", "heron", "stork", "vulture", "woodpecker", "ostrich", "emu", "puffin"}
 SAME = {"cheetah": {"cheetah"}, "lion": {"lion"}, "crocodile": {"crocodile", "alligator"},
         "seal": {"seal", "sea lion"}, "owl": {"owl", "bird"}, "eagle": {"eagle", "bird"},
         "penguin": {"penguin", "bird"}, "shark": {"shark", "fish"}}
@@ -99,7 +101,11 @@ def _image(img):
 
 
 def labels_for(subject):
-    same = SAME.get(subject, {subject})
+    same = set(SAME.get(subject, {subject}))
+    # "bottlenose dolphin" is a dolphin: a generic label inside the name must not compete with it
+    same |= {o for o in OTHERS if o in subject.split()}
+    if any(w in subject.split() for w in BIRDS):
+        same.add("bird")
     return [f"a {subject}"] + [f"a {o}" for o in OTHERS if o not in same and o != subject] + SCENES
 
 
