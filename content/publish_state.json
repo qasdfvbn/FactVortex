@@ -270,6 +270,40 @@
    },
    "sha256": "6630608da74aa0fc3dac6d6b8b2551186480e892049115826d8abd5db4d7d2bb",
    "title": "Crows Remember Human Faces"
+  },
+  "039-gecko-feet": {
+   "created": "2026-12-13T02:40:04Z",
+   "id": "039-gecko-feet",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "How Geckos Walk on Ceilings\n\nA gecko can run across a ceiling without glue or suction cups.\n\nHad you heard this before? Which geckos fact should we cover next?\n\n#Geckos #Walk #Ceilings\n\nPhotos via Pixabay & Wikimedia Commons: RoyBuri (Pixabay Content License); Oleg Kosterin (CC BY 4.0); tonybailey2108 (Pixabay Content License); Holger Krisp (CC BY 3.0); Bernard Spragg. NZ from Christchurch, Ne (CC0); Gerard Chartier (CC BY 4.0); Steve Jurvetson from Los Altos, USA (CC BY 2.0); Michael Kuhn (CC BY 4.0)",
+     "last_attempt": "2026-12-13T02:40:44Z",
+     "post_id": "1171226898822502",
+     "status": "published",
+     "updated": "2026-12-13T02:41:17Z",
+     "url": "https://www.facebook.com/reel/1171226898822502/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "How Geckos Walk on Ceilings 🤯\n\nA gecko can run across a ceiling without glue or suction cups.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Geckos #Walk #Ceilings #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: RoyBuri (Pixabay Content License); Oleg Kosterin (CC BY 4.0); tonybailey2108 (Pixabay Content License); Holger Krisp (CC BY 3.0); Bernard Spragg. NZ from Christchurch, Ne (CC0); Gerard Chartier (CC BY 4.0); Steve Jurvetson from Los Altos, USA (CC BY 2.0); Michael Kuhn (CC BY 4.0)",
+     "last_attempt": "2026-12-13T02:40:04Z",
+     "post_id": "17924201676462961",
+     "status": "published",
+     "updated": "2026-12-13T02:40:44Z",
+     "url": "https://www.instagram.com/reel/Dg308f_q_s7/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-13T02:40:04Z",
+     "post_id": "nL_JmYGsgvQ",
+     "status": "published",
+     "updated": "2026-12-13T02:40:04Z",
+     "url": "https://youtu.be/nL_JmYGsgvQ"
+    }
+   },
+   "sha256": "2feed482e2bf35aa28c4c63cb1108040ac723aaaf12408e6a31a5a6efb96ef52",
+   "title": "How Geckos Walk on Ceilings"
   }
  }
 }
