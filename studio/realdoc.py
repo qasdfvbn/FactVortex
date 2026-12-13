@@ -76,6 +76,21 @@ def storyboard(doc, items, words, chapters):
 
 
 # ---------------------------------------------------------------------- media ---
+
+def near_black(img, frac=0.97):
+    """True when the picture would count as black for ffmpeg blackdetect (pix_th 0.06)."""
+    small = img[::8, ::8]
+    return float((small.max(2) < 20).mean()) > frac
+
+
+def push_in(img, scale):
+    """Centre crop by `scale` (>1) resized back to full size: a slow zoom on a held picture."""
+    h, w = img.shape[:2]
+    scale = min(scale, 1.6)
+    cw, ch = int(w / scale), int(h / scale)
+    x, y = (w - cw) // 2, (h - ch) // 2
+    return np.asarray(Image.fromarray(img[y:y + ch, x:x + cw]).resize((w, h), Image.BILINEAR))
+
 class Footage:
     """Finds and downloads one distinct real clip/photo per shot."""
 
@@ -327,6 +342,20 @@ class RealDoc:
         dy = (src.height - ch) * (0.5 + 0.2 * (0.5 - u))
         return np.asarray(src.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch)))
 
+    def _no_black(self, img):
+        """A clip that goes dark mid-shot (documentary 05 failed QC twice on 13 Dec: black at
+        6:08-6:10 although every checked moment of its clips was lit) is replaced by the last lit
+        picture with a slow push-in, so the screen is never black and never frozen."""
+        if near_black(img):
+            if getattr(self, "last_lit", None) is not None:
+                self.held = getattr(self, "held", 0) + 1
+                if self.held == 1:
+                    print("[realdoc] dark frames in a clip: last lit picture held with a push-in")
+                return push_in(self.last_lit, 1 + 0.003 * self.held)
+            return img
+        self.last_lit, self.held = img, 0
+        return img
+
     def _shot_at(self, t):
         k = 0
         for i, s in enumerate(self.shots):
@@ -342,6 +371,7 @@ class RealDoc:
             prev = self._shot_frame(k - 1, t)
             a = ease_out(since / FADE, 2)
             img = (prev.astype(np.float32) * (1 - a) + img.astype(np.float32) * a).astype(np.uint8)
+        img = self._no_black(img)
         arr = np.empty((H, W, 4), np.uint8)
         arr[..., :3] = img
         arr[..., 3] = 255

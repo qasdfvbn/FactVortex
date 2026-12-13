@@ -193,3 +193,19 @@ def test_publishing_runs_check_out_the_branch_now_not_the_dispatch_commit():
             for step in job.get("steps", []):
                 if str(step.get("uses", "")).startswith("actions/checkout"):
                     assert step.get("with", {}).get("ref"), f"{name}: checkout without a branch ref"
+
+
+def test_documentary_never_shows_black_mid_film():
+    """Documentary 05 QC (13 Dec): a clip went dark mid-shot. Dark frames are replaced by the last
+    lit picture with a push-in (moving, so the freeze check stays happy)."""
+    import numpy as np
+    from studio.realdoc import RealDoc, near_black
+    d = RealDoc.__new__(RealDoc)
+    lit = np.full((1080, 1920, 3), 90, np.uint8)
+    black = np.zeros_like(lit)
+    assert d._no_black(black) is black                      # nothing lit yet: left as is
+    assert d._no_black(lit) is lit
+    a, b = d._no_black(black), d._no_black(black)
+    assert not near_black(a) and not near_black(b)
+    planet = black.copy(); planet[300:780, 700:1220] = 200  # a planet on space is not "black"
+    assert not near_black(planet)
