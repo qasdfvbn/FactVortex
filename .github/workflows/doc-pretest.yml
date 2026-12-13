@@ -22,8 +22,9 @@ jobs:
       - uses: actions/checkout@v5
       - id: pick
         run: |
-          doc=""
-          for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || \
+          # the film of the next documentary slot (timing experiment order), else the next in file order
+          doc=$(python3 -m yt.docslots --next 2>/dev/null || true)
+          [ -n "$doc" ] || for f in content/documentaries/*.json; do [ -f "content/done/$(basename $f)" ] || \
             { python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('engine')=='real' else 1)" "$f" && { doc=$f; break; }; }; done
           echo "doc=$doc" >> $GITHUB_OUTPUT; echo "next documentary: ${doc:-none}"
       - if: steps.pick.outputs.doc != ''

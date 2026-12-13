@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q pytest -r requirements.txt
+      - run: pip install -q pytest -r requirements.txt -r requirements-studio.txt
       - name: Unit tests (mocked Meta API, no network)
         run: python -m pytest -q tests
       - name: "Meta tests 1-5: secrets, connection, Page, Instagram, permissions (read-only)"

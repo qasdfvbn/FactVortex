@@ -25,6 +25,8 @@ import json
 import re
 from pathlib import Path
 
+from yt import docslots
+
 ROOT = Path(__file__).resolve().parent.parent
 DOCS, DONE = ROOT / "content/documentaries", ROOT / "content/done"
 OUT = ROOT / "content/doc_shorts"
@@ -67,7 +69,7 @@ CTAS = {
                "Watch the full documentary on Fact Vortex."],
 }
 KINDS = ("moment", "fact", "teaser")
-DEFAULTS = {"youtube_daily_uploads": 6, "enabled": True, "offsets_hours": [6, 18, 36], "min_gap_minutes": 75, "lead_minutes": 50,
+DEFAULTS = {"enabled": True, "offsets_hours": [6, 18, 36], "min_gap_minutes": 75, "lead_minutes": 50,
             "min_words": 50, "max_words": 92}
 
 
@@ -578,21 +580,23 @@ def _parse(t):
     return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
 
 
+MAX_SHIFT_HOURS = 4     # a documentary Short never moves more than 4 h from its planned offset
+
+
 def busy_times(sc, around):
     """Regular Short slots and documentary production windows near `around` (UTC datetimes)."""
     shorts = [tuple(map(int, x.split(":"))) for x in sc.get("shorts_utc", ["00:40", "02:40", "15:40", "18:40", "22:40"])]
-    doc = tuple(map(int, sc.get("documentary_utc", "20:10").split(":")))
-    every = int(sc.get("documentary_every_days", 2))
-    anchor = dt.date.fromisoformat(sc.get("documentary_anchor", "2026-12-12"))
     lead = int(sc.get("documentary_lead_minutes", 240))
     points, windows = [], []
     for d in range(-1, 4):
         day = (around + dt.timedelta(days=d)).date()
         for h, m in shorts:
             points.append(dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc))
-        if every > 0 and day >= anchor and (day - anchor).days % every == 0:
-            rel = dt.datetime(day.year, day.month, day.day, doc[0], doc[1], tzinfo=dt.timezone.utc)
-            windows.append((rel - dt.timedelta(minutes=lead + 30), rel - dt.timedelta(minutes=lead - 90)))
+    start = around - dt.timedelta(days=1)
+    for r in docslots.releases(sc, dt.datetime(start.year, start.month, start.day, tzinfo=dt.timezone.utc),
+                               around + dt.timedelta(days=4)):
+        rel = r["at"]
+        windows.append((rel - dt.timedelta(minutes=lead + 30), rel - dt.timedelta(minutes=lead - 90)))
     return points, windows
 
 
@@ -604,30 +608,69 @@ def release_times(release, sc=None, cfg=None, now=None):
     sc = sc if sc is not None else settings()[1]
     release = _parse(release)
     now = now or dt.datetime.now(dt.timezone.utc)
-    gap = dt.timedelta(minutes=cfg["min_gap_minutes"])
     earliest = now + dt.timedelta(minutes=cfg["lead_minutes"] + 20)
     out = []
     for h in cfg["offsets_hours"]:
         target = release + dt.timedelta(hours=h)
         target = target.replace(second=0, microsecond=0)
-        points, windows = busy_times(sc, target)
-        best = None
-        for step in range(0, 12 * 12):            # +-12 h in 5-minute steps, nearest first
-            for sign in (1, -1):
-                c = target + sign * dt.timedelta(minutes=5 * step)
-                c = c - dt.timedelta(minutes=c.minute % 5)
-                if c < earliest or c < target - dt.timedelta(hours=1):
-                    continue
-                if any(abs(c - p) < gap for p in points + out):
-                    continue
-                if any(a - dt.timedelta(minutes=cfg["lead_minutes"]) <= c <= b for a, b in windows):
-                    continue
-                best = c
-                break
-            if best:
-                break
-        out.append(best or target)
+        # nearest free time within MAX_SHIFT_HOURS; only a day with no such time looks up to 12 h
+        out.append(free_time(target, sc, cfg, out, earliest)
+                   or free_time(target, sc, cfg, out, earliest, max_hours=12) or target)
     return out
+
+
+def free_time(target, sc, cfg, taken=(), earliest=None, max_hours=None):
+    """The nearest time to `target` (5-minute grid, within +-MAX_SHIFT_HOURS, never more than 1 h
+    early) that is >= min_gap_minutes from every regular Short slot and from `taken`, and outside
+    documentary production. None when there is none."""
+    gap = dt.timedelta(minutes=cfg["min_gap_minutes"])
+    points, windows = busy_times(sc, target)
+    for step in range(0, (max_hours or MAX_SHIFT_HOURS) * 12 + 1):   # 5-minute steps, nearest first
+        for sign in (1, -1):
+            c = target + sign * dt.timedelta(minutes=5 * step)
+            c = c - dt.timedelta(minutes=c.minute % 5)
+            if (earliest and c < earliest) or c < target - dt.timedelta(hours=1):
+                continue
+            if any(abs(c - p) < gap for p in list(points) + list(taken)):
+                continue
+            if any(a - dt.timedelta(minutes=cfg["lead_minutes"]) <= c <= b for a, b in windows):
+                continue
+            return c
+    return None
+
+
+def reschedule_youtube(sid, reason, now=None):
+    """A real YouTube limit stopped the upload of documentary Short `sid`: move its YouTube part to
+    the first free time after the limit lifts (API quota: midnight Pacific = 08:00 UTC; the
+    channel's own upload limit: 24 h later), keep Instagram/Facebook as they are, log the reason
+    in the schedule. Returns the new UTC time."""
+    cfg, sc = settings()
+    now = now or dt.datetime.now(dt.timezone.utc)
+    sched_path = OUT / "schedule.json"
+    sched = json.loads(sched_path.read_text()) if sched_path.exists() else []
+    if reason == "uploadLimitExceeded":
+        after = now + dt.timedelta(hours=24)
+    else:
+        after = dt.datetime(now.year, now.month, now.day, 8, 15, tzinfo=dt.timezone.utc)
+        if after <= now:
+            after += dt.timedelta(days=1)
+    taken = [_parse(e["at"]) for e in sched if e.get("id") != sid]
+    at = None
+    for h in range(0, 48, 6):                       # first free time from the reset on
+        at = free_time(after + dt.timedelta(hours=h + 1), sc, cfg, taken, after)
+        if at:
+            break
+    at = at or after
+    entry = next((e for e in sched if e.get("id") == sid), None)
+    if entry is None:
+        raise KeyError(f"{sid} is not in {sched_path.name}")
+    entry.setdefault("log", []).append({"at": now.strftime("%Y-%m-%dT%H:%MZ"), "event": "youtube limit",
+                                        "reason": reason, "moved_from": entry["at"],
+                                        "to": at.strftime("%Y-%m-%dT%H:%M:%SZ")})
+    entry["at"], entry["platforms"] = at.strftime("%Y-%m-%dT%H:%M:%SZ"), "youtube"
+    sched.sort(key=lambda e: e["at"])
+    sched_path.write_text(json.dumps(sched, indent=1) + "\n")
+    return at
 
 
 def quota_day(t):
@@ -642,14 +685,9 @@ def youtube_uploads(day, sc, sched, skip_id=None):
     start = dt.datetime(day.year, day.month, day.day, 8, tzinfo=dt.timezone.utc)
     points, _ = busy_times(sc, start + dt.timedelta(hours=12))
     n = sum(1 for p in points if quota_day(p) == day)
-    doc = tuple(map(int, sc.get("documentary_utc", "20:10").split(":")))
-    every = int(sc.get("documentary_every_days", 2))
-    anchor = dt.date.fromisoformat(sc.get("documentary_anchor", "2026-12-12"))
     lead = int(sc.get("documentary_lead_minutes", 240))
-    for d in (day - dt.timedelta(days=1), day, day + dt.timedelta(days=1)):
-        if every > 0 and d >= anchor and (d - anchor).days % every == 0:
-            up = dt.datetime(d.year, d.month, d.day, doc[0], doc[1], tzinfo=dt.timezone.utc) - dt.timedelta(minutes=lead)
-            n += quota_day(up) == day
+    for r in docslots.releases(sc, start - dt.timedelta(days=1), start + dt.timedelta(days=2)):
+        n += quota_day(r["at"] - dt.timedelta(minutes=lead)) == day
     n += sum(1 for e in sched if e.get("id") != skip_id and "youtube" in e.get("platforms", "youtube")
              and quota_day(e["at"]) == day)
     return n
@@ -676,12 +714,10 @@ def write(doc_id, release, video_id=None, now=None):
             print(f"[doc-shorts] {s['id']}: already published, kept as is")
             continue
         s["publish_at"] = at.strftime("%Y-%m-%dT%H:%M:%SZ")
-        # YouTube allows about six uploads a day on the default API quota (10,000 units, 1,600 per
-        # upload): the regular Shorts and the films keep their uploads; a documentary Short goes to
-        # YouTube only when its quota day has room, and to Instagram and Facebook in any case
+        # every documentary Short goes to all three platforms. A real YouTube limit error at upload
+        # time moves only its YouTube part (reschedule_youtube); no fixed daily count is assumed
         sched = [e for e in sched if e["id"] != s["id"]]
-        room = youtube_uploads(quota_day(at), sc, sched, s["id"]) < int(cfg.get("youtube_daily_uploads", 6))
-        plats = "youtube,instagram,facebook" if room else "instagram,facebook"
+        plats = "youtube,instagram,facebook"
         s["platforms"] = plats
         path.write_text(json.dumps(s, indent=1, ensure_ascii=False) + "\n")
         sched.append({"id": s["id"], "script": str(path.relative_to(ROOT)), "at": s["publish_at"],
