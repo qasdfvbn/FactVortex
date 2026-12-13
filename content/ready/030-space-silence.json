@@ -1,0 +1,18 @@
+{
+ "id": "030-space-silence",
+ "kind": "short",
+ "asset": "030-space-silence.tar",
+ "sha256": "8adf840f2f2cdde77cbf7284c85abcd9131fa12e615053bdf925c78edc26dcb3",
+ "bytes": 15994880,
+ "video_key": "c64e0ea0f402b9c7eee8",
+ "qc": "PASS",
+ "rendered": "2026-12-13T18:04:46Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 9
+ },
+ "artifact": true
+}

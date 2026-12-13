@@ -1,0 +1,18 @@
+{
+ "id": "013-lightning-hotter-sun",
+ "kind": "short",
+ "asset": "013-lightning-hotter-sun.tar",
+ "sha256": "8da3535356d3c0b49abf17ad0fe7ab8dc33f65eb0bcfaf21033870d007682c1d",
+ "bytes": 17448960,
+ "video_key": "1d21bf2d8f733e526424",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:25:22Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 8,
+  "video_shots": 8
+ },
+ "artifact": true
+}

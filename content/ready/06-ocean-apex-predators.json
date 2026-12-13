@@ -1,0 +1,15 @@
+{
+ "id": "06-ocean-apex-predators",
+ "kind": "documentary",
+ "asset": "06-ocean-apex-predators.tar",
+ "sha256": "567ca1c7be7c966274a741ce176a70d06f60f9ea680d9f04ae01804d1f174e68",
+ "bytes": 498954240,
+ "video_key": "7f23a5a264b8fe458753",
+ "qc": "PASS",
+ "rendered": "2026-12-13T18:21:20Z",
+ "run": "49138423065",
+ "checks": {
+  "documentary_qc": "QC PASS, 504s, natural voice"
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d07-1-moment-arctic-survivors",
+ "kind": "doc-short",
+ "asset": "d07-1-moment-arctic-survivors.tar",
+ "sha256": "7dbf039f3dc16f2a6ebd92fc69d2cf73f2ddb059625f2f858aad133d3099fca3",
+ "bytes": 28641280,
+ "video_key": "52ac8d3c82a349b255c3",
+ "qc": "PASS",
+ "rendered": "2026-12-13T18:14:06Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12
+ },
+ "artifact": true
+}

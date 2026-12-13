@@ -1,0 +1,18 @@
+{
+ "id": "028-banana-radioactive",
+ "kind": "short",
+ "asset": "028-banana-radioactive.tar",
+ "sha256": "ccce47aa6a7b92021ec6823b8e391ff102de378db19bd28d3db23de4e4175915",
+ "bytes": 31344640,
+ "video_key": "0454e9f679b064f2f8ed",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:52:06Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}

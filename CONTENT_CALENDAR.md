@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-13T18:52Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-13T19:10Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,17 +11,20 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| doc-short | Script Ready | 44 |
-| documentary | Script Ready | 15 |
-| short | Script Ready | 150 |
+| doc-short | Ready to Publish | 6 |
+| doc-short | Script Ready | 38 |
+| documentary | Ready to Publish | 1 |
+| documentary | Script Ready | 14 |
+| short | Ready to Publish | 29 |
+| short | Script Ready | 121 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 150 | 0 | 0 | 0 | 0 | 0 | 0 | 150 |
-| documentary | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 15 |
-| doc-short | 44 | 0 | 0 | 0 | 0 | 0 | 0 | 44 |
+| short | 150 | 29 | 29 | 29 | 0 | 0 | 0 | 121 |
+| documentary | 15 | 1 | 1 | 1 | 0 | 0 | 0 | 14 |
+| doc-short | 44 | 6 | 6 | 6 | 0 | 0 | 0 | 38 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -51,46 +54,46 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 03:40 | 00:40 | Short | Butterflies Taste With Their Feet | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 05:40 | 02:40 | Short | Oxford University Is Older Than the Aztecs | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 07:40 | 04:40 | Short | Lightning Is Hotter Than the Sun | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 15:40 | 12:40 | Short | There Are More Trees on Earth Than Stars in Our Galaxy | Script Ready | YouTube, Instagram, Facebook |
-| Mon 14 Dec | 18:40 | 15:40 | Short | A Group of Flamingos Is Called a Flamboyance | Script Ready | YouTube, Instagram, Facebook |
+| Sun 13 Dec | 23:40 | 20:40 | Doc Short | How Lions Really Hunt (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 03:40 | 00:40 | Short | Butterflies Taste With Their Feet | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 05:40 | 02:40 | Short | Oxford University Is Older Than the Aztecs | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 07:40 | 04:40 | Short | Lightning Is Hotter Than the Sun | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 15:40 | 12:40 | Short | There Are More Trees on Earth Than Stars in Our Galaxy | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 18:40 | 15:40 | Short | A Group of Flamingos Is Called a Flamboyance | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 03:10 | 00:10 | **Documentary** | A Journey Through the Solar System in Real NASA Images | Script Ready | YouTube |
-| Tue 15 Dec | 03:40 | 00:40 | Short | Mount Everest Is Still Growing | Script Ready | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 05:40 | 02:40 | Short | The Eiffel Tower Grows in Summer | Script Ready | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 07:40 | 04:40 | Short | Saturn Would Float in Water | Script Ready | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 09:10 | 06:10 | Doc Short | Our Moon Is the Only Other World Humans Have Walked on (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 15:40 | 12:40 | Short | A Blue Whale's Heart Is the Size of a Car | Script Ready | YouTube, Instagram, Facebook |
-| Tue 15 Dec | 18:40 | 15:40 | Short | This Shrimp's Snap Is Almost as Hot as the Sun | Script Ready | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 03:40 | 00:40 | Short | Mount Everest Is Still Growing | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 05:40 | 02:40 | Short | The Eiffel Tower Grows in Summer | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 07:40 | 04:40 | Short | Saturn Would Float in Water | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 09:10 | 06:10 | Doc Short | Our Moon Is the Only Other World Humans Have Walked on (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 15:40 | 12:40 | Short | A Blue Whale's Heart Is the Size of a Car | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 18:40 | 15:40 | Short | This Shrimp's Snap Is Almost as Hot as the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 21:10 | 18:10 | Doc Short | A Journey Through the Solar System in Real NASA Images – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 03:40 | 00:40 | Short | This Tiny Animal Survived Outer Space | Script Ready | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 05:40 | 02:40 | Short | Half Your Oxygen Comes From the Ocean | Script Ready | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 07:40 | 04:40 | Short | A Hummingbird's Heart Beats 1,200 Times a Minute | Script Ready | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 15:40 | 12:40 | Short | The Sunlight You See Is 8 Minutes Old | Script Ready | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 18:40 | 15:40 | Short | This Shrimp Punches Like a Bullet | Script Ready | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 23:10 | 20:10 | **Documentary** | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | Script Ready | YouTube |
-| Thu 17 Dec | 03:40 | 00:40 | Short | You Can't See the Great Wall From Space | Script Ready | YouTube, Instagram, Facebook |
-| Thu 17 Dec | 05:40 | 02:40 | Short | Sloths Can Hold Their Breath for 40 Minutes | Script Ready | YouTube, Instagram, Facebook |
-| Thu 17 Dec | 07:40 | 04:40 | Short | Bananas Are Slightly Radioactive | Script Ready | YouTube, Instagram, Facebook |
-| Thu 17 Dec | 08:55 | 05:55 | Doc Short | The Great White's Senses Are Astonishing (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Thu 17 Dec | 15:40 | 12:40 | Short | Your Stomach Makes a New Lining Every Few Days | Script Ready | YouTube, Instagram, Facebook |
-| Thu 17 Dec | 17:10 | 14:10 | Doc Short | Where Sunlight Never Reaches, Many Hunters Make Their Own Light (fact) | Script Ready | YouTube, Instagram, Facebook |
-| Thu 17 Dec | 18:40 | 15:40 | Short | Space Is Completely Silent | Script Ready | YouTube, Instagram, Facebook |
-| Fri 18 Dec | 03:40 | 00:40 | Short | Koalas Sleep Up to 20 Hours a Day | Script Ready | YouTube, Instagram, Facebook |
-| Fri 18 Dec | 05:40 | 02:40 | Short | Goldfish Don't Have 3-Second Memories | Script Ready | YouTube, Instagram, Facebook |
-| Fri 18 Dec | 07:40 | 04:40 | Short | You're Moving 107,000 km/h Right Now | Script Ready | YouTube, Instagram, Facebook |
+| Wed 16 Dec | 03:40 | 00:40 | Short | This Tiny Animal Survived Outer Space | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 16 Dec | 05:40 | 02:40 | Short | Half Your Oxygen Comes From the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 16 Dec | 07:40 | 04:40 | Short | A Hummingbird's Heart Beats 1,200 Times a Minute | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 16 Dec | 15:40 | 12:40 | Short | The Sunlight You See Is 8 Minutes Old | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 16 Dec | 18:40 | 15:40 | Short | This Shrimp Punches Like a Bullet | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 16 Dec | 23:10 | 20:10 | **Documentary** | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | Ready to Publish | YouTube |
+| Thu 17 Dec | 03:40 | 00:40 | Short | You Can't See the Great Wall From Space | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 05:40 | 02:40 | Short | Sloths Can Hold Their Breath for 40 Minutes | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 07:40 | 04:40 | Short | Bananas Are Slightly Radioactive | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 08:55 | 05:55 | Doc Short | The Great White's Senses Are Astonishing (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 15:40 | 12:40 | Short | Your Stomach Makes a New Lining Every Few Days | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 17:10 | 14:10 | Doc Short | Where Sunlight Never Reaches, Many Hunters Make Their Own Light (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 18:40 | 15:40 | Short | Space Is Completely Silent | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 18 Dec | 03:40 | 00:40 | Short | Koalas Sleep Up to 20 Hours a Day | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 18 Dec | 05:40 | 02:40 | Short | Goldfish Don't Have 3-Second Memories | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 18 Dec | 07:40 | 04:40 | Short | You're Moving 107,000 km/h Right Now | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 11:10 | 08:10 | Doc Short | Apex Predators of the Ocean – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
-| Fri 18 Dec | 15:40 | 12:40 | Short | Elephants Can Hear With Their Feet | Script Ready | YouTube, Instagram, Facebook |
-| Fri 18 Dec | 18:40 | 15:40 | Short | The Frog That Freezes Solid | Script Ready | YouTube, Instagram, Facebook |
+| Fri 18 Dec | 15:40 | 12:40 | Short | Elephants Can Hear With Their Feet | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 18 Dec | 18:40 | 15:40 | Short | The Frog That Freezes Solid | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 03:10 | 00:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Script Ready | YouTube |
-| Sat 19 Dec | 03:40 | 00:40 | Short | Axolotls Can Regrow Body Parts | Script Ready | YouTube, Instagram, Facebook |
-| Sat 19 Dec | 05:40 | 02:40 | Short | A Fish That Makes Its Own Electricity | Script Ready | YouTube, Instagram, Facebook |
-| Sat 19 Dec | 07:40 | 04:40 | Short | The Truth About Chameleon Colors | Script Ready | YouTube, Instagram, Facebook |
-| Sat 19 Dec | 09:10 | 06:10 | Doc Short | How Arctic Foxes Really Hunt (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Sat 19 Dec | 15:40 | 12:40 | Short | The Bird That Mimics Machines | Script Ready | YouTube, Instagram, Facebook |
+| Sat 19 Dec | 03:40 | 00:40 | Short | Axolotls Can Regrow Body Parts | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 19 Dec | 05:40 | 02:40 | Short | A Fish That Makes Its Own Electricity | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 19 Dec | 07:40 | 04:40 | Short | The Truth About Chameleon Colors | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 19 Dec | 09:10 | 06:10 | Doc Short | How Arctic Foxes Really Hunt (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 19 Dec | 15:40 | 12:40 | Short | The Bird That Mimics Machines | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 18:40 | 15:40 | Short | Your Brain Runs on 20 Watts | Script Ready | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 21:10 | 18:10 | Doc Short | Many Arctic Birds Do Not Stay for the Winter (fact) | Script Ready | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 03:40 | 00:40 | Short | Your Bones Are Constantly Rebuilding | Script Ready | YouTube, Instagram, Facebook |

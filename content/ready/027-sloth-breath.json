@@ -1,0 +1,18 @@
+{
+ "id": "027-sloth-breath",
+ "kind": "short",
+ "asset": "027-sloth-breath.tar",
+ "sha256": "c1763595fd1e94ce5461092d11485a58103bb75a3bf84a3dadf86d78619d6cd3",
+ "bytes": 19804160,
+ "video_key": "62edc6982610522738df",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:47:41Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 2
+ },
+ "artifact": true
+}

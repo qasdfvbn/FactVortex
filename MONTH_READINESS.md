@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-13T18:52Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-13T19:10Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -8,63 +8,63 @@
 
 | النوع | المطلوب | جاهز فعلاً (ملف نهائي محفوظ اجتاز الفحص، أو منشور) | المتبقي |
 |---|---|---|---|
-| شورت | 150 | 0 | 150 |
-| وثائقي | 15 | 0 | 15 |
-| مقتطف وثائقي | 45 | 0 | 45 |
+| شورت | 150 | 29 | 121 |
+| وثائقي | 15 | 1 | 14 |
+| مقتطف وثائقي | 45 | 4 | 41 |
 
 التجهيز يكتمل عند وجود الملف النهائي لكل قطعة؛ النشر يبقى موزعاً على الجدول.
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 150 | 0 | 0 | 0 | 0 | 0 | 150 |
-| وثائقي | 15 | 0 | 0 | 0 | 0 | 0 | 15 |
-| مقتطف وثائقي | 44 | 0 | 0 | 0 | 0 | 0 | 44 |
-| **المجموع** | 209 | 0 | 0 | 0 | 0 | 0 | 209 |
+| شورت | 150 | 29 | 29 | 29 | 0 | 0 | 121 |
+| وثائقي | 15 | 1 | 1 | 1 | 0 | 0 | 14 |
+| مقتطف وثائقي | 44 | 6 | 6 | 6 | 0 | 0 | 38 |
+| **المجموع** | 209 | 36 | 36 | 36 | 0 | 0 | 173 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 13/12 23:40 | 13/12 20:40 | مقتطف وثائقي | d04-1-moment-savanna-predators | How Lions Really Hunt | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 14/12 03:40 | 14/12 00:40 | شورت | 011-butterflies-taste-feet | Butterflies Taste With Their Feet | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 14/12 05:40 | 14/12 02:40 | شورت | 012-oxford-aztecs | Oxford University Is Older Than the Aztecs | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 14/12 07:40 | 14/12 04:40 | شورت | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 14/12 11:30 | 14/12 08:30 | مقتطف وثائقي | d04-3-teaser-savanna-predators | Kings of the Savanna / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 14/12 15:40 | 14/12 12:40 | شورت | 014-trees-vs-stars | There Are More Trees on Earth Than Stars in Our Galaxy | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 14/12 18:40 | 14/12 15:40 | شورت | 015-flamingo-flamboyance | A Group of Flamingos Is Called a Flamboyance | نص جاهز (لا ملف بعد) | — | — |
+| الأحد 13/12 23:40 | 13/12 20:40 | مقتطف وثائقي | d04-1-moment-savanna-predators | How Lions Really Hunt | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d04-1-moment-savanna-predators.tar (sha256 e861db157a) | — |
+| الاثنين 14/12 03:40 | 14/12 00:40 | شورت | 011-butterflies-taste-feet | Butterflies Taste With Their Feet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/011-butterflies-taste-feet.tar (sha256 f6ef8e43ff) | — |
+| الاثنين 14/12 05:40 | 14/12 02:40 | شورت | 012-oxford-aztecs | Oxford University Is Older Than the Aztecs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/012-oxford-aztecs.tar (sha256 ed74e2d8c5) | — |
+| الاثنين 14/12 07:40 | 14/12 04:40 | شورت | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/013-lightning-hotter-sun.tar (sha256 8da3535356) | — |
+| الاثنين 14/12 11:30 | 14/12 08:30 | مقتطف وثائقي | d04-3-teaser-savanna-predators | Kings of the Savanna / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d04-3-teaser-savanna-predators.tar (sha256 ffe4c53930) | — |
+| الاثنين 14/12 15:40 | 14/12 12:40 | شورت | 014-trees-vs-stars | There Are More Trees on Earth Than Stars in Our Galaxy | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/014-trees-vs-stars.tar (sha256 ebabe38b2a) | — |
+| الاثنين 14/12 18:40 | 14/12 15:40 | شورت | 015-flamingo-flamboyance | A Group of Flamingos Is Called a Flamboyance | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/015-flamingo-flamboyance.tar (sha256 d1f6ee65bb) | — |
 | الثلاثاء 15/12 03:10 | 15/12 00:10 | وثائقي | 05-planets-real-footage | A Journey Through the Solar System in Real NASA Images | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 15/12 03:40 | 15/12 00:40 | شورت | 016-everest-growing | Mount Everest Is Still Growing | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 15/12 05:40 | 15/12 02:40 | شورت | 017-eiffel-summer | The Eiffel Tower Grows in Summer | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 15/12 07:40 | 15/12 04:40 | شورت | 018-saturn-floats | Saturn Would Float in Water | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 15/12 09:10 | 15/12 06:10 | مقتطف وثائقي | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 15/12 15:40 | 15/12 12:40 | شورت | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 15/12 18:40 | 15/12 15:40 | شورت | 020-pistol-shrimp | This Shrimp's Snap Is Almost as Hot as the Sun | نص جاهز (لا ملف بعد) | — | — |
+| الثلاثاء 15/12 03:40 | 15/12 00:40 | شورت | 016-everest-growing | Mount Everest Is Still Growing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/016-everest-growing.tar (sha256 b468519d73) | — |
+| الثلاثاء 15/12 05:40 | 15/12 02:40 | شورت | 017-eiffel-summer | The Eiffel Tower Grows in Summer | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/017-eiffel-summer.tar (sha256 ba1c48db11) | — |
+| الثلاثاء 15/12 07:40 | 15/12 04:40 | شورت | 018-saturn-floats | Saturn Would Float in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/018-saturn-floats.tar (sha256 3e0579cf38) | — |
+| الثلاثاء 15/12 09:10 | 15/12 06:10 | مقتطف وثائقي | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-1-moment-planets-real-footage.tar (sha256 caac10fb52) | — |
+| الثلاثاء 15/12 15:40 | 15/12 12:40 | شورت | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/019-blue-whale-heart.tar (sha256 35a6a77c7c) | — |
+| الثلاثاء 15/12 18:40 | 15/12 15:40 | شورت | 020-pistol-shrimp | This Shrimp's Snap Is Almost as Hot as the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/020-pistol-shrimp.tar (sha256 ce0e04cee0) | — |
 | الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 16/12 03:40 | 16/12 00:40 | شورت | 021-tardigrades-space | This Tiny Animal Survived Outer Space | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 16/12 05:40 | 16/12 02:40 | شورت | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 16/12 07:40 | 16/12 04:40 | شورت | 023-hummingbird-heart | A Hummingbird's Heart Beats 1,200 Times a Minute | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 16/12 15:40 | 16/12 12:40 | شورت | 024-sunlight-8-minutes | The Sunlight You See Is 8 Minutes Old | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 16/12 18:40 | 16/12 15:40 | شورت | 025-mantis-shrimp-punch | This Shrimp Punches Like a Bullet | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 16/12 23:10 | 16/12 20:10 | وثائقي | 06-ocean-apex-predators | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 17/12 03:40 | 17/12 00:40 | شورت | 026-great-wall-myth | You Can't See the Great Wall From Space | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 17/12 05:40 | 17/12 02:40 | شورت | 027-sloth-breath | Sloths Can Hold Their Breath for 40 Minutes | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 17/12 07:40 | 17/12 04:40 | شورت | 028-banana-radioactive | Bananas Are Slightly Radioactive | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 17/12 08:55 | 17/12 05:55 | مقتطف وثائقي | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 17/12 15:40 | 17/12 12:40 | شورت | 029-stomach-acid-lining | Your Stomach Makes a New Lining Every Few Days | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 17/12 17:10 | 17/12 14:10 | مقتطف وثائقي | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 17/12 18:40 | 17/12 15:40 | شورت | 030-space-silence | Space Is Completely Silent | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 18/12 03:40 | 18/12 00:40 | شورت | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 18/12 05:40 | 18/12 02:40 | شورت | 032-goldfish-memory-myth | Goldfish Don't Have 3-Second Memories | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 18/12 07:40 | 18/12 04:40 | شورت | 033-earth-speed | You're Moving 107,000 km/h Right Now | نص جاهز (لا ملف بعد) | — | — |
+| الأربعاء 16/12 03:40 | 16/12 00:40 | شورت | 021-tardigrades-space | This Tiny Animal Survived Outer Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/021-tardigrades-space.tar (sha256 d675f2337a) | — |
+| الأربعاء 16/12 05:40 | 16/12 02:40 | شورت | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/022-phytoplankton-oxygen.tar (sha256 c097446101) | — |
+| الأربعاء 16/12 07:40 | 16/12 04:40 | شورت | 023-hummingbird-heart | A Hummingbird's Heart Beats 1,200 Times a Minute | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/023-hummingbird-heart.tar (sha256 527c65e5e8) | — |
+| الأربعاء 16/12 15:40 | 16/12 12:40 | شورت | 024-sunlight-8-minutes | The Sunlight You See Is 8 Minutes Old | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/024-sunlight-8-minutes.tar (sha256 e5d1bcc8c3) | — |
+| الأربعاء 16/12 18:40 | 16/12 15:40 | شورت | 025-mantis-shrimp-punch | This Shrimp Punches Like a Bullet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/025-mantis-shrimp-punch.tar (sha256 1388002716) | — |
+| الأربعاء 16/12 23:10 | 16/12 20:10 | وثائقي | 06-ocean-apex-predators | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/06-ocean-apex-predators.tar (sha256 567ca1c7be) | — |
+| الخميس 17/12 03:40 | 17/12 00:40 | شورت | 026-great-wall-myth | You Can't See the Great Wall From Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/026-great-wall-myth.tar (sha256 ab64b3f698) | — |
+| الخميس 17/12 05:40 | 17/12 02:40 | شورت | 027-sloth-breath | Sloths Can Hold Their Breath for 40 Minutes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/027-sloth-breath.tar (sha256 c1763595fd) | — |
+| الخميس 17/12 07:40 | 17/12 04:40 | شورت | 028-banana-radioactive | Bananas Are Slightly Radioactive | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/028-banana-radioactive.tar (sha256 ccce47aa6a) | — |
+| الخميس 17/12 08:55 | 17/12 05:55 | مقتطف وثائقي | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-1-moment-ocean-apex-predators.tar (sha256 0cb04691a6) | — |
+| الخميس 17/12 15:40 | 17/12 12:40 | شورت | 029-stomach-acid-lining | Your Stomach Makes a New Lining Every Few Days | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/029-stomach-acid-lining.tar (sha256 6cf2a9be51) | — |
+| الخميس 17/12 17:10 | 17/12 14:10 | مقتطف وثائقي | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-2-fact-ocean-apex-predators.tar (sha256 a16246272d) | — |
+| الخميس 17/12 18:40 | 17/12 15:40 | شورت | 030-space-silence | Space Is Completely Silent | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/030-space-silence.tar (sha256 8adf840f2f) | — |
+| الجمعة 18/12 03:40 | 18/12 00:40 | شورت | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/031-koala-sleep.tar (sha256 19e7a2cd88) | — |
+| الجمعة 18/12 05:40 | 18/12 02:40 | شورت | 032-goldfish-memory-myth | Goldfish Don't Have 3-Second Memories | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/032-goldfish-memory-myth.tar (sha256 adfd28b14a) | — |
+| الجمعة 18/12 07:40 | 18/12 04:40 | شورت | 033-earth-speed | You're Moving 107,000 km/h Right Now | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/033-earth-speed.tar (sha256 b6a4d6fb4c) | — |
 | الجمعة 18/12 11:10 | 18/12 08:10 | مقتطف وثائقي | d06-3-teaser-ocean-apex-predators | Apex Predators of the Ocean / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 18/12 15:40 | 18/12 12:40 | شورت | 034-elephant-ground-hearing | Elephants Can Hear With Their Feet | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 18/12 18:40 | 18/12 15:40 | شورت | 040-frozen-frog | The Frog That Freezes Solid | نص جاهز (لا ملف بعد) | — | — |
+| الجمعة 18/12 15:40 | 18/12 12:40 | شورت | 034-elephant-ground-hearing | Elephants Can Hear With Their Feet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/034-elephant-ground-hearing.tar (sha256 288d0d6e26) | — |
+| الجمعة 18/12 18:40 | 18/12 15:40 | شورت | 040-frozen-frog | The Frog That Freezes Solid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/040-frozen-frog.tar (sha256 626e752bd1) | — |
 | السبت 19/12 03:10 | 19/12 00:10 | وثائقي | 07-arctic-survivors | Frozen Kingdom: How Animals Survive the Arctic | نص جاهز (لا ملف بعد) | — | — |
-| السبت 19/12 03:40 | 19/12 00:40 | شورت | 041-axolotl-regeneration | Axolotls Can Regrow Body Parts | نص جاهز (لا ملف بعد) | — | — |
-| السبت 19/12 05:40 | 19/12 02:40 | شورت | 042-electric-eel | A Fish That Makes Its Own Electricity | نص جاهز (لا ملف بعد) | — | — |
-| السبت 19/12 07:40 | 19/12 04:40 | شورت | 043-chameleon-color | The Truth About Chameleon Colors | نص جاهز (لا ملف بعد) | — | — |
-| السبت 19/12 09:10 | 19/12 06:10 | مقتطف وثائقي | d07-1-moment-arctic-survivors | How Arctic Foxes Really Hunt | نص جاهز (لا ملف بعد) | — | — |
-| السبت 19/12 15:40 | 19/12 12:40 | شورت | 044-lyrebird-mimic | The Bird That Mimics Machines | نص جاهز (لا ملف بعد) | — | — |
+| السبت 19/12 03:40 | 19/12 00:40 | شورت | 041-axolotl-regeneration | Axolotls Can Regrow Body Parts | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/041-axolotl-regeneration.tar (sha256 aeaf417e62) | — |
+| السبت 19/12 05:40 | 19/12 02:40 | شورت | 042-electric-eel | A Fish That Makes Its Own Electricity | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/042-electric-eel.tar (sha256 e157dc4347) | — |
+| السبت 19/12 07:40 | 19/12 04:40 | شورت | 043-chameleon-color | The Truth About Chameleon Colors | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/043-chameleon-color.tar (sha256 7be16adf3a) | — |
+| السبت 19/12 09:10 | 19/12 06:10 | مقتطف وثائقي | d07-1-moment-arctic-survivors | How Arctic Foxes Really Hunt | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d07-1-moment-arctic-survivors.tar (sha256 7dbf039f3d) | — |
+| السبت 19/12 15:40 | 19/12 12:40 | شورت | 044-lyrebird-mimic | The Bird That Mimics Machines | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/044-lyrebird-mimic.tar (sha256 6766750509) | — |
 | السبت 19/12 18:40 | 19/12 15:40 | شورت | 045-brain-energy | Your Brain Runs on 20 Watts | نص جاهز (لا ملف بعد) | — | — |
 | السبت 19/12 21:10 | 19/12 18:10 | مقتطف وثائقي | d07-2-fact-arctic-survivors | Many Arctic Birds Do Not Stay for the Winter | نص جاهز (لا ملف بعد) | — | — |
 | الأحد 20/12 03:40 | 20/12 00:40 | شورت | 046-bone-remodeling | Your Bones Are Constantly Rebuilding | نص جاهز (لا ملف بعد) | — | — |

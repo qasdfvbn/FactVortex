@@ -1,0 +1,18 @@
+{
+ "id": "040-frozen-frog",
+ "kind": "short",
+ "asset": "040-frozen-frog.tar",
+ "sha256": "626e752bd173c8f6eec0a36db674649c1098cad6243c2ee9ea25079a5bb041d0",
+ "bytes": 26931200,
+ "video_key": "763e3787b3b513718c08",
+ "qc": "PASS",
+ "rendered": "2026-12-13T18:05:49Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "d04-3-teaser-savanna-predators",
+ "kind": "doc-short",
+ "asset": "d04-3-teaser-savanna-predators.tar",
+ "sha256": "ffe4c5393026d2c301c8f05c37ea63281459ba04820f01c7cf152f5cac0db87c",
+ "bytes": 26470400,
+ "video_key": "7fdd0ffe68702a0e6ebc",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:27:01Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}

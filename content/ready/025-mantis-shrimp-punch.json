@@ -1,0 +1,18 @@
+{
+ "id": "025-mantis-shrimp-punch",
+ "kind": "short",
+ "asset": "025-mantis-shrimp-punch.tar",
+ "sha256": "138800271688291a311ffc2f70f5eca0cae7bc629ee343128a7472510c1e0c29",
+ "bytes": 29573120,
+ "video_key": "cd9e5684a5bd854b58e4",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:45:19Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 8
+ },
+ "artifact": true
+}

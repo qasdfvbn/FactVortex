@@ -1,0 +1,18 @@
+{
+ "id": "014-trees-vs-stars",
+ "kind": "short",
+ "asset": "014-trees-vs-stars.tar",
+ "sha256": "ebabe38b2a869a6f77490b8faf55b456517df654aa36ee65ef8b0be0c8d75693",
+ "bytes": 22374400,
+ "video_key": "2fe35e5cbcdccfa8326f",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:31:27Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11
+ },
+ "artifact": true
+}

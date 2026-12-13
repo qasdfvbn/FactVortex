@@ -1,0 +1,18 @@
+{
+ "id": "019-blue-whale-heart",
+ "kind": "short",
+ "asset": "019-blue-whale-heart.tar",
+ "sha256": "35a6a77c7c8907b165e7ca184b4be8826a6d0d7db96ef244a8d1d2fbccdd2e76",
+ "bytes": 13516800,
+ "video_key": "fb2d552f4eeec2b76d4e",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:36:41Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 2
+ },
+ "artifact": true
+}

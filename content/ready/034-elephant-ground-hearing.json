@@ -1,0 +1,18 @@
+{
+ "id": "034-elephant-ground-hearing",
+ "kind": "short",
+ "asset": "034-elephant-ground-hearing.tar",
+ "sha256": "288d0d6e2682efdf27b029f356052e2102799567c9a0d2d16d872876c26a540d",
+ "bytes": 17172480,
+ "video_key": "634225b6d51a63e33fb7",
+ "qc": "PASS",
+ "rendered": "2026-12-13T18:04:26Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 7,
+  "video_shots": 7
+ },
+ "artifact": true
+}

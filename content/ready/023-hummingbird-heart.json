@@ -1,0 +1,18 @@
+{
+ "id": "023-hummingbird-heart",
+ "kind": "short",
+ "asset": "023-hummingbird-heart.tar",
+ "sha256": "527c65e5e8dfc11d357d100a0dc135ec9c75bd43be6887e5ba34029af537aad7",
+ "bytes": 19435520,
+ "video_key": "b4d7359ab29fad14cc0c",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:43:14Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}

@@ -1,0 +1,18 @@
+{
+ "id": "017-eiffel-summer",
+ "kind": "short",
+ "asset": "017-eiffel-summer.tar",
+ "sha256": "ba1c48db11b8ce5ad633172dc1e36f83293a19b542173764da4328a60316740e",
+ "bytes": 31150080,
+ "video_key": "4354dd5244cac9390f43",
+ "qc": "PASS",
+ "rendered": "2026-12-13T17:33:19Z",
+ "run": "49138423065",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10
+ },
+ "artifact": true
+}
