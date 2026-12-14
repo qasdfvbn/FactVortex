@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-13T22:48Z",
+ "generated": "2026-12-14T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-14T00:40:00Z",
-   "kind": "short",
-   "id": "011-butterflies-taste-feet",
-   "title": "Butterflies Taste With Their Feet",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-14T02:40:00Z",
    "kind": "short",
@@ -2232,19 +2222,29 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2027-01-13T00:40:00Z",
+   "kind": "short",
+   "id": "107-penicillin-accident",
+   "title": "The Accident That Saved Millions of Lives",
+   "category": "Strange Science Facts",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   }
  ],
  "summary": {
   "stages": {
    "short": {
     "script ready": 90,
-    "video produced": 54,
-    "passed review": 54,
-    "scheduled": 54,
+    "video produced": 53,
+    "passed review": 53,
+    "scheduled": 53,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 36
+    "to prepare": 37
    },
    "creative": {
     "script ready": 60,
@@ -2290,17 +2290,17 @@
    "doc-short: Script Ready": 24,
    "documentary: Ready to Publish": 5,
    "documentary: Script Ready": 10,
-   "short: Ready to Publish": 54,
-   "short: Script Ready": 36
+   "short: Ready to Publish": 53,
+   "short: Script Ready": 37
   },
-  "short_scripts_in_stock": 155,
+  "short_scripts_in_stock": 154,
   "documentary_scripts_in_stock": 15,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Wildlife and Animals": 52,
-   "Strange Science Facts": 47,
+   "Strange Science Facts": 48,
+   "Wildlife and Animals": 51,
    "Space and Astronomy": 37,
    "Extreme Nature": 31,
    "Ocean and Deep Sea": 14,

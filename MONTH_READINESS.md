@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-13T22:48Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -23,17 +23,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 90 | 54 | 54 | 54 | 0 | 0 | 36 |
+| شورت | 90 | 53 | 53 | 53 | 0 | 0 | 37 |
 | شورت إبداعي | 60 | 28 | 28 | 28 | 0 | 0 | 32 |
 | وثائقي | 15 | 5 | 5 | 5 | 0 | 0 | 10 |
 | مقتطف وثائقي | 46 | 22 | 22 | 22 | 0 | 0 | 24 |
-| **المجموع** | 211 | 109 | 109 | 109 | 0 | 0 | 102 |
+| **المجموع** | 211 | 108 | 108 | 108 | 0 | 0 | 103 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 14/12 03:40 | 14/12 00:40 | شورت | 011-butterflies-taste-feet | Butterflies Taste With Their Feet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/011-butterflies-taste-feet.tar (sha256 f6ef8e43ff) | — |
 | الاثنين 14/12 05:40 | 14/12 02:40 | شورت | 012-oxford-aztecs | Oxford University Is Older Than the Aztecs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/012-oxford-aztecs.tar (sha256 ed74e2d8c5) | — |
 | الاثنين 14/12 07:40 | 14/12 04:40 | شورت إبداعي | c001-bat-echolocation | How Bats Hunt in Total Darkness Using Echoes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c001-bat-echolocation.tar (sha256 f35c9643e7) | — |
 | الاثنين 14/12 11:30 | 14/12 08:30 | مقتطف وثائقي | d04-3-teaser-savanna-predators | Kings of the Savanna / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d04-3-teaser-savanna-predators.tar (sha256 ffe4c53930) | — |
@@ -244,6 +243,7 @@
 | الثلاثاء 12/01 15:40 | 12/01 12:40 | شورت إبداعي | c060-mercury-day-two-years | On Mercury, One Day Lasts 2 Years | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 12/01 17:10 | 12/01 14:10 | مقتطف وثائقي | d19-2-fact-rainforests-wildest-jungles | A Rainforest Is Built in Layers | نص جاهز (لا ملف بعد) | — | — |
 | الثلاثاء 12/01 18:40 | 12/01 15:40 | شورت | 106-why-we-yawn | Scientists Still Don't Know Why We Yawn | نص جاهز (لا ملف بعد) | — | — |
+| الأربعاء 13/01 03:40 | 13/01 00:40 | شورت | 107-penicillin-accident | The Accident That Saved Millions of Lives | نص جاهز (لا ملف بعد) | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -254,3 +254,4 @@
 | 2026-12-13 14:25 | d04-2-fact-savanna-predators | Crocodilians Have the Strongest Bite Ever Measured in a Living Animal | [رابط](https://youtu.be/7uBciYiPLBs) | [رابط](https://www.instagram.com/reel/Dg5H5QwOEhy/) | [رابط](https://www.facebook.com/reel/1842074717003984/) |
 | 2026-12-13 15:40 | 010-cloud-weight | A Cloud Weighs More Than 100 Elephants | [رابط](https://youtu.be/oeCQWDtVOQI) | [رابط](https://www.instagram.com/reel/Dg5ONq9K2fh/) | [رابط](https://www.facebook.com/reel/2788979144855236/) |
 | 2026-12-13 20:40 | d04-1-moment-savanna-predators | How Lions Really Hunt | [رابط](https://youtu.be/jhzWLCqPRBo) | [رابط](https://www.instagram.com/reel/Dg5wiU2N3Sa/) | [رابط](https://www.facebook.com/reel/1472397831730695/) |
+| 2026-12-14 00:40 | 011-butterflies-taste-feet | Butterflies Taste With Their Feet | [رابط](https://youtu.be/JZb81Rmzq-M) | [رابط](https://www.instagram.com/reel/Dg6MAgkvTWZ/) | [رابط](https://www.facebook.com/reel/1156706693605283/) |
