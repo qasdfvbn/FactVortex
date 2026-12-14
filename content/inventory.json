@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:35Z",
+ "generated": "2026-12-14T08:21Z",
  "days": 30,
  "items": [
   {
@@ -2231,6 +2231,17 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-13T08:10:00Z",
+   "kind": "doc-short",
+   "id": "d19-3-teaser-rainforests-wildest-jungles",
+   "title": "Rainforest | Documentary Teaser",
+   "category": "Wildlife and Animals",
+   "status": "Ready to Publish",
+   "doc": "19-rainforests-wildest-jungles",
+   "doc_kind": "teaser",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -2266,10 +2277,10 @@
     "to prepare": 0
    },
    "doc-short": {
-    "script ready": 46,
-    "video produced": 46,
-    "passed review": 46,
-    "scheduled": 46,
+    "script ready": 47,
+    "video produced": 47,
+    "passed review": 47,
+    "scheduled": 47,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2277,14 +2288,14 @@
    }
   },
   "slots": {
-   "doc-short": 46,
+   "doc-short": 47,
    "creative": 59,
    "short": 91,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 59,
-   "doc-short: Ready to Publish": 46,
+   "doc-short: Ready to Publish": 47,
    "documentary: Ready to Publish": 15,
    "short: Ready to Publish": 91
   },
@@ -2294,7 +2305,7 @@
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Wildlife and Animals": 51,
+   "Wildlife and Animals": 52,
    "Space and Astronomy": 37,
    "Strange Science Facts": 47,
    "Extreme Nature": 31,
@@ -2337,9 +2348,9 @@
   }
  },
  "resources": {
-  "shorts": 196,
+  "shorts": 197,
   "documentaries": 15,
-  "runner_hours": 73.2,
+  "runner_hours": 73.5,
   "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

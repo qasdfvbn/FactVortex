@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-14T06:35Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T08:21Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,8 +20,8 @@
 | شورت | 91 | 91 | 91 | 91 | 0 | 0 | 0 |
 | شورت إبداعي | 59 | 59 | 59 | 59 | 0 | 0 | 0 |
 | وثائقي | 15 | 15 | 15 | 15 | 0 | 0 | 0 |
-| مقتطف وثائقي | 46 | 46 | 46 | 46 | 0 | 0 | 0 |
-| **المجموع** | 211 | 211 | 211 | 211 | 0 | 0 | 0 |
+| مقتطف وثائقي | 47 | 47 | 47 | 47 | 0 | 0 | 0 |
+| **المجموع** | 212 | 212 | 212 | 212 | 0 | 0 | 0 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
@@ -238,6 +238,7 @@
 | الأربعاء 13/01 03:40 | 13/01 00:40 | شورت | 107-penicillin-accident | The Accident That Saved Millions of Lives | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/107-penicillin-accident.tar (sha256 02d693b656) | — |
 | الأربعاء 13/01 05:40 | 13/01 02:40 | شورت | 108-bees-air-conditioning | Honeybees Air-Condition Their Hive | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/108-bees-air-conditioning.tar (sha256 ecab509058) | — |
 | الأربعاء 13/01 07:40 | 13/01 04:40 | شورت | 109-trex-stegosaurus-time | T. rex Lived Closer to Us Than to Stegosaurus | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/109-trex-stegosaurus-time.tar (sha256 54b5ca2d50) | — |
+| الأربعاء 13/01 11:10 | 13/01 08:10 | مقتطف وثائقي | d19-3-teaser-rainforests-wildest-jungles | Rainforest / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d19-3-teaser-rainforests-wildest-jungles.tar (sha256 8dc507edd7) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
