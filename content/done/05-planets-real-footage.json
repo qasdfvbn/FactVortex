@@ -1,0 +1,733 @@
+{
+ "id": "05-planets-real-footage",
+ "engine": "real",
+ "series": "space",
+ "title": "A Journey Through the Solar System in Real NASA Images",
+ "thumbnail_text": [
+  "THE REAL",
+  "SOLAR SYSTEM"
+ ],
+ "thumb": [
+  4,
+  0
+ ],
+ "description": "A tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune. What each spacecraft actually saw, and what scientists learned.",
+ "tags": [
+  "solar system",
+  "planets",
+  "space documentary",
+  "nasa",
+  "jupiter",
+  "saturn",
+  "mars",
+  "venus",
+  "neptune",
+  "astronomy",
+  "space",
+  "science",
+  "real images",
+  "juno",
+  "cassini",
+  "voyager"
+ ],
+ "sources": [
+  "NASA Solar System Exploration: planet fact sheets (science.nasa.gov/solar-system)",
+  "NASA Space Science Data Coordinated Archive: Planetary Fact Sheet (nssdc.gsfc.nasa.gov)",
+  "NASA Solar Dynamics Observatory mission pages",
+  "NASA MESSENGER mission: Mercury results",
+  "NASA/JPL Magellan mission: Venus radar mapping",
+  "NASA Mars Exploration: Curiosity and Perseverance rover missions",
+  "NASA Juno mission: Jupiter results",
+  "NASA/JPL Cassini mission: Saturn results",
+  "NASA/JPL Voyager mission: Uranus and Neptune encounters",
+  "NASA New Horizons mission: Pluto results"
+ ],
+ "chapters": [
+  {
+   "title": "Our Star",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Sun SDO",
+    "nasa:solar flare",
+    "nasa:solar prominence"
+   ],
+   "paragraphs": [
+    {
+     "text": "Every image you are about to see is real. Taken by spacecraft, rovers and telescopes, they show our solar system as it actually looks.",
+     "media": [
+      "nasavideo:Earth from space",
+      "nasa:Earth blue marble",
+      "nasavideo:International Space Station Earth"
+     ],
+     "callout": [
+      "REAL IMAGES",
+      "REAL FOOTAGE"
+     ]
+    },
+    {
+     "text": "At the centre is the Sun. It holds more than ninety nine point eight percent of all the mass in the solar system.",
+     "media": [
+      "nasavideo:Sun SDO",
+      "nasa:Sun SDO full disk"
+     ],
+     "callout": [
+      "99.8%",
+      "OF ALL THE MASS"
+     ]
+    },
+    {
+     "text": "Deep in its core, at around fifteen million degrees Celsius, hydrogen is fused into helium. That reaction has been running for about four point six billion years, and the Sun is only roughly halfway through its life.",
+     "media": [
+      "nasavideo:Sun ultraviolet",
+      "nasa:Sun SDO 304",
+      "nasa:solar surface"
+     ],
+     "callout": [
+      "15 MILLION °C",
+      "AT THE CORE"
+     ]
+    },
+    {
+     "text": "NASA's Solar Dynamics Observatory watches it constantly. In ultraviolet light, its surface erupts with loops and flares of magnetised plasma, some of them larger than the Earth many times over.",
+     "media": [
+      "nasavideo:solar flare SDO",
+      "nasa:solar prominence SDO",
+      "nasavideo:coronal loops"
+     ]
+    },
+    {
+     "text": "The light leaving the Sun right now will reach us in a little over eight minutes. Let's follow it outward.",
+     "media": [
+      "nasa:Sun SDO",
+      "nasavideo:Sun timelapse"
+     ],
+     "callout": [
+      "8 MINUTES",
+      "TO EARTH"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mercury and Venus",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Mercury MESSENGER",
+    "nasa:Venus Magellan"
+   ],
+   "paragraphs": [
+    {
+     "text": "Mercury is the smallest planet and the closest to the Sun. NASA's MESSENGER spacecraft orbited it for four years and found a cratered world with ice hiding in permanently shadowed craters near its poles.",
+     "media": [
+      "nasa:Mercury MESSENGER",
+      "nasa:Mercury craters MESSENGER",
+      "nasa:Mercury global mosaic"
+     ],
+     "callout": [
+      "ICE ON",
+      "MERCURY"
+     ]
+    },
+    {
+     "text": "A year on Mercury lasts just eighty eight Earth days. With almost no atmosphere to hold on to heat, its days climb to about four hundred and thirty degrees Celsius, while its nights fall to around minus one hundred and eighty.",
+     "media": [
+      "nasa:Mercury MESSENGER color",
+      "nasa:Mercury limb",
+      "nasa:Mercury transit"
+     ],
+     "callout": [
+      "430°C BY DAY",
+      "-180°C BY NIGHT"
+     ]
+    },
+    {
+     "text": "Next comes Venus, almost the same size as Earth, but nothing like home. Its thick carbon dioxide atmosphere traps heat so well that the surface reaches around four hundred and sixty degrees Celsius, hotter than Mercury.",
+     "media": [
+      "nasa:Venus Mariner 10",
+      "nasa:Venus Akatsuki",
+      "nasa:Venus clouds"
+     ],
+     "callout": [
+      "460°C",
+      "HOTTER THAN MERCURY"
+     ]
+    },
+    {
+     "text": "Its clouds hide the ground completely, so the Magellan spacecraft mapped it with radar, revealing volcanoes, lava plains and mountains.",
+     "media": [
+      "nasa:Venus Magellan",
+      "nasa:Maat Mons Venus",
+      "nasa:Venus surface Venera"
+     ]
+    },
+    {
+     "text": "And Venus spins so slowly, and backwards, that one day there lasts longer than its entire year.",
+     "media": [
+      "nasa:Venus globe",
+      "nasa:Venus transit SDO"
+     ],
+     "callout": [
+      "A DAY LONGER",
+      "THAN A YEAR"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Earth and the Moon",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Earth from space",
+    "nasa:Moon Apollo"
+   ],
+   "paragraphs": [
+    {
+     "text": "Then there is Earth. Seen from orbit, it is the only world we know with liquid oceans on its surface and life everywhere.",
+     "media": [
+      "nasavideo:Earth from ISS",
+      "nasa:Earth from orbit",
+      "nasavideo:Earth night lights ISS"
+     ],
+     "callout": [
+      "THE ONLY",
+      "KNOWN LIFE"
+     ]
+    },
+    {
+     "text": "From the International Space Station, astronauts watch sixteen sunrises and sunsets every day, as they circle the planet roughly every ninety minutes.",
+     "media": [
+      "nasavideo:ISS sunrise",
+      "nasa:International Space Station",
+      "nasa:ISS astronaut cupola"
+     ],
+     "callout": [
+      "16 SUNRISES",
+      "EVERY DAY"
+     ]
+    },
+    {
+     "text": "Our Moon is the only other world humans have walked on. Twelve astronauts explored its surface during the Apollo missions between 1969 and 1972.",
+     "media": [
+      "nasavideo:Apollo 11",
+      "nasa:Apollo 11 Aldrin",
+      "nasa:Apollo 17 Moon surface"
+     ],
+     "callout": [
+      "12 PEOPLE",
+      "ON THE MOON"
+     ]
+    },
+    {
+     "text": "The Moon spins exactly once for every trip around the Earth, so it always shows us the same face. Its gravity pulls on our oceans, raising the tides that rise and fall along every coastline.",
+     "media": [
+      "nasa:Moon Lunar Reconnaissance Orbiter",
+      "nasa:full moon",
+      "nasa:Moon far side"
+     ],
+     "callout": [
+      "ALWAYS THE",
+      "SAME FACE"
+     ]
+    },
+    {
+     "text": "They left behind mirrors that scientists still bounce lasers off today. Those measurements show the Moon is drifting away from us by about three point eight centimetres every year.",
+     "media": [
+      "nasa:Apollo 11 retroreflector",
+      "nasa:Earthrise Apollo 8",
+      "nasa:full moon"
+     ],
+     "callout": [
+      "3.8 CM",
+      "PER YEAR"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mars",
+   "ambience": "air",
+   "fallback": [
+    "nasa:Mars Curiosity",
+    "nasa:Mars surface",
+    "nasa:Mars Perseverance"
+   ],
+   "paragraphs": [
+    {
+     "text": "Mars is the most explored planet beyond Earth. Its red colour comes from iron oxide, essentially rust, in its dust and rocks.",
+     "media": [
+      "nasa:Mars globe",
+      "nasa:Mars Hubble",
+      "nasa:Mars Valles Marineris"
+     ],
+     "callout": [
+      "RED",
+      "BECAUSE OF RUST"
+     ]
+    },
+    {
+     "text": "Its atmosphere is less than one percent as thick as ours, yet a day on Mars feels familiar. It lasts about twenty four hours and thirty nine minutes, and the planet is circled by two small, potato shaped moons, Phobos and Deimos.",
+     "media": [
+      "nasa:Phobos",
+      "nasa:Deimos",
+      "nasa:Mars atmosphere limb"
+     ],
+     "callout": [
+      "A DAY OF",
+      "24H 39MIN"
+     ]
+    },
+    {
+     "text": "Rovers like Curiosity and Perseverance drive across its surface, drilling rocks and taking selfies. They have found ancient riverbeds and lake sediments, evidence that liquid water once flowed here.",
+     "media": [
+      "nasa:Curiosity rover selfie",
+      "nasa:Perseverance rover",
+      "nasa:Mars Gale crater layers",
+      "nasa:Jezero crater delta"
+     ],
+     "callout": [
+      "ANCIENT",
+      "RIVERS"
+     ]
+    },
+    {
+     "text": "Mars is home to Olympus Mons, the tallest volcano in the solar system, about two and a half times the height of Mount Everest.",
+     "media": [
+      "nasa:Olympus Mons Viking",
+      "nasa:Olympus Mons",
+      "nasa:Tharsis"
+     ],
+     "callout": [
+      "OLYMPUS MONS",
+      "~22 KM HIGH"
+     ]
+    },
+    {
+     "text": "And at the end of a Martian day, the sky does something strange. Fine dust scatters blue light forward, so sunsets on Mars glow blue.",
+     "media": [
+      "nasa:Mars sunset Gale crater",
+      "nasa:sunset Mars Curiosity",
+      "nasa:Mars sunset Spirit"
+     ],
+     "callout": [
+      "BLUE",
+      "SUNSETS"
+     ]
+    },
+    {
+     "text": "Perseverance even carried a small helicopter called Ingenuity. In 2021 it became the first aircraft to make a powered, controlled flight on another planet, and it went on to fly dozens of times.",
+     "media": [
+      "nasa:Ingenuity helicopter",
+      "nasa:Ingenuity Mars",
+      "nasa:Perseverance Ingenuity"
+     ],
+     "callout": [
+      "FIRST FLIGHT",
+      "ON ANOTHER PLANET"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Asteroid Belt",
+   "ambience": "space",
+   "fallback": [
+    "nasa:asteroid",
+    "nasa:Vesta Dawn",
+    "nasa:Ceres Dawn"
+   ],
+   "paragraphs": [
+    {
+     "text": "Between Mars and Jupiter lies the asteroid belt, millions of rocky fragments left over from the birth of the planets. Despite what science fiction shows, the asteroids are so spread out that spacecraft fly through without any danger of collision.",
+     "media": [
+      "nasa:asteroid belt",
+      "nasa:Vesta Dawn",
+      "nasa:asteroid Ida Galileo"
+     ],
+     "callout": [
+      "MOSTLY",
+      "EMPTY SPACE"
+     ]
+    },
+    {
+     "text": "Put together, all the asteroids in the belt would weigh only a few percent of our Moon.",
+     "media": [
+      "nasa:Ceres Dawn",
+      "nasa:Vesta"
+     ],
+     "callout": [
+      "A FEW %",
+      "OF THE MOON"
+     ]
+    },
+    {
+     "text": "NASA's Dawn mission orbited the two largest, Vesta and the dwarf planet Ceres. On Ceres it found bright spots made of salts, left behind by briny water that rose from below the surface.",
+     "media": [
+      "nasa:Ceres bright spots Occator",
+      "nasa:Ceres Dawn",
+      "nasa:Vesta Dawn crater"
+     ],
+     "callout": [
+      "SALT ON",
+      "CERES"
+     ]
+    },
+    {
+     "text": "And in 2023, the OSIRIS-REx mission delivered a sample of the asteroid Bennu to Earth, rock and dust older than the planets themselves.",
+     "media": [
+      "nasa:Bennu OSIRIS-REx",
+      "nasa:OSIRIS-REx sample",
+      "nasa:OSIRIS-REx capsule"
+     ],
+     "callout": [
+      "A PIECE OF",
+      "AN ASTEROID"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jupiter",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Jupiter Juno",
+    "nasa:Jupiter Hubble",
+    "nasa:Great Red Spot"
+   ],
+   "paragraphs": [
+    {
+     "text": "Beyond the asteroid belt lies Jupiter, the giant. More than thirteen hundred Earths could fit inside it.",
+     "media": [
+      "nasa:Jupiter Hubble",
+      "nasavideo:Jupiter",
+      "nasa:Jupiter Cassini"
+     ],
+     "callout": [
+      "1,300+",
+      "EARTHS WOULD FIT"
+     ]
+    },
+    {
+     "text": "For all its size, Jupiter spins faster than any other planet. A day there lasts just under ten hours, and that rapid spin stretches its clouds into the bands we can see even through a small telescope.",
+     "media": [
+      "nasa:Jupiter bands",
+      "nasa:Jupiter Juno",
+      "nasavideo:Jupiter rotation"
+     ],
+     "callout": [
+      "A DAY OF",
+      "UNDER 10 HOURS"
+     ]
+    },
+    {
+     "text": "NASA's Juno spacecraft has been swooping low over its clouds since 2016, capturing swirling storms and cyclones clustered around its poles.",
+     "media": [
+      "nasa:Jupiter Juno",
+      "nasa:Jupiter south pole Juno",
+      "nasa:Jupiter clouds Juno",
+      "nasa:Jupiter cyclones"
+     ]
+    },
+    {
+     "text": "Its most famous feature is the Great Red Spot, a storm wider than the Earth that has been observed for well over a century. It is slowly shrinking, and scientists are still working out why.",
+     "media": [
+      "nasa:Great Red Spot Juno",
+      "nasa:Great Red Spot Voyager",
+      "nasa:Great Red Spot Hubble"
+     ],
+     "callout": [
+      "A STORM WIDER",
+      "THAN EARTH"
+     ]
+    },
+    {
+     "text": "Jupiter also has dozens of moons. One of them, Europa, hides a salty ocean beneath its icy shell, one of the most promising places to search for life.",
+     "media": [
+      "nasa:Europa Galileo",
+      "nasa:Europa Juno",
+      "nasa:Io Galileo",
+      "nasa:Ganymede Juno"
+     ],
+     "callout": [
+      "AN OCEAN",
+      "UNDER THE ICE"
+     ]
+    },
+    {
+     "text": "Its moon Ganymede is the largest moon in the solar system, bigger than the planet Mercury. And Io is the most volcanic world we know, with hundreds of active volcanoes. In 2024, NASA launched the Europa Clipper spacecraft to study Europa's hidden ocean up close.",
+     "media": [
+      "nasa:Ganymede Juno",
+      "nasa:Io volcano Galileo",
+      "nasa:Europa Clipper"
+     ],
+     "callout": [
+      "BIGGER THAN",
+      "MERCURY"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Saturn",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Saturn Cassini",
+    "nasa:Saturn rings"
+   ],
+   "paragraphs": [
+    {
+     "text": "Saturn and its rings may be the most beautiful sight in the solar system. The Cassini spacecraft orbited Saturn for thirteen years and sent back hundreds of thousands of images.",
+     "media": [
+      "nasa:Saturn Cassini",
+      "nasa:Saturn rings Cassini",
+      "nasa:Saturn backlit Cassini"
+     ],
+     "callout": [
+      "13 YEARS",
+      "OF CASSINI"
+     ]
+    },
+    {
+     "text": "The rings stretch hundreds of thousands of kilometres across, yet in most places they are only around ten metres thick. They are made of countless chunks of water ice.",
+     "media": [
+      "nasa:Saturn rings close",
+      "nasa:Saturn rings edge",
+      "nasa:Saturn ring shadows"
+     ],
+     "callout": [
+      "~10 METRES",
+      "THICK"
+     ]
+    },
+    {
+     "text": "Saturn is so light for its size that its average density is lower than water.",
+     "media": [
+      "nasa:Saturn Hubble",
+      "nasa:Saturn Voyager"
+     ],
+     "callout": [
+      "LESS DENSE",
+      "THAN WATER"
+     ]
+    },
+    {
+     "text": "At its north pole, a six sided jet stream called the hexagon swirls endlessly, each of its sides wider than the Earth. Saturn also has more than two hundred known moons, more than any other planet.",
+     "media": [
+      "nasa:Saturn hexagon",
+      "nasa:Saturn north pole hexagon",
+      "nasa:Saturn moons"
+     ],
+     "callout": [
+      "THE",
+      "HEXAGON"
+     ]
+    },
+    {
+     "text": "Its moon Enceladus shoots jets of water from cracks near its south pole, and Cassini flew right through them. Another moon, Titan, has lakes and rivers, not of water, but of liquid methane.",
+     "media": [
+      "nasa:Enceladus plumes",
+      "nasa:Enceladus Cassini",
+      "nasa:Titan Cassini",
+      "nasa:Titan lakes"
+     ],
+     "callout": [
+      "METHANE",
+      "LAKES ON TITAN"
+     ]
+    },
+    {
+     "text": "In 2005, the Huygens probe, carried by Cassini, parachuted through Titan's thick orange haze and landed on its surface. It is still the most distant landing ever made.",
+     "media": [
+      "nasa:Huygens Titan surface",
+      "nasa:Titan haze",
+      "nasa:Huygens probe"
+     ],
+     "callout": [
+      "THE MOST DISTANT",
+      "LANDING EVER"
+     ]
+    },
+    {
+     "text": "At the end of its mission, Cassini was deliberately steered into Saturn's atmosphere, so it could never contaminate the moons that might hold life.",
+     "media": [
+      "nasa:Cassini Grand Finale",
+      "nasa:Cassini spacecraft",
+      "nasa:Saturn north pole hexagon"
+     ],
+     "callout": [
+      "THE GRAND",
+      "FINALE"
+     ]
+    },
+    {
+     "text": "NASA plans to return to Titan with Dragonfly, a rotorcraft that will fly from place to place through its dense air, searching for the chemistry that comes before life.",
+     "media": [
+      "nasa:Dragonfly Titan",
+      "nasa:Titan surface",
+      "nasa:Titan Cassini"
+     ],
+     "callout": [
+      "DRAGONFLY",
+      "TO TITAN"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Ice Giants",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Neptune Voyager",
+    "nasa:Uranus Voyager"
+   ],
+   "paragraphs": [
+    {
+     "text": "Far beyond Saturn are the ice giants, Uranus and Neptune. Only one spacecraft has ever visited them: Voyager 2, in 1986 and 1989.",
+     "media": [
+      "nasa:Voyager spacecraft",
+      "nasa:Uranus Voyager 2",
+      "nasa:Neptune Voyager 2"
+     ],
+     "callout": [
+      "ONLY ONE",
+      "VISIT EACH"
+     ]
+    },
+    {
+     "text": "Uranus was the first planet discovered with a telescope, by William Herschel in 1781. Neptune was found in 1846 by mathematics: astronomers predicted where it had to be from tiny tugs on the orbit of Uranus, and then they looked.",
+     "media": [
+      "nasa:Uranus Voyager",
+      "nasa:Neptune Voyager",
+      "nasa:Neptune Hubble"
+     ],
+     "callout": [
+      "FOUND BY",
+      "MATHEMATICS"
+     ]
+    },
+    {
+     "text": "Uranus rolls around the Sun on its side, tilted by about ninety eight degrees, probably after a giant collision long ago.",
+     "media": [
+      "nasa:Uranus Webb",
+      "nasa:Uranus rings",
+      "nasa:Uranus Hubble"
+     ],
+     "callout": [
+      "TILTED",
+      "98 DEGREES"
+     ]
+    },
+    {
+     "text": "Neptune is a deep blue world with the fastest winds measured on any planet, more than two thousand kilometres per hour.",
+     "media": [
+      "nasa:Neptune Voyager",
+      "nasa:Neptune Great Dark Spot",
+      "nasa:Neptune Webb"
+     ],
+     "callout": [
+      "2,000+ KM/H",
+      "WINDS"
+     ]
+    },
+    {
+     "text": "Its largest moon, Triton, orbits backwards and has geysers that blast nitrogen gas into its thin atmosphere.",
+     "media": [
+      "nasa:Triton Voyager",
+      "nasa:Triton Neptune"
+     ],
+     "callout": [
+      "TRITON",
+      "ORBITS BACKWARDS"
+     ]
+    },
+    {
+     "text": "Out here the Sun is just a bright star. A single year on Neptune lasts about one hundred and sixty five Earth years, so since it was discovered, it has gone around the Sun only once.",
+     "media": [
+      "nasa:Neptune Voyager 2",
+      "nasa:Neptune Triton",
+      "nasa:Neptune rings"
+     ],
+     "callout": [
+      "ONE YEAR =",
+      "165 EARTH YEARS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Edge",
+   "ambience": "space",
+   "fallback": [
+    "nasa:Pluto New Horizons",
+    "nasa:Hubble deep field"
+   ],
+   "paragraphs": [
+    {
+     "text": "In 2015, the New Horizons spacecraft flew past Pluto and revealed a heart-shaped plain of nitrogen ice and mountains made of water ice.",
+     "media": [
+      "nasa:Pluto New Horizons",
+      "nasa:Pluto heart",
+      "nasa:Pluto mountains New Horizons"
+     ],
+     "callout": [
+      "PLUTO'S",
+      "ICE HEART"
+     ]
+    },
+    {
+     "text": "Pluto lies in the Kuiper Belt, a vast ring of icy bodies beyond Neptune. In 2019, New Horizons flew past one of them, Arrokoth, a small snowman shaped world that is the most distant object ever explored up close.",
+     "media": [
+      "nasa:Arrokoth New Horizons",
+      "nasa:Kuiper Belt",
+      "nasa:Charon New Horizons"
+     ],
+     "callout": [
+      "THE MOST DISTANT",
+      "FLYBY EVER"
+     ]
+    },
+    {
+     "text": "Further still, Voyager 1 has crossed into interstellar space. Looking back from billions of kilometres away, it photographed Earth as a tiny pale blue dot.",
+     "media": [
+      "nasa:Voyager 1",
+      "nasa:Pale Blue Dot",
+      "nasa:Voyager golden record"
+     ],
+     "callout": [
+      "THE PALE",
+      "BLUE DOT"
+     ]
+    },
+    {
+     "text": "Launched in 1977, Voyager 1 is now more than twenty four billion kilometres from home. Its radio signals, travelling at the speed of light, take about a full day to reach us.",
+     "media": [
+      "nasa:Voyager 1",
+      "nasa:Voyager spacecraft",
+      "nasa:Deep Space Network"
+     ],
+     "callout": [
+      "24+ BILLION KM",
+      "FROM EARTH"
+     ]
+    },
+    {
+     "text": "Everything we know about these worlds comes from machines we built and sent across the dark. And every one of these images is real.",
+     "media": [
+      "nasa:Hubble deep field",
+      "nasavideo:Earth from space",
+      "nasa:Earth blue marble"
+     ],
+     "callout": [
+      "EVERY IMAGE",
+      "IS REAL"
+     ]
+    }
+   ]
+  }
+ ],
+ "youtube_id": "PWy0uJgmvNQ",
+ "release": {
+  "planned_release": "2026-12-15T00:10:00Z",
+  "public_at": "2026-12-14T20:11:38Z",
+  "uploaded": true
+ }
+}

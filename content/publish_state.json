@@ -609,6 +609,31 @@
    },
    "sha256": "feaba9db3654fdd79342d2df72a5e1e8ab5b1d5466988b6eadfcd249a125b3f1",
    "title": "Kings of the Savanna | Documentary Teaser"
+  },
+  "05-planets-real-footage": {
+   "created": "2026-12-14T20:11:38Z",
+   "id": "05-planets-real-footage",
+   "platforms": {
+    "facebook": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "instagram": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-14T20:11:38Z",
+     "planned_release": "2026-12-15T00:10:00Z",
+     "post_id": "PWy0uJgmvNQ",
+     "public_at": "2026-12-14T20:11:38Z",
+     "status": "published",
+     "updated": "2026-12-14T20:11:38Z",
+     "url": "https://youtu.be/PWy0uJgmvNQ"
+    }
+   },
+   "title": "A Journey Through the Solar System in Real NASA Images"
   }
  }
 }
