@@ -22,6 +22,8 @@
 ## Delivery batch (14 Dec 2026 03:00 → 13 Jan 2027 03:00 Jordan)
 Targets: 90 real Shorts, 60 creative Shorts, 15 documentaries, 45 documentary Shorts. Live counts: **MONTH_READINESS.md** (https://github.com/qasdfvbn/FactVortex/blob/main/MONTH_READINESS.md), rebuilt on every save. Prerender keeps working through the list in batches of 40 until everything has a checked final copy; items that fail 3 times are listed there and rendered at their slot.
 
+**Complete on 14 Dec 2026 06:26 UTC:** all 211 items of the window have a stored final copy that passed QC (90 Shorts, 60 creative, 15 documentaries, 46 documentary Shorts; batches 49174592047, 49192110321, 49208598980). Publishing follows the schedule; nothing is published early.
+
 ## New this session
 Research engine and library; creative engine (6 styles) + 60 sourced creative scripts; marketing packages and covers; handover docs; skills `fact-vortex-video-research`, `fact-vortex-creative-styles`, `fact-vortex-marketing`, `fact-vortex-cover-engine`.
 
