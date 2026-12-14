@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T08:21Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T08:31Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 59 |
-| doc-short | Ready to Publish | 47 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 46 |
 | documentary | Ready to Publish | 15 |
 | short | Ready to Publish | 91 |
 
@@ -23,7 +24,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 91 | 91 | 91 | 91 | 0 | 0 | 0 | 0 |
 | creative | 59 | 59 | 59 | 59 | 0 | 0 | 0 | 0 |
 | documentary | 15 | 15 | 15 | 15 | 0 | 0 | 0 | 0 |
-| doc-short | 47 | 47 | 47 | 47 | 0 | 0 | 0 | 0 |
+| doc-short | 47 | 47 | 47 | 47 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -53,7 +54,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 15:40 | 12:40 | Creative Short | About 1.3 Million Earths Could Fit Inside the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 18:40 | 15:40 | Short | Lightning Is Hotter Than the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 03:10 | 00:10 | **Documentary** | A Journey Through the Solar System in Real NASA Images | Ready to Publish | YouTube |

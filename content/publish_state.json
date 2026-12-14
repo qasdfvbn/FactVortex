@@ -507,6 +507,40 @@
    },
    "sha256": "a3d37a468cf088af0916b6b70f08ed136bf0ecb9210a034abce73ea265c2f7a4",
    "title": "Crocodilians Have the Strongest Bite Ever Measured in a Living Animal"
+  },
+  "d04-3-teaser-savanna-predators": {
+   "created": "2026-12-14T08:30:06Z",
+   "id": "d04-3-teaser-savanna-predators",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Kings of the Savanna | Documentary Teaser\n\nLions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way.\n\n#Savanna #Predators #Lion\n\n🎬 Watch the full documentary “Kings of the Savanna” on YouTube:\n▶️ https://youtu.be/X-HKS5LLkxg\n\nPhotos via Pixabay: NTbk (Pixabay Content License); u_7ifvkc4oku (Pixabay Content License); NickyPe (Pixabay Content License); 43413641 (Pixabay Content License); Eaktas06 (Pixabay Content License); mds524680 (Pixabay Content License); HACK5671 (Pixabay Content License); City_at_Night (Pixabay Content License)",
+     "last_attempt": "2026-12-14T08:30:46Z",
+     "post_id": "1187512397117647",
+     "status": "published",
+     "updated": "2026-12-14T08:31:16Z",
+     "url": "https://www.facebook.com/reel/1187512397117647/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Kings of the Savanna | Documentary Teaser 🤯\n\nLions, cheetahs, leopards, hyenas, wild dogs and crocodiles: six predators share the African savanna, and each one hunts in a completely different way.\n\n🎬 Watch the full documentary “Kings of the Savanna” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Savanna #Predators #Lion #Cheetah #Leopard #Hyena\n\nPhotos via Pixabay: NTbk (Pixabay Content License); u_7ifvkc4oku (Pixabay Content License); NickyPe (Pixabay Content License); 43413641 (Pixabay Content License); Eaktas06 (Pixabay Content License); mds524680 (Pixabay Content License); HACK5671 (Pixabay Content License); City_at_Night (Pixabay Content License)",
+     "last_attempt": "2026-12-14T08:30:07Z",
+     "post_id": "18040783478887457",
+     "status": "published",
+     "updated": "2026-12-14T08:30:45Z",
+     "url": "https://www.instagram.com/reel/Dg7By7fTemO/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-14T08:30:06Z",
+     "post_id": "JWq91Qe_yfs",
+     "status": "published",
+     "updated": "2026-12-14T08:30:06Z",
+     "url": "https://youtu.be/JWq91Qe_yfs"
+    }
+   },
+   "sha256": "feaba9db3654fdd79342d2df72a5e1e8ab5b1d5466988b6eadfcd249a125b3f1",
+   "title": "Kings of the Savanna | Documentary Teaser"
   }
  }
 }
