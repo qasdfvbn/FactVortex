@@ -1,18 +1,19 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T20:02Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T20:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **152**; Short slots without a script: **0**
-- Documentary scripts in stock: **15**; documentary slots without a script: **0**
-- First empty slot: none in this window
+- Documentary scripts in stock: **15**; documentary slots without a script: **1**
+- First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 58 |
 | doc-short | Ready to Publish | 46 |
+| documentary | Missing | 1 |
 | documentary | Ready to Publish | 15 |
 | short | Ready to Publish | 92 |
 
@@ -22,7 +23,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 |---|---|---|---|---|---|---|---|---|
 | short | 92 | 92 | 92 | 92 | 0 | 0 | 0 | 0 |
 | creative | 58 | 58 | 58 | 58 | 0 | 0 | 0 | 0 |
-| documentary | 15 | 15 | 15 | 15 | 0 | 0 | 0 | 0 |
+| documentary | 15 | 15 | 15 | 15 | 0 | 0 | 1 | 1 |
 | doc-short | 46 | 46 | 46 | 46 | 0 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
@@ -42,7 +43,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Resources (free limits)
 
-- 196 Shorts + 15 documentaries ≈ 73.2 runner hours, ≈ 11.8 GB of artifacts if all were pre-rendered at once
+- 196 Shorts + 16 documentaries ≈ 75.1 runner hours, ≈ 12.3 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
@@ -264,3 +265,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 13 Jan | 11:10 | 08:10 | Doc Short | Rainforest – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 15:40 | 12:40 | Short | One of the Biggest Animals Ever to Walk the Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 18:40 | 15:40 | Short | Velociraptor Was the Size of a Turkey | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |

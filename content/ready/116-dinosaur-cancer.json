@@ -1,0 +1,19 @@
+{
+ "id": "116-dinosaur-cancer",
+ "kind": "short",
+ "asset": "116-dinosaur-cancer.tar",
+ "sha256": "8c6e23150c13b060a70f3a0e98fcfd3d54c1efb14ea3db9722d86c709b246943",
+ "bytes": 21452800,
+ "video_key": "e9f88ef6d2b806276405",
+ "qc": "PASS",
+ "rendered": "2026-12-14T20:10:28Z",
+ "run": "49379493931",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
