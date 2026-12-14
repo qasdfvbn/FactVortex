@@ -77,10 +77,19 @@ def storyboard(doc, items, words, chapters):
 
 # ---------------------------------------------------------------------- media ---
 
-def near_black(img, frac=0.97):
-    """True when the picture would count as black for ffmpeg blackdetect (pix_th 0.06)."""
-    small = img[::8, ::8]
-    return float((small.max(2) < 20).mean()) > frac
+def near_black(img, frac=0.96):
+    """True when ffmpeg blackdetect (pix_th 0.06, 98% of pixels) could call the picture black.
+    Uses luma as the encoder sees it (BT.601), not the brightest channel: a dark-blue space shot
+    has a bright-ish blue channel but almost no luma (documentary 13 failed QC on 14 Dec that way).
+    The limits are a little stricter than blackdetect's (luma 15.3, 98%) so nothing slips through."""
+    small = img[::8, ::8, :3].astype(np.float32)
+    luma = small[..., 0] * 0.299 + small[..., 1] * 0.587 + small[..., 2] * 0.114
+    return float((luma < 18).mean()) > frac
+
+
+def lift(img):
+    """Last resort for a picture that stays black: raise its floor so the screen is never black."""
+    return np.clip(img.astype(np.float32) * 1.6 + 42, 0, 255).astype(np.uint8)
 
 
 def push_in(img, scale):
@@ -363,15 +372,7 @@ class RealDoc:
                 k = i
         return k
 
-    def frame(self, t):
-        k = self._shot_at(t)
-        img = self._shot_frame(k, t)
-        since = t - self.shots[k]["start"]
-        if k > 0 and since < FADE:
-            prev = self._shot_frame(k - 1, t)
-            a = ease_out(since / FADE, 2)
-            img = (prev.astype(np.float32) * (1 - a) + img.astype(np.float32) * a).astype(np.uint8)
-        img = self._no_black(img)
+    def _compose(self, img, t, k):
         arr = np.empty((H, W, 4), np.uint8)
         arr[..., :3] = img
         arr[..., 3] = 255
@@ -380,6 +381,30 @@ class RealDoc:
         c.drawImage(self.shade, 0, 0)
         self._graphics(c, t, k)
         surf.flushAndSubmit()
+        return arr
+
+    def frame(self, t):
+        k = self._shot_at(t)
+        img = self._shot_frame(k, t)
+        since = t - self.shots[k]["start"]
+        if k > 0 and since < FADE:
+            prev = self._shot_frame(k - 1, t)
+            a = ease_out(since / FADE, 2)
+            img = (prev.astype(np.float32) * (1 - a) + img.astype(np.float32) * a).astype(np.uint8)
+        # the check runs on the finished frame: the vignette, subtitle shade and chapter-card dimming
+        # can turn a dim but lit picture black (documentary 13, 14 Dec), so the raw picture is not enough
+        arr = self._compose(img, t, k)
+        if not near_black(arr[..., :3]):
+            self.last_lit, self.held = img, 0
+            return arr
+        if getattr(self, "last_lit", None) is not None:
+            self.held = getattr(self, "held", 0) + 1
+            if self.held == 1:
+                print(f"[realdoc] dark frames at {t:.1f}s: last lit picture held with a push-in", flush=True)
+            img = push_in(self.last_lit, 1 + 0.003 * self.held)
+            arr = self._compose(img, t, k)
+        if near_black(arr[..., :3]):
+            arr = self._compose(lift(img), t, k)
         return arr
 
     # ------------------------------------------------------------- overlays ---

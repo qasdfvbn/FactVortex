@@ -209,3 +209,23 @@ def test_documentary_never_shows_black_mid_film():
     assert not near_black(a) and not near_black(b)
     planet = black.copy(); planet[300:780, 700:1220] = 200  # a planet on space is not "black"
     assert not near_black(planet)
+
+
+def test_finished_frame_never_black_after_shade_and_chapter_card():
+    """Documentary 13 (14 Dec): dim dark-blue space shots passed the raw-picture check but went
+    black once the vignette / subtitle shade / chapter-card dimming were drawn. The check now
+    runs on the finished frame, with luma as the encoder sees it."""
+    import numpy as np
+    from studio.realdoc import RealDoc, near_black, H, W
+    space = np.zeros((H, W, 3), np.uint8); space[..., 2] = 40; space[..., 1] = 8   # dark blue
+    assert near_black(space)                       # luma ~9: blackdetect would call it black
+    lit = np.full((H, W, 3), 90, np.uint8)
+    shots = [{"start": 0.0, "end": 10.0, "media": None}, {"start": 10.0, "end": 20.0, "media": None}]
+    chapters = [{"start": 12.0, "end": 15.0, "num": 1, "title": "The far side"}]
+    d = RealDoc({"title": "The Moon"}, shots, [], chapters, 20.0)
+    d._shot_frame = lambda k, t: lit if k == 0 else space
+    for t in (6.0, 11.0, 13.0, 16.0, 19.9):        # lit, then dark shot, during and after a card
+        assert not near_black(d.frame(t)[..., :3]), t
+    d2 = RealDoc({"title": "The Moon"}, shots, [], chapters, 20.0)
+    d2._shot_frame = lambda k, t: space            # dark from the first frame: nothing to hold
+    assert not near_black(d2.frame(13.0)[..., :3])
