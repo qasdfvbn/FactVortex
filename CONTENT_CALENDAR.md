@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T12:01Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,17 +11,17 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 59 |
+| creative | Ready to Publish | 58 |
 | doc-short | Ready to Publish | 46 |
 | documentary | Ready to Publish | 15 |
-| short | Ready to Publish | 91 |
+| short | Ready to Publish | 92 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 91 | 91 | 91 | 91 | 0 | 0 | 0 | 0 |
-| creative | 59 | 59 | 59 | 59 | 0 | 0 | 0 | 0 |
+| short | 92 | 92 | 92 | 92 | 0 | 0 | 0 | 0 |
+| creative | 58 | 58 | 58 | 58 | 0 | 0 | 0 | 0 |
 | documentary | 15 | 15 | 15 | 15 | 0 | 0 | 0 | 0 |
 | doc-short | 46 | 46 | 46 | 46 | 0 | 0 | 0 | 0 |
 
@@ -31,11 +31,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 51
 - Strange Science Facts: 47
-- Space and Astronomy: 37
+- Space and Astronomy: 36
 - Extreme Nature: 31
 - Human Body: 18
 - Ocean and Deep Sea: 14
-- Dinosaurs: 5
+- Dinosaurs: 6
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
 - Scientific Mysteries: 1
@@ -53,7 +53,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 14 Dec | 15:40 | 12:40 | Creative Short | About 1.3 Million Earths Could Fit Inside the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 18:40 | 15:40 | Short | Lightning Is Hotter Than the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 03:10 | 00:10 | **Documentary** | A Journey Through the Solar System in Real NASA Images | Ready to Publish | YouTube |
 | Tue 15 Dec | 03:40 | 00:40 | Short | There Are More Trees on Earth Than Stars in Our Galaxy | Ready to Publish | YouTube, Instagram, Facebook |
@@ -264,3 +263,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 13 Jan | 05:40 | 02:40 | Short | Honeybees Air-Condition Their Hive | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 07:40 | 04:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 11:10 | 08:10 | Doc Short | Rainforest – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 15:40 | 12:40 | Short | One of the Biggest Animals Ever to Walk the Earth | Ready to Publish | YouTube, Instagram, Facebook |

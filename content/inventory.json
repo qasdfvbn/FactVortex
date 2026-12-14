@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-14T12:01Z",
+ "generated": "2026-12-14T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-14T12:40:00Z",
-   "kind": "creative",
-   "id": "c002-sun-size",
-   "title": "About 1.3 Million Earths Could Fit Inside the Sun",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "style": "scale",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-14T15:40:00Z",
    "kind": "short",
@@ -2231,25 +2220,35 @@
    "doc": "19-rainforests-wildest-jungles",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-13T12:40:00Z",
+   "kind": "short",
+   "id": "110-argentinosaurus",
+   "title": "One of the Biggest Animals Ever to Walk the Earth",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 91,
-    "video produced": 91,
-    "passed review": 91,
-    "scheduled": 91,
+    "script ready": 92,
+    "video produced": 92,
+    "passed review": 92,
+    "scheduled": 92,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 59,
-    "video produced": 59,
-    "passed review": 59,
-    "scheduled": 59,
+    "script ready": 58,
+    "video produced": 58,
+    "passed review": 58,
+    "scheduled": 58,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2277,16 +2276,16 @@
    }
   },
   "slots": {
-   "creative": 59,
-   "short": 91,
+   "short": 92,
    "documentary": 15,
+   "creative": 58,
    "doc-short": 46
   },
   "status": {
-   "creative: Ready to Publish": 59,
+   "creative: Ready to Publish": 58,
    "doc-short: Ready to Publish": 46,
    "documentary: Ready to Publish": 15,
-   "short: Ready to Publish": 91
+   "short: Ready to Publish": 92
   },
   "short_scripts_in_stock": 153,
   "documentary_scripts_in_stock": 15,
@@ -2294,15 +2293,15 @@
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Space and Astronomy": 37,
    "Strange Science Facts": 47,
+   "Space and Astronomy": 36,
    "Wildlife and Animals": 51,
    "Extreme Nature": 31,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 5,
+   "Dinosaurs": 6,
    "Scientific Mysteries": 1
   }
  },
