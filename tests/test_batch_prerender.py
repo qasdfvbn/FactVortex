@@ -8,6 +8,8 @@ U = dt.timezone.utc
 def test_failures_are_counted_and_cleared(tmp_path, monkeypatch):
     from yt import prerender as pr
     monkeypatch.setattr(pr, "FAILURES", tmp_path / "f.json")
+    monkeypatch.setattr(pr, "ROOT", tmp_path)
+    (tmp_path / "content/queue").mkdir(parents=True); (tmp_path / "content/queue/x.json").write_text("{}")
     found = tmp_path / "found"; (found / "a").mkdir(parents=True)
     (found / "a/x.fail.json").write_text(json.dumps({"id": "x", "reason": "duration 9.5s outside 18-45 s"}))
     for _ in range(3):
@@ -61,3 +63,15 @@ def test_batch_counts_ready_and_published(tmp_path, monkeypatch):
     assert b["done"] == {"short": 2, "documentary": 0, "doc-short": 1}    # 011 published + 012 stored; 010 before start
     assert b["remaining"] == {"short": 148, "documentary": 15, "doc-short": 44}
     assert "013-d" in b["not_ready"]["short"] and "x" not in b["not_ready"]["short"]
+
+
+def test_failure_of_a_renamed_script_is_dropped(tmp_path, monkeypatch):
+    """d05-2-teaser was renamed d05-2-fact (stored); its old failure must not stay in MONTH_READINESS."""
+    from yt import prerender as pr
+    monkeypatch.setattr(pr, "FAILURES", tmp_path / "f.json")
+    monkeypatch.setattr(pr, "ROOT", tmp_path)
+    (tmp_path / "content/doc_shorts/05-planets").mkdir(parents=True)
+    (tmp_path / "content/doc_shorts/05-planets/d05-1-moment.json").write_text("{}")
+    (tmp_path / "f.json").write_text(json.dumps({"d05-2-teaser": {"count": 1}, "d05-1-moment": {"count": 1}}))
+    db = pr.merge_failures(tmp_path / "none", [])
+    assert list(db) == ["d05-1-moment"]

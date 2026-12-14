@@ -33,6 +33,14 @@ def failures():
         return {}
 
 
+def script_exists(sid):
+    """True while a script with this id is still in the repository (any kind)."""
+    c = ROOT / "content"
+    return any(p.exists() for p in (c / "queue" / f"{sid}.json", c / "documentaries" / f"{sid}.json",
+                                     c / "creative" / f"{sid}.json", c / "done" / f"{sid}.json")) \
+        or bool(list((c / "doc_shorts").glob(f"*/{sid}.json")))
+
+
 def merge_failures(found_dir, stored_ids, now=None):
     """Add this run's failures (files from the render jobs) to content/prerender_failures.json;
     an item stored since then is removed from it."""
@@ -45,6 +53,8 @@ def merge_failures(found_dir, stored_ids, now=None):
                        "last": x.get("at") or now.strftime("%Y-%m-%dT%H:%MZ"), "run": x.get("run")}
     for sid in stored_ids:
         db.pop(sid, None)
+    for sid in [k for k in db if not script_exists(k)]:
+        db.pop(sid)                        # renamed or removed script: an old failure, not a fault now
     FAILURES.write_text(json.dumps(db, indent=1, sort_keys=True) + "\n")
     return db
 
