@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T01:31Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **154**; Short slots without a script: **0**
+- Short scripts in stock: **153**; Short slots without a script: **0**
 - Documentary scripts in stock: **15**; documentary slots without a script: **0**
 - First empty slot: none in this window
 
@@ -17,14 +17,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Script Ready | 14 |
 | documentary | Ready to Publish | 10 |
 | documentary | Script Ready | 5 |
-| short | Ready to Publish | 63 |
-| short | Script Ready | 27 |
+| short | Ready to Publish | 62 |
+| short | Script Ready | 28 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 90 | 63 | 63 | 63 | 0 | 0 | 0 | 27 |
+| short | 90 | 62 | 62 | 62 | 0 | 0 | 0 | 28 |
 | creative | 60 | 42 | 42 | 42 | 0 | 0 | 0 | 18 |
 | documentary | 15 | 10 | 10 | 10 | 0 | 0 | 0 | 5 |
 | doc-short | 46 | 32 | 32 | 32 | 0 | 0 | 0 | 14 |
@@ -33,8 +33,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 51
-- Strange Science Facts: 48
+- Wildlife and Animals: 52
+- Strange Science Facts: 47
 - Space and Astronomy: 37
 - Extreme Nature: 31
 - Human Body: 18
@@ -57,7 +57,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 14 Dec | 05:40 | 02:40 | Short | Oxford University Is Older Than the Aztecs | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 07:40 | 04:40 | Creative Short | How Bats Hunt in Total Darkness Using Echoes | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 15:40 | 12:40 | Creative Short | About 1.3 Million Earths Could Fit Inside the Sun | Ready to Publish | YouTube, Instagram, Facebook |
@@ -268,3 +267,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 12 Jan | 17:10 | 14:10 | Doc Short | A Rainforest Is Built in Layers (fact) | Script Ready | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 18:40 | 15:40 | Short | Scientists Still Don't Know Why We Yawn | Script Ready | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 03:40 | 00:40 | Short | The Accident That Saved Millions of Lives | Script Ready | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 05:40 | 02:40 | Short | Honeybees Air-Condition Their Hive | Script Ready | YouTube, Instagram, Facebook |

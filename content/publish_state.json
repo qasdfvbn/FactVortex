@@ -237,6 +237,40 @@
    "sha256": "cc8f47d8296fe0a257510b9bd9ad359975fddef9ce1dca0336e470a9d902ff1a",
    "title": "Butterflies Taste With Their Feet"
   },
+  "012-oxford-aztecs": {
+   "created": "2026-12-14T02:40:04Z",
+   "id": "012-oxford-aztecs",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Oxford University Is Older Than the Aztecs\n\nTeaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nHad you heard this before? Which history fact should we cover next?\n\n#HistoryFacts #Oxford #Aztec\n\nPhotos via Pixabay & Wikimedia Commons: GAPR86 (Pixabay Content License); Diliff (CC BY 2.5); Fresa_Productions_Manuel (Pixabay Content License); Michael D Beckwith (CC0); antonlukin (Pixabay Content License); twmx (Pixabay Content License)",
+     "last_attempt": "2026-12-14T02:40:45Z",
+     "post_id": "2043774269929969",
+     "status": "published",
+     "updated": "2026-12-14T02:41:17Z",
+     "url": "https://www.facebook.com/reel/2043774269929969/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Oxford University Is Older Than the Aztecs 🤯\n\nTeaching existed at Oxford in some form by 1096, while Tenochtitlan, the Aztec capital, was founded around 1325.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HistoryFacts #Oxford #Aztec #Education #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: GAPR86 (Pixabay Content License); Diliff (CC BY 2.5); Fresa_Productions_Manuel (Pixabay Content License); Michael D Beckwith (CC0); antonlukin (Pixabay Content License); twmx (Pixabay Content License)",
+     "last_attempt": "2026-12-14T02:40:05Z",
+     "post_id": "18087097043415817",
+     "status": "published",
+     "updated": "2026-12-14T02:40:44Z",
+     "url": "https://www.instagram.com/reel/Dg6ZvQXqq17/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-14T02:40:04Z",
+     "post_id": "EN8x2b7bOUU",
+     "status": "published",
+     "updated": "2026-12-14T02:40:04Z",
+     "url": "https://youtu.be/EN8x2b7bOUU"
+    }
+   },
+   "sha256": "67a88cc3c407c31d542820d05f686208051a4706477653e6bcc172dbdaa90f9c",
+   "title": "Oxford University Is Older Than the Aztecs"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",

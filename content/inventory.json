@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-14T01:31Z",
+ "generated": "2026-12-14T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-14T02:40:00Z",
-   "kind": "short",
-   "id": "012-oxford-aztecs",
-   "title": "Oxford University Is Older Than the Aztecs",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-14T04:40:00Z",
    "kind": "creative",
@@ -2232,19 +2222,29 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2027-01-13T02:40:00Z",
+   "kind": "short",
+   "id": "108-bees-air-conditioning",
+   "title": "Honeybees Air-Condition Their Hive",
+   "category": "Wildlife and Animals",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
     "script ready": 90,
-    "video produced": 63,
-    "passed review": 63,
-    "scheduled": 63,
+    "video produced": 62,
+    "passed review": 62,
+    "scheduled": 62,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 27
+    "to prepare": 28
    },
    "creative": {
     "script ready": 60,
@@ -2278,9 +2278,9 @@
    }
   },
   "slots": {
-   "short": 90,
    "creative": 60,
    "doc-short": 46,
+   "short": 90,
    "documentary": 15
   },
   "status": {
@@ -2290,18 +2290,18 @@
    "doc-short: Script Ready": 14,
    "documentary: Ready to Publish": 10,
    "documentary: Script Ready": 5,
-   "short: Ready to Publish": 63,
-   "short: Script Ready": 27
+   "short: Ready to Publish": 62,
+   "short: Script Ready": 28
   },
-  "short_scripts_in_stock": 154,
+  "short_scripts_in_stock": 153,
   "documentary_scripts_in_stock": 15,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Strange Science Facts": 48,
-   "Wildlife and Animals": 51,
+   "Wildlife and Animals": 52,
    "Space and Astronomy": 37,
+   "Strange Science Facts": 47,
    "Extreme Nature": 31,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
