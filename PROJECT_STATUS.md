@@ -29,5 +29,5 @@ Research engine and library; creative engine (6 styles) + 60 sourced creative sc
 
 ## Open items
 - Owner: YouTube channel verification for custom thumbnails (if not done); decide on adopting marketing proposals; approve any pinned comments.
-- Documentary 05 needs its final render before 15 Dec 03:10 Jordan (black-frame fix merged; production starts 240 min ahead automatically).
+- Owner decision pending: the two 038 duplicates on Instagram (Dg3nnyTMQqp) and Facebook (1607331131083260) are kept until the owner decides.
 - Instagram covers are stored, not applied (needs public image hosting or the owner's OK to send `thumb_offset`).
