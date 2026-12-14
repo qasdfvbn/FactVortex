@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T14:19Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **153**; Short slots without a script: **0**
+- Short scripts in stock: **152**; Short slots without a script: **0**
 - Documentary scripts in stock: **15**; documentary slots without a script: **0**
 - First empty slot: none in this window
 
@@ -30,12 +30,12 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 51
-- Strange Science Facts: 47
+- Strange Science Facts: 46
 - Space and Astronomy: 36
 - Extreme Nature: 31
 - Human Body: 18
 - Ocean and Deep Sea: 14
-- Dinosaurs: 6
+- Dinosaurs: 7
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
 - Scientific Mysteries: 1
@@ -53,7 +53,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 14 Dec | 18:40 | 15:40 | Short | Lightning Is Hotter Than the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 03:10 | 00:10 | **Documentary** | A Journey Through the Solar System in Real NASA Images | Ready to Publish | YouTube |
 | Tue 15 Dec | 03:40 | 00:40 | Short | There Are More Trees on Earth Than Stars in Our Galaxy | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 05:40 | 02:40 | Short | A Group of Flamingos Is Called a Flamboyance | Ready to Publish | YouTube, Instagram, Facebook |
@@ -264,3 +263,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 13 Jan | 07:40 | 04:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 11:10 | 08:10 | Doc Short | Rainforest – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 15:40 | 12:40 | Short | One of the Biggest Animals Ever to Walk the Earth | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 18:40 | 15:40 | Short | Velociraptor Was the Size of a Turkey | Ready to Publish | YouTube, Instagram, Facebook |

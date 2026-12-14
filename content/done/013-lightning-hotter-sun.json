@@ -50,5 +50,8 @@
  ],
  "sources": [
   "NOAA National Weather Service: Lightning Science"
- ]
+ ],
+ "cta_variant": "control",
+ "format": "real",
+ "published_at": "2026-12-14T15:41:08Z"
 }

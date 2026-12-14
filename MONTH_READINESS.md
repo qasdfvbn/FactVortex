@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-14T14:19Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 14/12 18:40 | 14/12 15:40 | شورت | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/013-lightning-hotter-sun.tar (sha256 8da3535356) | — |
 | الثلاثاء 15/12 03:10 | 15/12 00:10 | وثائقي | 05-planets-real-footage | A Journey Through the Solar System in Real NASA Images | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/05-planets-real-footage.tar (sha256 ca1a49038b) | — |
 | الثلاثاء 15/12 03:40 | 15/12 00:40 | شورت | 014-trees-vs-stars | There Are More Trees on Earth Than Stars in Our Galaxy | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/014-trees-vs-stars.tar (sha256 ebabe38b2a) | — |
 | الثلاثاء 15/12 05:40 | 15/12 02:40 | شورت | 015-flamingo-flamboyance | A Group of Flamingos Is Called a Flamboyance | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/015-flamingo-flamboyance.tar (sha256 d1f6ee65bb) | — |
@@ -238,6 +237,7 @@
 | الأربعاء 13/01 07:40 | 13/01 04:40 | شورت | 109-trex-stegosaurus-time | T. rex Lived Closer to Us Than to Stegosaurus | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/109-trex-stegosaurus-time.tar (sha256 54b5ca2d50) | — |
 | الأربعاء 13/01 11:10 | 13/01 08:10 | مقتطف وثائقي | d19-3-teaser-rainforests-wildest-jungles | Rainforest / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d19-3-teaser-rainforests-wildest-jungles.tar (sha256 8dc507edd7) | — |
 | الأربعاء 13/01 15:40 | 13/01 12:40 | شورت | 110-argentinosaurus | One of the Biggest Animals Ever to Walk the Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/110-argentinosaurus.tar (sha256 2a755be6de) | — |
+| الأربعاء 13/01 18:40 | 13/01 15:40 | شورت | 111-velociraptor-size | Velociraptor Was the Size of a Turkey | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/111-velociraptor-size.tar (sha256 335c3ea457) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -253,3 +253,4 @@
 | 2026-12-14 04:40 | c001-bat-echolocation | How Bats Hunt in Total Darkness Using Echoes | [رابط](https://youtu.be/NALg4j0flDk) | failed | blocked |
 | 2026-12-14 08:30 | d04-3-teaser-savanna-predators | Kings of the Savanna / Documentary Teaser | [رابط](https://youtu.be/JWq91Qe_yfs) | [رابط](https://www.instagram.com/reel/Dg7By7fTemO/) | [رابط](https://www.facebook.com/reel/1187512397117647/) |
 | 2026-12-14 12:40 | c002-sun-size | About 1.3 Million Earths Could Fit Inside the Sun | [رابط](https://youtu.be/IBbQ-au5ICM) | [رابط](https://www.instagram.com/reel/Dg7eaMNI5nn/) | [رابط](https://www.facebook.com/reel/29507388752261267/) |
+| 2026-12-14 15:40 | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | [رابط](https://youtu.be/byXt2a82oAE) | [رابط](https://www.instagram.com/reel/Dg7y__mvJfn/) | [رابط](https://www.facebook.com/reel/1194963819890746/) |

@@ -271,6 +271,40 @@
    "sha256": "67a88cc3c407c31d542820d05f686208051a4706477653e6bcc172dbdaa90f9c",
    "title": "Oxford University Is Older Than the Aztecs"
   },
+  "013-lightning-hotter-sun": {
+   "created": "2026-12-14T15:40:04Z",
+   "id": "013-lightning-hotter-sun",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Lightning Is Hotter Than the Sun\n\nThe US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nHad you heard this before? Which lightning fact should we cover next?\n\n#LightningFacts #WeatherFacts #Sun\n\nPhotos via NASA & Pixabay: Macb3t (Pixabay Content License); avva4yashua (Pixabay Content License); BlenderTimer (Pixabay Content License); Scott Wiessinger, Tom Bridgman, Genna Du (public domain); AlexPhoto83 (Pixabay Content License); Genna Duberstein, Tom Bridgman (public domain); Relaxing_Guru (Pixabay Content License)",
+     "last_attempt": "2026-12-14T15:40:38Z",
+     "post_id": "1194963819890746",
+     "status": "published",
+     "updated": "2026-12-14T15:41:07Z",
+     "url": "https://www.facebook.com/reel/1194963819890746/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Lightning Is Hotter Than the Sun 🤯\n\nThe US National Weather Service notes that lightning can heat the air to around 50,000°F (about 30,000°C), roughly five times hotter than the Sun's surface.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#LightningFacts #WeatherFacts #Sun #Physics #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Pixabay: Macb3t (Pixabay Content License); avva4yashua (Pixabay Content License); BlenderTimer (Pixabay Content License); Scott Wiessinger, Tom Bridgman, Genna Du (public domain); AlexPhoto83 (Pixabay Content License); Genna Duberstein, Tom Bridgman (public domain); Relaxing_Guru (Pixabay Content License)",
+     "last_attempt": "2026-12-14T15:40:05Z",
+     "post_id": "18006286608030159",
+     "status": "published",
+     "updated": "2026-12-14T15:40:37Z",
+     "url": "https://www.instagram.com/reel/Dg7y__mvJfn/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-14T15:40:04Z",
+     "post_id": "byXt2a82oAE",
+     "status": "published",
+     "updated": "2026-12-14T15:40:04Z",
+     "url": "https://youtu.be/byXt2a82oAE"
+    }
+   },
+   "sha256": "b47edf2142c86899754f8f9e21a275fba1841fd90df3659341d7d5ee13a9c184",
+   "title": "Lightning Is Hotter Than the Sun"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",
@@ -440,6 +474,40 @@
    "sha256": "59e66c3379b23c96d655e75c1ebf7c086b2e1744c528d43da4f8ea8713370643",
    "title": "How Bats Hunt in Total Darkness Using Echoes"
   },
+  "c002-sun-size": {
+   "created": "2026-12-14T12:40:08Z",
+   "id": "c002-sun-size",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "About 1.3 Million Earths Could Fit Inside the Sun\n\nNASA: the Sun is about 1.39 million km (1,392,700 km) across, about 109 times Earth's diameter of 12,742 km; about 1.3 million Earths could fit inside it, and it holds 99.8 percent of the solar system's mass.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Sun #SolarSystem",
+     "last_attempt": "2026-12-14T12:40:46Z",
+     "post_id": "29507388752261267",
+     "status": "published",
+     "updated": "2026-12-14T12:41:17Z",
+     "url": "https://www.facebook.com/reel/29507388752261267/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "About 1.3 Million Earths Could Fit Inside the Sun 🤯\n\nNASA: the Sun is about 1.39 million km (1,392,700 km) across, about 109 times Earth's diameter of 12,742 km; about 1.3 million Earths could fit inside it, and it holds 99.8 percent of the solar system's mass.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Sun #SolarSystem #Astronomy #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-14T12:40:09Z",
+     "post_id": "18120637841031462",
+     "status": "published",
+     "updated": "2026-12-14T12:40:45Z",
+     "url": "https://www.instagram.com/reel/Dg7eaMNI5nn/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-14T12:40:08Z",
+     "post_id": "IBbQ-au5ICM",
+     "status": "published",
+     "updated": "2026-12-14T12:40:08Z",
+     "url": "https://youtu.be/IBbQ-au5ICM"
+    }
+   },
+   "sha256": "bf317c864da61503b7ebc17b874637181b531e5f993bc78be4d415ff9a5371ba",
+   "title": "About 1.3 Million Earths Could Fit Inside the Sun"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
@@ -541,40 +609,6 @@
    },
    "sha256": "feaba9db3654fdd79342d2df72a5e1e8ab5b1d5466988b6eadfcd249a125b3f1",
    "title": "Kings of the Savanna | Documentary Teaser"
-  },
-  "c002-sun-size": {
-   "created": "2026-12-14T12:40:08Z",
-   "id": "c002-sun-size",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "About 1.3 Million Earths Could Fit Inside the Sun\n\nNASA: the Sun is about 1.39 million km (1,392,700 km) across, about 109 times Earth's diameter of 12,742 km; about 1.3 million Earths could fit inside it, and it holds 99.8 percent of the solar system's mass.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Sun #SolarSystem",
-     "last_attempt": "2026-12-14T12:40:46Z",
-     "post_id": "29507388752261267",
-     "status": "published",
-     "updated": "2026-12-14T12:41:17Z",
-     "url": "https://www.facebook.com/reel/29507388752261267/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "About 1.3 Million Earths Could Fit Inside the Sun 🤯\n\nNASA: the Sun is about 1.39 million km (1,392,700 km) across, about 109 times Earth's diameter of 12,742 km; about 1.3 million Earths could fit inside it, and it holds 99.8 percent of the solar system's mass.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Sun #SolarSystem #Astronomy #ScienceExplained #ScienceFacts",
-     "last_attempt": "2026-12-14T12:40:09Z",
-     "post_id": "18120637841031462",
-     "status": "published",
-     "updated": "2026-12-14T12:40:45Z",
-     "url": "https://www.instagram.com/reel/Dg7eaMNI5nn/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-14T12:40:08Z",
-     "post_id": "IBbQ-au5ICM",
-     "status": "published",
-     "updated": "2026-12-14T12:40:08Z",
-     "url": "https://youtu.be/IBbQ-au5ICM"
-    }
-   },
-   "sha256": "bf317c864da61503b7ebc17b874637181b531e5f993bc78be4d415ff9a5371ba",
-   "title": "About 1.3 Million Earths Could Fit Inside the Sun"
   }
  }
 }

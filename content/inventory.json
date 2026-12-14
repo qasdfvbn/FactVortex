@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-14T14:19Z",
+ "generated": "2026-12-14T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-14T15:40:00Z",
-   "kind": "short",
-   "id": "013-lightning-hotter-sun",
-   "title": "Lightning Is Hotter Than the Sun",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-15T00:10:00Z",
    "kind": "documentary",
@@ -2230,6 +2220,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
+  },
+  {
+   "at": "2027-01-13T15:40:00Z",
+   "kind": "short",
+   "id": "111-velociraptor-size",
+   "title": "Velociraptor Was the Size of a Turkey",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2276,8 +2276,8 @@
    }
   },
   "slots": {
-   "short": 92,
    "documentary": 15,
+   "short": 92,
    "creative": 58,
    "doc-short": 46
   },
@@ -2287,21 +2287,21 @@
    "documentary: Ready to Publish": 15,
    "short: Ready to Publish": 92
   },
-  "short_scripts_in_stock": 153,
+  "short_scripts_in_stock": 152,
   "documentary_scripts_in_stock": 15,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Strange Science Facts": 47,
    "Space and Astronomy": 36,
    "Wildlife and Animals": 51,
    "Extreme Nature": 31,
+   "Strange Science Facts": 46,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 6,
+   "Dinosaurs": 7,
    "Scientific Mysteries": 1
   }
  },
