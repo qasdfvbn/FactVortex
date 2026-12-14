@@ -14,6 +14,10 @@
 - Policy: PUBLISHED_CONTENT_PROTECTION.md (no deletion/hiding/re-upload for performance; owner decides per video).
 - Daily read-only monitor: `video-monitor.yml` (09:17 UTC). Audit of all uploads: docs/VIDEO_AUDIT_2026-12-13.md.
 - Duplicate-upload cause fixed: publishing jobs now check out the branch at job start, not the dispatch commit.
+- 14 Dec: the platform check fails closed (record lost + API down = delayed, never doubled); see
+  PUBLISHED_CONTENT_PROTECTION.md "No duplicate publishing". 038 IG/FB duplicates kept pending the owner.
+- Documentaries: black-frame guard runs on the finished frame (luma, after shade/chapter cards).
+  Documentary 05 re-rendered and stored with QC PASS (run 49174592047) for Tue 15 Dec 00:10 UTC.
 
 ## Delivery batch (14 Dec 2026 03:00 → 13 Jan 2027 03:00 Jordan)
 Targets: 90 real Shorts, 60 creative Shorts, 15 documentaries, 45 documentary Shorts. Live counts: **MONTH_READINESS.md** (https://github.com/qasdfvbn/FactVortex/blob/main/MONTH_READINESS.md), rebuilt on every save. Prerender keeps working through the list in batches of 40 until everything has a checked final copy; items that fail 3 times are listed there and rendered at their slot.
