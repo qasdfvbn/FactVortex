@@ -1,0 +1,17 @@
+{
+ "id": "c039-highest-flying-birds",
+ "kind": "creative",
+ "asset": "c039-highest-flying-birds.tar",
+ "sha256": "3509af177b85d0f80e5ae04f451e7dae935ee29358eab2829e4862e731d337a7",
+ "bytes": 16517120,
+ "video_key": "8cdb2e2d2a55173f5043",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:44:24Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "investigation"
+ },
+ "artifact": true
+}

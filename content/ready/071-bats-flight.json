@@ -1,0 +1,19 @@
+{
+ "id": "071-bats-flight",
+ "kind": "short",
+ "asset": "071-bats-flight.tar",
+ "sha256": "8cab75ae7ce474f6b2cb7de90f60cce6e0fd22f9bfa394dec318993355bdea0c",
+ "bytes": 11560960,
+ "video_key": "f58f68ad0539491bdb9c",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:26:52Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 7,
+  "video_shots": 0,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

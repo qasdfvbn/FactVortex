@@ -1,0 +1,20 @@
+{
+ "id": "d11-3-teaser-wild-weather",
+ "kind": "doc-short",
+ "asset": "d11-3-teaser-wild-weather.tar",
+ "sha256": "5d15582b13c9b89a629244fd2227abba4e3f1ee3c6c717726de3a08e35db5096",
+ "bytes": 16240640,
+ "video_key": "f54d97fbebd95c2cd39f",
+ "qc": "PASS",
+ "rendered": "2026-12-13T22:54:36Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 8,
+  "video_shots": 8,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

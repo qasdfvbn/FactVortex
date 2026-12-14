@@ -1,0 +1,19 @@
+{
+ "id": "075-peregrine-falcon",
+ "kind": "short",
+ "asset": "075-peregrine-falcon.tar",
+ "sha256": "928085c868651d4f3735b6d86946fe9bdd0f8118ff1b885a9e4bcad07632fc51",
+ "bytes": 16138240,
+ "video_key": "849ec4126867ed1f703e",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:42:10Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 1,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

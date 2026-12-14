@@ -1,0 +1,19 @@
+{
+ "id": "072-starfish-no-blood",
+ "kind": "short",
+ "asset": "072-starfish-no-blood.tar",
+ "sha256": "d02ce45ffaec1ec994514779cfe99131d3703c6831f44072ec3f45d755aca094",
+ "bytes": 24227840,
+ "video_key": "c65143649130327dd5ca",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:29:49Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 2,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

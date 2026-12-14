@@ -1,0 +1,17 @@
+{
+ "id": "c040-venus-hotter-than-mercury",
+ "kind": "creative",
+ "asset": "c040-venus-hotter-than-mercury.tar",
+ "sha256": "a073e971021ee8f7b7b2cf3a4feccb947fecc8713e32cb4d4c1a019838d45df0",
+ "bytes": 6635520,
+ "video_key": "1f5f6b7645bed3e98587",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:46:36Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "radar"
+ },
+ "artifact": true
+}

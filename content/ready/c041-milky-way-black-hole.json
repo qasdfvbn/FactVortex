@@ -1,0 +1,17 @@
+{
+ "id": "c041-milky-way-black-hole",
+ "kind": "creative",
+ "asset": "c041-milky-way-black-hole.tar",
+ "sha256": "9c60f60480adc99e1f7cf2e00928a717e48eec8a2843155e7f8b5ccf5b34ceac",
+ "bytes": 3860480,
+ "video_key": "e2d19bc20e89f79daa67",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:54:33Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "scale"
+ },
+ "artifact": true
+}

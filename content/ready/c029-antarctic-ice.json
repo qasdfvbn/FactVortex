@@ -1,0 +1,17 @@
+{
+ "id": "c029-antarctic-ice",
+ "kind": "creative",
+ "asset": "c029-antarctic-ice.tar",
+ "sha256": "36d1f114875d7c3f569ca131951b1863c7dedbf8dc98edbdd5f166a4c1e2a95d",
+ "bytes": 6154240,
+ "video_key": "b950dc102f246b2a7473",
+ "qc": "PASS",
+ "rendered": "2026-12-13T22:51:31Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

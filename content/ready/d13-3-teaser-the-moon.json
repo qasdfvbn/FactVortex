@@ -1,0 +1,20 @@
+{
+ "id": "d13-3-teaser-the-moon",
+ "kind": "doc-short",
+ "asset": "d13-3-teaser-the-moon.tar",
+ "sha256": "a4cc3849f77a712ad6608ca1bb02c5959b7a77b84cfb05e5b01907c072be5233",
+ "bytes": 14161920,
+ "video_key": "7ec8d86fa0ce0356cead",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:27:29Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,15 @@
+{
+ "id": "14-dinosaurs-what-fossils-reveal",
+ "kind": "documentary",
+ "asset": "14-dinosaurs-what-fossils-reveal.tar",
+ "sha256": "68694ed84c3e46efcd71fa52eca14d1b0a0c1971995b9110b3c9d6b88ce700d9",
+ "bytes": 536422400,
+ "video_key": "ec4b850da59c34aabbca",
+ "qc": "PASS",
+ "rendered": "2026-12-14T00:28:19Z",
+ "run": "49174592047",
+ "checks": {
+  "documentary_qc": "QC PASS, 572s, natural voice"
+ },
+ "artifact": true
+}

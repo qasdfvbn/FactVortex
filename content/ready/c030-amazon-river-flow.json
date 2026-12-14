@@ -1,0 +1,17 @@
+{
+ "id": "c030-amazon-river-flow",
+ "kind": "creative",
+ "asset": "c030-amazon-river-flow.tar",
+ "sha256": "6276563a6a719ba5012e818f168dbcdb59798fe802c2eb2e06d00ad8ec896a82",
+ "bytes": 22732800,
+ "video_key": "e92f3f6cb690288b4cb4",
+ "qc": "PASS",
+ "rendered": "2026-12-13T22:53:39Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "investigation"
+ },
+ "artifact": true
+}

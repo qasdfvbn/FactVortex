@@ -1,0 +1,20 @@
+{
+ "id": "d15-1-moment-human-body-incredible-machine",
+ "kind": "doc-short",
+ "asset": "d15-1-moment-human-body-incredible-machine.tar",
+ "sha256": "f1edab4a3df8da4b439b150d2177e6abfc7a0dafb318b567ed28072571cab387",
+ "bytes": 21043200,
+ "video_key": "5b758c40dda138d1271a",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:47:11Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 14,
+  "video_shots": 14,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:41Z",
+ "generated": "2026-12-14T01:30Z",
  "days": 30,
  "items": [
   {
@@ -61,7 +61,7 @@
    "id": "05-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.4,
    "sources": 10
@@ -812,7 +812,7 @@
    "id": "10-coral-reefs-cities-under-the-sea",
    "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
    "sources": 15
@@ -1065,7 +1065,7 @@
    "id": "c029-antarctic-ice",
    "title": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -1076,7 +1076,7 @@
    "id": "d11-3-teaser-wild-weather",
    "title": "Wild Weather | Documentary Teaser",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "11-wild-weather",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1087,7 +1087,7 @@
    "id": "c030-amazon-river-flow",
    "title": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -1108,7 +1108,7 @@
    "id": "12-great-migrations",
    "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.4,
    "sources": 17
@@ -1139,7 +1139,7 @@
    "id": "c031-oldest-tree",
    "title": "A Living Tree in California Is Older Than the Great Pyramid",
    "category": "Extraordinary Scientific Discoveries",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -1150,7 +1150,7 @@
    "id": "d13-1-moment-the-moon",
    "title": "Look at the Moon Through Binoculars, and You Can See Its Scars",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "13-the-moon",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1161,7 +1161,7 @@
    "id": "c032-thundercloud-height",
    "title": "Some Thunderclouds Tower Twice as High as Everest",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1172,7 +1172,7 @@
    "id": "d13-2-fact-the-moon",
    "title": "Many Living Things Keep Time by the Moon",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "13-the-moon",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1213,7 +1213,7 @@
    "id": "c033-ancient-starlight",
    "title": "You Can See Light That Left 2.5 Million Years Ago",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -1224,7 +1224,7 @@
    "id": "d13-3-teaser-the-moon",
    "title": "The Moon | Documentary Teaser",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "13-the-moon",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1235,7 +1235,7 @@
    "id": "c034-raindrop-shape",
    "title": "Raindrops Aren't Shaped Like Tears",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1287,7 +1287,7 @@
    "id": "c035-insect-species",
    "title": "Most Insect Species Have Never Been Named",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1298,7 +1298,7 @@
    "id": "d12-1-moment-great-migrations",
    "title": "Wildebeest Are Chasing Fresh Grass",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "12-great-migrations",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1309,7 +1309,7 @@
    "id": "c036-mantis-shrimp-colour",
    "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
@@ -1330,7 +1330,7 @@
    "id": "d12-2-fact-great-migrations",
    "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "12-great-migrations",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1341,7 +1341,7 @@
    "id": "071-bats-flight",
    "title": "The Only Mammals That Truly Fly",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1351,7 +1351,7 @@
    "id": "072-starfish-no-blood",
    "title": "Starfish Have No Blood",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1361,7 +1361,7 @@
    "id": "c037-earth-layers",
    "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1372,7 +1372,7 @@
    "id": "d12-3-teaser-great-migrations",
    "title": "The Great Migrations | Documentary Teaser",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "12-great-migrations",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1383,7 +1383,7 @@
    "id": "c038-water-residence",
    "title": "Water Stays in the Air for Only About 9 Days",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1394,7 +1394,7 @@
    "id": "073-emperor-penguin-dive",
    "title": "Penguins Dive Deeper Than Submarines Once Did",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1404,7 +1404,7 @@
    "id": "14-dinosaurs-what-fossils-reveal",
    "title": "Dinosaurs: What the Fossils Really Reveal",
    "category": "Dinosaurs",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.5,
    "sources": 15
@@ -1415,7 +1415,7 @@
    "id": "074-strawberry-not-berry",
    "title": "Strawberries Aren't Berries",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1425,7 +1425,7 @@
    "id": "075-peregrine-falcon",
    "title": "The Fastest Animal on Earth",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1435,7 +1435,7 @@
    "id": "c039-highest-flying-birds",
    "title": "A Vulture Once Hit a Plane 11,300 Metres Up",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1446,7 +1446,7 @@
    "id": "d15-1-moment-human-body-incredible-machine",
    "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1457,7 +1457,7 @@
    "id": "c040-venus-hotter-than-mercury",
    "title": "Venus Is Hotter Than Mercury, Though Farther From the Sun",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1468,7 +1468,7 @@
    "id": "d15-2-fact-human-body-incredible-machine",
    "title": "An Adult Skeleton Has 206 Bones",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1479,7 +1479,7 @@
    "id": "076-sound-in-water",
    "title": "Sound Travels 4 Times Faster in Water",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1489,7 +1489,7 @@
    "id": "077-boomerang-nebula",
    "title": "The Coldest Place in the Universe",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1499,7 +1499,7 @@
    "id": "078-earth-core-heat",
    "title": "Earth's Core Is as Hot as the Sun's Surface",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1509,7 +1509,7 @@
    "id": "c041-milky-way-black-hole",
    "title": "Our Galaxy's Central Black Hole Weighs 4 Million Suns",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1520,7 +1520,7 @@
    "id": "d15-3-teaser-human-body-incredible-machine",
    "title": "The Human Body | Documentary Teaser",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1531,7 +1531,7 @@
    "id": "c042-atoms-empty-space",
    "title": "Atoms Are Almost Entirely Empty Space",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1542,7 +1542,7 @@
    "id": "079-shorter-days",
    "title": "Days Used to Be Shorter",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 1
   },
@@ -1552,7 +1552,7 @@
    "id": "15-human-body-incredible-machine",
    "title": "The Human Body: The Incredible Machine Inside You",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
    "sources": 15
@@ -1563,7 +1563,7 @@
    "id": "080-hippo-sunscreen",
    "title": "Hippos Make Their Own Sunscreen",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -2238,43 +2238,43 @@
   "stages": {
    "short": {
     "script ready": 90,
-    "video produced": 53,
-    "passed review": 53,
-    "scheduled": 53,
+    "video produced": 63,
+    "passed review": 63,
+    "scheduled": 63,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 37
+    "to prepare": 27
    },
    "creative": {
     "script ready": 60,
-    "video produced": 28,
-    "passed review": 28,
-    "scheduled": 28,
+    "video produced": 42,
+    "passed review": 42,
+    "scheduled": 42,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 32
+    "to prepare": 18
    },
    "documentary": {
     "script ready": 15,
-    "video produced": 5,
-    "passed review": 5,
-    "scheduled": 5,
+    "video produced": 10,
+    "passed review": 10,
+    "scheduled": 10,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 10
+    "to prepare": 5
    },
    "doc-short": {
     "script ready": 46,
-    "video produced": 22,
-    "passed review": 22,
-    "scheduled": 22,
+    "video produced": 32,
+    "passed review": 32,
+    "scheduled": 32,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 24
+    "to prepare": 14
    }
   },
   "slots": {
@@ -2284,14 +2284,14 @@
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 28,
-   "creative: Script Ready": 32,
-   "doc-short: Ready to Publish": 22,
-   "doc-short: Script Ready": 24,
-   "documentary: Ready to Publish": 5,
-   "documentary: Script Ready": 10,
-   "short: Ready to Publish": 53,
-   "short: Script Ready": 37
+   "creative: Ready to Publish": 42,
+   "creative: Script Ready": 18,
+   "doc-short: Ready to Publish": 32,
+   "doc-short: Script Ready": 14,
+   "documentary: Ready to Publish": 10,
+   "documentary: Script Ready": 5,
+   "short: Ready to Publish": 63,
+   "short: Script Ready": 27
   },
   "short_scripts_in_stock": 154,
   "documentary_scripts_in_stock": 15,
@@ -2323,29 +2323,19 @@
    "doc-short": 45
   },
   "done": {
-   "short": 54,
-   "creative": 28,
-   "documentary": 5,
-   "doc-short": 21
+   "short": 64,
+   "creative": 42,
+   "documentary": 10,
+   "doc-short": 31
   },
   "remaining": {
-   "short": 36,
-   "creative": 32,
-   "documentary": 10,
-   "doc-short": 24
+   "short": 26,
+   "creative": 18,
+   "documentary": 5,
+   "doc-short": 14
   },
   "not_ready": {
    "short": [
-    "071-bats-flight",
-    "072-starfish-no-blood",
-    "073-emperor-penguin-dive",
-    "074-strawberry-not-berry",
-    "075-peregrine-falcon",
-    "076-sound-in-water",
-    "077-boomerang-nebula",
-    "078-earth-core-heat",
-    "079-shorter-days",
-    "080-hippo-sunscreen",
     "081-orca-dialects",
     "082-turtle-magnetic-map",
     "083-arctic-tern-migration",
@@ -2374,20 +2364,6 @@
     "106-why-we-yawn"
    ],
    "creative": [
-    "c029-antarctic-ice",
-    "c030-amazon-river-flow",
-    "c031-oldest-tree",
-    "c032-thundercloud-height",
-    "c033-ancient-starlight",
-    "c034-raindrop-shape",
-    "c035-insect-species",
-    "c036-mantis-shrimp-colour",
-    "c037-earth-layers",
-    "c038-water-residence",
-    "c039-highest-flying-birds",
-    "c040-venus-hotter-than-mercury",
-    "c041-milky-way-black-hole",
-    "c042-atoms-empty-space",
     "c043-why-ice-floats",
     "c044-flying-on-titan",
     "c045-moon-one-face",
@@ -2408,28 +2384,13 @@
     "c060-mercury-day-two-years"
    ],
    "documentary": [
-    "05-planets-real-footage",
-    "10-coral-reefs-cities-under-the-sea",
-    "12-great-migrations",
     "13-the-moon",
-    "14-dinosaurs-what-fossils-reveal",
-    "15-human-body-incredible-machine",
     "16-strange-science",
     "17-scientific-mysteries",
     "18-scientific-discoveries",
     "19-rainforests-wildest-jungles"
    ],
    "doc-short": [
-    "d11-3-teaser-wild-weather",
-    "d13-1-moment-the-moon",
-    "d13-2-fact-the-moon",
-    "d13-3-teaser-the-moon",
-    "d12-1-moment-great-migrations",
-    "d12-2-fact-great-migrations",
-    "d12-3-teaser-great-migrations",
-    "d15-1-moment-human-body-incredible-machine",
-    "d15-2-fact-human-body-incredible-machine",
-    "d15-3-teaser-human-body-incredible-machine",
     "d14-1-moment-dinosaurs-what-fossils-reveal",
     "d14-2-fact-dinosaurs-what-fossils-reveal",
     "d14-3-teaser-dinosaurs-what-fossils-reveal",

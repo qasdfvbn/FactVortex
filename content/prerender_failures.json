@@ -1,15 +1,9 @@
 {
- "05-planets-real-footage": {
-  "count": 2,
-  "last": "2026-12-13T22:43Z",
-  "reason": "[prerender] 05-planets-real-footage: not stored (QC report is not PASS)",
-  "run": "49163803085"
- },
- "10-coral-reefs-cities-under-the-sea": {
+ "13-the-moon": {
   "count": 1,
-  "last": "2026-12-13T22:12Z",
-  "reason": "[prerender] 10-coral-reefs-cities-under-the-sea: not stored (narration used the robotic fallback voice)",
-  "run": "49163803085"
+  "last": "2026-12-14T01:29Z",
+  "reason": "[prerender] 13-the-moon: not stored (QC report is not PASS)",
+  "run": "49174592047"
  },
  "d05-2-teaser-planets-real-footage": {
   "count": 1,

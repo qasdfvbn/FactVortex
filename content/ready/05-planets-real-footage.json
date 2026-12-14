@@ -1,0 +1,15 @@
+{
+ "id": "05-planets-real-footage",
+ "kind": "documentary",
+ "asset": "05-planets-real-footage.tar",
+ "sha256": "ca1a49038bf69e87989fadffd8217a95a853c12de2f6d846d31b5255ee42a0b1",
+ "bytes": 337930240,
+ "video_key": "08b818e56897c479e9f5",
+ "qc": "PASS",
+ "rendered": "2026-12-14T00:36:17Z",
+ "run": "49174592047",
+ "checks": {
+  "documentary_qc": "QC PASS, 546s, natural voice"
+ },
+ "artifact": true
+}

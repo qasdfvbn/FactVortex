@@ -1,0 +1,20 @@
+{
+ "id": "d12-1-moment-great-migrations",
+ "kind": "doc-short",
+ "asset": "d12-1-moment-great-migrations.tar",
+ "sha256": "4caea1448d280309e73342e9fcd9d38fb594060dcdcfa33bfac2f4dd5b57811c",
+ "bytes": 25026560,
+ "video_key": "eaa01d43ace838efb1a6",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:16:14Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,20 @@
+{
+ "id": "d13-1-moment-the-moon",
+ "kind": "doc-short",
+ "asset": "d13-1-moment-the-moon.tar",
+ "sha256": "e818a4be6cc8acc55f542d17821235e8c1f7eb5293496887813453f244ab5329",
+ "bytes": 21012480,
+ "video_key": "6fc8027e3bf6ffeb33b3",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:08:02Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 13,
+  "video_shots": 8,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,17 @@
+{
+ "id": "c042-atoms-empty-space",
+ "kind": "creative",
+ "asset": "c042-atoms-empty-space.tar",
+ "sha256": "9a863c74e2542428ee6db751cee4159e9d7fb293f9fcdf19837eacefcd1b0fc8",
+ "bytes": 7157760,
+ "video_key": "3cf809df880c6d759bd9",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:57:07Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

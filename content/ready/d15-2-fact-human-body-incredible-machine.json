@@ -1,0 +1,20 @@
+{
+ "id": "d15-2-fact-human-body-incredible-machine",
+ "kind": "doc-short",
+ "asset": "d15-2-fact-human-body-incredible-machine.tar",
+ "sha256": "14ddac42674e822962b7317f9f220df33e93e9f60230fab919e7209276fed415",
+ "bytes": 14694400,
+ "video_key": "e5fb97b5f6cbb17e1750",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:50:25Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

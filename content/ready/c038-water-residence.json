@@ -1,0 +1,17 @@
+{
+ "id": "c038-water-residence",
+ "kind": "creative",
+ "asset": "c038-water-residence.tar",
+ "sha256": "8480514e06dea490a98b85339e4292afeb358764ae91f8f1932251891889a09a",
+ "bytes": 4034560,
+ "video_key": "354016a07abf2ac4ab77",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:32:30Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "whiteboard"
+ },
+ "artifact": true
+}

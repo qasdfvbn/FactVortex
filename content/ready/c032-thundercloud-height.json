@@ -1,0 +1,17 @@
+{
+ "id": "c032-thundercloud-height",
+ "kind": "creative",
+ "asset": "c032-thundercloud-height.tar",
+ "sha256": "6b04656332fc5f12b56a0a2dfca98b914153386c061f34a70800865e1066ed72",
+ "bytes": 4167680,
+ "video_key": "409954dc679b2bc1c343",
+ "qc": "PASS",
+ "rendered": "2026-12-13T22:56:33Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "whiteboard"
+ },
+ "artifact": true
+}

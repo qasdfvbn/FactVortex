@@ -1,0 +1,19 @@
+{
+ "id": "078-earth-core-heat",
+ "kind": "short",
+ "asset": "078-earth-core-heat.tar",
+ "sha256": "7635fdbea999d629b6784f74cba23d99520b80d0cc13c0bd040a5d7c2fce2812",
+ "bytes": 27125760,
+ "video_key": "3efa0d12e5eaef1092b8",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:57:41Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

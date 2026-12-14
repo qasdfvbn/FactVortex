@@ -1,0 +1,17 @@
+{
+ "id": "c036-mantis-shrimp-colour",
+ "kind": "creative",
+ "asset": "c036-mantis-shrimp-colour.tar",
+ "sha256": "cf0f5f2d8913512b5b6d0303277c336a32cd3714998e1388e3ab4708ba55f347",
+ "bytes": 7239680,
+ "video_key": "a76759034b15aad21130",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:18:45Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

@@ -1,0 +1,20 @@
+{
+ "id": "d12-3-teaser-great-migrations",
+ "kind": "doc-short",
+ "asset": "d12-3-teaser-great-migrations.tar",
+ "sha256": "08e566156d116c0583a4cf65544f1343b89981a51eaa202f9ad7aadca4dca0a4",
+ "bytes": 32389120,
+ "video_key": "138cb30d622c7a79838b",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:37:20Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

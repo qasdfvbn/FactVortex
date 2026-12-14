@@ -1,0 +1,19 @@
+{
+ "id": "073-emperor-penguin-dive",
+ "kind": "short",
+ "asset": "073-emperor-penguin-dive.tar",
+ "sha256": "55f2a9d395ca839fe464790d1956cee17a13b74ea72043881aa699a62c3b969b",
+ "bytes": 12718080,
+ "video_key": "3bec7f262c89a9ec46d0",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:38:52Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 8,
+  "video_shots": 6,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

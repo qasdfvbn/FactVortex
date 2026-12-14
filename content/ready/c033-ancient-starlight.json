@@ -1,0 +1,17 @@
+{
+ "id": "c033-ancient-starlight",
+ "kind": "creative",
+ "asset": "c033-ancient-starlight.tar",
+ "sha256": "872a4e9dbed28476fdabc07701f84c2cac0b45e4d032f5280c1215ecd512bbc8",
+ "bytes": 7178240,
+ "video_key": "21ce938571cf75145ac5",
+ "qc": "PASS",
+ "rendered": "2026-12-13T22:59:25Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

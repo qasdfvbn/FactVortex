@@ -1,0 +1,19 @@
+{
+ "id": "076-sound-in-water",
+ "kind": "short",
+ "asset": "076-sound-in-water.tar",
+ "sha256": "a86c834fa1ec87926187ca406ba9ae48776ede7517d1c971e69b0628848dc1d0",
+ "bytes": 20019200,
+ "video_key": "f828cac19a5f980aaa78",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:52:19Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 4,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

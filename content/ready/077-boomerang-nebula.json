@@ -1,0 +1,19 @@
+{
+ "id": "077-boomerang-nebula",
+ "kind": "short",
+ "asset": "077-boomerang-nebula.tar",
+ "sha256": "856d81beb088293b578f9fed8d564dd75ac6e0cfe3a3ee507a20ed9b8f35ffe2",
+ "bytes": 11857920,
+ "video_key": "7ab0b8762ea7cbf08355",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:53:58Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 1,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

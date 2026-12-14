@@ -1,0 +1,15 @@
+{
+ "id": "12-great-migrations",
+ "kind": "documentary",
+ "asset": "12-great-migrations.tar",
+ "sha256": "01682417e41211498d302d0e0821e432a12f44748646fa893be72fbf3bd5f94f",
+ "bytes": 544491520,
+ "video_key": "c75decbdec8c381e3455",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:44:11Z",
+ "run": "49174592047",
+ "checks": {
+  "documentary_qc": "QC PASS, 534s, natural voice"
+ },
+ "artifact": true
+}

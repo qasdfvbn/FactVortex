@@ -1,0 +1,19 @@
+{
+ "id": "080-hippo-sunscreen",
+ "kind": "short",
+ "asset": "080-hippo-sunscreen.tar",
+ "sha256": "0002b8c06409276f6cef14053448a4d2c2d6dd01fe4abbf678721963106fa105",
+ "bytes": 26101760,
+ "video_key": "b2505ad8f5f1c7efbbf5",
+ "qc": "PASS",
+ "rendered": "2026-12-14T00:03:45Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 6,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

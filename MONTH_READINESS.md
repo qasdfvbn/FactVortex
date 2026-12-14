@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-14T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T01:30Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -8,26 +8,25 @@
 
 | النوع | المطلوب | جاهز فعلاً (ملف نهائي محفوظ اجتاز الفحص، أو منشور) | المتبقي |
 |---|---|---|---|
-| شورت | 90 | 54 | 36 |
-| شورت إبداعي | 60 | 28 | 32 |
-| وثائقي | 15 | 5 | 10 |
-| مقتطف وثائقي | 45 | 21 | 24 |
+| شورت | 90 | 64 | 26 |
+| شورت إبداعي | 60 | 42 | 18 |
+| وثائقي | 15 | 10 | 5 |
+| مقتطف وثائقي | 45 | 31 | 14 |
 
 التجهيز يكتمل عند وجود الملف النهائي لكل قطعة؛ النشر يبقى موزعاً على الجدول.
 
 ## أعطال تحتاج انتباهاً
 
-- تجهيز 05-planets-real-footage: فشل 2 مرة، آخرها 2026-12-13T22:43Z — سيعاد تجهيزه. السبب: [prerender] 05-planets-real-footage: not stored (QC report is not PASS)
-- تجهيز 10-coral-reefs-cities-under-the-sea: فشل 1 مرة، آخرها 2026-12-13T22:12Z — سيعاد تجهيزه. السبب: [prerender] 10-coral-reefs-cities-under-the-sea: not stored (narration used the robotic fallback voice)
+- تجهيز 13-the-moon: فشل 1 مرة، آخرها 2026-12-14T01:29Z — سيعاد تجهيزه. السبب: [prerender] 13-the-moon: not stored (QC report is not PASS)
 - تجهيز d05-2-teaser-planets-real-footage: فشل 1 مرة، آخرها 2026-12-13T19:22Z — سيعاد تجهيزه. السبب: [prerender] d05-2-teaser-planets-real-footage: not enough accurate real footage
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 90 | 53 | 53 | 53 | 0 | 0 | 37 |
-| شورت إبداعي | 60 | 28 | 28 | 28 | 0 | 0 | 32 |
-| وثائقي | 15 | 5 | 5 | 5 | 0 | 0 | 10 |
-| مقتطف وثائقي | 46 | 22 | 22 | 22 | 0 | 0 | 24 |
-| **المجموع** | 211 | 108 | 108 | 108 | 0 | 0 | 103 |
+| شورت | 90 | 63 | 63 | 63 | 0 | 0 | 27 |
+| شورت إبداعي | 60 | 42 | 42 | 42 | 0 | 0 | 18 |
+| وثائقي | 15 | 10 | 10 | 10 | 0 | 0 | 5 |
+| مقتطف وثائقي | 46 | 32 | 32 | 32 | 0 | 0 | 14 |
+| **المجموع** | 211 | 147 | 147 | 147 | 0 | 0 | 64 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
@@ -38,7 +37,7 @@
 | الاثنين 14/12 11:30 | 14/12 08:30 | مقتطف وثائقي | d04-3-teaser-savanna-predators | Kings of the Savanna / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d04-3-teaser-savanna-predators.tar (sha256 ffe4c53930) | — |
 | الاثنين 14/12 15:40 | 14/12 12:40 | شورت إبداعي | c002-sun-size | About 1.3 Million Earths Could Fit Inside the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c002-sun-size.tar (sha256 34cbad5f63) | — |
 | الاثنين 14/12 18:40 | 14/12 15:40 | شورت | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/013-lightning-hotter-sun.tar (sha256 8da3535356) | — |
-| الثلاثاء 15/12 03:10 | 15/12 00:10 | وثائقي | 05-planets-real-footage | A Journey Through the Solar System in Real NASA Images | نص جاهز (لا ملف بعد) | — | — |
+| الثلاثاء 15/12 03:10 | 15/12 00:10 | وثائقي | 05-planets-real-footage | A Journey Through the Solar System in Real NASA Images | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/05-planets-real-footage.tar (sha256 ca1a49038b) | — |
 | الثلاثاء 15/12 03:40 | 15/12 00:40 | شورت | 014-trees-vs-stars | There Are More Trees on Earth Than Stars in Our Galaxy | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/014-trees-vs-stars.tar (sha256 ebabe38b2a) | — |
 | الثلاثاء 15/12 05:40 | 15/12 02:40 | شورت | 015-flamingo-flamboyance | A Group of Flamingos Is Called a Flamboyance | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/015-flamingo-flamboyance.tar (sha256 d1f6ee65bb) | — |
 | الثلاثاء 15/12 07:40 | 15/12 04:40 | شورت إبداعي | c003-light-travel-time | Light From Neptune Takes About 4 Hours to Reach Us | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c003-light-travel-time.tar (sha256 83fdbcd1b9) | — |
@@ -109,7 +108,7 @@
 | الخميس 24/12 14:25 | 24/12 11:25 | مقتطف وثائقي | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-3-teaser-coral-reefs-cities-under-the-sea.tar (sha256 5e291d29c1) | — |
 | الخميس 24/12 15:40 | 24/12 12:40 | شورت إبداعي | c022-how-gps-works | Your Phone Finds You by Timing Signals From Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c022-how-gps-works.tar (sha256 2f284a9904) | — |
 | الخميس 24/12 18:40 | 24/12 15:40 | شورت | 048-dna-length | Your DNA Is Surprisingly Long | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/048-dna-length.tar (sha256 044c62ce6b) | — |
-| الخميس 24/12 23:10 | 24/12 20:10 | وثائقي | 10-coral-reefs-cities-under-the-sea | Cities Under the Sea: The Hidden Life of Coral Reefs | نص جاهز (لا ملف بعد) | — | — |
+| الخميس 24/12 23:10 | 24/12 20:10 | وثائقي | 10-coral-reefs-cities-under-the-sea | Cities Under the Sea: The Hidden Life of Coral Reefs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/10-coral-reefs-cities-under-the-sea.tar (sha256 9a50ef0059) | — |
 | الجمعة 25/12 03:40 | 25/12 00:40 | شورت | 050-mars-blue-sunset | Mars Has Blue Sunsets | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/050-mars-blue-sunset.tar (sha256 c5cff52822) | — |
 | الجمعة 25/12 05:40 | 25/12 02:40 | شورت | 051-diamond-rain | It May Rain Diamonds on Other Planets | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/051-diamond-rain.tar (sha256 8d9aaee090) | — |
 | الجمعة 25/12 07:40 | 25/12 04:40 | شورت إبداعي | c023-locating-earthquakes | How Scientists Find Where an Earthquake Started | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c023-locating-earthquakes.tar (sha256 127abdaab1) | — |
@@ -133,54 +132,54 @@
 | الأحد 27/12 21:10 | 27/12 18:10 | مقتطف وثائقي | d11-2-fact-wild-weather | Lightning Can Travel Astonishing Distances | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-2-fact-wild-weather.tar (sha256 5350b7abeb) | — |
 | الاثنين 28/12 03:40 | 28/12 00:40 | شورت | 059-bee-waggle-dance | Bees Give Directions by Dancing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/059-bee-waggle-dance.tar (sha256 2df801a7dd) | — |
 | الاثنين 28/12 05:40 | 28/12 02:40 | شورت | 060-bamboo-growth | This Plant Can Grow Almost a Meter a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/060-bamboo-growth.tar (sha256 44ae1e2043) | — |
-| الاثنين 28/12 07:40 | 28/12 04:40 | شورت إبداعي | c029-antarctic-ice | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 28/12 14:25 | 28/12 11:25 | مقتطف وثائقي | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 28/12 15:40 | 28/12 12:40 | شورت إبداعي | c030-amazon-river-flow | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | نص جاهز (لا ملف بعد) | — | — |
+| الاثنين 28/12 07:40 | 28/12 04:40 | شورت إبداعي | c029-antarctic-ice | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c029-antarctic-ice.tar (sha256 36d1f11487) | — |
+| الاثنين 28/12 14:25 | 28/12 11:25 | مقتطف وثائقي | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-3-teaser-wild-weather.tar (sha256 5d15582b13) | — |
+| الاثنين 28/12 15:40 | 28/12 12:40 | شورت إبداعي | c030-amazon-river-flow | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c030-amazon-river-flow.tar (sha256 6276563a6a) | — |
 | الاثنين 28/12 18:40 | 28/12 15:40 | شورت | 061-owl-neck | Owls Can't Move Their Eyes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/061-owl-neck.tar (sha256 91fa56e4c9) | — |
-| الاثنين 28/12 23:10 | 28/12 20:10 | وثائقي | 12-great-migrations | The Great Migrations: Epic Journeys of the Animal Kingdom | نص جاهز (لا ملف بعد) | — | — |
+| الاثنين 28/12 23:10 | 28/12 20:10 | وثائقي | 12-great-migrations | The Great Migrations: Epic Journeys of the Animal Kingdom | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/12-great-migrations.tar (sha256 01682417e4) | — |
 | الثلاثاء 29/12 03:40 | 29/12 00:40 | شورت | 062-platypus-glow | Platypuses Glow Under UV Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/062-platypus-glow.tar (sha256 c5a947ad72) | — |
 | الثلاثاء 29/12 05:40 | 29/12 02:40 | شورت | 063-cats-sweet | Cats Can't Taste Sweet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/063-cats-sweet.tar (sha256 0672d8579d) | — |
-| الثلاثاء 29/12 07:40 | 29/12 04:40 | شورت إبداعي | c031-oldest-tree | A Living Tree in California Is Older Than the Great Pyramid | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 29/12 08:55 | 29/12 05:55 | مقتطف وثائقي | d13-1-moment-the-moon | Look at the Moon Through Binoculars, and You Can See Its Scars | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 29/12 15:40 | 29/12 12:40 | شورت إبداعي | c032-thundercloud-height | Some Thunderclouds Tower Twice as High as Everest | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 29/12 17:10 | 29/12 14:10 | مقتطف وثائقي | d13-2-fact-the-moon | Many Living Things Keep Time by the Moon | نص جاهز (لا ملف بعد) | — | — |
+| الثلاثاء 29/12 07:40 | 29/12 04:40 | شورت إبداعي | c031-oldest-tree | A Living Tree in California Is Older Than the Great Pyramid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c031-oldest-tree.tar (sha256 ed67612c6d) | — |
+| الثلاثاء 29/12 08:55 | 29/12 05:55 | مقتطف وثائقي | d13-1-moment-the-moon | Look at the Moon Through Binoculars, and You Can See Its Scars | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-1-moment-the-moon.tar (sha256 e818a4be6c) | — |
+| الثلاثاء 29/12 15:40 | 29/12 12:40 | شورت إبداعي | c032-thundercloud-height | Some Thunderclouds Tower Twice as High as Everest | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c032-thundercloud-height.tar (sha256 6b04656332) | — |
+| الثلاثاء 29/12 17:10 | 29/12 14:10 | مقتطف وثائقي | d13-2-fact-the-moon | Many Living Things Keep Time by the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-2-fact-the-moon.tar (sha256 e60f29e720) | — |
 | الثلاثاء 29/12 18:40 | 29/12 15:40 | شورت | 064-dolphin-names | Dolphins Have Names | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/064-dolphin-names.tar (sha256 80670aa85c) | — |
 | الأربعاء 30/12 03:40 | 30/12 00:40 | شورت | 065-rats-laugh | Rats Laugh When You Tickle Them | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/065-rats-laugh.tar (sha256 8270b353f0) | — |
 | الأربعاء 30/12 05:40 | 30/12 02:40 | شورت | 066-pando-forest | One of the Largest Living Things Is a Forest | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/066-pando-forest.tar (sha256 de11ae25bf) | — |
-| الأربعاء 30/12 07:40 | 30/12 04:40 | شورت إبداعي | c033-ancient-starlight | You Can See Light That Left 2.5 Million Years Ago | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 30/12 11:10 | 30/12 08:10 | مقتطف وثائقي | d13-3-teaser-the-moon | The Moon / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 30/12 15:40 | 30/12 12:40 | شورت إبداعي | c034-raindrop-shape | Raindrops Aren't Shaped Like Tears | نص جاهز (لا ملف بعد) | — | — |
+| الأربعاء 30/12 07:40 | 30/12 04:40 | شورت إبداعي | c033-ancient-starlight | You Can See Light That Left 2.5 Million Years Ago | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c033-ancient-starlight.tar (sha256 872a4e9dbe) | — |
+| الأربعاء 30/12 11:10 | 30/12 08:10 | مقتطف وثائقي | d13-3-teaser-the-moon | The Moon / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-3-teaser-the-moon.tar (sha256 a4cc3849f7) | — |
+| الأربعاء 30/12 15:40 | 30/12 12:40 | شورت إبداعي | c034-raindrop-shape | Raindrops Aren't Shaped Like Tears | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c034-raindrop-shape.tar (sha256 bc65892abb) | — |
 | الأربعاء 30/12 18:40 | 30/12 15:40 | شورت | 067-olympus-mons | The Tallest Volcano in the Solar System | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/067-olympus-mons.tar (sha256 30c9174f36) | — |
 | الخميس 31/12 03:10 | 31/12 00:10 | وثائقي | 13-the-moon | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | نص جاهز (لا ملف بعد) | — | — |
 | الخميس 31/12 03:40 | 31/12 00:40 | شورت | 068-great-red-spot | A Storm Bigger Than Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/068-great-red-spot.tar (sha256 0737f438c7) | — |
 | الخميس 31/12 05:40 | 31/12 02:40 | شورت | 069-half-microbe | You're About Half Microbe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/069-half-microbe.tar (sha256 09e459cf4c) | — |
-| الخميس 31/12 07:40 | 31/12 04:40 | شورت إبداعي | c035-insect-species | Most Insect Species Have Never Been Named | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 31/12 09:10 | 31/12 06:10 | مقتطف وثائقي | d12-1-moment-great-migrations | Wildebeest Are Chasing Fresh Grass | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 31/12 15:40 | 31/12 12:40 | شورت إبداعي | c036-mantis-shrimp-colour | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | نص جاهز (لا ملف بعد) | — | — |
+| الخميس 31/12 07:40 | 31/12 04:40 | شورت إبداعي | c035-insect-species | Most Insect Species Have Never Been Named | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c035-insect-species.tar (sha256 fce2b013ee) | — |
+| الخميس 31/12 09:10 | 31/12 06:10 | مقتطف وثائقي | d12-1-moment-great-migrations | Wildebeest Are Chasing Fresh Grass | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-1-moment-great-migrations.tar (sha256 4caea1448d) | — |
+| الخميس 31/12 15:40 | 31/12 12:40 | شورت إبداعي | c036-mantis-shrimp-colour | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c036-mantis-shrimp-colour.tar (sha256 cf0f5f2d89) | — |
 | الخميس 31/12 18:40 | 31/12 15:40 | شورت | 070-glass-myth | Old Windows Don't Prove Glass Is Liquid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/070-glass-myth.tar (sha256 5fa6f7faff) | — |
-| الخميس 31/12 21:10 | 31/12 18:10 | مقتطف وثائقي | d12-2-fact-great-migrations | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 01/01 03:40 | 01/01 00:40 | شورت | 071-bats-flight | The Only Mammals That Truly Fly | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 01/01 05:40 | 01/01 02:40 | شورت | 072-starfish-no-blood | Starfish Have No Blood | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 01/01 07:40 | 01/01 04:40 | شورت إبداعي | c037-earth-layers | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 01/01 14:25 | 01/01 11:25 | مقتطف وثائقي | d12-3-teaser-great-migrations | The Great Migrations / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 01/01 15:40 | 01/01 12:40 | شورت إبداعي | c038-water-residence | Water Stays in the Air for Only About 9 Days | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 01/01 18:40 | 01/01 15:40 | شورت | 073-emperor-penguin-dive | Penguins Dive Deeper Than Submarines Once Did | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 01/01 23:10 | 01/01 20:10 | وثائقي | 14-dinosaurs-what-fossils-reveal | Dinosaurs: What the Fossils Really Reveal | نص جاهز (لا ملف بعد) | — | — |
-| السبت 02/01 03:40 | 02/01 00:40 | شورت | 074-strawberry-not-berry | Strawberries Aren't Berries | نص جاهز (لا ملف بعد) | — | — |
-| السبت 02/01 05:40 | 02/01 02:40 | شورت | 075-peregrine-falcon | The Fastest Animal on Earth | نص جاهز (لا ملف بعد) | — | — |
-| السبت 02/01 07:40 | 02/01 04:40 | شورت إبداعي | c039-highest-flying-birds | A Vulture Once Hit a Plane 11,300 Metres Up | نص جاهز (لا ملف بعد) | — | — |
-| السبت 02/01 08:55 | 02/01 05:55 | مقتطف وثائقي | d15-1-moment-human-body-incredible-machine | Your First Line of Defence Is Your Skin, Your Body's Largest Organ | نص جاهز (لا ملف بعد) | — | — |
-| السبت 02/01 15:40 | 02/01 12:40 | شورت إبداعي | c040-venus-hotter-than-mercury | Venus Is Hotter Than Mercury, Though Farther From the Sun | نص جاهز (لا ملف بعد) | — | — |
-| السبت 02/01 17:10 | 02/01 14:10 | مقتطف وثائقي | d15-2-fact-human-body-incredible-machine | An Adult Skeleton Has 206 Bones | نص جاهز (لا ملف بعد) | — | — |
-| السبت 02/01 18:40 | 02/01 15:40 | شورت | 076-sound-in-water | Sound Travels 4 Times Faster in Water | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 03/01 03:40 | 03/01 00:40 | شورت | 077-boomerang-nebula | The Coldest Place in the Universe | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 03/01 05:40 | 03/01 02:40 | شورت | 078-earth-core-heat | Earth's Core Is as Hot as the Sun's Surface | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 03/01 07:40 | 03/01 04:40 | شورت إبداعي | c041-milky-way-black-hole | Our Galaxy's Central Black Hole Weighs 4 Million Suns | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 03/01 11:10 | 03/01 08:10 | مقتطف وثائقي | d15-3-teaser-human-body-incredible-machine | The Human Body / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 03/01 15:40 | 03/01 12:40 | شورت إبداعي | c042-atoms-empty-space | Atoms Are Almost Entirely Empty Space | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 03/01 18:40 | 03/01 15:40 | شورت | 079-shorter-days | Days Used to Be Shorter | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 04/01 03:10 | 04/01 00:10 | وثائقي | 15-human-body-incredible-machine | The Human Body: The Incredible Machine Inside You | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 04/01 03:40 | 04/01 00:40 | شورت | 080-hippo-sunscreen | Hippos Make Their Own Sunscreen | نص جاهز (لا ملف بعد) | — | — |
+| الخميس 31/12 21:10 | 31/12 18:10 | مقتطف وثائقي | d12-2-fact-great-migrations | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-2-fact-great-migrations.tar (sha256 ef72f33f35) | — |
+| الجمعة 01/01 03:40 | 01/01 00:40 | شورت | 071-bats-flight | The Only Mammals That Truly Fly | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/071-bats-flight.tar (sha256 8cab75ae7c) | — |
+| الجمعة 01/01 05:40 | 01/01 02:40 | شورت | 072-starfish-no-blood | Starfish Have No Blood | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/072-starfish-no-blood.tar (sha256 d02ce45ffa) | — |
+| الجمعة 01/01 07:40 | 01/01 04:40 | شورت إبداعي | c037-earth-layers | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c037-earth-layers.tar (sha256 ea00ddc984) | — |
+| الجمعة 01/01 14:25 | 01/01 11:25 | مقتطف وثائقي | d12-3-teaser-great-migrations | The Great Migrations / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-3-teaser-great-migrations.tar (sha256 08e566156d) | — |
+| الجمعة 01/01 15:40 | 01/01 12:40 | شورت إبداعي | c038-water-residence | Water Stays in the Air for Only About 9 Days | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c038-water-residence.tar (sha256 8480514e06) | — |
+| الجمعة 01/01 18:40 | 01/01 15:40 | شورت | 073-emperor-penguin-dive | Penguins Dive Deeper Than Submarines Once Did | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/073-emperor-penguin-dive.tar (sha256 55f2a9d395) | — |
+| الجمعة 01/01 23:10 | 01/01 20:10 | وثائقي | 14-dinosaurs-what-fossils-reveal | Dinosaurs: What the Fossils Really Reveal | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/14-dinosaurs-what-fossils-reveal.tar (sha256 68694ed84c) | — |
+| السبت 02/01 03:40 | 02/01 00:40 | شورت | 074-strawberry-not-berry | Strawberries Aren't Berries | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/074-strawberry-not-berry.tar (sha256 5e2f403ab2) | — |
+| السبت 02/01 05:40 | 02/01 02:40 | شورت | 075-peregrine-falcon | The Fastest Animal on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/075-peregrine-falcon.tar (sha256 928085c868) | — |
+| السبت 02/01 07:40 | 02/01 04:40 | شورت إبداعي | c039-highest-flying-birds | A Vulture Once Hit a Plane 11,300 Metres Up | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c039-highest-flying-birds.tar (sha256 3509af177b) | — |
+| السبت 02/01 08:55 | 02/01 05:55 | مقتطف وثائقي | d15-1-moment-human-body-incredible-machine | Your First Line of Defence Is Your Skin, Your Body's Largest Organ | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d15-1-moment-human-body-incredible-machine.tar (sha256 f1edab4a3d) | — |
+| السبت 02/01 15:40 | 02/01 12:40 | شورت إبداعي | c040-venus-hotter-than-mercury | Venus Is Hotter Than Mercury, Though Farther From the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c040-venus-hotter-than-mercury.tar (sha256 a073e97102) | — |
+| السبت 02/01 17:10 | 02/01 14:10 | مقتطف وثائقي | d15-2-fact-human-body-incredible-machine | An Adult Skeleton Has 206 Bones | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d15-2-fact-human-body-incredible-machine.tar (sha256 14ddac4267) | — |
+| السبت 02/01 18:40 | 02/01 15:40 | شورت | 076-sound-in-water | Sound Travels 4 Times Faster in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/076-sound-in-water.tar (sha256 a86c834fa1) | — |
+| الأحد 03/01 03:40 | 03/01 00:40 | شورت | 077-boomerang-nebula | The Coldest Place in the Universe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/077-boomerang-nebula.tar (sha256 856d81beb0) | — |
+| الأحد 03/01 05:40 | 03/01 02:40 | شورت | 078-earth-core-heat | Earth's Core Is as Hot as the Sun's Surface | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/078-earth-core-heat.tar (sha256 7635fdbea9) | — |
+| الأحد 03/01 07:40 | 03/01 04:40 | شورت إبداعي | c041-milky-way-black-hole | Our Galaxy's Central Black Hole Weighs 4 Million Suns | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c041-milky-way-black-hole.tar (sha256 9c60f60480) | — |
+| الأحد 03/01 11:10 | 03/01 08:10 | مقتطف وثائقي | d15-3-teaser-human-body-incredible-machine | The Human Body / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d15-3-teaser-human-body-incredible-machine.tar (sha256 f0457e09d3) | — |
+| الأحد 03/01 15:40 | 03/01 12:40 | شورت إبداعي | c042-atoms-empty-space | Atoms Are Almost Entirely Empty Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c042-atoms-empty-space.tar (sha256 9a863c74e2) | — |
+| الأحد 03/01 18:40 | 03/01 15:40 | شورت | 079-shorter-days | Days Used to Be Shorter | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/079-shorter-days.tar (sha256 8b4ebf8e89) | — |
+| الاثنين 04/01 03:10 | 04/01 00:10 | وثائقي | 15-human-body-incredible-machine | The Human Body: The Incredible Machine Inside You | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/15-human-body-incredible-machine.tar (sha256 58cc7d29a0) | — |
+| الاثنين 04/01 03:40 | 04/01 00:40 | شورت | 080-hippo-sunscreen | Hippos Make Their Own Sunscreen | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/080-hippo-sunscreen.tar (sha256 0002b8c064) | — |
 | الاثنين 04/01 05:40 | 04/01 02:40 | شورت | 081-orca-dialects | Orca Families Speak Their Own Dialects | نص جاهز (لا ملف بعد) | — | — |
 | الاثنين 04/01 07:40 | 04/01 04:40 | شورت إبداعي | c043-why-ice-floats | Ice Floats Because Water Expands When It Freezes | نص جاهز (لا ملف بعد) | — | — |
 | الاثنين 04/01 09:10 | 04/01 06:10 | مقتطف وثائقي | d14-1-moment-dinosaurs-what-fossils-reveal | Not Every Dinosaur Was Huge | نص جاهز (لا ملف بعد) | — | — |

@@ -1,0 +1,17 @@
+{
+ "id": "c031-oldest-tree",
+ "kind": "creative",
+ "asset": "c031-oldest-tree.tar",
+ "sha256": "ed67612c6d2a78effb4a9abff5af2a65776c2a5591c5f2b3377d4d64a43ef932",
+ "bytes": 17612800,
+ "video_key": "4e2b80db78fca489cd9b",
+ "qc": "PASS",
+ "rendered": "2026-12-13T22:54:51Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "investigation"
+ },
+ "artifact": true
+}

@@ -1,0 +1,20 @@
+{
+ "id": "d13-2-fact-the-moon",
+ "kind": "doc-short",
+ "asset": "d13-2-fact-the-moon.tar",
+ "sha256": "e60f29e72033eacfa2d6fa6abee64cd63290b169a9c3b06f4e6b5077a6c7ed46",
+ "bytes": 30730240,
+ "video_key": "97acb0bf535ea9593081",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:05:29Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 8,
+  "video_shots": 8,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}

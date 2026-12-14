@@ -1,0 +1,19 @@
+{
+ "id": "079-shorter-days",
+ "kind": "short",
+ "asset": "079-shorter-days.tar",
+ "sha256": "8b4ebf8e89b3518a2c34a14ff20d0ac1c146e30fd9e934d8f8c8dde7b0f9fbc1",
+ "bytes": 27750400,
+ "video_key": "ce8a951c6f493df7b882",
+ "qc": "PASS",
+ "rendered": "2026-12-14T00:05:08Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}

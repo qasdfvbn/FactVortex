@@ -1,0 +1,17 @@
+{
+ "id": "c034-raindrop-shape",
+ "kind": "creative",
+ "asset": "c034-raindrop-shape.tar",
+ "sha256": "bc65892abb43942e3a7e48699ab298a465d6ec7a1df7f2639a944e1e7ef64d6f",
+ "bytes": 6891520,
+ "video_key": "cd830ae3530ca21326f8",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:08:03Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "radar"
+ },
+ "artifact": true
+}

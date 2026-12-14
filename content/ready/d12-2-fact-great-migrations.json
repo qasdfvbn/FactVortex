@@ -1,0 +1,20 @@
+{
+ "id": "d12-2-fact-great-migrations",
+ "kind": "doc-short",
+ "asset": "d12-2-fact-great-migrations.tar",
+ "sha256": "ef72f33f352c1156dfbbae0a36ef2705b2a8969d552227a761b2b9f28b100fee",
+ "bytes": 20090880,
+ "video_key": "f78f42f2b8a1f6910ce8",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:24:20Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

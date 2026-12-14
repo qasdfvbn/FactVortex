@@ -1,0 +1,17 @@
+{
+ "id": "c037-earth-layers",
+ "kind": "creative",
+ "asset": "c037-earth-layers.tar",
+ "sha256": "ea00ddc9844b9cd6831916619a62558b6ca2a2c2dcf83e769f6242247de6ad79",
+ "bytes": 7843840,
+ "video_key": "b387f240d7cdc9a4682c",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:30:30Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

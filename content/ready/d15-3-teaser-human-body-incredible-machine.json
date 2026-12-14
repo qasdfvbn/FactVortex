@@ -1,0 +1,20 @@
+{
+ "id": "d15-3-teaser-human-body-incredible-machine",
+ "kind": "doc-short",
+ "asset": "d15-3-teaser-human-body-incredible-machine.tar",
+ "sha256": "f0457e09d3492a6ee16ce6cc6aaabbba24614ff6cfa29ca009134f7f879bf395",
+ "bytes": 21411840,
+ "video_key": "db637032883b61f8f889",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:58:47Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

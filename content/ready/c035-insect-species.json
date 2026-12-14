@@ -1,0 +1,17 @@
+{
+ "id": "c035-insect-species",
+ "kind": "creative",
+ "asset": "c035-insect-species.tar",
+ "sha256": "fce2b013ee64f4387f7d567e0d61f0861feeaf005d0002c0a79bf704ee4d86e2",
+ "bytes": 4003840,
+ "video_key": "3647ef04eaf8778e2b8c",
+ "qc": "PASS",
+ "rendered": "2026-12-13T23:10:05Z",
+ "run": "49174592047",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "scale"
+ },
+ "artifact": true
+}
