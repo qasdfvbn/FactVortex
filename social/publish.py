@@ -265,11 +265,12 @@ def publish_meta(vid, video, script, platforms=META, dry_run=False, state=None, 
         try:
             found = _verify_existing(g, p, script, entry)
         except MetaError as e:
-            found = None
-            if entry.get("status") == "uncertain":  # can't verify: don't risk a duplicate
-                res[p] = {"status": "uncertain", "error": f"could not verify earlier attempt: {e.short()}"}
-                state.mark(vid, p, "uncertain", error=res[p]["error"])
-                continue
+            # can't look on the platform: never post blind (the record may simply have been lost,
+            # as in the 038 incident). "uncertain" goes to the retry queue, which looks again first.
+            res[p] = {"status": "uncertain", "error": f"could not check the platform first: {e.short()}"}
+            state.mark(vid, p, "uncertain", error=res[p]["error"])
+            log(f"[{p}] {vid}: platform check unavailable; not posted now, retried after a fresh check")
+            continue
         if found:
             state.mark(vid, p, "published", post_id=found["post_id"], url=found["url"],
                        note="found on platform after an earlier uncertain attempt")

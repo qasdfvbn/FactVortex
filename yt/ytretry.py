@@ -24,7 +24,7 @@ def run(log=print, now=None, state=None):
     from social.publish import record_youtube, script_path_for
     from social.state import State
     from . import readystore
-    from .run import OUT, from_ready, youtube_already
+    from .run import OUT, ChannelCheckUnavailable, from_ready, youtube_already
     from .upload import LIMIT_REASONS, limit_reason, retry_after, upload
     now = now or _now()
     st = state or State()
@@ -40,7 +40,11 @@ def run(log=print, now=None, state=None):
             continue
         raw = json.loads(path.read_text())
         title = raw.get("title", vid)
-        prior = youtube_already(vid, title)
+        try:
+            prior = youtube_already(vid, title)
+        except ChannelCheckUnavailable as exc:
+            log(f"[yt-retry] {vid}: {exc}; left queued (no upload without the duplicate check)")
+            continue
         if prior:
             record_youtube(vid, title, url=prior, state=st)
             readystore.drop(vid)
