@@ -1,0 +1,19 @@
+{
+ "id": "115-quetzalcoatlus",
+ "kind": "short",
+ "asset": "115-quetzalcoatlus.tar",
+ "sha256": "b2fc69295b884657ed71aa7539426259da448ebcb1cc5ab6b1e85a27a68b5731",
+ "bytes": 23808000,
+ "video_key": "9269bb8cc5be2796758e",
+ "qc": "PASS",
+ "rendered": "2026-12-14T14:19:14Z",
+ "run": "49305574372",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
