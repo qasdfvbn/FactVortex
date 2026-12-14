@@ -53,8 +53,11 @@ def upload_documentary(doc_path: Path, d: Path, log=print):
     doc = json.loads(doc_path.read_text())
     meta = json.loads((d / "meta.json").read_text())
     done = ROOT / "content" / "done"
-    from yt.run import youtube_already
-    prior = youtube_already(doc["id"], meta["title"])
+    from yt.run import ChannelCheckUnavailable, youtube_already
+    try:
+        prior, check_err = youtube_already(doc["id"], meta["title"]), None
+    except ChannelCheckUnavailable as exc:
+        prior, check_err = None, exc         # cannot rule out a duplicate: queued, not uploaded
     try:
         from social.publish import record_youtube
     except Exception:                       # light environment
@@ -65,6 +68,8 @@ def upload_documentary(doc_path: Path, d: Path, log=print):
     else:
         from yt.upload import LIMIT_REASONS, limit_reason, retry_after, upload
         try:
+            if check_err:
+                raise check_err
             vid = upload(d / "video.mp4", meta, d / "thumbnail.png")
         except Exception as exc:
             why = limit_reason(exc)

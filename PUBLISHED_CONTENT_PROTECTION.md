@@ -35,7 +35,7 @@ deletion. Those clean-ups stay allowed; they never touch a published post.
 - Publishing workflows check out the branch as it is when the job starts, not the commit of the
   dispatch (`ref: ${{ github.ref_name }}`), so a queued run sees the record the previous run saved.
 
-## No duplicate publishing (four layers, tests/test_no_duplicate_publish.py)
+## No duplicate publishing (four layers + fail closed, tests/test_no_duplicate_publish.py)
 1. Concurrency: one group for queue Shorts (`publish-queue`) and one per video (`publish-<id>`,
    shared by make-video --id and meta-publish); live runs are never cancelled.
 2. Fresh checkout: a run that waited sees the records saved meanwhile.
@@ -44,6 +44,11 @@ deletion. Those clean-ups stay allowed; they never touch a published post.
    title (`yt.run.youtube_already`, also in the retry and documentary paths); Instagram/Facebook
    latest posts by caption first line (`social.publish._verify_existing`). This is what stops a
    duplicate when a record save failed. Added 13 Dec 13:57 UTC, after the 038 duplicate (00:44 UTC).
+5. Fail closed (14 Dec): when the platform cannot be read, nothing is uploaded. YouTube: three
+   tries, then `ChannelCheckUnavailable`; the Short / documentary goes to YouTube's retry queue
+   (documentary Shorts: YouTube part moved to the next free time), which checks the channel again
+   before any upload. Instagram/Facebook: the platform is marked `uncertain` and `--retry` looks
+   again first. So "record lost" + "API down" at the same time can delay a post, never double it.
 
 ## Daily monitor (`.github/workflows/video-monitor.yml`)
 - Runs daily at 09:17 UTC and on demand. Independent of publishing (own concurrency group,

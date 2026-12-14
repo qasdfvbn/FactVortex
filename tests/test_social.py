@@ -302,6 +302,7 @@ def test_youtube_still_ok_when_meta_fails(env, video, monkeypatch):
     import social.state as sstate
     monkeypatch.setattr(sstate, "PATH", env / "state.json")
     monkeypatch.setattr(up, "upload", lambda *a, **k: "YTID")
+    monkeypatch.setattr(up, "recent_uploads", lambda *a, **k: [])   # channel read OK, not there yet
     def boom(*a, **k):
         raise RuntimeError("meta down")
     monkeypatch.setattr(publish, "publish_meta", boom)

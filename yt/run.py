@@ -292,9 +292,17 @@ def wait_for_slot(now=None, sleep=time.sleep):
     return wait
 
 
-def youtube_already(vid, title, recent=None):
+class ChannelCheckUnavailable(RuntimeError):
+    """The channel's uploads could not be read, so a duplicate cannot be ruled out: do not upload
+    now; the item goes to YouTube's retry queue, which checks the channel again first."""
+
+
+def youtube_already(vid, title, recent=None, tries=3, wait=(5, 20)):
     """URL of this video when it is already on YouTube: the publishing record says so, or the
-    channel's latest uploads hold the same title (a re-run after the record failed to save)."""
+    channel's latest uploads hold the same title (a re-run after the record failed to save).
+    Fails closed: when the channel cannot be read after `tries` attempts it raises
+    ChannelCheckUnavailable instead of answering "not there" (record lost + API down must never
+    become a second upload)."""
     try:
         from social.state import State
         st = State()
@@ -302,14 +310,20 @@ def youtube_already(vid, title, recent=None):
             return st.platform(vid, "youtube").get("url") or "(recorded)"
     except Exception:
         pass
-    try:
-        from .upload import recent_uploads, same_title
-        for yid, t in (recent if recent is not None else recent_uploads()):
-            if same_title(t, title):
-                return f"https://youtu.be/{yid}"
-    except (Exception, SystemExit) as exc:    # cannot check: say so, the record check above still ran
-        print(f"[youtube] recent-uploads check unavailable: {exc.__class__.__name__}")
-    return None
+    from .upload import recent_uploads, same_title
+    last = None
+    for n in range(tries):
+        try:
+            for yid, t in (recent if recent is not None else recent_uploads()):
+                if same_title(t, title):
+                    return f"https://youtu.be/{yid}"
+            return None
+        except (Exception, SystemExit) as exc:
+            last = exc
+            print(f"[youtube] recent-uploads check failed ({n + 1}/{tries}): {exc.__class__.__name__}")
+            if n + 1 < tries:
+                time.sleep(wait[min(n, len(wait) - 1)])
+    raise ChannelCheckUnavailable(f"channel uploads unreadable: {last.__class__.__name__}")
 
 
 def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> bool:
@@ -327,7 +341,12 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
         raise SystemExit("narration fell back to the robotic voice (edge-tts unreachable): not publishing")
     if not dry_run:
         wait_for_slot()
-    prior = youtube_already(vid, meta["title"]) if "youtube" in plats and not dry_run else None
+    prior, check_err = None, None
+    if "youtube" in plats and not dry_run:
+        try:
+            prior = youtube_already(vid, meta["title"])
+        except ChannelCheckUnavailable as exc:
+            check_err = exc                      # handled below like a failed upload: queued, not uploaded
     if "youtube" in plats and not dry_run and prior:
         # a re-run, or a publish whose record was not saved: never upload the same video twice
         results["youtube"] = {"status": "published", "url": prior, "note": "already on YouTube (no duplicate)"}
@@ -339,6 +358,8 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
             print(f"[state] not saved: {exc.__class__.__name__}")
     elif "youtube" in plats and not dry_run:
         try:
+            if check_err:
+                raise check_err
             yid = upload(video, meta, out / "thumbnail.png")
             url = f"https://youtu.be/{yid}"
             results["youtube"] = {"status": "published", "url": url}
@@ -356,14 +377,14 @@ def publish(out: Path, meta: dict, script_path: Path, plats, dry_run=False) -> b
                     yt_ok, queued_at = True, at
                     results["youtube"].update(status="queued", note=f"YouTube retry after {at:%Y-%m-%d %H:%M} UTC ({why or 'error'})")
                     print(f"::warning::{vid}: YouTube upload queued for {at:%Y-%m-%d %H:%M} UTC ({why or exc.__class__.__name__})")
-            if why and script.get("documentary"):
+            if (why or check_err) and script.get("documentary"):
                 # a real YouTube limit: the YouTube part of this documentary Short moves to the next
                 # free time (Instagram and Facebook go ahead now); the reason is logged
                 try:
                     from studio.doc2shorts import reschedule_youtube
                     at = reschedule_youtube(vid, why)
-                    print(f"[youtube] limit '{why}': YouTube part moved to {at:%Y-%m-%d %H:%M} UTC")
-                    results["youtube"]["note"] = f"rescheduled to {at:%Y-%m-%d %H:%M} UTC ({why})"
+                    print(f"[youtube] {why or 'channel check unavailable'}: YouTube part moved to {at:%Y-%m-%d %H:%M} UTC")
+                    results["youtube"]["note"] = f"rescheduled to {at:%Y-%m-%d %H:%M} UTC ({why or 'channel check unavailable'})"
                 except Exception as e2:
                     print(f"[youtube] could not reschedule: {e2.__class__.__name__}: {e2}")
         try:
