@@ -25,6 +25,10 @@ def test_plan_skips_items_that_used_their_tries(tmp_path, monkeypatch):
     monkeypatch.setattr(inventory, "build", lambda days, now=None: {"items": [item]})
     monkeypatch.setattr(readystore, "is_ready", lambda s: False)
     monkeypatch.setattr(pr, "FAILURES", q)
+    # its own queue folder: the real 011 was published on 14 Dec and left content/queue
+    (tmp_path / "content/queue").mkdir(parents=True)
+    (tmp_path / "content/queue/011-butterflies-taste-feet.json").write_text("{}")
+    monkeypatch.setattr(pr, "ROOT", tmp_path)
     q.write_text(json.dumps({"011-butterflies-taste-feet": {"count": 1}}))
     assert [i["id"] for i in pr.plan(5)] == ["011-butterflies-taste-feet"]
     q.write_text(json.dumps({"011-butterflies-taste-feet": {"count": pr.MAX_TRIES}}))
