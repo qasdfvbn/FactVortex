@@ -1,0 +1,17 @@
+{
+ "id": "c060-mercury-day-two-years",
+ "kind": "creative",
+ "asset": "c060-mercury-day-two-years.tar",
+ "sha256": "aab7253fa539f9ce48001015cf2f5b62b3ffbb570f52f3205e594183c90a2029",
+ "bytes": 6983680,
+ "video_key": "ddffe35c60230695d847",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:32:10Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

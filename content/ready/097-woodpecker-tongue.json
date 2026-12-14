@@ -1,0 +1,19 @@
+{
+ "id": "097-woodpecker-tongue",
+ "kind": "short",
+ "asset": "097-woodpecker-tongue.tar",
+ "sha256": "1052151284a52c990d02d978302b4ea1e730ea7c11a5f088c0da3a3be4589450",
+ "bytes": 21493760,
+ "video_key": "48dd0514f7c4c0352e4d",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:01:34Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

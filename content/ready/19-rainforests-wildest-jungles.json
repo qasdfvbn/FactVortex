@@ -1,0 +1,15 @@
+{
+ "id": "19-rainforests-wildest-jungles",
+ "kind": "documentary",
+ "asset": "19-rainforests-wildest-jungles.tar",
+ "sha256": "3461b6930b31bcee13ae6059948af68c111f0d0c5d65822b0a03e0d8eed49a52",
+ "bytes": 519864320,
+ "video_key": "ba287c5ee50b77729e2a",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:55:14Z",
+ "run": "49208598980",
+ "checks": {
+  "documentary_qc": "QC PASS, 515s, natural voice"
+ },
+ "artifact": true
+}

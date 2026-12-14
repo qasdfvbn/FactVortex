@@ -1,0 +1,17 @@
+{
+ "id": "c056-fastest-glacier",
+ "kind": "creative",
+ "asset": "c056-fastest-glacier.tar",
+ "sha256": "4c887f50c939d8e714c615f5582851da4fb143574dbdaeecad3f8c7aadd0bb5a",
+ "bytes": 11294720,
+ "video_key": "b8f312953de611a85f1c",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:05:18Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "investigation"
+ },
+ "artifact": true
+}

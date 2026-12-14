@@ -1,0 +1,20 @@
+{
+ "id": "d19-2-fact-rainforests-wildest-jungles",
+ "kind": "doc-short",
+ "asset": "d19-2-fact-rainforests-wildest-jungles.tar",
+ "sha256": "d5a707df0902932ed81df1e78a7ae64e6a53b1c0357ceb7eb64c225185af01fa",
+ "bytes": 31078400,
+ "video_key": "090878ce48c55cae9c20",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:37:10Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-14T04:43Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T06:26Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -8,25 +8,20 @@
 
 | النوع | المطلوب | جاهز فعلاً (ملف نهائي محفوظ اجتاز الفحص، أو منشور) | المتبقي |
 |---|---|---|---|
-| شورت | 90 | 80 | 10 |
-| شورت إبداعي | 60 | 54 | 6 |
-| وثائقي | 15 | 12 | 3 |
-| مقتطف وثائقي | 45 | 40 | 5 |
+| شورت | 90 | 90 | 0 |
+| شورت إبداعي | 60 | 60 | 0 |
+| وثائقي | 15 | 15 | 0 |
+| مقتطف وثائقي | 45 | 46 | 0 |
 
 التجهيز يكتمل عند وجود الملف النهائي لكل قطعة؛ النشر يبقى موزعاً على الجدول.
 
-## أعطال تحتاج انتباهاً
-
-- تجهيز 13-the-moon: فشل 2 مرة، آخرها 2026-12-14T03:54Z — سيعاد تجهيزه. السبب: [prerender] 13-the-moon: not stored (QC report is not PASS)
-- تجهيز d05-2-teaser-planets-real-footage: فشل 1 مرة، آخرها 2026-12-13T19:22Z — سيعاد تجهيزه. السبب: [prerender] d05-2-teaser-planets-real-footage: not enough accurate real footage
-
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 91 | 78 | 78 | 78 | 0 | 0 | 13 |
-| شورت إبداعي | 59 | 53 | 53 | 53 | 0 | 0 | 6 |
-| وثائقي | 15 | 12 | 12 | 12 | 0 | 0 | 3 |
-| مقتطف وثائقي | 46 | 41 | 41 | 41 | 0 | 0 | 5 |
-| **المجموع** | 211 | 184 | 184 | 184 | 0 | 0 | 27 |
+| شورت | 91 | 91 | 91 | 91 | 0 | 0 | 0 |
+| شورت إبداعي | 59 | 59 | 59 | 59 | 0 | 0 | 0 |
+| وثائقي | 15 | 15 | 15 | 15 | 0 | 0 | 0 |
+| مقتطف وثائقي | 46 | 46 | 46 | 46 | 0 | 0 | 0 |
+| **المجموع** | 211 | 211 | 211 | 211 | 0 | 0 | 0 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
@@ -148,7 +143,7 @@
 | الأربعاء 30/12 11:10 | 30/12 08:10 | مقتطف وثائقي | d13-3-teaser-the-moon | The Moon / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-3-teaser-the-moon.tar (sha256 a4cc3849f7) | — |
 | الأربعاء 30/12 15:40 | 30/12 12:40 | شورت إبداعي | c034-raindrop-shape | Raindrops Aren't Shaped Like Tears | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c034-raindrop-shape.tar (sha256 bc65892abb) | — |
 | الأربعاء 30/12 18:40 | 30/12 15:40 | شورت | 067-olympus-mons | The Tallest Volcano in the Solar System | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/067-olympus-mons.tar (sha256 30c9174f36) | — |
-| الخميس 31/12 03:10 | 31/12 00:10 | وثائقي | 13-the-moon | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | نص جاهز (لا ملف بعد) | — | — |
+| الخميس 31/12 03:10 | 31/12 00:10 | وثائقي | 13-the-moon | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/13-the-moon.tar (sha256 0f538eb819) | — |
 | الخميس 31/12 03:40 | 31/12 00:40 | شورت | 068-great-red-spot | A Storm Bigger Than Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/068-great-red-spot.tar (sha256 0737f438c7) | — |
 | الخميس 31/12 05:40 | 31/12 02:40 | شورت | 069-half-microbe | You're About Half Microbe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/069-half-microbe.tar (sha256 09e459cf4c) | — |
 | الخميس 31/12 07:40 | 31/12 04:40 | شورت إبداعي | c035-insect-species | Most Insect Species Have Never Been Named | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c035-insect-species.tar (sha256 fce2b013ee) | — |
@@ -217,32 +212,32 @@
 | السبت 09/01 07:40 | 09/01 04:40 | شورت إبداعي | c053-hair-nail-growth | Your Fingernails Grow About Twice as Fast as Your Toenails | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c053-hair-nail-growth.tar (sha256 18ff6c8755) | — |
 | السبت 09/01 14:25 | 09/01 11:25 | مقتطف وثائقي | d17-3-teaser-scientific-mysteries | Unsolved / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d17-3-teaser-scientific-mysteries.tar (sha256 7a83a87e2e) | — |
 | السبت 09/01 15:40 | 09/01 12:40 | شورت إبداعي | c054-earth-closest-in-january | Earth Is Closest to the Sun in January | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c054-earth-closest-in-january.tar (sha256 ac1c2416f1) | — |
-| السبت 09/01 18:40 | 09/01 15:40 | شورت | 097-woodpecker-tongue | A Woodpecker's Tongue Wraps Around Its Skull | نص جاهز (لا ملف بعد) | — | — |
-| السبت 09/01 23:10 | 09/01 20:10 | وثائقي | 18-scientific-discoveries | Eureka: Discoveries That Changed How We See the Universe | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 10/01 03:40 | 10/01 00:40 | شورت | 098-lightning-every-second | Lightning Flashes About 44 Times Every Second | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 10/01 05:40 | 10/01 02:40 | شورت | 099-jellyfish-older-dinosaurs | Jellyfish Are Older Than Dinosaurs | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 10/01 07:40 | 10/01 04:40 | شورت إبداعي | c055-snowflake-six-sides | Every Snowflake Has 6 Sides Because of Water Itself | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 10/01 08:55 | 10/01 05:55 | مقتطف وثائقي | d18-1-moment-scientific-discoveries | Smallpox Was One of the Deadliest Diseases in Human History | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 10/01 15:40 | 10/01 12:40 | شورت إبداعي | c056-fastest-glacier | A Greenland Glacier Once Moved 46 Metres a Day | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 10/01 17:10 | 10/01 14:10 | مقتطف وثائقي | d18-2-fact-scientific-discoveries | Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours | نص جاهز (لا ملف بعد) | — | — |
-| الأحد 10/01 18:40 | 10/01 15:40 | شورت | 100-mariana-pressure | The Crushing Pressure at the Bottom of the Ocean | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 11/01 03:40 | 11/01 00:40 | شورت | 101-great-barrier-reef | The Largest Structure Built by Living Things | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 11/01 05:40 | 11/01 02:40 | شورت | 102-saturn-rings-thin | Saturn's Rings Are Thinner Than a Building | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 11/01 07:40 | 11/01 04:40 | شورت إبداعي | c057-galactic-year | The Sun Takes About 230 Million Years to Circle the Galaxy | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 11/01 11:10 | 11/01 08:10 | مقتطف وثائقي | d18-3-teaser-scientific-discoveries | Eureka / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 11/01 15:40 | 11/01 12:40 | شورت إبداعي | c058-concorde-speed | Concorde Flew at About Twice the Speed of Sound | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 11/01 18:40 | 11/01 15:40 | شورت | 103-iss-16-sunrises | Astronauts See 16 Sunrises Every Day | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 11/01 23:10 | 11/01 20:10 | وثائقي | 19-rainforests-wildest-jungles | Rainforest: Inside the Wildest Places on Earth | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 12/01 03:40 | 12/01 00:40 | شورت | 104-red-blood-cells | Your Body Makes Millions of Blood Cells Every Second | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 12/01 05:40 | 12/01 02:40 | شورت | 105-death-valley-heat | The Hottest Place Ever Measured on Earth | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 12/01 07:40 | 12/01 04:40 | شورت إبداعي | c059-brain-neurons | Most of Your Brain Cells Are in the Small Part at the Back | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 12/01 08:55 | 12/01 05:55 | مقتطف وثائقي | d19-1-moment-rainforests-wildest-jungles | The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 12/01 15:40 | 12/01 12:40 | شورت إبداعي | c060-mercury-day-two-years | On Mercury, One Day Lasts 2 Years | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 12/01 17:10 | 12/01 14:10 | مقتطف وثائقي | d19-2-fact-rainforests-wildest-jungles | A Rainforest Is Built in Layers | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 12/01 18:40 | 12/01 15:40 | شورت | 106-why-we-yawn | Scientists Still Don't Know Why We Yawn | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 13/01 03:40 | 13/01 00:40 | شورت | 107-penicillin-accident | The Accident That Saved Millions of Lives | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 13/01 05:40 | 13/01 02:40 | شورت | 108-bees-air-conditioning | Honeybees Air-Condition Their Hive | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 13/01 07:40 | 13/01 04:40 | شورت | 109-trex-stegosaurus-time | T. rex Lived Closer to Us Than to Stegosaurus | نص جاهز (لا ملف بعد) | — | — |
+| السبت 09/01 18:40 | 09/01 15:40 | شورت | 097-woodpecker-tongue | A Woodpecker's Tongue Wraps Around Its Skull | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/097-woodpecker-tongue.tar (sha256 1052151284) | — |
+| السبت 09/01 23:10 | 09/01 20:10 | وثائقي | 18-scientific-discoveries | Eureka: Discoveries That Changed How We See the Universe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/18-scientific-discoveries.tar (sha256 a44d4aad5e) | — |
+| الأحد 10/01 03:40 | 10/01 00:40 | شورت | 098-lightning-every-second | Lightning Flashes About 44 Times Every Second | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/098-lightning-every-second.tar (sha256 26d5bc7707) | — |
+| الأحد 10/01 05:40 | 10/01 02:40 | شورت | 099-jellyfish-older-dinosaurs | Jellyfish Are Older Than Dinosaurs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/099-jellyfish-older-dinosaurs.tar (sha256 41ea3d2fcc) | — |
+| الأحد 10/01 07:40 | 10/01 04:40 | شورت إبداعي | c055-snowflake-six-sides | Every Snowflake Has 6 Sides Because of Water Itself | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c055-snowflake-six-sides.tar (sha256 4a4431943f) | — |
+| الأحد 10/01 08:55 | 10/01 05:55 | مقتطف وثائقي | d18-1-moment-scientific-discoveries | Smallpox Was One of the Deadliest Diseases in Human History | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d18-1-moment-scientific-discoveries.tar (sha256 dca2790408) | — |
+| الأحد 10/01 15:40 | 10/01 12:40 | شورت إبداعي | c056-fastest-glacier | A Greenland Glacier Once Moved 46 Metres a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c056-fastest-glacier.tar (sha256 4c887f50c9) | — |
+| الأحد 10/01 17:10 | 10/01 14:10 | مقتطف وثائقي | d18-2-fact-scientific-discoveries | Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d18-2-fact-scientific-discoveries.tar (sha256 0c37b7c5e3) | — |
+| الأحد 10/01 18:40 | 10/01 15:40 | شورت | 100-mariana-pressure | The Crushing Pressure at the Bottom of the Ocean | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/100-mariana-pressure.tar (sha256 989674414e) | — |
+| الاثنين 11/01 03:40 | 11/01 00:40 | شورت | 101-great-barrier-reef | The Largest Structure Built by Living Things | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/101-great-barrier-reef.tar (sha256 ccf962af08) | — |
+| الاثنين 11/01 05:40 | 11/01 02:40 | شورت | 102-saturn-rings-thin | Saturn's Rings Are Thinner Than a Building | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/102-saturn-rings-thin.tar (sha256 e329632cec) | — |
+| الاثنين 11/01 07:40 | 11/01 04:40 | شورت إبداعي | c057-galactic-year | The Sun Takes About 230 Million Years to Circle the Galaxy | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c057-galactic-year.tar (sha256 89fa0e4219) | — |
+| الاثنين 11/01 11:10 | 11/01 08:10 | مقتطف وثائقي | d18-3-teaser-scientific-discoveries | Eureka / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d18-3-teaser-scientific-discoveries.tar (sha256 91004fc3a7) | — |
+| الاثنين 11/01 15:40 | 11/01 12:40 | شورت إبداعي | c058-concorde-speed | Concorde Flew at About Twice the Speed of Sound | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c058-concorde-speed.tar (sha256 5e7c233949) | — |
+| الاثنين 11/01 18:40 | 11/01 15:40 | شورت | 103-iss-16-sunrises | Astronauts See 16 Sunrises Every Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/103-iss-16-sunrises.tar (sha256 6ac1fb3f32) | — |
+| الاثنين 11/01 23:10 | 11/01 20:10 | وثائقي | 19-rainforests-wildest-jungles | Rainforest: Inside the Wildest Places on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/19-rainforests-wildest-jungles.tar (sha256 3461b6930b) | — |
+| الثلاثاء 12/01 03:40 | 12/01 00:40 | شورت | 104-red-blood-cells | Your Body Makes Millions of Blood Cells Every Second | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/104-red-blood-cells.tar (sha256 8fb8ec99af) | — |
+| الثلاثاء 12/01 05:40 | 12/01 02:40 | شورت | 105-death-valley-heat | The Hottest Place Ever Measured on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/105-death-valley-heat.tar (sha256 9f30ce6099) | — |
+| الثلاثاء 12/01 07:40 | 12/01 04:40 | شورت إبداعي | c059-brain-neurons | Most of Your Brain Cells Are in the Small Part at the Back | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c059-brain-neurons.tar (sha256 c5b38ca58c) | — |
+| الثلاثاء 12/01 08:55 | 12/01 05:55 | مقتطف وثائقي | d19-1-moment-rainforests-wildest-jungles | The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d19-1-moment-rainforests-wildest-jungles.tar (sha256 0deb00fa4a) | — |
+| الثلاثاء 12/01 15:40 | 12/01 12:40 | شورت إبداعي | c060-mercury-day-two-years | On Mercury, One Day Lasts 2 Years | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c060-mercury-day-two-years.tar (sha256 aab7253fa5) | — |
+| الثلاثاء 12/01 17:10 | 12/01 14:10 | مقتطف وثائقي | d19-2-fact-rainforests-wildest-jungles | A Rainforest Is Built in Layers | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d19-2-fact-rainforests-wildest-jungles.tar (sha256 d5a707df09) | — |
+| الثلاثاء 12/01 18:40 | 12/01 15:40 | شورت | 106-why-we-yawn | Scientists Still Don't Know Why We Yawn | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/106-why-we-yawn.tar (sha256 9b4eb64f9f) | — |
+| الأربعاء 13/01 03:40 | 13/01 00:40 | شورت | 107-penicillin-accident | The Accident That Saved Millions of Lives | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/107-penicillin-accident.tar (sha256 02d693b656) | — |
+| الأربعاء 13/01 05:40 | 13/01 02:40 | شورت | 108-bees-air-conditioning | Honeybees Air-Condition Their Hive | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/108-bees-air-conditioning.tar (sha256 ecab509058) | — |
+| الأربعاء 13/01 07:40 | 13/01 04:40 | شورت | 109-trex-stegosaurus-time | T. rex Lived Closer to Us Than to Stegosaurus | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/109-trex-stegosaurus-time.tar (sha256 54b5ca2d50) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 

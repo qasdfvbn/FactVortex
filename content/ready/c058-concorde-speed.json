@@ -1,0 +1,17 @@
+{
+ "id": "c058-concorde-speed",
+ "kind": "creative",
+ "asset": "c058-concorde-speed.tar",
+ "sha256": "5e7c233949fbd190a40a0266c9190b8cb092bcf0a79242657ec28d848db06fbb",
+ "bytes": 6625280,
+ "video_key": "653145b54f22fa865d8a",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:13:47Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

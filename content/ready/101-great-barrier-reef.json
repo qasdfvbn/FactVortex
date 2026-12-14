@@ -1,0 +1,19 @@
+{
+ "id": "101-great-barrier-reef",
+ "kind": "short",
+ "asset": "101-great-barrier-reef.tar",
+ "sha256": "ccf962af08ad044473cb548642272a7713edbe4b5b5dea7e0866276a34012adc",
+ "bytes": 38952960,
+ "video_key": "a343949393273a80d70f",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:11:19Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

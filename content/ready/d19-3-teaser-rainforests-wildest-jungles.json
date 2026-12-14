@@ -1,0 +1,20 @@
+{
+ "id": "d19-3-teaser-rainforests-wildest-jungles",
+ "kind": "doc-short",
+ "asset": "d19-3-teaser-rainforests-wildest-jungles.tar",
+ "sha256": "8dc507edd70ced8f1e1df5169c2d1625e9c01e3e10444aa7ff4bd0a4e593a508",
+ "bytes": 40232960,
+ "video_key": "d8d4b10a7ca4396cd1bd",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:48:54Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 13,
+  "video_shots": 13,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

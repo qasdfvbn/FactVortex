@@ -1,0 +1,19 @@
+{
+ "id": "111-velociraptor-size",
+ "kind": "short",
+ "asset": "111-velociraptor-size.tar",
+ "sha256": "335c3ea457e0a2b3cd6781d1eeeaef9b5757dc371abcc60917f601b0c1422a64",
+ "bytes": 24924160,
+ "video_key": "2358704dbe400daff32f",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:50:10Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 13,
+  "video_shots": 13,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

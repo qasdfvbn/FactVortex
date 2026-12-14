@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T04:43Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T06:26Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,23 +11,19 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 53 |
-| creative | Script Ready | 6 |
-| doc-short | Ready to Publish | 41 |
-| doc-short | Script Ready | 5 |
-| documentary | Ready to Publish | 12 |
-| documentary | Script Ready | 3 |
-| short | Ready to Publish | 78 |
-| short | Script Ready | 13 |
+| creative | Ready to Publish | 59 |
+| doc-short | Ready to Publish | 46 |
+| documentary | Ready to Publish | 15 |
+| short | Ready to Publish | 91 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 91 | 78 | 78 | 78 | 0 | 0 | 0 | 13 |
-| creative | 59 | 53 | 53 | 53 | 0 | 0 | 0 | 6 |
-| documentary | 15 | 12 | 12 | 12 | 0 | 0 | 0 | 3 |
-| doc-short | 46 | 41 | 41 | 41 | 0 | 0 | 0 | 5 |
+| short | 91 | 91 | 91 | 91 | 0 | 0 | 0 | 0 |
+| creative | 59 | 59 | 59 | 59 | 0 | 0 | 0 | 0 |
+| documentary | 15 | 15 | 15 | 15 | 0 | 0 | 0 | 0 |
+| doc-short | 46 | 46 | 46 | 46 | 0 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -173,7 +169,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 15:40 | 12:40 | Creative Short | Raindrops Aren't Shaped Like Tears | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 18:40 | 15:40 | Short | The Tallest Volcano in the Solar System | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 31 Dec | 03:10 | 00:10 | **Documentary** | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | Script Ready | YouTube |
+| Thu 31 Dec | 03:10 | 00:10 | **Documentary** | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | Ready to Publish | YouTube |
 | Thu 31 Dec | 03:40 | 00:40 | Short | A Storm Bigger Than Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 05:40 | 02:40 | Short | You're About Half Microbe | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 07:40 | 04:40 | Creative Short | Most Insect Species Have Never Been Named | Ready to Publish | YouTube, Instagram, Facebook |
@@ -242,29 +238,29 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 09 Jan | 07:40 | 04:40 | Creative Short | Your Fingernails Grow About Twice as Fast as Your Toenails | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 09 Jan | 14:25 | 11:25 | Doc Short | Unsolved – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 09 Jan | 15:40 | 12:40 | Creative Short | Earth Is Closest to the Sun in January | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 18:40 | 15:40 | Short | A Woodpecker's Tongue Wraps Around Its Skull | Script Ready | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 23:10 | 20:10 | **Documentary** | Eureka: Discoveries That Changed How We See the Universe | Script Ready | YouTube |
-| Sun 10 Jan | 03:40 | 00:40 | Short | Lightning Flashes About 44 Times Every Second | Script Ready | YouTube, Instagram, Facebook |
-| Sun 10 Jan | 05:40 | 02:40 | Short | Jellyfish Are Older Than Dinosaurs | Script Ready | YouTube, Instagram, Facebook |
-| Sun 10 Jan | 07:40 | 04:40 | Creative Short | Every Snowflake Has 6 Sides Because of Water Itself | Script Ready | YouTube, Instagram, Facebook |
-| Sun 10 Jan | 08:55 | 05:55 | Doc Short | Smallpox Was One of the Deadliest Diseases in Human History (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Sun 10 Jan | 15:40 | 12:40 | Creative Short | A Greenland Glacier Once Moved 46 Metres a Day | Script Ready | YouTube, Instagram, Facebook |
-| Sun 10 Jan | 17:10 | 14:10 | Doc Short | Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours (fact) | Script Ready | YouTube, Instagram, Facebook |
-| Sun 10 Jan | 18:40 | 15:40 | Short | The Crushing Pressure at the Bottom of the Ocean | Script Ready | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 03:40 | 00:40 | Short | The Largest Structure Built by Living Things | Script Ready | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 05:40 | 02:40 | Short | Saturn's Rings Are Thinner Than a Building | Script Ready | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 07:40 | 04:40 | Creative Short | The Sun Takes About 230 Million Years to Circle the Galaxy | Script Ready | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 11:10 | 08:10 | Doc Short | Eureka – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 15:40 | 12:40 | Creative Short | Concorde Flew at About Twice the Speed of Sound | Script Ready | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 18:40 | 15:40 | Short | Astronauts See 16 Sunrises Every Day | Script Ready | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 23:10 | 20:10 | **Documentary** | Rainforest: Inside the Wildest Places on Earth | Script Ready | YouTube |
-| Tue 12 Jan | 03:40 | 00:40 | Short | Your Body Makes Millions of Blood Cells Every Second | Script Ready | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 05:40 | 02:40 | Short | The Hottest Place Ever Measured on Earth | Script Ready | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 07:40 | 04:40 | Creative Short | Most of Your Brain Cells Are in the Small Part at the Back | Script Ready | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 08:55 | 05:55 | Doc Short | The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 15:40 | 12:40 | Creative Short | On Mercury, One Day Lasts 2 Years | Script Ready | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 17:10 | 14:10 | Doc Short | A Rainforest Is Built in Layers (fact) | Script Ready | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 18:40 | 15:40 | Short | Scientists Still Don't Know Why We Yawn | Script Ready | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 03:40 | 00:40 | Short | The Accident That Saved Millions of Lives | Script Ready | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 05:40 | 02:40 | Short | Honeybees Air-Condition Their Hive | Script Ready | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 07:40 | 04:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Script Ready | YouTube, Instagram, Facebook |
+| Sat 09 Jan | 18:40 | 15:40 | Short | A Woodpecker's Tongue Wraps Around Its Skull | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 09 Jan | 23:10 | 20:10 | **Documentary** | Eureka: Discoveries That Changed How We See the Universe | Ready to Publish | YouTube |
+| Sun 10 Jan | 03:40 | 00:40 | Short | Lightning Flashes About 44 Times Every Second | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 10 Jan | 05:40 | 02:40 | Short | Jellyfish Are Older Than Dinosaurs | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 10 Jan | 07:40 | 04:40 | Creative Short | Every Snowflake Has 6 Sides Because of Water Itself | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 10 Jan | 08:55 | 05:55 | Doc Short | Smallpox Was One of the Deadliest Diseases in Human History (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 10 Jan | 15:40 | 12:40 | Creative Short | A Greenland Glacier Once Moved 46 Metres a Day | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 10 Jan | 17:10 | 14:10 | Doc Short | Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 10 Jan | 18:40 | 15:40 | Short | The Crushing Pressure at the Bottom of the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 03:40 | 00:40 | Short | The Largest Structure Built by Living Things | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 05:40 | 02:40 | Short | Saturn's Rings Are Thinner Than a Building | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 07:40 | 04:40 | Creative Short | The Sun Takes About 230 Million Years to Circle the Galaxy | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 11:10 | 08:10 | Doc Short | Eureka – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 15:40 | 12:40 | Creative Short | Concorde Flew at About Twice the Speed of Sound | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 18:40 | 15:40 | Short | Astronauts See 16 Sunrises Every Day | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 23:10 | 20:10 | **Documentary** | Rainforest: Inside the Wildest Places on Earth | Ready to Publish | YouTube |
+| Tue 12 Jan | 03:40 | 00:40 | Short | Your Body Makes Millions of Blood Cells Every Second | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 05:40 | 02:40 | Short | The Hottest Place Ever Measured on Earth | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 07:40 | 04:40 | Creative Short | Most of Your Brain Cells Are in the Small Part at the Back | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 08:55 | 05:55 | Doc Short | The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 15:40 | 12:40 | Creative Short | On Mercury, One Day Lasts 2 Years | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 17:10 | 14:10 | Doc Short | A Rainforest Is Built in Layers (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 18:40 | 15:40 | Short | Scientists Still Don't Know Why We Yawn | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 03:40 | 00:40 | Short | The Accident That Saved Millions of Lives | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 05:40 | 02:40 | Short | Honeybees Air-Condition Their Hive | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 07:40 | 04:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Ready to Publish | YouTube, Instagram, Facebook |

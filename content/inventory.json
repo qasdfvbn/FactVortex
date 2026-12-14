@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T04:43Z",
+ "generated": "2026-12-14T06:26Z",
  "days": 30,
  "items": [
   {
@@ -1235,7 +1235,7 @@
    "id": "13-the-moon",
    "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
    "sources": 14
@@ -1965,7 +1965,7 @@
    "id": "097-woodpecker-tongue",
    "title": "A Woodpecker's Tongue Wraps Around Its Skull",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1975,7 +1975,7 @@
    "id": "18-scientific-discoveries",
    "title": "Eureka: Discoveries That Changed How We See the Universe",
    "category": "Extraordinary Scientific Discoveries",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.2,
    "sources": 11
@@ -1986,7 +1986,7 @@
    "id": "098-lightning-every-second",
    "title": "Lightning Flashes About 44 Times Every Second",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -1996,7 +1996,7 @@
    "id": "099-jellyfish-older-dinosaurs",
    "title": "Jellyfish Are Older Than Dinosaurs",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -2006,7 +2006,7 @@
    "id": "c055-snowflake-six-sides",
    "title": "Every Snowflake Has 6 Sides Because of Water Itself",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2017,7 +2017,7 @@
    "id": "d18-1-moment-scientific-discoveries",
    "title": "Smallpox Was One of the Deadliest Diseases in Human History",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "18-scientific-discoveries",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2028,7 +2028,7 @@
    "id": "c056-fastest-glacier",
    "title": "A Greenland Glacier Once Moved 46 Metres a Day",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -2039,7 +2039,7 @@
    "id": "d18-2-fact-scientific-discoveries",
    "title": "Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "18-scientific-discoveries",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2050,7 +2050,7 @@
    "id": "100-mariana-pressure",
    "title": "The Crushing Pressure at the Bottom of the Ocean",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -2060,7 +2060,7 @@
    "id": "101-great-barrier-reef",
    "title": "The Largest Structure Built by Living Things",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -2070,7 +2070,7 @@
    "id": "102-saturn-rings-thin",
    "title": "Saturn's Rings Are Thinner Than a Building",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -2080,7 +2080,7 @@
    "id": "c057-galactic-year",
    "title": "The Sun Takes About 230 Million Years to Circle the Galaxy",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2091,7 +2091,7 @@
    "id": "d18-3-teaser-scientific-discoveries",
    "title": "Eureka | Documentary Teaser",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "18-scientific-discoveries",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2102,7 +2102,7 @@
    "id": "c058-concorde-speed",
    "title": "Concorde Flew at About Twice the Speed of Sound",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2113,7 +2113,7 @@
    "id": "103-iss-16-sunrises",
    "title": "Astronauts See 16 Sunrises Every Day",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -2123,7 +2123,7 @@
    "id": "19-rainforests-wildest-jungles",
    "title": "Rainforest: Inside the Wildest Places on Earth",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
    "sources": 15
@@ -2134,7 +2134,7 @@
    "id": "104-red-blood-cells",
    "title": "Your Body Makes Millions of Blood Cells Every Second",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -2144,7 +2144,7 @@
    "id": "105-death-valley-heat",
    "title": "The Hottest Place Ever Measured on Earth",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -2154,7 +2154,7 @@
    "id": "c059-brain-neurons",
    "title": "Most of Your Brain Cells Are in the Small Part at the Back",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2165,7 +2165,7 @@
    "id": "d19-1-moment-rainforests-wildest-jungles",
    "title": "The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "19-rainforests-wildest-jungles",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2176,7 +2176,7 @@
    "id": "c060-mercury-day-two-years",
    "title": "On Mercury, One Day Lasts 2 Years",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2187,7 +2187,7 @@
    "id": "d19-2-fact-rainforests-wildest-jungles",
    "title": "A Rainforest Is Built in Layers",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "19-rainforests-wildest-jungles",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2198,7 +2198,7 @@
    "id": "106-why-we-yawn",
    "title": "Scientists Still Don't Know Why We Yawn",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -2208,7 +2208,7 @@
    "id": "107-penicillin-accident",
    "title": "The Accident That Saved Millions of Lives",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -2218,7 +2218,7 @@
    "id": "108-bees-air-conditioning",
    "title": "Honeybees Air-Condition Their Hive",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -2228,7 +2228,7 @@
    "id": "109-trex-stegosaurus-time",
    "title": "T. rex Lived Closer to Us Than to Stegosaurus",
    "category": "Dinosaurs",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   }
@@ -2237,43 +2237,43 @@
   "stages": {
    "short": {
     "script ready": 91,
-    "video produced": 78,
-    "passed review": 78,
-    "scheduled": 78,
+    "video produced": 91,
+    "passed review": 91,
+    "scheduled": 91,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 13
+    "to prepare": 0
    },
    "creative": {
     "script ready": 59,
-    "video produced": 53,
-    "passed review": 53,
-    "scheduled": 53,
+    "video produced": 59,
+    "passed review": 59,
+    "scheduled": 59,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 6
+    "to prepare": 0
    },
    "documentary": {
     "script ready": 15,
-    "video produced": 12,
-    "passed review": 12,
-    "scheduled": 12,
+    "video produced": 15,
+    "passed review": 15,
+    "scheduled": 15,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 3
+    "to prepare": 0
    },
    "doc-short": {
     "script ready": 46,
-    "video produced": 41,
-    "passed review": 41,
-    "scheduled": 41,
+    "video produced": 46,
+    "passed review": 46,
+    "scheduled": 46,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 5
+    "to prepare": 0
    }
   },
   "slots": {
@@ -2283,14 +2283,10 @@
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 53,
-   "creative: Script Ready": 6,
-   "doc-short: Ready to Publish": 41,
-   "doc-short: Script Ready": 5,
-   "documentary: Ready to Publish": 12,
-   "documentary: Script Ready": 3,
-   "short: Ready to Publish": 78,
-   "short: Script Ready": 13
+   "creative: Ready to Publish": 59,
+   "doc-short: Ready to Publish": 46,
+   "documentary: Ready to Publish": 15,
+   "short: Ready to Publish": 91
   },
   "short_scripts_in_stock": 153,
   "documentary_scripts_in_stock": 15,
@@ -2322,51 +2318,22 @@
    "doc-short": 45
   },
   "done": {
-   "short": 80,
-   "creative": 54,
-   "documentary": 12,
-   "doc-short": 40
+   "short": 90,
+   "creative": 60,
+   "documentary": 15,
+   "doc-short": 46
   },
   "remaining": {
-   "short": 10,
-   "creative": 6,
-   "documentary": 3,
-   "doc-short": 5
+   "short": 0,
+   "creative": 0,
+   "documentary": 0,
+   "doc-short": 0
   },
   "not_ready": {
-   "short": [
-    "097-woodpecker-tongue",
-    "098-lightning-every-second",
-    "099-jellyfish-older-dinosaurs",
-    "100-mariana-pressure",
-    "101-great-barrier-reef",
-    "102-saturn-rings-thin",
-    "103-iss-16-sunrises",
-    "104-red-blood-cells",
-    "105-death-valley-heat",
-    "106-why-we-yawn"
-   ],
-   "creative": [
-    "c055-snowflake-six-sides",
-    "c056-fastest-glacier",
-    "c057-galactic-year",
-    "c058-concorde-speed",
-    "c059-brain-neurons",
-    "c060-mercury-day-two-years"
-   ],
-   "documentary": [
-    "13-the-moon",
-    "18-scientific-discoveries",
-    "19-rainforests-wildest-jungles"
-   ],
-   "doc-short": [
-    "d18-1-moment-scientific-discoveries",
-    "d18-2-fact-scientific-discoveries",
-    "d18-3-teaser-scientific-discoveries",
-    "d19-1-moment-rainforests-wildest-jungles",
-    "d19-2-fact-rainforests-wildest-jungles",
-    "d19-3-teaser-rainforests-wildest-jungles"
-   ]
+   "short": [],
+   "creative": [],
+   "documentary": [],
+   "doc-short": []
   }
  },
  "resources": {

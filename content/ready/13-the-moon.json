@@ -1,0 +1,15 @@
+{
+ "id": "13-the-moon",
+ "kind": "documentary",
+ "asset": "13-the-moon.tar",
+ "sha256": "0f538eb81995dc8101add455c93f6ca573166d31280f57d1e7d84d3a4330d9cd",
+ "bytes": 324321280,
+ "video_key": "993dfcb4795dae4da8c1",
+ "qc": "PASS",
+ "rendered": "2026-12-14T06:25:50Z",
+ "run": "49208598980",
+ "checks": {
+  "documentary_qc": "QC PASS, 508s, natural voice"
+ },
+ "artifact": true
+}

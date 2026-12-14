@@ -1,0 +1,19 @@
+{
+ "id": "099-jellyfish-older-dinosaurs",
+ "kind": "short",
+ "asset": "099-jellyfish-older-dinosaurs.tar",
+ "sha256": "41ea3d2fcc8e4139c2c98cfed358091653594caf2d69de5d01417f62bf3740b6",
+ "bytes": 25231360,
+ "video_key": "b0cd53ea0140b2611ab3",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:03:23Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

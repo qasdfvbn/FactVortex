@@ -1,0 +1,20 @@
+{
+ "id": "d18-2-fact-scientific-discoveries",
+ "kind": "doc-short",
+ "asset": "d18-2-fact-scientific-discoveries.tar",
+ "sha256": "0c37b7c5e3dc1f04f7a075f228ca4a7009c5b283ab751266200522d0221bc5f8",
+ "bytes": 21575680,
+ "video_key": "e11ee715e531786c86d0",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:16:42Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

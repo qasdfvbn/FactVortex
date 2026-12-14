@@ -1,14 +1,1 @@
-{
- "13-the-moon": {
-  "count": 2,
-  "last": "2026-12-14T03:54Z",
-  "reason": "[prerender] 13-the-moon: not stored (QC report is not PASS)",
-  "run": "49192110321"
- },
- "d05-2-teaser-planets-real-footage": {
-  "count": 1,
-  "last": "2026-12-13T19:22Z",
-  "reason": "[prerender] d05-2-teaser-planets-real-footage: not enough accurate real footage",
-  "run": "49152255802"
- }
-}
+{}

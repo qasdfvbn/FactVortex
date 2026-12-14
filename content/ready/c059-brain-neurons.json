@@ -1,0 +1,17 @@
+{
+ "id": "c059-brain-neurons",
+ "kind": "creative",
+ "asset": "c059-brain-neurons.tar",
+ "sha256": "c5b38ca58c5887c231780bca21276a67389f2f3b9f1d1d0c7bd30ba1e1300f52",
+ "bytes": 6400000,
+ "video_key": "cc047b3a4022ed61da4b",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:28:46Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "radar"
+ },
+ "artifact": true
+}

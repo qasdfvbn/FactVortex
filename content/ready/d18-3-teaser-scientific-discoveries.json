@@ -1,0 +1,20 @@
+{
+ "id": "d18-3-teaser-scientific-discoveries",
+ "kind": "doc-short",
+ "asset": "d18-3-teaser-scientific-discoveries.tar",
+ "sha256": "91004fc3a723b787653d617947c17c55c3080a321e3014d7a97288be1685b58f",
+ "bytes": 35911680,
+ "video_key": "1390d942a00d545c2fd2",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:26:21Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 15,
+  "video_shots": 15,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

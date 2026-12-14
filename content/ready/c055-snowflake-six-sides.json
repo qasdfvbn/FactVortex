@@ -1,0 +1,17 @@
+{
+ "id": "c055-snowflake-six-sides",
+ "kind": "creative",
+ "asset": "c055-snowflake-six-sides.tar",
+ "sha256": "4a4431943f106a3bb0d107436f13c9074cd31bc54d263d449a868da0f7ff898d",
+ "bytes": 3317760,
+ "video_key": "1de5efd07b24cb65102e",
+ "qc": "PASS",
+ "rendered": "2026-12-14T03:58:50Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "scale"
+ },
+ "artifact": true
+}

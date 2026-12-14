@@ -1,0 +1,17 @@
+{
+ "id": "c057-galactic-year",
+ "kind": "creative",
+ "asset": "c057-galactic-year.tar",
+ "sha256": "89fa0e4219dae046a4845430a4f690b23ac699a14e3b60c785f3649ac2a360f8",
+ "bytes": 7014400,
+ "video_key": "8b1fa33b0a26fcfa1801",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:11:13Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

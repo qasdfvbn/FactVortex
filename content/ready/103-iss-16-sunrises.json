@@ -1,0 +1,19 @@
+{
+ "id": "103-iss-16-sunrises",
+ "kind": "short",
+ "asset": "103-iss-16-sunrises.tar",
+ "sha256": "6ac1fb3f32d7ca2df286ef7258cf3cf0f175b170dad5f92aec7e17d37fc110a5",
+ "bytes": 18616320,
+ "video_key": "2ec4399d065a28ad441c",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:25:47Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

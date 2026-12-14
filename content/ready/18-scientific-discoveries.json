@@ -1,0 +1,15 @@
+{
+ "id": "18-scientific-discoveries",
+ "kind": "documentary",
+ "asset": "18-scientific-discoveries.tar",
+ "sha256": "a44d4aad5edf4c823d9fb10c357b51d34041948d1c48a23322785ab1f21a9318",
+ "bytes": 444303360,
+ "video_key": "38ecaccca06beebc8d34",
+ "qc": "PASS",
+ "rendered": "2026-12-14T05:16:41Z",
+ "run": "49208598980",
+ "checks": {
+  "documentary_qc": "QC PASS, 542s, natural voice"
+ },
+ "artifact": true
+}

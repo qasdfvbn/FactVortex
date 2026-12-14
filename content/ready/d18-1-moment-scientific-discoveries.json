@@ -1,0 +1,20 @@
+{
+ "id": "d18-1-moment-scientific-discoveries",
+ "kind": "doc-short",
+ "asset": "d18-1-moment-scientific-discoveries.tar",
+ "sha256": "dca279040845b4769f05782229ef1c58c37baf9adce26d3c76c22059f01a8190",
+ "bytes": 30935040,
+ "video_key": "57c3e38ae45f576149a4",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:06:21Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 13,
+  "video_shots": 13,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

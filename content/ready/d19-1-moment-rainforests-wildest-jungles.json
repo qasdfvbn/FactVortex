@@ -1,0 +1,20 @@
+{
+ "id": "d19-1-moment-rainforests-wildest-jungles",
+ "kind": "doc-short",
+ "asset": "d19-1-moment-rainforests-wildest-jungles.tar",
+ "sha256": "0deb00fa4a8654e831172391c1570fa6b0136baa8a73b73cc821465636f90082",
+ "bytes": 27842560,
+ "video_key": "0f17b26cf2862a95cd46",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:36:54Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "107-penicillin-accident",
+ "kind": "short",
+ "asset": "107-penicillin-accident.tar",
+ "sha256": "02d693b656554bc316568785901ba740d7d6ef336a57e5858518bfd295517d76",
+ "bytes": 15196160,
+ "video_key": "26ccd4467c06f5a22b43",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:42:09Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

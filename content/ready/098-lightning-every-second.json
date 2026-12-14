@@ -1,0 +1,19 @@
+{
+ "id": "098-lightning-every-second",
+ "kind": "short",
+ "asset": "098-lightning-every-second.tar",
+ "sha256": "26d5bc77078f23127c0bf70571c6a69a0615bed0c20941b53098191884887675",
+ "bytes": 16752640,
+ "video_key": "627d85e69af44a271557",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:02:52Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

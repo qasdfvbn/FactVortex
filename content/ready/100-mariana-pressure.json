@@ -1,0 +1,19 @@
+{
+ "id": "100-mariana-pressure",
+ "kind": "short",
+ "asset": "100-mariana-pressure.tar",
+ "sha256": "989674414ec2bf1fe1a523acb72aed254bea24b13a50e68bd46ab69899582e00",
+ "bytes": 46120960,
+ "video_key": "083dd3c76a5fe4377e1c",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:08:51Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

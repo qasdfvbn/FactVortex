@@ -1,0 +1,19 @@
+{
+ "id": "102-saturn-rings-thin",
+ "kind": "short",
+ "asset": "102-saturn-rings-thin.tar",
+ "sha256": "e329632cec6241151e551995fe6233726c17b65ee4f941d317e7d2998f728817",
+ "bytes": 20326400,
+ "video_key": "edcfa522f63733ae67bf",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:19:02Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 8,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

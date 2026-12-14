@@ -1,0 +1,19 @@
+{
+ "id": "104-red-blood-cells",
+ "kind": "short",
+ "asset": "104-red-blood-cells.tar",
+ "sha256": "8fb8ec99affd809389407a186eb9ab2996f45e2a5f2060ed0e08658674fc75f6",
+ "bytes": 25477120,
+ "video_key": "d5782059c72cddd07cfd",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:29:42Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 13,
+  "video_shots": 13,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

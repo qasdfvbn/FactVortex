@@ -1,0 +1,19 @@
+{
+ "id": "105-death-valley-heat",
+ "kind": "short",
+ "asset": "105-death-valley-heat.tar",
+ "sha256": "9f30ce6099b9d4e14c0fc8517b4c4a728317af1647983cac5ecd3d5d016306af",
+ "bytes": 23377920,
+ "video_key": "e8d12e742bc4470e1ee2",
+ "qc": "PASS",
+ "rendered": "2026-12-14T04:32:22Z",
+ "run": "49208598980",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
