@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T03:56Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T04:43Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,21 +11,21 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 54 |
+| creative | Ready to Publish | 53 |
 | creative | Script Ready | 6 |
 | doc-short | Ready to Publish | 41 |
 | doc-short | Script Ready | 5 |
 | documentary | Ready to Publish | 12 |
 | documentary | Script Ready | 3 |
 | short | Ready to Publish | 78 |
-| short | Script Ready | 12 |
+| short | Script Ready | 13 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 90 | 78 | 78 | 78 | 0 | 0 | 0 | 12 |
-| creative | 60 | 54 | 54 | 54 | 0 | 0 | 0 | 6 |
+| short | 91 | 78 | 78 | 78 | 0 | 0 | 0 | 13 |
+| creative | 59 | 53 | 53 | 53 | 0 | 0 | 0 | 6 |
 | documentary | 15 | 12 | 12 | 12 | 0 | 0 | 0 | 3 |
 | doc-short | 46 | 41 | 41 | 41 | 0 | 0 | 0 | 5 |
 
@@ -33,14 +33,14 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 52
+- Wildlife and Animals: 51
 - Strange Science Facts: 47
 - Space and Astronomy: 37
 - Extreme Nature: 31
 - Human Body: 18
 - Ocean and Deep Sea: 14
+- Dinosaurs: 5
 - Extraordinary Scientific Discoveries: 4
-- Dinosaurs: 4
 - Animal Survival: 3
 - Scientific Mysteries: 1
 
@@ -57,7 +57,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 14 Dec | 07:40 | 04:40 | Creative Short | How Bats Hunt in Total Darkness Using Echoes | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 11:30 | 08:30 | Doc Short | Kings of the Savanna – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 15:40 | 12:40 | Creative Short | About 1.3 Million Earths Could Fit Inside the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 14 Dec | 18:40 | 15:40 | Short | Lightning Is Hotter Than the Sun | Ready to Publish | YouTube, Instagram, Facebook |
@@ -268,3 +267,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 12 Jan | 18:40 | 15:40 | Short | Scientists Still Don't Know Why We Yawn | Script Ready | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 03:40 | 00:40 | Short | The Accident That Saved Millions of Lives | Script Ready | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 05:40 | 02:40 | Short | Honeybees Air-Condition Their Hive | Script Ready | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 07:40 | 04:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Script Ready | YouTube, Instagram, Facebook |

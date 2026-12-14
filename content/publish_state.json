@@ -407,6 +407,39 @@
    "sha256": "2feed482e2bf35aa28c4c63cb1108040ac723aaaf12408e6a31a5a6efb96ef52",
    "title": "How Geckos Walk on Ceilings"
   },
+  "c001-bat-echolocation": {
+   "created": "2026-12-14T04:40:04Z",
+   "id": "c001-bat-echolocation",
+   "media": "c001-bat-echolocation.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "How Bats Hunt in Total Darkness Using Echoes\n\nMany bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms. In the final 'feeding buzz' some bats call up to about 200 times per second.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Echolocation #AnimalFacts",
+     "error": "permanent: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-14T04:40:56Z",
+     "status": "blocked",
+     "updated": "2026-12-14T04:43:03Z"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "How Bats Hunt in Total Darkness Using Echoes 🤯\n\nMany bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Echolocation #AnimalFacts #ScienceExplained #Biology #ScienceFacts",
+     "error": "transient code 1: An unknown error has occurred.",
+     "last_attempt": "2026-12-14T04:40:12Z",
+     "status": "failed",
+     "updated": "2026-12-14T04:40:50Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-14T04:40:04Z",
+     "post_id": "NALg4j0flDk",
+     "status": "published",
+     "updated": "2026-12-14T04:40:04Z",
+     "url": "https://youtu.be/NALg4j0flDk"
+    }
+   },
+   "sha256": "59e66c3379b23c96d655e75c1ebf7c086b2e1744c528d43da4f8ea8713370643",
+   "title": "How Bats Hunt in Total Darkness Using Echoes"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-14T03:56Z",
+ "generated": "2026-12-14T04:43Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-14T04:40:00Z",
-   "kind": "creative",
-   "id": "c001-bat-echolocation",
-   "title": "How Bats Hunt in Total Darkness Using Echoes",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-14T08:30:00Z",
    "kind": "doc-short",
@@ -2232,25 +2221,35 @@
    "status": "Script Ready",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-13T04:40:00Z",
+   "kind": "short",
+   "id": "109-trex-stegosaurus-time",
+   "title": "T. rex Lived Closer to Us Than to Stegosaurus",
+   "category": "Dinosaurs",
+   "status": "Script Ready",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 90,
+    "script ready": 91,
     "video produced": 78,
     "passed review": 78,
     "scheduled": 78,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 12
+    "to prepare": 13
    },
    "creative": {
-    "script ready": 60,
-    "video produced": 54,
-    "passed review": 54,
-    "scheduled": 54,
+    "script ready": 59,
+    "video produced": 53,
+    "passed review": 53,
+    "scheduled": 53,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2278,20 +2277,20 @@
    }
   },
   "slots": {
-   "creative": 60,
    "doc-short": 46,
-   "short": 90,
+   "creative": 59,
+   "short": 91,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 54,
+   "creative: Ready to Publish": 53,
    "creative: Script Ready": 6,
    "doc-short: Ready to Publish": 41,
    "doc-short: Script Ready": 5,
    "documentary: Ready to Publish": 12,
    "documentary: Script Ready": 3,
    "short: Ready to Publish": 78,
-   "short: Script Ready": 12
+   "short: Script Ready": 13
   },
   "short_scripts_in_stock": 153,
   "documentary_scripts_in_stock": 15,
@@ -2299,7 +2298,7 @@
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Wildlife and Animals": 52,
+   "Wildlife and Animals": 51,
    "Space and Astronomy": 37,
    "Strange Science Facts": 47,
    "Extreme Nature": 31,
@@ -2307,7 +2306,7 @@
    "Human Body": 18,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 4,
+   "Dinosaurs": 5,
    "Scientific Mysteries": 1
   }
  },

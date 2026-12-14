@@ -1,0 +1,92 @@
+{
+ "id": "c001-bat-echolocation",
+ "title": "How Bats Hunt in Total Darkness Using Echoes",
+ "thumbnail_text": [
+  "SEEING",
+  "WITH SOUND"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Bats hunt in total darkness using echoes.",
+   "keyword": "ECHOES",
+   "visual": {
+    "type": "sweep",
+    "unit": "m",
+    "range": 5,
+    "items": [
+     {
+      "label": "Moth",
+      "distance": 3.4
+     }
+    ]
+   }
+  },
+  {
+   "text": "It shouts calls so high-pitched that most are above twenty kilohertz, the top of human hearing.",
+   "keyword": "TOO HIGH TO HEAR",
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "unit": "kHz",
+    "label": "top of human hearing"
+   }
+  },
+  {
+   "text": "Sound travels about 343 metres a second, so an echo from a moth 3.4 metres away comes back in about 20 milliseconds.",
+   "keyword": "20 MILLISECONDS",
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "unit": "ms",
+    "label": "echo from 3.4 m away"
+   }
+  },
+  {
+   "text": "Here's how: the call goes out, bounces off the moth, and the bat's brain turns the delay into distance.",
+   "keyword": "HOW IT WORKS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Call goes out",
+     "Echo bounces back",
+     "Ears time the delay",
+     "Brain maps the distance"
+    ]
+   }
+  },
+  {
+   "text": "Closing in for the catch, some bats call up to 200 times a second. Follow for one strange fact a day.",
+   "keyword": "FEEDING BUZZ",
+   "visual": {
+    "type": "number",
+    "value": 200,
+    "unit": "calls/s",
+    "label": "the final feeding buzz"
+   }
+  }
+ ],
+ "description": "Many bats hunt by echolocation: they emit calls, most of them above 20 kHz (the upper limit of human hearing), and judge distance from the delay of the returning echo. At about 343 m/s, an echo from 3.4 m away returns in about 20 ms. In the final 'feeding buzz' some bats call up to about 200 times per second.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "bats",
+  "echolocation",
+  "animal facts",
+  "science explained",
+  "biology",
+  "shorts"
+ ],
+ "sources": [
+  "Griffin D. R. (1958), Listening in the Dark, Yale University Press",
+  "Encyclopaedia Britannica, Echolocation (bats: rate of pulses rises to about 200 per second in the terminal buzz)",
+  "Speed of sound in air at 20 °C, 343 m/s (round trip 6.8 m / 343 m/s = 19.8 ms)"
+ ],
+ "media": [
+  "bat flying night",
+  "bat close up",
+  "moth night"
+ ],
+ "category": "Wildlife and Animals",
+ "style": "chalkboard",
+ "cta_variant": "sounds_fake",
+ "published_at": "2026-12-14T04:43:06Z"
+}

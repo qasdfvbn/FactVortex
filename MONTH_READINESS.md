@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-14T03:56Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T04:43Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -22,17 +22,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 90 | 78 | 78 | 78 | 0 | 0 | 12 |
-| شورت إبداعي | 60 | 54 | 54 | 54 | 0 | 0 | 6 |
+| شورت | 91 | 78 | 78 | 78 | 0 | 0 | 13 |
+| شورت إبداعي | 59 | 53 | 53 | 53 | 0 | 0 | 6 |
 | وثائقي | 15 | 12 | 12 | 12 | 0 | 0 | 3 |
 | مقتطف وثائقي | 46 | 41 | 41 | 41 | 0 | 0 | 5 |
-| **المجموع** | 211 | 185 | 185 | 185 | 0 | 0 | 26 |
+| **المجموع** | 211 | 184 | 184 | 184 | 0 | 0 | 27 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 14/12 07:40 | 14/12 04:40 | شورت إبداعي | c001-bat-echolocation | How Bats Hunt in Total Darkness Using Echoes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c001-bat-echolocation.tar (sha256 f35c9643e7) | — |
 | الاثنين 14/12 11:30 | 14/12 08:30 | مقتطف وثائقي | d04-3-teaser-savanna-predators | Kings of the Savanna / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d04-3-teaser-savanna-predators.tar (sha256 ffe4c53930) | — |
 | الاثنين 14/12 15:40 | 14/12 12:40 | شورت إبداعي | c002-sun-size | About 1.3 Million Earths Could Fit Inside the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c002-sun-size.tar (sha256 34cbad5f63) | — |
 | الاثنين 14/12 18:40 | 14/12 15:40 | شورت | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/013-lightning-hotter-sun.tar (sha256 8da3535356) | — |
@@ -243,6 +242,7 @@
 | الثلاثاء 12/01 18:40 | 12/01 15:40 | شورت | 106-why-we-yawn | Scientists Still Don't Know Why We Yawn | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 13/01 03:40 | 13/01 00:40 | شورت | 107-penicillin-accident | The Accident That Saved Millions of Lives | نص جاهز (لا ملف بعد) | — | — |
 | الأربعاء 13/01 05:40 | 13/01 02:40 | شورت | 108-bees-air-conditioning | Honeybees Air-Condition Their Hive | نص جاهز (لا ملف بعد) | — | — |
+| الأربعاء 13/01 07:40 | 13/01 04:40 | شورت | 109-trex-stegosaurus-time | T. rex Lived Closer to Us Than to Stegosaurus | نص جاهز (لا ملف بعد) | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -255,3 +255,4 @@
 | 2026-12-13 20:40 | d04-1-moment-savanna-predators | How Lions Really Hunt | [رابط](https://youtu.be/jhzWLCqPRBo) | [رابط](https://www.instagram.com/reel/Dg5wiU2N3Sa/) | [رابط](https://www.facebook.com/reel/1472397831730695/) |
 | 2026-12-14 00:40 | 011-butterflies-taste-feet | Butterflies Taste With Their Feet | [رابط](https://youtu.be/JZb81Rmzq-M) | [رابط](https://www.instagram.com/reel/Dg6MAgkvTWZ/) | [رابط](https://www.facebook.com/reel/1156706693605283/) |
 | 2026-12-14 02:40 | 012-oxford-aztecs | Oxford University Is Older Than the Aztecs | [رابط](https://youtu.be/EN8x2b7bOUU) | [رابط](https://www.instagram.com/reel/Dg6ZvQXqq17/) | [رابط](https://www.facebook.com/reel/2043774269929969/) |
+| 2026-12-14 04:40 | c001-bat-echolocation | How Bats Hunt in Total Darkness Using Echoes | [رابط](https://youtu.be/NALg4j0flDk) | failed | blocked |
