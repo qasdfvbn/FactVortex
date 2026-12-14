@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-14T09:10Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T12:01Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 91 | 91 | 91 | 91 | 0 | 0 | 0 |
 | شورت إبداعي | 59 | 59 | 59 | 59 | 0 | 0 | 0 |
 | وثائقي | 15 | 15 | 15 | 15 | 0 | 0 | 0 |
-| مقتطف وثائقي | 47 | 47 | 47 | 47 | 1 | 0 | 0 |
-| **المجموع** | 212 | 212 | 212 | 212 | 1 | 0 | 0 |
+| مقتطف وثائقي | 46 | 46 | 46 | 46 | 0 | 0 | 0 |
+| **المجموع** | 211 | 211 | 211 | 211 | 0 | 0 | 0 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 14/12 11:30 | 14/12 08:30 | مقتطف وثائقي | d04-3-teaser-savanna-predators | Kings of the Savanna / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1187512397117647/) [instagram](https://www.instagram.com/reel/Dg7By7fTemO/) [youtube](https://youtu.be/JWq91Qe_yfs) |
 | الاثنين 14/12 15:40 | 14/12 12:40 | شورت إبداعي | c002-sun-size | About 1.3 Million Earths Could Fit Inside the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c002-sun-size.tar (sha256 34cbad5f63) | — |
 | الاثنين 14/12 18:40 | 14/12 15:40 | شورت | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/013-lightning-hotter-sun.tar (sha256 8da3535356) | — |
 | الثلاثاء 15/12 03:10 | 15/12 00:10 | وثائقي | 05-planets-real-footage | A Journey Through the Solar System in Real NASA Images | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/05-planets-real-footage.tar (sha256 ca1a49038b) | — |

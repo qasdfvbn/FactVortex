@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-14T09:10Z",
+ "generated": "2026-12-14T12:01Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-14T08:30:00Z",
-   "kind": "doc-short",
-   "id": "d04-3-teaser-savanna-predators",
-   "title": "Kings of the Savanna | Documentary Teaser",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "04-savanna-predators",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-14T12:40:00Z",
    "kind": "creative",
@@ -2277,25 +2266,24 @@
     "to prepare": 0
    },
    "doc-short": {
-    "script ready": 47,
-    "video produced": 47,
-    "passed review": 47,
-    "scheduled": 47,
-    "published": 1,
+    "script ready": 46,
+    "video produced": 46,
+    "passed review": 46,
+    "scheduled": 46,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 47,
    "creative": 59,
    "short": 91,
-   "documentary": 15
+   "documentary": 15,
+   "doc-short": 46
   },
   "status": {
    "creative: Ready to Publish": 59,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 46,
    "documentary: Ready to Publish": 15,
    "short: Ready to Publish": 91
@@ -2306,9 +2294,9 @@
   "documentary_scripts_needed": 0,
   "first_gap": null,
   "categories": {
-   "Wildlife and Animals": 52,
    "Space and Astronomy": 37,
    "Strange Science Facts": 47,
+   "Wildlife and Animals": 51,
    "Extreme Nature": 31,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
@@ -2349,9 +2337,9 @@
   }
  },
  "resources": {
-  "shorts": 197,
+  "shorts": 196,
   "documentaries": 15,
-  "runner_hours": 73.5,
+  "runner_hours": 73.2,
   "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
