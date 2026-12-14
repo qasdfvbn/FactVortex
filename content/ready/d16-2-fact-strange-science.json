@@ -1,0 +1,20 @@
+{
+ "id": "d16-2-fact-strange-science",
+ "kind": "doc-short",
+ "asset": "d16-2-fact-strange-science.tar",
+ "sha256": "e701d10f184ce9b93c8ed9660222dffe939d83e6c57b6ef4633e1d7ae012ce59",
+ "bytes": 23797760,
+ "video_key": "e4ff031cee152636683e",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:54:52Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

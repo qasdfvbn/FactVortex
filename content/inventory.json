@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:41Z",
+ "generated": "2026-12-14T03:54Z",
  "days": 30,
  "items": [
   {
@@ -1563,7 +1563,7 @@
    "id": "081-orca-dialects",
    "title": "Orca Families Speak Their Own Dialects",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1573,7 +1573,7 @@
    "id": "c043-why-ice-floats",
    "title": "Ice Floats Because Water Expands When It Freezes",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -1584,7 +1584,7 @@
    "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
    "title": "Not Every Dinosaur Was Huge",
    "category": "Dinosaurs",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1595,7 +1595,7 @@
    "id": "c044-flying-on-titan",
    "title": "On Saturn's Moon Titan, You Could Fly by Flapping Wings",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1606,7 +1606,7 @@
    "id": "082-turtle-magnetic-map",
    "title": "Sea Turtles Navigate With Earth's Magnetic Field",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1616,7 +1616,7 @@
    "id": "d14-2-fact-dinosaurs-what-fossils-reveal",
    "title": "Since Then, Feathers Have Been Found on Many Kinds of Dinosaurs",
    "category": "Dinosaurs",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1627,7 +1627,7 @@
    "id": "083-arctic-tern-migration",
    "title": "The Bird That Flies to the Moon and Back",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1637,7 +1637,7 @@
    "id": "084-humpback-bubble-net",
    "title": "Humpback Whales Hunt With Nets Made of Bubbles",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1647,7 +1647,7 @@
    "id": "c045-moon-one-face",
    "title": "We Only Ever See One Side of the Moon",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1658,7 +1658,7 @@
    "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
    "title": "Dinosaurs | Documentary Teaser",
    "category": "Dinosaurs",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "14-dinosaurs-what-fossils-reveal",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1669,7 +1669,7 @@
    "id": "c046-sun-energy-journey",
    "title": "Energy From the Sun's Core Takes Thousands of Years to Escape",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1680,7 +1680,7 @@
    "id": "085-europa-ocean",
    "title": "This Moon May Hold More Water Than Earth",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -1690,7 +1690,7 @@
    "id": "16-strange-science",
    "title": "Strange Science: Nature's Weirdest Phenomena Explained",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.4,
    "sources": 16
@@ -1701,7 +1701,7 @@
    "id": "086-birds-are-dinosaurs",
    "title": "Birds Are Living Dinosaurs",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1711,7 +1711,7 @@
    "id": "087-aurora-colours",
    "title": "Why Auroras Glow Green and Red",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1721,7 +1721,7 @@
    "id": "c047-dog-nose",
    "title": "A Dog's Nose Has Up to 300 Million Scent Receptors",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1732,7 +1732,7 @@
    "id": "d16-1-moment-strange-science",
    "title": "Soil Bacteria Make the Smell of Rain on Purpose",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "16-strange-science",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1743,7 +1743,7 @@
    "id": "c048-distance-to-horizon",
    "title": "The Horizon Is Less Than 5 Kilometres Away",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1754,7 +1754,7 @@
    "id": "d16-2-fact-strange-science",
    "title": "Hair Ice Puzzled Scientists for a Century",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "16-strange-science",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1765,7 +1765,7 @@
    "id": "088-glowing-waves",
    "title": "Why Some Beaches Glow Blue at Night",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1775,7 +1775,7 @@
    "id": "089-sahara-feeds-amazon",
    "title": "The Sahara Desert Fertilises the Amazon",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1785,7 +1785,7 @@
    "id": "090-archerfish-spit",
    "title": "The Fish That Shoots Insects Out of the Air",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -1795,7 +1795,7 @@
    "id": "c049-onions-tears",
    "title": "Onions Make You Cry With a Chemical Defence",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1806,7 +1806,7 @@
    "id": "d16-3-teaser-strange-science",
    "title": "Strange Science | Documentary Teaser",
    "category": "Extreme Nature",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "16-strange-science",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1817,7 +1817,7 @@
    "id": "c050-rainbows-are-circles",
    "title": "Every Rainbow Is Actually a Circle",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1828,7 +1828,7 @@
    "id": "091-camel-hump-fat",
    "title": "A Camel's Hump Is Full of Fat, Not Water",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -1838,7 +1838,7 @@
    "id": "17-scientific-mysteries",
    "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
    "category": "Scientific Mysteries",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
    "sources": 14
@@ -1849,7 +1849,7 @@
    "id": "092-sea-otter-fur",
    "title": "Sea Otters Have the Densest Fur of Any Animal",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -1859,7 +1859,7 @@
    "id": "093-owl-silent-flight",
    "title": "How Owls Fly in Total Silence",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1869,7 +1869,7 @@
    "id": "c051-bay-of-fundy-tides",
    "title": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres",
    "category": "Ocean and Deep Sea",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1880,7 +1880,7 @@
    "id": "d17-1-moment-scientific-mysteries",
    "title": "The Brain Clears Away Waste Much Faster During Sleep than When Awake",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "17-scientific-mysteries",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1891,7 +1891,7 @@
    "id": "c052-asteroid-belt-empty",
    "title": "The Asteroid Belt Is Mostly Empty Space",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -1902,7 +1902,7 @@
    "id": "094-penguin-pebbles",
    "title": "Some Penguins Propose With Pebbles",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -1912,7 +1912,7 @@
    "id": "d17-2-fact-scientific-mysteries",
    "title": "Many Scientists Doubted That Ball Lightning Was Real",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "17-scientific-mysteries",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1923,7 +1923,7 @@
    "id": "095-ostrich-eye-brain",
    "title": "An Ostrich's Eye Is Bigger Than Its Brain",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1933,7 +1933,7 @@
    "id": "096-dragonfly-hunters",
    "title": "Dragonflies Catch Almost Every Prey They Chase",
    "category": "Wildlife and Animals",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1943,7 +1943,7 @@
    "id": "c053-hair-nail-growth",
    "title": "Your Fingernails Grow About Twice as Fast as Your Toenails",
    "category": "Human Body",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
@@ -1954,7 +1954,7 @@
    "id": "d17-3-teaser-scientific-mysteries",
    "title": "Unsolved | Documentary Teaser",
    "category": "Strange Science Facts",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "doc": "17-scientific-mysteries",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1965,7 +1965,7 @@
    "id": "c054-earth-closest-in-january",
    "title": "Earth Is Closest to the Sun in January",
    "category": "Space and Astronomy",
-   "status": "Script Ready",
+   "status": "Ready to Publish",
    "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -2238,43 +2238,43 @@
   "stages": {
    "short": {
     "script ready": 90,
-    "video produced": 62,
-    "passed review": 62,
-    "scheduled": 62,
+    "video produced": 78,
+    "passed review": 78,
+    "scheduled": 78,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 28
+    "to prepare": 12
    },
    "creative": {
     "script ready": 60,
-    "video produced": 42,
-    "passed review": 42,
-    "scheduled": 42,
+    "video produced": 54,
+    "passed review": 54,
+    "scheduled": 54,
     "published": 0,
     "planned only": 0,
     "missing": 0,
-    "to prepare": 18
+    "to prepare": 6
    },
    "documentary": {
     "script ready": 15,
-    "video produced": 10,
-    "passed review": 10,
-    "scheduled": 10,
+    "video produced": 12,
+    "passed review": 12,
+    "scheduled": 12,
+    "published": 0,
+    "planned only": 0,
+    "missing": 0,
+    "to prepare": 3
+   },
+   "doc-short": {
+    "script ready": 46,
+    "video produced": 41,
+    "passed review": 41,
+    "scheduled": 41,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 5
-   },
-   "doc-short": {
-    "script ready": 46,
-    "video produced": 32,
-    "passed review": 32,
-    "scheduled": 32,
-    "published": 0,
-    "planned only": 0,
-    "missing": 0,
-    "to prepare": 14
    }
   },
   "slots": {
@@ -2284,14 +2284,14 @@
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 42,
-   "creative: Script Ready": 18,
-   "doc-short: Ready to Publish": 32,
-   "doc-short: Script Ready": 14,
-   "documentary: Ready to Publish": 10,
-   "documentary: Script Ready": 5,
-   "short: Ready to Publish": 62,
-   "short: Script Ready": 28
+   "creative: Ready to Publish": 54,
+   "creative: Script Ready": 6,
+   "doc-short: Ready to Publish": 41,
+   "doc-short: Script Ready": 5,
+   "documentary: Ready to Publish": 12,
+   "documentary: Script Ready": 3,
+   "short: Ready to Publish": 78,
+   "short: Script Ready": 12
   },
   "short_scripts_in_stock": 153,
   "documentary_scripts_in_stock": 15,
@@ -2323,35 +2323,19 @@
    "doc-short": 45
   },
   "done": {
-   "short": 64,
-   "creative": 42,
-   "documentary": 10,
-   "doc-short": 31
+   "short": 80,
+   "creative": 54,
+   "documentary": 12,
+   "doc-short": 40
   },
   "remaining": {
-   "short": 26,
-   "creative": 18,
-   "documentary": 5,
-   "doc-short": 14
+   "short": 10,
+   "creative": 6,
+   "documentary": 3,
+   "doc-short": 5
   },
   "not_ready": {
    "short": [
-    "081-orca-dialects",
-    "082-turtle-magnetic-map",
-    "083-arctic-tern-migration",
-    "084-humpback-bubble-net",
-    "085-europa-ocean",
-    "086-birds-are-dinosaurs",
-    "087-aurora-colours",
-    "088-glowing-waves",
-    "089-sahara-feeds-amazon",
-    "090-archerfish-spit",
-    "091-camel-hump-fat",
-    "092-sea-otter-fur",
-    "093-owl-silent-flight",
-    "094-penguin-pebbles",
-    "095-ostrich-eye-brain",
-    "096-dragonfly-hunters",
     "097-woodpecker-tongue",
     "098-lightning-every-second",
     "099-jellyfish-older-dinosaurs",
@@ -2364,18 +2348,6 @@
     "106-why-we-yawn"
    ],
    "creative": [
-    "c043-why-ice-floats",
-    "c044-flying-on-titan",
-    "c045-moon-one-face",
-    "c046-sun-energy-journey",
-    "c047-dog-nose",
-    "c048-distance-to-horizon",
-    "c049-onions-tears",
-    "c050-rainbows-are-circles",
-    "c051-bay-of-fundy-tides",
-    "c052-asteroid-belt-empty",
-    "c053-hair-nail-growth",
-    "c054-earth-closest-in-january",
     "c055-snowflake-six-sides",
     "c056-fastest-glacier",
     "c057-galactic-year",
@@ -2385,21 +2357,10 @@
    ],
    "documentary": [
     "13-the-moon",
-    "16-strange-science",
-    "17-scientific-mysteries",
     "18-scientific-discoveries",
     "19-rainforests-wildest-jungles"
    ],
    "doc-short": [
-    "d14-1-moment-dinosaurs-what-fossils-reveal",
-    "d14-2-fact-dinosaurs-what-fossils-reveal",
-    "d14-3-teaser-dinosaurs-what-fossils-reveal",
-    "d16-1-moment-strange-science",
-    "d16-2-fact-strange-science",
-    "d16-3-teaser-strange-science",
-    "d17-1-moment-scientific-mysteries",
-    "d17-2-fact-scientific-mysteries",
-    "d17-3-teaser-scientific-mysteries",
     "d18-1-moment-scientific-discoveries",
     "d18-2-fact-scientific-discoveries",
     "d18-3-teaser-scientific-discoveries",

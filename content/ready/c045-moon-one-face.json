@@ -1,0 +1,17 @@
+{
+ "id": "c045-moon-one-face",
+ "kind": "creative",
+ "asset": "c045-moon-one-face.tar",
+ "sha256": "3577488b0c75f2329df5ce45df1aa6e029f3c0924b73c6be24f924e2f0d3d839",
+ "bytes": 3553280,
+ "video_key": "345a42f1d87b232ac4c3",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:39:09Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "whiteboard"
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "095-ostrich-eye-brain",
+ "kind": "short",
+ "asset": "095-ostrich-eye-brain.tar",
+ "sha256": "f7c6fe4d078abe96653e343ed75444ad1497b833d18bacf80b4bb1df79c9b031",
+ "bytes": 33413120,
+ "video_key": "f40de0ee2b547b0e9783",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:18:33Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

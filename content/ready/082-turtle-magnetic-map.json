@@ -1,0 +1,19 @@
+{
+ "id": "082-turtle-magnetic-map",
+ "kind": "short",
+ "asset": "082-turtle-magnetic-map.tar",
+ "sha256": "87c125923aa8385a94a328c76b80314f00938f8cc74719f21348402807d53cde",
+ "bytes": 32962560,
+ "video_key": "cd168b3d60f6faf999cd",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:36:39Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

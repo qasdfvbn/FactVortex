@@ -1,0 +1,19 @@
+{
+ "id": "092-sea-otter-fur",
+ "kind": "short",
+ "asset": "092-sea-otter-fur.tar",
+ "sha256": "0429a8d4ddf64ae2f9554fa0b46bad06efe08700e85b506471b008942b4ee52e",
+ "bytes": 23685120,
+ "video_key": "07512a712432834a70bd",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:06:04Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 13,
+  "video_shots": 5,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

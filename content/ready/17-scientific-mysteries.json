@@ -1,0 +1,15 @@
+{
+ "id": "17-scientific-mysteries",
+ "kind": "documentary",
+ "asset": "17-scientific-mysteries.tar",
+ "sha256": "81dee7b86df136e1585e7aabcc4e88ffcdc7f457f1bfb453e51b9ca1b38c16dd",
+ "bytes": 454830080,
+ "video_key": "490bedcf99d42210d987",
+ "qc": "PASS",
+ "rendered": "2026-12-14T03:26:49Z",
+ "run": "49192110321",
+ "checks": {
+  "documentary_qc": "QC PASS, 539s, natural voice"
+ },
+ "artifact": true
+}

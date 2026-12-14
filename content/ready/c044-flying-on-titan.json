@@ -1,0 +1,17 @@
+{
+ "id": "c044-flying-on-titan",
+ "kind": "creative",
+ "asset": "c044-flying-on-titan.tar",
+ "sha256": "8d72aa4255f6fc8d17f265404c644ea0efbd9f98c0031fe1d0ef35c4c10466f2",
+ "bytes": 6799360,
+ "video_key": "78cd14957a071b7dfae2",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:34:44Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "radar"
+ },
+ "artifact": true
+}

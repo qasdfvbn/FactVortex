@@ -1,0 +1,19 @@
+{
+ "id": "089-sahara-feeds-amazon",
+ "kind": "short",
+ "asset": "089-sahara-feeds-amazon.tar",
+ "sha256": "1cb118a3282090aabece2c48a98f48c12d82ca071285639e730774754047479c",
+ "bytes": 48496640,
+ "video_key": "10c14e4b2e0eb1c2eefb",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:58:15Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

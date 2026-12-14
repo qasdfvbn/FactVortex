@@ -1,0 +1,17 @@
+{
+ "id": "c048-distance-to-horizon",
+ "kind": "creative",
+ "asset": "c048-distance-to-horizon.tar",
+ "sha256": "0d11a260b77c90db0a3efbb5973cc15cf10d490eccd49bfd8660eaaebbc67f88",
+ "bytes": 7116800,
+ "video_key": "e3a8f2df3f9eca3a9711",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:49:32Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "radar"
+ },
+ "artifact": true
+}

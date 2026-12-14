@@ -1,0 +1,17 @@
+{
+ "id": "c051-bay-of-fundy-tides",
+ "kind": "creative",
+ "asset": "c051-bay-of-fundy-tides.tar",
+ "sha256": "821312ed9b9d0dd52bde93412048c9021134f7305b41a8924f1e71bf3219b92f",
+ "bytes": 7024640,
+ "video_key": "24605cf4573586078e5c",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:08:05Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "chalkboard"
+ },
+ "artifact": true
+}

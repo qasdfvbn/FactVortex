@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-14T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-14T03:54Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -8,25 +8,25 @@
 
 | النوع | المطلوب | جاهز فعلاً (ملف نهائي محفوظ اجتاز الفحص، أو منشور) | المتبقي |
 |---|---|---|---|
-| شورت | 90 | 64 | 26 |
-| شورت إبداعي | 60 | 42 | 18 |
-| وثائقي | 15 | 10 | 5 |
-| مقتطف وثائقي | 45 | 31 | 14 |
+| شورت | 90 | 80 | 10 |
+| شورت إبداعي | 60 | 54 | 6 |
+| وثائقي | 15 | 12 | 3 |
+| مقتطف وثائقي | 45 | 40 | 5 |
 
 التجهيز يكتمل عند وجود الملف النهائي لكل قطعة؛ النشر يبقى موزعاً على الجدول.
 
 ## أعطال تحتاج انتباهاً
 
-- تجهيز 13-the-moon: فشل 1 مرة، آخرها 2026-12-14T01:29Z — سيعاد تجهيزه. السبب: [prerender] 13-the-moon: not stored (QC report is not PASS)
+- تجهيز 13-the-moon: فشل 2 مرة، آخرها 2026-12-14T03:54Z — سيعاد تجهيزه. السبب: [prerender] 13-the-moon: not stored (QC report is not PASS)
 - تجهيز d05-2-teaser-planets-real-footage: فشل 1 مرة، آخرها 2026-12-13T19:22Z — سيعاد تجهيزه. السبب: [prerender] d05-2-teaser-planets-real-footage: not enough accurate real footage
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 90 | 62 | 62 | 62 | 0 | 0 | 28 |
-| شورت إبداعي | 60 | 42 | 42 | 42 | 0 | 0 | 18 |
-| وثائقي | 15 | 10 | 10 | 10 | 0 | 0 | 5 |
-| مقتطف وثائقي | 46 | 32 | 32 | 32 | 0 | 0 | 14 |
-| **المجموع** | 211 | 146 | 146 | 146 | 0 | 0 | 65 |
+| شورت | 90 | 78 | 78 | 78 | 0 | 0 | 12 |
+| شورت إبداعي | 60 | 54 | 54 | 54 | 0 | 0 | 6 |
+| وثائقي | 15 | 12 | 12 | 12 | 0 | 0 | 3 |
+| مقتطف وثائقي | 46 | 41 | 41 | 41 | 0 | 0 | 5 |
+| **المجموع** | 211 | 185 | 185 | 185 | 0 | 0 | 26 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
@@ -179,45 +179,45 @@
 | الأحد 03/01 18:40 | 03/01 15:40 | شورت | 079-shorter-days | Days Used to Be Shorter | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/079-shorter-days.tar (sha256 8b4ebf8e89) | — |
 | الاثنين 04/01 03:10 | 04/01 00:10 | وثائقي | 15-human-body-incredible-machine | The Human Body: The Incredible Machine Inside You | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/15-human-body-incredible-machine.tar (sha256 58cc7d29a0) | — |
 | الاثنين 04/01 03:40 | 04/01 00:40 | شورت | 080-hippo-sunscreen | Hippos Make Their Own Sunscreen | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/080-hippo-sunscreen.tar (sha256 0002b8c064) | — |
-| الاثنين 04/01 05:40 | 04/01 02:40 | شورت | 081-orca-dialects | Orca Families Speak Their Own Dialects | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 04/01 07:40 | 04/01 04:40 | شورت إبداعي | c043-why-ice-floats | Ice Floats Because Water Expands When It Freezes | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 04/01 09:10 | 04/01 06:10 | مقتطف وثائقي | d14-1-moment-dinosaurs-what-fossils-reveal | Not Every Dinosaur Was Huge | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 04/01 15:40 | 04/01 12:40 | شورت إبداعي | c044-flying-on-titan | On Saturn's Moon Titan, You Could Fly by Flapping Wings | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 04/01 18:40 | 04/01 15:40 | شورت | 082-turtle-magnetic-map | Sea Turtles Navigate With Earth's Magnetic Field | نص جاهز (لا ملف بعد) | — | — |
-| الاثنين 04/01 21:10 | 04/01 18:10 | مقتطف وثائقي | d14-2-fact-dinosaurs-what-fossils-reveal | Since Then, Feathers Have Been Found on Many Kinds of Dinosaurs | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 05/01 03:40 | 05/01 00:40 | شورت | 083-arctic-tern-migration | The Bird That Flies to the Moon and Back | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 05/01 05:40 | 05/01 02:40 | شورت | 084-humpback-bubble-net | Humpback Whales Hunt With Nets Made of Bubbles | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 05/01 07:40 | 05/01 04:40 | شورت إبداعي | c045-moon-one-face | We Only Ever See One Side of the Moon | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 05/01 14:25 | 05/01 11:25 | مقتطف وثائقي | d14-3-teaser-dinosaurs-what-fossils-reveal | Dinosaurs / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 05/01 15:40 | 05/01 12:40 | شورت إبداعي | c046-sun-energy-journey | Energy From the Sun's Core Takes Thousands of Years to Escape | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 05/01 18:40 | 05/01 15:40 | شورت | 085-europa-ocean | This Moon May Hold More Water Than Earth | نص جاهز (لا ملف بعد) | — | — |
-| الثلاثاء 05/01 23:10 | 05/01 20:10 | وثائقي | 16-strange-science | Strange Science: Nature's Weirdest Phenomena Explained | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 06/01 03:40 | 06/01 00:40 | شورت | 086-birds-are-dinosaurs | Birds Are Living Dinosaurs | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 06/01 05:40 | 06/01 02:40 | شورت | 087-aurora-colours | Why Auroras Glow Green and Red | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 06/01 07:40 | 06/01 04:40 | شورت إبداعي | c047-dog-nose | A Dog's Nose Has Up to 300 Million Scent Receptors | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 06/01 08:55 | 06/01 05:55 | مقتطف وثائقي | d16-1-moment-strange-science | Soil Bacteria Make the Smell of Rain on Purpose | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 06/01 15:40 | 06/01 12:40 | شورت إبداعي | c048-distance-to-horizon | The Horizon Is Less Than 5 Kilometres Away | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 06/01 17:10 | 06/01 14:10 | مقتطف وثائقي | d16-2-fact-strange-science | Hair Ice Puzzled Scientists for a Century | نص جاهز (لا ملف بعد) | — | — |
-| الأربعاء 06/01 18:40 | 06/01 15:40 | شورت | 088-glowing-waves | Why Some Beaches Glow Blue at Night | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 07/01 03:40 | 07/01 00:40 | شورت | 089-sahara-feeds-amazon | The Sahara Desert Fertilises the Amazon | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 07/01 05:40 | 07/01 02:40 | شورت | 090-archerfish-spit | The Fish That Shoots Insects Out of the Air | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 07/01 07:40 | 07/01 04:40 | شورت إبداعي | c049-onions-tears | Onions Make You Cry With a Chemical Defence | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 07/01 11:10 | 07/01 08:10 | مقتطف وثائقي | d16-3-teaser-strange-science | Strange Science / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 07/01 15:40 | 07/01 12:40 | شورت إبداعي | c050-rainbows-are-circles | Every Rainbow Is Actually a Circle | نص جاهز (لا ملف بعد) | — | — |
-| الخميس 07/01 18:40 | 07/01 15:40 | شورت | 091-camel-hump-fat | A Camel's Hump Is Full of Fat, Not Water | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 03:10 | 08/01 00:10 | وثائقي | 17-scientific-mysteries | Unsolved: The Biggest Mysteries Science Still Can't Explain | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 03:40 | 08/01 00:40 | شورت | 092-sea-otter-fur | Sea Otters Have the Densest Fur of Any Animal | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 05:40 | 08/01 02:40 | شورت | 093-owl-silent-flight | How Owls Fly in Total Silence | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 07:40 | 08/01 04:40 | شورت إبداعي | c051-bay-of-fundy-tides | Tides in Canada's Bay of Fundy Rise Up to 16 Metres | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 09:10 | 08/01 06:10 | مقتطف وثائقي | d17-1-moment-scientific-mysteries | The Brain Clears Away Waste Much Faster During Sleep than When Awake | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 15:40 | 08/01 12:40 | شورت إبداعي | c052-asteroid-belt-empty | The Asteroid Belt Is Mostly Empty Space | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 18:40 | 08/01 15:40 | شورت | 094-penguin-pebbles | Some Penguins Propose With Pebbles | نص جاهز (لا ملف بعد) | — | — |
-| الجمعة 08/01 21:10 | 08/01 18:10 | مقتطف وثائقي | d17-2-fact-scientific-mysteries | Many Scientists Doubted That Ball Lightning Was Real | نص جاهز (لا ملف بعد) | — | — |
-| السبت 09/01 03:40 | 09/01 00:40 | شورت | 095-ostrich-eye-brain | An Ostrich's Eye Is Bigger Than Its Brain | نص جاهز (لا ملف بعد) | — | — |
-| السبت 09/01 05:40 | 09/01 02:40 | شورت | 096-dragonfly-hunters | Dragonflies Catch Almost Every Prey They Chase | نص جاهز (لا ملف بعد) | — | — |
-| السبت 09/01 07:40 | 09/01 04:40 | شورت إبداعي | c053-hair-nail-growth | Your Fingernails Grow About Twice as Fast as Your Toenails | نص جاهز (لا ملف بعد) | — | — |
-| السبت 09/01 14:25 | 09/01 11:25 | مقتطف وثائقي | d17-3-teaser-scientific-mysteries | Unsolved / Documentary Teaser | نص جاهز (لا ملف بعد) | — | — |
-| السبت 09/01 15:40 | 09/01 12:40 | شورت إبداعي | c054-earth-closest-in-january | Earth Is Closest to the Sun in January | نص جاهز (لا ملف بعد) | — | — |
+| الاثنين 04/01 05:40 | 04/01 02:40 | شورت | 081-orca-dialects | Orca Families Speak Their Own Dialects | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/081-orca-dialects.tar (sha256 6445c71c09) | — |
+| الاثنين 04/01 07:40 | 04/01 04:40 | شورت إبداعي | c043-why-ice-floats | Ice Floats Because Water Expands When It Freezes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c043-why-ice-floats.tar (sha256 264fd4b389) | — |
+| الاثنين 04/01 09:10 | 04/01 06:10 | مقتطف وثائقي | d14-1-moment-dinosaurs-what-fossils-reveal | Not Every Dinosaur Was Huge | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d14-1-moment-dinosaurs-what-fossils-reveal.tar (sha256 e45be64138) | — |
+| الاثنين 04/01 15:40 | 04/01 12:40 | شورت إبداعي | c044-flying-on-titan | On Saturn's Moon Titan, You Could Fly by Flapping Wings | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c044-flying-on-titan.tar (sha256 8d72aa4255) | — |
+| الاثنين 04/01 18:40 | 04/01 15:40 | شورت | 082-turtle-magnetic-map | Sea Turtles Navigate With Earth's Magnetic Field | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/082-turtle-magnetic-map.tar (sha256 87c125923a) | — |
+| الاثنين 04/01 21:10 | 04/01 18:10 | مقتطف وثائقي | d14-2-fact-dinosaurs-what-fossils-reveal | Since Then, Feathers Have Been Found on Many Kinds of Dinosaurs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d14-2-fact-dinosaurs-what-fossils-reveal.tar (sha256 d04643395a) | — |
+| الثلاثاء 05/01 03:40 | 05/01 00:40 | شورت | 083-arctic-tern-migration | The Bird That Flies to the Moon and Back | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/083-arctic-tern-migration.tar (sha256 5bc48d0ca5) | — |
+| الثلاثاء 05/01 05:40 | 05/01 02:40 | شورت | 084-humpback-bubble-net | Humpback Whales Hunt With Nets Made of Bubbles | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/084-humpback-bubble-net.tar (sha256 3114d99ebc) | — |
+| الثلاثاء 05/01 07:40 | 05/01 04:40 | شورت إبداعي | c045-moon-one-face | We Only Ever See One Side of the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c045-moon-one-face.tar (sha256 3577488b0c) | — |
+| الثلاثاء 05/01 14:25 | 05/01 11:25 | مقتطف وثائقي | d14-3-teaser-dinosaurs-what-fossils-reveal | Dinosaurs / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d14-3-teaser-dinosaurs-what-fossils-reveal.tar (sha256 026a8ecb9c) | — |
+| الثلاثاء 05/01 15:40 | 05/01 12:40 | شورت إبداعي | c046-sun-energy-journey | Energy From the Sun's Core Takes Thousands of Years to Escape | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c046-sun-energy-journey.tar (sha256 8cd0854079) | — |
+| الثلاثاء 05/01 18:40 | 05/01 15:40 | شورت | 085-europa-ocean | This Moon May Hold More Water Than Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/085-europa-ocean.tar (sha256 9eff78b2f7) | — |
+| الثلاثاء 05/01 23:10 | 05/01 20:10 | وثائقي | 16-strange-science | Strange Science: Nature's Weirdest Phenomena Explained | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/16-strange-science.tar (sha256 acf7ef3de1) | — |
+| الأربعاء 06/01 03:40 | 06/01 00:40 | شورت | 086-birds-are-dinosaurs | Birds Are Living Dinosaurs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/086-birds-are-dinosaurs.tar (sha256 865576d344) | — |
+| الأربعاء 06/01 05:40 | 06/01 02:40 | شورت | 087-aurora-colours | Why Auroras Glow Green and Red | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/087-aurora-colours.tar (sha256 9bfa84e6a1) | — |
+| الأربعاء 06/01 07:40 | 06/01 04:40 | شورت إبداعي | c047-dog-nose | A Dog's Nose Has Up to 300 Million Scent Receptors | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c047-dog-nose.tar (sha256 c469a14580) | — |
+| الأربعاء 06/01 08:55 | 06/01 05:55 | مقتطف وثائقي | d16-1-moment-strange-science | Soil Bacteria Make the Smell of Rain on Purpose | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d16-1-moment-strange-science.tar (sha256 c1367d15f0) | — |
+| الأربعاء 06/01 15:40 | 06/01 12:40 | شورت إبداعي | c048-distance-to-horizon | The Horizon Is Less Than 5 Kilometres Away | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c048-distance-to-horizon.tar (sha256 0d11a260b7) | — |
+| الأربعاء 06/01 17:10 | 06/01 14:10 | مقتطف وثائقي | d16-2-fact-strange-science | Hair Ice Puzzled Scientists for a Century | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d16-2-fact-strange-science.tar (sha256 e701d10f18) | — |
+| الأربعاء 06/01 18:40 | 06/01 15:40 | شورت | 088-glowing-waves | Why Some Beaches Glow Blue at Night | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/088-glowing-waves.tar (sha256 1939c38f7a) | — |
+| الخميس 07/01 03:40 | 07/01 00:40 | شورت | 089-sahara-feeds-amazon | The Sahara Desert Fertilises the Amazon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/089-sahara-feeds-amazon.tar (sha256 1cb118a328) | — |
+| الخميس 07/01 05:40 | 07/01 02:40 | شورت | 090-archerfish-spit | The Fish That Shoots Insects Out of the Air | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/090-archerfish-spit.tar (sha256 198b943b4f) | — |
+| الخميس 07/01 07:40 | 07/01 04:40 | شورت إبداعي | c049-onions-tears | Onions Make You Cry With a Chemical Defence | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c049-onions-tears.tar (sha256 1173d0d61b) | — |
+| الخميس 07/01 11:10 | 07/01 08:10 | مقتطف وثائقي | d16-3-teaser-strange-science | Strange Science / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d16-3-teaser-strange-science.tar (sha256 5eb7116fd0) | — |
+| الخميس 07/01 15:40 | 07/01 12:40 | شورت إبداعي | c050-rainbows-are-circles | Every Rainbow Is Actually a Circle | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c050-rainbows-are-circles.tar (sha256 2369490789) | — |
+| الخميس 07/01 18:40 | 07/01 15:40 | شورت | 091-camel-hump-fat | A Camel's Hump Is Full of Fat, Not Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/091-camel-hump-fat.tar (sha256 c9c72339bd) | — |
+| الجمعة 08/01 03:10 | 08/01 00:10 | وثائقي | 17-scientific-mysteries | Unsolved: The Biggest Mysteries Science Still Can't Explain | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/17-scientific-mysteries.tar (sha256 81dee7b86d) | — |
+| الجمعة 08/01 03:40 | 08/01 00:40 | شورت | 092-sea-otter-fur | Sea Otters Have the Densest Fur of Any Animal | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/092-sea-otter-fur.tar (sha256 0429a8d4dd) | — |
+| الجمعة 08/01 05:40 | 08/01 02:40 | شورت | 093-owl-silent-flight | How Owls Fly in Total Silence | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/093-owl-silent-flight.tar (sha256 152391b3a3) | — |
+| الجمعة 08/01 07:40 | 08/01 04:40 | شورت إبداعي | c051-bay-of-fundy-tides | Tides in Canada's Bay of Fundy Rise Up to 16 Metres | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c051-bay-of-fundy-tides.tar (sha256 821312ed9b) | — |
+| الجمعة 08/01 09:10 | 08/01 06:10 | مقتطف وثائقي | d17-1-moment-scientific-mysteries | The Brain Clears Away Waste Much Faster During Sleep than When Awake | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d17-1-moment-scientific-mysteries.tar (sha256 51f547c513) | — |
+| الجمعة 08/01 15:40 | 08/01 12:40 | شورت إبداعي | c052-asteroid-belt-empty | The Asteroid Belt Is Mostly Empty Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c052-asteroid-belt-empty.tar (sha256 96ce81540a) | — |
+| الجمعة 08/01 18:40 | 08/01 15:40 | شورت | 094-penguin-pebbles | Some Penguins Propose With Pebbles | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/094-penguin-pebbles.tar (sha256 6687732bd9) | — |
+| الجمعة 08/01 21:10 | 08/01 18:10 | مقتطف وثائقي | d17-2-fact-scientific-mysteries | Many Scientists Doubted That Ball Lightning Was Real | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d17-2-fact-scientific-mysteries.tar (sha256 8be7c3ce23) | — |
+| السبت 09/01 03:40 | 09/01 00:40 | شورت | 095-ostrich-eye-brain | An Ostrich's Eye Is Bigger Than Its Brain | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/095-ostrich-eye-brain.tar (sha256 f7c6fe4d07) | — |
+| السبت 09/01 05:40 | 09/01 02:40 | شورت | 096-dragonfly-hunters | Dragonflies Catch Almost Every Prey They Chase | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/096-dragonfly-hunters.tar (sha256 6830627510) | — |
+| السبت 09/01 07:40 | 09/01 04:40 | شورت إبداعي | c053-hair-nail-growth | Your Fingernails Grow About Twice as Fast as Your Toenails | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c053-hair-nail-growth.tar (sha256 18ff6c8755) | — |
+| السبت 09/01 14:25 | 09/01 11:25 | مقتطف وثائقي | d17-3-teaser-scientific-mysteries | Unsolved / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d17-3-teaser-scientific-mysteries.tar (sha256 7a83a87e2e) | — |
+| السبت 09/01 15:40 | 09/01 12:40 | شورت إبداعي | c054-earth-closest-in-january | Earth Is Closest to the Sun in January | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c054-earth-closest-in-january.tar (sha256 ac1c2416f1) | — |
 | السبت 09/01 18:40 | 09/01 15:40 | شورت | 097-woodpecker-tongue | A Woodpecker's Tongue Wraps Around Its Skull | نص جاهز (لا ملف بعد) | — | — |
 | السبت 09/01 23:10 | 09/01 20:10 | وثائقي | 18-scientific-discoveries | Eureka: Discoveries That Changed How We See the Universe | نص جاهز (لا ملف بعد) | — | — |
 | الأحد 10/01 03:40 | 10/01 00:40 | شورت | 098-lightning-every-second | Lightning Flashes About 44 Times Every Second | نص جاهز (لا ملف بعد) | — | — |

@@ -1,0 +1,17 @@
+{
+ "id": "c053-hair-nail-growth",
+ "kind": "creative",
+ "asset": "c053-hair-nail-growth.tar",
+ "sha256": "18ff6c8755a9a227eff2e2eb96300be162499ccd68226b0dd560d7f83ae5ffac",
+ "bytes": 6461440,
+ "video_key": "f3c24c317b67ecbbbb2f",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:20:10Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

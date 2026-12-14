@@ -1,0 +1,19 @@
+{
+ "id": "088-glowing-waves",
+ "kind": "short",
+ "asset": "088-glowing-waves.tar",
+ "sha256": "1939c38f7af8c5e200d571d23f61311b8ba948ad65daef6f26e77e9daa256392",
+ "bytes": 19077120,
+ "video_key": "325e0473f758de4cc17d",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:54:21Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 6,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

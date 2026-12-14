@@ -1,0 +1,20 @@
+{
+ "id": "d16-3-teaser-strange-science",
+ "kind": "doc-short",
+ "asset": "d16-3-teaser-strange-science.tar",
+ "sha256": "5eb7116fd09c4d957100c8d7e7f6b7b03cb227d82c3a5e76ebb4896d100d9ebb",
+ "bytes": 29184000,
+ "video_key": "4846622c730115da9b06",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:59:44Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

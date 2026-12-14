@@ -1,0 +1,15 @@
+{
+ "id": "16-strange-science",
+ "kind": "documentary",
+ "asset": "16-strange-science.tar",
+ "sha256": "acf7ef3de1e15f9583a69240d21311e31ae9580d6040cb236270b77a7db41821",
+ "bytes": 530892800,
+ "video_key": "0e88bd9ddcb8b16f6b40",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:45:41Z",
+ "run": "49192110321",
+ "checks": {
+  "documentary_qc": "QC PASS, 547s, natural voice"
+ },
+ "artifact": true
+}

@@ -1,0 +1,20 @@
+{
+ "id": "d16-1-moment-strange-science",
+ "kind": "doc-short",
+ "asset": "d16-1-moment-strange-science.tar",
+ "sha256": "c1367d15f09b0b6ac9e168e1009a729400e1e9f1f688b4f046a2bbd820b9f5de",
+ "bytes": 24903680,
+ "video_key": "baac8b3b7656eb269aa9",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:52:07Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}

@@ -1,0 +1,20 @@
+{
+ "id": "d17-2-fact-scientific-mysteries",
+ "kind": "doc-short",
+ "asset": "d17-2-fact-scientific-mysteries.tar",
+ "sha256": "8be7c3ce23ecf9a9f5aba1504bf9d60ef3b7c1d92b33eb4e647dfa3eded7aea9",
+ "bytes": 15605760,
+ "video_key": "84e2a006d048e0230b22",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:17:31Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

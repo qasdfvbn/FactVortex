@@ -1,0 +1,20 @@
+{
+ "id": "d14-2-fact-dinosaurs-what-fossils-reveal",
+ "kind": "doc-short",
+ "asset": "d14-2-fact-dinosaurs-what-fossils-reveal.tar",
+ "sha256": "d04643395a66eca37d55eb36098b72e659dd093bffc885ae2931bfb28e0839cd",
+ "bytes": 31283200,
+ "video_key": "f943a1f62322b78906fc",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:39:34Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,20 @@
+{
+ "id": "d17-3-teaser-scientific-mysteries",
+ "kind": "doc-short",
+ "asset": "d17-3-teaser-scientific-mysteries.tar",
+ "sha256": "7a83a87e2e6910f510a8db6c472c4911688b64a4b758d9aea02614edfa12cdf5",
+ "bytes": 24053760,
+ "video_key": "68e8befff165453432d3",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:31:17Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

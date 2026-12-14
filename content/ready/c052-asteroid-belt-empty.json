@@ -1,0 +1,17 @@
+{
+ "id": "c052-asteroid-belt-empty",
+ "kind": "creative",
+ "asset": "c052-asteroid-belt-empty.tar",
+ "sha256": "96ce81540a03edc3a3e4d78dd1c4be94f14b3a82d078d20181573045937c689a",
+ "bytes": 7690240,
+ "video_key": "59ffd393283e9fbe826f",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:09:48Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "radar"
+ },
+ "artifact": true
+}

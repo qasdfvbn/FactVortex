@@ -1,0 +1,17 @@
+{
+ "id": "c050-rainbows-are-circles",
+ "kind": "creative",
+ "asset": "c050-rainbows-are-circles.tar",
+ "sha256": "23694907894f748dfdeebf0da05cfa338f37be164c2d104f0de69be2f881b8cd",
+ "bytes": 4116480,
+ "video_key": "55f572a6455443dfc79e",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:59:18Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "whiteboard"
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "096-dragonfly-hunters",
+ "kind": "short",
+ "asset": "096-dragonfly-hunters.tar",
+ "sha256": "6830627510a7049449aec4f4ee5e93cd97ce868526f85b5f777ce57f30cb624d",
+ "bytes": 18493440,
+ "video_key": "11f0a5d0cc32e2b373a1",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:20:58Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

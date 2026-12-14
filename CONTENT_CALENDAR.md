@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-14T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-14T03:54Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,23 +11,23 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 42 |
-| creative | Script Ready | 18 |
-| doc-short | Ready to Publish | 32 |
-| doc-short | Script Ready | 14 |
-| documentary | Ready to Publish | 10 |
-| documentary | Script Ready | 5 |
-| short | Ready to Publish | 62 |
-| short | Script Ready | 28 |
+| creative | Ready to Publish | 54 |
+| creative | Script Ready | 6 |
+| doc-short | Ready to Publish | 41 |
+| doc-short | Script Ready | 5 |
+| documentary | Ready to Publish | 12 |
+| documentary | Script Ready | 3 |
+| short | Ready to Publish | 78 |
+| short | Script Ready | 12 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 90 | 62 | 62 | 62 | 0 | 0 | 0 | 28 |
-| creative | 60 | 42 | 42 | 42 | 0 | 0 | 0 | 18 |
-| documentary | 15 | 10 | 10 | 10 | 0 | 0 | 0 | 5 |
-| doc-short | 46 | 32 | 32 | 32 | 0 | 0 | 0 | 14 |
+| short | 90 | 78 | 78 | 78 | 0 | 0 | 0 | 12 |
+| creative | 60 | 54 | 54 | 54 | 0 | 0 | 0 | 6 |
+| documentary | 15 | 12 | 12 | 12 | 0 | 0 | 0 | 3 |
+| doc-short | 46 | 41 | 41 | 41 | 0 | 0 | 0 | 5 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -204,45 +204,45 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 03 Jan | 18:40 | 15:40 | Short | Days Used to Be Shorter | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 03:10 | 00:10 | **Documentary** | The Human Body: The Incredible Machine Inside You | Ready to Publish | YouTube |
 | Mon 04 Jan | 03:40 | 00:40 | Short | Hippos Make Their Own Sunscreen | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 05:40 | 02:40 | Short | Orca Families Speak Their Own Dialects | Script Ready | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 07:40 | 04:40 | Creative Short | Ice Floats Because Water Expands When It Freezes | Script Ready | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 09:10 | 06:10 | Doc Short | Not Every Dinosaur Was Huge (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 15:40 | 12:40 | Creative Short | On Saturn's Moon Titan, You Could Fly by Flapping Wings | Script Ready | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 18:40 | 15:40 | Short | Sea Turtles Navigate With Earth's Magnetic Field | Script Ready | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 21:10 | 18:10 | Doc Short | Since Then, Feathers Have Been Found on Many Kinds of Dinosaurs (fact) | Script Ready | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 03:40 | 00:40 | Short | The Bird That Flies to the Moon and Back | Script Ready | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 05:40 | 02:40 | Short | Humpback Whales Hunt With Nets Made of Bubbles | Script Ready | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 07:40 | 04:40 | Creative Short | We Only Ever See One Side of the Moon | Script Ready | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 14:25 | 11:25 | Doc Short | Dinosaurs – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 15:40 | 12:40 | Creative Short | Energy From the Sun's Core Takes Thousands of Years to Escape | Script Ready | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 18:40 | 15:40 | Short | This Moon May Hold More Water Than Earth | Script Ready | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 23:10 | 20:10 | **Documentary** | Strange Science: Nature's Weirdest Phenomena Explained | Script Ready | YouTube |
-| Wed 06 Jan | 03:40 | 00:40 | Short | Birds Are Living Dinosaurs | Script Ready | YouTube, Instagram, Facebook |
-| Wed 06 Jan | 05:40 | 02:40 | Short | Why Auroras Glow Green and Red | Script Ready | YouTube, Instagram, Facebook |
-| Wed 06 Jan | 07:40 | 04:40 | Creative Short | A Dog's Nose Has Up to 300 Million Scent Receptors | Script Ready | YouTube, Instagram, Facebook |
-| Wed 06 Jan | 08:55 | 05:55 | Doc Short | Soil Bacteria Make the Smell of Rain on Purpose (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Wed 06 Jan | 15:40 | 12:40 | Creative Short | The Horizon Is Less Than 5 Kilometres Away | Script Ready | YouTube, Instagram, Facebook |
-| Wed 06 Jan | 17:10 | 14:10 | Doc Short | Hair Ice Puzzled Scientists for a Century (fact) | Script Ready | YouTube, Instagram, Facebook |
-| Wed 06 Jan | 18:40 | 15:40 | Short | Why Some Beaches Glow Blue at Night | Script Ready | YouTube, Instagram, Facebook |
-| Thu 07 Jan | 03:40 | 00:40 | Short | The Sahara Desert Fertilises the Amazon | Script Ready | YouTube, Instagram, Facebook |
-| Thu 07 Jan | 05:40 | 02:40 | Short | The Fish That Shoots Insects Out of the Air | Script Ready | YouTube, Instagram, Facebook |
-| Thu 07 Jan | 07:40 | 04:40 | Creative Short | Onions Make You Cry With a Chemical Defence | Script Ready | YouTube, Instagram, Facebook |
-| Thu 07 Jan | 11:10 | 08:10 | Doc Short | Strange Science – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
-| Thu 07 Jan | 15:40 | 12:40 | Creative Short | Every Rainbow Is Actually a Circle | Script Ready | YouTube, Instagram, Facebook |
-| Thu 07 Jan | 18:40 | 15:40 | Short | A Camel's Hump Is Full of Fat, Not Water | Script Ready | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 03:10 | 00:10 | **Documentary** | Unsolved: The Biggest Mysteries Science Still Can't Explain | Script Ready | YouTube |
-| Fri 08 Jan | 03:40 | 00:40 | Short | Sea Otters Have the Densest Fur of Any Animal | Script Ready | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 05:40 | 02:40 | Short | How Owls Fly in Total Silence | Script Ready | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 07:40 | 04:40 | Creative Short | Tides in Canada's Bay of Fundy Rise Up to 16 Metres | Script Ready | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 09:10 | 06:10 | Doc Short | The Brain Clears Away Waste Much Faster During Sleep than When Awake (moment) | Script Ready | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 15:40 | 12:40 | Creative Short | The Asteroid Belt Is Mostly Empty Space | Script Ready | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 18:40 | 15:40 | Short | Some Penguins Propose With Pebbles | Script Ready | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 21:10 | 18:10 | Doc Short | Many Scientists Doubted That Ball Lightning Was Real (fact) | Script Ready | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 03:40 | 00:40 | Short | An Ostrich's Eye Is Bigger Than Its Brain | Script Ready | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 05:40 | 02:40 | Short | Dragonflies Catch Almost Every Prey They Chase | Script Ready | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 07:40 | 04:40 | Creative Short | Your Fingernails Grow About Twice as Fast as Your Toenails | Script Ready | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 14:25 | 11:25 | Doc Short | Unsolved – Documentary Teaser (teaser) | Script Ready | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 15:40 | 12:40 | Creative Short | Earth Is Closest to the Sun in January | Script Ready | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 05:40 | 02:40 | Short | Orca Families Speak Their Own Dialects | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 07:40 | 04:40 | Creative Short | Ice Floats Because Water Expands When It Freezes | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 09:10 | 06:10 | Doc Short | Not Every Dinosaur Was Huge (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 15:40 | 12:40 | Creative Short | On Saturn's Moon Titan, You Could Fly by Flapping Wings | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 18:40 | 15:40 | Short | Sea Turtles Navigate With Earth's Magnetic Field | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 04 Jan | 21:10 | 18:10 | Doc Short | Since Then, Feathers Have Been Found on Many Kinds of Dinosaurs (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 03:40 | 00:40 | Short | The Bird That Flies to the Moon and Back | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 05:40 | 02:40 | Short | Humpback Whales Hunt With Nets Made of Bubbles | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 07:40 | 04:40 | Creative Short | We Only Ever See One Side of the Moon | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 14:25 | 11:25 | Doc Short | Dinosaurs – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 15:40 | 12:40 | Creative Short | Energy From the Sun's Core Takes Thousands of Years to Escape | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 18:40 | 15:40 | Short | This Moon May Hold More Water Than Earth | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 05 Jan | 23:10 | 20:10 | **Documentary** | Strange Science: Nature's Weirdest Phenomena Explained | Ready to Publish | YouTube |
+| Wed 06 Jan | 03:40 | 00:40 | Short | Birds Are Living Dinosaurs | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 06 Jan | 05:40 | 02:40 | Short | Why Auroras Glow Green and Red | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 06 Jan | 07:40 | 04:40 | Creative Short | A Dog's Nose Has Up to 300 Million Scent Receptors | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 06 Jan | 08:55 | 05:55 | Doc Short | Soil Bacteria Make the Smell of Rain on Purpose (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 06 Jan | 15:40 | 12:40 | Creative Short | The Horizon Is Less Than 5 Kilometres Away | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 06 Jan | 17:10 | 14:10 | Doc Short | Hair Ice Puzzled Scientists for a Century (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 06 Jan | 18:40 | 15:40 | Short | Why Some Beaches Glow Blue at Night | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 07 Jan | 03:40 | 00:40 | Short | The Sahara Desert Fertilises the Amazon | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 07 Jan | 05:40 | 02:40 | Short | The Fish That Shoots Insects Out of the Air | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 07 Jan | 07:40 | 04:40 | Creative Short | Onions Make You Cry With a Chemical Defence | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 07 Jan | 11:10 | 08:10 | Doc Short | Strange Science – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 07 Jan | 15:40 | 12:40 | Creative Short | Every Rainbow Is Actually a Circle | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 07 Jan | 18:40 | 15:40 | Short | A Camel's Hump Is Full of Fat, Not Water | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 08 Jan | 03:10 | 00:10 | **Documentary** | Unsolved: The Biggest Mysteries Science Still Can't Explain | Ready to Publish | YouTube |
+| Fri 08 Jan | 03:40 | 00:40 | Short | Sea Otters Have the Densest Fur of Any Animal | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 08 Jan | 05:40 | 02:40 | Short | How Owls Fly in Total Silence | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 08 Jan | 07:40 | 04:40 | Creative Short | Tides in Canada's Bay of Fundy Rise Up to 16 Metres | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 08 Jan | 09:10 | 06:10 | Doc Short | The Brain Clears Away Waste Much Faster During Sleep than When Awake (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 08 Jan | 15:40 | 12:40 | Creative Short | The Asteroid Belt Is Mostly Empty Space | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 08 Jan | 18:40 | 15:40 | Short | Some Penguins Propose With Pebbles | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 08 Jan | 21:10 | 18:10 | Doc Short | Many Scientists Doubted That Ball Lightning Was Real (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 09 Jan | 03:40 | 00:40 | Short | An Ostrich's Eye Is Bigger Than Its Brain | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 09 Jan | 05:40 | 02:40 | Short | Dragonflies Catch Almost Every Prey They Chase | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 09 Jan | 07:40 | 04:40 | Creative Short | Your Fingernails Grow About Twice as Fast as Your Toenails | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 09 Jan | 14:25 | 11:25 | Doc Short | Unsolved – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 09 Jan | 15:40 | 12:40 | Creative Short | Earth Is Closest to the Sun in January | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 09 Jan | 18:40 | 15:40 | Short | A Woodpecker's Tongue Wraps Around Its Skull | Script Ready | YouTube, Instagram, Facebook |
 | Sat 09 Jan | 23:10 | 20:10 | **Documentary** | Eureka: Discoveries That Changed How We See the Universe | Script Ready | YouTube |
 | Sun 10 Jan | 03:40 | 00:40 | Short | Lightning Flashes About 44 Times Every Second | Script Ready | YouTube, Instagram, Facebook |

@@ -1,0 +1,17 @@
+{
+ "id": "c049-onions-tears",
+ "kind": "creative",
+ "asset": "c049-onions-tears.tar",
+ "sha256": "1173d0d61b5cfdfa5053f993f3fc8393c7911204491b92fe8d9418c8ea15aac1",
+ "bytes": 20029440,
+ "video_key": "4aafd8f31f9dafcbedd0",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:56:54Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "investigation"
+ },
+ "artifact": true
+}

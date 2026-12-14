@@ -1,0 +1,19 @@
+{
+ "id": "083-arctic-tern-migration",
+ "kind": "short",
+ "asset": "083-arctic-tern-migration.tar",
+ "sha256": "5bc48d0ca5e52d7b428bbaeedb02e5a001dfa144d68e79a79d7875f8c11034b7",
+ "bytes": 36126720,
+ "video_key": "00e718330cdacf8b9b42",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:43:42Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

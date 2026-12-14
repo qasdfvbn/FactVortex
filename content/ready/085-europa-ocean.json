@@ -1,0 +1,19 @@
+{
+ "id": "085-europa-ocean",
+ "kind": "short",
+ "asset": "085-europa-ocean.tar",
+ "sha256": "9eff78b2f7163ae20dc9cdab386c972de287420a2553058a2db9c2751048062b",
+ "bytes": 18094080,
+ "video_key": "95e8d77c50793750c907",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:53:34Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 1,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,17 @@
+{
+ "id": "c043-why-ice-floats",
+ "kind": "creative",
+ "asset": "c043-why-ice-floats.tar",
+ "sha256": "264fd4b389ba9736649c440144b51d80a0abcbb6dc289f439ed9680398e1d639",
+ "bytes": 5160960,
+ "video_key": "22231b89f08cf389e75c",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:34:12Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "cutaway"
+ },
+ "artifact": true
+}

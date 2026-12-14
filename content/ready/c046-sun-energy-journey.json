@@ -1,0 +1,17 @@
+{
+ "id": "c046-sun-energy-journey",
+ "kind": "creative",
+ "asset": "c046-sun-energy-journey.tar",
+ "sha256": "8cd0854079c7e7f7532236135164b58a9efbe83b01108fcbdae613447ddceeee",
+ "bytes": 4003840,
+ "video_key": "8ef1569c1e6915f6a696",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:41:11Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "scale"
+ },
+ "artifact": true
+}

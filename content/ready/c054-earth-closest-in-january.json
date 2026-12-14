@@ -1,0 +1,17 @@
+{
+ "id": "c054-earth-closest-in-january",
+ "kind": "creative",
+ "asset": "c054-earth-closest-in-january.tar",
+ "sha256": "ac1c2416f12f601a4d58b158906f16dbdf5ea9e4f9b3ddb5a50e79162614fb58",
+ "bytes": 3870720,
+ "video_key": "2505e3698f260792b1eb",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:22:25Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "style": "whiteboard"
+ },
+ "artifact": true
+}

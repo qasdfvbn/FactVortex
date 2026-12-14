@@ -1,0 +1,19 @@
+{
+ "id": "093-owl-silent-flight",
+ "kind": "short",
+ "asset": "093-owl-silent-flight.tar",
+ "sha256": "152391b3a31c3737f1a3dcaf179b912ea6d93755f74aada622ca02009922e03a",
+ "bytes": 24401920,
+ "video_key": "9579a1fbd141afcc58ca",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:06:50Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

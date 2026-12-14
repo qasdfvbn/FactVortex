@@ -1,0 +1,20 @@
+{
+ "id": "d14-1-moment-dinosaurs-what-fossils-reveal",
+ "kind": "doc-short",
+ "asset": "d14-1-moment-dinosaurs-what-fossils-reveal.tar",
+ "sha256": "e45be641386f794512a9fbde4a91159f29895ff6025a60a6436720c77b727450",
+ "bytes": 25958400,
+ "video_key": "0b2b1ee7286c902a4d93",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:37:01Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

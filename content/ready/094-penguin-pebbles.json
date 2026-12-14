@@ -1,0 +1,19 @@
+{
+ "id": "094-penguin-pebbles",
+ "kind": "short",
+ "asset": "094-penguin-pebbles.tar",
+ "sha256": "6687732bd9d59a39b2e51c5dded988bb4353695bdbc15456f2258c24b941544f",
+ "bytes": 15800320,
+ "video_key": "784498d454d003829673",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:13:12Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

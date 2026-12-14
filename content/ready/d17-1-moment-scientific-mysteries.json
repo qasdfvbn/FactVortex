@@ -1,0 +1,20 @@
+{
+ "id": "d17-1-moment-scientific-mysteries",
+ "kind": "doc-short",
+ "asset": "d17-1-moment-scientific-mysteries.tar",
+ "sha256": "51f547c513e63d2d897a324bde9286b89fcdb91c411f8ee31de8ad02446aeda8",
+ "bytes": 33771520,
+ "video_key": "b7ff06668be35c260fea",
+ "qc": "PASS",
+ "rendered": "2026-12-14T02:14:50Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

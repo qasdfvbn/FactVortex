@@ -1,0 +1,20 @@
+{
+ "id": "d14-3-teaser-dinosaurs-what-fossils-reveal",
+ "kind": "doc-short",
+ "asset": "d14-3-teaser-dinosaurs-what-fossils-reveal.tar",
+ "sha256": "026a8ecb9c5d776f777bb734d2b9df710844545658cfc6768252b2a9a4698a70",
+ "bytes": 25262080,
+ "video_key": "5f263c5c40a6748364db",
+ "qc": "PASS",
+ "rendered": "2026-12-14T01:43:51Z",
+ "run": "49192110321",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "doc_short": "PASS",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
