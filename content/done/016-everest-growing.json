@@ -51,5 +51,8 @@
  "sources": [
   "USGS: Understanding plate motions",
   "BBC News (2020): Everest height announced"
- ]
+ ],
+ "cta_variant": "control",
+ "format": "real",
+ "published_at": "2026-12-15T15:41:23Z"
 }

@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-15T15:07Z",
+ "generated": "2026-12-15T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-15T15:40:00Z",
-   "kind": "short",
-   "id": "016-everest-growing",
-   "title": "Mount Everest Is Still Growing",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-15T18:10:00Z",
    "kind": "doc-short",
@@ -2215,6 +2205,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-14T15:40:00Z",
+   "kind": "short",
+   "id": "116-dinosaur-cancer",
+   "title": "Dinosaurs Got Cancer Too",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2261,8 +2261,8 @@
    }
   },
   "slots": {
-   "short": 94,
    "doc-short": 45,
+   "short": 94,
    "creative": 56,
    "documentary": 15
   },
@@ -2273,21 +2273,21 @@
    "documentary: Ready to Publish": 14,
    "short: Ready to Publish": 94
   },
-  "short_scripts_in_stock": 150,
+  "short_scripts_in_stock": 149,
   "documentary_scripts_in_stock": 14,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 30,
    "Space and Astronomy": 32,
    "Strange Science Facts": 46,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
    "Wildlife and Animals": 50,
+   "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 11,
+   "Dinosaurs": 12,
    "Scientific Mysteries": 1
   }
  },

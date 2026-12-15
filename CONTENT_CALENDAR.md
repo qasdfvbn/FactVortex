@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-15T15:07Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-15T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **150**; Short slots without a script: **0**
+- Short scripts in stock: **149**; Short slots without a script: **0**
 - Documentary scripts in stock: **14**; documentary slots without a script: **1**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -33,10 +33,10 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 50
 - Strange Science Facts: 46
 - Space and Astronomy: 32
-- Extreme Nature: 30
+- Extreme Nature: 29
 - Human Body: 18
 - Ocean and Deep Sea: 14
-- Dinosaurs: 11
+- Dinosaurs: 12
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
 - Scientific Mysteries: 1
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 15 Dec | 18:40 | 15:40 | Short | Mount Everest Is Still Growing | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 21:10 | 18:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 03:40 | 00:40 | Short | The Eiffel Tower Grows in Summer | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 05:40 | 02:40 | Short | Saturn Would Float in Water | Ready to Publish | YouTube, Instagram, Facebook |
@@ -264,3 +263,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 14 Jan | 05:40 | 02:40 | Short | Dinosaurs Lived in Antarctica | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 14 Jan | 07:40 | 04:40 | Short | This Dinosaur Fossil Still Has Its Skin and Last Meal | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 14 Jan | 15:40 | 12:40 | Short | A Flying Reptile as Tall as a Giraffe | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 18:40 | 15:40 | Short | Dinosaurs Got Cancer Too | Ready to Publish | YouTube, Instagram, Facebook |

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-15T15:07Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-15T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 15/12 18:40 | 15/12 15:40 | شورت | 016-everest-growing | Mount Everest Is Still Growing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/016-everest-growing.tar (sha256 b468519d73) | — |
 | الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-2-fact-planets-real-footage.tar (sha256 e862f267e2) | — |
 | الأربعاء 16/12 03:40 | 16/12 00:40 | شورت | 017-eiffel-summer | The Eiffel Tower Grows in Summer | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/017-eiffel-summer.tar (sha256 ba1c48db11) | — |
 | الأربعاء 16/12 05:40 | 16/12 02:40 | شورت | 018-saturn-floats | Saturn Would Float in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/018-saturn-floats.tar (sha256 3e0579cf38) | — |
@@ -237,6 +236,7 @@
 | الخميس 14/01 05:40 | 14/01 02:40 | شورت | 113-antarctic-dinosaurs | Dinosaurs Lived in Antarctica | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/113-antarctic-dinosaurs.tar (sha256 4b115bd10b) | — |
 | الخميس 14/01 07:40 | 14/01 04:40 | شورت | 114-dinosaur-mummy | This Dinosaur Fossil Still Has Its Skin and Last Meal | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/114-dinosaur-mummy.tar (sha256 d303d51a6c) | — |
 | الخميس 14/01 15:40 | 14/01 12:40 | شورت | 115-quetzalcoatlus | A Flying Reptile as Tall as a Giraffe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/115-quetzalcoatlus.tar (sha256 b2fc69295b) | — |
+| الخميس 14/01 18:40 | 14/01 15:40 | شورت | 116-dinosaur-cancer | Dinosaurs Got Cancer Too | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/116-dinosaur-cancer.tar (sha256 8c6e23150c) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -259,3 +259,4 @@
 | 2026-12-15 04:40 | c003-light-travel-time | Light From Neptune Takes About 4 Hours to Reach Us | [رابط](https://youtu.be/9gZWcURHz0o) | [رابط](https://www.instagram.com/reel/Dg9MRM1MUq2/) | [رابط](https://www.facebook.com/reel/1182858814241351/) |
 | 2026-12-15 06:10 | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | [رابط](https://youtu.be/QTXb667-T2A) | [رابط](https://www.instagram.com/reel/Dg9WkNoOSoP/) | [رابط](https://www.facebook.com/reel/2633134557189186/) |
 | 2026-12-15 12:40 | c004-atmosphere-layers | Three Quarters of Earth's Air Is in Its Lowest Layer | [رابط](https://youtu.be/HZupMLh2Ns4) | failed | [رابط](https://www.facebook.com/reel/2617080632137135/) |
+| 2026-12-15 15:40 | 016-everest-growing | Mount Everest Is Still Growing | [رابط](https://youtu.be/-GUyFJGyoIY) | [رابط](https://www.instagram.com/reel/Dg-XztQidVD/) | [رابط](https://www.facebook.com/reel/1205464301907338/) |
