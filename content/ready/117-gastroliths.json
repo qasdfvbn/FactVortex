@@ -1,0 +1,19 @@
+{
+ "id": "117-gastroliths",
+ "kind": "short",
+ "asset": "117-gastroliths.tar",
+ "sha256": "93cbbe35a8347f5ccd43d445718fac17b40a56c2a2dd4901950351a349f7926c",
+ "bytes": 27535360,
+ "video_key": "a3966d932578bdd29354",
+ "qc": "PASS",
+ "rendered": "2026-12-15T02:07:21Z",
+ "run": "49443055860",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
