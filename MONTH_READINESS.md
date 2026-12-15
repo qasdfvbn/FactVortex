@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-15T02:07Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-15T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 15/12 05:40 | 15/12 02:40 | شورت | 015-flamingo-flamboyance | A Group of Flamingos Is Called a Flamboyance | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/015-flamingo-flamboyance.tar (sha256 d1f6ee65bb) | — |
 | الثلاثاء 15/12 07:40 | 15/12 04:40 | شورت إبداعي | c003-light-travel-time | Light From Neptune Takes About 4 Hours to Reach Us | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c003-light-travel-time.tar (sha256 83fdbcd1b9) | — |
 | الثلاثاء 15/12 09:10 | 15/12 06:10 | مقتطف وثائقي | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-1-moment-planets-real-footage.tar (sha256 caac10fb52) | — |
 | الثلاثاء 15/12 15:40 | 15/12 12:40 | شورت إبداعي | c004-atmosphere-layers | Three Quarters of Earth's Air Is in Its Lowest Layer | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c004-atmosphere-layers.tar (sha256 23546898fa) | — |
@@ -238,6 +237,7 @@
 | الأربعاء 13/01 18:40 | 13/01 15:40 | شورت | 111-velociraptor-size | Velociraptor Was the Size of a Turkey | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/111-velociraptor-size.tar (sha256 335c3ea457) | — |
 | الأربعاء 13/01 23:10 | 13/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | الخميس 14/01 03:40 | 14/01 00:40 | شورت | 112-trex-arms | T. Rex Arms Were Tiny but Strong | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/112-trex-arms.tar (sha256 405a53de8b) | — |
+| الخميس 14/01 05:40 | 14/01 02:40 | شورت | 113-antarctic-dinosaurs | Dinosaurs Lived in Antarctica | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/113-antarctic-dinosaurs.tar (sha256 4b115bd10b) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -256,3 +256,4 @@
 | 2026-12-14 15:40 | 013-lightning-hotter-sun | Lightning Is Hotter Than the Sun | [رابط](https://youtu.be/byXt2a82oAE) | [رابط](https://www.instagram.com/reel/Dg7y__mvJfn/) | [رابط](https://www.facebook.com/reel/1194963819890746/) |
 | 2026-12-14 20:11 | 05-planets-real-footage | A Journey Through the Solar System in Real NASA Images | [رابط](https://youtu.be/PWy0uJgmvNQ) | pending | pending |
 | 2026-12-15 00:40 | 014-trees-vs-stars | There Are More Trees on Earth Than Stars in Our Galaxy | [رابط](https://youtu.be/jNFASt2Q_fE) | [رابط](https://www.instagram.com/reel/Dg8wzTFBiMI/) | blocked |
+| 2026-12-15 02:40 | 015-flamingo-flamboyance | A Group of Flamingos Is Called a Flamboyance | [رابط](https://youtu.be/w0Hk5fjUnwc) | failed | [رابط](https://www.facebook.com/reel/1037565948717032/) |

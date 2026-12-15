@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-15T02:07Z",
+ "generated": "2026-12-15T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-15T02:40:00Z",
-   "kind": "short",
-   "id": "015-flamingo-flamboyance",
-   "title": "A Group of Flamingos Is Called a Flamboyance",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-15T04:40:00Z",
    "kind": "creative",
@@ -2228,6 +2218,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-14T02:40:00Z",
+   "kind": "short",
+   "id": "113-antarctic-dinosaurs",
+   "title": "Dinosaurs Lived in Antarctica",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2274,9 +2274,9 @@
    }
   },
   "slots": {
-   "short": 92,
    "creative": 58,
    "doc-short": 46,
+   "short": 92,
    "documentary": 15
   },
   "status": {
@@ -2286,21 +2286,21 @@
    "documentary: Ready to Publish": 14,
    "short: Ready to Publish": 92
   },
-  "short_scripts_in_stock": 151,
+  "short_scripts_in_stock": 150,
   "documentary_scripts_in_stock": 14,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 51,
    "Space and Astronomy": 34,
    "Extreme Nature": 31,
    "Strange Science Facts": 46,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
+   "Wildlife and Animals": 50,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 8,
+   "Dinosaurs": 9,
    "Scientific Mysteries": 1
   }
  },

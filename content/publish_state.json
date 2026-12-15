@@ -668,6 +668,40 @@
    },
    "sha256": "1f7649eb6820a31150925398bb08cc5dd2afd2090c48f28b51bef7f89858acc6",
    "title": "There Are More Trees on Earth Than Stars in Our Galaxy"
+  },
+  "015-flamingo-flamboyance": {
+   "created": "2026-12-15T02:40:04Z",
+   "id": "015-flamingo-flamboyance",
+   "media": "015-flamingo-flamboyance.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Group of Flamingos Is Called a Flamboyance\n\nFlamingos get their pink color from carotenoid pigments in their diet; chicks are born grey. A group is often called a flamboyance.\n\nHad you heard this before? Which flamingo fact should we cover next?\n\n#FlamingoFacts #BirdFacts #AnimalFacts\n\nPhotos via Pixabay & Wikimedia Commons: NaIzletuSi ™ (CC BY 3.0); Eaktas06 (Pixabay Content License); Engin_Akyurt (Pixabay Content License); NickyPe (Pixabay Content License); Leolo212 (Pixabay Content License); md579 (Pixabay Content License); RoyBuri (Pixabay Content License)",
+     "last_attempt": "2026-12-15T02:40:46Z",
+     "post_id": "1037565948717032",
+     "status": "published",
+     "updated": "2026-12-15T02:41:24Z",
+     "url": "https://www.facebook.com/reel/1037565948717032/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Group of Flamingos Is Called a Flamboyance 🤯\n\nFlamingos get their pink color from carotenoid pigments in their diet; chicks are born grey. A group is often called a flamboyance.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#FlamingoFacts #BirdFacts #AnimalFacts #Nature #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: NaIzletuSi ™ (CC BY 3.0); Eaktas06 (Pixabay Content License); Engin_Akyurt (Pixabay Content License); NickyPe (Pixabay Content License); Leolo212 (Pixabay Content License); md579 (Pixabay Content License); RoyBuri (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-15T02:40:06Z",
+     "status": "failed",
+     "updated": "2026-12-15T02:40:45Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-15T02:40:04Z",
+     "post_id": "w0Hk5fjUnwc",
+     "status": "published",
+     "updated": "2026-12-15T02:40:04Z",
+     "url": "https://youtu.be/w0Hk5fjUnwc"
+    }
+   },
+   "sha256": "b21150d0aeb31ba387eb2adba3b76222c07682b64c1bc9c2c5464e78e3ef1f45",
+   "title": "A Group of Flamingos Is Called a Flamboyance"
   }
  }
 }

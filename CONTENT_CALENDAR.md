@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-15T02:07Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-15T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **151**; Short slots without a script: **0**
+- Short scripts in stock: **150**; Short slots without a script: **0**
 - Documentary scripts in stock: **14**; documentary slots without a script: **1**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -30,13 +30,13 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 51
+- Wildlife and Animals: 50
 - Strange Science Facts: 46
 - Space and Astronomy: 34
 - Extreme Nature: 31
 - Human Body: 18
 - Ocean and Deep Sea: 14
-- Dinosaurs: 8
+- Dinosaurs: 9
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
 - Scientific Mysteries: 1
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 15 Dec | 05:40 | 02:40 | Short | A Group of Flamingos Is Called a Flamboyance | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 07:40 | 04:40 | Creative Short | Light From Neptune Takes About 4 Hours to Reach Us | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 09:10 | 06:10 | Doc Short | Our Moon Is the Only Other World Humans Have Walked on (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 15:40 | 12:40 | Creative Short | Three Quarters of Earth's Air Is in Its Lowest Layer | Ready to Publish | YouTube, Instagram, Facebook |
@@ -265,3 +264,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 13 Jan | 18:40 | 15:40 | Short | Velociraptor Was the Size of a Turkey | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Thu 14 Jan | 03:40 | 00:40 | Short | T. Rex Arms Were Tiny but Strong | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 05:40 | 02:40 | Short | Dinosaurs Lived in Antarctica | Ready to Publish | YouTube, Instagram, Facebook |
