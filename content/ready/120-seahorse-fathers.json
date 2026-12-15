@@ -1,0 +1,19 @@
+{
+ "id": "120-seahorse-fathers",
+ "kind": "short",
+ "asset": "120-seahorse-fathers.tar",
+ "sha256": "fa7f2ae6e20576beb6b672153bc6b52205d158118d2398affcafb185f903b09b",
+ "bytes": 35563520,
+ "video_key": "e8c529373d323967757c",
+ "qc": "PASS",
+ "rendered": "2026-12-15T15:07:01Z",
+ "run": "49570067295",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
