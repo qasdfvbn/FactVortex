@@ -1,0 +1,85 @@
+{
+ "id": "d05-2-fact-planets-real-footage",
+ "title": "Far Beyond Saturn Are the Ice Giants, Uranus and Neptune",
+ "thumbnail_text": [
+  "VISIT EACH",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Far beyond Saturn are the ice giants, Uranus and Neptune.",
+   "keyword": "VISIT EACH"
+  },
+  {
+   "text": "Only one spacecraft has ever visited them: Voyager 2, in 1986 and 1989.",
+   "keyword": ""
+  },
+  {
+   "text": "Uranus was the first planet discovered with a telescope, by William Herschel in 1781.",
+   "keyword": "MATHEMATICS"
+  },
+  {
+   "text": "Neptune was found in 1846 by mathematics: astronomers predicted where it had to be from tiny tugs on the orbit of Uranus, and then they looked.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Far beyond Saturn are the ice giants, Uranus and Neptune. Here is what scientists found.\n\nUranus was the first planet discovered with a telescope, by William Herschel in 1781.\n\n#Planets #Saturn #Neptune #Space #Documentary #FactVortex #Shorts",
+ "tags": [
+  "planets",
+  "saturn",
+  "neptune",
+  "space",
+  "voyager",
+  "solar system",
+  "space documentary",
+  "nasa",
+  "jupiter",
+  "mars",
+  "venus",
+  "astronomy",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Solar System Exploration: planet fact sheets (science.nasa.gov/solar-system)",
+  "NASA Space Science Data Coordinated Archive: Planetary Fact Sheet (nssdc.gsfc.nasa.gov)",
+  "NASA Solar Dynamics Observatory mission pages",
+  "NASA MESSENGER mission: Mercury results",
+  "NASA/JPL Magellan mission: Venus radar mapping",
+  "NASA Mars Exploration: Curiosity and Perseverance rover missions"
+ ],
+ "media": [
+  "nasa:Voyager spacecraft",
+  "nasa:Neptune Voyager 2",
+  "nasa:Neptune Voyager 2",
+  "nasa:Uranus Voyager 2",
+  "nasa:Neptune Voyager",
+  "nasa:Uranus Voyager",
+  "nasa:Uranus Voyager",
+  "nasa:Neptune Hubble",
+  "nasa:Neptune Voyager",
+  "nasa:Voyager spacecraft"
+ ],
+ "documentary": {
+  "id": "05-planets-real-footage",
+  "title": "A Journey Through the Solar System in Real NASA Images",
+  "short_title": "A Journey Through the Solar System in Real NASA Images",
+  "youtube_id": "PWy0uJgmvNQ",
+  "url": "https://youtu.be/PWy0uJgmvNQ"
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   7
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-15T18:10:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-15T18:11:20Z"
+}

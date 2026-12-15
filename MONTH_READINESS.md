@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-15T15:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-15T18:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 94 | 94 | 94 | 94 | 0 | 0 | 0 |
 | شورت إبداعي | 56 | 56 | 56 | 56 | 0 | 0 | 0 |
 | وثائقي | 14 | 14 | 14 | 14 | 0 | 0 | 1 |
-| مقتطف وثائقي | 45 | 45 | 45 | 45 | 0 | 0 | 0 |
-| **المجموع** | 209 | 209 | 209 | 209 | 0 | 0 | 1 |
+| مقتطف وثائقي | 45 | 45 | 45 | 45 | 1 | 0 | 0 |
+| **المجموع** | 209 | 209 | 209 | 209 | 1 | 0 | 1 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-2-fact-planets-real-footage.tar (sha256 e862f267e2) | — |
+| الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | منشور | — | [facebook](https://www.facebook.com/reel/1936341584166165/) [instagram](https://www.instagram.com/reel/Dg-o9utO1Jq/) [youtube](https://youtu.be/TSp8PmXmblI) |
 | الأربعاء 16/12 03:40 | 16/12 00:40 | شورت | 017-eiffel-summer | The Eiffel Tower Grows in Summer | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/017-eiffel-summer.tar (sha256 ba1c48db11) | — |
 | الأربعاء 16/12 05:40 | 16/12 02:40 | شورت | 018-saturn-floats | Saturn Would Float in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/018-saturn-floats.tar (sha256 3e0579cf38) | — |
 | الأربعاء 16/12 07:40 | 16/12 04:40 | شورت إبداعي | c005-ocean-zones | Below 1,000 Metres the Ocean Gets No Sunlight | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c005-ocean-zones.tar (sha256 0d3180a4ac) | — |
@@ -260,3 +260,4 @@
 | 2026-12-15 06:10 | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | [رابط](https://youtu.be/QTXb667-T2A) | [رابط](https://www.instagram.com/reel/Dg9WkNoOSoP/) | [رابط](https://www.facebook.com/reel/2633134557189186/) |
 | 2026-12-15 12:40 | c004-atmosphere-layers | Three Quarters of Earth's Air Is in Its Lowest Layer | [رابط](https://youtu.be/HZupMLh2Ns4) | failed | [رابط](https://www.facebook.com/reel/2617080632137135/) |
 | 2026-12-15 15:40 | 016-everest-growing | Mount Everest Is Still Growing | [رابط](https://youtu.be/-GUyFJGyoIY) | [رابط](https://www.instagram.com/reel/Dg-XztQidVD/) | [رابط](https://www.facebook.com/reel/1205464301907338/) |
+| 2026-12-15 18:10 | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | [رابط](https://youtu.be/TSp8PmXmblI) | [رابط](https://www.instagram.com/reel/Dg-o9utO1Jq/) | [رابط](https://www.facebook.com/reel/1936341584166165/) |

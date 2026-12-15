@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-15T15:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-15T18:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 56 |
-| doc-short | Ready to Publish | 45 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 44 |
 | documentary | Missing | 1 |
 | documentary | Ready to Publish | 14 |
 | short | Ready to Publish | 94 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 94 | 94 | 94 | 94 | 0 | 0 | 0 | 0 |
 | creative | 56 | 56 | 56 | 56 | 0 | 0 | 0 | 0 |
 | documentary | 14 | 14 | 14 | 14 | 0 | 0 | 1 | 1 |
-| doc-short | 45 | 45 | 45 | 45 | 0 | 0 | 0 | 0 |
+| doc-short | 45 | 45 | 45 | 45 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 15 Dec | 21:10 | 18:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 21:10 | 18:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Published | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 03:40 | 00:40 | Short | The Eiffel Tower Grows in Summer | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 05:40 | 02:40 | Short | Saturn Would Float in Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 07:40 | 04:40 | Creative Short | Below 1,000 Metres the Ocean Gets No Sunlight | Ready to Publish | YouTube, Instagram, Facebook |
