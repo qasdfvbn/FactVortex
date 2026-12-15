@@ -1,0 +1,19 @@
+{
+ "id": "119-flying-fish",
+ "kind": "short",
+ "asset": "119-flying-fish.tar",
+ "sha256": "bc7059cdf1c21bbdd41669f9596281c5f73f0b3661ff9db52c843ed7d6142a75",
+ "bytes": 29614080,
+ "video_key": "8940fa7bd249802187e6",
+ "qc": "PASS",
+ "rendered": "2026-12-15T10:25:43Z",
+ "run": "49517138210",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

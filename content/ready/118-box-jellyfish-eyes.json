@@ -1,0 +1,19 @@
+{
+ "id": "118-box-jellyfish-eyes",
+ "kind": "short",
+ "asset": "118-box-jellyfish-eyes.tar",
+ "sha256": "4182ed3e733e63608ee60b50865849d2833811da0260fd616d5637a6a664eb5d",
+ "bytes": 34877440,
+ "video_key": "cdc3c26e9791ae4f4431",
+ "qc": "PASS",
+ "rendered": "2026-12-15T10:25:01Z",
+ "run": "49517138210",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
