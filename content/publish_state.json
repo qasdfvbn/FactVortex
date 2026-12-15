@@ -634,6 +634,40 @@
     }
    },
    "title": "A Journey Through the Solar System in Real NASA Images"
+  },
+  "014-trees-vs-stars": {
+   "created": "2026-12-15T00:40:04Z",
+   "id": "014-trees-vs-stars",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "There Are More Trees on Earth Than Stars in Our Galaxy\n\nA 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nHad you heard this before? Which tree fact should we cover next?\n\n#TreeFacts #SpaceFacts #Nature\n\nPhotos via NASA & Wikimedia Commons: NASA (public domain); [1] (CC BY 2.0); Flykit production (CC BY 3.0); X-ray: NASA/CXC/SAO; Optical: NASA/STScI (public domain); Pastelitodepapa (CC0); Gamer noscope (CC BY 3.0); Vladislav Sanikovich (CC BY 3.0); DronieUp (CC BY 3.0)",
+     "error": "permanent code 100/33: Unsupported get request. Object with ID '1795185614875606' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+     "last_attempt": "2026-12-15T00:40:38Z",
+     "post_id": "1795185614875606",
+     "status": "blocked",
+     "updated": "2026-12-15T00:40:46Z"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "There Are More Trees on Earth Than Stars in Our Galaxy 🤯\n\nA 2015 study in Nature estimated about 3 trillion trees on Earth, while the Milky Way contains roughly 100–400 billion stars.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#TreeFacts #SpaceFacts #Nature #MilkyWay #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Wikimedia Commons: NASA (public domain); [1] (CC BY 2.0); Flykit production (CC BY 3.0); X-ray: NASA/CXC/SAO; Optical: NASA/STScI (public domain); Pastelitodepapa (CC0); Gamer noscope (CC BY 3.0); Vladislav Sanikovich (CC BY 3.0); DronieUp (CC BY 3.0)",
+     "last_attempt": "2026-12-15T00:40:05Z",
+     "post_id": "18157404142547265",
+     "status": "published",
+     "updated": "2026-12-15T00:40:37Z",
+     "url": "https://www.instagram.com/reel/Dg8wzTFBiMI/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-15T00:40:04Z",
+     "post_id": "jNFASt2Q_fE",
+     "status": "published",
+     "updated": "2026-12-15T00:40:04Z",
+     "url": "https://youtu.be/jNFASt2Q_fE"
+    }
+   },
+   "sha256": "1f7649eb6820a31150925398bb08cc5dd2afd2090c48f28b51bef7f89858acc6",
+   "title": "There Are More Trees on Earth Than Stars in Our Galaxy"
   }
  }
 }
