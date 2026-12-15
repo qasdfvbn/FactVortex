@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-15T10:26Z",
+ "generated": "2026-12-15T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-15T12:40:00Z",
-   "kind": "creative",
-   "id": "c004-atmosphere-layers",
-   "title": "Three Quarters of Earth's Air Is in Its Lowest Layer",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-15T15:40:00Z",
    "kind": "short",
@@ -2216,25 +2205,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-14T12:40:00Z",
+   "kind": "short",
+   "id": "115-quetzalcoatlus",
+   "title": "A Flying Reptile as Tall as a Giraffe",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 93,
-    "video produced": 93,
-    "passed review": 93,
-    "scheduled": 93,
+    "script ready": 94,
+    "video produced": 94,
+    "passed review": 94,
+    "scheduled": 94,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 57,
-    "video produced": 57,
-    "passed review": 57,
-    "scheduled": 57,
+    "script ready": 56,
+    "video produced": 56,
+    "passed review": 56,
+    "scheduled": 56,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2262,17 +2261,17 @@
    }
   },
   "slots": {
-   "creative": 57,
-   "short": 93,
+   "short": 94,
    "doc-short": 45,
+   "creative": 56,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 57,
+   "creative: Ready to Publish": 56,
    "doc-short: Ready to Publish": 45,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
-   "short: Ready to Publish": 93
+   "short: Ready to Publish": 94
   },
   "short_scripts_in_stock": 150,
   "documentary_scripts_in_stock": 14,
@@ -2280,7 +2279,7 @@
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 31,
+   "Extreme Nature": 30,
    "Space and Astronomy": 32,
    "Strange Science Facts": 46,
    "Ocean and Deep Sea": 14,
@@ -2288,7 +2287,7 @@
    "Wildlife and Animals": 50,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 10,
+   "Dinosaurs": 11,
    "Scientific Mysteries": 1
   }
  },

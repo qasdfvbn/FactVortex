@@ -635,6 +635,40 @@
    "sha256": "4906b4156cb6b14b0d4852b27b9fee0aa5b0bcbc9c501baaa6d4eb344a17ee61",
    "title": "Light From Neptune Takes About 4 Hours to Reach Us"
   },
+  "c004-atmosphere-layers": {
+   "created": "2026-12-15T12:40:06Z",
+   "id": "c004-atmosphere-layers",
+   "media": "c004-atmosphere-layers.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Three Quarters of Earth's Air Is in Its Lowest Layer\n\nNOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the thermosphere extends to about 600 km, and the International Space Station orbits at about 400 km.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Atmosphere #Weather",
+     "last_attempt": "2026-12-15T12:40:41Z",
+     "post_id": "2617080632137135",
+     "status": "published",
+     "updated": "2026-12-15T12:41:10Z",
+     "url": "https://www.facebook.com/reel/2617080632137135/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Three Quarters of Earth's Air Is in Its Lowest Layer 🤯\n\nNOAA: the troposphere holds about 75 percent of the atmosphere's mass and nearly all weather; it reaches about 12 km (8 to 15 km). The stratosphere (to about 50 km) contains the ozone layer; most meteors burn up in the mesosphere (50 to 85 km); the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Atmosphere #Weather #ScienceExplained #ScienceFacts #DidYouKnow",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-15T12:40:07Z",
+     "status": "failed",
+     "updated": "2026-12-15T12:40:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-15T12:40:06Z",
+     "post_id": "HZupMLh2Ns4",
+     "status": "published",
+     "updated": "2026-12-15T12:40:06Z",
+     "url": "https://youtu.be/HZupMLh2Ns4"
+    }
+   },
+   "sha256": "6f0f6973357bd7735ece9d730655473437a5543a6a70c4a8c4214d8aa1223060",
+   "title": "Three Quarters of Earth's Air Is in Its Lowest Layer"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
