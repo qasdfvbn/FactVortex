@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-15T07:08Z",
+ "generated": "2026-12-15T10:20Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-15T06:10:00Z",
-   "kind": "doc-short",
-   "id": "d05-1-moment-planets-real-footage",
-   "title": "Our Moon Is the Only Other World Humans Have Walked on",
-   "category": "Space and Astronomy",
-   "status": "Published",
-   "doc": "05-planets-real-footage",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-15T12:40:00Z",
    "kind": "creative",
@@ -2262,25 +2251,24 @@
     "to prepare": 1
    },
    "doc-short": {
-    "script ready": 46,
-    "video produced": 46,
-    "passed review": 46,
-    "scheduled": 46,
-    "published": 1,
+    "script ready": 45,
+    "video produced": 45,
+    "passed review": 45,
+    "scheduled": 45,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 46,
    "creative": 57,
    "short": 93,
+   "doc-short": 45,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 57,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 45,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
@@ -2292,8 +2280,8 @@
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 33,
    "Extreme Nature": 31,
+   "Space and Astronomy": 32,
    "Strange Science Facts": 46,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
@@ -2335,9 +2323,9 @@
   }
  },
  "resources": {
-  "shorts": 196,
+  "shorts": 195,
   "documentaries": 15,
-  "runner_hours": 73.2,
+  "runner_hours": 73.0,
   "artifact_gb": 11.8,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
