@@ -1,0 +1,84 @@
+{
+ "id": "c003-light-travel-time",
+ "title": "Light From Neptune Takes About 4 Hours to Reach Us",
+ "thumbnail_text": [
+  "4 HOURS",
+  "AT LIGHT SPEED"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Even light needs hours to cross our solar system.",
+   "keyword": "LIGHT SPEED"
+  },
+  {
+   "text": "It moves at almost 300,000 kilometres every second.",
+   "keyword": "300,000 KM/S",
+   "visual": {
+    "type": "number",
+    "value": 300000,
+    "unit": "km/s",
+    "label": "the speed of light"
+   }
+  },
+  {
+   "text": "From the Moon, light reaches us in about 1.3 seconds; from the Sun, in about 8 minutes.",
+   "keyword": "MOON AND SUN",
+   "visual": {
+    "type": "compare",
+    "unit": "seconds",
+    "items": [
+     {
+      "label": "Moon",
+      "value": 1.3
+     },
+     {
+      "label": "Sun",
+      "value": 499
+     },
+     {
+      "label": "Neptune",
+      "value": 15000
+     }
+    ]
+   }
+  },
+  {
+   "text": "But light from Neptune takes about 4 hours to get here.",
+   "keyword": "NEPTUNE: 4 HOURS",
+   "visual": {
+    "type": "number",
+    "value": 4,
+    "unit": "hours",
+    "label": "from Neptune to Earth"
+   }
+  },
+  {
+   "text": "So every time you look at the sky, you are seeing the past. Follow for one strange fact a day.",
+   "keyword": "THE PAST"
+  }
+ ],
+ "description": "Light travels at 299,792 km per second (almost 300,000). It takes about 1.3 seconds from the Moon (384,400 km), about 8 minutes 20 seconds (499 s) from the Sun, and about 4 hours (about 15,000 s) from Neptune, about 4.5 billion km away.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "space",
+  "light",
+  "solar system",
+  "physics",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Science, Neptune: Facts (sunlight takes about 4 hours to reach Neptune)",
+  "NIST, speed of light in vacuum 299,792,458 m/s",
+  "NASA, Moon distance 384,400 km (light time about 1.3 s)"
+ ],
+ "media": [
+  "night sky stars",
+  "moon",
+  "neptune planet"
+ ],
+ "category": "Space and Astronomy",
+ "style": "whiteboard",
+ "cta_variant": "series_space",
+ "published_at": "2026-12-15T04:41:23Z"
+}

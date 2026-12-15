@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-15T02:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-15T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 58 |
+| creative | Ready to Publish | 57 |
 | doc-short | Ready to Publish | 46 |
 | documentary | Missing | 1 |
 | documentary | Ready to Publish | 14 |
-| short | Ready to Publish | 92 |
+| short | Ready to Publish | 93 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 92 | 92 | 92 | 92 | 0 | 0 | 0 | 0 |
-| creative | 58 | 58 | 58 | 58 | 0 | 0 | 0 | 0 |
+| short | 93 | 93 | 93 | 93 | 0 | 0 | 0 | 0 |
+| creative | 57 | 57 | 57 | 57 | 0 | 0 | 0 | 0 |
 | documentary | 14 | 14 | 14 | 14 | 0 | 0 | 1 | 1 |
 | doc-short | 46 | 46 | 46 | 46 | 0 | 0 | 0 | 0 |
 
@@ -32,11 +32,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 50
 - Strange Science Facts: 46
-- Space and Astronomy: 34
+- Space and Astronomy: 33
 - Extreme Nature: 31
 - Human Body: 18
 - Ocean and Deep Sea: 14
-- Dinosaurs: 9
+- Dinosaurs: 10
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
 - Scientific Mysteries: 1
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 15 Dec | 07:40 | 04:40 | Creative Short | Light From Neptune Takes About 4 Hours to Reach Us | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 09:10 | 06:10 | Doc Short | Our Moon Is the Only Other World Humans Have Walked on (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 15:40 | 12:40 | Creative Short | Three Quarters of Earth's Air Is in Its Lowest Layer | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 18:40 | 15:40 | Short | Mount Everest Is Still Growing | Ready to Publish | YouTube, Instagram, Facebook |
@@ -265,3 +264,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 13 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Thu 14 Jan | 03:40 | 00:40 | Short | T. Rex Arms Were Tiny but Strong | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 14 Jan | 05:40 | 02:40 | Short | Dinosaurs Lived in Antarctica | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 07:40 | 04:40 | Short | This Dinosaur Fossil Still Has Its Skin and Last Meal | Ready to Publish | YouTube, Instagram, Facebook |

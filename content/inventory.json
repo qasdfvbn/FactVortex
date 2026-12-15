@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-15T02:42Z",
+ "generated": "2026-12-15T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-15T04:40:00Z",
-   "kind": "creative",
-   "id": "c003-light-travel-time",
-   "title": "Light From Neptune Takes About 4 Hours to Reach Us",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "style": "whiteboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-15T06:10:00Z",
    "kind": "doc-short",
@@ -2228,25 +2217,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-14T04:40:00Z",
+   "kind": "short",
+   "id": "114-dinosaur-mummy",
+   "title": "This Dinosaur Fossil Still Has Its Skin and Last Meal",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 92,
-    "video produced": 92,
-    "passed review": 92,
-    "scheduled": 92,
+    "script ready": 93,
+    "video produced": 93,
+    "passed review": 93,
+    "scheduled": 93,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 58,
-    "video produced": 58,
-    "passed review": 58,
-    "scheduled": 58,
+    "script ready": 57,
+    "video produced": 57,
+    "passed review": 57,
+    "scheduled": 57,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2274,17 +2273,17 @@
    }
   },
   "slots": {
-   "creative": 58,
    "doc-short": 46,
-   "short": 92,
+   "creative": 57,
+   "short": 93,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 58,
+   "creative: Ready to Publish": 57,
    "doc-short: Ready to Publish": 46,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
-   "short: Ready to Publish": 92
+   "short: Ready to Publish": 93
   },
   "short_scripts_in_stock": 150,
   "documentary_scripts_in_stock": 14,
@@ -2292,7 +2291,7 @@
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 34,
+   "Space and Astronomy": 33,
    "Extreme Nature": 31,
    "Strange Science Facts": 46,
    "Ocean and Deep Sea": 14,
@@ -2300,7 +2299,7 @@
    "Wildlife and Animals": 50,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 9,
+   "Dinosaurs": 10,
    "Scientific Mysteries": 1
   }
  },
