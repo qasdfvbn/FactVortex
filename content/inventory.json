@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:25Z",
+ "generated": "2026-12-15T06:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d05-1-moment-planets-real-footage",
    "title": "Our Moon Is the Only Other World Humans Have Walked on",
    "category": "Space and Astronomy",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "05-planets-real-footage",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2266,7 +2266,7 @@
     "video produced": 46,
     "passed review": 46,
     "scheduled": 46,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2280,7 +2280,8 @@
   },
   "status": {
    "creative: Ready to Publish": 57,
-   "doc-short: Ready to Publish": 46,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 45,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
    "short: Ready to Publish": 93

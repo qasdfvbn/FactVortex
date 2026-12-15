@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-15T05:25Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-15T06:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 57 |
-| doc-short | Ready to Publish | 46 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 45 |
 | documentary | Missing | 1 |
 | documentary | Ready to Publish | 14 |
 | short | Ready to Publish | 93 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 93 | 93 | 93 | 93 | 0 | 0 | 0 | 0 |
 | creative | 57 | 57 | 57 | 57 | 0 | 0 | 0 | 0 |
 | documentary | 14 | 14 | 14 | 14 | 0 | 0 | 1 | 1 |
-| doc-short | 46 | 46 | 46 | 46 | 0 | 0 | 0 | 0 |
+| doc-short | 46 | 46 | 46 | 46 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 15 Dec | 09:10 | 06:10 | Doc Short | Our Moon Is the Only Other World Humans Have Walked on (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 15 Dec | 09:10 | 06:10 | Doc Short | Our Moon Is the Only Other World Humans Have Walked on (moment) | Published | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 15:40 | 12:40 | Creative Short | Three Quarters of Earth's Air Is in Its Lowest Layer | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 18:40 | 15:40 | Short | Mount Everest Is Still Growing | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 15 Dec | 21:10 | 18:10 | Doc Short | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune (fact) | Ready to Publish | YouTube, Instagram, Facebook |

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-15T05:25Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-15T06:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 93 | 93 | 93 | 93 | 0 | 0 | 0 |
 | شورت إبداعي | 57 | 57 | 57 | 57 | 0 | 0 | 0 |
 | وثائقي | 14 | 14 | 14 | 14 | 0 | 0 | 1 |
-| مقتطف وثائقي | 46 | 46 | 46 | 46 | 0 | 0 | 0 |
-| **المجموع** | 210 | 210 | 210 | 210 | 0 | 0 | 1 |
+| مقتطف وثائقي | 46 | 46 | 46 | 46 | 1 | 0 | 0 |
+| **المجموع** | 210 | 210 | 210 | 210 | 1 | 0 | 1 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 15/12 09:10 | 15/12 06:10 | مقتطف وثائقي | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-1-moment-planets-real-footage.tar (sha256 caac10fb52) | — |
+| الثلاثاء 15/12 09:10 | 15/12 06:10 | مقتطف وثائقي | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | منشور | — | [facebook](https://www.facebook.com/reel/2633134557189186/) [instagram](https://www.instagram.com/reel/Dg9WkNoOSoP/) [youtube](https://youtu.be/QTXb667-T2A) |
 | الثلاثاء 15/12 15:40 | 15/12 12:40 | شورت إبداعي | c004-atmosphere-layers | Three Quarters of Earth's Air Is in Its Lowest Layer | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c004-atmosphere-layers.tar (sha256 23546898fa) | — |
 | الثلاثاء 15/12 18:40 | 15/12 15:40 | شورت | 016-everest-growing | Mount Everest Is Still Growing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/016-everest-growing.tar (sha256 b468519d73) | — |
 | الثلاثاء 15/12 21:10 | 15/12 18:10 | مقتطف وثائقي | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-2-fact-planets-real-footage.tar (sha256 e862f267e2) | — |
@@ -258,3 +258,4 @@
 | 2026-12-15 00:40 | 014-trees-vs-stars | There Are More Trees on Earth Than Stars in Our Galaxy | [رابط](https://youtu.be/jNFASt2Q_fE) | [رابط](https://www.instagram.com/reel/Dg8wzTFBiMI/) | blocked |
 | 2026-12-15 02:40 | 015-flamingo-flamboyance | A Group of Flamingos Is Called a Flamboyance | [رابط](https://youtu.be/w0Hk5fjUnwc) | failed | [رابط](https://www.facebook.com/reel/1037565948717032/) |
 | 2026-12-15 04:40 | c003-light-travel-time | Light From Neptune Takes About 4 Hours to Reach Us | [رابط](https://youtu.be/9gZWcURHz0o) | [رابط](https://www.instagram.com/reel/Dg9MRM1MUq2/) | [رابط](https://www.facebook.com/reel/1182858814241351/) |
+| 2026-12-15 06:10 | d05-1-moment-planets-real-footage | Our Moon Is the Only Other World Humans Have Walked on | [رابط](https://youtu.be/QTXb667-T2A) | [رابط](https://www.instagram.com/reel/Dg9WkNoOSoP/) | [رابط](https://www.facebook.com/reel/2633134557189186/) |

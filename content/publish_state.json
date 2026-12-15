@@ -736,6 +736,40 @@
    },
    "sha256": "feaba9db3654fdd79342d2df72a5e1e8ab5b1d5466988b6eadfcd249a125b3f1",
    "title": "Kings of the Savanna | Documentary Teaser"
+  },
+  "d05-1-moment-planets-real-footage": {
+   "created": "2026-12-15T06:10:05Z",
+   "id": "d05-1-moment-planets-real-footage",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Our Moon Is the Only Other World Humans Have Walked on\n\nOur Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\n#SolarSystem #Planets #SpaceDocumentary\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on YouTube:\n▶️ https://youtu.be/PWy0uJgmvNQ\n\nPhotos via NASA: David Ladd, Tom Waters, Ernie Wright (public domain); NASA (public domain); Michael Democker (public domain); David Ladd (public domain); Genna Duberstein, Ernie Wright (public domain)",
+     "last_attempt": "2026-12-15T06:10:39Z",
+     "post_id": "2633134557189186",
+     "status": "published",
+     "updated": "2026-12-15T06:11:11Z",
+     "url": "https://www.facebook.com/reel/2633134557189186/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Our Moon Is the Only Other World Humans Have Walked on 🤯\n\nOur Moon is the only other world humans have walked on. A scene from our documentary A Journey Through the Solar System in Real NASA Images.\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#SolarSystem #Planets #SpaceDocumentary #Nasa #Jupiter #Saturn\n\nPhotos via NASA: David Ladd, Tom Waters, Ernie Wright (public domain); NASA (public domain); Michael Democker (public domain); David Ladd (public domain); Genna Duberstein, Ernie Wright (public domain)",
+     "last_attempt": "2026-12-15T06:10:06Z",
+     "post_id": "18104331305399036",
+     "status": "published",
+     "updated": "2026-12-15T06:10:38Z",
+     "url": "https://www.instagram.com/reel/Dg9WkNoOSoP/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-15T06:10:05Z",
+     "post_id": "QTXb667-T2A",
+     "status": "published",
+     "updated": "2026-12-15T06:10:05Z",
+     "url": "https://youtu.be/QTXb667-T2A"
+    }
+   },
+   "sha256": "ac51111c0d2dd7ffa8a56f754389980782423b2549b79889eb9feed57b9b28c2",
+   "title": "Our Moon Is the Only Other World Humans Have Walked on"
   }
  }
 }
