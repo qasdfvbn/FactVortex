@@ -1,0 +1,19 @@
+{
+ "id": "126-taller-morning",
+ "kind": "short",
+ "asset": "126-taller-morning.tar",
+ "sha256": "a34693348ca6bb98da4216c7aedf6d342fa68b459286ea3abe1dd241933b6ecc",
+ "bytes": 16179200,
+ "video_key": "dddd3553c6685d30d86b",
+ "qc": "PASS",
+ "rendered": "2026-12-16T19:12:41Z",
+ "run": "49880188513",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}
