@@ -1,0 +1,19 @@
+{
+ "id": "125-pufferfish-sand-art",
+ "kind": "short",
+ "asset": "125-pufferfish-sand-art.tar",
+ "sha256": "033e917e3f33ad06391d394dddf0ae1cda59f342f984a6a9256802c7cbf83320",
+ "bytes": 32194560,
+ "video_key": "52e901619a3754be4390",
+ "qc": "PASS",
+ "rendered": "2026-12-16T15:08:21Z",
+ "run": "49826783305",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
