@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:36Z",
+ "generated": "2026-12-16T11:26Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d05-3-teaser-planets-real-footage",
    "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
    "category": "Space and Astronomy",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "05-planets-real-footage",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2242,7 +2242,7 @@
     "video produced": 44,
     "passed review": 44,
     "scheduled": 44,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2256,7 +2256,8 @@
   },
   "status": {
    "creative: Ready to Publish": 55,
-   "doc-short: Ready to Publish": 44,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 43,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
    "short: Ready to Publish": 95

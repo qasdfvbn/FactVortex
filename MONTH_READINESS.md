@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-16T10:36Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-16T11:26Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 95 | 95 | 95 | 95 | 0 | 0 | 0 |
 | شورت إبداعي | 55 | 55 | 55 | 55 | 0 | 0 | 0 |
 | وثائقي | 14 | 14 | 14 | 14 | 0 | 0 | 1 |
-| مقتطف وثائقي | 44 | 44 | 44 | 44 | 0 | 0 | 0 |
-| **المجموع** | 208 | 208 | 208 | 208 | 0 | 0 | 1 |
+| مقتطف وثائقي | 44 | 44 | 44 | 44 | 1 | 0 | 0 |
+| **المجموع** | 208 | 208 | 208 | 208 | 1 | 0 | 1 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 16/12 14:25 | 16/12 11:25 | مقتطف وثائقي | d05-3-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-3-teaser-planets-real-footage.tar (sha256 1e5023a620) | — |
+| الأربعاء 16/12 14:25 | 16/12 11:25 | مقتطف وثائقي | d05-3-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1168784932678318/) [instagram](https://www.instagram.com/reel/DhAfaVbp5QI/) [youtube](https://youtu.be/RiY73rYo8Us) |
 | الأربعاء 16/12 15:40 | 16/12 12:40 | شورت إبداعي | c006-heart-pump | Your Heart Pumps About 7,500 Litres of Blood a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c006-heart-pump.tar (sha256 dbff6f7413) | — |
 | الأربعاء 16/12 18:40 | 16/12 15:40 | شورت | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/019-blue-whale-heart.tar (sha256 35a6a77c7c) | — |
 | الأربعاء 16/12 23:10 | 16/12 20:10 | وثائقي | 06-ocean-apex-predators | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/06-ocean-apex-predators.tar (sha256 567ca1c7be) | — |
@@ -263,3 +263,4 @@
 | 2026-12-16 00:40 | 017-eiffel-summer | The Eiffel Tower Grows in Summer | [رابط](https://youtu.be/M2dEiqa9cfg) | [رابط](https://www.instagram.com/reel/Dg_VmZoPJQv/) | [رابط](https://www.facebook.com/reel/4161085590695480/) |
 | 2026-12-16 02:40 | 018-saturn-floats | Saturn Would Float in Water | [رابط](https://youtu.be/dwiYKji5Q3s) | [رابط](https://www.instagram.com/reel/Dg_jVFCz5kD/) | [رابط](https://www.facebook.com/reel/1842894186746420/) |
 | 2026-12-16 04:40 | c005-ocean-zones | Below 1,000 Metres the Ocean Gets No Sunlight | [رابط](https://youtu.be/_D7tRjv5iN0) | [رابط](https://www.instagram.com/reel/Dg_xD0Ch5g1/) | [رابط](https://www.facebook.com/reel/1902728700762451/) |
+| 2026-12-16 11:25 | d05-3-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | [رابط](https://youtu.be/RiY73rYo8Us) | [رابط](https://www.instagram.com/reel/DhAfaVbp5QI/) | [رابط](https://www.facebook.com/reel/1168784932678318/) |

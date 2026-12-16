@@ -974,6 +974,40 @@
    },
    "sha256": "3822590ec52c4a03d2fb397e1efdc915ecd649ddfffbbe0b91d0b2a9ddf98d3d",
    "title": "Below 1,000 Metres the Ocean Gets No Sunlight"
+  },
+  "d05-3-teaser-planets-real-footage": {
+   "created": "2026-12-16T11:25:07Z",
+   "id": "d05-3-teaser-planets-real-footage",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser\n\nA tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\n#SolarSystem #Planets #Nasa\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on YouTube:\n▶️ https://youtu.be/PWy0uJgmvNQ\n\nPhotos via NASA: NASA (public domain); USSF 30th Space Wing/Julio Paz (public domain)",
+     "last_attempt": "2026-12-16T11:25:41Z",
+     "post_id": "1168784932678318",
+     "status": "published",
+     "updated": "2026-12-16T11:26:10Z",
+     "url": "https://www.facebook.com/reel/1168784932678318/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser 🤯\n\nA tour of the Sun and its planets using real images and footage from NASA missions: from the scorching surface of Venus to the storms of Jupiter, the rings of Saturn and the blue world of Neptune.\n\n🎬 Watch the full documentary “A Journey Through the Solar System in Real NASA Images” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#SolarSystem #Planets #Nasa #Saturn #Mars #RealImages\n\nPhotos via NASA: NASA (public domain); USSF 30th Space Wing/Julio Paz (public domain)",
+     "last_attempt": "2026-12-16T11:25:08Z",
+     "post_id": "18126508091284734",
+     "status": "published",
+     "updated": "2026-12-16T11:25:40Z",
+     "url": "https://www.instagram.com/reel/DhAfaVbp5QI/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-16T11:25:07Z",
+     "post_id": "RiY73rYo8Us",
+     "status": "published",
+     "updated": "2026-12-16T11:25:07Z",
+     "url": "https://youtu.be/RiY73rYo8Us"
+    }
+   },
+   "sha256": "535cd42e4213f00e5fc6971157dd6c25ea31c2f7bc39c340ba74e932f2d586ed",
+   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser"
   }
  }
 }
