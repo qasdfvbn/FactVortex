@@ -1042,6 +1042,40 @@
    },
    "sha256": "535cd42e4213f00e5fc6971157dd6c25ea31c2f7bc39c340ba74e932f2d586ed",
    "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser"
+  },
+  "019-blue-whale-heart": {
+   "created": "2026-12-16T15:40:05Z",
+   "id": "019-blue-whale-heart",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Blue Whale's Heart Is the Size of a Car\n\nA blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nHad you heard this before? Which blue whale fact should we cover next?\n\n#BlueWhale #AnimalFacts #OceanFacts\n\nPhotos via Pixabay & Wikimedia Commons: Shulman at English Wikipedia (Public domain); Mike Baird from Morro Bay, USA (CC BY 2.0); National Marine Sanctuaries (Public domain); James St. John (CC BY 2.0); Franziska_Stier (Pixabay Content License); NOAA (Public domain); NOAA Photo Library (Public domain); RizqiPandu (Pixabay Content License)",
+     "last_attempt": "2026-12-16T15:40:40Z",
+     "post_id": "1854786565765948",
+     "status": "published",
+     "updated": "2026-12-16T15:41:08Z",
+     "url": "https://www.facebook.com/reel/1854786565765948/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Blue Whale's Heart Is the Size of a Car 🤯\n\nA blue whale heart preserved by the Royal Ontario Museum weighed about 180 kg. A 2019 study recorded heart rates as low as 2 beats per minute during dives.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#BlueWhale #AnimalFacts #OceanFacts #MarineBiology #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Shulman at English Wikipedia (Public domain); Mike Baird from Morro Bay, USA (CC BY 2.0); National Marine Sanctuaries (Public domain); James St. John (CC BY 2.0); Franziska_Stier (Pixabay Content License); NOAA (Public domain); NOAA Photo Library (Public domain); RizqiPandu (Pixabay Content License)",
+     "last_attempt": "2026-12-16T15:40:05Z",
+     "post_id": "18119082536191494",
+     "status": "published",
+     "updated": "2026-12-16T15:40:39Z",
+     "url": "https://www.instagram.com/reel/DhA8l_Lx4a1/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-16T15:40:05Z",
+     "post_id": "CuPBBc-sfa8",
+     "status": "published",
+     "updated": "2026-12-16T15:40:05Z",
+     "url": "https://youtu.be/CuPBBc-sfa8"
+    }
+   },
+   "sha256": "efc6503b4ad16499df5158853f1bc9ad469f47bcd1a2aa924f90fc94fb39b34c",
+   "title": "A Blue Whale's Heart Is the Size of a Car"
   }
  }
 }

@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-16T15:08Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-16T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **147**; Short slots without a script: **0**
+- Short scripts in stock: **146**; Short slots without a script: **0**
 - Documentary scripts in stock: **14**; documentary slots without a script: **1**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -30,12 +30,12 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 50
+- Wildlife and Animals: 49
 - Strange Science Facts: 45
 - Space and Astronomy: 29
 - Extreme Nature: 29
 - Human Body: 17
-- Ocean and Deep Sea: 16
+- Ocean and Deep Sea: 17
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 16 Dec | 18:40 | 15:40 | Short | A Blue Whale's Heart Is the Size of a Car | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 23:10 | 20:10 | **Documentary** | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | Ready to Publish | YouTube |
 | Thu 17 Dec | 03:40 | 00:40 | Short | This Shrimp's Snap Is Almost as Hot as the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 05:40 | 02:40 | Short | This Tiny Animal Survived Outer Space | Ready to Publish | YouTube, Instagram, Facebook |
@@ -262,3 +261,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 15 Jan | 05:40 | 02:40 | Short | This Jellyfish Has 24 Eyes | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 07:40 | 04:40 | Short | Fish That Glide Through the Air | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 15:40 | 12:40 | Short | In Seahorses, the Fathers Give Birth | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 18:40 | 15:40 | Short | We Have Better Maps of Mars Than Our Ocean Floor | Ready to Publish | YouTube, Instagram, Facebook |

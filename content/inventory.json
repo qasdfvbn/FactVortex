@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-16T15:08Z",
+ "generated": "2026-12-16T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-16T15:40:00Z",
-   "kind": "short",
-   "id": "019-blue-whale-heart",
-   "title": "A Blue Whale's Heart Is the Size of a Car",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-16T20:10:00Z",
    "kind": "documentary",
@@ -2191,6 +2181,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-15T15:40:00Z",
+   "kind": "short",
+   "id": "121-seafloor-maps",
+   "title": "We Have Better Maps of Mars Than Our Ocean Floor",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2237,8 +2237,8 @@
    }
   },
   "slots": {
-   "short": 96,
    "documentary": 15,
+   "short": 96,
    "creative": 54,
    "doc-short": 43
   },
@@ -2249,19 +2249,19 @@
    "documentary: Ready to Publish": 14,
    "short: Ready to Publish": 96
   },
-  "short_scripts_in_stock": 147,
+  "short_scripts_in_stock": 146,
   "documentary_scripts_in_stock": 14,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 50,
+   "Wildlife and Animals": 49,
    "Strange Science Facts": 45,
    "Human Body": 17,
    "Space and Astronomy": 29,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
-   "Ocean and Deep Sea": 16,
+   "Ocean and Deep Sea": 17,
    "Animal Survival": 3,
    "Dinosaurs": 13,
    "Scientific Mysteries": 1
