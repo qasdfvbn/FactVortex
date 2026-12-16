@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-16T04:34Z",
+ "generated": "2026-12-16T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-16T04:40:00Z",
-   "kind": "creative",
-   "id": "c005-ocean-zones",
-   "title": "Below 1,000 Metres the Ocean Gets No Sunlight",
-   "category": "Ocean and Deep Sea",
-   "status": "Ready to Publish",
-   "style": "cutaway",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-16T11:25:00Z",
    "kind": "doc-short",
@@ -2204,25 +2193,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-15T04:40:00Z",
+   "kind": "short",
+   "id": "119-flying-fish",
+   "title": "Fish That Glide Through the Air",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 94,
-    "video produced": 94,
-    "passed review": 94,
-    "scheduled": 94,
+    "script ready": 95,
+    "video produced": 95,
+    "passed review": 95,
+    "scheduled": 95,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 56,
-    "video produced": 56,
-    "passed review": 56,
-    "scheduled": 56,
+    "script ready": 55,
+    "video produced": 55,
+    "passed review": 55,
+    "scheduled": 55,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2250,17 +2249,17 @@
    }
   },
   "slots": {
-   "creative": 56,
    "doc-short": 44,
-   "short": 94,
+   "creative": 55,
+   "short": 95,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 56,
+   "creative: Ready to Publish": 55,
    "doc-short: Ready to Publish": 44,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
-   "short: Ready to Publish": 94
+   "short: Ready to Publish": 95
   },
   "short_scripts_in_stock": 147,
   "documentary_scripts_in_stock": 14,
@@ -2268,13 +2267,13 @@
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Ocean and Deep Sea": 15,
    "Space and Astronomy": 30,
    "Human Body": 18,
    "Wildlife and Animals": 50,
    "Strange Science Facts": 45,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
+   "Ocean and Deep Sea": 15,
    "Animal Survival": 3,
    "Dinosaurs": 13,
    "Scientific Mysteries": 1

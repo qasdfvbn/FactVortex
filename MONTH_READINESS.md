@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-16T04:34Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-16T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 94 | 94 | 94 | 94 | 0 | 0 | 0 |
-| شورت إبداعي | 56 | 56 | 56 | 56 | 0 | 0 | 0 |
+| شورت | 95 | 95 | 95 | 95 | 0 | 0 | 0 |
+| شورت إبداعي | 55 | 55 | 55 | 55 | 0 | 0 | 0 |
 | وثائقي | 14 | 14 | 14 | 14 | 0 | 0 | 1 |
 | مقتطف وثائقي | 44 | 44 | 44 | 44 | 0 | 0 | 0 |
 | **المجموع** | 208 | 208 | 208 | 208 | 0 | 0 | 1 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 16/12 07:40 | 16/12 04:40 | شورت إبداعي | c005-ocean-zones | Below 1,000 Metres the Ocean Gets No Sunlight | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c005-ocean-zones.tar (sha256 0d3180a4ac) | — |
 | الأربعاء 16/12 14:25 | 16/12 11:25 | مقتطف وثائقي | d05-3-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d05-3-teaser-planets-real-footage.tar (sha256 1e5023a620) | — |
 | الأربعاء 16/12 15:40 | 16/12 12:40 | شورت إبداعي | c006-heart-pump | Your Heart Pumps About 7,500 Litres of Blood a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c006-heart-pump.tar (sha256 dbff6f7413) | — |
 | الأربعاء 16/12 18:40 | 16/12 15:40 | شورت | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/019-blue-whale-heart.tar (sha256 35a6a77c7c) | — |
@@ -236,6 +235,7 @@
 | الخميس 14/01 18:40 | 14/01 15:40 | شورت | 116-dinosaur-cancer | Dinosaurs Got Cancer Too | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/116-dinosaur-cancer.tar (sha256 8c6e23150c) | — |
 | الجمعة 15/01 03:40 | 15/01 00:40 | شورت | 117-gastroliths | Some Dinosaurs Swallowed Stones | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/117-gastroliths.tar (sha256 93cbbe35a8) | — |
 | الجمعة 15/01 05:40 | 15/01 02:40 | شورت | 118-box-jellyfish-eyes | This Jellyfish Has 24 Eyes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/118-box-jellyfish-eyes.tar (sha256 4182ed3e73) | — |
+| الجمعة 15/01 07:40 | 15/01 04:40 | شورت | 119-flying-fish | Fish That Glide Through the Air | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/119-flying-fish.tar (sha256 bc7059cdf1) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -262,3 +262,4 @@
 | 2026-12-15 18:10 | d05-2-fact-planets-real-footage | Far Beyond Saturn Are the Ice Giants, Uranus and Neptune | [رابط](https://youtu.be/TSp8PmXmblI) | [رابط](https://www.instagram.com/reel/Dg-o9utO1Jq/) | [رابط](https://www.facebook.com/reel/1936341584166165/) |
 | 2026-12-16 00:40 | 017-eiffel-summer | The Eiffel Tower Grows in Summer | [رابط](https://youtu.be/M2dEiqa9cfg) | [رابط](https://www.instagram.com/reel/Dg_VmZoPJQv/) | [رابط](https://www.facebook.com/reel/4161085590695480/) |
 | 2026-12-16 02:40 | 018-saturn-floats | Saturn Would Float in Water | [رابط](https://youtu.be/dwiYKji5Q3s) | [رابط](https://www.instagram.com/reel/Dg_jVFCz5kD/) | [رابط](https://www.facebook.com/reel/1842894186746420/) |
+| 2026-12-16 04:40 | c005-ocean-zones | Below 1,000 Metres the Ocean Gets No Sunlight | [رابط](https://youtu.be/_D7tRjv5iN0) | [رابط](https://www.instagram.com/reel/Dg_xD0Ch5g1/) | [رابط](https://www.facebook.com/reel/1902728700762451/) |

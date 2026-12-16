@@ -1,0 +1,94 @@
+{
+ "id": "c005-ocean-zones",
+ "title": "Below 1,000 Metres the Ocean Gets No Sunlight",
+ "thumbnail_text": [
+  "NO SUNLIGHT",
+  "BELOW 1 KM"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Below 1,000 metres, the ocean never sees a single ray of sunlight.",
+   "keyword": "NO SUNLIGHT",
+   "visual": {
+    "type": "layers",
+    "unit": "m",
+    "shape": "bands",
+    "show_values": true,
+    "items": [
+     {
+      "label": "Sunlight zone",
+      "thickness": 200
+     },
+     {
+      "label": "Twilight zone",
+      "thickness": 800
+     },
+     {
+      "label": "Midnight zone",
+      "thickness": 3000
+     },
+     {
+      "label": "Abyss",
+      "thickness": 2000
+     },
+     {
+      "label": "Trenches",
+      "thickness": 5000
+     }
+    ]
+   }
+  },
+  {
+   "text": "The top 200 metres, the sunlight zone, is where nearly all ocean plant life grows.",
+   "keyword": "SUNLIGHT ZONE",
+   "visual": {
+    "type": "number",
+    "value": 200,
+    "unit": "m",
+    "label": "deep: the sunlit layer"
+   }
+  },
+  {
+   "text": "In the twilight zone, down to 1,000 metres, only a faint blue glow remains.",
+   "keyword": "TWILIGHT ZONE"
+  },
+  {
+   "text": "But below that, the only light comes from animals that make their own.",
+   "keyword": "MIDNIGHT ZONE"
+  },
+  {
+   "text": "And the deepest trenches drop to almost 11,000 metres. Follow for one strange fact a day.",
+   "keyword": "11,000 M",
+   "visual": {
+    "type": "number",
+    "value": 10935,
+    "unit": "m",
+    "label": "Challenger Deep"
+   }
+  }
+ ],
+ "description": "NOAA Ocean Exploration: the sunlight (epipelagic) zone extends to about 200 m; the twilight (mesopelagic) zone to 1,000 m receives only faint light; below 1,000 m (midnight zone, 1,000 to 4,000 m; abyss, 4,000 to 6,000 m; trenches, 6,000 to about 11,000 m) there is no sunlight. The Challenger Deep is about 10,935 m deep.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "ocean",
+  "deep sea",
+  "marine life",
+  "sea",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Ocean Exploration, How far does light travel in the ocean?",
+  "NOAA, Layers of the ocean (epipelagic to hadalpelagic)",
+  "NOAA, Challenger Deep about 10,935 m"
+ ],
+ "media": [
+  "deep sea",
+  "ocean underwater light rays",
+  "anglerfish"
+ ],
+ "category": "Ocean and Deep Sea",
+ "style": "cutaway",
+ "cta_variant": "more_like",
+ "published_at": "2026-12-16T04:41:10Z"
+}
