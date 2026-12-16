@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-15T22:39Z",
+ "generated": "2026-12-16T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-16T00:40:00Z",
-   "kind": "short",
-   "id": "017-eiffel-summer",
-   "title": "The Eiffel Tower Grows in Summer",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-16T02:40:00Z",
    "kind": "short",
@@ -2204,6 +2194,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-15T00:40:00Z",
+   "kind": "short",
+   "id": "117-gastroliths",
+   "title": "Some Dinosaurs Swallowed Stones",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2262,21 +2262,21 @@
    "documentary: Ready to Publish": 14,
    "short: Ready to Publish": 94
   },
-  "short_scripts_in_stock": 149,
+  "short_scripts_in_stock": 148,
   "documentary_scripts_in_stock": 14,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 46,
    "Space and Astronomy": 31,
    "Ocean and Deep Sea": 14,
    "Human Body": 18,
    "Wildlife and Animals": 50,
+   "Strange Science Facts": 45,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
    "Animal Survival": 3,
-   "Dinosaurs": 12,
+   "Dinosaurs": 13,
    "Scientific Mysteries": 1
   }
  },

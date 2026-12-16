@@ -407,6 +407,40 @@
    "sha256": "62ec3233c3c7c8fb52c7c5abc5e4fc9adbf97989a9f15a64fd4787c31b99cbae",
    "title": "Mount Everest Is Still Growing"
   },
+  "017-eiffel-summer": {
+   "created": "2026-12-16T00:40:05Z",
+   "id": "017-eiffel-summer",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Eiffel Tower Grows in Summer\n\nAccording to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nHad you heard this before? Which eiffel tower fact should we cover next?\n\n#EiffelTower #Physics #Paris\n\nPhotos via Pixabay: Yago_Trillo (Pixabay Content License); TungArt7 (Pixabay Content License); TatianaTz (Pixabay Content License); gray__u (Pixabay Content License); Nico_NCO (Pixabay Content License); zephylwer0 (Pixabay Content License)",
+     "last_attempt": "2026-12-16T00:40:40Z",
+     "post_id": "4161085590695480",
+     "status": "published",
+     "updated": "2026-12-16T00:41:12Z",
+     "url": "https://www.facebook.com/reel/4161085590695480/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Eiffel Tower Grows in Summer 🤯\n\nAccording to the Eiffel Tower's official site, thermal expansion can make the tower grow by up to about 15 cm in hot weather.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#EiffelTower #Physics #Paris #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: Yago_Trillo (Pixabay Content License); TungArt7 (Pixabay Content License); TatianaTz (Pixabay Content License); gray__u (Pixabay Content License); Nico_NCO (Pixabay Content License); zephylwer0 (Pixabay Content License)",
+     "last_attempt": "2026-12-16T00:40:06Z",
+     "post_id": "18121132742619862",
+     "status": "published",
+     "updated": "2026-12-16T00:40:39Z",
+     "url": "https://www.instagram.com/reel/Dg_VmZoPJQv/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-16T00:40:05Z",
+     "post_id": "M2dEiqa9cfg",
+     "status": "published",
+     "updated": "2026-12-16T00:40:05Z",
+     "url": "https://youtu.be/M2dEiqa9cfg"
+    }
+   },
+   "sha256": "400acd289106a1d6e60859600638cd368eb32b02ddab47f993ddbe6af997bdf8",
+   "title": "The Eiffel Tower Grows in Summer"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",
