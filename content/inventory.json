@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:27Z",
+ "generated": "2026-12-16T12:41Z",
  "days": 30,
  "items": [
   {
@@ -12,17 +12,6 @@
    "doc": "05-planets-real-footage",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-16T12:40:00Z",
-   "kind": "creative",
-   "id": "c006-heart-pump",
-   "title": "Your Heart Pumps About 7,500 Litres of Blood a Day",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "style": "whiteboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
   },
   {
    "at": "2026-12-16T15:40:00Z",
@@ -2203,25 +2192,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-15T12:40:00Z",
+   "kind": "short",
+   "id": "120-seahorse-fathers",
+   "title": "In Seahorses, the Fathers Give Birth",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 95,
-    "video produced": 95,
-    "passed review": 95,
-    "scheduled": 95,
+    "script ready": 96,
+    "video produced": 96,
+    "passed review": 96,
+    "scheduled": 96,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 55,
-    "video produced": 55,
-    "passed review": 55,
-    "scheduled": 55,
+    "script ready": 54,
+    "video produced": 54,
+    "passed review": 54,
+    "scheduled": 54,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2250,17 +2249,17 @@
   },
   "slots": {
    "doc-short": 44,
-   "creative": 55,
-   "short": 95,
-   "documentary": 15
+   "short": 96,
+   "documentary": 15,
+   "creative": 54
   },
   "status": {
-   "creative: Ready to Publish": 55,
+   "creative: Ready to Publish": 54,
    "doc-short: Published": 1,
    "doc-short: Ready to Publish": 43,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
-   "short: Ready to Publish": 95
+   "short: Ready to Publish": 96
   },
   "short_scripts_in_stock": 147,
   "documentary_scripts_in_stock": 14,
@@ -2269,12 +2268,12 @@
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Space and Astronomy": 30,
-   "Human Body": 18,
    "Wildlife and Animals": 50,
    "Strange Science Facts": 45,
+   "Human Body": 17,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
-   "Ocean and Deep Sea": 15,
+   "Ocean and Deep Sea": 16,
    "Animal Survival": 3,
    "Dinosaurs": 13,
    "Scientific Mysteries": 1

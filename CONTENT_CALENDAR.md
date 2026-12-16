@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-16T11:27Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-16T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,19 +11,19 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 55 |
+| creative | Ready to Publish | 54 |
 | doc-short | Published | 1 |
 | doc-short | Ready to Publish | 43 |
 | documentary | Missing | 1 |
 | documentary | Ready to Publish | 14 |
-| short | Ready to Publish | 95 |
+| short | Ready to Publish | 96 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 95 | 95 | 95 | 95 | 0 | 0 | 0 | 0 |
-| creative | 55 | 55 | 55 | 55 | 0 | 0 | 0 | 0 |
+| short | 96 | 96 | 96 | 96 | 0 | 0 | 0 | 0 |
+| creative | 54 | 54 | 54 | 54 | 0 | 0 | 0 | 0 |
 | documentary | 14 | 14 | 14 | 14 | 0 | 0 | 1 | 1 |
 | doc-short | 44 | 44 | 44 | 44 | 1 | 0 | 0 | 0 |
 
@@ -35,8 +35,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Strange Science Facts: 45
 - Space and Astronomy: 30
 - Extreme Nature: 29
-- Human Body: 18
-- Ocean and Deep Sea: 15
+- Human Body: 17
+- Ocean and Deep Sea: 16
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
@@ -56,7 +56,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
 | Wed 16 Dec | 14:25 | 11:25 | Doc Short | A Journey Through the Solar System in Real NASA Images – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
-| Wed 16 Dec | 15:40 | 12:40 | Creative Short | Your Heart Pumps About 7,500 Litres of Blood a Day | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 18:40 | 15:40 | Short | A Blue Whale's Heart Is the Size of a Car | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 16 Dec | 23:10 | 20:10 | **Documentary** | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | Ready to Publish | YouTube |
 | Thu 17 Dec | 03:40 | 00:40 | Short | This Shrimp's Snap Is Almost as Hot as the Sun | Ready to Publish | YouTube, Instagram, Facebook |
@@ -264,3 +263,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 15 Jan | 03:40 | 00:40 | Short | Some Dinosaurs Swallowed Stones | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 05:40 | 02:40 | Short | This Jellyfish Has 24 Eyes | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 07:40 | 04:40 | Short | Fish That Glide Through the Air | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 15:40 | 12:40 | Short | In Seahorses, the Fathers Give Birth | Ready to Publish | YouTube, Instagram, Facebook |
