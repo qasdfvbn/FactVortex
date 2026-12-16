@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-16T00:42Z",
+ "generated": "2026-12-16T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-16T02:40:00Z",
-   "kind": "short",
-   "id": "018-saturn-floats",
-   "title": "Saturn Would Float in Water",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-16T04:40:00Z",
    "kind": "creative",
@@ -2204,6 +2194,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-15T02:40:00Z",
+   "kind": "short",
+   "id": "118-box-jellyfish-eyes",
+   "title": "This Jellyfish Has 24 Eyes",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2250,9 +2250,9 @@
    }
   },
   "slots": {
-   "short": 94,
    "creative": 56,
    "doc-short": 44,
+   "short": 94,
    "documentary": 15
   },
   "status": {
@@ -2262,14 +2262,14 @@
    "documentary: Ready to Publish": 14,
    "short: Ready to Publish": 94
   },
-  "short_scripts_in_stock": 148,
+  "short_scripts_in_stock": 147,
   "documentary_scripts_in_stock": 14,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 31,
-   "Ocean and Deep Sea": 14,
+   "Ocean and Deep Sea": 15,
+   "Space and Astronomy": 30,
    "Human Body": 18,
    "Wildlife and Animals": 50,
    "Strange Science Facts": 45,
