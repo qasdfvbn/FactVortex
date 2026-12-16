@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-16T12:41Z",
+ "generated": "2026-12-16T15:01Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-16T11:25:00Z",
-   "kind": "doc-short",
-   "id": "d05-3-teaser-planets-real-footage",
-   "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser",
-   "category": "Space and Astronomy",
-   "status": "Published",
-   "doc": "05-planets-real-footage",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-16T15:40:00Z",
    "kind": "short",
@@ -2237,25 +2226,24 @@
     "to prepare": 1
    },
    "doc-short": {
-    "script ready": 44,
-    "video produced": 44,
-    "passed review": 44,
-    "scheduled": 44,
-    "published": 1,
+    "script ready": 43,
+    "video produced": 43,
+    "passed review": 43,
+    "scheduled": 43,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 44,
    "short": 96,
    "documentary": 15,
-   "creative": 54
+   "creative": 54,
+   "doc-short": 43
   },
   "status": {
    "creative: Ready to Publish": 54,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 43,
    "documentary: Missing": 1,
    "documentary: Ready to Publish": 14,
@@ -2267,10 +2255,10 @@
   "documentary_scripts_needed": 1,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 30,
    "Wildlife and Animals": 50,
    "Strange Science Facts": 45,
    "Human Body": 17,
+   "Space and Astronomy": 29,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
    "Ocean and Deep Sea": 16,
@@ -2310,10 +2298,10 @@
   }
  },
  "resources": {
-  "shorts": 194,
+  "shorts": 193,
   "documentaries": 15,
-  "runner_hours": 72.8,
-  "artifact_gb": 11.8,
+  "runner_hours": 72.5,
+  "artifact_gb": 11.7,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",

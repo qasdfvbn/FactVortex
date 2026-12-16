@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-16T12:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-16T15:01Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 96 | 96 | 96 | 96 | 0 | 0 | 0 |
 | شورت إبداعي | 54 | 54 | 54 | 54 | 0 | 0 | 0 |
 | وثائقي | 14 | 14 | 14 | 14 | 0 | 0 | 1 |
-| مقتطف وثائقي | 44 | 44 | 44 | 44 | 1 | 0 | 0 |
-| **المجموع** | 208 | 208 | 208 | 208 | 1 | 0 | 1 |
+| مقتطف وثائقي | 43 | 43 | 43 | 43 | 0 | 0 | 0 |
+| **المجموع** | 207 | 207 | 207 | 207 | 0 | 0 | 1 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 16/12 14:25 | 16/12 11:25 | مقتطف وثائقي | d05-3-teaser-planets-real-footage | A Journey Through the Solar System in Real NASA Images / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1168784932678318/) [instagram](https://www.instagram.com/reel/DhAfaVbp5QI/) [youtube](https://youtu.be/RiY73rYo8Us) |
 | الأربعاء 16/12 18:40 | 16/12 15:40 | شورت | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/019-blue-whale-heart.tar (sha256 35a6a77c7c) | — |
 | الأربعاء 16/12 23:10 | 16/12 20:10 | وثائقي | 06-ocean-apex-predators | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/06-ocean-apex-predators.tar (sha256 567ca1c7be) | — |
 | الخميس 17/12 03:40 | 17/12 00:40 | شورت | 020-pistol-shrimp | This Shrimp's Snap Is Almost as Hot as the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/020-pistol-shrimp.tar (sha256 ce0e04cee0) | — |
