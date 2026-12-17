@@ -1,0 +1,19 @@
+{
+ "id": "129-tickle-yourself",
+ "kind": "short",
+ "asset": "129-tickle-yourself.tar",
+ "sha256": "c492a57e70bef0d9fb453dc065b2cc31d1c9d2440d9f53f0b98d8a189c02ca2d",
+ "bytes": 21063680,
+ "video_key": "1731930da047b07b2e84",
+ "qc": "PASS",
+ "rendered": "2026-12-17T06:03:48Z",
+ "run": "49987509742",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
