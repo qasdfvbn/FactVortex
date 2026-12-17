@@ -1,0 +1,78 @@
+{
+ "id": "d06-2-fact-ocean-apex-predators",
+ "title": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light",
+ "thumbnail_text": [
+  "THEIR OWN",
+  "LIGHT"
+ ],
+ "beats": [
+  {
+   "text": "In the deep, where sunlight never reaches, many hunters make their own light.",
+   "keyword": "THEIR OWN LIGHT"
+  },
+  {
+   "text": "The female anglerfish dangles a glowing lure in front of her mouth, lit by bacteria living inside it, and waits for curious prey to come close.",
+   "keyword": ""
+  },
+  {
+   "text": "Their prey includes the giant squid, a creature so elusive that it was first filmed alive in its natural habitat only in the twenty first century.",
+   "keyword": "THE GIANT SQUID"
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "In the deep, where sunlight never reaches, many hunters make their own light. Here is what scientists found.\n\nTheir prey includes the giant squid, a creature so elusive that it was first filmed alive in its natural habitat only in the twenty first century.\n\n#Ocean #Predators #GreatWhiteShark #Orca #Documentary #FactVortex #Shorts",
+ "tags": [
+  "ocean",
+  "predators",
+  "great white shark",
+  "orca",
+  "killer whale",
+  "shark",
+  "leopard seal",
+  "sperm whale",
+  "marine biology",
+  "ocean documentary",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Fisheries: great white shark, killer whale, sperm whale species pages (fisheries.noaa.gov)",
+  "Smithsonian Ocean: sharks and rays, killer whales (ocean.si.edu)",
+  "IUCN Red List: Carcharodon carcharias, Orcinus orca, Hydrurga leptonyx, Physeter macrocephalus",
+  "Kalmijn, A. J. (1971) The electric sense of sharks and rays, Journal of Experimental Biology 55",
+  "Jorgensen et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9",
+  "Pitman & Durban (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales, Marine Mammal Science 28"
+ ],
+ "media": [
+  "deep sea",
+  "deep sea fish",
+  "deep sea fish",
+  "bioluminescence",
+  "deep sea",
+  "Physeter macrocephalus",
+  "squid",
+  "sperm whale",
+  "deep sea fish"
+ ],
+ "documentary": {
+  "id": "06-ocean-apex-predators",
+  "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep",
+  "short_title": "Apex Predators of the Ocean",
+  "youtube_id": "OM_-6SNcU4U",
+  "url": "https://youtu.be/OM_-6SNcU4U"
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   7
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-17T14:10:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-17T14:11:15Z"
+}

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-17T13:51Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-17T14:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 98 | 98 | 98 | 98 | 0 | 0 | 0 |
 | شورت إبداعي | 52 | 52 | 52 | 52 | 0 | 0 | 0 |
 | وثائقي | 13 | 13 | 13 | 13 | 0 | 0 | 2 |
-| مقتطف وثائقي | 42 | 42 | 42 | 42 | 0 | 0 | 0 |
-| **المجموع** | 205 | 205 | 205 | 205 | 0 | 0 | 2 |
+| مقتطف وثائقي | 42 | 42 | 42 | 42 | 1 | 0 | 0 |
+| **المجموع** | 205 | 205 | 205 | 205 | 1 | 0 | 2 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 17/12 17:10 | 17/12 14:10 | مقتطف وثائقي | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-2-fact-ocean-apex-predators.tar (sha256 a16246272d) | — |
+| الخميس 17/12 17:10 | 17/12 14:10 | مقتطف وثائقي | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | منشور | — | [facebook](https://www.facebook.com/reel/2028979861397732/) [instagram](https://www.instagram.com/reel/DhDXFxGhlsP/) [youtube](https://youtu.be/281IPmCZQcc) |
 | الخميس 17/12 18:40 | 17/12 15:40 | شورت | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/022-phytoplankton-oxygen.tar (sha256 c097446101) | — |
 | الجمعة 18/12 03:40 | 18/12 00:40 | شورت | 023-hummingbird-heart | A Hummingbird's Heart Beats 1,200 Times a Minute | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/023-hummingbird-heart.tar (sha256 527c65e5e8) | — |
 | الجمعة 18/12 05:40 | 18/12 02:40 | شورت | 024-sunlight-8-minutes | The Sunlight You See Is 8 Minutes Old | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/024-sunlight-8-minutes.tar (sha256 e5d1bcc8c3) | — |
@@ -270,3 +270,4 @@
 | 2026-12-17 04:40 | c007-blood-vessel-length | Your Blood Vessels Could Circle Earth 2.5 Times | [رابط](https://youtu.be/KbU_8ZncpAA) | [رابط](https://www.instagram.com/reel/DhCV2q_hLsL/) | [رابط](https://www.facebook.com/reel/2404921090291769/) |
 | 2026-12-17 05:55 | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | [رابط](https://youtu.be/ZMK03TRvrnM) | [رابط](https://www.instagram.com/reel/DhCecFozywI/) | [رابط](https://www.facebook.com/reel/1058861963912164/) |
 | 2026-12-17 12:40 | c008-planets-between-earth-moon | Every Planet Could Fit Between Earth and the Moon | [رابط](https://youtu.be/xV__Rk6zuJU) | [رابط](https://www.instagram.com/reel/DhDMyT2TW-u/) | [رابط](https://www.facebook.com/reel/1169417155628392/) |
+| 2026-12-17 14:10 | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | [رابط](https://youtu.be/281IPmCZQcc) | [رابط](https://www.instagram.com/reel/DhDXFxGhlsP/) | [رابط](https://www.facebook.com/reel/2028979861397732/) |

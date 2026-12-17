@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-17T13:51Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-17T14:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 52 |
-| doc-short | Ready to Publish | 42 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 41 |
 | documentary | Missing | 2 |
 | documentary | Ready to Publish | 13 |
 | short | Ready to Publish | 98 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 98 | 98 | 98 | 98 | 0 | 0 | 0 | 0 |
 | creative | 52 | 52 | 52 | 52 | 0 | 0 | 0 | 0 |
 | documentary | 13 | 13 | 13 | 13 | 0 | 0 | 2 | 2 |
-| doc-short | 42 | 42 | 42 | 42 | 0 | 0 | 0 | 0 |
+| doc-short | 42 | 42 | 42 | 42 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 17 Dec | 17:10 | 14:10 | Doc Short | Where Sunlight Never Reaches, Many Hunters Make Their Own Light (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 17:10 | 14:10 | Doc Short | Where Sunlight Never Reaches, Many Hunters Make Their Own Light (fact) | Published | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 18:40 | 15:40 | Short | Half Your Oxygen Comes From the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 03:40 | 00:40 | Short | A Hummingbird's Heart Beats 1,200 Times a Minute | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 05:40 | 02:40 | Short | The Sunlight You See Is 8 Minutes Old | Ready to Publish | YouTube, Instagram, Facebook |
