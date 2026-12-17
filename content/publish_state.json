@@ -1101,6 +1101,40 @@
    },
    "sha256": "535cd42e4213f00e5fc6971157dd6c25ea31c2f7bc39c340ba74e932f2d586ed",
    "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser"
+  },
+  "020-pistol-shrimp": {
+   "created": "2026-12-17T00:40:05Z",
+   "id": "020-pistol-shrimp",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "This Shrimp's Snap Is Almost as Hot as the Sun\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nHad you heard this before? Which pistol shrimp fact should we cover next?\n\n#PistolShrimp #AnimalFacts #OceanFacts\n\nPhotos via Pixabay & Wikimedia Commons: National Marine Sanctuaries (Public domain); makar92 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Microsoft Copilot (Public domain); Hassas_Arts (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
+     "last_attempt": "2026-12-17T00:40:43Z",
+     "post_id": "1523241336417887",
+     "status": "published",
+     "updated": "2026-12-17T00:41:16Z",
+     "url": "https://www.facebook.com/reel/1523241336417887/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "This Shrimp's Snap Is Almost as Hot as the Sun 🤯\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#PistolShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: National Marine Sanctuaries (Public domain); makar92 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Microsoft Copilot (Public domain); Hassas_Arts (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
+     "last_attempt": "2026-12-17T00:40:06Z",
+     "post_id": "18174211813411435",
+     "status": "published",
+     "updated": "2026-12-17T00:40:42Z",
+     "url": "https://www.instagram.com/reel/DhB6ZIlJ7nG/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-17T00:40:05Z",
+     "post_id": "ZNt-cYt17F8",
+     "status": "published",
+     "updated": "2026-12-17T00:40:05Z",
+     "url": "https://youtu.be/ZNt-cYt17F8"
+    }
+   },
+   "sha256": "3d432d37f7af306797d48ba2d8b6cd3c4a67ba19c48636acd35b917eb3f182c7",
+   "title": "This Shrimp's Snap Is Almost as Hot as the Sun"
   }
  }
 }

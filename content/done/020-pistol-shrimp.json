@@ -51,5 +51,8 @@
  "sources": [
   "Lohse et al., Nature (2001)",
   "Smithsonian Ocean: Snapping shrimp"
- ]
+ ],
+ "cta_variant": "control",
+ "format": "real",
+ "published_at": "2026-12-17T00:41:17Z"
 }
