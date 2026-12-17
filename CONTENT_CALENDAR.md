@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 53 |
-| doc-short | Ready to Publish | 43 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 42 |
 | documentary | Missing | 2 |
 | documentary | Ready to Publish | 13 |
 | short | Ready to Publish | 97 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 97 | 97 | 97 | 97 | 0 | 0 | 0 | 0 |
 | creative | 53 | 53 | 53 | 53 | 0 | 0 | 0 | 0 |
 | documentary | 13 | 13 | 13 | 13 | 0 | 0 | 2 | 2 |
-| doc-short | 43 | 43 | 43 | 43 | 0 | 0 | 0 | 0 |
+| doc-short | 43 | 43 | 43 | 43 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 17 Dec | 08:55 | 05:55 | Doc Short | The Great White's Senses Are Astonishing (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 17 Dec | 08:55 | 05:55 | Doc Short | The Great White's Senses Are Astonishing (moment) | Published | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 15:40 | 12:40 | Creative Short | Every Planet Could Fit Between Earth and the Moon | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 17:10 | 14:10 | Doc Short | Where Sunlight Never Reaches, Many Hunters Make Their Own Light (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 18:40 | 15:40 | Short | Half Your Oxygen Comes From the Ocean | Ready to Publish | YouTube, Instagram, Facebook |

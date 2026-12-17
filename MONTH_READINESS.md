@@ -20,14 +20,14 @@
 | شورت | 97 | 97 | 97 | 97 | 0 | 0 | 0 |
 | شورت إبداعي | 53 | 53 | 53 | 53 | 0 | 0 | 0 |
 | وثائقي | 13 | 13 | 13 | 13 | 0 | 0 | 2 |
-| مقتطف وثائقي | 43 | 43 | 43 | 43 | 0 | 0 | 0 |
-| **المجموع** | 206 | 206 | 206 | 206 | 0 | 0 | 2 |
+| مقتطف وثائقي | 43 | 43 | 43 | 43 | 1 | 0 | 0 |
+| **المجموع** | 206 | 206 | 206 | 206 | 1 | 0 | 2 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 17/12 08:55 | 17/12 05:55 | مقتطف وثائقي | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-1-moment-ocean-apex-predators.tar (sha256 0cb04691a6) | — |
+| الخميس 17/12 08:55 | 17/12 05:55 | مقتطف وثائقي | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | منشور | — | [facebook](https://www.facebook.com/reel/1058861963912164/) [instagram](https://www.instagram.com/reel/DhCecFozywI/) [youtube](https://youtu.be/ZMK03TRvrnM) |
 | الخميس 17/12 15:40 | 17/12 12:40 | شورت إبداعي | c008-planets-between-earth-moon | Every Planet Could Fit Between Earth and the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c008-planets-between-earth-moon.tar (sha256 504ded9b68) | — |
 | الخميس 17/12 17:10 | 17/12 14:10 | مقتطف وثائقي | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-2-fact-ocean-apex-predators.tar (sha256 a16246272d) | — |
 | الخميس 17/12 18:40 | 17/12 15:40 | شورت | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/022-phytoplankton-oxygen.tar (sha256 c097446101) | — |
@@ -269,3 +269,4 @@
 | 2026-12-17 00:40 | 020-pistol-shrimp | This Shrimp's Snap Is Almost as Hot as the Sun | [رابط](https://youtu.be/ZNt-cYt17F8) | [رابط](https://www.instagram.com/reel/DhB6ZIlJ7nG/) | [رابط](https://www.facebook.com/reel/1523241336417887/) |
 | 2026-12-17 02:40 | 021-tardigrades-space | This Tiny Animal Survived Outer Space | [رابط](https://youtu.be/ZfbXWsvJUMM) | [رابط](https://www.instagram.com/reel/DhCIHw8Bk5Z/) | [رابط](https://www.facebook.com/reel/1876391820170884/) |
 | 2026-12-17 04:40 | c007-blood-vessel-length | Your Blood Vessels Could Circle Earth 2.5 Times | [رابط](https://youtu.be/KbU_8ZncpAA) | [رابط](https://www.instagram.com/reel/DhCV2q_hLsL/) | [رابط](https://www.facebook.com/reel/2404921090291769/) |
+| 2026-12-17 05:55 | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | [رابط](https://youtu.be/ZMK03TRvrnM) | [رابط](https://www.instagram.com/reel/DhCecFozywI/) | [رابط](https://www.facebook.com/reel/1058861963912164/) |

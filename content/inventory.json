@@ -8,7 +8,7 @@
    "id": "d06-1-moment-ocean-apex-predators",
    "title": "The Great White's Senses Are Astonishing",
    "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "06-ocean-apex-predators",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2227,7 +2227,7 @@
     "video produced": 43,
     "passed review": 43,
     "scheduled": 43,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2241,7 +2241,8 @@
   },
   "status": {
    "creative: Ready to Publish": 53,
-   "doc-short: Ready to Publish": 43,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 42,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
    "short: Ready to Publish": 97
