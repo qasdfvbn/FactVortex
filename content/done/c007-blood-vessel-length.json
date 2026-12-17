@@ -1,0 +1,97 @@
+{
+ "id": "c007-blood-vessel-length",
+ "title": "Your Blood Vessels Could Circle Earth 2.5 Times",
+ "thumbnail_text": [
+  "AROUND EARTH",
+  "2.5 TIMES"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Your blood vessels could circle Earth 2.5 times.",
+   "keyword": "AROUND THE EARTH",
+   "visual": {
+    "type": "compare",
+    "unit": "km",
+    "items": [
+     {
+      "label": "Your blood vessels",
+      "value": 100000
+     },
+     {
+      "label": "Earth's equator",
+      "value": 40075
+     }
+    ]
+   }
+  },
+  {
+   "text": "An often-quoted estimate puts their length at about 100,000 kilometres.",
+   "keyword": "100,000 KM",
+   "visual": {
+    "type": "number",
+    "value": 100000,
+    "unit": "km",
+    "label": "an often-quoted estimate"
+   }
+  },
+  {
+   "text": "Most of that is capillaries, so narrow that red blood cells squeeze through in single file.",
+   "keyword": "SINGLE FILE",
+   "visual": {
+    "type": "scale",
+    "unit": "µm",
+    "items": [
+     {
+      "label": "Human hair",
+      "size": 70
+     },
+     {
+      "label": "Capillary",
+      "size": 8
+     }
+    ]
+   }
+  },
+  {
+   "text": "So how does blood climb back up from your feet? Veins have one-way valves.",
+   "keyword": "ONE-WAY VALVES",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Muscle squeezes the vein",
+     "Blood is pushed up",
+     "Valve closes behind it",
+     "Blood can't fall back"
+    ]
+   }
+  },
+  {
+   "text": "And every step you take helps pump it home. Follow for one strange fact a day.",
+   "keyword": "EVERY STEP"
+  }
+ ],
+ "description": "The Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells (about 7.5 micrometres) pass in single file; a human hair is about 70 micrometres thick. Veins have one-way valves; leg muscles squeeze veins to return blood.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "anatomy",
+  "blood",
+  "biology",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "The Franklin Institute, Blood vessels (about 60,000 miles)",
+  "Encyclopaedia Britannica, Capillary",
+  "Encyclopaedia Britannica, Vein (valves)"
+ ],
+ "media": [
+  "blood vessels",
+  "red blood cells microscope",
+  "running legs"
+ ],
+ "category": "Human Body",
+ "style": "scale",
+ "cta_variant": "tomorrow",
+ "published_at": "2026-12-17T04:41:08Z"
+}

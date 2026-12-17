@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-17T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-17T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 96 | 96 | 96 | 96 | 0 | 0 | 0 |
-| شورت إبداعي | 54 | 54 | 54 | 54 | 0 | 0 | 0 |
+| شورت | 97 | 97 | 97 | 97 | 0 | 0 | 0 |
+| شورت إبداعي | 53 | 53 | 53 | 53 | 0 | 0 | 0 |
 | وثائقي | 13 | 13 | 13 | 13 | 0 | 0 | 2 |
 | مقتطف وثائقي | 43 | 43 | 43 | 43 | 0 | 0 | 0 |
 | **المجموع** | 206 | 206 | 206 | 206 | 0 | 0 | 2 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 17/12 07:40 | 17/12 04:40 | شورت إبداعي | c007-blood-vessel-length | Your Blood Vessels Could Circle Earth 2.5 Times | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c007-blood-vessel-length.tar (sha256 05f9e1488e) | — |
 | الخميس 17/12 08:55 | 17/12 05:55 | مقتطف وثائقي | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-1-moment-ocean-apex-predators.tar (sha256 0cb04691a6) | — |
 | الخميس 17/12 15:40 | 17/12 12:40 | شورت إبداعي | c008-planets-between-earth-moon | Every Planet Could Fit Between Earth and the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c008-planets-between-earth-moon.tar (sha256 504ded9b68) | — |
 | الخميس 17/12 17:10 | 17/12 14:10 | مقتطف وثائقي | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-2-fact-ocean-apex-predators.tar (sha256 a16246272d) | — |
@@ -235,6 +234,7 @@
 | الجمعة 15/01 23:10 | 15/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 16/01 03:40 | 16/01 00:40 | شورت | 122-turtle-sand-temperature | Sand Temperature Decides If Turtles Are Boys or Girls | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/122-turtle-sand-temperature.tar (sha256 007cc285d8) | — |
 | السبت 16/01 05:40 | 16/01 02:40 | شورت | 123-sunfish-eggs | This Fish Lays 300 Million Eggs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/123-sunfish-eggs.tar (sha256 d52a8b14bf) | — |
+| السبت 16/01 07:40 | 16/01 04:40 | شورت | 124-dolphin-half-sleep | Dolphins Sleep With Half Their Brain | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/124-dolphin-half-sleep.tar (sha256 180c97b10e) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -268,3 +268,4 @@
 | 2026-12-16 16:11 | 06-ocean-apex-predators | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | [رابط](https://youtu.be/OM_-6SNcU4U) | pending | pending |
 | 2026-12-17 00:40 | 020-pistol-shrimp | This Shrimp's Snap Is Almost as Hot as the Sun | [رابط](https://youtu.be/ZNt-cYt17F8) | [رابط](https://www.instagram.com/reel/DhB6ZIlJ7nG/) | [رابط](https://www.facebook.com/reel/1523241336417887/) |
 | 2026-12-17 02:40 | 021-tardigrades-space | This Tiny Animal Survived Outer Space | [رابط](https://youtu.be/ZfbXWsvJUMM) | [رابط](https://www.instagram.com/reel/DhCIHw8Bk5Z/) | [رابط](https://www.facebook.com/reel/1876391820170884/) |
+| 2026-12-17 04:40 | c007-blood-vessel-length | Your Blood Vessels Could Circle Earth 2.5 Times | [رابط](https://youtu.be/KbU_8ZncpAA) | [رابط](https://www.instagram.com/reel/DhCV2q_hLsL/) | [رابط](https://www.facebook.com/reel/2404921090291769/) |

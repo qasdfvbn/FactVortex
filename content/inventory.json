@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-17T02:41Z",
+ "generated": "2026-12-17T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-17T04:40:00Z",
-   "kind": "creative",
-   "id": "c007-blood-vessel-length",
-   "title": "Your Blood Vessels Could Circle Earth 2.5 Times",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "style": "scale",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-17T05:55:00Z",
    "kind": "doc-short",
@@ -2189,25 +2178,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-16T04:40:00Z",
+   "kind": "short",
+   "id": "124-dolphin-half-sleep",
+   "title": "Dolphins Sleep With Half Their Brain",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 96,
-    "video produced": 96,
-    "passed review": 96,
-    "scheduled": 96,
+    "script ready": 97,
+    "video produced": 97,
+    "passed review": 97,
+    "scheduled": 97,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 54,
-    "video produced": 54,
-    "passed review": 54,
-    "scheduled": 54,
+    "script ready": 53,
+    "video produced": 53,
+    "passed review": 53,
+    "scheduled": 53,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2235,17 +2234,17 @@
    }
   },
   "slots": {
-   "creative": 54,
    "doc-short": 43,
-   "short": 96,
+   "creative": 53,
+   "short": 97,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 54,
+   "creative: Ready to Publish": 53,
    "doc-short: Ready to Publish": 43,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
-   "short: Ready to Publish": 96
+   "short: Ready to Publish": 97
   },
   "short_scripts_in_stock": 144,
   "documentary_scripts_in_stock": 13,
@@ -2253,13 +2252,13 @@
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 17,
    "Wildlife and Animals": 47,
    "Space and Astronomy": 29,
    "Strange Science Facts": 44,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
-   "Ocean and Deep Sea": 19,
+   "Human Body": 16,
+   "Ocean and Deep Sea": 20,
    "Animal Survival": 3,
    "Dinosaurs": 13,
    "Scientific Mysteries": 1

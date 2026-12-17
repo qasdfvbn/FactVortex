@@ -966,6 +966,40 @@
    "sha256": "248e59dbb9756f8797757fb622bb4238fa95f9bd9ef48013a442a2dd4a4ca6b2",
    "title": "Your Heart Pumps About 7,500 Litres of Blood a Day"
   },
+  "c007-blood-vessel-length": {
+   "created": "2026-12-17T04:40:05Z",
+   "id": "c007-blood-vessel-length",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Your Blood Vessels Could Circle Earth 2.5 Times\n\nThe Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells (about 7.5 micrometres) pass in single file; a human hair is about 70 micrometres thick. Veins have one-way valves; leg muscles squeeze…\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Anatomy #Blood",
+     "last_attempt": "2026-12-17T04:40:39Z",
+     "post_id": "2404921090291769",
+     "status": "published",
+     "updated": "2026-12-17T04:41:07Z",
+     "url": "https://www.facebook.com/reel/2404921090291769/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Your Blood Vessels Could Circle Earth 2.5 Times 🤯\n\nThe Franklin Institute: an often-quoted estimate puts the length of an adult's blood vessels at about 60,000 miles (about 100,000 km), roughly 2.5 times Earth's equator (40,075 km). Capillaries are about 5 to 10 micrometres wide (about 8), so red blood cells…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Anatomy #Blood #Biology #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-17T04:40:06Z",
+     "post_id": "18112874048564146",
+     "status": "published",
+     "updated": "2026-12-17T04:40:38Z",
+     "url": "https://www.instagram.com/reel/DhCV2q_hLsL/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-17T04:40:05Z",
+     "post_id": "KbU_8ZncpAA",
+     "status": "published",
+     "updated": "2026-12-17T04:40:05Z",
+     "url": "https://youtu.be/KbU_8ZncpAA"
+    }
+   },
+   "sha256": "c712faf3ff3b0d0b880de8e1949b679c44c8490dc03a7de19d3b0130be7a15fe",
+   "title": "Your Blood Vessels Could Circle Earth 2.5 Times"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
