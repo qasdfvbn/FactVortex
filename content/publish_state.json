@@ -509,6 +509,74 @@
    "sha256": "efc6503b4ad16499df5158853f1bc9ad469f47bcd1a2aa924f90fc94fb39b34c",
    "title": "A Blue Whale's Heart Is the Size of a Car"
   },
+  "020-pistol-shrimp": {
+   "created": "2026-12-17T00:40:05Z",
+   "id": "020-pistol-shrimp",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "This Shrimp's Snap Is Almost as Hot as the Sun\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nHad you heard this before? Which pistol shrimp fact should we cover next?\n\n#PistolShrimp #AnimalFacts #OceanFacts\n\nPhotos via Pixabay & Wikimedia Commons: National Marine Sanctuaries (Public domain); makar92 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Microsoft Copilot (Public domain); Hassas_Arts (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
+     "last_attempt": "2026-12-17T00:40:43Z",
+     "post_id": "1523241336417887",
+     "status": "published",
+     "updated": "2026-12-17T00:41:16Z",
+     "url": "https://www.facebook.com/reel/1523241336417887/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "This Shrimp's Snap Is Almost as Hot as the Sun 🤯\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#PistolShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: National Marine Sanctuaries (Public domain); makar92 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Microsoft Copilot (Public domain); Hassas_Arts (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
+     "last_attempt": "2026-12-17T00:40:06Z",
+     "post_id": "18174211813411435",
+     "status": "published",
+     "updated": "2026-12-17T00:40:42Z",
+     "url": "https://www.instagram.com/reel/DhB6ZIlJ7nG/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-17T00:40:05Z",
+     "post_id": "ZNt-cYt17F8",
+     "status": "published",
+     "updated": "2026-12-17T00:40:05Z",
+     "url": "https://youtu.be/ZNt-cYt17F8"
+    }
+   },
+   "sha256": "3d432d37f7af306797d48ba2d8b6cd3c4a67ba19c48636acd35b917eb3f182c7",
+   "title": "This Shrimp's Snap Is Almost as Hot as the Sun"
+  },
+  "021-tardigrades-space": {
+   "created": "2026-12-17T02:40:05Z",
+   "id": "021-tardigrades-space",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "This Tiny Animal Survived Outer Space\n\nIn the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nHad you heard this before? Which tardigrade fact should we cover next?\n\n#Tardigrade #WaterBear #SpaceFacts\n\nPhotos via NASA & Wikimedia Commons: Annaalix (CC BY 4.0); NASA (public domain); Retro Lenses (CC BY 4.0); Joy Ng, Emil Lawrence Kepko, Charles E.  (public domain); Cory Denton from Saskatoon (CC BY 2.0); Charlie Marshall (CC BY 2.0); Boeing (public domain)",
+     "last_attempt": "2026-12-17T02:40:41Z",
+     "post_id": "1876391820170884",
+     "status": "published",
+     "updated": "2026-12-17T02:41:09Z",
+     "url": "https://www.facebook.com/reel/1876391820170884/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "This Tiny Animal Survived Outer Space 🤯\n\nIn the 2007 TARDIS experiment aboard FOTON-M3, tardigrades survived exposure to space vacuum, and some produced viable offspring.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Tardigrade #WaterBear #SpaceFacts #AnimalFacts #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Wikimedia Commons: Annaalix (CC BY 4.0); NASA (public domain); Retro Lenses (CC BY 4.0); Joy Ng, Emil Lawrence Kepko, Charles E.  (public domain); Cory Denton from Saskatoon (CC BY 2.0); Charlie Marshall (CC BY 2.0); Boeing (public domain)",
+     "last_attempt": "2026-12-17T02:40:05Z",
+     "post_id": "18227987431356991",
+     "status": "published",
+     "updated": "2026-12-17T02:40:40Z",
+     "url": "https://www.instagram.com/reel/DhCIHw8Bk5Z/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-17T02:40:05Z",
+     "post_id": "ZfbXWsvJUMM",
+     "status": "published",
+     "updated": "2026-12-17T02:40:05Z",
+     "url": "https://youtu.be/ZfbXWsvJUMM"
+    }
+   },
+   "sha256": "66088a90488c83e6adfa2cb3813a163284a31aac7e78121e3d2ed68c01c2563e",
+   "title": "This Tiny Animal Survived Outer Space"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",
@@ -1101,40 +1169,6 @@
    },
    "sha256": "535cd42e4213f00e5fc6971157dd6c25ea31c2f7bc39c340ba74e932f2d586ed",
    "title": "A Journey Through the Solar System in Real NASA Images | Documentary Teaser"
-  },
-  "020-pistol-shrimp": {
-   "created": "2026-12-17T00:40:05Z",
-   "id": "020-pistol-shrimp",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "This Shrimp's Snap Is Almost as Hot as the Sun\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nHad you heard this before? Which pistol shrimp fact should we cover next?\n\n#PistolShrimp #AnimalFacts #OceanFacts\n\nPhotos via Pixabay & Wikimedia Commons: National Marine Sanctuaries (Public domain); makar92 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Microsoft Copilot (Public domain); Hassas_Arts (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
-     "last_attempt": "2026-12-17T00:40:43Z",
-     "post_id": "1523241336417887",
-     "status": "published",
-     "updated": "2026-12-17T00:41:16Z",
-     "url": "https://www.facebook.com/reel/1523241336417887/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "This Shrimp's Snap Is Almost as Hot as the Sun 🤯\n\nPistol shrimp create cavitation bubbles with their claw; studies measured temperatures of about 5,000 K (around 4,700°C), close to the temperature of the Sun's surface (about 5,500°C), when the bubble collapses.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#PistolShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: National Marine Sanctuaries (Public domain); makar92 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Microsoft Copilot (Public domain); Hassas_Arts (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
-     "last_attempt": "2026-12-17T00:40:06Z",
-     "post_id": "18174211813411435",
-     "status": "published",
-     "updated": "2026-12-17T00:40:42Z",
-     "url": "https://www.instagram.com/reel/DhB6ZIlJ7nG/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-17T00:40:05Z",
-     "post_id": "ZNt-cYt17F8",
-     "status": "published",
-     "updated": "2026-12-17T00:40:05Z",
-     "url": "https://youtu.be/ZNt-cYt17F8"
-    }
-   },
-   "sha256": "3d432d37f7af306797d48ba2d8b6cd3c4a67ba19c48636acd35b917eb3f182c7",
-   "title": "This Shrimp's Snap Is Almost as Hot as the Sun"
   }
  }
 }

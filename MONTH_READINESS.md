@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-17T01:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-17T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 17/12 05:40 | 17/12 02:40 | شورت | 021-tardigrades-space | This Tiny Animal Survived Outer Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/021-tardigrades-space.tar (sha256 d675f2337a) | — |
 | الخميس 17/12 07:40 | 17/12 04:40 | شورت إبداعي | c007-blood-vessel-length | Your Blood Vessels Could Circle Earth 2.5 Times | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c007-blood-vessel-length.tar (sha256 05f9e1488e) | — |
 | الخميس 17/12 08:55 | 17/12 05:55 | مقتطف وثائقي | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-1-moment-ocean-apex-predators.tar (sha256 0cb04691a6) | — |
 | الخميس 17/12 15:40 | 17/12 12:40 | شورت إبداعي | c008-planets-between-earth-moon | Every Planet Could Fit Between Earth and the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c008-planets-between-earth-moon.tar (sha256 504ded9b68) | — |
@@ -235,6 +234,7 @@
 | الجمعة 15/01 18:40 | 15/01 15:40 | شورت | 121-seafloor-maps | We Have Better Maps of Mars Than Our Ocean Floor | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/121-seafloor-maps.tar (sha256 e44c7bc70b) | — |
 | الجمعة 15/01 23:10 | 15/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 16/01 03:40 | 16/01 00:40 | شورت | 122-turtle-sand-temperature | Sand Temperature Decides If Turtles Are Boys or Girls | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/122-turtle-sand-temperature.tar (sha256 007cc285d8) | — |
+| السبت 16/01 05:40 | 16/01 02:40 | شورت | 123-sunfish-eggs | This Fish Lays 300 Million Eggs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/123-sunfish-eggs.tar (sha256 d52a8b14bf) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -267,3 +267,4 @@
 | 2026-12-16 15:40 | 019-blue-whale-heart | A Blue Whale's Heart Is the Size of a Car | [رابط](https://youtu.be/CuPBBc-sfa8) | [رابط](https://www.instagram.com/reel/DhA8l_Lx4a1/) | [رابط](https://www.facebook.com/reel/1854786565765948/) |
 | 2026-12-16 16:11 | 06-ocean-apex-predators | Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep | [رابط](https://youtu.be/OM_-6SNcU4U) | pending | pending |
 | 2026-12-17 00:40 | 020-pistol-shrimp | This Shrimp's Snap Is Almost as Hot as the Sun | [رابط](https://youtu.be/ZNt-cYt17F8) | [رابط](https://www.instagram.com/reel/DhB6ZIlJ7nG/) | [رابط](https://www.facebook.com/reel/1523241336417887/) |
+| 2026-12-17 02:40 | 021-tardigrades-space | This Tiny Animal Survived Outer Space | [رابط](https://youtu.be/ZfbXWsvJUMM) | [رابط](https://www.instagram.com/reel/DhCIHw8Bk5Z/) | [رابط](https://www.facebook.com/reel/1876391820170884/) |

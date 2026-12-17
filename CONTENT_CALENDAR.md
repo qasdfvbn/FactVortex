@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-17T01:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-17T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **145**; Short slots without a script: **0**
+- Short scripts in stock: **144**; Short slots without a script: **0**
 - Documentary scripts in stock: **13**; documentary slots without a script: **2**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -30,11 +30,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 48
+- Wildlife and Animals: 47
 - Strange Science Facts: 44
 - Space and Astronomy: 29
 - Extreme Nature: 29
-- Ocean and Deep Sea: 18
+- Ocean and Deep Sea: 19
 - Human Body: 17
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 4
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 17 Dec | 05:40 | 02:40 | Short | This Tiny Animal Survived Outer Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 07:40 | 04:40 | Creative Short | Your Blood Vessels Could Circle Earth 2.5 Times | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 08:55 | 05:55 | Doc Short | The Great White's Senses Are Astonishing (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 15:40 | 12:40 | Creative Short | Every Planet Could Fit Between Earth and the Moon | Ready to Publish | YouTube, Instagram, Facebook |
@@ -262,3 +261,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 15 Jan | 18:40 | 15:40 | Short | We Have Better Maps of Mars Than Our Ocean Floor | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Sat 16 Jan | 03:40 | 00:40 | Short | Sand Temperature Decides If Turtles Are Boys or Girls | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 16 Jan | 05:40 | 02:40 | Short | This Fish Lays 300 Million Eggs | Ready to Publish | YouTube, Instagram, Facebook |

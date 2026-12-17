@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-17T01:42Z",
+ "generated": "2026-12-17T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-17T02:40:00Z",
-   "kind": "short",
-   "id": "021-tardigrades-space",
-   "title": "This Tiny Animal Survived Outer Space",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-17T04:40:00Z",
    "kind": "creative",
@@ -2189,6 +2179,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-16T02:40:00Z",
+   "kind": "short",
+   "id": "123-sunfish-eggs",
+   "title": "This Fish Lays 300 Million Eggs",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2235,9 +2235,9 @@
    }
   },
   "slots": {
-   "short": 96,
    "creative": 54,
    "doc-short": 43,
+   "short": 96,
    "documentary": 15
   },
   "status": {
@@ -2247,19 +2247,19 @@
    "documentary: Ready to Publish": 13,
    "short: Ready to Publish": 96
   },
-  "short_scripts_in_stock": 145,
+  "short_scripts_in_stock": 144,
   "documentary_scripts_in_stock": 13,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 48,
    "Human Body": 17,
+   "Wildlife and Animals": 47,
    "Space and Astronomy": 29,
    "Strange Science Facts": 44,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
-   "Ocean and Deep Sea": 18,
+   "Ocean and Deep Sea": 19,
    "Animal Survival": 3,
    "Dinosaurs": 13,
    "Scientific Mysteries": 1
