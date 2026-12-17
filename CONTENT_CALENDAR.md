@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-17T11:15Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-17T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 53 |
+| creative | Ready to Publish | 52 |
 | doc-short | Ready to Publish | 42 |
 | documentary | Missing | 2 |
 | documentary | Ready to Publish | 13 |
-| short | Ready to Publish | 97 |
+| short | Ready to Publish | 98 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 97 | 97 | 97 | 97 | 0 | 0 | 0 | 0 |
-| creative | 53 | 53 | 53 | 53 | 0 | 0 | 0 | 0 |
+| short | 98 | 98 | 98 | 98 | 0 | 0 | 0 | 0 |
+| creative | 52 | 52 | 52 | 52 | 0 | 0 | 0 | 0 |
 | documentary | 13 | 13 | 13 | 13 | 0 | 0 | 2 | 2 |
 | doc-short | 42 | 42 | 42 | 42 | 0 | 0 | 0 | 0 |
 
@@ -32,9 +32,9 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 46
 - Strange Science Facts: 44
-- Space and Astronomy: 29
 - Extreme Nature: 29
-- Ocean and Deep Sea: 20
+- Space and Astronomy: 28
+- Ocean and Deep Sea: 21
 - Human Body: 16
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 4
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 17 Dec | 15:40 | 12:40 | Creative Short | Every Planet Could Fit Between Earth and the Moon | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 17:10 | 14:10 | Doc Short | Where Sunlight Never Reaches, Many Hunters Make Their Own Light (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 18:40 | 15:40 | Short | Half Your Oxygen Comes From the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 03:40 | 00:40 | Short | A Hummingbird's Heart Beats 1,200 Times a Minute | Ready to Publish | YouTube, Instagram, Facebook |
@@ -261,3 +260,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 16 Jan | 03:40 | 00:40 | Short | Sand Temperature Decides If Turtles Are Boys or Girls | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 16 Jan | 05:40 | 02:40 | Short | This Fish Lays 300 Million Eggs | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 16 Jan | 07:40 | 04:40 | Short | Dolphins Sleep With Half Their Brain | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 16 Jan | 15:40 | 12:40 | Short | A Tiny Pufferfish Builds Giant Patterns in the Sand | Ready to Publish | YouTube, Instagram, Facebook |

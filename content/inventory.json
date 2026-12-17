@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-17T11:15Z",
+ "generated": "2026-12-17T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-17T12:40:00Z",
-   "kind": "creative",
-   "id": "c008-planets-between-earth-moon",
-   "title": "Every Planet Could Fit Between Earth and the Moon",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-17T14:10:00Z",
    "kind": "doc-short",
@@ -2177,25 +2166,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-16T12:40:00Z",
+   "kind": "short",
+   "id": "125-pufferfish-sand-art",
+   "title": "A Tiny Pufferfish Builds Giant Patterns in the Sand",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 97,
-    "video produced": 97,
-    "passed review": 97,
-    "scheduled": 97,
+    "script ready": 98,
+    "video produced": 98,
+    "passed review": 98,
+    "scheduled": 98,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 53,
-    "video produced": 53,
-    "passed review": 53,
-    "scheduled": 53,
+    "script ready": 52,
+    "video produced": 52,
+    "passed review": 52,
+    "scheduled": 52,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2223,17 +2222,17 @@
    }
   },
   "slots": {
-   "creative": 53,
    "doc-short": 42,
-   "short": 97,
+   "short": 98,
+   "creative": 52,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 53,
+   "creative: Ready to Publish": 52,
    "doc-short: Ready to Publish": 42,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
-   "short: Ready to Publish": 97
+   "short: Ready to Publish": 98
   },
   "short_scripts_in_stock": 144,
   "documentary_scripts_in_stock": 13,
@@ -2241,13 +2240,13 @@
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 29,
    "Wildlife and Animals": 46,
    "Strange Science Facts": 44,
+   "Space and Astronomy": 28,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
    "Human Body": 16,
-   "Ocean and Deep Sea": 20,
+   "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Dinosaurs": 13,
    "Scientific Mysteries": 1

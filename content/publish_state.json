@@ -1000,6 +1000,40 @@
    "sha256": "c712faf3ff3b0d0b880de8e1949b679c44c8490dc03a7de19d3b0130be7a15fe",
    "title": "Your Blood Vessels Could Circle Earth 2.5 Times"
   },
+  "c008-planets-between-earth-moon": {
+   "created": "2026-12-17T12:40:05Z",
+   "id": "c008-planets-between-earth-moon",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Every Planet Could Fit Between Earth and the Moon\n\nNASA planetary fact sheet diameters: Mercury 4,879 km, Venus 12,104, Mars 6,779, Jupiter 139,820, Saturn 116,460, Uranus 50,724, Neptune 49,244; total about 380,010 km. Average Earth-Moon distance 384,400 km (about 4,390 km to spare); at perigee about 363,300 km.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Planets #SolarSystem",
+     "last_attempt": "2026-12-17T12:40:39Z",
+     "post_id": "1169417155628392",
+     "status": "published",
+     "updated": "2026-12-17T12:41:08Z",
+     "url": "https://www.facebook.com/reel/1169417155628392/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Every Planet Could Fit Between Earth and the Moon 🤯\n\nNASA planetary fact sheet diameters: Mercury 4,879 km, Venus 12,104, Mars 6,779, Jupiter 139,820, Saturn 116,460, Uranus 50,724, Neptune 49,244; total about 380,010 km. Average Earth-Moon distance 384,400 km (about 4,390 km to spare); at perigee about 363,300…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Planets #SolarSystem #Moon #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-17T12:40:06Z",
+     "post_id": "18410400214207790",
+     "status": "published",
+     "updated": "2026-12-17T12:40:39Z",
+     "url": "https://www.instagram.com/reel/DhDMyT2TW-u/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-17T12:40:05Z",
+     "post_id": "xV__Rk6zuJU",
+     "status": "published",
+     "updated": "2026-12-17T12:40:05Z",
+     "url": "https://youtu.be/xV__Rk6zuJU"
+    }
+   },
+   "sha256": "dc90dcf5e2e3892895b6d01436408b93ea8ba4cdf1e401a3466731833bdf24b5",
+   "title": "Every Planet Could Fit Between Earth and the Moon"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
