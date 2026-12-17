@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-17T06:43Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-17T10:55Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 97 | 97 | 97 | 97 | 0 | 0 | 0 |
 | شورت إبداعي | 53 | 53 | 53 | 53 | 0 | 0 | 0 |
 | وثائقي | 13 | 13 | 13 | 13 | 0 | 0 | 2 |
-| مقتطف وثائقي | 43 | 43 | 43 | 43 | 1 | 0 | 0 |
-| **المجموع** | 206 | 206 | 206 | 206 | 1 | 0 | 2 |
+| مقتطف وثائقي | 42 | 42 | 42 | 42 | 0 | 0 | 0 |
+| **المجموع** | 205 | 205 | 205 | 205 | 0 | 0 | 2 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 17/12 08:55 | 17/12 05:55 | مقتطف وثائقي | d06-1-moment-ocean-apex-predators | The Great White's Senses Are Astonishing | منشور | — | [facebook](https://www.facebook.com/reel/1058861963912164/) [instagram](https://www.instagram.com/reel/DhCecFozywI/) [youtube](https://youtu.be/ZMK03TRvrnM) |
 | الخميس 17/12 15:40 | 17/12 12:40 | شورت إبداعي | c008-planets-between-earth-moon | Every Planet Could Fit Between Earth and the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c008-planets-between-earth-moon.tar (sha256 504ded9b68) | — |
 | الخميس 17/12 17:10 | 17/12 14:10 | مقتطف وثائقي | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-2-fact-ocean-apex-predators.tar (sha256 a16246272d) | — |
 | الخميس 17/12 18:40 | 17/12 15:40 | شورت | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/022-phytoplankton-oxygen.tar (sha256 c097446101) | — |

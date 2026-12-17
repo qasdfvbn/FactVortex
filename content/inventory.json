@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-17T06:43Z",
+ "generated": "2026-12-17T10:55Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-17T05:55:00Z",
-   "kind": "doc-short",
-   "id": "d06-1-moment-ocean-apex-predators",
-   "title": "The Great White's Senses Are Astonishing",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "06-ocean-apex-predators",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-17T12:40:00Z",
    "kind": "creative",
@@ -2223,25 +2212,24 @@
     "to prepare": 2
    },
    "doc-short": {
-    "script ready": 43,
-    "video produced": 43,
-    "passed review": 43,
-    "scheduled": 43,
-    "published": 1,
+    "script ready": 42,
+    "video produced": 42,
+    "passed review": 42,
+    "scheduled": 42,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 43,
    "creative": 53,
+   "doc-short": 42,
    "short": 97,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 53,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 42,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
@@ -2253,8 +2241,8 @@
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 47,
    "Space and Astronomy": 29,
+   "Wildlife and Animals": 46,
    "Strange Science Facts": 44,
    "Extreme Nature": 29,
    "Extraordinary Scientific Discoveries": 4,
@@ -2296,9 +2284,9 @@
   }
  },
  "resources": {
-  "shorts": 193,
+  "shorts": 192,
   "documentaries": 15,
-  "runner_hours": 72.5,
+  "runner_hours": 72.3,
   "artifact_gb": 11.7,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
