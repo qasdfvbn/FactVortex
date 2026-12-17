@@ -1,13 +1,13 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-16T19:13Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-17T00:01Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
 - Short scripts in stock: **146**; Short slots without a script: **0**
 - Documentary scripts in stock: **13**; documentary slots without a script: **2**
-- First empty slot: 2027-01-11 20:10 UTC
+- First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 16 Dec | 23:10 | 20:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Ready to Publish | YouTube |
 | Thu 17 Dec | 03:40 | 00:40 | Short | This Shrimp's Snap Is Almost as Hot as the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 05:40 | 02:40 | Short | This Tiny Animal Survived Outer Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 17 Dec | 07:40 | 04:40 | Creative Short | Your Blood Vessels Could Circle Earth 2.5 Times | Ready to Publish | YouTube, Instagram, Facebook |
@@ -68,7 +67,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 18 Dec | 11:10 | 08:10 | Doc Short | Apex Predators of the Ocean – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 15:40 | 12:40 | Creative Short | The Calmest Place in a Hurricane Is Its Centre | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 18:40 | 15:40 | Short | This Shrimp Punches Like a Bullet | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 19 Dec | 03:10 | 00:10 | **Documentary** | Earth on Fire: The Power of Volcanoes | Ready to Publish | YouTube |
+| Sat 19 Dec | 03:10 | 00:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Ready to Publish | YouTube |
 | Sat 19 Dec | 03:40 | 00:40 | Short | You Can't See the Great Wall From Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 05:40 | 02:40 | Short | Sloths Can Hold Their Breath for 40 Minutes | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 07:40 | 04:40 | Creative Short | Only About 2.5 Percent of Earth's Water Is Fresh | Ready to Publish | YouTube, Instagram, Facebook |
@@ -82,7 +81,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 20 Dec | 14:25 | 11:25 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 15:40 | 12:40 | Creative Short | On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 18:40 | 15:40 | Short | Koalas Sleep Up to 20 Hours a Day | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 20 Dec | 23:10 | 20:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Ready to Publish | YouTube |
+| Sun 20 Dec | 23:10 | 20:10 | **Documentary** | Earth on Fire: The Power of Volcanoes | Ready to Publish | YouTube |
 | Mon 21 Dec | 03:40 | 00:40 | Short | Goldfish Don't Have 3-Second Memories | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 05:40 | 02:40 | Short | You're Moving 107,000 km/h Right Now | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 07:40 | 04:40 | Creative Short | A Moth Can Hear Higher Pitches Than Any Other Animal Tested | Ready to Publish | YouTube, Instagram, Facebook |
@@ -97,7 +96,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 22 Dec | 11:10 | 08:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 15:40 | 12:40 | Creative Short | 700 Flu Viruses Could Line Up Across One Human Hair | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 18:40 | 15:40 | Short | A Fish That Makes Its Own Electricity | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 23 Dec | 03:10 | 00:10 | **Documentary** | Cities Under the Sea: The Hidden Life of Coral Reefs | Ready to Publish | YouTube |
+| Wed 23 Dec | 03:10 | 00:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Ready to Publish | YouTube |
 | Wed 23 Dec | 03:40 | 00:40 | Short | The Truth About Chameleon Colors | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 05:40 | 02:40 | Short | The Bird That Mimics Machines | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 07:40 | 04:40 | Creative Short | A Wave in Alaska Reached 524 Metres Up a Mountain | Ready to Publish | YouTube, Instagram, Facebook |
@@ -111,7 +110,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 24 Dec | 14:25 | 11:25 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 15:40 | 12:40 | Creative Short | Your Phone Finds You by Timing Signals From Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 18:40 | 15:40 | Short | Your DNA Is Surprisingly Long | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 24 Dec | 23:10 | 20:10 | **Documentary** | Wild Weather: The Science of Earth's Most Powerful Storms | Ready to Publish | YouTube |
+| Thu 24 Dec | 23:10 | 20:10 | **Documentary** | Cities Under the Sea: The Hidden Life of Coral Reefs | Ready to Publish | YouTube |
 | Fri 25 Dec | 03:40 | 00:40 | Short | Mars Has Blue Sunsets | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 05:40 | 02:40 | Short | It May Rain Diamonds on Other Planets | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 07:40 | 04:40 | Creative Short | How Scientists Find Where an Earthquake Started | Ready to Publish | YouTube, Instagram, Facebook |
@@ -125,7 +124,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 26 Dec | 11:10 | 08:10 | Doc Short | Masters of Disguise – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 15:40 | 12:40 | Creative Short | On Mars You Would Weigh 38 Percent as Much | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 18:40 | 15:40 | Short | Water Can Boil and Freeze Together | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 27 Dec | 03:10 | 00:10 | **Documentary** | The Great Migrations: Epic Journeys of the Animal Kingdom | Ready to Publish | YouTube |
+| Sun 27 Dec | 03:10 | 00:10 | **Documentary** | Wild Weather: The Science of Earth's Most Powerful Storms | Ready to Publish | YouTube |
 | Sun 27 Dec | 03:40 | 00:40 | Short | The Earth Has a Hidden Magnetic Shield | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 05:40 | 02:40 | Short | Ancient Romans Made Remarkable Concrete | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 07:40 | 04:40 | Creative Short | Every Square Metre Carries 10 Tonnes of Air | Ready to Publish | YouTube, Instagram, Facebook |
@@ -139,7 +138,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 28 Dec | 14:25 | 11:25 | Doc Short | Wild Weather – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 15:40 | 12:40 | Creative Short | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 18:40 | 15:40 | Short | Owls Can't Move Their Eyes | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 28 Dec | 23:10 | 20:10 | **Documentary** | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | Ready to Publish | YouTube |
+| Mon 28 Dec | 23:10 | 20:10 | **Documentary** | The Great Migrations: Epic Journeys of the Animal Kingdom | Ready to Publish | YouTube |
 | Tue 29 Dec | 03:40 | 00:40 | Short | Platypuses Glow Under UV Light | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 05:40 | 02:40 | Short | Cats Can't Taste Sweet | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 07:40 | 04:40 | Creative Short | A Living Tree in California Is Older Than the Great Pyramid | Ready to Publish | YouTube, Instagram, Facebook |
@@ -153,7 +152,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 15:40 | 12:40 | Creative Short | Raindrops Aren't Shaped Like Tears | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 18:40 | 15:40 | Short | The Tallest Volcano in the Solar System | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 31 Dec | 03:10 | 00:10 | **Documentary** | Dinosaurs: What the Fossils Really Reveal | Ready to Publish | YouTube |
+| Thu 31 Dec | 03:10 | 00:10 | **Documentary** | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | Ready to Publish | YouTube |
 | Thu 31 Dec | 03:40 | 00:40 | Short | A Storm Bigger Than Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 05:40 | 02:40 | Short | You're About Half Microbe | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 07:40 | 04:40 | Creative Short | Most Insect Species Have Never Been Named | Ready to Publish | YouTube, Instagram, Facebook |
@@ -167,7 +166,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 01 Jan | 14:25 | 11:25 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 15:40 | 12:40 | Creative Short | Water Stays in the Air for Only About 9 Days | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 18:40 | 15:40 | Short | Penguins Dive Deeper Than Submarines Once Did | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 01 Jan | 23:10 | 20:10 | **Documentary** | The Human Body: The Incredible Machine Inside You | Ready to Publish | YouTube |
+| Fri 01 Jan | 23:10 | 20:10 | **Documentary** | Dinosaurs: What the Fossils Really Reveal | Ready to Publish | YouTube |
 | Sat 02 Jan | 03:40 | 00:40 | Short | Strawberries Aren't Berries | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 05:40 | 02:40 | Short | The Fastest Animal on Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 07:40 | 04:40 | Creative Short | A Vulture Once Hit a Plane 11,300 Metres Up | Ready to Publish | YouTube, Instagram, Facebook |
@@ -181,7 +180,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 03 Jan | 11:10 | 08:10 | Doc Short | The Human Body – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 15:40 | 12:40 | Creative Short | Atoms Are Almost Entirely Empty Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 18:40 | 15:40 | Short | Days Used to Be Shorter | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 04 Jan | 03:10 | 00:10 | **Documentary** | Strange Science: Nature's Weirdest Phenomena Explained | Ready to Publish | YouTube |
+| Mon 04 Jan | 03:10 | 00:10 | **Documentary** | The Human Body: The Incredible Machine Inside You | Ready to Publish | YouTube |
 | Mon 04 Jan | 03:40 | 00:40 | Short | Hippos Make Their Own Sunscreen | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 05:40 | 02:40 | Short | Orca Families Speak Their Own Dialects | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 04 Jan | 07:40 | 04:40 | Creative Short | Ice Floats Because Water Expands When It Freezes | Ready to Publish | YouTube, Instagram, Facebook |
@@ -195,7 +194,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 05 Jan | 14:25 | 11:25 | Doc Short | Dinosaurs – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 15:40 | 12:40 | Creative Short | Energy From the Sun's Core Takes Thousands of Years to Escape | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 05 Jan | 18:40 | 15:40 | Short | This Moon May Hold More Water Than Earth | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 05 Jan | 23:10 | 20:10 | **Documentary** | Unsolved: The Biggest Mysteries Science Still Can't Explain | Ready to Publish | YouTube |
+| Tue 05 Jan | 23:10 | 20:10 | **Documentary** | Strange Science: Nature's Weirdest Phenomena Explained | Ready to Publish | YouTube |
 | Wed 06 Jan | 03:40 | 00:40 | Short | Birds Are Living Dinosaurs | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 06 Jan | 05:40 | 02:40 | Short | Why Auroras Glow Green and Red | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 06 Jan | 07:40 | 04:40 | Creative Short | A Dog's Nose Has Up to 300 Million Scent Receptors | Ready to Publish | YouTube, Instagram, Facebook |
@@ -209,7 +208,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 07 Jan | 11:10 | 08:10 | Doc Short | Strange Science – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 15:40 | 12:40 | Creative Short | Every Rainbow Is Actually a Circle | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 07 Jan | 18:40 | 15:40 | Short | A Camel's Hump Is Full of Fat, Not Water | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 08 Jan | 03:10 | 00:10 | **Documentary** | Eureka: Discoveries That Changed How We See the Universe | Ready to Publish | YouTube |
+| Fri 08 Jan | 03:10 | 00:10 | **Documentary** | Unsolved: The Biggest Mysteries Science Still Can't Explain | Ready to Publish | YouTube |
 | Fri 08 Jan | 03:40 | 00:40 | Short | Sea Otters Have the Densest Fur of Any Animal | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 08 Jan | 05:40 | 02:40 | Short | How Owls Fly in Total Silence | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 08 Jan | 07:40 | 04:40 | Creative Short | Tides in Canada's Bay of Fundy Rise Up to 16 Metres | Ready to Publish | YouTube, Instagram, Facebook |
@@ -223,7 +222,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 09 Jan | 14:25 | 11:25 | Doc Short | Unsolved – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 09 Jan | 15:40 | 12:40 | Creative Short | Earth Is Closest to the Sun in January | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 09 Jan | 18:40 | 15:40 | Short | A Woodpecker's Tongue Wraps Around Its Skull | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 09 Jan | 23:10 | 20:10 | **Documentary** | Rainforest: Inside the Wildest Places on Earth | Ready to Publish | YouTube |
+| Sat 09 Jan | 23:10 | 20:10 | **Documentary** | Eureka: Discoveries That Changed How We See the Universe | Ready to Publish | YouTube |
 | Sun 10 Jan | 03:40 | 00:40 | Short | Lightning Flashes About 44 Times Every Second | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 10 Jan | 05:40 | 02:40 | Short | Jellyfish Are Older Than Dinosaurs | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 10 Jan | 07:40 | 04:40 | Creative Short | Every Snowflake Has 6 Sides Because of Water Itself | Ready to Publish | YouTube, Instagram, Facebook |
@@ -237,7 +236,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 11 Jan | 11:10 | 08:10 | Doc Short | Eureka – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 11 Jan | 15:40 | 12:40 | Creative Short | Concorde Flew at About Twice the Speed of Sound | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 11 Jan | 18:40 | 15:40 | Short | Astronauts See 16 Sunrises Every Day | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Mon 11 Jan | 23:10 | 20:10 | **Documentary** | Rainforest: Inside the Wildest Places on Earth | Ready to Publish | YouTube |
 | Tue 12 Jan | 03:40 | 00:40 | Short | Your Body Makes Millions of Blood Cells Every Second | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 05:40 | 02:40 | Short | The Hottest Place Ever Measured on Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 07:40 | 04:40 | Creative Short | Most of Your Brain Cells Are in the Small Part at the Back | Ready to Publish | YouTube, Instagram, Facebook |
@@ -262,3 +261,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 15 Jan | 07:40 | 04:40 | Short | Fish That Glide Through the Air | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 15:40 | 12:40 | Short | In Seahorses, the Fathers Give Birth | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 18:40 | 15:40 | Short | We Have Better Maps of Mars Than Our Ocean Floor | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
