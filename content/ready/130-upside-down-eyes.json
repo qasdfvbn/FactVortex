@@ -1,0 +1,19 @@
+{
+ "id": "130-upside-down-eyes",
+ "kind": "short",
+ "asset": "130-upside-down-eyes.tar",
+ "sha256": "6f0bc2fb068c79bd368fdf5fe83e3c9245f10537052f77658e17c91fe7af9d2e",
+ "bytes": 23009280,
+ "video_key": "4bbfe267f96d0f9f9852",
+ "qc": "PASS",
+ "rendered": "2026-12-17T18:09:44Z",
+ "run": "50120931961",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

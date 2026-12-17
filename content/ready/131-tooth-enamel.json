@@ -1,0 +1,19 @@
+{
+ "id": "131-tooth-enamel",
+ "kind": "short",
+ "asset": "131-tooth-enamel.tar",
+ "sha256": "e0d7dcc458c6a894493e194c1d2d5afd0a9fd18932d4549f417dc83fdb5ad92f",
+ "bytes": 15667200,
+ "video_key": "5085d47aaf6633f3deb0",
+ "qc": "PASS",
+ "rendered": "2026-12-17T18:09:44Z",
+ "run": "50120931961",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
