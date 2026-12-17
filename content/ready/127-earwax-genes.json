@@ -1,0 +1,19 @@
+{
+ "id": "127-earwax-genes",
+ "kind": "short",
+ "asset": "127-earwax-genes.tar",
+ "sha256": "6430bed88e53252721e20468b29842f5f95c4fc7ef7fb5fa9e3246d3c9d7118d",
+ "bytes": 18923520,
+ "video_key": "e64ce4f29d8f7cf9f0ed",
+ "qc": "PASS",
+ "rendered": "2026-12-17T01:42:13Z",
+ "run": "49951901930",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
