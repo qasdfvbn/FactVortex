@@ -1305,6 +1305,40 @@
    },
    "sha256": "aa1b3de119ae875b803e71382117cb5e9188eaf23a0bba3dd4c7cf2c55a4fee2",
    "title": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light"
+  },
+  "022-phytoplankton-oxygen": {
+   "created": "2026-12-17T15:40:10Z",
+   "id": "022-phytoplankton-oxygen",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Half Your Oxygen Comes From the Ocean\n\nNOAA estimates that roughly half of Earth's oxygen production comes from the ocean, mostly from phytoplankton.\n\nHad you heard this before? Which ocean fact should we cover next?\n\n#OceanFacts #Oxygen #Plankton\n\nPhotos via NASA & Pixabay & Wikimedia Commons: Matthew R. Radcliff, Reto Stockli (public domain); Jeff Schmaltz, MODIS Land Rapid Response (Public domain); PaulsAdventures (Pixabay Content License); Kathryn Mersmann, Michael Starobin, Sams (public domain); NASA (public domain); Artvan93 (Pixabay Content License); outlinez (Pixabay Content License); spaceX55 (Pixabay Content License); Fidato78 (Pixabay Content License); McPix22 (Pixabay Content License)",
+     "last_attempt": "2026-12-17T15:40:49Z",
+     "post_id": "1557088346247201",
+     "status": "published",
+     "updated": "2026-12-17T15:41:20Z",
+     "url": "https://www.facebook.com/reel/1557088346247201/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Half Your Oxygen Comes From the Ocean 🤯\n\nNOAA estimates that roughly half of Earth's oxygen production comes from the ocean, mostly from phytoplankton.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#OceanFacts #Oxygen #Plankton #EarthScience #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Pixabay & Wikimedia Commons: Matthew R. Radcliff, Reto Stockli (public domain); Jeff Schmaltz, MODIS Land Rapid Response (Public domain); PaulsAdventures (Pixabay Content License); Kathryn Mersmann, Michael Starobin, Sams (public domain); NASA (public domain); Artvan93 (Pixabay Content License); outlinez (Pixabay Content License); spaceX55 (Pixabay Content License); Fidato78 (Pixabay Content License); McPix22 (Pixabay Content License)",
+     "last_attempt": "2026-12-17T15:40:13Z",
+     "post_id": "18236558302328679",
+     "status": "published",
+     "updated": "2026-12-17T15:40:48Z",
+     "url": "https://www.instagram.com/reel/DhDhZ3kzRHi/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-17T15:40:10Z",
+     "post_id": "KY9llbz1KhE",
+     "status": "published",
+     "updated": "2026-12-17T15:40:10Z",
+     "url": "https://youtu.be/KY9llbz1KhE"
+    }
+   },
+   "sha256": "f5ea7ad4981170769ba04a8a92f2883da53ff725224e6b509a59e3b3b1616e6c",
+   "title": "Half Your Oxygen Comes From the Ocean"
   }
  }
 }

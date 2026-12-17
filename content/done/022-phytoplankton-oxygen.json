@@ -50,5 +50,8 @@
  ],
  "sources": [
   "NOAA Ocean Service: How much oxygen comes from the ocean?"
- ]
+ ],
+ "cta_variant": "every_day",
+ "format": "real",
+ "published_at": "2026-12-17T15:41:21Z"
 }
