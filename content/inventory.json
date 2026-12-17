@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-17T15:42Z",
+ "generated": "2026-12-17T18:03Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-17T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d06-2-fact-ocean-apex-predators",
-   "title": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "06-ocean-apex-predators",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-18T00:40:00Z",
    "kind": "short",
@@ -2211,25 +2200,24 @@
     "to prepare": 2
    },
    "doc-short": {
-    "script ready": 42,
-    "video produced": 42,
-    "passed review": 42,
-    "scheduled": 42,
-    "published": 1,
+    "script ready": 41,
+    "video produced": 41,
+    "passed review": 41,
+    "scheduled": 41,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 42,
    "short": 98,
    "creative": 52,
+   "doc-short": 41,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 52,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 41,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
@@ -2241,7 +2229,7 @@
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 46,
+   "Wildlife and Animals": 45,
    "Space and Astronomy": 28,
    "Extreme Nature": 29,
    "Strange Science Facts": 43,
@@ -2284,9 +2272,9 @@
   }
  },
  "resources": {
-  "shorts": 192,
+  "shorts": 191,
   "documentaries": 15,
-  "runner_hours": 72.3,
+  "runner_hours": 72.1,
   "artifact_gb": 11.7,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

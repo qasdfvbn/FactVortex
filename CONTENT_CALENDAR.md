@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-17T15:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-17T18:03Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,6 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 52 |
-| doc-short | Published | 1 |
 | doc-short | Ready to Publish | 41 |
 | documentary | Missing | 2 |
 | documentary | Ready to Publish | 13 |
@@ -25,13 +24,13 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 98 | 98 | 98 | 98 | 0 | 0 | 0 | 0 |
 | creative | 52 | 52 | 52 | 52 | 0 | 0 | 0 | 0 |
 | documentary | 13 | 13 | 13 | 13 | 0 | 0 | 2 | 2 |
-| doc-short | 42 | 42 | 42 | 42 | 1 | 0 | 0 | 0 |
+| doc-short | 41 | 41 | 41 | 41 | 0 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
 ## Categories
 
-- Wildlife and Animals: 46
+- Wildlife and Animals: 45
 - Strange Science Facts: 43
 - Extreme Nature: 29
 - Space and Astronomy: 28
@@ -44,7 +43,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Resources (free limits)
 
-- 192 Shorts + 15 documentaries ≈ 72.3 runner hours, ≈ 11.7 GB of artifacts if all were pre-rendered at once
+- 191 Shorts + 15 documentaries ≈ 72.1 runner hours, ≈ 11.7 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
@@ -55,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 17 Dec | 17:10 | 14:10 | Doc Short | Where Sunlight Never Reaches, Many Hunters Make Their Own Light (fact) | Published | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 03:40 | 00:40 | Short | A Hummingbird's Heart Beats 1,200 Times a Minute | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 05:40 | 02:40 | Short | The Sunlight You See Is 8 Minutes Old | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 07:40 | 04:40 | Creative Short | The Atlantic Ocean Widens About as Fast as Fingernails Grow | Ready to Publish | YouTube, Instagram, Facebook |
