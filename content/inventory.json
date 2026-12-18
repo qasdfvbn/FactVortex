@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-18T00:01Z",
+ "generated": "2026-12-18T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-18T00:40:00Z",
-   "kind": "short",
-   "id": "023-hummingbird-heart",
-   "title": "A Hummingbird's Heart Beats 1,200 Times a Minute",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-18T02:40:00Z",
    "kind": "short",
@@ -2165,6 +2155,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-17T00:40:00Z",
+   "kind": "short",
+   "id": "127-earwax-genes",
+   "title": "Your Earwax Type Is in Your Genes",
+   "category": "Human Body",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2223,18 +2223,18 @@
    "documentary: Ready to Publish": 13,
    "short: Ready to Publish": 98
   },
-  "short_scripts_in_stock": 143,
+  "short_scripts_in_stock": 142,
   "documentary_scripts_in_stock": 13,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 45,
    "Space and Astronomy": 28,
    "Extreme Nature": 29,
+   "Wildlife and Animals": 44,
    "Strange Science Facts": 43,
    "Extraordinary Scientific Discoveries": 4,
-   "Human Body": 17,
+   "Human Body": 18,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Dinosaurs": 13,

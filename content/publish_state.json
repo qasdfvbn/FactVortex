@@ -1339,6 +1339,40 @@
    },
    "sha256": "f5ea7ad4981170769ba04a8a92f2883da53ff725224e6b509a59e3b3b1616e6c",
    "title": "Half Your Oxygen Comes From the Ocean"
+  },
+  "023-hummingbird-heart": {
+   "created": "2026-12-18T00:40:05Z",
+   "id": "023-hummingbird-heart",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Hummingbird's Heart Beats 1,200 Times a Minute\n\nHummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nHad you heard this before? Which hummingbird fact should we cover next?\n\n#Hummingbird #BirdFacts #AnimalFacts\n\nPhotos via Pixabay & Wikimedia Commons: dmclausen (Pixabay Content License); Michael N Sutton / @MNS1974 (CC BY 3.0); TerraCeu (Pixabay Content License); TRAPHITHO (Pixabay Content License); Avia5 (Pixabay Content License); Trek_Jason (Pixabay Content License); 37091182 (Pixabay Content License); TariqShehzad (Pixabay Content License)",
+     "last_attempt": "2026-12-18T00:40:46Z",
+     "post_id": "1862050894993931",
+     "status": "published",
+     "updated": "2026-12-18T00:41:14Z",
+     "url": "https://www.facebook.com/reel/1862050894993931/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Hummingbird's Heart Beats 1,200 Times a Minute 🤯\n\nHummingbird heart rates have been recorded above 1,200 beats per minute; they enter torpor at night and can fly backwards.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Hummingbird #BirdFacts #AnimalFacts #Nature #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: dmclausen (Pixabay Content License); Michael N Sutton / @MNS1974 (CC BY 3.0); TerraCeu (Pixabay Content License); TRAPHITHO (Pixabay Content License); Avia5 (Pixabay Content License); Trek_Jason (Pixabay Content License); 37091182 (Pixabay Content License); TariqShehzad (Pixabay Content License)",
+     "last_attempt": "2026-12-18T00:40:06Z",
+     "post_id": "18177346474462171",
+     "status": "published",
+     "updated": "2026-12-18T00:40:45Z",
+     "url": "https://www.instagram.com/reel/DhEfMSzuroW/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-18T00:40:05Z",
+     "post_id": "5XwW_UIaFJY",
+     "status": "published",
+     "updated": "2026-12-18T00:40:05Z",
+     "url": "https://youtu.be/5XwW_UIaFJY"
+    }
+   },
+   "sha256": "1ce2884bf35d9757a79304be312e11dde2c882bcce00cdcce432433c0b91cb07",
+   "title": "A Hummingbird's Heart Beats 1,200 Times a Minute"
   }
  }
 }
