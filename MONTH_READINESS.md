@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-18T04:10Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-18T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 98 | 98 | 98 | 98 | 0 | 0 | 0 |
-| شورت إبداعي | 52 | 52 | 52 | 52 | 0 | 0 | 0 |
+| شورت | 99 | 99 | 99 | 99 | 0 | 0 | 0 |
+| شورت إبداعي | 51 | 51 | 51 | 51 | 0 | 0 | 0 |
 | وثائقي | 13 | 13 | 13 | 13 | 0 | 0 | 2 |
 | مقتطف وثائقي | 41 | 41 | 41 | 41 | 0 | 0 | 0 |
 | **المجموع** | 204 | 204 | 204 | 204 | 0 | 0 | 2 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 18/12 07:40 | 18/12 04:40 | شورت إبداعي | c009-plates-fingernails | The Atlantic Ocean Widens About as Fast as Fingernails Grow | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c009-plates-fingernails.tar (sha256 5031309343) | — |
 | الجمعة 18/12 11:10 | 18/12 08:10 | مقتطف وثائقي | d06-3-teaser-ocean-apex-predators | Apex Predators of the Ocean / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-3-teaser-ocean-apex-predators.tar (sha256 7d7078a9cf) | — |
 | الجمعة 18/12 15:40 | 18/12 12:40 | شورت إبداعي | c010-hurricane-eye | The Calmest Place in a Hurricane Is Its Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c010-hurricane-eye.tar (sha256 0709321bc3) | — |
 | الجمعة 18/12 18:40 | 18/12 15:40 | شورت | 025-mantis-shrimp-punch | This Shrimp Punches Like a Bullet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/025-mantis-shrimp-punch.tar (sha256 1388002716) | — |
@@ -233,6 +232,7 @@
 | السبت 16/01 18:40 | 16/01 15:40 | شورت | 126-taller-morning | You Are Taller in the Morning | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/126-taller-morning.tar (sha256 a34693348c) | — |
 | الأحد 17/01 03:40 | 17/01 00:40 | شورت | 127-earwax-genes | Your Earwax Type Is in Your Genes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/127-earwax-genes.tar (sha256 6430bed88e) | — |
 | الأحد 17/01 05:40 | 17/01 02:40 | شورت | 128-hiccups | Why Do We Hiccup? Scientists Still Aren't Sure | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/128-hiccups.tar (sha256 76027db3d7) | — |
+| الأحد 17/01 07:40 | 17/01 04:40 | شورت | 129-tickle-yourself | Why You Can't Tickle Yourself | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/129-tickle-yourself.tar (sha256 c492a57e70) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -273,3 +273,4 @@
 | 2026-12-17 15:40 | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | [رابط](https://youtu.be/KY9llbz1KhE) | [رابط](https://www.instagram.com/reel/DhDhZ3kzRHi/) | [رابط](https://www.facebook.com/reel/1557088346247201/) |
 | 2026-12-18 00:40 | 023-hummingbird-heart | A Hummingbird's Heart Beats 1,200 Times a Minute | [رابط](https://youtu.be/5XwW_UIaFJY) | [رابط](https://www.instagram.com/reel/DhEfMSzuroW/) | [رابط](https://www.facebook.com/reel/1862050894993931/) |
 | 2026-12-18 02:40 | 024-sunlight-8-minutes | The Sunlight You See Is 8 Minutes Old | [رابط](https://youtu.be/fAqRDLXgSSA) | [رابط](https://www.instagram.com/reel/DhEs63YhjM-/) | [رابط](https://www.facebook.com/reel/2330916757475858/) |
+| 2026-12-18 04:40 | c009-plates-fingernails | The Atlantic Ocean Widens About as Fast as Fingernails Grow | [رابط](https://youtu.be/bXP6iW37Jn0) | [رابط](https://www.instagram.com/reel/DhE6pc8Pbbf/) | [رابط](https://www.facebook.com/reel/1042374868212628/) |

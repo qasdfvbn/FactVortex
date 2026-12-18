@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-18T04:10Z",
+ "generated": "2026-12-18T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-18T04:40:00Z",
-   "kind": "creative",
-   "id": "c009-plates-fingernails",
-   "title": "The Atlantic Ocean Widens About as Fast as Fingernails Grow",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "whiteboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-18T08:10:00Z",
    "kind": "doc-short",
@@ -2165,25 +2154,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-17T04:40:00Z",
+   "kind": "short",
+   "id": "129-tickle-yourself",
+   "title": "Why You Can't Tickle Yourself",
+   "category": "Human Body",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 98,
-    "video produced": 98,
-    "passed review": 98,
-    "scheduled": 98,
+    "script ready": 99,
+    "video produced": 99,
+    "passed review": 99,
+    "scheduled": 99,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 52,
-    "video produced": 52,
-    "passed review": 52,
-    "scheduled": 52,
+    "script ready": 51,
+    "video produced": 51,
+    "passed review": 51,
+    "scheduled": 51,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2211,17 +2210,17 @@
    }
   },
   "slots": {
-   "creative": 52,
    "doc-short": 41,
-   "short": 98,
+   "creative": 51,
+   "short": 99,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 52,
+   "creative: Ready to Publish": 51,
    "doc-short: Ready to Publish": 41,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
-   "short: Ready to Publish": 98
+   "short: Ready to Publish": 99
   },
   "short_scripts_in_stock": 141,
   "documentary_scripts_in_stock": 13,
@@ -2229,12 +2228,12 @@
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 29,
    "Wildlife and Animals": 44,
+   "Extreme Nature": 28,
    "Strange Science Facts": 43,
    "Space and Astronomy": 27,
    "Extraordinary Scientific Discoveries": 4,
-   "Human Body": 19,
+   "Human Body": 20,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Dinosaurs": 13,

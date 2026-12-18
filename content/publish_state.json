@@ -1407,6 +1407,40 @@
    },
    "sha256": "aa1b3de119ae875b803e71382117cb5e9188eaf23a0bba3dd4c7cf2c55a4fee2",
    "title": "Where Sunlight Never Reaches, Many Hunters Make Their Own Light"
+  },
+  "c009-plates-fingernails": {
+   "created": "2026-12-18T04:40:04Z",
+   "id": "c009-plates-fingernails",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Atlantic Ocean Widens About as Fast as Fingernails Grow\n\nUSGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart about 200 million years ago.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #PlateTectonics",
+     "last_attempt": "2026-12-18T04:40:41Z",
+     "post_id": "1042374868212628",
+     "status": "published",
+     "updated": "2026-12-18T04:41:10Z",
+     "url": "https://www.facebook.com/reel/1042374868212628/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Atlantic Ocean Widens About as Fast as Fingernails Grow 🤯\n\nUSGS, This Dynamic Earth: plates move at rates of about 2 to 15 cm a year, roughly as fast as fingernails grow (about 3.5 mm a month, about 4 cm a year). The Mid-Atlantic Ridge spreads at about 2.5 cm a year; the Atlantic began to open as Pangaea broke apart…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #PlateTectonics #ScienceExplained #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-18T04:40:05Z",
+     "post_id": "18122008544120083",
+     "status": "published",
+     "updated": "2026-12-18T04:40:40Z",
+     "url": "https://www.instagram.com/reel/DhE6pc8Pbbf/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-18T04:40:04Z",
+     "post_id": "bXP6iW37Jn0",
+     "status": "published",
+     "updated": "2026-12-18T04:40:04Z",
+     "url": "https://youtu.be/bXP6iW37Jn0"
+    }
+   },
+   "sha256": "21cdcdc4daed42191e7db0cf12f948cbb86ee30191e89066fe6a21632da6c72d",
+   "title": "The Atlantic Ocean Widens About as Fast as Fingernails Grow"
   }
  }
 }
