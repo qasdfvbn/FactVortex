@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:02Z",
+ "generated": "2026-12-18T20:11Z",
  "days": 30,
  "items": [
   {
@@ -2152,6 +2152,15 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-17T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
   }
  ],
  "summary": {
@@ -2183,8 +2192,8 @@
     "scheduled": 13,
     "published": 0,
     "planned only": 0,
-    "missing": 2,
-    "to prepare": 2
+    "missing": 3,
+    "to prepare": 3
    },
    "doc-short": {
     "script ready": 40,
@@ -2198,7 +2207,7 @@
    }
   },
   "slots": {
-   "documentary": 15,
+   "documentary": 16,
    "short": 100,
    "creative": 50,
    "doc-short": 40
@@ -2206,14 +2215,14 @@
   "status": {
    "creative: Ready to Publish": 50,
    "doc-short: Ready to Publish": 40,
-   "documentary: Missing": 2,
+   "documentary: Missing": 3,
    "documentary: Ready to Publish": 13,
    "short: Ready to Publish": 100
   },
   "short_scripts_in_stock": 140,
   "documentary_scripts_in_stock": 13,
   "short_scripts_needed": 0,
-  "documentary_scripts_needed": 2,
+  "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Wildlife and Animals": 43,
@@ -2260,9 +2269,9 @@
  },
  "resources": {
   "shorts": 190,
-  "documentaries": 15,
-  "runner_hours": 71.8,
-  "artifact_gb": 11.7,
+  "documentaries": 16,
+  "runner_hours": 73.7,
+  "artifact_gb": 12.1,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
