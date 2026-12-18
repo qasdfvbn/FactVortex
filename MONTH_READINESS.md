@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-18T15:27Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-18T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 18/12 18:40 | 18/12 15:40 | شورت | 025-mantis-shrimp-punch | This Shrimp Punches Like a Bullet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/025-mantis-shrimp-punch.tar (sha256 1388002716) | — |
 | السبت 19/12 03:10 | 19/12 00:10 | وثائقي | 07-arctic-survivors | Frozen Kingdom: How Animals Survive the Arctic | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/07-arctic-survivors.tar (sha256 0f07cf7a33) | — |
 | السبت 19/12 03:40 | 19/12 00:40 | شورت | 026-great-wall-myth | You Can't See the Great Wall From Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/026-great-wall-myth.tar (sha256 ab64b3f698) | — |
 | السبت 19/12 05:40 | 19/12 02:40 | شورت | 027-sloth-breath | Sloths Can Hold Their Breath for 40 Minutes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/027-sloth-breath.tar (sha256 c1763595fd) | — |
@@ -232,6 +231,7 @@
 | الأحد 17/01 05:40 | 17/01 02:40 | شورت | 128-hiccups | Why Do We Hiccup? Scientists Still Aren't Sure | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/128-hiccups.tar (sha256 76027db3d7) | — |
 | الأحد 17/01 07:40 | 17/01 04:40 | شورت | 129-tickle-yourself | Why You Can't Tickle Yourself | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/129-tickle-yourself.tar (sha256 c492a57e70) | — |
 | الأحد 17/01 15:40 | 17/01 12:40 | شورت | 130-upside-down-eyes | Your Eyes See the World Upside Down | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/130-upside-down-eyes.tar (sha256 6f0bc2fb06) | — |
+| الأحد 17/01 18:40 | 17/01 15:40 | شورت | 131-tooth-enamel | The Hardest Thing in Your Body | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/131-tooth-enamel.tar (sha256 e0d7dcc458) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -275,3 +275,4 @@
 | 2026-12-18 04:40 | c009-plates-fingernails | The Atlantic Ocean Widens About as Fast as Fingernails Grow | [رابط](https://youtu.be/bXP6iW37Jn0) | [رابط](https://www.instagram.com/reel/DhE6pc8Pbbf/) | [رابط](https://www.facebook.com/reel/1042374868212628/) |
 | 2026-12-18 08:10 | d06-3-teaser-ocean-apex-predators | Apex Predators of the Ocean / Documentary Teaser | [رابط](https://youtu.be/HkI7ribouec) | [رابط](https://www.instagram.com/reel/DhFSsLvuyBU/) | [رابط](https://www.facebook.com/reel/4253578024946000/) |
 | 2026-12-18 12:40 | c010-hurricane-eye | The Calmest Place in a Hurricane Is Its Centre | [رابط](https://youtu.be/vRMVKumBUls) | [رابط](https://www.instagram.com/reel/DhFxlODsdyQ/) | [رابط](https://www.facebook.com/reel/2044824756922007/) |
+| 2026-12-18 15:40 | 025-mantis-shrimp-punch | This Shrimp Punches Like a Bullet | [رابط](https://youtu.be/Muix_K-rbZo) | failed | [رابط](https://www.facebook.com/reel/2180618286176636/) |

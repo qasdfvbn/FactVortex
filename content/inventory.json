@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-18T15:27Z",
+ "generated": "2026-12-18T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-18T15:40:00Z",
-   "kind": "short",
-   "id": "025-mantis-shrimp-punch",
-   "title": "This Shrimp Punches Like a Bullet",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-19T00:10:00Z",
    "kind": "documentary",
@@ -2152,6 +2142,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-17T15:40:00Z",
+   "kind": "short",
+   "id": "131-tooth-enamel",
+   "title": "The Hardest Thing in Your Body",
+   "category": "Human Body",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2198,8 +2198,8 @@
    }
   },
   "slots": {
-   "short": 100,
    "documentary": 15,
+   "short": 100,
    "creative": 50,
    "doc-short": 40
   },
@@ -2210,18 +2210,18 @@
    "documentary: Ready to Publish": 13,
    "short: Ready to Publish": 100
   },
-  "short_scripts_in_stock": 141,
+  "short_scripts_in_stock": 140,
   "documentary_scripts_in_stock": 13,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 43,
    "Wildlife and Animals": 43,
    "Space and Astronomy": 27,
    "Extreme Nature": 27,
+   "Strange Science Facts": 42,
    "Extraordinary Scientific Discoveries": 4,
-   "Human Body": 21,
+   "Human Body": 22,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Dinosaurs": 13,

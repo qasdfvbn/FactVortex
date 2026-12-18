@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-18T15:27Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-18T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **141**; Short slots without a script: **0**
+- Short scripts in stock: **140**; Short slots without a script: **0**
 - Documentary scripts in stock: **13**; documentary slots without a script: **2**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -30,11 +30,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Strange Science Facts: 43
 - Wildlife and Animals: 43
+- Strange Science Facts: 42
 - Space and Astronomy: 27
 - Extreme Nature: 27
-- Human Body: 21
+- Human Body: 22
 - Ocean and Deep Sea: 21
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 4
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 18 Dec | 18:40 | 15:40 | Short | This Shrimp Punches Like a Bullet | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 03:10 | 00:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Ready to Publish | YouTube |
 | Sat 19 Dec | 03:40 | 00:40 | Short | You Can't See the Great Wall From Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 05:40 | 02:40 | Short | Sloths Can Hold Their Breath for 40 Minutes | Ready to Publish | YouTube, Instagram, Facebook |
@@ -259,3 +258,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 17 Jan | 05:40 | 02:40 | Short | Why Do We Hiccup? Scientists Still Aren't Sure | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 17 Jan | 07:40 | 04:40 | Short | Why You Can't Tickle Yourself | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 17 Jan | 15:40 | 12:40 | Short | Your Eyes See the World Upside Down | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 17 Jan | 18:40 | 15:40 | Short | The Hardest Thing in Your Body | Ready to Publish | YouTube, Instagram, Facebook |
