@@ -1,0 +1,19 @@
+{
+ "id": "132-babies-salt",
+ "kind": "short",
+ "asset": "132-babies-salt.tar",
+ "sha256": "ed21ba5c1274f66570b86f4630bd9e0366d084be6c401f8a75e10fdbcc6b940c",
+ "bytes": 19589120,
+ "video_key": "5fb45faaad393bc1a3cc",
+ "qc": "PASS",
+ "rendered": "2026-12-18T04:08:03Z",
+ "run": "50221353438",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "133-hair-follicles",
+ "kind": "short",
+ "asset": "133-hair-follicles.tar",
+ "sha256": "ff1f9137692cd565711d4e399a19dae137bc698b46a1059654a2b31a35540b3b",
+ "bytes": 27760640,
+ "video_key": "e921edded7f32281f19c",
+ "qc": "PASS",
+ "rendered": "2026-12-18T04:10:03Z",
+ "run": "50221353438",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 8,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}
