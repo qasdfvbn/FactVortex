@@ -1,0 +1,39 @@
+{
+ "id": "07-arctic-survivors",
+ "engine": "real",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 470.6
+  },
+  {
+   "stage": "footage",
+   "seconds": 1033.4
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 46.3
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 1231.0
+  }
+ ],
+ "voice_fallback_paragraphs": 0,
+ "narration_minutes": 8.25,
+ "footage": {
+  "shots": 143,
+  "video_shots": 107,
+  "photo_shots": 36,
+  "video_pct_shots": 74.8,
+  "video_pct_screen_time": 73.5,
+  "unique": 103,
+  "missing": 2,
+  "sources": {
+   "Pixabay": 52,
+   "Wikimedia Commons": 51
+  }
+ },
+ "qc": "PASS",
+ "total_seconds": 3004.9
+}
