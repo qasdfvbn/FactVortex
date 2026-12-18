@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-18T06:00Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-18T08:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 51 |
-| doc-short | Ready to Publish | 41 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 40 |
 | documentary | Missing | 2 |
 | documentary | Ready to Publish | 13 |
 | short | Ready to Publish | 99 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 99 | 99 | 99 | 99 | 0 | 0 | 0 | 0 |
 | creative | 51 | 51 | 51 | 51 | 0 | 0 | 0 | 0 |
 | documentary | 13 | 13 | 13 | 13 | 0 | 0 | 2 | 2 |
-| doc-short | 41 | 41 | 41 | 41 | 0 | 0 | 0 | 0 |
+| doc-short | 41 | 41 | 41 | 41 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 18 Dec | 11:10 | 08:10 | Doc Short | Apex Predators of the Ocean – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 18 Dec | 11:10 | 08:10 | Doc Short | Apex Predators of the Ocean – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 15:40 | 12:40 | Creative Short | The Calmest Place in a Hurricane Is Its Centre | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 18:40 | 15:40 | Short | This Shrimp Punches Like a Bullet | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 03:10 | 00:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Ready to Publish | YouTube |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:00Z",
+ "generated": "2026-12-18T08:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d06-3-teaser-ocean-apex-predators",
    "title": "Apex Predators of the Ocean | Documentary Teaser",
    "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "06-ocean-apex-predators",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2203,7 +2203,7 @@
     "video produced": 41,
     "passed review": 41,
     "scheduled": 41,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2217,7 +2217,8 @@
   },
   "status": {
    "creative: Ready to Publish": 51,
-   "doc-short: Ready to Publish": 41,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 40,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
    "short: Ready to Publish": 99

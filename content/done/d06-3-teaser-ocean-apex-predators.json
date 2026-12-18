@@ -1,0 +1,90 @@
+{
+ "id": "d06-3-teaser-ocean-apex-predators",
+ "title": "Apex Predators of the Ocean | Documentary Teaser",
+ "thumbnail_text": [
+  "70% OF",
+  "THE PLANET"
+ ],
+ "beats": [
+  {
+   "text": "The ocean covers more than seventy percent of our planet.",
+   "keyword": "70% OF THE PLANET"
+  },
+  {
+   "text": "The leopard seal patrols the edges of the ice, where penguins enter and leave the water.",
+   "keyword": ""
+  },
+  {
+   "text": "Out in the open ocean there is nowhere to hide, and hunting becomes a matter of speed and teamwork.",
+   "keyword": ""
+  },
+  {
+   "text": "Some of the ocean's most impressive hunters eat very small prey.",
+   "keyword": "THE BUBBLE NET"
+  },
+  {
+   "text": "This is Apex Predators of the Ocean.",
+   "keyword": "NOW ON FACT VORTEX"
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Great white sharks, orcas, leopard seals and giant squid: the ocean's top predators hunt in ways that sound impossible.\n\nThe leopard seal patrols the edges of the ice, where penguins enter and leave the water.\n\n#Ocean #Predators #LeopardSeal #GreatWhiteShark #Documentary #FactVortex #Shorts",
+ "tags": [
+  "ocean",
+  "predators",
+  "leopard seal",
+  "great white shark",
+  "orca",
+  "killer whale",
+  "shark",
+  "sperm whale",
+  "marine biology",
+  "ocean documentary",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Fisheries: great white shark, killer whale, sperm whale species pages (fisheries.noaa.gov)",
+  "Smithsonian Ocean: sharks and rays, killer whales (ocean.si.edu)",
+  "IUCN Red List: Carcharodon carcharias, Orcinus orca, Hydrurga leptonyx, Physeter macrocephalus",
+  "Kalmijn, A. J. (1971) The electric sense of sharks and rays, Journal of Experimental Biology 55",
+  "Jorgensen et al. (2019) Killer whales redistribute white shark foraging pressure on seals, Scientific Reports 9",
+  "Pitman & Durban (2012) Cooperative hunting behavior, prey selectivity and prey handling by pack ice killer whales, Marine Mammal Science 28"
+ ],
+ "media": [
+  "ocean underwater",
+  "ocean waves aerial",
+  "gentoo penguins Antarctica",
+  "Adelie penguins ice edge",
+  "fish school",
+  "ocean open water",
+  "sardine school",
+  "humpback whale breaching",
+  "Megaptera novaeangliae",
+  "ocean underwater",
+  "underwater sunlight rays"
+ ],
+ "documentary": {
+  "id": "06-ocean-apex-predators",
+  "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep",
+  "short_title": "Apex Predators of the Ocean",
+  "youtube_id": "OM_-6SNcU4U",
+  "url": "https://youtu.be/OM_-6SNcU4U"
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   3,
+   5,
+   6
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-18T08:10:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-18T08:11:14Z"
+}
