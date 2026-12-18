@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-18T20:11Z",
+ "generated": "2026-12-18T20:12Z",
  "days": 30,
  "items": [
   {
    "at": "2026-12-19T00:10:00Z",
    "kind": "documentary",
-   "id": "07-arctic-survivors",
-   "title": "Frozen Kingdom: How Animals Survive the Arctic",
-   "category": "Wildlife and Animals",
+   "id": "08-volcanoes-earth-on-fire",
+   "title": "Earth on Fire: The Power of Volcanoes",
+   "category": "Extreme Nature",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.2,
+   "minutes": 9.3,
    "sources": 14
   },
   {
@@ -153,13 +153,13 @@
   {
    "at": "2026-12-20T20:10:00Z",
    "kind": "documentary",
-   "id": "08-volcanoes-earth-on-fire",
-   "title": "Earth on Fire: The Power of Volcanoes",
-   "category": "Extreme Nature",
+   "id": "09-masters-of-disguise",
+   "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
-   "sources": 14
+   "sources": 15
   },
   {
    "at": "2026-12-21T00:40:00Z",
@@ -312,9 +312,9 @@
   {
    "at": "2026-12-23T00:10:00Z",
    "kind": "documentary",
-   "id": "09-masters-of-disguise",
-   "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
-   "category": "Wildlife and Animals",
+   "id": "10-coral-reefs-cities-under-the-sea",
+   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
+   "category": "Ocean and Deep Sea",
    "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
@@ -460,13 +460,13 @@
   {
    "at": "2026-12-24T20:10:00Z",
    "kind": "documentary",
-   "id": "10-coral-reefs-cities-under-the-sea",
-   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
-   "category": "Ocean and Deep Sea",
+   "id": "11-wild-weather",
+   "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+   "category": "Extreme Nature",
    "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
-   "sources": 15
+   "sources": 16
   },
   {
    "at": "2026-12-25T00:40:00Z",
@@ -608,13 +608,13 @@
   {
    "at": "2026-12-27T00:10:00Z",
    "kind": "documentary",
-   "id": "11-wild-weather",
-   "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
-   "category": "Extreme Nature",
+   "id": "12-great-migrations",
+   "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 16
+   "minutes": 9.4,
+   "sources": 17
   },
   {
    "at": "2026-12-27T00:40:00Z",
@@ -756,13 +756,13 @@
   {
    "at": "2026-12-28T20:10:00Z",
    "kind": "documentary",
-   "id": "12-great-migrations",
-   "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
-   "category": "Wildlife and Animals",
+   "id": "13-the-moon",
+   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.4,
-   "sources": 17
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2026-12-29T00:40:00Z",
@@ -904,13 +904,13 @@
   {
    "at": "2026-12-31T00:10:00Z",
    "kind": "documentary",
-   "id": "13-the-moon",
-   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
-   "category": "Space and Astronomy",
+   "id": "14-dinosaurs-what-fossils-reveal",
+   "title": "Dinosaurs: What the Fossils Really Reveal",
+   "category": "Dinosaurs",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 14
+   "minutes": 9.5,
+   "sources": 15
   },
   {
    "at": "2026-12-31T00:40:00Z",
@@ -1052,12 +1052,12 @@
   {
    "at": "2027-01-01T20:10:00Z",
    "kind": "documentary",
-   "id": "14-dinosaurs-what-fossils-reveal",
-   "title": "Dinosaurs: What the Fossils Really Reveal",
-   "category": "Dinosaurs",
+   "id": "15-human-body-incredible-machine",
+   "title": "The Human Body: The Incredible Machine Inside You",
+   "category": "Human Body",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.5,
+   "minutes": 9.3,
    "sources": 15
   },
   {
@@ -1200,13 +1200,13 @@
   {
    "at": "2027-01-04T00:10:00Z",
    "kind": "documentary",
-   "id": "15-human-body-incredible-machine",
-   "title": "The Human Body: The Incredible Machine Inside You",
-   "category": "Human Body",
+   "id": "16-strange-science",
+   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 15
+   "minutes": 9.4,
+   "sources": 16
   },
   {
    "at": "2027-01-04T00:40:00Z",
@@ -1348,13 +1348,13 @@
   {
    "at": "2027-01-05T20:10:00Z",
    "kind": "documentary",
-   "id": "16-strange-science",
-   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
-   "category": "Strange Science Facts",
+   "id": "17-scientific-mysteries",
+   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
+   "category": "Scientific Mysteries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.4,
-   "sources": 16
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2027-01-06T00:40:00Z",
@@ -1496,13 +1496,13 @@
   {
    "at": "2027-01-08T00:10:00Z",
    "kind": "documentary",
-   "id": "17-scientific-mysteries",
-   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
-   "category": "Scientific Mysteries",
+   "id": "18-scientific-discoveries",
+   "title": "Eureka: Discoveries That Changed How We See the Universe",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 14
+   "minutes": 9.2,
+   "sources": 11
   },
   {
    "at": "2027-01-08T00:40:00Z",
@@ -1644,13 +1644,13 @@
   {
    "at": "2027-01-09T20:10:00Z",
    "kind": "documentary",
-   "id": "18-scientific-discoveries",
-   "title": "Eureka: Discoveries That Changed How We See the Universe",
-   "category": "Extraordinary Scientific Discoveries",
+   "id": "19-rainforests-wildest-jungles",
+   "title": "Rainforest: Inside the Wildest Places on Earth",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.2,
-   "sources": 11
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-10T00:40:00Z",
@@ -1792,13 +1792,11 @@
   {
    "at": "2027-01-11T20:10:00Z",
    "kind": "documentary",
-   "id": "19-rainforests-wildest-jungles",
-   "title": "Rainforest: Inside the Wildest Places on Earth",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 15
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
   },
   {
    "at": "2027-01-12T00:40:00Z",
@@ -2186,14 +2184,14 @@
     "to prepare": 0
    },
    "documentary": {
-    "script ready": 13,
-    "video produced": 13,
-    "passed review": 13,
-    "scheduled": 13,
+    "script ready": 12,
+    "video produced": 12,
+    "passed review": 12,
+    "scheduled": 12,
     "published": 0,
     "planned only": 0,
-    "missing": 3,
-    "to prepare": 3
+    "missing": 4,
+    "to prepare": 4
    },
    "doc-short": {
     "script ready": 40,
@@ -2215,19 +2213,19 @@
   "status": {
    "creative: Ready to Publish": 50,
    "doc-short: Ready to Publish": 40,
-   "documentary: Missing": 3,
-   "documentary: Ready to Publish": 13,
+   "documentary: Missing": 4,
+   "documentary: Ready to Publish": 12,
    "short: Ready to Publish": 100
   },
   "short_scripts_in_stock": 140,
-  "documentary_scripts_in_stock": 13,
+  "documentary_scripts_in_stock": 12,
   "short_scripts_needed": 0,
-  "documentary_scripts_needed": 3,
-  "first_gap": "2027-01-13 20:10 UTC",
+  "documentary_scripts_needed": 4,
+  "first_gap": "2027-01-11 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 43,
-   "Space and Astronomy": 27,
    "Extreme Nature": 27,
+   "Space and Astronomy": 27,
+   "Wildlife and Animals": 42,
    "Strange Science Facts": 42,
    "Extraordinary Scientific Discoveries": 4,
    "Human Body": 22,
