@@ -1475,6 +1475,40 @@
    },
    "sha256": "e7b01b718a0183cf7d63ccefe6c3a53a15313fb8e08aebc60276a364a83f5597",
    "title": "Apex Predators of the Ocean | Documentary Teaser"
+  },
+  "c010-hurricane-eye": {
+   "created": "2026-12-18T12:40:06Z",
+   "id": "c010-hurricane-eye",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Calmest Place in a Hurricane Is Its Centre\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram proportions are illustrative.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hurricane #Earth",
+     "last_attempt": "2026-12-18T12:40:44Z",
+     "post_id": "2044824756922007",
+     "status": "published",
+     "updated": "2026-12-18T12:41:14Z",
+     "url": "https://www.facebook.com/reel/2044824756922007/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Calmest Place in a Hurricane Is Its Centre 🤯\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hurricane #Earth #NaturalPhenomena #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-18T12:40:07Z",
+     "post_id": "18117641633267404",
+     "status": "published",
+     "updated": "2026-12-18T12:40:43Z",
+     "url": "https://www.instagram.com/reel/DhFxlODsdyQ/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-18T12:40:06Z",
+     "post_id": "vRMVKumBUls",
+     "status": "published",
+     "updated": "2026-12-18T12:40:06Z",
+     "url": "https://youtu.be/vRMVKumBUls"
+    }
+   },
+   "sha256": "21b3ae0403258a36b607fb5e3d4b4978cf35d307e21c6cd2bd6d847ba9d2e78e",
+   "title": "The Calmest Place in a Hurricane Is Its Centre"
   }
  }
 }

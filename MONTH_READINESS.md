@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-18T12:02Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-18T12:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 99 | 99 | 99 | 99 | 0 | 0 | 0 |
-| شورت إبداعي | 51 | 51 | 51 | 51 | 0 | 0 | 0 |
+| شورت | 100 | 100 | 100 | 100 | 0 | 0 | 0 |
+| شورت إبداعي | 50 | 50 | 50 | 50 | 0 | 0 | 0 |
 | وثائقي | 13 | 13 | 13 | 13 | 0 | 0 | 2 |
 | مقتطف وثائقي | 40 | 40 | 40 | 40 | 0 | 0 | 0 |
 | **المجموع** | 203 | 203 | 203 | 203 | 0 | 0 | 2 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 18/12 15:40 | 18/12 12:40 | شورت إبداعي | c010-hurricane-eye | The Calmest Place in a Hurricane Is Its Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c010-hurricane-eye.tar (sha256 0709321bc3) | — |
 | الجمعة 18/12 18:40 | 18/12 15:40 | شورت | 025-mantis-shrimp-punch | This Shrimp Punches Like a Bullet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/025-mantis-shrimp-punch.tar (sha256 1388002716) | — |
 | السبت 19/12 03:10 | 19/12 00:10 | وثائقي | 07-arctic-survivors | Frozen Kingdom: How Animals Survive the Arctic | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/07-arctic-survivors.tar (sha256 0f07cf7a33) | — |
 | السبت 19/12 03:40 | 19/12 00:40 | شورت | 026-great-wall-myth | You Can't See the Great Wall From Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/026-great-wall-myth.tar (sha256 ab64b3f698) | — |
@@ -232,6 +231,7 @@
 | الأحد 17/01 03:40 | 17/01 00:40 | شورت | 127-earwax-genes | Your Earwax Type Is in Your Genes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/127-earwax-genes.tar (sha256 6430bed88e) | — |
 | الأحد 17/01 05:40 | 17/01 02:40 | شورت | 128-hiccups | Why Do We Hiccup? Scientists Still Aren't Sure | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/128-hiccups.tar (sha256 76027db3d7) | — |
 | الأحد 17/01 07:40 | 17/01 04:40 | شورت | 129-tickle-yourself | Why You Can't Tickle Yourself | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/129-tickle-yourself.tar (sha256 c492a57e70) | — |
+| الأحد 17/01 15:40 | 17/01 12:40 | شورت | 130-upside-down-eyes | Your Eyes See the World Upside Down | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/130-upside-down-eyes.tar (sha256 6f0bc2fb06) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -274,3 +274,4 @@
 | 2026-12-18 02:40 | 024-sunlight-8-minutes | The Sunlight You See Is 8 Minutes Old | [رابط](https://youtu.be/fAqRDLXgSSA) | [رابط](https://www.instagram.com/reel/DhEs63YhjM-/) | [رابط](https://www.facebook.com/reel/2330916757475858/) |
 | 2026-12-18 04:40 | c009-plates-fingernails | The Atlantic Ocean Widens About as Fast as Fingernails Grow | [رابط](https://youtu.be/bXP6iW37Jn0) | [رابط](https://www.instagram.com/reel/DhE6pc8Pbbf/) | [رابط](https://www.facebook.com/reel/1042374868212628/) |
 | 2026-12-18 08:10 | d06-3-teaser-ocean-apex-predators | Apex Predators of the Ocean / Documentary Teaser | [رابط](https://youtu.be/HkI7ribouec) | [رابط](https://www.instagram.com/reel/DhFSsLvuyBU/) | [رابط](https://www.facebook.com/reel/4253578024946000/) |
+| 2026-12-18 12:40 | c010-hurricane-eye | The Calmest Place in a Hurricane Is Its Centre | [رابط](https://youtu.be/vRMVKumBUls) | [رابط](https://www.instagram.com/reel/DhFxlODsdyQ/) | [رابط](https://www.facebook.com/reel/2044824756922007/) |

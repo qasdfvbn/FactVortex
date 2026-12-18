@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-18T12:02Z",
+ "generated": "2026-12-18T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-18T12:40:00Z",
-   "kind": "creative",
-   "id": "c010-hurricane-eye",
-   "title": "The Calmest Place in a Hurricane Is Its Centre",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "cutaway",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-18T15:40:00Z",
    "kind": "short",
@@ -2153,25 +2142,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-17T12:40:00Z",
+   "kind": "short",
+   "id": "130-upside-down-eyes",
+   "title": "Your Eyes See the World Upside Down",
+   "category": "Human Body",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 99,
-    "video produced": 99,
-    "passed review": 99,
-    "scheduled": 99,
+    "script ready": 100,
+    "video produced": 100,
+    "passed review": 100,
+    "scheduled": 100,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 51,
-    "video produced": 51,
-    "passed review": 51,
-    "scheduled": 51,
+    "script ready": 50,
+    "video produced": 50,
+    "passed review": 50,
+    "scheduled": 50,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2199,17 +2198,17 @@
    }
   },
   "slots": {
-   "creative": 51,
-   "short": 99,
+   "short": 100,
    "documentary": 15,
+   "creative": 50,
    "doc-short": 40
   },
   "status": {
-   "creative: Ready to Publish": 51,
+   "creative: Ready to Publish": 50,
    "doc-short: Ready to Publish": 40,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
-   "short: Ready to Publish": 99
+   "short: Ready to Publish": 100
   },
   "short_scripts_in_stock": 141,
   "documentary_scripts_in_stock": 13,
@@ -2217,12 +2216,12 @@
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 28,
    "Strange Science Facts": 43,
    "Wildlife and Animals": 43,
    "Space and Astronomy": 27,
+   "Extreme Nature": 27,
    "Extraordinary Scientific Discoveries": 4,
-   "Human Body": 20,
+   "Human Body": 21,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Dinosaurs": 13,

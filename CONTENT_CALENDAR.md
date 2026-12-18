@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-18T12:02Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-18T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 51 |
+| creative | Ready to Publish | 50 |
 | doc-short | Ready to Publish | 40 |
 | documentary | Missing | 2 |
 | documentary | Ready to Publish | 13 |
-| short | Ready to Publish | 99 |
+| short | Ready to Publish | 100 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 99 | 99 | 99 | 99 | 0 | 0 | 0 | 0 |
-| creative | 51 | 51 | 51 | 51 | 0 | 0 | 0 | 0 |
+| short | 100 | 100 | 100 | 100 | 0 | 0 | 0 | 0 |
+| creative | 50 | 50 | 50 | 50 | 0 | 0 | 0 | 0 |
 | documentary | 13 | 13 | 13 | 13 | 0 | 0 | 2 | 2 |
 | doc-short | 40 | 40 | 40 | 40 | 0 | 0 | 0 | 0 |
 
@@ -32,10 +32,10 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Strange Science Facts: 43
 - Wildlife and Animals: 43
-- Extreme Nature: 28
 - Space and Astronomy: 27
+- Extreme Nature: 27
+- Human Body: 21
 - Ocean and Deep Sea: 21
-- Human Body: 20
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 18 Dec | 15:40 | 12:40 | Creative Short | The Calmest Place in a Hurricane Is Its Centre | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 18 Dec | 18:40 | 15:40 | Short | This Shrimp Punches Like a Bullet | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 03:10 | 00:10 | **Documentary** | Frozen Kingdom: How Animals Survive the Arctic | Ready to Publish | YouTube |
 | Sat 19 Dec | 03:40 | 00:40 | Short | You Can't See the Great Wall From Space | Ready to Publish | YouTube, Instagram, Facebook |
@@ -259,3 +258,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 17 Jan | 03:40 | 00:40 | Short | Your Earwax Type Is in Your Genes | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 17 Jan | 05:40 | 02:40 | Short | Why Do We Hiccup? Scientists Still Aren't Sure | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 17 Jan | 07:40 | 04:40 | Short | Why You Can't Tickle Yourself | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 17 Jan | 15:40 | 12:40 | Short | Your Eyes See the World Upside Down | Ready to Publish | YouTube, Instagram, Facebook |
