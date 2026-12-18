@@ -1,0 +1,19 @@
+{
+ "id": "134-catatumbo-lightning",
+ "kind": "short",
+ "asset": "134-catatumbo-lightning.tar",
+ "sha256": "b9dae0e620f0acfc6255bdfd9c69c32e434e4b227ebf724b57bd0f0635d54320",
+ "bytes": 14305280,
+ "video_key": "b995b01906bb3a2ac6df",
+ "qc": "PASS",
+ "rendered": "2026-12-18T05:59:58Z",
+ "run": "50235430718",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
