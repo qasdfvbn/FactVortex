@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-18T01:03Z",
+ "generated": "2026-12-18T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-18T02:40:00Z",
-   "kind": "short",
-   "id": "024-sunlight-8-minutes",
-   "title": "The Sunlight You See Is 8 Minutes Old",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-18T04:40:00Z",
    "kind": "creative",
@@ -2165,6 +2155,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-17T02:40:00Z",
+   "kind": "short",
+   "id": "128-hiccups",
+   "title": "Why Do We Hiccup? Scientists Still Aren't Sure",
+   "category": "Human Body",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2211,9 +2211,9 @@
    }
   },
   "slots": {
-   "short": 98,
    "creative": 52,
    "doc-short": 41,
+   "short": 98,
    "documentary": 15
   },
   "status": {
@@ -2223,18 +2223,18 @@
    "documentary: Ready to Publish": 13,
    "short: Ready to Publish": 98
   },
-  "short_scripts_in_stock": 142,
+  "short_scripts_in_stock": 141,
   "documentary_scripts_in_stock": 13,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 28,
    "Extreme Nature": 29,
    "Wildlife and Animals": 44,
    "Strange Science Facts": 43,
+   "Space and Astronomy": 27,
    "Extraordinary Scientific Discoveries": 4,
-   "Human Body": 18,
+   "Human Body": 19,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Dinosaurs": 13,

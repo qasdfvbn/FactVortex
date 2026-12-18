@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-18T01:03Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-18T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 18/12 05:40 | 18/12 02:40 | شورت | 024-sunlight-8-minutes | The Sunlight You See Is 8 Minutes Old | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/024-sunlight-8-minutes.tar (sha256 e5d1bcc8c3) | — |
 | الجمعة 18/12 07:40 | 18/12 04:40 | شورت إبداعي | c009-plates-fingernails | The Atlantic Ocean Widens About as Fast as Fingernails Grow | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c009-plates-fingernails.tar (sha256 5031309343) | — |
 | الجمعة 18/12 11:10 | 18/12 08:10 | مقتطف وثائقي | d06-3-teaser-ocean-apex-predators | Apex Predators of the Ocean / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d06-3-teaser-ocean-apex-predators.tar (sha256 7d7078a9cf) | — |
 | الجمعة 18/12 15:40 | 18/12 12:40 | شورت إبداعي | c010-hurricane-eye | The Calmest Place in a Hurricane Is Its Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c010-hurricane-eye.tar (sha256 0709321bc3) | — |
@@ -233,6 +232,7 @@
 | السبت 16/01 15:40 | 16/01 12:40 | شورت | 125-pufferfish-sand-art | A Tiny Pufferfish Builds Giant Patterns in the Sand | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/125-pufferfish-sand-art.tar (sha256 033e917e3f) | — |
 | السبت 16/01 18:40 | 16/01 15:40 | شورت | 126-taller-morning | You Are Taller in the Morning | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/126-taller-morning.tar (sha256 a34693348c) | — |
 | الأحد 17/01 03:40 | 17/01 00:40 | شورت | 127-earwax-genes | Your Earwax Type Is in Your Genes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/127-earwax-genes.tar (sha256 6430bed88e) | — |
+| الأحد 17/01 05:40 | 17/01 02:40 | شورت | 128-hiccups | Why Do We Hiccup? Scientists Still Aren't Sure | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/128-hiccups.tar (sha256 76027db3d7) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -272,3 +272,4 @@
 | 2026-12-17 14:10 | d06-2-fact-ocean-apex-predators | Where Sunlight Never Reaches, Many Hunters Make Their Own Light | [رابط](https://youtu.be/281IPmCZQcc) | [رابط](https://www.instagram.com/reel/DhDXFxGhlsP/) | [رابط](https://www.facebook.com/reel/2028979861397732/) |
 | 2026-12-17 15:40 | 022-phytoplankton-oxygen | Half Your Oxygen Comes From the Ocean | [رابط](https://youtu.be/KY9llbz1KhE) | [رابط](https://www.instagram.com/reel/DhDhZ3kzRHi/) | [رابط](https://www.facebook.com/reel/1557088346247201/) |
 | 2026-12-18 00:40 | 023-hummingbird-heart | A Hummingbird's Heart Beats 1,200 Times a Minute | [رابط](https://youtu.be/5XwW_UIaFJY) | [رابط](https://www.instagram.com/reel/DhEfMSzuroW/) | [رابط](https://www.facebook.com/reel/1862050894993931/) |
+| 2026-12-18 02:40 | 024-sunlight-8-minutes | The Sunlight You See Is 8 Minutes Old | [رابط](https://youtu.be/fAqRDLXgSSA) | [رابط](https://www.instagram.com/reel/DhEs63YhjM-/) | [رابط](https://www.facebook.com/reel/2330916757475858/) |
