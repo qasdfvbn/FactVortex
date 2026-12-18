@@ -1,0 +1,19 @@
+{
+ "id": "135-denmark-strait-cataract",
+ "kind": "short",
+ "asset": "135-denmark-strait-cataract.tar",
+ "sha256": "03a15a8e9a751c541f16de4bd85c28e53168b2c95ccd57c21aef518ed4ea52f9",
+ "bytes": 39536640,
+ "video_key": "93d2dbe41664b7f2347a",
+ "qc": "PASS",
+ "rendered": "2026-12-18T15:26:32Z",
+ "run": "50324785946",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
