@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-18T10:06Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-18T12:02Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 99 | 99 | 99 | 99 | 0 | 0 | 0 |
 | شورت إبداعي | 51 | 51 | 51 | 51 | 0 | 0 | 0 |
 | وثائقي | 13 | 13 | 13 | 13 | 0 | 0 | 2 |
-| مقتطف وثائقي | 41 | 41 | 41 | 41 | 1 | 0 | 0 |
-| **المجموع** | 204 | 204 | 204 | 204 | 1 | 0 | 2 |
+| مقتطف وثائقي | 40 | 40 | 40 | 40 | 0 | 0 | 0 |
+| **المجموع** | 203 | 203 | 203 | 203 | 0 | 0 | 2 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 18/12 11:10 | 18/12 08:10 | مقتطف وثائقي | d06-3-teaser-ocean-apex-predators | Apex Predators of the Ocean / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/4253578024946000/) [instagram](https://www.instagram.com/reel/DhFSsLvuyBU/) [youtube](https://youtu.be/HkI7ribouec) |
 | الجمعة 18/12 15:40 | 18/12 12:40 | شورت إبداعي | c010-hurricane-eye | The Calmest Place in a Hurricane Is Its Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c010-hurricane-eye.tar (sha256 0709321bc3) | — |
 | الجمعة 18/12 18:40 | 18/12 15:40 | شورت | 025-mantis-shrimp-punch | This Shrimp Punches Like a Bullet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/025-mantis-shrimp-punch.tar (sha256 1388002716) | — |
 | السبت 19/12 03:10 | 19/12 00:10 | وثائقي | 07-arctic-survivors | Frozen Kingdom: How Animals Survive the Arctic | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/07-arctic-survivors.tar (sha256 0f07cf7a33) | — |

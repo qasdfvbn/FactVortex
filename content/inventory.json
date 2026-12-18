@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-18T10:06Z",
+ "generated": "2026-12-18T12:02Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-18T08:10:00Z",
-   "kind": "doc-short",
-   "id": "d06-3-teaser-ocean-apex-predators",
-   "title": "Apex Predators of the Ocean | Documentary Teaser",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "06-ocean-apex-predators",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-18T12:40:00Z",
    "kind": "creative",
@@ -2199,25 +2188,24 @@
     "to prepare": 2
    },
    "doc-short": {
-    "script ready": 41,
-    "video produced": 41,
-    "passed review": 41,
-    "scheduled": 41,
-    "published": 1,
+    "script ready": 40,
+    "video produced": 40,
+    "passed review": 40,
+    "scheduled": 40,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 41,
    "creative": 51,
    "short": 99,
-   "documentary": 15
+   "documentary": 15,
+   "doc-short": 40
   },
   "status": {
    "creative: Ready to Publish": 51,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 40,
    "documentary: Missing": 2,
    "documentary: Ready to Publish": 13,
@@ -2229,9 +2217,9 @@
   "documentary_scripts_needed": 2,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 44,
    "Extreme Nature": 28,
    "Strange Science Facts": 43,
+   "Wildlife and Animals": 43,
    "Space and Astronomy": 27,
    "Extraordinary Scientific Discoveries": 4,
    "Human Body": 20,
@@ -2272,9 +2260,9 @@
   }
  },
  "resources": {
-  "shorts": 191,
+  "shorts": 190,
   "documentaries": 15,
-  "runner_hours": 72.1,
+  "runner_hours": 71.8,
   "artifact_gb": 11.7,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
