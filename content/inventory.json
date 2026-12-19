@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-19T14:48Z",
+ "generated": "2026-12-19T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-19T15:40:00Z",
-   "kind": "short",
-   "id": "028-banana-radioactive",
-   "title": "Bananas Are Slightly Radioactive",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-19T18:10:00Z",
    "kind": "doc-short",
@@ -2137,6 +2127,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-18T15:40:00Z",
+   "kind": "short",
+   "id": "136-brinicle",
+   "title": "Brinicles: Icicles That Grow Down Into the Ocean",
+   "category": "Extreme Nature",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2183,8 +2183,8 @@
    }
   },
   "slots": {
-   "short": 102,
    "doc-short": 39,
+   "short": 102,
    "creative": 48,
    "documentary": 15
   },
@@ -2195,17 +2195,17 @@
    "documentary: Ready to Publish": 12,
    "short: Ready to Publish": 102
   },
-  "short_scripts_in_stock": 138,
+  "short_scripts_in_stock": 137,
   "documentary_scripts_in_stock": 12,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 41,
    "Wildlife and Animals": 41,
    "Human Body": 24,
    "Space and Astronomy": 26,
-   "Extreme Nature": 28,
+   "Strange Science Facts": 40,
+   "Extreme Nature": 29,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,

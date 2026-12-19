@@ -781,6 +781,40 @@
    "sha256": "8869eee0cc391aa26f7d7cf1886e76bb5675836fcbe6162d6baf7d864bacdaa0",
    "title": "Sloths Can Hold Their Breath for 40 Minutes"
   },
+  "028-banana-radioactive": {
+   "created": "2026-12-19T15:40:08Z",
+   "id": "028-banana-radioactive",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Bananas Are Slightly Radioactive\n\nBananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nHad you heard this before? Which banana fact should we cover next?\n\n#BananaFacts #Radiation #FoodFacts\n\nPhotos via Pixabay & Wikimedia Commons: TRAPHITHO (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); chuduyen215 (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); jo0ls (CC BY 3.0)",
+     "last_attempt": "2026-12-19T15:40:46Z",
+     "post_id": "1189210683550639",
+     "status": "published",
+     "updated": "2026-12-19T15:41:18Z",
+     "url": "https://www.facebook.com/reel/1189210683550639/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Bananas Are Slightly Radioactive 🤯\n\nBananas contain potassium, a small fraction of which is radioactive potassium-40. The dose from eating one is tiny and harmless.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#BananaFacts #Radiation #FoodFacts #Physics #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: TRAPHITHO (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); chuduyen215 (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); jo0ls (CC BY 3.0)",
+     "last_attempt": "2026-12-19T15:40:09Z",
+     "post_id": "17869828503691987",
+     "status": "published",
+     "updated": "2026-12-19T15:40:45Z",
+     "url": "https://www.instagram.com/reel/DhIq_F1ARAL/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-19T15:40:08Z",
+     "post_id": "iq0nnfc9ILE",
+     "status": "published",
+     "updated": "2026-12-19T15:40:08Z",
+     "url": "https://youtu.be/iq0nnfc9ILE"
+    }
+   },
+   "sha256": "a0dff5a206da53afa0cf237918ffc68606e6098b2ffd8e9ceaf19f26fa04d58f",
+   "title": "Bananas Are Slightly Radioactive"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",

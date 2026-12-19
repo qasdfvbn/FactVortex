@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-19T14:48Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-19T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 19/12 18:40 | 19/12 15:40 | شورت | 028-banana-radioactive | Bananas Are Slightly Radioactive | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/028-banana-radioactive.tar (sha256 ccce47aa6a) | — |
 | السبت 19/12 21:10 | 19/12 18:10 | مقتطف وثائقي | d07-2-fact-arctic-survivors | Many Arctic Birds Do Not Stay for the Winter | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d07-2-fact-arctic-survivors.tar (sha256 a94ffe292d) | — |
 | الأحد 20/12 03:40 | 20/12 00:40 | شورت | 029-stomach-acid-lining | Your Stomach Makes a New Lining Every Few Days | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/029-stomach-acid-lining.tar (sha256 6cf2a9be51) | — |
 | الأحد 20/12 05:40 | 20/12 02:40 | شورت | 030-space-silence | Space Is Completely Silent | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/030-space-silence.tar (sha256 8adf840f2f) | — |
@@ -231,6 +230,7 @@
 | الاثنين 18/01 05:40 | 18/01 02:40 | شورت | 133-hair-follicles | You Are as Hairy as a Chimpanzee | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/133-hair-follicles.tar (sha256 ff1f913769) | — |
 | الاثنين 18/01 07:40 | 18/01 04:40 | شورت | 134-catatumbo-lightning | The Place With the Most Lightning on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/134-catatumbo-lightning.tar (sha256 b9dae0e620) | — |
 | الاثنين 18/01 15:40 | 18/01 12:40 | شورت | 135-denmark-strait-cataract | The World's Biggest Waterfall Is Underwater | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/135-denmark-strait-cataract.tar (sha256 03a15a8e9a) | — |
+| الاثنين 18/01 18:40 | 18/01 15:40 | شورت | 136-brinicle | Brinicles: Icicles That Grow Down Into the Ocean | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/136-brinicle.tar (sha256 f283d4b16c) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -281,3 +281,4 @@
 | 2026-12-19 04:40 | c011-fresh-water | Only About 2.5 Percent of Earth's Water Is Fresh | [رابط](https://youtu.be/VcJoCsDMm4M) | [رابط](https://www.instagram.com/reel/DhHfcWmAbAG/) | [رابط](https://www.facebook.com/reel/1039522652531985/) |
 | 2026-12-19 06:10 | d07-1-moment-arctic-survivors | How Arctic Foxes Really Hunt | [رابط](https://youtu.be/FblKkiaJ5QM) | [رابط](https://www.instagram.com/reel/DhHpvrTtGri/) | [رابط](https://www.facebook.com/reel/974079285635887/) |
 | 2026-12-19 12:40 | c012-tallest-tree | The Tallest Known Tree Is Taller Than the Statue of Liberty | [رابط](https://youtu.be/AnQIM3iPZxk) | failed | [رابط](https://www.facebook.com/reel/2395496064630503/) |
+| 2026-12-19 15:40 | 028-banana-radioactive | Bananas Are Slightly Radioactive | [رابط](https://youtu.be/iq0nnfc9ILE) | [رابط](https://www.instagram.com/reel/DhIq_F1ARAL/) | [رابط](https://www.facebook.com/reel/1189210683550639/) |
