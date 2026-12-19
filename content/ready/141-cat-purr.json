@@ -1,0 +1,19 @@
+{
+ "id": "141-cat-purr",
+ "kind": "short",
+ "asset": "141-cat-purr.tar",
+ "sha256": "9896073f7f8a9bf8fbf9f62718dfe64faa4fa8f2ef3ffc0831983407209007db",
+ "bytes": 21872640,
+ "video_key": "0309a157a22d352dfb74",
+ "qc": "PASS",
+ "rendered": "2026-12-19T20:04:31Z",
+ "run": "50532713854",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
