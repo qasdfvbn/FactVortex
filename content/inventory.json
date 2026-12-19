@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:23Z",
+ "generated": "2026-12-19T18:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d07-2-fact-arctic-survivors",
    "title": "Many Arctic Birds Do Not Stay for the Winter",
    "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "07-arctic-survivors",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2176,7 +2176,7 @@
     "video produced": 39,
     "passed review": 39,
     "scheduled": 39,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2190,7 +2190,8 @@
   },
   "status": {
    "creative: Ready to Publish": 48,
-   "doc-short: Ready to Publish": 39,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 38,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
    "short: Ready to Publish": 102

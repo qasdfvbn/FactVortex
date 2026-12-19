@@ -1772,6 +1772,40 @@
    },
    "sha256": "2abf99ad392c8bbb1a46340c498c974a491d8fb5821a37f7c9922a6a52ccfa30",
    "title": "How Arctic Foxes Really Hunt"
+  },
+  "d07-2-fact-arctic-survivors": {
+   "created": "2026-12-19T18:10:07Z",
+   "id": "d07-2-fact-arctic-survivors",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Many Arctic Birds Do Not Stay for the Winter\n\nMany Arctic birds do not stay for the winter. Here is what scientists found.\n\n#Arctic #ArcticTern #Animals\n\n🎬 Watch the full documentary “Frozen Kingdom” on YouTube:\n▶️ https://youtu.be/QDOTh4uiL6E\n\nPhotos via Pixabay: TonyDias7 (Pixabay Content License); RobertoMyLife (Pixabay Content License); NickyPe (Pixabay Content License); mda621326 (Pixabay Content License); dlabiebrzy (Pixabay Content License)",
+     "last_attempt": "2026-12-19T18:10:47Z",
+     "post_id": "1675622220914198",
+     "status": "published",
+     "updated": "2026-12-19T18:11:16Z",
+     "url": "https://www.facebook.com/reel/1675622220914198/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Many Arctic Birds Do Not Stay for the Winter 🤯\n\nMany Arctic birds do not stay for the winter. Here is what scientists found.\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Arctic #ArcticTern #Animals #PolarBear #ArcticFox #Reindeer\n\nPhotos via Pixabay: TonyDias7 (Pixabay Content License); RobertoMyLife (Pixabay Content License); NickyPe (Pixabay Content License); mda621326 (Pixabay Content License); dlabiebrzy (Pixabay Content License)",
+     "last_attempt": "2026-12-19T18:10:08Z",
+     "post_id": "18119713615841316",
+     "status": "published",
+     "updated": "2026-12-19T18:10:46Z",
+     "url": "https://www.instagram.com/reel/DhI8KK-BKUF/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-19T18:10:07Z",
+     "post_id": "k-M-z6zyuEQ",
+     "status": "published",
+     "updated": "2026-12-19T18:10:07Z",
+     "url": "https://youtu.be/k-M-z6zyuEQ"
+    }
+   },
+   "sha256": "631214c89dfb2c50ab546d10526a3a6a4fe4886cdff600b4e458c69a658b30c5",
+   "title": "Many Arctic Birds Do Not Stay for the Winter"
   }
  }
 }

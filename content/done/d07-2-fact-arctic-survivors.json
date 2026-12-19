@@ -1,0 +1,83 @@
+{
+ "id": "d07-2-fact-arctic-survivors",
+ "title": "Many Arctic Birds Do Not Stay for the Winter",
+ "thumbnail_text": [
+  "LONGEST MIGRATION",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Many Arctic birds do not stay for the winter.",
+   "keyword": "LONGEST MIGRATION"
+  },
+  {
+   "text": "The arctic tern has the longest migration of any animal known.",
+   "keyword": ""
+  },
+  {
+   "text": "Tiny tracking devices showed that terns fly from the Arctic to the Antarctic and back every year, an average round trip of about seventy thousand kilometres.",
+   "keyword": "~70,000 KM"
+  },
+  {
+   "text": "Over its life, one tern may fly the distance to the Moon and back several times.",
+   "keyword": ""
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Many Arctic birds do not stay for the winter. Here is what scientists found.\n\nTiny tracking devices showed that terns fly from the Arctic to the Antarctic and back every year, an average round trip of about seventy thousand kilometres.\n\n#Arctic #ArcticTern #Animals #PolarBear #Documentary #FactVortex #Shorts",
+ "tags": [
+  "arctic",
+  "arctic tern",
+  "animals",
+  "polar bear",
+  "arctic fox",
+  "reindeer",
+  "musk ox",
+  "walrus",
+  "snowy owl",
+  "animal survival",
+  "wildlife documentary",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "IUCN Red List: Ursus maritimus, Vulpes lagopus, Odobenus rosmarus, Ovibos moschatus, Rangifer tarandus",
+  "Polar Bears International and WWF Arctic species pages (polarbearsinternational.org, arcticwwf.org)",
+  "Scholander et al. (1950) Body insulation of some arctic and tropical mammals and birds, Biological Bulletin 99",
+  "Stokkan et al. (2013) Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer, Proc. R. Soc. B 280",
+  "Egevang et al. (2010) Tracking of Arctic terns reveals longest animal migration, PNAS 107",
+  "Durner et al. (2011) Consequences of long-distance swimming and travel over deep-water pack ice for a female polar bear, Polar Biology 34"
+ ],
+ "media": [
+  "arctic tern",
+  "Sterna paradisaea",
+  "arctic tern",
+  "arctic tern flying",
+  "seabird flying",
+  "arctic tern flight",
+  "arctic tern flying",
+  "seabird flying",
+  "tern flying"
+ ],
+ "documentary": {
+  "id": "07-arctic-survivors",
+  "title": "Frozen Kingdom: How Animals Survive the Arctic",
+  "short_title": "Frozen Kingdom",
+  "youtube_id": "QDOTh4uiL6E",
+  "url": "https://youtu.be/QDOTh4uiL6E"
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   7
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-19T18:10:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-19T18:11:17Z"
+}
