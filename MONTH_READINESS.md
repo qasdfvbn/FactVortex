@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-19T05:50Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-19T06:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 101 | 101 | 101 | 101 | 0 | 0 | 0 |
 | شورت إبداعي | 49 | 49 | 49 | 49 | 0 | 0 | 0 |
 | وثائقي | 12 | 12 | 12 | 12 | 0 | 0 | 3 |
-| مقتطف وثائقي | 40 | 40 | 40 | 40 | 0 | 0 | 0 |
-| **المجموع** | 202 | 202 | 202 | 202 | 0 | 0 | 3 |
+| مقتطف وثائقي | 40 | 40 | 40 | 40 | 1 | 0 | 0 |
+| **المجموع** | 202 | 202 | 202 | 202 | 1 | 0 | 3 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 19/12 09:10 | 19/12 06:10 | مقتطف وثائقي | d07-1-moment-arctic-survivors | How Arctic Foxes Really Hunt | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d07-1-moment-arctic-survivors.tar (sha256 7dbf039f3d) | — |
+| السبت 19/12 09:10 | 19/12 06:10 | مقتطف وثائقي | d07-1-moment-arctic-survivors | How Arctic Foxes Really Hunt | منشور | — | [facebook](https://www.facebook.com/reel/974079285635887/) [instagram](https://www.instagram.com/reel/DhHpvrTtGri/) [youtube](https://youtu.be/FblKkiaJ5QM) |
 | السبت 19/12 15:40 | 19/12 12:40 | شورت إبداعي | c012-tallest-tree | The Tallest Known Tree Is Taller Than the Statue of Liberty | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c012-tallest-tree.tar (sha256 d8c0db74d7) | — |
 | السبت 19/12 18:40 | 19/12 15:40 | شورت | 028-banana-radioactive | Bananas Are Slightly Radioactive | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/028-banana-radioactive.tar (sha256 ccce47aa6a) | — |
 | السبت 19/12 21:10 | 19/12 18:10 | مقتطف وثائقي | d07-2-fact-arctic-survivors | Many Arctic Birds Do Not Stay for the Winter | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d07-2-fact-arctic-survivors.tar (sha256 a94ffe292d) | — |
@@ -280,3 +280,4 @@
 | 2026-12-19 00:40 | 026-great-wall-myth | You Can't See the Great Wall From Space | [رابط](https://youtu.be/SxDoJByW_B4) | [رابط](https://www.instagram.com/reel/DhHD-fzh6Qt/) | [رابط](https://www.facebook.com/reel/2307828990075159/) |
 | 2026-12-19 02:40 | 027-sloth-breath | Sloths Can Hold Their Breath for 40 Minutes | [رابط](https://youtu.be/JR-gtHn1RYo) | [رابط](https://www.instagram.com/reel/DhHRtomOykA/) | [رابط](https://www.facebook.com/reel/2149908915887678/) |
 | 2026-12-19 04:40 | c011-fresh-water | Only About 2.5 Percent of Earth's Water Is Fresh | [رابط](https://youtu.be/VcJoCsDMm4M) | [رابط](https://www.instagram.com/reel/DhHfcWmAbAG/) | [رابط](https://www.facebook.com/reel/1039522652531985/) |
+| 2026-12-19 06:10 | d07-1-moment-arctic-survivors | How Arctic Foxes Really Hunt | [رابط](https://youtu.be/FblKkiaJ5QM) | [رابط](https://www.instagram.com/reel/DhHpvrTtGri/) | [رابط](https://www.facebook.com/reel/974079285635887/) |

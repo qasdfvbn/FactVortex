@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-19T05:50Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-19T06:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 49 |
-| doc-short | Ready to Publish | 40 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 39 |
 | documentary | Missing | 3 |
 | documentary | Ready to Publish | 12 |
 | short | Ready to Publish | 101 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 101 | 101 | 101 | 101 | 0 | 0 | 0 | 0 |
 | creative | 49 | 49 | 49 | 49 | 0 | 0 | 0 | 0 |
 | documentary | 12 | 12 | 12 | 12 | 0 | 0 | 3 | 3 |
-| doc-short | 40 | 40 | 40 | 40 | 0 | 0 | 0 | 0 |
+| doc-short | 40 | 40 | 40 | 40 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 19 Dec | 09:10 | 06:10 | Doc Short | How Arctic Foxes Really Hunt (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 19 Dec | 09:10 | 06:10 | Doc Short | How Arctic Foxes Really Hunt (moment) | Published | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 15:40 | 12:40 | Creative Short | The Tallest Known Tree Is Taller Than the Statue of Liberty | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 18:40 | 15:40 | Short | Bananas Are Slightly Radioactive | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 21:10 | 18:10 | Doc Short | Many Arctic Birds Do Not Stay for the Winter (fact) | Ready to Publish | YouTube, Instagram, Facebook |

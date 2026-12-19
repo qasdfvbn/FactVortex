@@ -1670,6 +1670,40 @@
    },
    "sha256": "e7b01b718a0183cf7d63ccefe6c3a53a15313fb8e08aebc60276a364a83f5597",
    "title": "Apex Predators of the Ocean | Documentary Teaser"
+  },
+  "d07-1-moment-arctic-survivors": {
+   "created": "2026-12-19T06:10:05Z",
+   "id": "d07-1-moment-arctic-survivors",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "How Arctic Foxes Really Hunt\n\nThe arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\n#Arctic #PolarBear #ArcticFox\n\n🎬 Watch the full documentary “Frozen Kingdom” on YouTube:\n▶️ https://youtu.be/QDOTh4uiL6E\n\nPhotos via Pixabay: City_at_Night (Pixabay Content License); Solarselle77 (Pixabay Content License); mds524680 (Pixabay Content License); Sommerland (Pixabay Content License); MustaKor (Pixabay Content License); Creative_Spark (Pixabay Content License); JawadAliKhan (Pixabay Content License); KunalKapoor7 (Pixabay Content License)",
+     "last_attempt": "2026-12-19T06:10:38Z",
+     "post_id": "974079285635887",
+     "status": "published",
+     "updated": "2026-12-19T06:11:17Z",
+     "url": "https://www.facebook.com/reel/974079285635887/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "How Arctic Foxes Really Hunt 🤯\n\nThe arctic fox hunts by ear. A scene from our documentary Frozen Kingdom.\n\n🎬 Watch the full documentary “Frozen Kingdom” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Arctic #PolarBear #ArcticFox #Reindeer #MuskOx #Walrus\n\nPhotos via Pixabay: City_at_Night (Pixabay Content License); Solarselle77 (Pixabay Content License); mds524680 (Pixabay Content License); Sommerland (Pixabay Content License); MustaKor (Pixabay Content License); Creative_Spark (Pixabay Content License); JawadAliKhan (Pixabay Content License); KunalKapoor7 (Pixabay Content License)",
+     "last_attempt": "2026-12-19T06:10:06Z",
+     "post_id": "18034117853926044",
+     "status": "published",
+     "updated": "2026-12-19T06:10:38Z",
+     "url": "https://www.instagram.com/reel/DhHpvrTtGri/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-19T06:10:05Z",
+     "post_id": "FblKkiaJ5QM",
+     "status": "published",
+     "updated": "2026-12-19T06:10:05Z",
+     "url": "https://youtu.be/FblKkiaJ5QM"
+    }
+   },
+   "sha256": "2abf99ad392c8bbb1a46340c498c974a491d8fb5821a37f7c9922a6a52ccfa30",
+   "title": "How Arctic Foxes Really Hunt"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:50Z",
+ "generated": "2026-12-19T06:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d07-1-moment-arctic-survivors",
    "title": "How Arctic Foxes Really Hunt",
    "category": "Strange Science Facts",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "07-arctic-survivors",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2188,7 +2188,7 @@
     "video produced": 40,
     "passed review": 40,
     "scheduled": 40,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2202,7 +2202,8 @@
   },
   "status": {
    "creative: Ready to Publish": 49,
-   "doc-short: Ready to Publish": 40,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 39,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
    "short: Ready to Publish": 101
