@@ -679,6 +679,74 @@
    "sha256": "59bf2922b0c2720eec081f20cab9149e47360445d70dec4781badb8f32f44e19",
    "title": "The Sunlight You See Is 8 Minutes Old"
   },
+  "025-mantis-shrimp-punch": {
+   "created": "2026-12-18T15:40:05Z",
+   "id": "025-mantis-shrimp-punch",
+   "media": "025-mantis-shrimp-punch.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "This Shrimp Punches Like a Bullet\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nHad you heard this before? Which mantis shrimp fact should we cover next?\n\n#MantisShrimp #AnimalFacts #OceanFacts\n\nPhotos via Pixabay & Wikimedia Commons: Jens Petersen (CC BY 2.5); Jackdrafahl (Pixabay Content License); jeff~ (CC BY 2.0); Stanislav Stelmakhovich (CC0); Jenny (CC BY 2.0); Hassas_Arts (Pixabay Content License); lainguyen1986 (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
+     "last_attempt": "2026-12-18T15:40:45Z",
+     "post_id": "2180618286176636",
+     "status": "published",
+     "updated": "2026-12-18T15:41:19Z",
+     "url": "https://www.facebook.com/reel/2180618286176636/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "This Shrimp Punches Like a Bullet 🤯\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MantisShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Jens Petersen (CC BY 2.5); Jackdrafahl (Pixabay Content License); jeff~ (CC BY 2.0); Stanislav Stelmakhovich (CC0); Jenny (CC BY 2.0); Hassas_Arts (Pixabay Content License); lainguyen1986 (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-18T15:40:06Z",
+     "status": "failed",
+     "updated": "2026-12-18T15:40:44Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-18T15:40:05Z",
+     "post_id": "Muix_K-rbZo",
+     "status": "published",
+     "updated": "2026-12-18T15:40:05Z",
+     "url": "https://youtu.be/Muix_K-rbZo"
+    }
+   },
+   "sha256": "3cb14c0b751f67447a7dd270da4782aa1cc8f1773c2d02b2f6cf0d3eaf60da74",
+   "title": "This Shrimp Punches Like a Bullet"
+  },
+  "026-great-wall-myth": {
+   "created": "2026-12-19T00:40:04Z",
+   "id": "026-great-wall-myth",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "You Can't See the Great Wall From Space\n\nNASA notes the Great Wall is generally not visible to the naked eye from low Earth orbit; China's first astronaut Yang Liwei also said he couldn't see it.\n\nHad you heard this before? Which great wall fact should we cover next?\n\n#GreatWall #Myths #SpaceFacts\n\nPhotos via NASA & Wikimedia Commons: The White House (Public domain); Backpack travel (CC BY 4.0); Arian Zwegers (CC BY 2.0); NASA (public domain); Julio Palomo (CC BY 3.0); Velatrix (CC0); xiquinhosilva (CC BY 2.0); Notyourbroom (CC BY 3.0)",
+     "last_attempt": "2026-12-19T00:40:38Z",
+     "post_id": "2307828990075159",
+     "status": "published",
+     "updated": "2026-12-19T00:41:06Z",
+     "url": "https://www.facebook.com/reel/2307828990075159/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "You Can't See the Great Wall From Space 🤯\n\nNASA notes the Great Wall is generally not visible to the naked eye from low Earth orbit; China's first astronaut Yang Liwei also said he couldn't see it.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#GreatWall #Myths #SpaceFacts #HistoryFacts #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Wikimedia Commons: The White House (Public domain); Backpack travel (CC BY 4.0); Arian Zwegers (CC BY 2.0); NASA (public domain); Julio Palomo (CC BY 3.0); Velatrix (CC0); xiquinhosilva (CC BY 2.0); Notyourbroom (CC BY 3.0)",
+     "last_attempt": "2026-12-19T00:40:05Z",
+     "post_id": "18084259199469938",
+     "status": "published",
+     "updated": "2026-12-19T00:40:37Z",
+     "url": "https://www.instagram.com/reel/DhHD-fzh6Qt/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-19T00:40:04Z",
+     "post_id": "SxDoJByW_B4",
+     "status": "published",
+     "updated": "2026-12-19T00:40:04Z",
+     "url": "https://youtu.be/SxDoJByW_B4"
+    }
+   },
+   "sha256": "b8a4185a3aac63c17c774c860cf8f66036e45ed4ed2d09b29072bfe11259f17a",
+   "title": "You Can't See the Great Wall From Space"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",
@@ -864,6 +932,31 @@
     }
    },
    "title": "Apex Predators of the Ocean: Sharks, Orcas and the Hunters of the Deep"
+  },
+  "07-arctic-survivors": {
+   "created": "2026-12-18T20:11:38Z",
+   "id": "07-arctic-survivors",
+   "platforms": {
+    "facebook": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "instagram": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-18T20:11:38Z",
+     "planned_release": "2026-12-19T00:10:00Z",
+     "post_id": "QDOTh4uiL6E",
+     "public_at": "2026-12-18T20:11:38Z",
+     "status": "published",
+     "updated": "2026-12-18T20:11:38Z",
+     "url": "https://youtu.be/QDOTh4uiL6E"
+    }
+   },
+   "title": "Frozen Kingdom: How Animals Survive the Arctic"
   },
   "c001-bat-echolocation": {
    "created": "2026-12-14T04:40:04Z",
@@ -1170,6 +1263,40 @@
    "sha256": "21cdcdc4daed42191e7db0cf12f948cbb86ee30191e89066fe6a21632da6c72d",
    "title": "The Atlantic Ocean Widens About as Fast as Fingernails Grow"
   },
+  "c010-hurricane-eye": {
+   "created": "2026-12-18T12:40:06Z",
+   "id": "c010-hurricane-eye",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Calmest Place in a Hurricane Is Its Centre\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram proportions are illustrative.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hurricane #Earth",
+     "last_attempt": "2026-12-18T12:40:44Z",
+     "post_id": "2044824756922007",
+     "status": "published",
+     "updated": "2026-12-18T12:41:14Z",
+     "url": "https://www.facebook.com/reel/2044824756922007/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Calmest Place in a Hurricane Is Its Centre 🤯\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hurricane #Earth #NaturalPhenomena #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-18T12:40:07Z",
+     "post_id": "18117641633267404",
+     "status": "published",
+     "updated": "2026-12-18T12:40:43Z",
+     "url": "https://www.instagram.com/reel/DhFxlODsdyQ/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-18T12:40:06Z",
+     "post_id": "vRMVKumBUls",
+     "status": "published",
+     "updated": "2026-12-18T12:40:06Z",
+     "url": "https://youtu.be/vRMVKumBUls"
+    }
+   },
+   "sha256": "21b3ae0403258a36b607fb5e3d4b4978cf35d307e21c6cd2bd6d847ba9d2e78e",
+   "title": "The Calmest Place in a Hurricane Is Its Centre"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
@@ -1475,99 +1602,6 @@
    },
    "sha256": "e7b01b718a0183cf7d63ccefe6c3a53a15313fb8e08aebc60276a364a83f5597",
    "title": "Apex Predators of the Ocean | Documentary Teaser"
-  },
-  "c010-hurricane-eye": {
-   "created": "2026-12-18T12:40:06Z",
-   "id": "c010-hurricane-eye",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "The Calmest Place in a Hurricane Is Its Centre\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram proportions are illustrative.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hurricane #Earth",
-     "last_attempt": "2026-12-18T12:40:44Z",
-     "post_id": "2044824756922007",
-     "status": "published",
-     "updated": "2026-12-18T12:41:14Z",
-     "url": "https://www.facebook.com/reel/2044824756922007/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "The Calmest Place in a Hurricane Is Its Centre 🤯\n\nNOAA Hurricane Research Division FAQ: most hurricane eyes are 30 to 65 km across (they range from about 8 km to over 200 km); the eyewall around the eye has the most severe winds and rain; spiral rain bands extend outward for hundreds of kilometres. Diagram…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hurricane #Earth #NaturalPhenomena #ScienceExplained #ScienceFacts",
-     "last_attempt": "2026-12-18T12:40:07Z",
-     "post_id": "18117641633267404",
-     "status": "published",
-     "updated": "2026-12-18T12:40:43Z",
-     "url": "https://www.instagram.com/reel/DhFxlODsdyQ/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-18T12:40:06Z",
-     "post_id": "vRMVKumBUls",
-     "status": "published",
-     "updated": "2026-12-18T12:40:06Z",
-     "url": "https://youtu.be/vRMVKumBUls"
-    }
-   },
-   "sha256": "21b3ae0403258a36b607fb5e3d4b4978cf35d307e21c6cd2bd6d847ba9d2e78e",
-   "title": "The Calmest Place in a Hurricane Is Its Centre"
-  },
-  "025-mantis-shrimp-punch": {
-   "created": "2026-12-18T15:40:05Z",
-   "id": "025-mantis-shrimp-punch",
-   "media": "025-mantis-shrimp-punch.mp4",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "This Shrimp Punches Like a Bullet\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nHad you heard this before? Which mantis shrimp fact should we cover next?\n\n#MantisShrimp #AnimalFacts #OceanFacts\n\nPhotos via Pixabay & Wikimedia Commons: Jens Petersen (CC BY 2.5); Jackdrafahl (Pixabay Content License); jeff~ (CC BY 2.0); Stanislav Stelmakhovich (CC0); Jenny (CC BY 2.0); Hassas_Arts (Pixabay Content License); lainguyen1986 (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
-     "last_attempt": "2026-12-18T15:40:45Z",
-     "post_id": "2180618286176636",
-     "status": "published",
-     "updated": "2026-12-18T15:41:19Z",
-     "url": "https://www.facebook.com/reel/2180618286176636/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "This Shrimp Punches Like a Bullet 🤯\n\nMantis shrimp strike with extreme acceleration, creating cavitation bubbles; their eyes contain 12 types of color receptors (about 16 photoreceptor types in all), while humans have three kinds of cones.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MantisShrimp #AnimalFacts #OceanFacts #Physics #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Jens Petersen (CC BY 2.5); Jackdrafahl (Pixabay Content License); jeff~ (CC BY 2.0); Stanislav Stelmakhovich (CC0); Jenny (CC BY 2.0); Hassas_Arts (Pixabay Content License); lainguyen1986 (Pixabay Content License); SimplehadaStudio (Pixabay Content License); waiguobox (Pixabay Content License)",
-     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
-     "last_attempt": "2026-12-18T15:40:06Z",
-     "status": "failed",
-     "updated": "2026-12-18T15:40:44Z"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-18T15:40:05Z",
-     "post_id": "Muix_K-rbZo",
-     "status": "published",
-     "updated": "2026-12-18T15:40:05Z",
-     "url": "https://youtu.be/Muix_K-rbZo"
-    }
-   },
-   "sha256": "3cb14c0b751f67447a7dd270da4782aa1cc8f1773c2d02b2f6cf0d3eaf60da74",
-   "title": "This Shrimp Punches Like a Bullet"
-  },
-  "07-arctic-survivors": {
-   "created": "2026-12-18T20:11:38Z",
-   "id": "07-arctic-survivors",
-   "platforms": {
-    "facebook": {
-     "attempts": 0,
-     "status": "pending"
-    },
-    "instagram": {
-     "attempts": 0,
-     "status": "pending"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-18T20:11:38Z",
-     "planned_release": "2026-12-19T00:10:00Z",
-     "post_id": "QDOTh4uiL6E",
-     "public_at": "2026-12-18T20:11:38Z",
-     "status": "published",
-     "updated": "2026-12-18T20:11:38Z",
-     "url": "https://youtu.be/QDOTh4uiL6E"
-    }
-   },
-   "title": "Frozen Kingdom: How Animals Survive the Arctic"
   }
  }
 }
