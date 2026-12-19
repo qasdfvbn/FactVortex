@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-19T02:46Z",
+ "generated": "2026-12-19T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-19T04:40:00Z",
-   "kind": "creative",
-   "id": "c011-fresh-water",
-   "title": "Only About 2.5 Percent of Earth's Water Is Fresh",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-19T06:10:00Z",
    "kind": "doc-short",
@@ -2150,25 +2139,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-18T04:40:00Z",
+   "kind": "short",
+   "id": "134-catatumbo-lightning",
+   "title": "The Place With the Most Lightning on Earth",
+   "category": "Extreme Nature",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 100,
-    "video produced": 100,
-    "passed review": 100,
-    "scheduled": 100,
+    "script ready": 101,
+    "video produced": 101,
+    "passed review": 101,
+    "scheduled": 101,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 50,
-    "video produced": 50,
-    "passed review": 50,
-    "scheduled": 50,
+    "script ready": 49,
+    "video produced": 49,
+    "passed review": 49,
+    "scheduled": 49,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2196,17 +2195,17 @@
    }
   },
   "slots": {
-   "creative": 50,
    "doc-short": 40,
-   "short": 100,
+   "creative": 49,
+   "short": 101,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 50,
+   "creative: Ready to Publish": 49,
    "doc-short: Ready to Publish": 40,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
-   "short: Ready to Publish": 100
+   "short: Ready to Publish": 101
   },
   "short_scripts_in_stock": 138,
   "documentary_scripts_in_stock": 12,
@@ -2214,12 +2213,12 @@
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 27,
    "Strange Science Facts": 42,
    "Extraordinary Scientific Discoveries": 4,
    "Wildlife and Animals": 41,
    "Human Body": 24,
    "Space and Astronomy": 26,
+   "Extreme Nature": 27,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Dinosaurs": 13,

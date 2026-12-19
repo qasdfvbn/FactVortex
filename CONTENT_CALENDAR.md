@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-19T02:46Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-19T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 50 |
+| creative | Ready to Publish | 49 |
 | doc-short | Ready to Publish | 40 |
 | documentary | Missing | 3 |
 | documentary | Ready to Publish | 12 |
-| short | Ready to Publish | 100 |
+| short | Ready to Publish | 101 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 100 | 100 | 100 | 100 | 0 | 0 | 0 | 0 |
-| creative | 50 | 50 | 50 | 50 | 0 | 0 | 0 | 0 |
+| short | 101 | 101 | 101 | 101 | 0 | 0 | 0 | 0 |
+| creative | 49 | 49 | 49 | 49 | 0 | 0 | 0 | 0 |
 | documentary | 12 | 12 | 12 | 12 | 0 | 0 | 3 | 3 |
 | doc-short | 40 | 40 | 40 | 40 | 0 | 0 | 0 | 0 |
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 19 Dec | 07:40 | 04:40 | Creative Short | Only About 2.5 Percent of Earth's Water Is Fresh | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 09:10 | 06:10 | Doc Short | How Arctic Foxes Really Hunt (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 15:40 | 12:40 | Creative Short | The Tallest Known Tree Is Taller Than the Statue of Liberty | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 18:40 | 15:40 | Short | Bananas Are Slightly Radioactive | Ready to Publish | YouTube, Instagram, Facebook |
@@ -259,3 +258,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 17 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Mon 18 Jan | 03:40 | 00:40 | Short | Newborn Babies Can't Taste Salt | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 18 Jan | 05:40 | 02:40 | Short | You Are as Hairy as a Chimpanzee | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 18 Jan | 07:40 | 04:40 | Short | The Place With the Most Lightning on Earth | Ready to Publish | YouTube, Instagram, Facebook |
