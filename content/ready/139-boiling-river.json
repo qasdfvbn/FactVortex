@@ -1,0 +1,19 @@
+{
+ "id": "139-boiling-river",
+ "kind": "short",
+ "asset": "139-boiling-river.tar",
+ "sha256": "9bf5b0d67e5b531e723382875cebd7e2e2ac2a461018c409a1d556bd4d3a451c",
+ "bytes": 25057280,
+ "video_key": "948402f488afe53c8ef9",
+ "qc": "PASS",
+ "rendered": "2026-12-19T05:49:39Z",
+ "run": "50450214081",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

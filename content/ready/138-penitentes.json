@@ -1,0 +1,19 @@
+{
+ "id": "138-penitentes",
+ "kind": "short",
+ "asset": "138-penitentes.tar",
+ "sha256": "c7148c8301d847098b2db3686d77f7d7011e0b3b3c7b10b1f166729efc1da304",
+ "bytes": 19865600,
+ "video_key": "ac07acd2a1cb23d64996",
+ "qc": "PASS",
+ "rendered": "2026-12-19T05:49:30Z",
+ "run": "50450214081",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
