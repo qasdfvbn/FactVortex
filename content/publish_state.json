@@ -1365,6 +1365,40 @@
    "sha256": "8559250cfb2d54a3a2cd619f4b95f7c7667f63346dd8b409a9697e7bb57e7995",
    "title": "Only About 2.5 Percent of Earth's Water Is Fresh"
   },
+  "c012-tallest-tree": {
+   "created": "2026-12-19T12:40:07Z",
+   "id": "c012-tallest-tree",
+   "media": "c012-tallest-tree.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Tallest Known Tree Is Taller Than the Statue of Liberty\n\nHyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m. Koch et al.\n\nHad you heard this before? Which trees fact should we cover next?\n\n#Trees #Nature #Plants\n\nPhotos via Pixabay & Wikimedia Commons: hypervibhu (Pixabay Content License); IanArthur (Pixabay Content License); JoshuaWoroniecki (Pixabay Content License); BlenderTimer (Pixabay Content License); mariya_m (Pixabay Content License); DigitalDreamer (Pixabay Content License); Liemedia (Pixabay Content License); GOES imagery: CSU/CIRA & NOAA (Public domain); thenickmurphy (Pixabay Content License)",
+     "last_attempt": "2026-12-19T12:40:43Z",
+     "post_id": "2395496064630503",
+     "status": "published",
+     "updated": "2026-12-19T12:41:22Z",
+     "url": "https://www.facebook.com/reel/2395496064630503/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Tallest Known Tree Is Taller Than the Statue of Liberty 🤯\n\nHyperion, a coast redwood in Redwood National Park, California, was measured at about 115.6 m (116 m) in 2006 by Sillett and Atkins. The Statue of Liberty is 93 m tall including its pedestal; a tall giraffe about 5.5 m.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Trees #Nature #Plants #Discovery #ScienceExplained #ScienceFacts\n\nPhotos via Pixabay & Wikimedia Commons: hypervibhu (Pixabay Content License); IanArthur (Pixabay Content License); JoshuaWoroniecki (Pixabay Content License); BlenderTimer (Pixabay Content License); mariya_m (Pixabay Content License); DigitalDreamer (Pixabay Content License); Liemedia (Pixabay Content License); GOES imagery: CSU/CIRA & NOAA (Public domain); thenickmurphy (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-19T12:40:08Z",
+     "status": "failed",
+     "updated": "2026-12-19T12:40:42Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-19T12:40:07Z",
+     "post_id": "AnQIM3iPZxk",
+     "status": "published",
+     "updated": "2026-12-19T12:40:07Z",
+     "url": "https://youtu.be/AnQIM3iPZxk"
+    }
+   },
+   "sha256": "eb8d859f2e75eee0b6721975925f9c990fc59ccfee3d662d16a0129838c16078",
+   "title": "The Tallest Known Tree Is Taller Than the Statue of Liberty"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

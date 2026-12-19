@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-19T10:22Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-19T12:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 101 | 101 | 101 | 101 | 0 | 0 | 0 |
-| شورت إبداعي | 49 | 49 | 49 | 49 | 0 | 0 | 0 |
+| شورت | 102 | 102 | 102 | 102 | 0 | 0 | 0 |
+| شورت إبداعي | 48 | 48 | 48 | 48 | 0 | 0 | 0 |
 | وثائقي | 12 | 12 | 12 | 12 | 0 | 0 | 3 |
 | مقتطف وثائقي | 39 | 39 | 39 | 39 | 0 | 0 | 0 |
 | **المجموع** | 201 | 201 | 201 | 201 | 0 | 0 | 3 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 19/12 15:40 | 19/12 12:40 | شورت إبداعي | c012-tallest-tree | The Tallest Known Tree Is Taller Than the Statue of Liberty | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c012-tallest-tree.tar (sha256 d8c0db74d7) | — |
 | السبت 19/12 18:40 | 19/12 15:40 | شورت | 028-banana-radioactive | Bananas Are Slightly Radioactive | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/028-banana-radioactive.tar (sha256 ccce47aa6a) | — |
 | السبت 19/12 21:10 | 19/12 18:10 | مقتطف وثائقي | d07-2-fact-arctic-survivors | Many Arctic Birds Do Not Stay for the Winter | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d07-2-fact-arctic-survivors.tar (sha256 a94ffe292d) | — |
 | الأحد 20/12 03:40 | 20/12 00:40 | شورت | 029-stomach-acid-lining | Your Stomach Makes a New Lining Every Few Days | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/029-stomach-acid-lining.tar (sha256 6cf2a9be51) | — |
@@ -231,6 +230,7 @@
 | الاثنين 18/01 03:40 | 18/01 00:40 | شورت | 132-babies-salt | Newborn Babies Can't Taste Salt | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/132-babies-salt.tar (sha256 ed21ba5c12) | — |
 | الاثنين 18/01 05:40 | 18/01 02:40 | شورت | 133-hair-follicles | You Are as Hairy as a Chimpanzee | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/133-hair-follicles.tar (sha256 ff1f913769) | — |
 | الاثنين 18/01 07:40 | 18/01 04:40 | شورت | 134-catatumbo-lightning | The Place With the Most Lightning on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/134-catatumbo-lightning.tar (sha256 b9dae0e620) | — |
+| الاثنين 18/01 15:40 | 18/01 12:40 | شورت | 135-denmark-strait-cataract | The World's Biggest Waterfall Is Underwater | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/135-denmark-strait-cataract.tar (sha256 03a15a8e9a) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -280,3 +280,4 @@
 | 2026-12-19 02:40 | 027-sloth-breath | Sloths Can Hold Their Breath for 40 Minutes | [رابط](https://youtu.be/JR-gtHn1RYo) | [رابط](https://www.instagram.com/reel/DhHRtomOykA/) | [رابط](https://www.facebook.com/reel/2149908915887678/) |
 | 2026-12-19 04:40 | c011-fresh-water | Only About 2.5 Percent of Earth's Water Is Fresh | [رابط](https://youtu.be/VcJoCsDMm4M) | [رابط](https://www.instagram.com/reel/DhHfcWmAbAG/) | [رابط](https://www.facebook.com/reel/1039522652531985/) |
 | 2026-12-19 06:10 | d07-1-moment-arctic-survivors | How Arctic Foxes Really Hunt | [رابط](https://youtu.be/FblKkiaJ5QM) | [رابط](https://www.instagram.com/reel/DhHpvrTtGri/) | [رابط](https://www.facebook.com/reel/974079285635887/) |
+| 2026-12-19 12:40 | c012-tallest-tree | The Tallest Known Tree Is Taller Than the Statue of Liberty | [رابط](https://youtu.be/AnQIM3iPZxk) | failed | [رابط](https://www.facebook.com/reel/2395496064630503/) |

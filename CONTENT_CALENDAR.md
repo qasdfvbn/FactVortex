@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-19T10:22Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-19T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 49 |
+| creative | Ready to Publish | 48 |
 | doc-short | Ready to Publish | 39 |
 | documentary | Missing | 3 |
 | documentary | Ready to Publish | 12 |
-| short | Ready to Publish | 101 |
+| short | Ready to Publish | 102 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 101 | 101 | 101 | 101 | 0 | 0 | 0 | 0 |
-| creative | 49 | 49 | 49 | 49 | 0 | 0 | 0 | 0 |
+| short | 102 | 102 | 102 | 102 | 0 | 0 | 0 | 0 |
+| creative | 48 | 48 | 48 | 48 | 0 | 0 | 0 | 0 |
 | documentary | 12 | 12 | 12 | 12 | 0 | 0 | 3 | 3 |
 | doc-short | 39 | 39 | 39 | 39 | 0 | 0 | 0 | 0 |
 
@@ -32,13 +32,13 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Strange Science Facts: 41
 - Wildlife and Animals: 41
-- Extreme Nature: 27
+- Extreme Nature: 28
 - Space and Astronomy: 26
 - Human Body: 24
 - Ocean and Deep Sea: 21
 - Dinosaurs: 13
-- Extraordinary Scientific Discoveries: 4
 - Animal Survival: 3
+- Extraordinary Scientific Discoveries: 3
 - Scientific Mysteries: 1
 
 ## Resources (free limits)
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 19 Dec | 15:40 | 12:40 | Creative Short | The Tallest Known Tree Is Taller Than the Statue of Liberty | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 18:40 | 15:40 | Short | Bananas Are Slightly Radioactive | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 19 Dec | 21:10 | 18:10 | Doc Short | Many Arctic Birds Do Not Stay for the Winter (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 03:40 | 00:40 | Short | Your Stomach Makes a New Lining Every Few Days | Ready to Publish | YouTube, Instagram, Facebook |
@@ -258,3 +257,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 18 Jan | 03:40 | 00:40 | Short | Newborn Babies Can't Taste Salt | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 18 Jan | 05:40 | 02:40 | Short | You Are as Hairy as a Chimpanzee | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 18 Jan | 07:40 | 04:40 | Short | The Place With the Most Lightning on Earth | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 18 Jan | 15:40 | 12:40 | Short | The World's Biggest Waterfall Is Underwater | Ready to Publish | YouTube, Instagram, Facebook |

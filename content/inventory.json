@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-19T10:22Z",
+ "generated": "2026-12-19T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-19T12:40:00Z",
-   "kind": "creative",
-   "id": "c012-tallest-tree",
-   "title": "The Tallest Known Tree Is Taller Than the Statue of Liberty",
-   "category": "Extraordinary Scientific Discoveries",
-   "status": "Ready to Publish",
-   "style": "investigation",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-19T15:40:00Z",
    "kind": "short",
@@ -2138,25 +2127,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-18T12:40:00Z",
+   "kind": "short",
+   "id": "135-denmark-strait-cataract",
+   "title": "The World's Biggest Waterfall Is Underwater",
+   "category": "Extreme Nature",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 101,
-    "video produced": 101,
-    "passed review": 101,
-    "scheduled": 101,
+    "script ready": 102,
+    "video produced": 102,
+    "passed review": 102,
+    "scheduled": 102,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 49,
-    "video produced": 49,
-    "passed review": 49,
-    "scheduled": 49,
+    "script ready": 48,
+    "video produced": 48,
+    "passed review": 48,
+    "scheduled": 48,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2184,17 +2183,17 @@
    }
   },
   "slots": {
-   "creative": 49,
-   "short": 101,
+   "short": 102,
    "doc-short": 39,
+   "creative": 48,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 49,
+   "creative: Ready to Publish": 48,
    "doc-short: Ready to Publish": 39,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
-   "short: Ready to Publish": 101
+   "short: Ready to Publish": 102
   },
   "short_scripts_in_stock": 138,
   "documentary_scripts_in_stock": 12,
@@ -2202,14 +2201,14 @@
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extraordinary Scientific Discoveries": 4,
    "Strange Science Facts": 41,
    "Wildlife and Animals": 41,
    "Human Body": 24,
    "Space and Astronomy": 26,
-   "Extreme Nature": 27,
+   "Extreme Nature": 28,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
+   "Extraordinary Scientific Discoveries": 3,
    "Dinosaurs": 13,
    "Scientific Mysteries": 1
   }
