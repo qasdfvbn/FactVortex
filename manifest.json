@@ -1,0 +1,39 @@
+{
+ "id": "08-volcanoes-earth-on-fire",
+ "engine": "real",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 200.3
+  },
+  {
+   "stage": "footage",
+   "seconds": 1374.7
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 38.5
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 917.5
+  }
+ ],
+ "voice_fallback_paragraphs": 0,
+ "narration_minutes": 9.09,
+ "footage": {
+  "shots": 140,
+  "video_shots": 127,
+  "photo_shots": 13,
+  "video_pct_shots": 90.7,
+  "video_pct_screen_time": 89.4,
+  "unique": 98,
+  "missing": 0,
+  "sources": {
+   "Wikimedia Commons": 35,
+   "Pixabay": 63
+  }
+ },
+ "qc": "PASS",
+ "total_seconds": 2705.8
+}
