@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-19T20:05Z",
+ "generated": "2026-12-19T21:21Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-19T18:10:00Z",
-   "kind": "doc-short",
-   "id": "d07-2-fact-arctic-survivors",
-   "title": "Many Arctic Birds Do Not Stay for the Winter",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "07-arctic-survivors",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-20T00:40:00Z",
    "kind": "short",
@@ -2172,25 +2161,24 @@
     "to prepare": 3
    },
    "doc-short": {
-    "script ready": 39,
-    "video produced": 39,
-    "passed review": 39,
-    "scheduled": 39,
-    "published": 1,
+    "script ready": 38,
+    "video produced": 38,
+    "passed review": 38,
+    "scheduled": 38,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 39,
    "short": 102,
    "creative": 48,
+   "doc-short": 38,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 48,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 38,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
@@ -2202,10 +2190,10 @@
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 41,
    "Human Body": 24,
    "Space and Astronomy": 26,
    "Strange Science Facts": 40,
+   "Wildlife and Animals": 40,
    "Extreme Nature": 29,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
@@ -2245,9 +2233,9 @@
   }
  },
  "resources": {
-  "shorts": 189,
+  "shorts": 188,
   "documentaries": 15,
-  "runner_hours": 71.6,
+  "runner_hours": 71.4,
   "artifact_gb": 11.6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-19T20:05Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-19T21:21Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 102 | 102 | 102 | 102 | 0 | 0 | 0 |
 | شورت إبداعي | 48 | 48 | 48 | 48 | 0 | 0 | 0 |
 | وثائقي | 12 | 12 | 12 | 12 | 0 | 0 | 3 |
-| مقتطف وثائقي | 39 | 39 | 39 | 39 | 1 | 0 | 0 |
-| **المجموع** | 201 | 201 | 201 | 201 | 1 | 0 | 3 |
+| مقتطف وثائقي | 38 | 38 | 38 | 38 | 0 | 0 | 0 |
+| **المجموع** | 200 | 200 | 200 | 200 | 0 | 0 | 3 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 19/12 21:10 | 19/12 18:10 | مقتطف وثائقي | d07-2-fact-arctic-survivors | Many Arctic Birds Do Not Stay for the Winter | منشور | — | [facebook](https://www.facebook.com/reel/1675622220914198/) [instagram](https://www.instagram.com/reel/DhI8KK-BKUF/) [youtube](https://youtu.be/k-M-z6zyuEQ) |
 | الأحد 20/12 03:40 | 20/12 00:40 | شورت | 029-stomach-acid-lining | Your Stomach Makes a New Lining Every Few Days | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/029-stomach-acid-lining.tar (sha256 6cf2a9be51) | — |
 | الأحد 20/12 05:40 | 20/12 02:40 | شورت | 030-space-silence | Space Is Completely Silent | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/030-space-silence.tar (sha256 8adf840f2f) | — |
 | الأحد 20/12 07:40 | 20/12 04:40 | شورت إبداعي | c013-blue-sky | The Sky Is Blue Because Air Scatters Blue Light Most | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c013-blue-sky.tar (sha256 94eaa9a08c) | — |
