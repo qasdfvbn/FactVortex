@@ -1,0 +1,19 @@
+{
+ "id": "140-chimborazo",
+ "kind": "short",
+ "asset": "140-chimborazo.tar",
+ "sha256": "e239177480359ffee1bbcae0afcaa46b58d90d947d4b90ba6041eaefd58b5135",
+ "bytes": 22384640,
+ "video_key": "0222abbc834f9034181d",
+ "qc": "PASS",
+ "rendered": "2026-12-19T14:47:59Z",
+ "run": "50499745373",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
