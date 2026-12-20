@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-20T00:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-20T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **136**; Short slots without a script: **0**
+- Short scripts in stock: **135**; Short slots without a script: **0**
 - Documentary scripts in stock: **12**; documentary slots without a script: **3**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -32,8 +32,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Strange Science Facts: 40
 - Wildlife and Animals: 40
-- Extreme Nature: 30
-- Space and Astronomy: 26
+- Extreme Nature: 31
+- Space and Astronomy: 25
 - Human Body: 23
 - Ocean and Deep Sea: 21
 - Dinosaurs: 13
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 20 Dec | 05:40 | 02:40 | Short | Space Is Completely Silent | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 07:40 | 04:40 | Creative Short | The Sky Is Blue Because Air Scatters Blue Light Most | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 14:25 | 11:25 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 15:40 | 12:40 | Creative Short | On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up | Ready to Publish | YouTube, Instagram, Facebook |
@@ -257,3 +256,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 18 Jan | 15:40 | 12:40 | Short | The World's Biggest Waterfall Is Underwater | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 18 Jan | 18:40 | 15:40 | Short | Brinicles: Icicles That Grow Down Into the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 03:40 | 00:40 | Short | Sailors' Walls of Water Turned Out to Be Real | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 05:40 | 02:40 | Short | Fields of Ice Spikes Taller Than People | Ready to Publish | YouTube, Instagram, Facebook |

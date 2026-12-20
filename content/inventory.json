@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-20T00:42Z",
+ "generated": "2026-12-20T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-20T02:40:00Z",
-   "kind": "short",
-   "id": "030-space-silence",
-   "title": "Space Is Completely Silent",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-20T04:40:00Z",
    "kind": "creative",
@@ -2126,6 +2116,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-19T02:40:00Z",
+   "kind": "short",
+   "id": "138-penitentes",
+   "title": "Fields of Ice Spikes Taller Than People",
+   "category": "Extreme Nature",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2172,9 +2172,9 @@
    }
   },
   "slots": {
-   "short": 102,
    "creative": 48,
    "doc-short": 38,
+   "short": 102,
    "documentary": 15
   },
   "status": {
@@ -2184,16 +2184,16 @@
    "documentary: Ready to Publish": 12,
    "short: Ready to Publish": 102
   },
-  "short_scripts_in_stock": 136,
+  "short_scripts_in_stock": 135,
   "documentary_scripts_in_stock": 12,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 26,
    "Strange Science Facts": 40,
+   "Space and Astronomy": 25,
    "Wildlife and Animals": 40,
-   "Extreme Nature": 30,
+   "Extreme Nature": 31,
    "Human Body": 23,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
