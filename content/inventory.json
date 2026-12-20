@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-20T12:56Z",
+ "generated": "2026-12-20T14:42Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-20T11:25:00Z",
-   "kind": "doc-short",
-   "id": "d07-3-teaser-arctic-survivors",
-   "title": "Frozen Kingdom | Documentary Teaser",
-   "category": "Strange Science Facts",
-   "status": "Published",
-   "doc": "07-arctic-survivors",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-20T15:40:00Z",
    "kind": "short",
@@ -2159,25 +2148,24 @@
     "to prepare": 3
    },
    "doc-short": {
-    "script ready": 38,
-    "video produced": 38,
-    "passed review": 38,
-    "scheduled": 38,
-    "published": 1,
+    "script ready": 37,
+    "video produced": 37,
+    "passed review": 37,
+    "scheduled": 37,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 38,
    "short": 104,
    "documentary": 15,
-   "creative": 46
+   "creative": 46,
+   "doc-short": 37
   },
   "status": {
    "creative: Ready to Publish": 46,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 37,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
@@ -2189,11 +2177,11 @@
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 39,
    "Wildlife and Animals": 40,
    "Extreme Nature": 33,
    "Space and Astronomy": 24,
    "Human Body": 23,
+   "Strange Science Facts": 38,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,
@@ -2232,9 +2220,9 @@
   }
  },
  "resources": {
-  "shorts": 188,
+  "shorts": 187,
   "documentaries": 15,
-  "runner_hours": 71.4,
+  "runner_hours": 71.1,
   "artifact_gb": 11.6,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

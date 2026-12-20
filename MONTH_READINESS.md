@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-20T12:56Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-20T14:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 104 | 104 | 104 | 104 | 0 | 0 | 0 |
 | شورت إبداعي | 46 | 46 | 46 | 46 | 0 | 0 | 0 |
 | وثائقي | 12 | 12 | 12 | 12 | 0 | 0 | 3 |
-| مقتطف وثائقي | 38 | 38 | 38 | 38 | 1 | 0 | 0 |
-| **المجموع** | 200 | 200 | 200 | 200 | 1 | 0 | 3 |
+| مقتطف وثائقي | 37 | 37 | 37 | 37 | 0 | 0 | 0 |
+| **المجموع** | 199 | 199 | 199 | 199 | 0 | 0 | 3 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 20/12 14:25 | 20/12 11:25 | مقتطف وثائقي | d07-3-teaser-arctic-survivors | Frozen Kingdom / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1150092700984296/) [instagram](https://www.instagram.com/reel/DhKyl4IBw12/) [youtube](https://youtu.be/Nw1z8Xc58s8) |
 | الأحد 20/12 18:40 | 20/12 15:40 | شورت | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/031-koala-sleep.tar (sha256 19e7a2cd88) | — |
 | الأحد 20/12 23:10 | 20/12 20:10 | وثائقي | 08-volcanoes-earth-on-fire | Earth on Fire: The Power of Volcanoes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/08-volcanoes-earth-on-fire.tar (sha256 01fc8ad915) | — |
 | الاثنين 21/12 03:40 | 21/12 00:40 | شورت | 032-goldfish-memory-myth | Goldfish Don't Have 3-Second Memories | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/032-goldfish-memory-myth.tar (sha256 adfd28b14a) | — |
