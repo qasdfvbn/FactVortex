@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:08Z",
+ "generated": "2026-12-20T11:26Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d07-3-teaser-arctic-survivors",
    "title": "Frozen Kingdom | Documentary Teaser",
    "category": "Strange Science Facts",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "07-arctic-survivors",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2164,7 +2164,7 @@
     "video produced": 38,
     "passed review": 38,
     "scheduled": 38,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2178,7 +2178,8 @@
   },
   "status": {
    "creative: Ready to Publish": 47,
-   "doc-short: Ready to Publish": 38,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 37,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
    "short: Ready to Publish": 103

@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-20T10:08Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-20T11:26Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 47 |
-| doc-short | Ready to Publish | 38 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 37 |
 | documentary | Missing | 3 |
 | documentary | Ready to Publish | 12 |
 | short | Ready to Publish | 103 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 103 | 103 | 103 | 103 | 0 | 0 | 0 | 0 |
 | creative | 47 | 47 | 47 | 47 | 0 | 0 | 0 | 0 |
 | documentary | 12 | 12 | 12 | 12 | 0 | 0 | 3 | 3 |
-| doc-short | 38 | 38 | 38 | 38 | 0 | 0 | 0 | 0 |
+| doc-short | 38 | 38 | 38 | 38 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 20 Dec | 14:25 | 11:25 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 20 Dec | 14:25 | 11:25 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 15:40 | 12:40 | Creative Short | On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 18:40 | 15:40 | Short | Koalas Sleep Up to 20 Hours a Day | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 23:10 | 20:10 | **Documentary** | Earth on Fire: The Power of Volcanoes | Ready to Publish | YouTube |

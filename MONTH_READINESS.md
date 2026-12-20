@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-20T10:08Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-20T11:26Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 103 | 103 | 103 | 103 | 0 | 0 | 0 |
 | شورت إبداعي | 47 | 47 | 47 | 47 | 0 | 0 | 0 |
 | وثائقي | 12 | 12 | 12 | 12 | 0 | 0 | 3 |
-| مقتطف وثائقي | 38 | 38 | 38 | 38 | 0 | 0 | 0 |
-| **المجموع** | 200 | 200 | 200 | 200 | 0 | 0 | 3 |
+| مقتطف وثائقي | 38 | 38 | 38 | 38 | 1 | 0 | 0 |
+| **المجموع** | 200 | 200 | 200 | 200 | 1 | 0 | 3 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 20/12 14:25 | 20/12 11:25 | مقتطف وثائقي | d07-3-teaser-arctic-survivors | Frozen Kingdom / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d07-3-teaser-arctic-survivors.tar (sha256 5ad755c3bf) | — |
+| الأحد 20/12 14:25 | 20/12 11:25 | مقتطف وثائقي | d07-3-teaser-arctic-survivors | Frozen Kingdom / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1150092700984296/) [instagram](https://www.instagram.com/reel/DhKyl4IBw12/) [youtube](https://youtu.be/Nw1z8Xc58s8) |
 | الأحد 20/12 15:40 | 20/12 12:40 | شورت إبداعي | c014-space-station-basketball | On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c014-space-station-basketball.tar (sha256 7b6ad998bf) | — |
 | الأحد 20/12 18:40 | 20/12 15:40 | شورت | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/031-koala-sleep.tar (sha256 19e7a2cd88) | — |
 | الأحد 20/12 23:10 | 20/12 20:10 | وثائقي | 08-volcanoes-earth-on-fire | Earth on Fire: The Power of Volcanoes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/08-volcanoes-earth-on-fire.tar (sha256 01fc8ad915) | — |
@@ -285,3 +285,4 @@
 | 2026-12-20 00:40 | 029-stomach-acid-lining | Your Stomach Makes a New Lining Every Few Days | [رابط](https://youtu.be/veYBm2vL5ho) | [رابط](https://www.instagram.com/reel/DhJoxbkheLt/) | [رابط](https://www.facebook.com/reel/1153619174373965/) |
 | 2026-12-20 02:40 | 030-space-silence | Space Is Completely Silent | [رابط](https://youtu.be/21WRdOzdQuM) | [رابط](https://www.instagram.com/reel/DhJ2gsxsQvp/) | [رابط](https://www.facebook.com/reel/1518737240224318/) |
 | 2026-12-20 04:40 | c013-blue-sky | The Sky Is Blue Because Air Scatters Blue Light Most | [رابط](https://youtu.be/nX6CGEY2WPE) | [رابط](https://www.instagram.com/reel/DhKEPHdK4Jm/) | [رابط](https://www.facebook.com/reel/1475323634174979/) |
+| 2026-12-20 11:25 | d07-3-teaser-arctic-survivors | Frozen Kingdom / Documentary Teaser | [رابط](https://youtu.be/Nw1z8Xc58s8) | [رابط](https://www.instagram.com/reel/DhKyl4IBw12/) | [رابط](https://www.facebook.com/reel/1150092700984296/) |
