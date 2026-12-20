@@ -1535,6 +1535,40 @@
    "sha256": "e55a76a609e1b93002c36602ae5e0809e7a9d25e058c6ed41c3a886c1f51b6fa",
    "title": "The Sky Is Blue Because Air Scatters Blue Light Most"
   },
+  "c014-space-station-basketball": {
+   "created": "2026-12-20T12:40:07Z",
+   "id": "c014-space-station-basketball",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up\n\nNASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 / 12,742 x 24 cm = 0.75 cm.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Nasa #SpaceStation",
+     "last_attempt": "2026-12-20T12:40:50Z",
+     "post_id": "2151053818885467",
+     "status": "published",
+     "updated": "2026-12-20T12:41:21Z",
+     "url": "https://www.facebook.com/reel/2151053818885467/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up 🤯\n\nNASA: the International Space Station orbits at about 400 km (250 miles), travelling about 28,000 km/h (17,500 mph) and circling Earth about every 90 minutes. Earth's diameter is 12,742 km; a size 7 basketball is about 24 cm across, so 400 km scales to 400 /…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Nasa #SpaceStation #Earth #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-20T12:40:08Z",
+     "post_id": "18291183412292500",
+     "status": "published",
+     "updated": "2026-12-20T12:40:49Z",
+     "url": "https://www.instagram.com/reel/DhK7LauoJGs/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-20T12:40:07Z",
+     "post_id": "0zss-bqvA9A",
+     "status": "published",
+     "updated": "2026-12-20T12:40:07Z",
+     "url": "https://youtu.be/0zss-bqvA9A"
+    }
+   },
+   "sha256": "6f602c54f3fd2b869d16fe3c61a1612679dc6954798dc0c5e21c3b20ce6b9fb2",
+   "title": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

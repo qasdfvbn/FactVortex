@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:26Z",
+ "generated": "2026-12-20T12:41Z",
  "days": 30,
  "items": [
   {
@@ -12,17 +12,6 @@
    "doc": "07-arctic-survivors",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-20T12:40:00Z",
-   "kind": "creative",
-   "id": "c014-space-station-basketball",
-   "title": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
   },
   {
    "at": "2026-12-20T15:40:00Z",
@@ -2125,25 +2114,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-19T12:40:00Z",
+   "kind": "short",
+   "id": "140-chimborazo",
+   "title": "Everest Isn't the Closest Point to Space",
+   "category": "Extreme Nature",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 103,
-    "video produced": 103,
-    "passed review": 103,
-    "scheduled": 103,
+    "script ready": 104,
+    "video produced": 104,
+    "passed review": 104,
+    "scheduled": 104,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 47,
-    "video produced": 47,
-    "passed review": 47,
-    "scheduled": 47,
+    "script ready": 46,
+    "video produced": 46,
+    "passed review": 46,
+    "scheduled": 46,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2172,17 +2171,17 @@
   },
   "slots": {
    "doc-short": 38,
-   "creative": 47,
-   "short": 103,
-   "documentary": 15
+   "short": 104,
+   "documentary": 15,
+   "creative": 46
   },
   "status": {
-   "creative: Ready to Publish": 47,
+   "creative: Ready to Publish": 46,
    "doc-short: Published": 1,
    "doc-short: Ready to Publish": 37,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
-   "short: Ready to Publish": 103
+   "short: Ready to Publish": 104
   },
   "short_scripts_in_stock": 135,
   "documentary_scripts_in_stock": 12,
@@ -2191,9 +2190,9 @@
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Strange Science Facts": 39,
-   "Space and Astronomy": 25,
    "Wildlife and Animals": 40,
-   "Extreme Nature": 32,
+   "Extreme Nature": 33,
+   "Space and Astronomy": 24,
    "Human Body": 23,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
