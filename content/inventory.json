@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-20T14:55Z",
+ "generated": "2026-12-20T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-20T15:40:00Z",
-   "kind": "short",
-   "id": "031-koala-sleep",
-   "title": "Koalas Sleep Up to 20 Hours a Day",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-20T20:10:00Z",
    "kind": "documentary",
@@ -2113,6 +2103,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-19T15:40:00Z",
+   "kind": "short",
+   "id": "141-cat-purr",
+   "title": "We Still Don't Fully Know Why Cats Purr",
+   "category": "Scientific Mysteries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2159,8 +2159,8 @@
    }
   },
   "slots": {
-   "short": 104,
    "documentary": 15,
+   "short": 104,
    "creative": 46,
    "doc-short": 37
   },
@@ -2171,14 +2171,14 @@
    "documentary: Ready to Publish": 12,
    "short: Ready to Publish": 104
   },
-  "short_scripts_in_stock": 135,
+  "short_scripts_in_stock": 134,
   "documentary_scripts_in_stock": 12,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 40,
    "Extreme Nature": 33,
+   "Wildlife and Animals": 39,
    "Space and Astronomy": 24,
    "Human Body": 23,
    "Strange Science Facts": 38,
@@ -2186,7 +2186,7 @@
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,
    "Dinosaurs": 13,
-   "Scientific Mysteries": 1
+   "Scientific Mysteries": 2
   }
  },
  "batch": {

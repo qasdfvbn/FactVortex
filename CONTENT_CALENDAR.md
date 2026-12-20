@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-20T14:55Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-20T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **135**; Short slots without a script: **0**
+- Short scripts in stock: **134**; Short slots without a script: **0**
 - Documentary scripts in stock: **12**; documentary slots without a script: **3**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -30,7 +30,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 40
+- Wildlife and Animals: 39
 - Strange Science Facts: 38
 - Extreme Nature: 33
 - Space and Astronomy: 24
@@ -39,7 +39,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Dinosaurs: 13
 - Animal Survival: 3
 - Extraordinary Scientific Discoveries: 3
-- Scientific Mysteries: 1
+- Scientific Mysteries: 2
 
 ## Resources (free limits)
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 20 Dec | 18:40 | 15:40 | Short | Koalas Sleep Up to 20 Hours a Day | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 23:10 | 20:10 | **Documentary** | Earth on Fire: The Power of Volcanoes | Ready to Publish | YouTube |
 | Mon 21 Dec | 03:40 | 00:40 | Short | Goldfish Don't Have 3-Second Memories | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 05:40 | 02:40 | Short | You're Moving 107,000 km/h Right Now | Ready to Publish | YouTube, Instagram, Facebook |
@@ -256,3 +255,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 19 Jan | 05:40 | 02:40 | Short | Fields of Ice Spikes Taller Than People | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 07:40 | 04:40 | Short | This River Is Hot Enough to Cook an Animal | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 15:40 | 12:40 | Short | Everest Isn't the Closest Point to Space | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 18:40 | 15:40 | Short | We Still Don't Fully Know Why Cats Purr | Ready to Publish | YouTube, Instagram, Facebook |

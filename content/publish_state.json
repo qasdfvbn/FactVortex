@@ -883,6 +883,40 @@
    "sha256": "7d2e5512892a5057a2fa45cc7e8ce46455e934f758afcee8d2cedb5f355a53be",
    "title": "Space Is Completely Silent"
   },
+  "031-koala-sleep": {
+   "created": "2026-12-20T15:40:04Z",
+   "id": "031-koala-sleep",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Koalas Sleep Up to 20 Hours a Day\n\nKoalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nHad you heard this before? Which koala fact should we cover next?\n\n#KoalaFacts #AnimalFacts #Australia\n\nPhotos via Pixabay & Wikimedia Commons: Classy Melissa (Public domain); j7126 (Pixabay Content License); DavidClode (Pixabay Content License); pen_ash (Pixabay Content License); Caroline Jones (CC BY 2.0); azharkhandeena (Pixabay Content License)",
+     "last_attempt": "2026-12-20T15:40:34Z",
+     "post_id": "2201028677081373",
+     "status": "published",
+     "updated": "2026-12-20T15:41:04Z",
+     "url": "https://www.facebook.com/reel/2201028677081373/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Koalas Sleep Up to 20 Hours a Day 🤯\n\nKoalas sleep around 18–22 hours a day because eucalyptus leaves are low in nutrients and take energy to digest.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#KoalaFacts #AnimalFacts #Australia #CuteAnimals #Nature #ScienceFacts\n\nPhotos via Pixabay & Wikimedia Commons: Classy Melissa (Public domain); j7126 (Pixabay Content License); DavidClode (Pixabay Content License); pen_ash (Pixabay Content License); Caroline Jones (CC BY 2.0); azharkhandeena (Pixabay Content License)",
+     "last_attempt": "2026-12-20T15:40:05Z",
+     "post_id": "17993875404085537",
+     "status": "published",
+     "updated": "2026-12-20T15:40:33Z",
+     "url": "https://www.instagram.com/reel/DhLPxPMzIS8/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-20T15:40:04Z",
+     "post_id": "jDg2ws-9R0M",
+     "status": "published",
+     "updated": "2026-12-20T15:40:04Z",
+     "url": "https://youtu.be/jDg2ws-9R0M"
+    }
+   },
+   "sha256": "cde9dd5fc6b76a5008d38f0797ae1e5e1c9385d351e45a292aebc97bb899f975",
+   "title": "Koalas Sleep Up to 20 Hours a Day"
+  },
   "036-jellyfish-no-brain": {
    "created": "2026-12-12T22:40:04Z",
    "id": "036-jellyfish-no-brain",

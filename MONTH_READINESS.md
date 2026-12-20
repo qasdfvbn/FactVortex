@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-20T14:55Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-20T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 20/12 18:40 | 20/12 15:40 | شورت | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/031-koala-sleep.tar (sha256 19e7a2cd88) | — |
 | الأحد 20/12 23:10 | 20/12 20:10 | وثائقي | 08-volcanoes-earth-on-fire | Earth on Fire: The Power of Volcanoes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/08-volcanoes-earth-on-fire.tar (sha256 01fc8ad915) | — |
 | الاثنين 21/12 03:40 | 21/12 00:40 | شورت | 032-goldfish-memory-myth | Goldfish Don't Have 3-Second Memories | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/032-goldfish-memory-myth.tar (sha256 adfd28b14a) | — |
 | الاثنين 21/12 05:40 | 21/12 02:40 | شورت | 033-earth-speed | You're Moving 107,000 km/h Right Now | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/033-earth-speed.tar (sha256 b6a4d6fb4c) | — |
@@ -229,6 +228,7 @@
 | الثلاثاء 19/01 05:40 | 19/01 02:40 | شورت | 138-penitentes | Fields of Ice Spikes Taller Than People | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/138-penitentes.tar (sha256 c7148c8301) | — |
 | الثلاثاء 19/01 07:40 | 19/01 04:40 | شورت | 139-boiling-river | This River Is Hot Enough to Cook an Animal | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/139-boiling-river.tar (sha256 9bf5b0d67e) | — |
 | الثلاثاء 19/01 15:40 | 19/01 12:40 | شورت | 140-chimborazo | Everest Isn't the Closest Point to Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/140-chimborazo.tar (sha256 e239177480) | — |
+| الثلاثاء 19/01 18:40 | 19/01 15:40 | شورت | 141-cat-purr | We Still Don't Fully Know Why Cats Purr | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/141-cat-purr.tar (sha256 9896073f7f) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -286,3 +286,4 @@
 | 2026-12-20 04:40 | c013-blue-sky | The Sky Is Blue Because Air Scatters Blue Light Most | [رابط](https://youtu.be/nX6CGEY2WPE) | [رابط](https://www.instagram.com/reel/DhKEPHdK4Jm/) | [رابط](https://www.facebook.com/reel/1475323634174979/) |
 | 2026-12-20 11:25 | d07-3-teaser-arctic-survivors | Frozen Kingdom / Documentary Teaser | [رابط](https://youtu.be/Nw1z8Xc58s8) | [رابط](https://www.instagram.com/reel/DhKyl4IBw12/) | [رابط](https://www.facebook.com/reel/1150092700984296/) |
 | 2026-12-20 12:40 | c014-space-station-basketball | On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up | [رابط](https://youtu.be/0zss-bqvA9A) | [رابط](https://www.instagram.com/reel/DhK7LauoJGs/) | [رابط](https://www.facebook.com/reel/2151053818885467/) |
+| 2026-12-20 15:40 | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | [رابط](https://youtu.be/jDg2ws-9R0M) | [رابط](https://www.instagram.com/reel/DhLPxPMzIS8/) | [رابط](https://www.facebook.com/reel/2201028677081373/) |
