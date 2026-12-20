@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-20T19:39Z",
+ "generated": "2026-12-20T20:16Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-20T20:10:00Z",
-   "kind": "documentary",
-   "id": "09-masters-of-disguise",
-   "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 15
-  },
   {
    "at": "2026-12-21T00:40:00Z",
    "kind": "short",
@@ -164,9 +153,9 @@
   {
    "at": "2026-12-23T00:10:00Z",
    "kind": "documentary",
-   "id": "10-coral-reefs-cities-under-the-sea",
-   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
-   "category": "Ocean and Deep Sea",
+   "id": "09-masters-of-disguise",
+   "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
@@ -312,13 +301,13 @@
   {
    "at": "2026-12-24T20:10:00Z",
    "kind": "documentary",
-   "id": "11-wild-weather",
-   "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
-   "category": "Extreme Nature",
+   "id": "10-coral-reefs-cities-under-the-sea",
+   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
+   "category": "Ocean and Deep Sea",
    "status": "Ready to Publish",
    "platforms": "YouTube",
    "minutes": 9.3,
-   "sources": 16
+   "sources": 15
   },
   {
    "at": "2026-12-25T00:40:00Z",
@@ -460,13 +449,13 @@
   {
    "at": "2026-12-27T00:10:00Z",
    "kind": "documentary",
-   "id": "12-great-migrations",
-   "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
-   "category": "Wildlife and Animals",
+   "id": "11-wild-weather",
+   "title": "Wild Weather: The Science of Earth's Most Powerful Storms",
+   "category": "Extreme Nature",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.4,
-   "sources": 17
+   "minutes": 9.3,
+   "sources": 16
   },
   {
    "at": "2026-12-27T00:40:00Z",
@@ -608,13 +597,13 @@
   {
    "at": "2026-12-28T20:10:00Z",
    "kind": "documentary",
-   "id": "13-the-moon",
-   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
-   "category": "Space and Astronomy",
+   "id": "12-great-migrations",
+   "title": "The Great Migrations: Epic Journeys of the Animal Kingdom",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 14
+   "minutes": 9.4,
+   "sources": 17
   },
   {
    "at": "2026-12-29T00:40:00Z",
@@ -756,13 +745,13 @@
   {
    "at": "2026-12-31T00:10:00Z",
    "kind": "documentary",
-   "id": "14-dinosaurs-what-fossils-reveal",
-   "title": "Dinosaurs: What the Fossils Really Reveal",
-   "category": "Dinosaurs",
+   "id": "13-the-moon",
+   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.5,
-   "sources": 15
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2026-12-31T00:40:00Z",
@@ -904,12 +893,12 @@
   {
    "at": "2027-01-01T20:10:00Z",
    "kind": "documentary",
-   "id": "15-human-body-incredible-machine",
-   "title": "The Human Body: The Incredible Machine Inside You",
-   "category": "Human Body",
+   "id": "14-dinosaurs-what-fossils-reveal",
+   "title": "Dinosaurs: What the Fossils Really Reveal",
+   "category": "Dinosaurs",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
+   "minutes": 9.5,
    "sources": 15
   },
   {
@@ -1052,13 +1041,13 @@
   {
    "at": "2027-01-04T00:10:00Z",
    "kind": "documentary",
-   "id": "16-strange-science",
-   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
-   "category": "Strange Science Facts",
+   "id": "15-human-body-incredible-machine",
+   "title": "The Human Body: The Incredible Machine Inside You",
+   "category": "Human Body",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.4,
-   "sources": 16
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-04T00:40:00Z",
@@ -1200,13 +1189,13 @@
   {
    "at": "2027-01-05T20:10:00Z",
    "kind": "documentary",
-   "id": "17-scientific-mysteries",
-   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
-   "category": "Scientific Mysteries",
+   "id": "16-strange-science",
+   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 14
+   "minutes": 9.4,
+   "sources": 16
   },
   {
    "at": "2027-01-06T00:40:00Z",
@@ -1348,13 +1337,13 @@
   {
    "at": "2027-01-08T00:10:00Z",
    "kind": "documentary",
-   "id": "18-scientific-discoveries",
-   "title": "Eureka: Discoveries That Changed How We See the Universe",
-   "category": "Extraordinary Scientific Discoveries",
+   "id": "17-scientific-mysteries",
+   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
+   "category": "Scientific Mysteries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.2,
-   "sources": 11
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2027-01-08T00:40:00Z",
@@ -1496,13 +1485,13 @@
   {
    "at": "2027-01-09T20:10:00Z",
    "kind": "documentary",
-   "id": "19-rainforests-wildest-jungles",
-   "title": "Rainforest: Inside the Wildest Places on Earth",
-   "category": "Wildlife and Animals",
+   "id": "18-scientific-discoveries",
+   "title": "Eureka: Discoveries That Changed How We See the Universe",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 15
+   "minutes": 9.2,
+   "sources": 11
   },
   {
    "at": "2027-01-10T00:40:00Z",
@@ -1644,11 +1633,13 @@
   {
    "at": "2027-01-11T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "19-rainforests-wildest-jungles",
+   "title": "Rainforest: Inside the Wildest Places on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Ready to Publish",
+   "platforms": "YouTube",
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-12T00:40:00Z",
@@ -2111,6 +2102,15 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-19T20:10:00Z",
+   "kind": "documentary",
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
   }
  ],
  "summary": {
@@ -2157,10 +2157,10 @@
    }
   },
   "slots": {
-   "documentary": 15,
    "short": 104,
    "creative": 46,
-   "doc-short": 37
+   "doc-short": 37,
+   "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 46,
@@ -2173,7 +2173,7 @@
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 4,
-  "first_gap": "2027-01-11 20:10 UTC",
+  "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Wildlife and Animals": 39,
    "Space and Astronomy": 24,
