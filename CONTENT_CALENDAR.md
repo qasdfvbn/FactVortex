@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-20T04:11Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-20T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 48 |
+| creative | Ready to Publish | 47 |
 | doc-short | Ready to Publish | 38 |
 | documentary | Missing | 3 |
 | documentary | Ready to Publish | 12 |
-| short | Ready to Publish | 102 |
+| short | Ready to Publish | 103 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 102 | 102 | 102 | 102 | 0 | 0 | 0 | 0 |
-| creative | 48 | 48 | 48 | 48 | 0 | 0 | 0 | 0 |
+| short | 103 | 103 | 103 | 103 | 0 | 0 | 0 | 0 |
+| creative | 47 | 47 | 47 | 47 | 0 | 0 | 0 | 0 |
 | documentary | 12 | 12 | 12 | 12 | 0 | 0 | 3 | 3 |
 | doc-short | 38 | 38 | 38 | 38 | 0 | 0 | 0 | 0 |
 
@@ -30,9 +30,9 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Strange Science Facts: 40
 - Wildlife and Animals: 40
-- Extreme Nature: 31
+- Strange Science Facts: 39
+- Extreme Nature: 32
 - Space and Astronomy: 25
 - Human Body: 23
 - Ocean and Deep Sea: 21
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 20 Dec | 07:40 | 04:40 | Creative Short | The Sky Is Blue Because Air Scatters Blue Light Most | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 14:25 | 11:25 | Doc Short | Frozen Kingdom – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 15:40 | 12:40 | Creative Short | On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 20 Dec | 18:40 | 15:40 | Short | Koalas Sleep Up to 20 Hours a Day | Ready to Publish | YouTube, Instagram, Facebook |
@@ -257,3 +256,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 18 Jan | 18:40 | 15:40 | Short | Brinicles: Icicles That Grow Down Into the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 03:40 | 00:40 | Short | Sailors' Walls of Water Turned Out to Be Real | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 05:40 | 02:40 | Short | Fields of Ice Spikes Taller Than People | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 07:40 | 04:40 | Short | This River Is Hot Enough to Cook an Animal | Ready to Publish | YouTube, Instagram, Facebook |

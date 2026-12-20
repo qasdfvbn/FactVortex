@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-20T04:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-20T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 102 | 102 | 102 | 102 | 0 | 0 | 0 |
-| شورت إبداعي | 48 | 48 | 48 | 48 | 0 | 0 | 0 |
+| شورت | 103 | 103 | 103 | 103 | 0 | 0 | 0 |
+| شورت إبداعي | 47 | 47 | 47 | 47 | 0 | 0 | 0 |
 | وثائقي | 12 | 12 | 12 | 12 | 0 | 0 | 3 |
 | مقتطف وثائقي | 38 | 38 | 38 | 38 | 0 | 0 | 0 |
 | **المجموع** | 200 | 200 | 200 | 200 | 0 | 0 | 3 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 20/12 07:40 | 20/12 04:40 | شورت إبداعي | c013-blue-sky | The Sky Is Blue Because Air Scatters Blue Light Most | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c013-blue-sky.tar (sha256 94eaa9a08c) | — |
 | الأحد 20/12 14:25 | 20/12 11:25 | مقتطف وثائقي | d07-3-teaser-arctic-survivors | Frozen Kingdom / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d07-3-teaser-arctic-survivors.tar (sha256 5ad755c3bf) | — |
 | الأحد 20/12 15:40 | 20/12 12:40 | شورت إبداعي | c014-space-station-basketball | On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c014-space-station-basketball.tar (sha256 7b6ad998bf) | — |
 | الأحد 20/12 18:40 | 20/12 15:40 | شورت | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/031-koala-sleep.tar (sha256 19e7a2cd88) | — |
@@ -230,6 +229,7 @@
 | الاثنين 18/01 18:40 | 18/01 15:40 | شورت | 136-brinicle | Brinicles: Icicles That Grow Down Into the Ocean | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/136-brinicle.tar (sha256 f283d4b16c) | — |
 | الثلاثاء 19/01 03:40 | 19/01 00:40 | شورت | 137-rogue-waves | Sailors' Walls of Water Turned Out to Be Real | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/137-rogue-waves.tar (sha256 b2924050aa) | — |
 | الثلاثاء 19/01 05:40 | 19/01 02:40 | شورت | 138-penitentes | Fields of Ice Spikes Taller Than People | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/138-penitentes.tar (sha256 c7148c8301) | — |
+| الثلاثاء 19/01 07:40 | 19/01 04:40 | شورت | 139-boiling-river | This River Is Hot Enough to Cook an Animal | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/139-boiling-river.tar (sha256 9bf5b0d67e) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -284,3 +284,4 @@
 | 2026-12-19 18:10 | d07-2-fact-arctic-survivors | Many Arctic Birds Do Not Stay for the Winter | [رابط](https://youtu.be/k-M-z6zyuEQ) | [رابط](https://www.instagram.com/reel/DhI8KK-BKUF/) | [رابط](https://www.facebook.com/reel/1675622220914198/) |
 | 2026-12-20 00:40 | 029-stomach-acid-lining | Your Stomach Makes a New Lining Every Few Days | [رابط](https://youtu.be/veYBm2vL5ho) | [رابط](https://www.instagram.com/reel/DhJoxbkheLt/) | [رابط](https://www.facebook.com/reel/1153619174373965/) |
 | 2026-12-20 02:40 | 030-space-silence | Space Is Completely Silent | [رابط](https://youtu.be/21WRdOzdQuM) | [رابط](https://www.instagram.com/reel/DhJ2gsxsQvp/) | [رابط](https://www.facebook.com/reel/1518737240224318/) |
+| 2026-12-20 04:40 | c013-blue-sky | The Sky Is Blue Because Air Scatters Blue Light Most | [رابط](https://youtu.be/nX6CGEY2WPE) | [رابط](https://www.instagram.com/reel/DhKEPHdK4Jm/) | [رابط](https://www.facebook.com/reel/1475323634174979/) |

@@ -1874,6 +1874,40 @@
    },
    "sha256": "631214c89dfb2c50ab546d10526a3a6a4fe4886cdff600b4e458c69a658b30c5",
    "title": "Many Arctic Birds Do Not Stay for the Winter"
+  },
+  "c013-blue-sky": {
+   "created": "2026-12-20T04:40:04Z",
+   "id": "c013-blue-sky",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Sky Is Blue Because Air Scatters Blue Light Most\n\nRayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red; less violet in sunlight and the eye's lower sensitivity to violet explain why the sky is not violet.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Sky #Light",
+     "last_attempt": "2026-12-20T04:40:39Z",
+     "post_id": "1475323634174979",
+     "status": "published",
+     "updated": "2026-12-20T04:41:10Z",
+     "url": "https://www.facebook.com/reel/1475323634174979/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Sky Is Blue Because Air Scatters Blue Light Most 🤯\n\nRayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red;…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Sky #Light #ScienceExplained #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-20T04:40:05Z",
+     "post_id": "18111496493368591",
+     "status": "published",
+     "updated": "2026-12-20T04:40:39Z",
+     "url": "https://www.instagram.com/reel/DhKEPHdK4Jm/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-20T04:40:04Z",
+     "post_id": "nX6CGEY2WPE",
+     "status": "published",
+     "updated": "2026-12-20T04:40:04Z",
+     "url": "https://youtu.be/nX6CGEY2WPE"
+    }
+   },
+   "sha256": "e55a76a609e1b93002c36602ae5e0809e7a9d25e058c6ed41c3a886c1f51b6fa",
+   "title": "The Sky Is Blue Because Air Scatters Blue Light Most"
   }
  }
 }

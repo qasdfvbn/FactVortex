@@ -1,0 +1,76 @@
+{
+ "id": "c013-blue-sky",
+ "title": "The Sky Is Blue Because Air Scatters Blue Light Most",
+ "thumbnail_text": [
+  "WHY",
+  "BLUE?"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "The sky is blue because air scatters blue light more than red.",
+   "keyword": "WHY BLUE?"
+  },
+  {
+   "text": "Sunlight looks white, but it's a mix of every colour.",
+   "keyword": "WHITE LIGHT"
+  },
+  {
+   "text": "Tiny air molecules scatter short blue waves about 6 times more strongly than long red ones.",
+   "keyword": "6 TIMES MORE",
+   "visual": {
+    "type": "compare",
+    "unit": "x scattering",
+    "items": [
+     {
+      "label": "Red light, 700 nm",
+      "value": 1
+     },
+     {
+      "label": "Blue light, 450 nm",
+      "value": 5.9
+     }
+    ]
+   }
+  },
+  {
+   "text": "So why isn't the sky violet? Sunlight has less violet, and our eyes are less sensitive to it.",
+   "keyword": "WHY NOT VIOLET?"
+  },
+  {
+   "text": "At sunset, light crosses so much air that the blue is scattered away, leaving reds and oranges. Follow for one strange fact a day.",
+   "keyword": "SUNSET",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Sun sits low",
+     "Light crosses more air",
+     "Blue is scattered away",
+     "Reds reach your eyes"
+    ]
+   }
+  }
+ ],
+ "description": "Rayleigh scattering by air molecules varies as 1 over the wavelength to the fourth power, so blue light at 450 nm is scattered about (700/450)^4 = 5.9 (about 6) times more than red light at 700 nm. NASA SpacePlace explains why the sky is blue and sunsets red; less violet in sunlight and the eye's lower sensitivity to violet explain why the sky is not violet.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "science facts",
+  "sky",
+  "light",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "NASA Space Place, Why is the sky blue?",
+  "Encyclopaedia Britannica, Rayleigh scattering"
+ ],
+ "media": [
+  "blue sky clouds",
+  "sunset",
+  "sky timelapse"
+ ],
+ "category": "Strange Science Facts",
+ "style": "radar",
+ "cta_variant": "control",
+ "published_at": "2026-12-20T04:41:11Z"
+}

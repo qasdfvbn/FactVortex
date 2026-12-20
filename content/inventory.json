@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-20T04:11Z",
+ "generated": "2026-12-20T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-20T04:40:00Z",
-   "kind": "creative",
-   "id": "c013-blue-sky",
-   "title": "The Sky Is Blue Because Air Scatters Blue Light Most",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "style": "radar",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-20T11:25:00Z",
    "kind": "doc-short",
@@ -2126,25 +2115,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-19T04:40:00Z",
+   "kind": "short",
+   "id": "139-boiling-river",
+   "title": "This River Is Hot Enough to Cook an Animal",
+   "category": "Extreme Nature",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 102,
-    "video produced": 102,
-    "passed review": 102,
-    "scheduled": 102,
+    "script ready": 103,
+    "video produced": 103,
+    "passed review": 103,
+    "scheduled": 103,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 48,
-    "video produced": 48,
-    "passed review": 48,
-    "scheduled": 48,
+    "script ready": 47,
+    "video produced": 47,
+    "passed review": 47,
+    "scheduled": 47,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2172,17 +2171,17 @@
    }
   },
   "slots": {
-   "creative": 48,
    "doc-short": 38,
-   "short": 102,
+   "creative": 47,
+   "short": 103,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 48,
+   "creative: Ready to Publish": 47,
    "doc-short: Ready to Publish": 38,
    "documentary: Missing": 3,
    "documentary: Ready to Publish": 12,
-   "short: Ready to Publish": 102
+   "short: Ready to Publish": 103
   },
   "short_scripts_in_stock": 135,
   "documentary_scripts_in_stock": 12,
@@ -2190,10 +2189,10 @@
   "documentary_scripts_needed": 3,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 40,
+   "Strange Science Facts": 39,
    "Space and Astronomy": 25,
    "Wildlife and Animals": 40,
-   "Extreme Nature": 31,
+   "Extreme Nature": 32,
    "Human Body": 23,
    "Ocean and Deep Sea": 21,
    "Animal Survival": 3,
