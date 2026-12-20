@@ -1806,6 +1806,40 @@
    },
    "sha256": "631214c89dfb2c50ab546d10526a3a6a4fe4886cdff600b4e458c69a658b30c5",
    "title": "Many Arctic Birds Do Not Stay for the Winter"
+  },
+  "029-stomach-acid-lining": {
+   "created": "2026-12-20T00:40:04Z",
+   "id": "029-stomach-acid-lining",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Your Stomach Makes a New Lining Every Few Days\n\nGastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBodyFacts #Stomach #Biology\n\nPhotos via Pixabay & Wikimedia Commons: Amorn_mimi (Pixabay Content License); Ed Uthman from Houston, TX, USA (CC BY 2.0); డా. గన్నవరపు నరసింహమూర్తి (CC0); James Gillray / Hannah Humphrey (CC0)",
+     "last_attempt": "2026-12-20T00:40:44Z",
+     "post_id": "1153619174373965",
+     "status": "published",
+     "updated": "2026-12-20T00:41:14Z",
+     "url": "https://www.facebook.com/reel/1153619174373965/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Your Stomach Makes a New Lining Every Few Days 🤯\n\nGastric acid is very strong (pH 1.5–3.5). The stomach is protected by mucus, and its surface cells are replaced every few days.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBodyFacts #Stomach #Biology #HealthFacts #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Amorn_mimi (Pixabay Content License); Ed Uthman from Houston, TX, USA (CC BY 2.0); డా. గన్నవరపు నరసింహమూర్తి (CC0); James Gillray / Hannah Humphrey (CC0)",
+     "last_attempt": "2026-12-20T00:40:05Z",
+     "post_id": "18176338891477469",
+     "status": "published",
+     "updated": "2026-12-20T00:40:44Z",
+     "url": "https://www.instagram.com/reel/DhJoxbkheLt/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-20T00:40:04Z",
+     "post_id": "veYBm2vL5ho",
+     "status": "published",
+     "updated": "2026-12-20T00:40:04Z",
+     "url": "https://youtu.be/veYBm2vL5ho"
+    }
+   },
+   "sha256": "4f6d90b9a628cbc3945d7a6a8d446d6b09806401ae3079f8da665466f5852d26",
+   "title": "Your Stomach Makes a New Lining Every Few Days"
   }
  }
 }
