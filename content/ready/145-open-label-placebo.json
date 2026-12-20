@@ -1,0 +1,19 @@
+{
+ "id": "145-open-label-placebo",
+ "kind": "short",
+ "asset": "145-open-label-placebo.tar",
+ "sha256": "d01dac105e1129dc9a4060b597bd261fe83383a435900897495333e4ed1f414e",
+ "bytes": 18903040,
+ "video_key": "841f21b1c93997f9cba3",
+ "qc": "PASS",
+ "rendered": "2026-12-20T14:54:35Z",
+ "run": "50639555268",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
