@@ -1,0 +1,19 @@
+{
+ "id": "142-fast-radio-bursts",
+ "kind": "short",
+ "asset": "142-fast-radio-bursts.tar",
+ "sha256": "69f268b74838f1eea6a94149ddbe735cb2fd435826a66251d13eb5fe314faaa3",
+ "bytes": 23357440,
+ "video_key": "f5fde7dbbf6d0e476edc",
+ "qc": "PASS",
+ "rendered": "2026-12-20T04:11:22Z",
+ "run": "50578461986",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 13,
+  "video_shots": 7,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

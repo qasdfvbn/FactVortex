@@ -1,0 +1,19 @@
+{
+ "id": "143-wrinkly-fingers",
+ "kind": "short",
+ "asset": "143-wrinkly-fingers.tar",
+ "sha256": "6209096ef9172b5461bd2a9ad25503db985ffd73bb495a4d9da2b899dd1e094d",
+ "bytes": 27627520,
+ "video_key": "d6bff58498e1dbf9fb55",
+ "qc": "PASS",
+ "rendered": "2026-12-20T04:06:34Z",
+ "run": "50578461986",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
