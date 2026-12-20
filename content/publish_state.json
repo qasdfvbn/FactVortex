@@ -1128,6 +1128,31 @@
    },
    "title": "Frozen Kingdom: How Animals Survive the Arctic"
   },
+  "08-volcanoes-earth-on-fire": {
+   "created": "2026-12-20T16:12:14Z",
+   "id": "08-volcanoes-earth-on-fire",
+   "platforms": {
+    "facebook": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "instagram": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-20T16:12:14Z",
+     "planned_release": "2026-12-20T20:10:00Z",
+     "post_id": "_w2cdi_HCnw",
+     "public_at": "2026-12-20T16:12:14Z",
+     "status": "published",
+     "updated": "2026-12-20T16:12:14Z",
+     "url": "https://youtu.be/_w2cdi_HCnw"
+    }
+   },
+   "title": "Earth on Fire: The Power of Volcanoes"
+  },
   "c001-bat-echolocation": {
    "created": "2026-12-14T04:40:04Z",
    "id": "c001-bat-echolocation",

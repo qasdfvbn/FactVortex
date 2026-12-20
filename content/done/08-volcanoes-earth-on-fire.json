@@ -1,0 +1,657 @@
+{
+ "id": "08-volcanoes-earth-on-fire",
+ "engine": "real",
+ "series": "extreme-nature",
+ "title": "Earth on Fire: The Power of Volcanoes",
+ "thumbnail_text": [
+  "EARTH",
+  "ON FIRE"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "Rivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet. This documentary uses real footage to show how volcanoes work, what the greatest eruptions in history did, and why life depends on them.",
+ "tags": [
+  "volcano",
+  "volcanoes",
+  "lava",
+  "eruption",
+  "extreme nature",
+  "earth",
+  "geology",
+  "natural phenomena",
+  "iceland",
+  "hawaii",
+  "science documentary",
+  "nature documentary",
+  "science"
+ ],
+ "sources": [
+  "USGS Volcano Hazards Program: volcano types, lava, pyroclastic flows, Kilauea 2018, Yellowstone (usgs.gov/programs/VHP)",
+  "Smithsonian Institution Global Volcanism Program (volcano.si.edu)",
+  "NASA Earth Observatory: Pinatubo, Hunga Tonga-Hunga Ha'apai (earthobservatory.nasa.gov)",
+  "Self et al. (1996) The atmospheric impact of the 1991 Mount Pinatubo eruption, USGS / PHIVOLCS, Fire and Mud",
+  "Oppenheimer (2003) Climatic, environmental and human consequences of the largest known historic eruption: Tambora volcano (Indonesia) 1815, Progress in Physical Geography 27",
+  "Winchester (2003) Krakatoa: The Day the World Exploded; Royal Society Krakatoa Committee report (1888)",
+  "Carr et al. (2022) Stereo plume height and motion retrievals for the record-setting Hunga Tonga-Hunga Ha'apai eruption, Geophysical Research Letters 49",
+  "Kling et al. (1987) The 1986 Lake Nyos gas disaster in Cameroon, West Africa, Science 236",
+  "Eurocontrol (2010) Ash-cloud of April and May 2010: impact on air traffic",
+  "Orkustofnun, National Energy Authority of Iceland: geothermal energy (nea.is)",
+  "USGS: Mount St Helens 1980, Nevado del Ruiz 1985 lahars, Kilauea Iki 1959, Mauna Kea; NOAA Ocean Exploration: hydrothermal vents",
+  "USGS: Mid-ocean ridges and sea-floor spreading",
+  "USGS Volcano Hazards Program: How volcanoes are monitored",
+  "USGS Hawaiian Volcano Observatory: Pele's hair and Pele's tears"
+ ],
+ "chapters": [
+  {
+   "title": "The Living Planet",
+   "ambience": "air",
+   "fallback": [
+    "volcano eruption",
+    "lava",
+    "volcano"
+   ],
+   "paragraphs": [
+    {
+     "text": "Beneath our feet, the Earth is not solid and still. Tens of kilometres down, rock is so hot that in places it melts, and that molten rock is always trying to rise.",
+     "media": [
+      "video:lava flow",
+      "video:volcano eruption",
+      "magma"
+     ],
+     "callout": [
+      "MOLTEN",
+      "ROCK"
+     ]
+    },
+    {
+     "text": "Where it breaks through the surface, we get a volcano. There are around thirteen hundred and fifty potentially active volcanoes on land, and many more hidden under the sea.",
+     "media": [
+      "video:volcano",
+      "video:volcano aerial",
+      "volcano crater"
+     ],
+     "callout": [
+      "~1,350",
+      "ACTIVE VOLCANOES"
+     ]
+    },
+    {
+     "text": "Most of them sit along the edges of the great plates that make up Earth's crust. Around the Pacific Ocean, a chain of volcanoes and earthquake zones forms the Ring of Fire, home to about three quarters of the world's active volcanoes.",
+     "media": [
+      "video:volcano chain",
+      "Ring of Fire map",
+      "video:volcano mountain"
+     ],
+     "callout": [
+      "RING",
+      "OF FIRE"
+     ]
+    },
+    {
+     "text": "Volcanoes can destroy cities and change the climate of the whole planet. But they also built the land, the air and the oceans that life depends on. This is the story of Earth's fire.",
+     "media": [
+      "video:volcano night",
+      "video:lava",
+      "volcano smoke"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rivers of Lava",
+   "ambience": "air",
+   "fallback": [
+    "lava flow",
+    "lava Hawaii",
+    "molten lava"
+   ],
+   "paragraphs": [
+    {
+     "text": "When molten rock reaches the surface, it is called lava. It can be hotter than one thousand degrees Celsius, glowing yellow and orange as it pours downhill.",
+     "media": [
+      "video:lava flow",
+      "video:molten lava",
+      "lava close up"
+     ],
+     "callout": [
+      "OVER",
+      "1,000°C"
+     ]
+    },
+    {
+     "text": "Runny lava, like that of Hawaii, can travel for kilometres. As its surface cools it forms a dark crust, while hot lava keeps flowing in tunnels underneath.",
+     "media": [
+      "video:lava Hawaii",
+      "video:pahoehoe lava",
+      "lava crust"
+     ],
+     "callout": [
+      "LAVA",
+      "TUBES"
+     ]
+    },
+    {
+     "text": "Sometimes gas inside the magma throws lava high into the sky in glowing fountains. In 1959, a fountain at Kilauea Iki in Hawaii reached about five hundred and eighty metres, taller than most skyscrapers.",
+     "media": [
+      "video:lava fountain",
+      "lava fountain Hawaii",
+      "video:eruption lava fountain"
+     ],
+     "callout": [
+      "580 M",
+      "LAVA FOUNTAIN"
+     ]
+    },
+    {
+     "text": "In 2018, the Kilauea volcano on Hawaii's Big Island poured out lava for three months. It destroyed more than seven hundred homes and added new land to the island where the lava met the sea.",
+     "media": [
+      "video:Kilauea",
+      "video:lava ocean",
+      "lava entering sea"
+     ],
+     "callout": [
+      "700+ HOMES",
+      "DESTROYED"
+     ]
+    },
+    {
+     "text": "Where lava meets the ocean, the water boils instantly and great clouds of steam rise. In this violent contact, the Earth is literally growing.",
+     "media": [
+      "video:lava sea steam",
+      "video:lava ocean entry",
+      "lava meets ocean"
+     ],
+     "callout": [
+      "NEW LAND",
+      "BEING BORN"
+     ]
+    },
+    {
+     "text": "When lava fountains are caught by the wind, the molten rock can be stretched into fine golden threads of volcanic glass, thinner than a human hair. In Hawaii they are called Pele's hair, after the goddess of volcanoes. Tiny drops of the same lava cool into shiny black beads known as Pele's tears.",
+     "media": [
+      "video:lava sea steam",
+      "video:lava ocean entry",
+      "lava meets ocean"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Explosive Kind",
+   "ambience": "air",
+   "fallback": [
+    "volcano eruption ash",
+    "volcanic explosion",
+    "ash cloud"
+   ],
+   "paragraphs": [
+    {
+     "text": "Not all volcanoes ooze. When magma is thick and full of gas, pressure builds up like in a shaken bottle, until the volcano explodes.",
+     "media": [
+      "video:volcano explosion",
+      "video:ash cloud",
+      "eruption column"
+     ],
+     "callout": [
+      "SHAKEN",
+      "BOTTLE"
+     ]
+    },
+    {
+     "text": "The most dangerous part of such an eruption is often not the lava but the pyroclastic flow: an avalanche of hot gas, ash and rock that races down the slopes at more than a hundred kilometres per hour.",
+     "media": [
+      "video:pyroclastic flow",
+      "video:volcano ash cloud",
+      "pyroclastic flow"
+     ],
+     "callout": [
+      "100+ KM/H",
+      "AVALANCHE OF FIRE"
+     ]
+    },
+    {
+     "text": "In the year 79, pyroclastic flows from Mount Vesuvius buried the Roman towns of Pompeii and Herculaneum. The ash preserved streets, houses and even loaves of bread for nearly two thousand years.",
+     "media": [
+      "video:Pompeii",
+      "Pompeii ruins",
+      "video:Vesuvius"
+     ],
+     "callout": [
+      "POMPEII",
+      "AD 79"
+     ]
+    },
+    {
+     "text": "In 1980, Mount St Helens in the United States showed how violent this can be. Its north side collapsed in the largest landslide ever recorded, and a sideways blast flattened forests for kilometres. The mountain lost about four hundred metres of its height in a single morning.",
+     "media": [
+      "Mount St Helens",
+      "video:Mount St Helens",
+      "Mount St Helens 1980 eruption"
+     ],
+     "callout": [
+      "400 M",
+      "OF MOUNTAIN GONE"
+     ]
+    },
+    {
+     "text": "Its ash cloud climbed more than twenty kilometres into the sky within minutes, and ash fell across eleven American states.",
+     "media": [
+      "video:ash cloud",
+      "Mount St Helens ash",
+      "video:volcano ash plume"
+     ],
+     "callout": [
+      "ASH OVER",
+      "11 STATES"
+     ]
+    },
+    {
+     "text": "Explosive eruptions can even make their own weather. Ash particles rubbing together in the eruption cloud build up electric charge, and bolts of volcanic lightning flash inside the plume.",
+     "media": [
+      "video:volcanic lightning",
+      "volcanic lightning",
+      "video:volcano storm"
+     ],
+     "callout": [
+      "VOLCANIC",
+      "LIGHTNING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Loudest Sound",
+   "ambience": "air",
+   "fallback": [
+    "Krakatoa",
+    "volcano island",
+    "ocean waves"
+   ],
+   "paragraphs": [
+    {
+     "text": "On the twenty seventh of August 1883, the volcanic island of Krakatoa, between Java and Sumatra, tore itself apart.",
+     "media": [
+      "Krakatoa",
+      "video:volcano island",
+      "Anak Krakatau"
+     ],
+     "callout": [
+      "KRAKATOA",
+      "1883"
+     ]
+    },
+    {
+     "text": "The final explosion was heard on Rodrigues Island in the Indian Ocean, nearly five thousand kilometres away. It is often called the loudest sound in recorded history.",
+     "media": [
+      "video:volcano explosion",
+      "Krakatoa eruption",
+      "video:ocean"
+     ],
+     "callout": [
+      "HEARD",
+      "~4,800 KM AWAY"
+     ]
+    },
+    {
+     "text": "The eruption triggered tsunamis more than thirty metres high, which killed tens of thousands of people along the coasts. Its pressure wave travelled around the entire planet several times.",
+     "media": [
+      "video:tsunami waves",
+      "video:big waves",
+      "tsunami"
+     ],
+     "callout": [
+      "30 M",
+      "TSUNAMIS"
+     ]
+    },
+    {
+     "text": "For months afterwards, ash high in the atmosphere turned sunsets around the world a vivid red.",
+     "media": [
+      "video:red sunset",
+      "video:sunset sky",
+      "red sky"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Year Without a Summer",
+   "ambience": "air",
+   "fallback": [
+    "volcano ash sky",
+    "snow summer",
+    "cold weather"
+   ],
+   "paragraphs": [
+    {
+     "text": "Krakatoa was not even the largest eruption of that century. In 1815, Mount Tambora in Indonesia produced the biggest eruption in recorded history.",
+     "media": [
+      "Mount Tambora",
+      "video:volcano crater",
+      "Tambora caldera"
+     ],
+     "callout": [
+      "TAMBORA",
+      "1815"
+     ]
+    },
+    {
+     "text": "It blasted so much sulphur gas into the stratosphere that a veil of tiny droplets spread around the globe and reflected sunlight back into space.",
+     "media": [
+      "video:volcano gas",
+      "video:hazy sun",
+      "volcanic plume"
+     ]
+    },
+    {
+     "text": "The next year, 1816, became known as the year without a summer. Snow fell in New England in June, harvests failed across Europe and North America, and food prices soared.",
+     "media": [
+      "video:snow storm",
+      "video:frozen field",
+      "snow in summer"
+     ],
+     "callout": [
+      "THE YEAR",
+      "WITHOUT SUMMER"
+     ]
+    },
+    {
+     "text": "That cold, gloomy summer even left a mark on literature. Kept indoors by storms beside Lake Geneva, the young writer Mary Shelley began the story that became Frankenstein.",
+     "media": [
+      "video:Lake Geneva",
+      "video:stormy lake",
+      "Lake Geneva storm"
+     ],
+     "callout": [
+      "FRANKENSTEIN",
+      "1816"
+     ]
+    },
+    {
+     "text": "The same thing happened on a smaller scale in 1991, when Mount Pinatubo in the Philippines erupted. Its sulphur cloud cooled the whole planet by about half a degree Celsius for more than a year.",
+     "media": [
+      "Mount Pinatubo",
+      "video:volcano eruption ash",
+      "Pinatubo 1991"
+     ],
+     "callout": [
+      "PLANET COOLED",
+      "~0.5°C"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fire Under the Sea",
+   "ambience": "ocean",
+   "fallback": [
+    "underwater volcano",
+    "ocean",
+    "volcanic island"
+   ],
+   "paragraphs": [
+    {
+     "text": "Most of Earth's volcanic activity happens where nobody can see it: along the ocean floor, where the plates of the Earth's crust pull apart and new crust is constantly made.",
+     "media": [
+      "video:underwater volcano",
+      "video:deep ocean",
+      "mid ocean ridge"
+     ],
+     "callout": [
+      "HIDDEN",
+      "UNDER THE SEA"
+     ]
+    },
+    {
+     "text": "Sometimes an underwater volcano grows tall enough to break the surface. In 1963, a new island called Surtsey rose out of the sea off the coast of Iceland. Within a few years, plants and birds had arrived.",
+     "media": [
+      "Surtsey",
+      "video:volcanic island",
+      "video:island aerial"
+     ],
+     "callout": [
+      "A NEW",
+      "ISLAND"
+     ]
+    },
+    {
+     "text": "On the deep sea floor, volcanic heat creates hydrothermal vents. Water hotter than three hundred degrees gushes out, black with minerals, yet it is surrounded by giant tube worms, crabs and shrimp that live without any sunlight at all.",
+     "media": [
+      "video:hydrothermal vent",
+      "black smoker",
+      "giant tube worms"
+     ],
+     "callout": [
+      "LIFE WITHOUT",
+      "SUNLIGHT"
+     ]
+    },
+    {
+     "text": "In January 2022, the Hunga Tonga volcano in the South Pacific erupted underwater. Its plume shot about fifty seven kilometres high, the tallest ever measured, and its pressure wave was detected all around the world.",
+     "media": [
+      "Hunga Tonga eruption",
+      "video:volcano plume",
+      "video:ocean eruption"
+     ],
+     "callout": [
+      "57 KM",
+      "HIGH"
+     ]
+    },
+    {
+     "text": "Most of the volcanic activity on Earth happens where no one can see it, along the mid-ocean ridges. This chain of underwater mountains runs for more than sixty thousand kilometres around the planet. There the sea floor is slowly pulling apart, and fresh lava rises to fill the gap, building new ocean crust year after year.",
+     "media": [
+      "Hunga Tonga eruption",
+      "video:volcano plume",
+      "video:ocean eruption"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Silent Killers",
+   "ambience": "air",
+   "fallback": [
+    "volcanic gas",
+    "crater lake",
+    "fumarole"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some volcanic dangers are invisible. Volcanoes release gases such as carbon dioxide, which is heavier than air and can collect in low places.",
+     "media": [
+      "video:fumarole",
+      "video:volcanic gas",
+      "sulfur vent"
+     ],
+     "callout": [
+      "INVISIBLE",
+      "DANGER"
+     ]
+    },
+    {
+     "text": "In 1986, Lake Nyos in Cameroon, which sits in an old volcanic crater, suddenly released a huge cloud of carbon dioxide from its depths. The gas flowed down into the valleys and killed about seventeen hundred people.",
+     "media": [
+      "Lake Nyos",
+      "video:crater lake",
+      "crater lake"
+     ],
+     "callout": [
+      "LAKE NYOS",
+      "1986"
+     ]
+    },
+    {
+     "text": "Volcanoes can also unleash rivers of mud. In 1985, a small eruption of Nevado del Ruiz in Colombia melted part of its ice cap. Mudflows called lahars raced down the valleys and buried the town of Armero, killing more than twenty thousand people.",
+     "media": [
+      "Nevado del Ruiz",
+      "video:mudflow",
+      "Armero lahar"
+     ],
+     "callout": [
+      "DEADLY",
+      "MUDFLOWS"
+     ]
+    },
+    {
+     "text": "Ash is a danger too. In 2010, a relatively small eruption under Iceland's Eyjafjallajökull glacier sent ash into the skies over Europe, and about one hundred thousand flights were cancelled.",
+     "media": [
+      "Eyjafjallajokull",
+      "video:volcano ash",
+      "video:ash cloud sky"
+     ],
+     "callout": [
+      "100,000",
+      "FLIGHTS CANCELLED"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Sleeping Giant",
+   "ambience": "air",
+   "fallback": [
+    "Yellowstone",
+    "geyser",
+    "hot spring"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some volcanoes do not look like mountains at all. Under Yellowstone National Park lies a huge magma system, and the park itself sits inside an enormous volcanic crater, or caldera.",
+     "media": [
+      "video:Yellowstone",
+      "Yellowstone caldera",
+      "video:Grand Prismatic Spring"
+     ],
+     "callout": [
+      "YELLOWSTONE",
+      "CALDERA"
+     ]
+    },
+    {
+     "text": "Its heat powers more than half of the world's geysers. Old Faithful erupts again and again, shooting boiling water dozens of metres into the air.",
+     "media": [
+      "video:geyser",
+      "video:Old Faithful",
+      "geyser eruption"
+     ],
+     "callout": [
+      "HALF THE",
+      "WORLD'S GEYSERS"
+     ]
+    },
+    {
+     "text": "The ground itself breathes. Satellite and GPS measurements show parts of the caldera floor slowly rising and sinking by several centimetres a year as hot fluids move beneath it.",
+     "media": [
+      "video:Yellowstone aerial",
+      "video:steam vents",
+      "Yellowstone hot spring"
+     ],
+     "callout": [
+      "THE GROUND",
+      "BREATHES"
+     ]
+    },
+    {
+     "text": "Yellowstone's last giant eruption happened around six hundred and thirty thousand years ago. Scientists monitor it constantly, and they see no signs that another one is coming soon.",
+     "media": [
+      "video:hot spring",
+      "video:Yellowstone geyser",
+      "Yellowstone"
+     ],
+     "callout": [
+      "CONSTANTLY",
+      "MONITORED"
+     ]
+    },
+    {
+     "text": "Today, the most dangerous volcanoes are watched around the clock. Seismometers listen for the small earthquakes that happen as magma moves underground. Satellites measure the ground as it swells by just a few centimetres, and sensors sniff the air for changes in volcanic gases. Together, these warning signs can give people days or weeks to leave before an eruption.",
+     "media": [
+      "video:hot spring",
+      "video:Yellowstone geyser",
+      "Yellowstone"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Creators of Life",
+   "ambience": "air",
+   "fallback": [
+    "volcanic soil farm",
+    "Iceland geothermal",
+    "volcano landscape"
+   ],
+   "paragraphs": [
+    {
+     "text": "For all their destruction, volcanoes are also creators. Over billions of years, their gases helped form Earth's early atmosphere and oceans.",
+     "media": [
+      "video:volcano landscape",
+      "video:volcano aerial",
+      "volcano sunrise"
+     ],
+     "callout": [
+      "THEY BUILT",
+      "THE AIR AND SEA"
+     ]
+    },
+    {
+     "text": "Volcanic ash breaks down into some of the most fertile soils on Earth. That is why farms crowd the slopes of active volcanoes from Italy to Indonesia.",
+     "media": [
+      "video:rice terraces",
+      "video:vineyard volcano",
+      "volcanic soil"
+     ],
+     "callout": [
+      "FERTILE",
+      "SOIL"
+     ]
+    },
+    {
+     "text": "Volcanoes build whole islands too. Every one of the Hawaiian islands was made by volcanoes rising from the sea floor. Measured from its base on the ocean floor, Mauna Kea is more than ten kilometres tall, taller than Mount Everest.",
+     "media": [
+      "video:Hawaii aerial",
+      "Mauna Kea",
+      "video:Hawaii volcano"
+     ],
+     "callout": [
+      "TALLER THAN",
+      "EVEREST"
+     ]
+    },
+    {
+     "text": "In Iceland, the heat underground warms around nine in ten homes and produces about a quarter of the country's electricity.",
+     "media": [
+      "video:Iceland geothermal",
+      "geothermal power plant",
+      "video:Blue Lagoon"
+     ],
+     "callout": [
+      "9 IN 10",
+      "HOMES HEATED"
+     ]
+    },
+    {
+     "text": "Volcanoes remind us that our planet is alive. The same fire that can bury a city also builds islands, feeds farms and keeps the Earth itself breathing.",
+     "media": [
+      "video:lava flow",
+      "video:volcano night",
+      "video:volcano eruption"
+     ],
+     "callout": [
+      "A LIVING",
+      "PLANET"
+     ]
+    }
+   ]
+  }
+ ],
+ "youtube_id": "_w2cdi_HCnw",
+ "release": {
+  "planned_release": "2026-12-20T20:10:00Z",
+  "public_at": "2026-12-20T16:12:14Z",
+  "uploaded": true
+ }
+}
