@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-21T00:48Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-21T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 21/12 05:40 | 21/12 02:40 | شورت | 033-earth-speed | You're Moving 107,000 km/h Right Now | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/033-earth-speed.tar (sha256 b6a4d6fb4c) | — |
 | الاثنين 21/12 07:40 | 21/12 04:40 | شورت إبداعي | c015-moth-hearing | A Moth Can Hear Higher Pitches Than Any Other Animal Tested | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c015-moth-hearing.tar (sha256 dadf8d2259) | — |
 | الاثنين 21/12 08:55 | 21/12 05:55 | مقتطف وثائقي | d08-1-moment-volcanoes-earth-on-fire | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-1-moment-volcanoes-earth-on-fire.tar (sha256 5e9c8cdf36) | — |
 | الاثنين 21/12 15:40 | 21/12 12:40 | شورت إبداعي | c016-lung-surface | Your Lungs Hide About 480 Million Tiny Air Sacs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c016-lung-surface.tar (sha256 323250bd0d) | — |
@@ -229,6 +228,7 @@
 | الثلاثاء 19/01 18:40 | 19/01 15:40 | شورت | 141-cat-purr | We Still Don't Fully Know Why Cats Purr | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/141-cat-purr.tar (sha256 9896073f7f) | — |
 | الثلاثاء 19/01 23:10 | 19/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | الأربعاء 20/01 03:40 | 20/01 00:40 | شورت | 142-fast-radio-bursts | Mysterious Flashes From Deep Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/142-fast-radio-bursts.tar (sha256 69f268b748) | — |
+| الأربعاء 20/01 05:40 | 20/01 02:40 | شورت | 143-wrinkly-fingers | Why Fingers Wrinkle in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/143-wrinkly-fingers.tar (sha256 6209096ef9) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -289,3 +289,4 @@
 | 2026-12-20 15:40 | 031-koala-sleep | Koalas Sleep Up to 20 Hours a Day | [رابط](https://youtu.be/jDg2ws-9R0M) | [رابط](https://www.instagram.com/reel/DhLPxPMzIS8/) | [رابط](https://www.facebook.com/reel/2201028677081373/) |
 | 2026-12-20 16:12 | 08-volcanoes-earth-on-fire | Earth on Fire: The Power of Volcanoes | [رابط](https://youtu.be/_w2cdi_HCnw) | pending | pending |
 | 2026-12-21 00:40 | 032-goldfish-memory-myth | Goldfish Don't Have 3-Second Memories | [رابط](https://youtu.be/5sq7ntFHchA) | [رابط](https://www.instagram.com/reel/DhMNk2uIxUh/) | [رابط](https://www.facebook.com/reel/3715448195273440/) |
+| 2026-12-21 02:40 | 033-earth-speed | You're Moving 107,000 km/h Right Now | [رابط](https://youtu.be/U1HVLzJFoOQ) | [رابط](https://www.instagram.com/reel/DhMbTqSg3Qt/) | [رابط](https://www.facebook.com/reel/1005580285769431/) |

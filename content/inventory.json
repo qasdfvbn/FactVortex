@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-21T00:48Z",
+ "generated": "2026-12-21T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-21T02:40:00Z",
-   "kind": "short",
-   "id": "033-earth-speed",
-   "title": "You're Moving 107,000 km/h Right Now",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-21T04:40:00Z",
    "kind": "creative",
@@ -2111,6 +2101,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-20T02:40:00Z",
+   "kind": "short",
+   "id": "143-wrinkly-fingers",
+   "title": "Why Fingers Wrinkle in Water",
+   "category": "Scientific Mysteries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2157,9 +2157,9 @@
    }
   },
   "slots": {
-   "short": 104,
    "creative": 46,
    "doc-short": 37,
+   "short": 104,
    "documentary": 15
   },
   "status": {
@@ -2169,22 +2169,22 @@
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 104
   },
-  "short_scripts_in_stock": 133,
+  "short_scripts_in_stock": 132,
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 24,
    "Wildlife and Animals": 38,
    "Extreme Nature": 32,
    "Human Body": 23,
    "Strange Science Facts": 38,
    "Ocean and Deep Sea": 21,
+   "Space and Astronomy": 23,
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,
    "Dinosaurs": 13,
-   "Scientific Mysteries": 3
+   "Scientific Mysteries": 4
   }
  },
  "batch": {
