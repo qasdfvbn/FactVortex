@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-21T06:31Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-21T10:44Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 105 | 105 | 105 | 105 | 0 | 0 | 0 |
 | شورت إبداعي | 45 | 45 | 45 | 45 | 0 | 0 | 0 |
 | وثائقي | 11 | 11 | 11 | 11 | 0 | 0 | 4 |
-| مقتطف وثائقي | 37 | 37 | 37 | 37 | 1 | 0 | 0 |
-| **المجموع** | 198 | 198 | 198 | 198 | 1 | 0 | 4 |
+| مقتطف وثائقي | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
+| **المجموع** | 197 | 197 | 197 | 197 | 0 | 0 | 4 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 21/12 08:55 | 21/12 05:55 | مقتطف وثائقي | d08-1-moment-volcanoes-earth-on-fire | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface | منشور | ready-media/d08-1-moment-volcanoes-earth-on-fire.tar (sha256 5e9c8cdf36) | [instagram](https://www.instagram.com/reel/DhMxoP8KYz3/) [youtube](https://youtu.be/x6V_sQZKQ_o) |
 | الاثنين 21/12 15:40 | 21/12 12:40 | شورت إبداعي | c016-lung-surface | Your Lungs Hide About 480 Million Tiny Air Sacs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c016-lung-surface.tar (sha256 323250bd0d) | — |
 | الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-2-teaser-volcanoes-earth-on-fire.tar (sha256 d00536451f) | — |
 | الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-fact-volcanoes-earth-on-fire | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-2-fact-volcanoes-earth-on-fire.tar (sha256 2f6f9fb4ce) | — |
