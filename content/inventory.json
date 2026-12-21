@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-21T10:44Z",
+ "generated": "2026-12-21T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-21T12:40:00Z",
-   "kind": "creative",
-   "id": "c016-lung-surface",
-   "title": "Your Lungs Hide About 480 Million Tiny Air Sacs",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "style": "whiteboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-21T14:10:00Z",
    "kind": "doc-short",
@@ -2099,25 +2088,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-20T12:40:00Z",
+   "kind": "short",
+   "id": "145-open-label-placebo",
+   "title": "Placebos Can Work Even When You Know",
+   "category": "Scientific Mysteries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 105,
-    "video produced": 105,
-    "passed review": 105,
-    "scheduled": 105,
+    "script ready": 106,
+    "video produced": 106,
+    "passed review": 106,
+    "scheduled": 106,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 45,
-    "video produced": 45,
-    "passed review": 45,
-    "scheduled": 45,
+    "script ready": 44,
+    "video produced": 44,
+    "passed review": 44,
+    "scheduled": 44,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2145,17 +2144,17 @@
    }
   },
   "slots": {
-   "creative": 45,
    "doc-short": 36,
-   "short": 105,
+   "short": 106,
+   "creative": 44,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 45,
+   "creative: Ready to Publish": 44,
    "doc-short: Ready to Publish": 36,
    "documentary: Missing": 4,
    "documentary: Ready to Publish": 11,
-   "short: Ready to Publish": 105
+   "short: Ready to Publish": 106
   },
   "short_scripts_in_stock": 132,
   "documentary_scripts_in_stock": 11,
@@ -2163,16 +2162,16 @@
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 23,
    "Extreme Nature": 31,
    "Wildlife and Animals": 37,
    "Strange Science Facts": 38,
+   "Human Body": 22,
    "Ocean and Deep Sea": 21,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,
    "Dinosaurs": 13,
-   "Scientific Mysteries": 5
+   "Scientific Mysteries": 6
   }
  },
  "batch": {

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-21T10:44Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-21T12:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 105 | 105 | 105 | 105 | 0 | 0 | 0 |
-| شورت إبداعي | 45 | 45 | 45 | 45 | 0 | 0 | 0 |
+| شورت | 106 | 106 | 106 | 106 | 0 | 0 | 0 |
+| شورت إبداعي | 44 | 44 | 44 | 44 | 0 | 0 | 0 |
 | وثائقي | 11 | 11 | 11 | 11 | 0 | 0 | 4 |
 | مقتطف وثائقي | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
 | **المجموع** | 197 | 197 | 197 | 197 | 0 | 0 | 4 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 21/12 15:40 | 21/12 12:40 | شورت إبداعي | c016-lung-surface | Your Lungs Hide About 480 Million Tiny Air Sacs | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c016-lung-surface.tar (sha256 323250bd0d) | — |
 | الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-2-teaser-volcanoes-earth-on-fire.tar (sha256 d00536451f) | — |
 | الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-fact-volcanoes-earth-on-fire | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-2-fact-volcanoes-earth-on-fire.tar (sha256 2f6f9fb4ce) | — |
 | الاثنين 21/12 18:40 | 21/12 15:40 | شورت | 034-elephant-ground-hearing | Elephants Can Hear With Their Feet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/034-elephant-ground-hearing.tar (sha256 288d0d6e26) | — |
@@ -228,6 +227,7 @@
 | الأربعاء 20/01 03:40 | 20/01 00:40 | شورت | 142-fast-radio-bursts | Mysterious Flashes From Deep Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/142-fast-radio-bursts.tar (sha256 69f268b748) | — |
 | الأربعاء 20/01 05:40 | 20/01 02:40 | شورت | 143-wrinkly-fingers | Why Fingers Wrinkle in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/143-wrinkly-fingers.tar (sha256 6209096ef9) | — |
 | الأربعاء 20/01 07:40 | 20/01 04:40 | شورت | 144-tully-monster | The Tully Monster: An Animal Scientists Still Argue About | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/144-tully-monster.tar (sha256 ecc200c728) | — |
+| الأربعاء 20/01 15:40 | 20/01 12:40 | شورت | 145-open-label-placebo | Placebos Can Work Even When You Know | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/145-open-label-placebo.tar (sha256 d01dac105e) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -291,3 +291,4 @@
 | 2026-12-21 02:40 | 033-earth-speed | You're Moving 107,000 km/h Right Now | [رابط](https://youtu.be/U1HVLzJFoOQ) | [رابط](https://www.instagram.com/reel/DhMbTqSg3Qt/) | [رابط](https://www.facebook.com/reel/1005580285769431/) |
 | 2026-12-21 04:40 | c015-moth-hearing | A Moth Can Hear Higher Pitches Than Any Other Animal Tested | [رابط](https://youtu.be/ac-_hI5Gsc0) | [رابط](https://www.instagram.com/reel/DhMpCg1iQZq/) | [رابط](https://www.facebook.com/reel/4528299890647162/) |
 | 2026-12-21 05:55 | d08-1-moment-volcanoes-earth-on-fire | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface | [رابط](https://youtu.be/x6V_sQZKQ_o) | [رابط](https://www.instagram.com/reel/DhMxoP8KYz3/) | blocked |
+| 2026-12-21 12:40 | c016-lung-surface | Your Lungs Hide About 480 Million Tiny Air Sacs | [رابط](https://youtu.be/bt1vbTCvcMQ) | [رابط](https://www.instagram.com/reel/DhNf98TS3So/) | [رابط](https://www.facebook.com/reel/1740310244429193/) |

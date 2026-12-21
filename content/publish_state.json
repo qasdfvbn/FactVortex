@@ -1730,6 +1730,40 @@
    "sha256": "e8fbc95ccf99fa7a421781e773bc9df0ed19cad473f4289b8bcac3764e1ca696",
    "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested"
   },
+  "c016-lung-surface": {
+   "created": "2026-12-21T12:40:06Z",
+   "id": "c016-lung-surface",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Your Lungs Hide About 480 Million Tiny Air Sacs\n\nOchs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs. Encyclopaedia Britannica: the total alveolar surface is roughly 70 square metres (estimates range from about 50 to 75).\n\nHad you heard this before? Which human body fact should we cover next?\n\n#HumanBody #Lungs #Anatomy",
+     "last_attempt": "2026-12-21T12:40:41Z",
+     "post_id": "1740310244429193",
+     "status": "published",
+     "updated": "2026-12-21T12:41:11Z",
+     "url": "https://www.facebook.com/reel/1740310244429193/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Your Lungs Hide About 480 Million Tiny Air Sacs 🤯\n\nOchs et al. (2004) counted a mean of about 480 million alveoli in adult human lungs.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#HumanBody #Lungs #Anatomy #Health #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-21T12:40:07Z",
+     "post_id": "18157495492552226",
+     "status": "published",
+     "updated": "2026-12-21T12:40:40Z",
+     "url": "https://www.instagram.com/reel/DhNf98TS3So/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-21T12:40:06Z",
+     "post_id": "bt1vbTCvcMQ",
+     "status": "published",
+     "updated": "2026-12-21T12:40:06Z",
+     "url": "https://youtu.be/bt1vbTCvcMQ"
+    }
+   },
+   "sha256": "6afe30fb677db8cb52043430a0d4b743204cef68353c2e47697c60b07751dae3",
+   "title": "Your Lungs Hide About 480 Million Tiny Air Sacs"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

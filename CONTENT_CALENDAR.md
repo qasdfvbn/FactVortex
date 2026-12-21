@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-21T10:44Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-21T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 45 |
+| creative | Ready to Publish | 44 |
 | doc-short | Ready to Publish | 36 |
 | documentary | Missing | 4 |
 | documentary | Ready to Publish | 11 |
-| short | Ready to Publish | 105 |
+| short | Ready to Publish | 106 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 105 | 105 | 105 | 105 | 0 | 0 | 0 | 0 |
-| creative | 45 | 45 | 45 | 45 | 0 | 0 | 0 | 0 |
+| short | 106 | 106 | 106 | 106 | 0 | 0 | 0 | 0 |
+| creative | 44 | 44 | 44 | 44 | 0 | 0 | 0 | 0 |
 | documentary | 11 | 11 | 11 | 11 | 0 | 0 | 4 | 4 |
 | doc-short | 36 | 36 | 36 | 36 | 0 | 0 | 0 | 0 |
 
@@ -33,11 +33,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Strange Science Facts: 38
 - Wildlife and Animals: 37
 - Extreme Nature: 31
-- Human Body: 23
 - Space and Astronomy: 23
+- Human Body: 22
 - Ocean and Deep Sea: 21
 - Dinosaurs: 13
-- Scientific Mysteries: 5
+- Scientific Mysteries: 6
 - Animal Survival: 3
 - Extraordinary Scientific Discoveries: 3
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 21 Dec | 15:40 | 12:40 | Creative Short | Your Lungs Hide About 480 Million Tiny Air Sacs | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 18:40 | 15:40 | Short | Elephants Can Hear With Their Feet | Ready to Publish | YouTube, Instagram, Facebook |
@@ -255,3 +254,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 20 Jan | 03:40 | 00:40 | Short | Mysterious Flashes From Deep Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 20 Jan | 05:40 | 02:40 | Short | Why Fingers Wrinkle in Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 20 Jan | 07:40 | 04:40 | Short | The Tully Monster: An Animal Scientists Still Argue About | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 15:40 | 12:40 | Short | Placebos Can Work Even When You Know | Ready to Publish | YouTube, Instagram, Facebook |
