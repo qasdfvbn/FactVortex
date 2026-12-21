@@ -1,0 +1,19 @@
+{
+ "id": "151-super-glue",
+ "kind": "short",
+ "asset": "151-super-glue.tar",
+ "sha256": "8832f85e00bda0ddeeebb95eee011063fd6d3732142e48340018db2fdafd4ac3",
+ "bytes": 20357120,
+ "video_key": "eedf52056272887435d3",
+ "qc": "PASS",
+ "rendered": "2026-12-21T18:17:41Z",
+ "run": "50866078237",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 13,
+  "video_shots": 13,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
