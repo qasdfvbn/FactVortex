@@ -1,0 +1,19 @@
+{
+ "id": "150-graphene-sticky-tape",
+ "kind": "short",
+ "asset": "150-graphene-sticky-tape.tar",
+ "sha256": "4c0a567fa6701b5bc0e175ab52f4411fd56cabcd1a87316426e7325a13c9a1f4",
+ "bytes": 14366720,
+ "video_key": "cc92cc101edfe8884303",
+ "qc": "PASS",
+ "rendered": "2026-12-21T15:07:27Z",
+ "run": "50828569355",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
