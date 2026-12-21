@@ -1,0 +1,19 @@
+{
+ "id": "147-microwave-chocolate",
+ "kind": "short",
+ "asset": "147-microwave-chocolate.tar",
+ "sha256": "224fe461382f78985ba152d7b76caba996dcc3a3ef8436ee9f6f11510c3899b6",
+ "bytes": 17674240,
+ "video_key": "8aef7bef76d6b4920093",
+ "qc": "PASS",
+ "rendered": "2026-12-21T04:06:48Z",
+ "run": "50724979513",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 6,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

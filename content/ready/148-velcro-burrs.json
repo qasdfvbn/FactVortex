@@ -1,0 +1,19 @@
+{
+ "id": "148-velcro-burrs",
+ "kind": "short",
+ "asset": "148-velcro-burrs.tar",
+ "sha256": "dbea98094155fea6f2ec7aa83e675ccaff7dcdf7941444ed900367d19a7e94c1",
+ "bytes": 16076800,
+ "video_key": "39aab04043c6589ded66",
+ "qc": "PASS",
+ "rendered": "2026-12-21T04:08:03Z",
+ "run": "50724979513",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
