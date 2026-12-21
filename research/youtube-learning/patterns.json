@@ -1,75 +1,75 @@
 {
  "short": {
-  "weeks": 2,
+  "weeks": 3,
   "features": {
    "question": {
-    "top_share_mean": 0.33,
-    "rest_share_mean": 0.28
+    "top_share_mean": 0.22,
+    "rest_share_mean": 0.25
    },
    "number": {
-    "top_share_mean": 0.28,
-    "rest_share_mean": 0.2
+    "top_share_mean": 0.22,
+    "rest_share_mean": 0.17
    },
    "superlative": {
-    "top_share_mean": 0.1,
-    "rest_share_mean": 0.09
+    "top_share_mean": 0.33,
+    "rest_share_mean": 0.11
    },
    "second_person": {
-    "top_share_mean": 0.08,
-    "rest_share_mean": 0.08
+    "top_share_mean": 0.09,
+    "rest_share_mean": 0.09
    },
    "curiosity_word": {
-    "top_share_mean": 0.11,
-    "rest_share_mean": 0.14
+    "top_share_mean": 0.07,
+    "rest_share_mean": 0.16
    },
    "stakes_word": {
-    "top_share_mean": 0.04,
-    "rest_share_mean": 0.07
+    "top_share_mean": 0.07,
+    "rest_share_mean": 0.08
    },
    "first_person_story": {
-    "top_share_mean": 0.04,
-    "rest_share_mean": 0.04
+    "top_share_mean": 0.02,
+    "rest_share_mean": 0.05
    },
    "all_caps_word": {
-    "top_share_mean": 0.0,
-    "rest_share_mean": 0.06
+    "top_share_mean": 0.07,
+    "rest_share_mean": 0.07
    }
   }
  },
  "long": {
-  "weeks": 2,
+  "weeks": 3,
   "features": {
    "question": {
-    "top_share_mean": 0.17,
+    "top_share_mean": 0.15,
     "rest_share_mean": 0.35
    },
    "number": {
-    "top_share_mean": 0.36,
-    "rest_share_mean": 0.35
+    "top_share_mean": 0.32,
+    "rest_share_mean": 0.27
    },
    "superlative": {
-    "top_share_mean": 0.21,
-    "rest_share_mean": 0.08
+    "top_share_mean": 0.22,
+    "rest_share_mean": 0.1
    },
    "second_person": {
-    "top_share_mean": 0.07,
-    "rest_share_mean": 0.01
+    "top_share_mean": 0.06,
+    "rest_share_mean": 0.05
    },
    "curiosity_word": {
-    "top_share_mean": 0.15,
-    "rest_share_mean": 0.04
+    "top_share_mean": 0.14,
+    "rest_share_mean": 0.11
    },
    "stakes_word": {
-    "top_share_mean": 0.07,
-    "rest_share_mean": 0.03
+    "top_share_mean": 0.04,
+    "rest_share_mean": 0.02
    },
    "first_person_story": {
-    "top_share_mean": 0.17,
+    "top_share_mean": 0.15,
     "rest_share_mean": 0.06
    },
    "all_caps_word": {
-    "top_share_mean": 0.24,
-    "rest_share_mean": 0.34
+    "top_share_mean": 0.18,
+    "rest_share_mean": 0.29
    }
   }
  }
