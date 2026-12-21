@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-21T04:08Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-21T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 46 |
+| creative | Ready to Publish | 45 |
 | doc-short | Ready to Publish | 37 |
 | documentary | Missing | 4 |
 | documentary | Ready to Publish | 11 |
-| short | Ready to Publish | 104 |
+| short | Ready to Publish | 105 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 104 | 104 | 104 | 104 | 0 | 0 | 0 | 0 |
-| creative | 46 | 46 | 46 | 46 | 0 | 0 | 0 | 0 |
+| short | 105 | 105 | 105 | 105 | 0 | 0 | 0 | 0 |
+| creative | 45 | 45 | 45 | 45 | 0 | 0 | 0 | 0 |
 | documentary | 11 | 11 | 11 | 11 | 0 | 0 | 4 | 4 |
 | doc-short | 37 | 37 | 37 | 37 | 0 | 0 | 0 | 0 |
 
@@ -30,14 +30,14 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 38
 - Strange Science Facts: 38
+- Wildlife and Animals: 37
 - Extreme Nature: 32
 - Human Body: 23
 - Space and Astronomy: 23
 - Ocean and Deep Sea: 21
 - Dinosaurs: 13
-- Scientific Mysteries: 4
+- Scientific Mysteries: 5
 - Animal Survival: 3
 - Extraordinary Scientific Discoveries: 3
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 21 Dec | 07:40 | 04:40 | Creative Short | A Moth Can Hear Higher Pitches Than Any Other Animal Tested | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 08:55 | 05:55 | Doc Short | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 15:40 | 12:40 | Creative Short | Your Lungs Hide About 480 Million Tiny Air Sacs | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -256,3 +255,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 19 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Wed 20 Jan | 03:40 | 00:40 | Short | Mysterious Flashes From Deep Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 20 Jan | 05:40 | 02:40 | Short | Why Fingers Wrinkle in Water | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 07:40 | 04:40 | Short | The Tully Monster: An Animal Scientists Still Argue About | Ready to Publish | YouTube, Instagram, Facebook |

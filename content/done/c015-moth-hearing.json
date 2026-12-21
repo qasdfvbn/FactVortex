@@ -1,0 +1,99 @@
+{
+ "id": "c015-moth-hearing",
+ "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested",
+ "thumbnail_text": [
+  "300 kHz",
+  "HEARING"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "A moth can hear higher pitches than any other animal ever tested.",
+   "keyword": "RECORD HEARING",
+   "visual": {
+    "type": "compare",
+    "unit": "kHz",
+    "items": [
+     {
+      "label": "Humans",
+      "value": 20
+     },
+     {
+      "label": "Dogs",
+      "value": 45
+     },
+     {
+      "label": "Cats",
+      "value": 85
+     },
+     {
+      "label": "Greater wax moth",
+      "value": 300
+     }
+    ]
+   }
+  },
+  {
+   "text": "It's the greater wax moth, and its ears respond to sounds up to 300 kilohertz.",
+   "keyword": "300 kHz",
+   "visual": {
+    "type": "number",
+    "value": 300,
+    "unit": "kHz",
+    "label": "highest pitch heard"
+   }
+  },
+  {
+   "text": "That's 15 times higher than the top of human hearing.",
+   "keyword": "15x HUMANS",
+   "visual": {
+    "type": "number",
+    "value": 15,
+    "unit": "x",
+    "label": "higher than people"
+   }
+  },
+  {
+   "text": "Why so sensitive? Its main enemies are bats, which hunt with high-pitched calls.",
+   "keyword": "WHY?",
+   "visual": {
+    "type": "sweep",
+    "unit": "m",
+    "range": 10,
+    "items": [
+     {
+      "label": "Bat",
+      "distance": 7
+     }
+    ]
+   }
+  },
+  {
+   "text": "Hearing them early gives the moth a chance to dive away. Follow for one strange fact a day.",
+   "keyword": "ESCAPE"
+  }
+ ],
+ "description": "Moir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz). Dogs hear up to about 45 kHz (Heffner 1983) and cats up to about 85 kHz (Heffner and Heffner 1985). Bats use high-frequency echolocation calls to hunt moths.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "animals",
+  "insects",
+  "animal facts",
+  "hearing",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Moir H. M. et al. (2013), Extremely high frequency sensitivity in a 'simple' ear, Biology Letters 9 (University of Strathclyde)",
+  "Heffner H. E. (1983), Hearing in large and small dogs, Behavioral Neuroscience",
+  "Heffner R. S. and Heffner H. E. (1985), Hearing range of the domestic cat, Hearing Research"
+ ],
+ "media": [
+  "moth close up",
+  "moth night",
+  "bat flying"
+ ],
+ "category": "Wildlife and Animals",
+ "style": "cutaway",
+ "cta_variant": "control",
+ "published_at": "2026-12-21T04:41:18Z"
+}

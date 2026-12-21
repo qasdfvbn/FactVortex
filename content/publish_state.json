@@ -2103,6 +2103,40 @@
    },
    "sha256": "d884dff928bb7acca90752f3ca0229c717eabcadc29ff27a495d5295c5337179",
    "title": "Frozen Kingdom | Documentary Teaser"
+  },
+  "c015-moth-hearing": {
+   "created": "2026-12-21T04:40:06Z",
+   "id": "c015-moth-hearing",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz). Dogs hear up to about 45 kHz (Heffner 1983) and cats up to about 85 kHz (Heffner and Heffner 1985).\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts",
+     "last_attempt": "2026-12-21T04:40:44Z",
+     "post_id": "4528299890647162",
+     "status": "published",
+     "updated": "2026-12-21T04:41:17Z",
+     "url": "https://www.facebook.com/reel/4528299890647162/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested 🤯\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Hearing #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-21T04:40:07Z",
+     "post_id": "18138327868706860",
+     "status": "published",
+     "updated": "2026-12-21T04:40:43Z",
+     "url": "https://www.instagram.com/reel/DhMpCg1iQZq/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-21T04:40:06Z",
+     "post_id": "ac-_hI5Gsc0",
+     "status": "published",
+     "updated": "2026-12-21T04:40:06Z",
+     "url": "https://youtu.be/ac-_hI5Gsc0"
+    }
+   },
+   "sha256": "e8fbc95ccf99fa7a421781e773bc9df0ed19cad473f4289b8bcac3764e1ca696",
+   "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested"
   }
  }
 }

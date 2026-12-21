@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-21T04:08Z",
+ "generated": "2026-12-21T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-21T04:40:00Z",
-   "kind": "creative",
-   "id": "c015-moth-hearing",
-   "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "style": "cutaway",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-21T05:55:00Z",
    "kind": "doc-short",
@@ -2111,25 +2100,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-20T04:40:00Z",
+   "kind": "short",
+   "id": "144-tully-monster",
+   "title": "The Tully Monster: An Animal Scientists Still Argue About",
+   "category": "Scientific Mysteries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 104,
-    "video produced": 104,
-    "passed review": 104,
-    "scheduled": 104,
+    "script ready": 105,
+    "video produced": 105,
+    "passed review": 105,
+    "scheduled": 105,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 46,
-    "video produced": 46,
-    "passed review": 46,
-    "scheduled": 46,
+    "script ready": 45,
+    "video produced": 45,
+    "passed review": 45,
+    "scheduled": 45,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2157,17 +2156,17 @@
    }
   },
   "slots": {
-   "creative": 46,
    "doc-short": 37,
-   "short": 104,
+   "creative": 45,
+   "short": 105,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 46,
+   "creative: Ready to Publish": 45,
    "doc-short: Ready to Publish": 37,
    "documentary: Missing": 4,
    "documentary: Ready to Publish": 11,
-   "short: Ready to Publish": 104
+   "short: Ready to Publish": 105
   },
   "short_scripts_in_stock": 132,
   "documentary_scripts_in_stock": 11,
@@ -2175,16 +2174,16 @@
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 38,
    "Extreme Nature": 32,
    "Human Body": 23,
+   "Wildlife and Animals": 37,
    "Strange Science Facts": 38,
    "Ocean and Deep Sea": 21,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,
    "Dinosaurs": 13,
-   "Scientific Mysteries": 4
+   "Scientific Mysteries": 5
   }
  },
  "batch": {
