@@ -1696,6 +1696,40 @@
    "sha256": "6f602c54f3fd2b869d16fe3c61a1612679dc6954798dc0c5e21c3b20ce6b9fb2",
    "title": "On a Basketball-Sized Earth, the Space Station Orbits Under a Centimetre Up"
   },
+  "c015-moth-hearing": {
+   "created": "2026-12-21T04:40:06Z",
+   "id": "c015-moth-hearing",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz). Dogs hear up to about 45 kHz (Heffner 1983) and cats up to about 85 kHz (Heffner and Heffner 1985).\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts",
+     "last_attempt": "2026-12-21T04:40:44Z",
+     "post_id": "4528299890647162",
+     "status": "published",
+     "updated": "2026-12-21T04:41:17Z",
+     "url": "https://www.facebook.com/reel/4528299890647162/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested 🤯\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Hearing #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-21T04:40:07Z",
+     "post_id": "18138327868706860",
+     "status": "published",
+     "updated": "2026-12-21T04:40:43Z",
+     "url": "https://www.instagram.com/reel/DhMpCg1iQZq/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-21T04:40:06Z",
+     "post_id": "ac-_hI5Gsc0",
+     "status": "published",
+     "updated": "2026-12-21T04:40:06Z",
+     "url": "https://youtu.be/ac-_hI5Gsc0"
+    }
+   },
+   "sha256": "e8fbc95ccf99fa7a421781e773bc9df0ed19cad473f4289b8bcac3764e1ca696",
+   "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
@@ -2104,39 +2138,39 @@
    "sha256": "d884dff928bb7acca90752f3ca0229c717eabcadc29ff27a495d5295c5337179",
    "title": "Frozen Kingdom | Documentary Teaser"
   },
-  "c015-moth-hearing": {
-   "created": "2026-12-21T04:40:06Z",
-   "id": "c015-moth-hearing",
+  "d08-1-moment-volcanoes-earth-on-fire": {
+   "created": "2026-12-21T05:55:06Z",
+   "id": "d08-1-moment-volcanoes-earth-on-fire",
    "platforms": {
     "facebook": {
      "attempts": 1,
-     "caption": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz). Dogs hear up to about 45 kHz (Heffner 1983) and cats up to about 85 kHz (Heffner and Heffner 1985).\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts",
-     "last_attempt": "2026-12-21T04:40:44Z",
-     "post_id": "4528299890647162",
-     "status": "published",
-     "updated": "2026-12-21T04:41:17Z",
-     "url": "https://www.facebook.com/reel/4528299890647162/"
+     "caption": "Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface\n\nSometimes an underwater volcano grows tall enough to break the surface. A scene from our documentary Earth on Fire.\n\n#Volcano #Iceland #Volcanoes\n\n🎬 Watch the full documentary “Earth on Fire” on YouTube:\n▶️ https://youtu.be/_w2cdi_HCnw\n\nPhotos via Pixabay & Wikimedia Commons: bellergy (Pixabay Content License); micegreens (Pixabay Content License); juwelfahim480 (Pixabay Content License); null, null null, null (CC BY 4.0); LisaRedfern (Pixabay Content License); lumosajans (Pixabay Content License); NVKEXPLORE (Pixabay Content License); NorthBoundDrones (Pixabay Content License); antonlukin (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License)",
+     "error": "permanent code 100/33: Unsupported get request. Object with ID '1931730564376627' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+     "last_attempt": "2026-12-21T05:55:47Z",
+     "post_id": "1931730564376627",
+     "status": "blocked",
+     "updated": "2026-12-21T05:56:02Z"
     },
     "instagram": {
      "attempts": 1,
-     "caption": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested 🤯\n\nMoir et al. (2013, Biology Letters) found the greater wax moth (Galleria mellonella) responds to frequencies up to 300 kHz, the highest frequency sensitivity recorded in any animal; 300 / 20 = 15 times the top of human hearing (about 20 kHz).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Hearing #ScienceExplained #ScienceFacts",
-     "last_attempt": "2026-12-21T04:40:07Z",
-     "post_id": "18138327868706860",
+     "caption": "Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface 🤯\n\nSometimes an underwater volcano grows tall enough to break the surface. A scene from our documentary Earth on Fire.\n\n🎬 Watch the full documentary “Earth on Fire” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Volcano #Iceland #Volcanoes #Lava #Eruption #ExtremeNature\n\nPhotos via Pixabay & Wikimedia Commons: bellergy (Pixabay Content License); micegreens (Pixabay Content License); juwelfahim480 (Pixabay Content License); null, null null, null (CC BY 4.0); LisaRedfern (Pixabay Content License); lumosajans (Pixabay Content License); NVKEXPLORE (Pixabay Content License); NorthBoundDrones (Pixabay Content License); antonlukin (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License)",
+     "last_attempt": "2026-12-21T05:55:07Z",
+     "post_id": "17926785072458600",
      "status": "published",
-     "updated": "2026-12-21T04:40:43Z",
-     "url": "https://www.instagram.com/reel/DhMpCg1iQZq/"
+     "updated": "2026-12-21T05:55:47Z",
+     "url": "https://www.instagram.com/reel/DhMxoP8KYz3/"
     },
     "youtube": {
      "attempts": 1,
-     "last_attempt": "2026-12-21T04:40:06Z",
-     "post_id": "ac-_hI5Gsc0",
+     "last_attempt": "2026-12-21T05:55:06Z",
+     "post_id": "x6V_sQZKQ_o",
      "status": "published",
-     "updated": "2026-12-21T04:40:06Z",
-     "url": "https://youtu.be/ac-_hI5Gsc0"
+     "updated": "2026-12-21T05:55:06Z",
+     "url": "https://youtu.be/x6V_sQZKQ_o"
     }
    },
-   "sha256": "e8fbc95ccf99fa7a421781e773bc9df0ed19cad473f4289b8bcac3764e1ca696",
-   "title": "A Moth Can Hear Higher Pitches Than Any Other Animal Tested"
+   "sha256": "2a121baa6b4fabf7ddd62df5d9a4bfc41c1bb2083a2b1f4005454ff82f544706",
+   "title": "Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface"
   }
  }
 }

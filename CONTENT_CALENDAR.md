@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-21T04:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-21T05:56Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 45 |
-| doc-short | Ready to Publish | 37 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 36 |
 | documentary | Missing | 4 |
 | documentary | Ready to Publish | 11 |
 | short | Ready to Publish | 105 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 105 | 105 | 105 | 105 | 0 | 0 | 0 | 0 |
 | creative | 45 | 45 | 45 | 45 | 0 | 0 | 0 | 0 |
 | documentary | 11 | 11 | 11 | 11 | 0 | 0 | 4 | 4 |
-| doc-short | 37 | 37 | 37 | 37 | 0 | 0 | 0 | 0 |
+| doc-short | 37 | 37 | 37 | 37 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 21 Dec | 08:55 | 05:55 | Doc Short | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 21 Dec | 08:55 | 05:55 | Doc Short | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface (moment) | Published | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 15:40 | 12:40 | Creative Short | Your Lungs Hide About 480 Million Tiny Air Sacs | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago (fact) | Ready to Publish | YouTube, Instagram, Facebook |
