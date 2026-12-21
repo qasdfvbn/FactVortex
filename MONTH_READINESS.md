@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-21T15:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-21T16:20Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,15 +20,13 @@
 | شورت | 106 | 106 | 106 | 106 | 0 | 0 | 0 |
 | شورت إبداعي | 44 | 44 | 44 | 44 | 0 | 0 | 0 |
 | وثائقي | 11 | 11 | 11 | 11 | 0 | 0 | 4 |
-| مقتطف وثائقي | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
-| **المجموع** | 197 | 197 | 197 | 197 | 0 | 0 | 4 |
+| مقتطف وثائقي | 34 | 34 | 34 | 34 | 0 | 0 | 0 |
+| **المجموع** | 195 | 195 | 195 | 195 | 0 | 0 | 4 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-2-teaser-volcanoes-earth-on-fire.tar (sha256 d00536451f) | — |
-| الاثنين 21/12 17:10 | 21/12 14:10 | مقتطف وثائقي | d08-2-fact-volcanoes-earth-on-fire | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-2-fact-volcanoes-earth-on-fire.tar (sha256 2f6f9fb4ce) | — |
 | الثلاثاء 22/12 03:40 | 22/12 00:40 | شورت | 040-frozen-frog | The Frog That Freezes Solid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/040-frozen-frog.tar (sha256 626e752bd1) | — |
 | الثلاثاء 22/12 05:40 | 22/12 02:40 | شورت | 041-axolotl-regeneration | Axolotls Can Regrow Body Parts | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/041-axolotl-regeneration.tar (sha256 aeaf417e62) | — |
 | الثلاثاء 22/12 07:40 | 22/12 04:40 | شورت إبداعي | c017-stubbed-toe | Why You Feel a Stubbed Toe Twice | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c017-stubbed-toe.tar (sha256 efbd12dfe4) | — |

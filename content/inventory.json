@@ -1,29 +1,7 @@
 {
- "generated": "2026-12-21T15:42Z",
+ "generated": "2026-12-21T16:20Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-21T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d08-2-teaser-volcanoes-earth-on-fire",
-   "title": "Earth on Fire | Documentary Teaser",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "doc": "08-volcanoes-earth-on-fire",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-21T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d08-2-fact-volcanoes-earth-on-fire",
-   "title": "Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "doc": "08-volcanoes-earth-on-fire",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-22T00:40:00Z",
    "kind": "short",
@@ -2133,10 +2111,10 @@
     "to prepare": 4
    },
    "doc-short": {
-    "script ready": 36,
-    "video produced": 36,
-    "passed review": 36,
-    "scheduled": 36,
+    "script ready": 34,
+    "video produced": 34,
+    "passed review": 34,
+    "scheduled": 34,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2144,14 +2122,14 @@
    }
   },
   "slots": {
-   "doc-short": 36,
    "short": 106,
    "creative": 44,
+   "doc-short": 34,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 44,
-   "doc-short: Ready to Publish": 36,
+   "doc-short: Ready to Publish": 34,
    "documentary: Missing": 4,
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 106
@@ -2162,9 +2140,9 @@
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 31,
    "Strange Science Facts": 38,
    "Human Body": 22,
+   "Extreme Nature": 29,
    "Ocean and Deep Sea": 21,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
@@ -2205,10 +2183,10 @@
   }
  },
  "resources": {
-  "shorts": 186,
+  "shorts": 184,
   "documentaries": 15,
-  "runner_hours": 70.9,
-  "artifact_gb": 11.6,
+  "runner_hours": 70.4,
+  "artifact_gb": 11.5,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
