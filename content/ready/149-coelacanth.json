@@ -1,0 +1,19 @@
+{
+ "id": "149-coelacanth",
+ "kind": "short",
+ "asset": "149-coelacanth.tar",
+ "sha256": "fc105ee6584a72be1ca5b4b0439cdab0f28d12538ecd8d87cd3f2a593472ad4f",
+ "bytes": 28825600,
+ "video_key": "a0100f09194ee47fe9e3",
+ "qc": "PASS",
+ "rendered": "2026-12-21T06:22:22Z",
+ "run": "50741350615",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
