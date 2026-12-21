@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-21T15:08Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-21T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **132**; Short slots without a script: **0**
+- Short scripts in stock: **131**; Short slots without a script: **0**
 - Documentary scripts in stock: **11**; documentary slots without a script: **4**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -31,13 +31,13 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Strange Science Facts: 38
-- Wildlife and Animals: 37
+- Wildlife and Animals: 36
 - Extreme Nature: 31
 - Space and Astronomy: 23
 - Human Body: 22
 - Ocean and Deep Sea: 21
 - Dinosaurs: 13
-- Scientific Mysteries: 6
+- Scientific Mysteries: 7
 - Animal Survival: 3
 - Extraordinary Scientific Discoveries: 3
 
@@ -56,7 +56,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 |---|---|---|---|---|---|---|
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 17:10 | 14:10 | Doc Short | Yellowstone's Last Giant Eruption Happened Around 630,000 Years Ago (fact) | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 21 Dec | 18:40 | 15:40 | Short | Elephants Can Hear With Their Feet | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 03:40 | 00:40 | Short | The Frog That Freezes Solid | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 05:40 | 02:40 | Short | Axolotls Can Regrow Body Parts | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 07:40 | 04:40 | Creative Short | Why You Feel a Stubbed Toe Twice | Ready to Publish | YouTube, Instagram, Facebook |
@@ -255,3 +254,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 20 Jan | 05:40 | 02:40 | Short | Why Fingers Wrinkle in Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 20 Jan | 07:40 | 04:40 | Short | The Tully Monster: An Animal Scientists Still Argue About | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 20 Jan | 15:40 | 12:40 | Short | Placebos Can Work Even When You Know | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 18:40 | 15:40 | Short | The Sun's Atmosphere Is Hotter Than Its Surface | Ready to Publish | YouTube, Instagram, Facebook |

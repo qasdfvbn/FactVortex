@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:08Z",
+ "generated": "2026-12-21T15:41Z",
  "days": 30,
  "items": [
   {
@@ -23,16 +23,6 @@
    "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-21T15:40:00Z",
-   "kind": "short",
-   "id": "034-elephant-ground-hearing",
-   "title": "Elephants Can Hear With Their Feet",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
   },
   {
    "at": "2026-12-22T00:40:00Z",
@@ -2098,6 +2088,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-20T15:40:00Z",
+   "kind": "short",
+   "id": "146-sun-corona",
+   "title": "The Sun's Atmosphere Is Hotter Than Its Surface",
+   "category": "Scientific Mysteries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2156,22 +2156,22 @@
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 106
   },
-  "short_scripts_in_stock": 132,
+  "short_scripts_in_stock": 131,
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Extreme Nature": 31,
-   "Wildlife and Animals": 37,
    "Strange Science Facts": 38,
    "Human Body": 22,
    "Ocean and Deep Sea": 21,
+   "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,
    "Dinosaurs": 13,
-   "Scientific Mysteries": 6
+   "Scientific Mysteries": 7
   }
  },
  "batch": {

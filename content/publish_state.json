@@ -2205,6 +2205,40 @@
    },
    "sha256": "2a121baa6b4fabf7ddd62df5d9a4bfc41c1bb2083a2b1f4005454ff82f544706",
    "title": "Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface"
+  },
+  "034-elephant-ground-hearing": {
+   "created": "2026-12-21T15:40:05Z",
+   "id": "034-elephant-ground-hearing",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Elephants Can Hear With Their Feet\n\nResearch by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nHad you heard this before? Which elephant fact should we cover next?\n\n#ElephantFacts #AnimalFacts #Nature\n\nPhotos via Pixabay & Wikimedia Commons: Paul Keller (CC BY 2.0); gavinllo (Pixabay Content License); Teshy (Pixabay Content License); md579 (Pixabay Content License); makabera (Pixabay Content License); Regina Hart (CC BY 2.0)",
+     "last_attempt": "2026-12-21T15:40:49Z",
+     "post_id": "1847178976527157",
+     "status": "published",
+     "updated": "2026-12-21T15:41:32Z",
+     "url": "https://www.facebook.com/reel/1847178976527157/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Elephants Can Hear With Their Feet 🤯\n\nResearch by Caitlin O'Connell and others shows elephants can detect low-frequency seismic vibrations through their feet and trunks.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#ElephantFacts #AnimalFacts #Nature #Wildlife #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Paul Keller (CC BY 2.0); gavinllo (Pixabay Content License); Teshy (Pixabay Content License); md579 (Pixabay Content License); makabera (Pixabay Content License); Regina Hart (CC BY 2.0)",
+     "last_attempt": "2026-12-21T15:40:06Z",
+     "post_id": "17993142657092129",
+     "status": "published",
+     "updated": "2026-12-21T15:40:48Z",
+     "url": "https://www.instagram.com/reel/DhN0kwvC8Nb/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-21T15:40:05Z",
+     "post_id": "TrwIHubQ6dI",
+     "status": "published",
+     "updated": "2026-12-21T15:40:05Z",
+     "url": "https://youtu.be/TrwIHubQ6dI"
+    }
+   },
+   "sha256": "4b8e4ff980a51b53e5e6eff0e18711947f70490a0f719516aed90d4838707b64",
+   "title": "Elephants Can Hear With Their Feet"
   }
  }
 }
