@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-21T00:01Z",
+ "generated": "2026-12-21T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-21T00:40:00Z",
-   "kind": "short",
-   "id": "032-goldfish-memory-myth",
-   "title": "Goldfish Don't Have 3-Second Memories",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-21T02:40:00Z",
    "kind": "short",
@@ -2111,6 +2101,16 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-20T00:40:00Z",
+   "kind": "short",
+   "id": "142-fast-radio-bursts",
+   "title": "Mysterious Flashes From Deep Space",
+   "category": "Scientific Mysteries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2169,14 +2169,14 @@
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 104
   },
-  "short_scripts_in_stock": 134,
+  "short_scripts_in_stock": 133,
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 39,
    "Space and Astronomy": 24,
+   "Wildlife and Animals": 38,
    "Extreme Nature": 32,
    "Human Body": 23,
    "Strange Science Facts": 38,
@@ -2184,7 +2184,7 @@
    "Animal Survival": 3,
    "Extraordinary Scientific Discoveries": 3,
    "Dinosaurs": 13,
-   "Scientific Mysteries": 2
+   "Scientific Mysteries": 3
   }
  },
  "batch": {

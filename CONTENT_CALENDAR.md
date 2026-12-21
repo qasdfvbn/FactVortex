@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-21T00:01Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-21T00:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **134**; Short slots without a script: **0**
+- Short scripts in stock: **133**; Short slots without a script: **0**
 - Documentary scripts in stock: **11**; documentary slots without a script: **4**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -30,7 +30,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 39
+- Wildlife and Animals: 38
 - Strange Science Facts: 38
 - Extreme Nature: 32
 - Space and Astronomy: 24
@@ -39,7 +39,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Dinosaurs: 13
 - Animal Survival: 3
 - Extraordinary Scientific Discoveries: 3
-- Scientific Mysteries: 2
+- Scientific Mysteries: 3
 
 ## Resources (free limits)
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 21 Dec | 03:40 | 00:40 | Short | Goldfish Don't Have 3-Second Memories | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 05:40 | 02:40 | Short | You're Moving 107,000 km/h Right Now | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 07:40 | 04:40 | Creative Short | A Moth Can Hear Higher Pitches Than Any Other Animal Tested | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 21 Dec | 08:55 | 05:55 | Doc Short | Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface (moment) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -256,3 +255,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 19 Jan | 15:40 | 12:40 | Short | Everest Isn't the Closest Point to Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 18:40 | 15:40 | Short | We Still Don't Fully Know Why Cats Purr | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Wed 20 Jan | 03:40 | 00:40 | Short | Mysterious Flashes From Deep Space | Ready to Publish | YouTube, Instagram, Facebook |
