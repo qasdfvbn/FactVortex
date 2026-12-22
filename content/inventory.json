@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-22T02:32Z",
+ "generated": "2026-12-22T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-22T02:40:00Z",
-   "kind": "short",
-   "id": "041-axolotl-regeneration",
-   "title": "Axolotls Can Regrow Body Parts",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-22T04:40:00Z",
    "kind": "creative",
@@ -2076,6 +2066,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-21T02:40:00Z",
+   "kind": "short",
+   "id": "148-velcro-burrs",
+   "title": "Velcro Was Inspired by a Dog Walk",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2122,9 +2122,9 @@
    }
   },
   "slots": {
-   "short": 106,
    "creative": 44,
    "doc-short": 34,
+   "short": 106,
    "documentary": 15
   },
   "status": {
@@ -2134,20 +2134,20 @@
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 106
   },
-  "short_scripts_in_stock": 130,
+  "short_scripts_in_stock": 129,
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 22,
+   "Human Body": 21,
    "Extreme Nature": 29,
    "Ocean and Deep Sea": 21,
    "Wildlife and Animals": 36,
    "Strange Science Facts": 37,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
-   "Extraordinary Scientific Discoveries": 4,
+   "Extraordinary Scientific Discoveries": 5,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
   }

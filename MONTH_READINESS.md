@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-22T02:32Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-22T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 22/12 05:40 | 22/12 02:40 | شورت | 041-axolotl-regeneration | Axolotls Can Regrow Body Parts | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/041-axolotl-regeneration.tar (sha256 aeaf417e62) | — |
 | الثلاثاء 22/12 07:40 | 22/12 04:40 | شورت إبداعي | c017-stubbed-toe | Why You Feel a Stubbed Toe Twice | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c017-stubbed-toe.tar (sha256 efbd12dfe4) | — |
 | الثلاثاء 22/12 11:10 | 22/12 08:10 | مقتطف وثائقي | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-3-teaser-volcanoes-earth-on-fire.tar (sha256 98f0a52705) | — |
 | الثلاثاء 22/12 15:40 | 22/12 12:40 | شورت إبداعي | c018-virus-scale | 700 Flu Viruses Could Line Up Across One Human Hair | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c018-virus-scale.tar (sha256 e4e18add8e) | — |
@@ -226,6 +225,7 @@
 | الأربعاء 20/01 15:40 | 20/01 12:40 | شورت | 145-open-label-placebo | Placebos Can Work Even When You Know | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/145-open-label-placebo.tar (sha256 d01dac105e) | — |
 | الأربعاء 20/01 18:40 | 20/01 15:40 | شورت | 146-sun-corona | The Sun's Atmosphere Is Hotter Than Its Surface | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/146-sun-corona.tar (sha256 e1f52bada6) | — |
 | الخميس 21/01 03:40 | 21/01 00:40 | شورت | 147-microwave-chocolate | The Microwave Oven Was Invented by Accident | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/147-microwave-chocolate.tar (sha256 224fe46138) | — |
+| الخميس 21/01 05:40 | 21/01 02:40 | شورت | 148-velcro-burrs | Velcro Was Inspired by a Dog Walk | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/148-velcro-burrs.tar (sha256 dbea980941) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -292,3 +292,4 @@
 | 2026-12-21 12:40 | c016-lung-surface | Your Lungs Hide About 480 Million Tiny Air Sacs | [رابط](https://youtu.be/bt1vbTCvcMQ) | [رابط](https://www.instagram.com/reel/DhNf98TS3So/) | [رابط](https://www.facebook.com/reel/1740310244429193/) |
 | 2026-12-21 15:40 | 034-elephant-ground-hearing | Elephants Can Hear With Their Feet | [رابط](https://youtu.be/TrwIHubQ6dI) | [رابط](https://www.instagram.com/reel/DhN0kwvC8Nb/) | [رابط](https://www.facebook.com/reel/1847178976527157/) |
 | 2026-12-22 00:40 | 040-frozen-frog | The Frog That Freezes Solid | [رابط](https://youtu.be/f_fEIrXpV-o) | [رابط](https://www.instagram.com/reel/DhOyXU5h8aN/) | [رابط](https://www.facebook.com/reel/1665496195591516/) |
+| 2026-12-22 02:40 | 041-axolotl-regeneration | Axolotls Can Regrow Body Parts | [رابط](https://youtu.be/PdjUNrLfl8I) | [رابط](https://www.instagram.com/reel/DhPAGVbN_1M/) | [رابط](https://www.facebook.com/reel/29861391550122990/) |

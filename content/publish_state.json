@@ -2273,6 +2273,40 @@
    },
    "sha256": "7c9fe2c99d6d6ccda49498f519460eb88294fa497c60ea1b392fbdf26aeba5eb",
    "title": "The Frog That Freezes Solid"
+  },
+  "041-axolotl-regeneration": {
+   "created": "2026-12-22T02:40:06Z",
+   "id": "041-axolotl-regeneration",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Axolotls Can Regrow Body Parts\n\nImagine losing an arm and growing it back.\n\nHad you heard this before? Which axolotls fact should we cover next?\n\n#Axolotls #Regrow #Body\n\nPhotos via Wikimedia Commons: ZeWrestler (CC BY 3.0); Vassil (CC0); Guilhem Vellut from Annecy, France (CC BY 2.0); user:salamander724 (Public domain); Dronebogus (CC BY 4.0); Gameraquai (CC0); Bildflut (CC0)",
+     "last_attempt": "2026-12-22T02:40:40Z",
+     "post_id": "29861391550122990",
+     "status": "published",
+     "updated": "2026-12-22T02:41:20Z",
+     "url": "https://www.facebook.com/reel/29861391550122990/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Axolotls Can Regrow Body Parts 🤯\n\nImagine losing an arm and growing it back.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Axolotls #Regrow #Body #Parts #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: ZeWrestler (CC BY 3.0); Vassil (CC0); Guilhem Vellut from Annecy, France (CC BY 2.0); user:salamander724 (Public domain); Dronebogus (CC BY 4.0); Gameraquai (CC0); Bildflut (CC0)",
+     "last_attempt": "2026-12-22T02:40:07Z",
+     "post_id": "18152707021603381",
+     "status": "published",
+     "updated": "2026-12-22T02:40:39Z",
+     "url": "https://www.instagram.com/reel/DhPAGVbN_1M/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-22T02:40:06Z",
+     "post_id": "PdjUNrLfl8I",
+     "status": "published",
+     "updated": "2026-12-22T02:40:06Z",
+     "url": "https://youtu.be/PdjUNrLfl8I"
+    }
+   },
+   "sha256": "3d258abe2824eecb1bdf6e8cf6edb1a499eb243e4fb4642067a37734cbfb6f56",
+   "title": "Axolotls Can Regrow Body Parts"
   }
  }
 }
