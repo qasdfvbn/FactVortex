@@ -1,0 +1,19 @@
+{
+ "id": "152-teflon-accident",
+ "kind": "short",
+ "asset": "152-teflon-accident.tar",
+ "sha256": "3b0c4670b81160421d8c2d94dce41e2e927a82d63d2698a77221264422f34ff0",
+ "bytes": 18544640,
+ "video_key": "21e4cf13093ec501a1c7",
+ "qc": "PASS",
+ "rendered": "2026-12-22T02:31:50Z",
+ "run": "50953360570",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
