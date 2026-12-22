@@ -1357,6 +1357,31 @@
    },
    "title": "Earth on Fire: The Power of Volcanoes"
   },
+  "10-coral-reefs-cities-under-the-sea": {
+   "created": "2026-12-22T20:11:38Z",
+   "id": "10-coral-reefs-cities-under-the-sea",
+   "platforms": {
+    "facebook": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "instagram": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-22T20:11:38Z",
+     "planned_release": "2026-12-23T00:10:00Z",
+     "post_id": "vwvXx7hFzYQ",
+     "public_at": "2026-12-22T20:11:38Z",
+     "status": "published",
+     "updated": "2026-12-22T20:11:38Z",
+     "url": "https://youtu.be/vwvXx7hFzYQ"
+    }
+   },
+   "title": "Cities Under the Sea: The Hidden Life of Coral Reefs"
+  },
   "c001-bat-echolocation": {
    "created": "2026-12-14T04:40:04Z",
    "id": "c001-bat-echolocation",
