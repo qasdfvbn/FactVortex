@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-22T08:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-22T10:53Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 107 | 107 | 107 | 107 | 0 | 0 | 0 |
 | شورت إبداعي | 43 | 43 | 43 | 43 | 0 | 0 | 0 |
 | وثائقي | 11 | 11 | 11 | 11 | 0 | 0 | 4 |
-| مقتطف وثائقي | 34 | 34 | 34 | 34 | 1 | 0 | 0 |
-| **المجموع** | 195 | 195 | 195 | 195 | 1 | 0 | 4 |
+| مقتطف وثائقي | 33 | 33 | 33 | 33 | 0 | 0 | 0 |
+| **المجموع** | 194 | 194 | 194 | 194 | 0 | 0 | 4 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 22/12 11:10 | 22/12 08:10 | مقتطف وثائقي | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1746002566877073/) [instagram](https://www.instagram.com/reel/DhPl3RfxJKn/) [youtube](https://youtu.be/LDKbfnFm3VU) |
 | الثلاثاء 22/12 15:40 | 22/12 12:40 | شورت إبداعي | c018-virus-scale | 700 Flu Viruses Could Line Up Across One Human Hair | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c018-virus-scale.tar (sha256 e4e18add8e) | — |
 | الثلاثاء 22/12 18:40 | 22/12 15:40 | شورت | 042-electric-eel | A Fish That Makes Its Own Electricity | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/042-electric-eel.tar (sha256 e157dc4347) | — |
 | الأربعاء 23/12 03:10 | 23/12 00:10 | وثائقي | 09-masters-of-disguise | Masters of Disguise: The Secret Art of Animal Camouflage | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/09-masters-of-disguise.tar (sha256 266a1fc897) | — |
