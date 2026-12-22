@@ -2239,6 +2239,40 @@
    },
    "sha256": "4b8e4ff980a51b53e5e6eff0e18711947f70490a0f719516aed90d4838707b64",
    "title": "Elephants Can Hear With Their Feet"
+  },
+  "040-frozen-frog": {
+   "created": "2026-12-22T00:40:04Z",
+   "id": "040-frozen-frog",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Frog That Freezes Solid\n\nDuring winter, a wood frog can survive with much of the water in its body frozen.\n\nHad you heard this before? Which frog fact should we cover next?\n\n#Frog #That #Freezes\n\nPhotos via Pixabay: adege (Pixabay Content License); u_ihuef93ase (Pixabay Content License); NickyPe (Pixabay Content License); Eaktas06 (Pixabay Content License); FishHuntFloridaOutdoors (Pixabay Content License); RoyBuri (Pixabay Content License); Gylfi (Pixabay Content License); 19168820 (Pixabay Content License)",
+     "last_attempt": "2026-12-22T00:40:41Z",
+     "post_id": "1665496195591516",
+     "status": "published",
+     "updated": "2026-12-22T00:41:11Z",
+     "url": "https://www.facebook.com/reel/1665496195591516/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Frog That Freezes Solid 🤯\n\nDuring winter, a wood frog can survive with much of the water in its body frozen.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Frog #That #Freezes #Solid #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: adege (Pixabay Content License); u_ihuef93ase (Pixabay Content License); NickyPe (Pixabay Content License); Eaktas06 (Pixabay Content License); FishHuntFloridaOutdoors (Pixabay Content License); RoyBuri (Pixabay Content License); Gylfi (Pixabay Content License); 19168820 (Pixabay Content License)",
+     "last_attempt": "2026-12-22T00:40:06Z",
+     "post_id": "18159679597552693",
+     "status": "published",
+     "updated": "2026-12-22T00:40:41Z",
+     "url": "https://www.instagram.com/reel/DhOyXU5h8aN/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-22T00:40:04Z",
+     "post_id": "f_fEIrXpV-o",
+     "status": "published",
+     "updated": "2026-12-22T00:40:04Z",
+     "url": "https://youtu.be/f_fEIrXpV-o"
+    }
+   },
+   "sha256": "7c9fe2c99d6d6ccda49498f519460eb88294fa497c60ea1b392fbdf26aeba5eb",
+   "title": "The Frog That Freezes Solid"
   }
  }
 }

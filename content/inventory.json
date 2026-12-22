@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-22T00:01Z",
+ "generated": "2026-12-22T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-22T00:40:00Z",
-   "kind": "short",
-   "id": "040-frozen-frog",
-   "title": "The Frog That Freezes Solid",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-22T02:40:00Z",
    "kind": "short",
@@ -2076,6 +2066,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-21T00:40:00Z",
+   "kind": "short",
+   "id": "147-microwave-chocolate",
+   "title": "The Microwave Oven Was Invented by Accident",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2134,20 +2134,20 @@
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 106
   },
-  "short_scripts_in_stock": 131,
+  "short_scripts_in_stock": 130,
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 38,
    "Human Body": 22,
    "Extreme Nature": 29,
    "Ocean and Deep Sea": 21,
    "Wildlife and Animals": 36,
+   "Strange Science Facts": 37,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
-   "Extraordinary Scientific Discoveries": 3,
+   "Extraordinary Scientific Discoveries": 4,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
   }
