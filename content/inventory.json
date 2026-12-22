@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-22T12:42Z",
+ "generated": "2026-12-22T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-22T15:40:00Z",
-   "kind": "short",
-   "id": "042-electric-eel",
-   "title": "A Fish That Makes Its Own Electricity",
-   "category": "Ocean and Deep Sea",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-23T00:10:00Z",
    "kind": "documentary",
@@ -2063,6 +2053,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-21T15:40:00Z",
+   "kind": "short",
+   "id": "151-super-glue",
+   "title": "Super Glue Was a Failed Invention",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2109,8 +2109,8 @@
    }
   },
   "slots": {
-   "short": 108,
    "documentary": 15,
+   "short": 108,
    "creative": 42,
    "doc-short": 33
   },
@@ -2121,20 +2121,20 @@
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 108
   },
-  "short_scripts_in_stock": 129,
+  "short_scripts_in_stock": 128,
   "documentary_scripts_in_stock": 11,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Ocean and Deep Sea": 21,
    "Wildlife and Animals": 36,
    "Strange Science Facts": 37,
    "Extreme Nature": 28,
+   "Ocean and Deep Sea": 20,
    "Human Body": 19,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
-   "Extraordinary Scientific Discoveries": 7,
+   "Extraordinary Scientific Discoveries": 8,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
   }

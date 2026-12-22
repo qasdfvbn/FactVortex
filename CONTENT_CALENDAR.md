@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-22T12:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-22T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **129**; Short slots without a script: **0**
+- Short scripts in stock: **128**; Short slots without a script: **0**
 - Documentary scripts in stock: **11**; documentary slots without a script: **4**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -34,10 +34,10 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 36
 - Extreme Nature: 28
 - Space and Astronomy: 23
-- Ocean and Deep Sea: 21
+- Ocean and Deep Sea: 20
 - Human Body: 19
 - Dinosaurs: 13
-- Extraordinary Scientific Discoveries: 7
+- Extraordinary Scientific Discoveries: 8
 - Scientific Mysteries: 7
 - Animal Survival: 3
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 22 Dec | 18:40 | 15:40 | Short | A Fish That Makes Its Own Electricity | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 03:10 | 00:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Ready to Publish | YouTube |
 | Wed 23 Dec | 03:40 | 00:40 | Short | The Truth About Chameleon Colors | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 05:40 | 02:40 | Short | The Bird That Mimics Machines | Ready to Publish | YouTube, Instagram, Facebook |
@@ -252,3 +251,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 21 Jan | 05:40 | 02:40 | Short | Velcro Was Inspired by a Dog Walk | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 07:40 | 04:40 | Short | A Fish Thought Extinct for 66 Million Years | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 15:40 | 12:40 | Short | A Nobel Prize Discovery Made With Sticky Tape | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 18:40 | 15:40 | Short | Super Glue Was a Failed Invention | Ready to Publish | YouTube, Instagram, Facebook |

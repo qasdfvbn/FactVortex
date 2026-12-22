@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-22T12:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-22T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 22/12 18:40 | 22/12 15:40 | شورت | 042-electric-eel | A Fish That Makes Its Own Electricity | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/042-electric-eel.tar (sha256 e157dc4347) | — |
 | الأربعاء 23/12 03:10 | 23/12 00:10 | وثائقي | 09-masters-of-disguise | Masters of Disguise: The Secret Art of Animal Camouflage | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/09-masters-of-disguise.tar (sha256 266a1fc897) | — |
 | الأربعاء 23/12 03:40 | 23/12 00:40 | شورت | 043-chameleon-color | The Truth About Chameleon Colors | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/043-chameleon-color.tar (sha256 7be16adf3a) | — |
 | الأربعاء 23/12 05:40 | 23/12 02:40 | شورت | 044-lyrebird-mimic | The Bird That Mimics Machines | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/044-lyrebird-mimic.tar (sha256 6766750509) | — |
@@ -225,6 +224,7 @@
 | الخميس 21/01 05:40 | 21/01 02:40 | شورت | 148-velcro-burrs | Velcro Was Inspired by a Dog Walk | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/148-velcro-burrs.tar (sha256 dbea980941) | — |
 | الخميس 21/01 07:40 | 21/01 04:40 | شورت | 149-coelacanth | A Fish Thought Extinct for 66 Million Years | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/149-coelacanth.tar (sha256 fc105ee658) | — |
 | الخميس 21/01 15:40 | 21/01 12:40 | شورت | 150-graphene-sticky-tape | A Nobel Prize Discovery Made With Sticky Tape | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/150-graphene-sticky-tape.tar (sha256 4c0a567fa6) | — |
+| الخميس 21/01 18:40 | 21/01 15:40 | شورت | 151-super-glue | Super Glue Was a Failed Invention | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/151-super-glue.tar (sha256 8832f85e00) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -295,3 +295,4 @@
 | 2026-12-22 04:40 | c017-stubbed-toe | Why You Feel a Stubbed Toe Twice | [رابط](https://youtu.be/kTaUyC14Q9A) | [رابط](https://www.instagram.com/reel/DhPN1J6IsE8/) | blocked |
 | 2026-12-22 08:10 | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | [رابط](https://youtu.be/LDKbfnFm3VU) | [رابط](https://www.instagram.com/reel/DhPl3RfxJKn/) | [رابط](https://www.facebook.com/reel/1746002566877073/) |
 | 2026-12-22 12:40 | c018-virus-scale | 700 Flu Viruses Could Line Up Across One Human Hair | [رابط](https://youtu.be/U_viquKIFDU) | [رابط](https://www.instagram.com/reel/DhQEwg_T93y/) | [رابط](https://www.facebook.com/reel/2524060127999645/) |
+| 2026-12-22 15:40 | 042-electric-eel | A Fish That Makes Its Own Electricity | [رابط](https://youtu.be/sNAsWLC_vhI) | [رابط](https://www.instagram.com/reel/DhQZXZIA7Cu/) | [رابط](https://www.facebook.com/reel/1495795902654208/) |
