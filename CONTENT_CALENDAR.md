@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-22T12:02Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-22T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 43 |
+| creative | Ready to Publish | 42 |
 | doc-short | Ready to Publish | 33 |
 | documentary | Missing | 4 |
 | documentary | Ready to Publish | 11 |
-| short | Ready to Publish | 107 |
+| short | Ready to Publish | 108 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 107 | 107 | 107 | 107 | 0 | 0 | 0 | 0 |
-| creative | 43 | 43 | 43 | 43 | 0 | 0 | 0 | 0 |
+| short | 108 | 108 | 108 | 108 | 0 | 0 | 0 | 0 |
+| creative | 42 | 42 | 42 | 42 | 0 | 0 | 0 | 0 |
 | documentary | 11 | 11 | 11 | 11 | 0 | 0 | 4 | 4 |
 | doc-short | 33 | 33 | 33 | 33 | 0 | 0 | 0 | 0 |
 
@@ -35,10 +35,10 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Extreme Nature: 28
 - Space and Astronomy: 23
 - Ocean and Deep Sea: 21
-- Human Body: 20
+- Human Body: 19
 - Dinosaurs: 13
+- Extraordinary Scientific Discoveries: 7
 - Scientific Mysteries: 7
-- Extraordinary Scientific Discoveries: 6
 - Animal Survival: 3
 
 ## Resources (free limits)
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 22 Dec | 15:40 | 12:40 | Creative Short | 700 Flu Viruses Could Line Up Across One Human Hair | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 18:40 | 15:40 | Short | A Fish That Makes Its Own Electricity | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 03:10 | 00:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Ready to Publish | YouTube |
 | Wed 23 Dec | 03:40 | 00:40 | Short | The Truth About Chameleon Colors | Ready to Publish | YouTube, Instagram, Facebook |
@@ -252,3 +251,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 21 Jan | 03:40 | 00:40 | Short | The Microwave Oven Was Invented by Accident | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 05:40 | 02:40 | Short | Velcro Was Inspired by a Dog Walk | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 07:40 | 04:40 | Short | A Fish Thought Extinct for 66 Million Years | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 15:40 | 12:40 | Short | A Nobel Prize Discovery Made With Sticky Tape | Ready to Publish | YouTube, Instagram, Facebook |

@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-22T12:02Z",
+ "generated": "2026-12-22T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-22T12:40:00Z",
-   "kind": "creative",
-   "id": "c018-virus-scale",
-   "title": "700 Flu Viruses Could Line Up Across One Human Hair",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "style": "scale",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-22T15:40:00Z",
    "kind": "short",
@@ -2064,25 +2053,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-21T12:40:00Z",
+   "kind": "short",
+   "id": "150-graphene-sticky-tape",
+   "title": "A Nobel Prize Discovery Made With Sticky Tape",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 107,
-    "video produced": 107,
-    "passed review": 107,
-    "scheduled": 107,
+    "script ready": 108,
+    "video produced": 108,
+    "passed review": 108,
+    "scheduled": 108,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 43,
-    "video produced": 43,
-    "passed review": 43,
-    "scheduled": 43,
+    "script ready": 42,
+    "video produced": 42,
+    "passed review": 42,
+    "scheduled": 42,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2110,17 +2109,17 @@
    }
   },
   "slots": {
-   "creative": 43,
-   "short": 107,
+   "short": 108,
    "documentary": 15,
+   "creative": 42,
    "doc-short": 33
   },
   "status": {
-   "creative: Ready to Publish": 43,
+   "creative: Ready to Publish": 42,
    "doc-short: Ready to Publish": 33,
    "documentary: Missing": 4,
    "documentary: Ready to Publish": 11,
-   "short: Ready to Publish": 107
+   "short: Ready to Publish": 108
   },
   "short_scripts_in_stock": 129,
   "documentary_scripts_in_stock": 11,
@@ -2128,14 +2127,14 @@
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 20,
    "Ocean and Deep Sea": 21,
    "Wildlife and Animals": 36,
    "Strange Science Facts": 37,
    "Extreme Nature": 28,
+   "Human Body": 19,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
-   "Extraordinary Scientific Discoveries": 6,
+   "Extraordinary Scientific Discoveries": 7,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
   }

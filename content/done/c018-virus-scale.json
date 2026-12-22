@@ -1,0 +1,88 @@
+{
+ "id": "c018-virus-scale",
+ "title": "700 Flu Viruses Could Line Up Across One Human Hair",
+ "thumbnail_text": [
+  "700 VIRUSES",
+  "ONE HAIR"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "700 flu viruses could line up across one human hair.",
+   "keyword": "700 ACROSS A HAIR",
+   "visual": {
+    "type": "scale",
+    "unit": "µm",
+    "items": [
+     {
+      "label": "Human hair",
+      "size": 70
+     },
+     {
+      "label": "Red blood cell",
+      "size": 7.5
+     },
+     {
+      "label": "E. coli bacterium",
+      "size": 2
+     },
+     {
+      "label": "Flu virus",
+      "size": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "text": "A human hair is about 70 micrometres thick.",
+   "keyword": "70 MICROMETRES",
+   "visual": {
+    "type": "number",
+    "value": 70,
+    "unit": "µm",
+    "label": "a human hair"
+   }
+  },
+  {
+   "text": "A red blood cell is about 7.5 micrometres wide, and a bacterium like E. coli about 2 micrometres long.",
+   "keyword": "CELLS AND BACTERIA"
+  },
+  {
+   "text": "But a flu virus is only about 100 nanometres, a tenth of a micrometre.",
+   "keyword": "100 NANOMETRES",
+   "visual": {
+    "type": "number",
+    "value": 100,
+    "unit": "nm",
+    "label": "a flu virus"
+   }
+  },
+  {
+   "text": "That's why nobody saw a virus until electron microscopes arrived in the 1930s. Follow for one strange fact a day.",
+   "keyword": "INVISIBLE"
+  }
+ ],
+ "description": "A human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E. coli is about 2 µm long. The electron microscope was built by Ernst Ruska in 1931 and viruses were first imaged in 1939.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "biology",
+  "viruses",
+  "microbiology",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "CDC, Influenza virus structure (about 80-120 nm)",
+  "Encyclopaedia Britannica, Electron microscope (Ruska, 1931)",
+  "Encyclopaedia Britannica, Red blood cell (about 7.5 µm)"
+ ],
+ "media": [
+  "microscope laboratory",
+  "human hair close up",
+  "red blood cells"
+ ],
+ "category": "Human Body",
+ "style": "scale",
+ "cta_variant": "series_body",
+ "published_at": "2026-12-22T12:41:08Z"
+}

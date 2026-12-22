@@ -2375,6 +2375,40 @@
    },
    "sha256": "50c36c8d5e50f2a67cea5e6624faaa35be266c60ff7cb6cb132cb3b5a7e29eb2",
    "title": "Earth on Fire | Documentary Teaser"
+  },
+  "c018-virus-scale": {
+   "created": "2026-12-22T12:40:04Z",
+   "id": "c018-virus-scale",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "700 Flu Viruses Could Line Up Across One Human Hair\n\nA human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E. coli is about 2 µm long.\n\nHad you heard this before? Which biology fact should we cover next?\n\n#Biology #Viruses #Microbiology",
+     "last_attempt": "2026-12-22T12:40:38Z",
+     "post_id": "2524060127999645",
+     "status": "published",
+     "updated": "2026-12-22T12:41:07Z",
+     "url": "https://www.facebook.com/reel/2524060127999645/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "700 Flu Viruses Could Line Up Across One Human Hair 🤯\n\nA human hair is about 70 micrometres (µm) thick, so 70 / 0.1 = 700 flu viruses of about 100 nanometres (0.1 µm; 80 to 120 nm) fit across it. Red blood cells are about 7.5 µm wide; E.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Biology #Viruses #Microbiology #ScienceExplained #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-22T12:40:05Z",
+     "post_id": "17971859652208293",
+     "status": "published",
+     "updated": "2026-12-22T12:40:36Z",
+     "url": "https://www.instagram.com/reel/DhQEwg_T93y/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-22T12:40:04Z",
+     "post_id": "U_viquKIFDU",
+     "status": "published",
+     "updated": "2026-12-22T12:40:04Z",
+     "url": "https://youtu.be/U_viquKIFDU"
+    }
+   },
+   "sha256": "7cb4ee538a11030df2a42b26fa689bdbf603c3d7b0e625356a53fa3626541cad",
+   "title": "700 Flu Viruses Could Line Up Across One Human Hair"
   }
  }
 }
