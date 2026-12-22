@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-22T07:28Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-22T08:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 107 | 107 | 107 | 107 | 0 | 0 | 0 |
 | شورت إبداعي | 43 | 43 | 43 | 43 | 0 | 0 | 0 |
 | وثائقي | 11 | 11 | 11 | 11 | 0 | 0 | 4 |
-| مقتطف وثائقي | 34 | 34 | 34 | 34 | 0 | 0 | 0 |
-| **المجموع** | 195 | 195 | 195 | 195 | 0 | 0 | 4 |
+| مقتطف وثائقي | 34 | 34 | 34 | 34 | 1 | 0 | 0 |
+| **المجموع** | 195 | 195 | 195 | 195 | 1 | 0 | 4 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 22/12 11:10 | 22/12 08:10 | مقتطف وثائقي | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-3-teaser-volcanoes-earth-on-fire.tar (sha256 98f0a52705) | — |
+| الثلاثاء 22/12 11:10 | 22/12 08:10 | مقتطف وثائقي | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1746002566877073/) [instagram](https://www.instagram.com/reel/DhPl3RfxJKn/) [youtube](https://youtu.be/LDKbfnFm3VU) |
 | الثلاثاء 22/12 15:40 | 22/12 12:40 | شورت إبداعي | c018-virus-scale | 700 Flu Viruses Could Line Up Across One Human Hair | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c018-virus-scale.tar (sha256 e4e18add8e) | — |
 | الثلاثاء 22/12 18:40 | 22/12 15:40 | شورت | 042-electric-eel | A Fish That Makes Its Own Electricity | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/042-electric-eel.tar (sha256 e157dc4347) | — |
 | الأربعاء 23/12 03:10 | 23/12 00:10 | وثائقي | 09-masters-of-disguise | Masters of Disguise: The Secret Art of Animal Camouflage | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/09-masters-of-disguise.tar (sha256 266a1fc897) | — |
@@ -294,3 +294,4 @@
 | 2026-12-22 00:40 | 040-frozen-frog | The Frog That Freezes Solid | [رابط](https://youtu.be/f_fEIrXpV-o) | [رابط](https://www.instagram.com/reel/DhOyXU5h8aN/) | [رابط](https://www.facebook.com/reel/1665496195591516/) |
 | 2026-12-22 02:40 | 041-axolotl-regeneration | Axolotls Can Regrow Body Parts | [رابط](https://youtu.be/PdjUNrLfl8I) | [رابط](https://www.instagram.com/reel/DhPAGVbN_1M/) | [رابط](https://www.facebook.com/reel/29861391550122990/) |
 | 2026-12-22 04:40 | c017-stubbed-toe | Why You Feel a Stubbed Toe Twice | [رابط](https://youtu.be/kTaUyC14Q9A) | [رابط](https://www.instagram.com/reel/DhPN1J6IsE8/) | blocked |
+| 2026-12-22 08:10 | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | [رابط](https://youtu.be/LDKbfnFm3VU) | [رابط](https://www.instagram.com/reel/DhPl3RfxJKn/) | [رابط](https://www.facebook.com/reel/1746002566877073/) |

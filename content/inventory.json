@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:28Z",
+ "generated": "2026-12-22T08:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d08-3-teaser-volcanoes-earth-on-fire",
    "title": "Earth on Fire | Documentary Teaser",
    "category": "Extreme Nature",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "08-volcanoes-earth-on-fire",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2114,7 +2114,7 @@
     "video produced": 34,
     "passed review": 34,
     "scheduled": 34,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2128,7 +2128,8 @@
   },
   "status": {
    "creative: Ready to Publish": 43,
-   "doc-short: Ready to Publish": 34,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 33,
    "documentary: Missing": 4,
    "documentary: Ready to Publish": 11,
    "short: Ready to Publish": 107

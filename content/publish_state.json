@@ -2341,6 +2341,40 @@
    },
    "sha256": "2a121baa6b4fabf7ddd62df5d9a4bfc41c1bb2083a2b1f4005454ff82f544706",
    "title": "Sometimes an Underwater Volcano Grows Tall Enough to Break the Surface"
+  },
+  "d08-3-teaser-volcanoes-earth-on-fire": {
+   "created": "2026-12-22T08:10:04Z",
+   "id": "d08-3-teaser-volcanoes-earth-on-fire",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Earth on Fire | Documentary Teaser\n\nRivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\n#Volcano #Lava #Earth\n\n🎬 Watch the full documentary “Earth on Fire” on YouTube:\n▶️ https://youtu.be/_w2cdi_HCnw\n\nPhotos via Pixabay: 31906497 (Pixabay Content License); Gylfi (Pixabay Content License); Rudimaes (Pixabay Content License); Creoagency (Pixabay Content License); BreakDownPictures (Pixabay Content License); inventomusical (Pixabay Content License); Alexas_Fotos (Pixabay Content License); tiburi (Pixabay Content License); InspiredImages (Pixabay Content License)",
+     "last_attempt": "2026-12-22T08:10:34Z",
+     "post_id": "1746002566877073",
+     "status": "published",
+     "updated": "2026-12-22T08:11:04Z",
+     "url": "https://www.facebook.com/reel/1746002566877073/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Earth on Fire | Documentary Teaser 🤯\n\nRivers of lava, explosions heard thousands of kilometres away, eruptions that changed the weather of the whole planet.\n\n🎬 Watch the full documentary “Earth on Fire” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Volcano #Lava #Earth #Hawaii #Volcanoes #Eruption\n\nPhotos via Pixabay: 31906497 (Pixabay Content License); Gylfi (Pixabay Content License); Rudimaes (Pixabay Content License); Creoagency (Pixabay Content License); BreakDownPictures (Pixabay Content License); inventomusical (Pixabay Content License); Alexas_Fotos (Pixabay Content License); tiburi (Pixabay Content License); InspiredImages (Pixabay Content License)",
+     "last_attempt": "2026-12-22T08:10:06Z",
+     "post_id": "17964060819012168",
+     "status": "published",
+     "updated": "2026-12-22T08:10:33Z",
+     "url": "https://www.instagram.com/reel/DhPl3RfxJKn/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-22T08:10:04Z",
+     "post_id": "LDKbfnFm3VU",
+     "status": "published",
+     "updated": "2026-12-22T08:10:04Z",
+     "url": "https://youtu.be/LDKbfnFm3VU"
+    }
+   },
+   "sha256": "50c36c8d5e50f2a67cea5e6624faaa35be266c60ff7cb6cb132cb3b5a7e29eb2",
+   "title": "Earth on Fire | Documentary Teaser"
   }
  }
 }
