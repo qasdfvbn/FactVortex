@@ -1,0 +1,82 @@
+{
+ "id": "c017-stubbed-toe",
+ "title": "Why You Feel a Stubbed Toe Twice",
+ "thumbnail_text": [
+  "TWO PAINS",
+  "ONE TOE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Stub your toe, and you feel 2 pains.",
+   "keyword": "TWO PAINS"
+  },
+  {
+   "text": "The sharp pain races along fast nerve fibres at up to about 30 metres a second.",
+   "keyword": "FAST FIBRES",
+   "visual": {
+    "type": "compare",
+    "unit": "m/s",
+    "items": [
+     {
+      "label": "Sharp pain fibres",
+      "value": 30
+     },
+     {
+      "label": "Dull ache fibres",
+      "value": 2
+     }
+    ]
+   }
+  },
+  {
+   "text": "But the dull, throbbing ache rides slower fibres at about 0.5 to 2 metres a second.",
+   "keyword": "SLOW FIBRES",
+   "visual": {
+    "type": "number",
+    "value": 2,
+    "unit": "m/s",
+    "label": "at most"
+   }
+  },
+  {
+   "text": "From toe to brain is about 1.5 metres, so the ache can arrive a second or more later.",
+   "keyword": "A SECOND LATER",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Toe hits the table",
+     "Sharp signal arrives",
+     "Slow ache follows",
+     "Brain feels both"
+    ]
+   }
+  },
+  {
+   "text": "That's why the first jolt is followed by a wave of slow pain. Follow for one strange fact a day.",
+   "keyword": "THE SECOND WAVE"
+  }
+ ],
+ "description": "Pain travels on two kinds of nerve fibres (Purves et al., Neuroscience; Encyclopaedia Britannica): thin myelinated A-delta fibres conduct at about 5 to 30 m/s and carry sharp first pain; unmyelinated C fibres conduct at about 0.5 to 2 m/s and carry the slower, dull second pain. Over about 1.5 m from toe to brain, a 1 m/s signal takes about 1.5 s.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "human body",
+  "brain",
+  "nerves",
+  "biology",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Purves D. et al., Neuroscience, Nociceptors (A-delta 5-30 m/s, C fibres 0.5-2 m/s), NCBI Bookshelf",
+  "Encyclopaedia Britannica, Pain (first and second pain)"
+ ],
+ "media": [
+  "bare feet",
+  "nerve cells",
+  "human brain"
+ ],
+ "category": "Human Body",
+ "style": "chalkboard",
+ "cta_variant": "comment",
+ "published_at": "2026-12-22T04:40:50Z"
+}

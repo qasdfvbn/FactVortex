@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-22T02:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-22T04:40Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 44 |
+| creative | Ready to Publish | 43 |
 | doc-short | Ready to Publish | 34 |
 | documentary | Missing | 4 |
 | documentary | Ready to Publish | 11 |
-| short | Ready to Publish | 106 |
+| short | Ready to Publish | 107 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 106 | 106 | 106 | 106 | 0 | 0 | 0 | 0 |
-| creative | 44 | 44 | 44 | 44 | 0 | 0 | 0 | 0 |
+| short | 107 | 107 | 107 | 107 | 0 | 0 | 0 | 0 |
+| creative | 43 | 43 | 43 | 43 | 0 | 0 | 0 | 0 |
 | documentary | 11 | 11 | 11 | 11 | 0 | 0 | 4 | 4 |
 | doc-short | 34 | 34 | 34 | 34 | 0 | 0 | 0 | 0 |
 
@@ -34,11 +34,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 36
 - Extreme Nature: 29
 - Space and Astronomy: 23
-- Human Body: 21
 - Ocean and Deep Sea: 21
+- Human Body: 20
 - Dinosaurs: 13
 - Scientific Mysteries: 7
-- Extraordinary Scientific Discoveries: 5
+- Extraordinary Scientific Discoveries: 6
 - Animal Survival: 3
 
 ## Resources (free limits)
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 22 Dec | 07:40 | 04:40 | Creative Short | Why You Feel a Stubbed Toe Twice | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 11:10 | 08:10 | Doc Short | Earth on Fire – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 15:40 | 12:40 | Creative Short | 700 Flu Viruses Could Line Up Across One Human Hair | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 22 Dec | 18:40 | 15:40 | Short | A Fish That Makes Its Own Electricity | Ready to Publish | YouTube, Instagram, Facebook |
@@ -253,3 +252,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 20 Jan | 18:40 | 15:40 | Short | The Sun's Atmosphere Is Hotter Than Its Surface | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 03:40 | 00:40 | Short | The Microwave Oven Was Invented by Accident | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 05:40 | 02:40 | Short | Velcro Was Inspired by a Dog Walk | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 07:40 | 04:40 | Short | A Fish Thought Extinct for 66 Million Years | Ready to Publish | YouTube, Instagram, Facebook |

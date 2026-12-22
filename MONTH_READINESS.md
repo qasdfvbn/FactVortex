@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-22T02:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-22T04:40Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 106 | 106 | 106 | 106 | 0 | 0 | 0 |
-| شورت إبداعي | 44 | 44 | 44 | 44 | 0 | 0 | 0 |
+| شورت | 107 | 107 | 107 | 107 | 0 | 0 | 0 |
+| شورت إبداعي | 43 | 43 | 43 | 43 | 0 | 0 | 0 |
 | وثائقي | 11 | 11 | 11 | 11 | 0 | 0 | 4 |
 | مقتطف وثائقي | 34 | 34 | 34 | 34 | 0 | 0 | 0 |
 | **المجموع** | 195 | 195 | 195 | 195 | 0 | 0 | 4 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 22/12 07:40 | 22/12 04:40 | شورت إبداعي | c017-stubbed-toe | Why You Feel a Stubbed Toe Twice | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c017-stubbed-toe.tar (sha256 efbd12dfe4) | — |
 | الثلاثاء 22/12 11:10 | 22/12 08:10 | مقتطف وثائقي | d08-3-teaser-volcanoes-earth-on-fire | Earth on Fire / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d08-3-teaser-volcanoes-earth-on-fire.tar (sha256 98f0a52705) | — |
 | الثلاثاء 22/12 15:40 | 22/12 12:40 | شورت إبداعي | c018-virus-scale | 700 Flu Viruses Could Line Up Across One Human Hair | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c018-virus-scale.tar (sha256 e4e18add8e) | — |
 | الثلاثاء 22/12 18:40 | 22/12 15:40 | شورت | 042-electric-eel | A Fish That Makes Its Own Electricity | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/042-electric-eel.tar (sha256 e157dc4347) | — |
@@ -226,6 +225,7 @@
 | الأربعاء 20/01 18:40 | 20/01 15:40 | شورت | 146-sun-corona | The Sun's Atmosphere Is Hotter Than Its Surface | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/146-sun-corona.tar (sha256 e1f52bada6) | — |
 | الخميس 21/01 03:40 | 21/01 00:40 | شورت | 147-microwave-chocolate | The Microwave Oven Was Invented by Accident | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/147-microwave-chocolate.tar (sha256 224fe46138) | — |
 | الخميس 21/01 05:40 | 21/01 02:40 | شورت | 148-velcro-burrs | Velcro Was Inspired by a Dog Walk | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/148-velcro-burrs.tar (sha256 dbea980941) | — |
+| الخميس 21/01 07:40 | 21/01 04:40 | شورت | 149-coelacanth | A Fish Thought Extinct for 66 Million Years | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/149-coelacanth.tar (sha256 fc105ee658) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -293,3 +293,4 @@
 | 2026-12-21 15:40 | 034-elephant-ground-hearing | Elephants Can Hear With Their Feet | [رابط](https://youtu.be/TrwIHubQ6dI) | [رابط](https://www.instagram.com/reel/DhN0kwvC8Nb/) | [رابط](https://www.facebook.com/reel/1847178976527157/) |
 | 2026-12-22 00:40 | 040-frozen-frog | The Frog That Freezes Solid | [رابط](https://youtu.be/f_fEIrXpV-o) | [رابط](https://www.instagram.com/reel/DhOyXU5h8aN/) | [رابط](https://www.facebook.com/reel/1665496195591516/) |
 | 2026-12-22 02:40 | 041-axolotl-regeneration | Axolotls Can Regrow Body Parts | [رابط](https://youtu.be/PdjUNrLfl8I) | [رابط](https://www.instagram.com/reel/DhPAGVbN_1M/) | [رابط](https://www.facebook.com/reel/29861391550122990/) |
+| 2026-12-22 04:40 | c017-stubbed-toe | Why You Feel a Stubbed Toe Twice | [رابط](https://youtu.be/kTaUyC14Q9A) | [رابط](https://www.instagram.com/reel/DhPN1J6IsE8/) | blocked |

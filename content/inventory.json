@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-22T02:42Z",
+ "generated": "2026-12-22T04:40Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-22T04:40:00Z",
-   "kind": "creative",
-   "id": "c017-stubbed-toe",
-   "title": "Why You Feel a Stubbed Toe Twice",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-22T08:10:00Z",
    "kind": "doc-short",
@@ -2076,25 +2065,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-21T04:40:00Z",
+   "kind": "short",
+   "id": "149-coelacanth",
+   "title": "A Fish Thought Extinct for 66 Million Years",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 106,
-    "video produced": 106,
-    "passed review": 106,
-    "scheduled": 106,
+    "script ready": 107,
+    "video produced": 107,
+    "passed review": 107,
+    "scheduled": 107,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 44,
-    "video produced": 44,
-    "passed review": 44,
-    "scheduled": 44,
+    "script ready": 43,
+    "video produced": 43,
+    "passed review": 43,
+    "scheduled": 43,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2122,17 +2121,17 @@
    }
   },
   "slots": {
-   "creative": 44,
    "doc-short": 34,
-   "short": 106,
+   "creative": 43,
+   "short": 107,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 44,
+   "creative: Ready to Publish": 43,
    "doc-short: Ready to Publish": 34,
    "documentary: Missing": 4,
    "documentary: Ready to Publish": 11,
-   "short: Ready to Publish": 106
+   "short: Ready to Publish": 107
   },
   "short_scripts_in_stock": 129,
   "documentary_scripts_in_stock": 11,
@@ -2140,14 +2139,14 @@
   "documentary_scripts_needed": 4,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 21,
    "Extreme Nature": 29,
+   "Human Body": 20,
    "Ocean and Deep Sea": 21,
    "Wildlife and Animals": 36,
    "Strange Science Facts": 37,
    "Space and Astronomy": 23,
    "Animal Survival": 3,
-   "Extraordinary Scientific Discoveries": 5,
+   "Extraordinary Scientific Discoveries": 6,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
   }
