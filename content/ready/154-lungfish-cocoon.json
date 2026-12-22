@@ -1,0 +1,19 @@
+{
+ "id": "154-lungfish-cocoon",
+ "kind": "short",
+ "asset": "154-lungfish-cocoon.tar",
+ "sha256": "0ca70fed021d128c03f6b64094c2d8ebf6f537bdc216a037146759ff8c758b44",
+ "bytes": 28026880,
+ "video_key": "bd7559de2525714a24ff",
+ "qc": "PASS",
+ "rendered": "2026-12-22T07:26:30Z",
+ "run": "50999117776",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
