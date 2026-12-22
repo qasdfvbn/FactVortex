@@ -1,0 +1,19 @@
+{
+ "id": "156-opossum-plays-dead",
+ "kind": "short",
+ "asset": "156-opossum-plays-dead.tar",
+ "sha256": "ccf2d294c155c56c61d0b7f1a5b7cabccb0576328125417a04a15967ce7c7efb",
+ "bytes": 27023360,
+ "video_key": "cf73c95e0dd455bcd6b7",
+ "qc": "PASS",
+ "rendered": "2026-12-22T19:44:13Z",
+ "run": "51151112458",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

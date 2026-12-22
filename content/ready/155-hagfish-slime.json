@@ -1,0 +1,19 @@
+{
+ "id": "155-hagfish-slime",
+ "kind": "short",
+ "asset": "155-hagfish-slime.tar",
+ "sha256": "8cb0660826cfe978132e81475693afb24a6745b5e815e9a0ead8cfab8a5d2808",
+ "bytes": 26531840,
+ "video_key": "6d14a8315affdfbc4a31",
+ "qc": "PASS",
+ "rendered": "2026-12-22T19:45:56Z",
+ "run": "51151112458",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
