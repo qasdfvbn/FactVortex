@@ -1,0 +1,94 @@
+{
+ "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
+ "title": "Some Hunters Team Up Across Species",
+ "thumbnail_text": [
+  "INVITATION",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "Some hunters team up across species.",
+   "keyword": "INVITATION"
+  },
+  {
+   "text": "In the Red Sea, groupers have been seen visiting giant moray eels and shaking their heads to invite them on a hunt.",
+   "keyword": ""
+  },
+  {
+   "text": "The eel slides into the cracks of the reef, while the grouper waits outside.",
+   "keyword": "TEAMWORK"
+  },
+  {
+   "text": "Fish that escape one hunter are caught by the other.",
+   "keyword": ""
+  },
+  {
+   "text": "Octopuses hunt with fish too.",
+   "keyword": "THE OCTOPUS LEADS"
+  },
+  {
+   "text": "In 2024, researchers filming in the Red Sea reported that goatfish seem to explore and find prey, while the octopus decides where the group goes, sometimes punching fish that do not help.",
+   "keyword": ""
+  },
+  {
+   "text": "Watch the full documentary on Fact Vortex.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Some hunters team up across species. A scene from our documentary Cities Under the Sea.\n\nIn 2024, researchers filming in the Red Sea reported that goatfish seem to explore and find prey, while the octopus decides where the group goes, sometimes punching fish that do not help.\n\n#CoralReef #CoralReefs #GreatBarrierReef #Ocean #Documentary #FactVortex #Shorts",
+ "tags": [
+  "coral reef",
+  "coral reefs",
+  "great barrier reef",
+  "ocean",
+  "marine life",
+  "clownfish",
+  "parrotfish",
+  "cleaner wrasse",
+  "reef shark",
+  "sea turtle",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Ocean Service and NOAA Coral Reef Conservation Program: coral reef facts, zooxanthellae, bleaching (oceanservice.noaa.gov, coralreef.noaa.gov)",
+  "NOAA (2024) NOAA confirms 4th global coral bleaching event (noaa.gov, 15 April 2024)",
+  "Great Barrier Reef Marine Park Authority: coral spawning, reef facts (gbrmpa.gov.au)",
+  "Smithsonian Ocean: corals, parrotfish, giant clams (ocean.si.edu)",
+  "Kohda et al. (2019) If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?, PLoS Biology 17",
+  "Bshary et al. (2006) Interspecific communicative and coordinated hunting between groupers and giant moray eels in the Red Sea, PLoS Biology 4"
+ ],
+ "media": [
+  "grouper",
+  "moray eel",
+  "grouper",
+  "giant moray",
+  "grouper hunting",
+  "moray eel reef",
+  "moray eel reef",
+  "moray eel",
+  "octopus hunting",
+  "octopus reef",
+  "octopus hunting",
+  "goatfish",
+  "grouper"
+ ],
+ "documentary": {
+  "id": "10-coral-reefs-cities-under-the-sea",
+  "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
+  "short_title": "Cities Under the Sea",
+  "youtube_id": "vwvXx7hFzYQ",
+  "url": "https://youtu.be/vwvXx7hFzYQ"
+ },
+ "doc_short": {
+  "kind": "moment",
+  "n": 1,
+  "chapters": [
+   5
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-23T06:10:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-23T06:11:15Z"
+}

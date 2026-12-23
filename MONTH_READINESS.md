@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-23T05:34Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-23T06:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 109 | 109 | 109 | 109 | 0 | 0 | 0 |
 | شورت إبداعي | 41 | 41 | 41 | 41 | 0 | 0 | 0 |
 | وثائقي | 10 | 10 | 10 | 10 | 0 | 0 | 5 |
-| مقتطف وثائقي | 33 | 33 | 33 | 33 | 0 | 0 | 0 |
-| **المجموع** | 193 | 193 | 193 | 193 | 0 | 0 | 5 |
+| مقتطف وثائقي | 33 | 33 | 33 | 33 | 1 | 0 | 0 |
+| **المجموع** | 193 | 193 | 193 | 193 | 1 | 0 | 5 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 23/12 09:10 | 23/12 06:10 | مقتطف وثائقي | d10-1-moment-coral-reefs-cities-under-the-sea | Some Hunters Team Up Across Species | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-1-moment-coral-reefs-cities-under-the-sea.tar (sha256 4b9679e9b6) | — |
+| الأربعاء 23/12 09:10 | 23/12 06:10 | مقتطف وثائقي | d10-1-moment-coral-reefs-cities-under-the-sea | Some Hunters Team Up Across Species | منشور | — | [facebook](https://www.facebook.com/reel/1022650337104647/) [instagram](https://www.instagram.com/reel/DhR87jaOifs/) [youtube](https://youtu.be/jH2Qd11AZ3o) |
 | الأربعاء 23/12 15:40 | 23/12 12:40 | شورت إبداعي | c020-record-hailstone | The Biggest Hailstone on Record Was 20 Centimetres Wide | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c020-record-hailstone.tar (sha256 3bc9e9bf90) | — |
 | الأربعاء 23/12 18:40 | 23/12 15:40 | شورت | 045-brain-energy | Your Brain Runs on 20 Watts | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/045-brain-energy.tar (sha256 150ede29c8) | — |
 | الأربعاء 23/12 21:10 | 23/12 18:10 | مقتطف وثائقي | d10-2-fact-coral-reefs-cities-under-the-sea | Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-2-fact-coral-reefs-cities-under-the-sea.tar (sha256 1d077c0c8e) | — |
@@ -300,3 +300,4 @@
 | 2026-12-23 00:40 | 043-chameleon-color | The Truth About Chameleon Colors | [رابط](https://youtu.be/swcp-OR_lKw) | [رابط](https://www.instagram.com/reel/DhRXKSTh59r/) | [رابط](https://www.facebook.com/reel/1183060907800092/) |
 | 2026-12-23 02:40 | 044-lyrebird-mimic | The Bird That Mimics Machines | [رابط](https://youtu.be/DZTmjOCDG9g) | [رابط](https://www.instagram.com/reel/DhRk5CwNfgx/) | [رابط](https://www.facebook.com/reel/1736516468091468/) |
 | 2026-12-23 04:40 | c019-lituya-bay-wave | A Wave in Alaska Reached 524 Metres Up a Mountain | [رابط](https://youtu.be/79ETu2b_5JA) | [رابط](https://www.instagram.com/reel/DhRyoMLB9bh/) | [رابط](https://www.facebook.com/reel/1702194371440615/) |
+| 2026-12-23 06:10 | d10-1-moment-coral-reefs-cities-under-the-sea | Some Hunters Team Up Across Species | [رابط](https://youtu.be/jH2Qd11AZ3o) | [رابط](https://www.instagram.com/reel/DhR87jaOifs/) | [رابط](https://www.facebook.com/reel/1022650337104647/) |
