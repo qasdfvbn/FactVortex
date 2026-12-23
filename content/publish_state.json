@@ -2672,6 +2672,40 @@
    },
    "sha256": "ff78166b2876373285a693749910b66bdb3fd1a75d8ba91a8d4c5b93fb7cb36e",
    "title": "Some Hunters Team Up Across Species"
+  },
+  "d10-2-fact-coral-reefs-cities-under-the-sea": {
+   "created": "2026-12-23T18:10:05Z",
+   "id": "d10-2-fact-coral-reefs-cities-under-the-sea",
+   "media": "d10-2-fact-coral-reefs-cities-under-the-sea.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone\n\nPolyps take minerals from seawater to build hard skeletons of limestone. Here is what scientists found.\n\n#CoralReef #CoralReefs #GreatBarrierReef\n\n🎬 Watch the full documentary “Cities Under the Sea” on YouTube:\n▶️ https://youtu.be/vwvXx7hFzYQ\n\nPhotos via Pixabay: Jackdrafahl (Pixabay Content License); RomanDiesel (Pixabay Content License); waiguobox (Pixabay Content License); Hassas_Arts (Pixabay Content License); 바다버스정류장 (Pixabay Content License); scitech (Pixabay Content License)",
+     "last_attempt": "2026-12-23T18:10:46Z",
+     "post_id": "1746824067058879",
+     "status": "published",
+     "updated": "2026-12-23T18:11:20Z",
+     "url": "https://www.facebook.com/reel/1746824067058879/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone 🤯\n\nPolyps take minerals from seawater to build hard skeletons of limestone. Here is what scientists found.\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#CoralReef #CoralReefs #GreatBarrierReef #Ocean #MarineLife #Clownfish\n\nPhotos via Pixabay: Jackdrafahl (Pixabay Content License); RomanDiesel (Pixabay Content License); waiguobox (Pixabay Content License); Hassas_Arts (Pixabay Content License); 바다버스정류장 (Pixabay Content License); scitech (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-23T18:10:07Z",
+     "status": "failed",
+     "updated": "2026-12-23T18:10:45Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-23T18:10:05Z",
+     "post_id": "XvDRaaG-Iuw",
+     "status": "published",
+     "updated": "2026-12-23T18:10:05Z",
+     "url": "https://youtu.be/XvDRaaG-Iuw"
+    }
+   },
+   "sha256": "a6e3f6dd047edf0dbab3414bf727bd57e66a6f8ccd34ba39b87062d942128fa1",
+   "title": "Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone"
   }
  }
 }
