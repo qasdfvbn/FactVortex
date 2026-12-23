@@ -1,0 +1,19 @@
+{
+ "id": "161-andromeda-collision",
+ "kind": "short",
+ "asset": "161-andromeda-collision.tar",
+ "sha256": "dbfa1a1d5af7b9a8dfddef93fe7229eff177959b79be691dc86754e0601b5cbf",
+ "bytes": 11345920,
+ "video_key": "fc3fdd72bbce6e238e07",
+ "qc": "PASS",
+ "rendered": "2026-12-23T17:28:18Z",
+ "run": "51392927050",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 3,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
