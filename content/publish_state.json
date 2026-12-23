@@ -2095,6 +2095,40 @@
    "sha256": "265b9d88f6bb3283d0d2f79a9a8e8c63ebd4ce57303b3f4ef55e97d59dea07ba",
    "title": "A Wave in Alaska Reached 524 Metres Up a Mountain"
   },
+  "c020-record-hailstone": {
+   "created": "2026-12-23T12:40:04Z",
+   "id": "c020-record-hailstone",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Biggest Hailstone on Record Was 20 Centimetres Wide\n\nNOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100 mph (160 km/h) or more.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Hail #Storms\n\nPhotos via Pixabay & Wikimedia Commons: adege (Pixabay Content License); TuJardínDesdeCero (Pixabay Content License); Oleh_1977 (Pixabay Content License); 5598375 (Pixabay Content License); Rubbish computer (CC0); Missvain (CC BY 4.0); Dragonfot (Pixabay Content License); Stek59 (Pixabay Content License)",
+     "last_attempt": "2026-12-23T12:40:48Z",
+     "post_id": "2001684904527208",
+     "status": "published",
+     "updated": "2026-12-23T12:41:15Z",
+     "url": "https://www.facebook.com/reel/2001684904527208/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Biggest Hailstone on Record Was 20 Centimetres Wide 🤯\n\nNOAA: the US record hailstone fell in Vivian, South Dakota, on 23 July 2010: 8 inches (20 cm) in diameter and 1.94 lb (0.88 kg). Hail grows in layers as updrafts carry it through supercooled water; NOAA SciJinks notes large hail needs updrafts of about 100…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Hail #Storms #NaturalPhenomena #ScienceExplained #ScienceFacts\n\nPhotos via Pixabay & Wikimedia Commons: adege (Pixabay Content License); TuJardínDesdeCero (Pixabay Content License); Oleh_1977 (Pixabay Content License); 5598375 (Pixabay Content License); Rubbish computer (CC0); Missvain (CC BY 4.0); Dragonfot (Pixabay Content License); Stek59 (Pixabay Content License)",
+     "last_attempt": "2026-12-23T12:40:05Z",
+     "post_id": "17877510366646562",
+     "status": "published",
+     "updated": "2026-12-23T12:40:48Z",
+     "url": "https://www.instagram.com/reel/DhSpjdYBTSZ/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-23T12:40:04Z",
+     "post_id": "Hyry_gO9fAQ",
+     "status": "published",
+     "updated": "2026-12-23T12:40:04Z",
+     "url": "https://youtu.be/Hyry_gO9fAQ"
+    }
+   },
+   "sha256": "22cc26d95eb4f3224f315ee7b3b20e804ede04b8a35a99acbdf1f3a65f2c5f4b",
+   "title": "The Biggest Hailstone on Record Was 20 Centimetres Wide"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

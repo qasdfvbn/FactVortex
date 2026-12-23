@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-23T11:48Z",
+ "generated": "2026-12-23T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-23T12:40:00Z",
-   "kind": "creative",
-   "id": "c020-record-hailstone",
-   "title": "The Biggest Hailstone on Record Was 20 Centimetres Wide",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "investigation",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-23T15:40:00Z",
    "kind": "short",
@@ -2049,25 +2038,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-22T12:40:00Z",
+   "kind": "short",
+   "id": "155-hagfish-slime",
+   "title": "When a Shark Bites a Hagfish, Its Mouth Fills With Slime",
+   "category": "Animal Survival",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 109,
-    "video produced": 109,
-    "passed review": 109,
-    "scheduled": 109,
+    "script ready": 110,
+    "video produced": 110,
+    "passed review": 110,
+    "scheduled": 110,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 41,
-    "video produced": 41,
-    "passed review": 41,
-    "scheduled": 41,
+    "script ready": 40,
+    "video produced": 40,
+    "passed review": 40,
+    "scheduled": 40,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2095,17 +2094,17 @@
    }
   },
   "slots": {
-   "creative": 41,
-   "short": 109,
+   "short": 110,
    "doc-short": 32,
+   "creative": 40,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 41,
+   "creative: Ready to Publish": 40,
    "doc-short: Ready to Publish": 32,
    "documentary: Missing": 5,
    "documentary: Ready to Publish": 10,
-   "short: Ready to Publish": 109
+   "short: Ready to Publish": 110
   },
   "short_scripts_in_stock": 126,
   "documentary_scripts_in_stock": 10,
@@ -2113,13 +2112,13 @@
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 27,
    "Human Body": 19,
    "Ocean and Deep Sea": 18,
    "Strange Science Facts": 35,
+   "Extreme Nature": 26,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
-   "Animal Survival": 5,
+   "Animal Survival": 6,
    "Extraordinary Scientific Discoveries": 9,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
