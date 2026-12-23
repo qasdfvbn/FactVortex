@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-23T19:22Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-23T22:59Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 110 | 110 | 110 | 110 | 0 | 0 | 0 |
 | شورت إبداعي | 40 | 40 | 40 | 40 | 0 | 0 | 0 |
 | وثائقي | 10 | 10 | 10 | 10 | 0 | 0 | 5 |
-| مقتطف وثائقي | 32 | 32 | 32 | 32 | 1 | 0 | 0 |
-| **المجموع** | 192 | 192 | 192 | 192 | 1 | 0 | 5 |
+| مقتطف وثائقي | 31 | 31 | 31 | 31 | 0 | 0 | 0 |
+| **المجموع** | 191 | 191 | 191 | 191 | 0 | 0 | 5 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 23/12 21:10 | 23/12 18:10 | مقتطف وثائقي | d10-2-fact-coral-reefs-cities-under-the-sea | Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone | منشور | ready-media/d10-2-fact-coral-reefs-cities-under-the-sea.tar (sha256 1d077c0c8e) | [facebook](https://www.facebook.com/reel/1746824067058879/) [youtube](https://youtu.be/XvDRaaG-Iuw) |
 | الخميس 24/12 03:40 | 24/12 00:40 | شورت | 046-bone-remodeling | Your Bones Are Constantly Rebuilding | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/046-bone-remodeling.tar (sha256 95bc039ff2) | — |
 | الخميس 24/12 05:40 | 24/12 02:40 | شورت | 047-eye-blind-spot | Why Your Brain Has a Blind Spot | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/047-eye-blind-spot.tar (sha256 1b9dd46884) | — |
 | الخميس 24/12 07:40 | 24/12 04:40 | شورت إبداعي | c021-coldest-air-vostok | Antarctica's Air Once Got Colder Than Dry Ice | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c021-coldest-air-vostok.tar (sha256 736e091abf) | — |
