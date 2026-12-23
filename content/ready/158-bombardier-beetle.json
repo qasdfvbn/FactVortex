@@ -1,0 +1,19 @@
+{
+ "id": "158-bombardier-beetle",
+ "kind": "short",
+ "asset": "158-bombardier-beetle.tar",
+ "sha256": "65b54d57ddb1d2b0a3c115ee32cf63f54dde2408c052be0a17f44a42dbcc605b",
+ "bytes": 20224000,
+ "video_key": "cc418227144653aaa00f",
+ "qc": "PASS",
+ "rendered": "2026-12-23T05:34:02Z",
+ "run": "51255259744",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

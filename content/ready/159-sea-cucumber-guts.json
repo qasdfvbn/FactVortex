@@ -1,0 +1,19 @@
+{
+ "id": "159-sea-cucumber-guts",
+ "kind": "short",
+ "asset": "159-sea-cucumber-guts.tar",
+ "sha256": "4c0fa997189375fc171b21a2369f433eb3d2c0983c0a872ff62aae23c67343fb",
+ "bytes": 27729920,
+ "video_key": "dccd50a22cf1f8b24d3a",
+ "qc": "PASS",
+ "rendered": "2026-12-23T05:26:22Z",
+ "run": "51255259744",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 9,
+  "video_shots": 9,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
