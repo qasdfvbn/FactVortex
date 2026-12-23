@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-23T06:12Z",
+ "generated": "2026-12-23T11:00Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-23T06:10:00Z",
-   "kind": "doc-short",
-   "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
-   "title": "Some Hunters Team Up Across Species",
-   "category": "Ocean and Deep Sea",
-   "status": "Published",
-   "doc": "10-coral-reefs-cities-under-the-sea",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-23T12:40:00Z",
    "kind": "creative",
@@ -2095,25 +2084,24 @@
     "to prepare": 5
    },
    "doc-short": {
-    "script ready": 33,
-    "video produced": 33,
-    "passed review": 33,
-    "scheduled": 33,
-    "published": 1,
+    "script ready": 32,
+    "video produced": 32,
+    "passed review": 32,
+    "scheduled": 32,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 33,
    "creative": 41,
    "short": 109,
+   "doc-short": 32,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 41,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 32,
    "documentary: Missing": 5,
    "documentary: Ready to Publish": 10,
@@ -2125,9 +2113,9 @@
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Ocean and Deep Sea": 19,
    "Extreme Nature": 27,
    "Human Body": 19,
+   "Ocean and Deep Sea": 18,
    "Strange Science Facts": 35,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
@@ -2168,9 +2156,9 @@
   }
  },
  "resources": {
-  "shorts": 183,
+  "shorts": 182,
   "documentaries": 15,
-  "runner_hours": 70.2,
+  "runner_hours": 70.0,
   "artifact_gb": 11.5,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
