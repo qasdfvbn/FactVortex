@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-23T02:42Z",
+ "generated": "2026-12-23T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-23T04:40:00Z",
-   "kind": "creative",
-   "id": "c019-lituya-bay-wave",
-   "title": "A Wave in Alaska Reached 524 Metres Up a Mountain",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "investigation",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-23T06:10:00Z",
    "kind": "doc-short",
@@ -2061,25 +2050,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-22T04:40:00Z",
+   "kind": "short",
+   "id": "154-lungfish-cocoon",
+   "title": "The Fish That Survives Years Without Water",
+   "category": "Animal Survival",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 108,
-    "video produced": 108,
-    "passed review": 108,
-    "scheduled": 108,
+    "script ready": 109,
+    "video produced": 109,
+    "passed review": 109,
+    "scheduled": 109,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 42,
-    "video produced": 42,
-    "passed review": 42,
-    "scheduled": 42,
+    "script ready": 41,
+    "video produced": 41,
+    "passed review": 41,
+    "scheduled": 41,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2107,17 +2106,17 @@
    }
   },
   "slots": {
-   "creative": 42,
    "doc-short": 33,
-   "short": 108,
+   "creative": 41,
+   "short": 109,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 42,
+   "creative: Ready to Publish": 41,
    "doc-short: Ready to Publish": 33,
    "documentary: Missing": 5,
    "documentary: Ready to Publish": 10,
-   "short: Ready to Publish": 108
+   "short: Ready to Publish": 109
   },
   "short_scripts_in_stock": 126,
   "documentary_scripts_in_stock": 10,
@@ -2125,13 +2124,13 @@
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 28,
    "Ocean and Deep Sea": 19,
+   "Extreme Nature": 27,
    "Human Body": 19,
    "Strange Science Facts": 35,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
-   "Animal Survival": 4,
+   "Animal Survival": 5,
    "Extraordinary Scientific Discoveries": 9,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7

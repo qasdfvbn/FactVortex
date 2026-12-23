@@ -1,0 +1,86 @@
+{
+ "id": "c019-lituya-bay-wave",
+ "title": "A Wave in Alaska Reached 524 Metres Up a Mountain",
+ "thumbnail_text": [
+  "524 METRE",
+  "WAVE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "In 1958, a wave in Alaska ran 524 metres up a mountain.",
+   "keyword": "524 METRES",
+   "visual": {
+    "type": "compare",
+    "unit": "m",
+    "items": [
+     {
+      "label": "Lituya Bay wave run-up",
+      "value": 524
+     },
+     {
+      "label": "Empire State Building",
+      "value": 443
+     },
+     {
+      "label": "Eiffel Tower",
+      "value": 330
+     }
+    ]
+   }
+  },
+  {
+   "text": "It happened in Lituya Bay, a narrow inlet on Alaska's coast.",
+   "keyword": "LITUYA BAY"
+  },
+  {
+   "text": "But this wasn't a normal tsunami. Here's what happened.",
+   "keyword": "A ROCKSLIDE",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "A magnitude 7.8 quake hits",
+     "A mountainside falls into the bay",
+     "Water surges across",
+     "It strips the forest 524 m up"
+    ]
+   }
+  },
+  {
+   "text": "The splash tore away trees all the way to 524 metres above the water.",
+   "keyword": "TREES STRIPPED",
+   "visual": {
+    "type": "number",
+    "value": 524,
+    "unit": "m",
+    "label": "highest run-up"
+   }
+  },
+  {
+   "text": "It is the highest wave run-up ever recorded. Follow for one strange fact a day.",
+   "keyword": "THE RECORD"
+  }
+ ],
+ "description": "USGS: on 9 July 1958 a magnitude 7.8 earthquake on the Fairweather fault triggered a rockslide into Lituya Bay, Alaska; the resulting wave ran up to 524 m (1,720 ft) on the opposite slope, stripping the forest, the highest wave run-up ever recorded. For comparison, the Empire State Building is 443 m to its tip and the Eiffel Tower about 330 m.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "natural phenomena",
+  "tsunami",
+  "geology",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "USGS, The 1958 Lituya Bay landslide and tsunami (run-up 1,720 ft / 524 m)",
+  "Alaska Earthquake Center, University of Alaska Fairbanks, Lituya Bay 1958"
+ ],
+ "media": [
+  "alaska fjord",
+  "mountain bay",
+  "tsunami wave"
+ ],
+ "category": "Extreme Nature",
+ "style": "investigation",
+ "cta_variant": "sounds_fake",
+ "published_at": "2026-12-23T04:41:14Z"
+}

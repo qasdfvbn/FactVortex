@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-23T02:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-23T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 108 | 108 | 108 | 108 | 0 | 0 | 0 |
-| شورت إبداعي | 42 | 42 | 42 | 42 | 0 | 0 | 0 |
+| شورت | 109 | 109 | 109 | 109 | 0 | 0 | 0 |
+| شورت إبداعي | 41 | 41 | 41 | 41 | 0 | 0 | 0 |
 | وثائقي | 10 | 10 | 10 | 10 | 0 | 0 | 5 |
 | مقتطف وثائقي | 33 | 33 | 33 | 33 | 0 | 0 | 0 |
 | **المجموع** | 193 | 193 | 193 | 193 | 0 | 0 | 5 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 23/12 07:40 | 23/12 04:40 | شورت إبداعي | c019-lituya-bay-wave | A Wave in Alaska Reached 524 Metres Up a Mountain | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c019-lituya-bay-wave.tar (sha256 ee042f084b) | — |
 | الأربعاء 23/12 09:10 | 23/12 06:10 | مقتطف وثائقي | d10-1-moment-coral-reefs-cities-under-the-sea | Some Hunters Team Up Across Species | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-1-moment-coral-reefs-cities-under-the-sea.tar (sha256 4b9679e9b6) | — |
 | الأربعاء 23/12 15:40 | 23/12 12:40 | شورت إبداعي | c020-record-hailstone | The Biggest Hailstone on Record Was 20 Centimetres Wide | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c020-record-hailstone.tar (sha256 3bc9e9bf90) | — |
 | الأربعاء 23/12 18:40 | 23/12 15:40 | شورت | 045-brain-energy | Your Brain Runs on 20 Watts | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/045-brain-energy.tar (sha256 150ede29c8) | — |
@@ -225,6 +224,7 @@
 | الخميس 21/01 23:10 | 21/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | الجمعة 22/01 03:40 | 22/01 00:40 | شورت | 152-teflon-accident | Your Non-Stick Pan Began as a Failed Experiment | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/152-teflon-accident.tar (sha256 3b0c4670b8) | — |
 | الجمعة 22/01 05:40 | 22/01 02:40 | شورت | 153-kangaroo-rat | Kangaroo Rats Can Live Without Drinking Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/153-kangaroo-rat.tar (sha256 b6d7fe1701) | — |
+| الجمعة 22/01 07:40 | 22/01 04:40 | شورت | 154-lungfish-cocoon | The Fish That Survives Years Without Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/154-lungfish-cocoon.tar (sha256 0ca70fed02) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -299,3 +299,4 @@
 | 2026-12-22 20:11 | 10-coral-reefs-cities-under-the-sea | Cities Under the Sea: The Hidden Life of Coral Reefs | [رابط](https://youtu.be/vwvXx7hFzYQ) | pending | pending |
 | 2026-12-23 00:40 | 043-chameleon-color | The Truth About Chameleon Colors | [رابط](https://youtu.be/swcp-OR_lKw) | [رابط](https://www.instagram.com/reel/DhRXKSTh59r/) | [رابط](https://www.facebook.com/reel/1183060907800092/) |
 | 2026-12-23 02:40 | 044-lyrebird-mimic | The Bird That Mimics Machines | [رابط](https://youtu.be/DZTmjOCDG9g) | [رابط](https://www.instagram.com/reel/DhRk5CwNfgx/) | [رابط](https://www.facebook.com/reel/1736516468091468/) |
+| 2026-12-23 04:40 | c019-lituya-bay-wave | A Wave in Alaska Reached 524 Metres Up a Mountain | [رابط](https://youtu.be/79ETu2b_5JA) | [رابط](https://www.instagram.com/reel/DhRyoMLB9bh/) | [رابط](https://www.facebook.com/reel/1702194371440615/) |

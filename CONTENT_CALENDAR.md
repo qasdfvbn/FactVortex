@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-23T02:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-23T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 42 |
+| creative | Ready to Publish | 41 |
 | doc-short | Ready to Publish | 33 |
 | documentary | Missing | 5 |
 | documentary | Ready to Publish | 10 |
-| short | Ready to Publish | 108 |
+| short | Ready to Publish | 109 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 108 | 108 | 108 | 108 | 0 | 0 | 0 | 0 |
-| creative | 42 | 42 | 42 | 42 | 0 | 0 | 0 | 0 |
+| short | 109 | 109 | 109 | 109 | 0 | 0 | 0 | 0 |
+| creative | 41 | 41 | 41 | 41 | 0 | 0 | 0 | 0 |
 | documentary | 10 | 10 | 10 | 10 | 0 | 0 | 5 | 5 |
 | doc-short | 33 | 33 | 33 | 33 | 0 | 0 | 0 | 0 |
 
@@ -32,14 +32,14 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 36
 - Strange Science Facts: 35
-- Extreme Nature: 28
+- Extreme Nature: 27
 - Space and Astronomy: 23
 - Ocean and Deep Sea: 19
 - Human Body: 19
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 9
 - Scientific Mysteries: 7
-- Animal Survival: 4
+- Animal Survival: 5
 
 ## Resources (free limits)
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 23 Dec | 07:40 | 04:40 | Creative Short | A Wave in Alaska Reached 524 Metres Up a Mountain | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 09:10 | 06:10 | Doc Short | Some Hunters Team Up Across Species (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 15:40 | 12:40 | Creative Short | The Biggest Hailstone on Record Was 20 Centimetres Wide | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 18:40 | 15:40 | Short | Your Brain Runs on 20 Watts | Ready to Publish | YouTube, Instagram, Facebook |
@@ -252,3 +251,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 21 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Fri 22 Jan | 03:40 | 00:40 | Short | Your Non-Stick Pan Began as a Failed Experiment | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 22 Jan | 05:40 | 02:40 | Short | Kangaroo Rats Can Live Without Drinking Water | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 07:40 | 04:40 | Short | The Fish That Survives Years Without Water | Ready to Publish | YouTube, Instagram, Facebook |
