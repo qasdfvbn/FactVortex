@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-23T12:42Z",
+ "generated": "2026-12-23T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-23T15:40:00Z",
-   "kind": "short",
-   "id": "045-brain-energy",
-   "title": "Your Brain Runs on 20 Watts",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-23T18:10:00Z",
    "kind": "doc-short",
@@ -2048,6 +2038,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-22T15:40:00Z",
+   "kind": "short",
+   "id": "156-opossum-plays-dead",
+   "title": "When an Opossum Plays Dead, It Isn't Choosing To",
+   "category": "Animal Survival",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2094,8 +2094,8 @@
    }
   },
   "slots": {
-   "short": 110,
    "doc-short": 32,
+   "short": 110,
    "creative": 40,
    "documentary": 15
   },
@@ -2106,19 +2106,19 @@
    "documentary: Ready to Publish": 10,
    "short: Ready to Publish": 110
   },
-  "short_scripts_in_stock": 126,
+  "short_scripts_in_stock": 125,
   "documentary_scripts_in_stock": 10,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 19,
    "Ocean and Deep Sea": 18,
    "Strange Science Facts": 35,
+   "Human Body": 18,
    "Extreme Nature": 26,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
-   "Animal Survival": 6,
+   "Animal Survival": 7,
    "Extraordinary Scientific Discoveries": 9,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7

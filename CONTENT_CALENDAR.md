@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-23T12:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-23T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **126**; Short slots without a script: **0**
+- Short scripts in stock: **125**; Short slots without a script: **0**
 - Documentary scripts in stock: **10**; documentary slots without a script: **5**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -34,12 +34,12 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Strange Science Facts: 35
 - Extreme Nature: 26
 - Space and Astronomy: 23
-- Human Body: 19
 - Ocean and Deep Sea: 18
+- Human Body: 18
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 9
+- Animal Survival: 7
 - Scientific Mysteries: 7
-- Animal Survival: 6
 
 ## Resources (free limits)
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 23 Dec | 18:40 | 15:40 | Short | Your Brain Runs on 20 Watts | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 21:10 | 18:10 | Doc Short | Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 03:40 | 00:40 | Short | Your Bones Are Constantly Rebuilding | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 05:40 | 02:40 | Short | Why Your Brain Has a Blind Spot | Ready to Publish | YouTube, Instagram, Facebook |
@@ -251,3 +250,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 22 Jan | 05:40 | 02:40 | Short | Kangaroo Rats Can Live Without Drinking Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 22 Jan | 07:40 | 04:40 | Short | The Fish That Survives Years Without Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 22 Jan | 15:40 | 12:40 | Short | When a Shark Bites a Hagfish, Its Mouth Fills With Slime | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 18:40 | 15:40 | Short | When an Opossum Plays Dead, It Isn't Choosing To | Ready to Publish | YouTube, Instagram, Facebook |

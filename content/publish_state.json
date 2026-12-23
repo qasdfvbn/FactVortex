@@ -1325,6 +1325,40 @@
    "sha256": "c5af6e5f0ca4920b9af28a741cd6d73e894dbd67712b31d83f8d2a3ed0d3c58c",
    "title": "The Bird That Mimics Machines"
   },
+  "045-brain-energy": {
+   "created": "2026-12-23T15:40:05Z",
+   "id": "045-brain-energy",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Your Brain Runs on 20 Watts\n\nYour brain performs an incredible amount of work using roughly 20 watts of power.\n\nHad you heard this before? Which your fact should we cover next?\n\n#Your #Brain #Runs\n\nPhotos via Pixabay & Wikimedia Commons: u_ewmg9mu7q4 (Pixabay Content License); Lennart Rikk (CC0); Vassilis-Lappas (Pixabay Content License); Froud K, Wong A, Cederholm J, Klugmann M (CC BY 4.0); Sbrandner (Public domain); Achinraj (CC BY 4.0); BrainsRusDC (CC BY 4.0)",
+     "last_attempt": "2026-12-23T15:40:42Z",
+     "post_id": "1505993711633478",
+     "status": "published",
+     "updated": "2026-12-23T15:41:24Z",
+     "url": "https://www.facebook.com/reel/1505993711633478/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Your Brain Runs on 20 Watts 🤯\n\nYour brain performs an incredible amount of work using roughly 20 watts of power.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Your #Brain #Runs #Watts #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: u_ewmg9mu7q4 (Pixabay Content License); Lennart Rikk (CC0); Vassilis-Lappas (Pixabay Content License); Froud K, Wong A, Cederholm J, Klugmann M (CC BY 4.0); Sbrandner (Public domain); Achinraj (CC BY 4.0); BrainsRusDC (CC BY 4.0)",
+     "last_attempt": "2026-12-23T15:40:06Z",
+     "post_id": "17989252176120768",
+     "status": "published",
+     "updated": "2026-12-23T15:40:41Z",
+     "url": "https://www.instagram.com/reel/DhS-KOIB3EI/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-23T15:40:05Z",
+     "post_id": "9lc3Ln2CxSA",
+     "status": "published",
+     "updated": "2026-12-23T15:40:05Z",
+     "url": "https://youtu.be/9lc3Ln2CxSA"
+    }
+   },
+   "sha256": "fac2ecbc3a39851a821f8b8a2147a1762bf08f4d9554369e37a8d4aaf59be086",
+   "title": "Your Brain Runs on 20 Watts"
+  },
   "05-planets-real-footage": {
    "created": "2026-12-14T20:11:38Z",
    "id": "05-planets-real-footage",
