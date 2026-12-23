@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-23T01:49Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-23T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **127**; Short slots without a script: **0**
+- Short scripts in stock: **126**; Short slots without a script: **0**
 - Documentary scripts in stock: **10**; documentary slots without a script: **5**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -30,8 +30,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Strange Science Facts: 36
 - Wildlife and Animals: 36
+- Strange Science Facts: 35
 - Extreme Nature: 28
 - Space and Astronomy: 23
 - Ocean and Deep Sea: 19
@@ -39,7 +39,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 9
 - Scientific Mysteries: 7
-- Animal Survival: 3
+- Animal Survival: 4
 
 ## Resources (free limits)
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 23 Dec | 05:40 | 02:40 | Short | The Bird That Mimics Machines | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 07:40 | 04:40 | Creative Short | A Wave in Alaska Reached 524 Metres Up a Mountain | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 09:10 | 06:10 | Doc Short | Some Hunters Team Up Across Species (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 23 Dec | 15:40 | 12:40 | Creative Short | The Biggest Hailstone on Record Was 20 Centimetres Wide | Ready to Publish | YouTube, Instagram, Facebook |
@@ -252,3 +251,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 21 Jan | 18:40 | 15:40 | Short | Super Glue Was a Failed Invention | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Fri 22 Jan | 03:40 | 00:40 | Short | Your Non-Stick Pan Began as a Failed Experiment | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 05:40 | 02:40 | Short | Kangaroo Rats Can Live Without Drinking Water | Ready to Publish | YouTube, Instagram, Facebook |

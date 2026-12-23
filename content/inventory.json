@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-23T01:49Z",
+ "generated": "2026-12-23T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-23T02:40:00Z",
-   "kind": "short",
-   "id": "044-lyrebird-mimic",
-   "title": "The Bird That Mimics Machines",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-23T04:40:00Z",
    "kind": "creative",
@@ -2061,6 +2051,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-22T02:40:00Z",
+   "kind": "short",
+   "id": "153-kangaroo-rat",
+   "title": "Kangaroo Rats Can Live Without Drinking Water",
+   "category": "Animal Survival",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2107,9 +2107,9 @@
    }
   },
   "slots": {
-   "short": 108,
    "creative": 42,
    "doc-short": 33,
+   "short": 108,
    "documentary": 15
   },
   "status": {
@@ -2119,19 +2119,19 @@
    "documentary: Ready to Publish": 10,
    "short: Ready to Publish": 108
   },
-  "short_scripts_in_stock": 127,
+  "short_scripts_in_stock": 126,
   "documentary_scripts_in_stock": 10,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 36,
    "Extreme Nature": 28,
    "Ocean and Deep Sea": 19,
    "Human Body": 19,
+   "Strange Science Facts": 35,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
-   "Animal Survival": 3,
+   "Animal Survival": 4,
    "Extraordinary Scientific Discoveries": 9,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7

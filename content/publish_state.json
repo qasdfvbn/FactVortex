@@ -1257,6 +1257,74 @@
    "sha256": "731cf891f6efa799c07318300764cacf1b624e663c147e1f1cb3854650db8053",
    "title": "A Fish That Makes Its Own Electricity"
   },
+  "043-chameleon-color": {
+   "created": "2026-12-23T00:40:05Z",
+   "id": "043-chameleon-color",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Truth About Chameleon Colors\n\nChameleons don't change color only to hide.\n\nHad you heard this before? Which truth fact should we cover next?\n\n#Truth #About #Chameleon\n\nPhotos via Pixabay & Wikimedia Commons: xBriantcx (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); Helmut Rec (CC BY 2.0); Engin_Akyurt (Pixabay Content License); Simonus18 (Pixabay Content License); isuruzampa (Pixabay Content License); RoyBuri (Pixabay Content License)",
+     "last_attempt": "2026-12-23T00:40:41Z",
+     "post_id": "1183060907800092",
+     "status": "published",
+     "updated": "2026-12-23T00:41:10Z",
+     "url": "https://www.facebook.com/reel/1183060907800092/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Truth About Chameleon Colors 🤯\n\nChameleons don't change color only to hide.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Truth #About #Chameleon #Colors #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: xBriantcx (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); Helmut Rec (CC BY 2.0); Engin_Akyurt (Pixabay Content License); Simonus18 (Pixabay Content License); isuruzampa (Pixabay Content License); RoyBuri (Pixabay Content License)",
+     "last_attempt": "2026-12-23T00:40:06Z",
+     "post_id": "18025501100953337",
+     "status": "published",
+     "updated": "2026-12-23T00:40:40Z",
+     "url": "https://www.instagram.com/reel/DhRXKSTh59r/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-23T00:40:05Z",
+     "post_id": "swcp-OR_lKw",
+     "status": "published",
+     "updated": "2026-12-23T00:40:05Z",
+     "url": "https://youtu.be/swcp-OR_lKw"
+    }
+   },
+   "sha256": "8dd1adfc14bdd329e52eab3912d6f42705e8dfbbdda0226c9c584dff64cdb6dc",
+   "title": "The Truth About Chameleon Colors"
+  },
+  "044-lyrebird-mimic": {
+   "created": "2026-12-23T02:40:04Z",
+   "id": "044-lyrebird-mimic",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Bird That Mimics Machines\n\nThe superb lyrebird can imitate an astonishing variety of sounds.\n\nHad you heard this before? Which bird fact should we cover next?\n\n#Bird #That #Mimics\n\nPhotos via Pixabay & Wikimedia Commons: John Manger, CSIRO (CC BY 3.0); John Tann from Sydney, Australia (CC BY 2.0); TonyDias7 (Pixabay Content License); Rexness (CC BY 2.0); Nick_the_Photographer (Pixabay Content License); Vanadium Erbium (CC BY 4.0); Robert Kerton, CSIRO (CC BY 3.0)",
+     "last_attempt": "2026-12-23T02:40:39Z",
+     "post_id": "1736516468091468",
+     "status": "published",
+     "updated": "2026-12-23T02:41:09Z",
+     "url": "https://www.facebook.com/reel/1736516468091468/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Bird That Mimics Machines 🤯\n\nThe superb lyrebird can imitate an astonishing variety of sounds.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bird #That #Mimics #Machines #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: John Manger, CSIRO (CC BY 3.0); John Tann from Sydney, Australia (CC BY 2.0); TonyDias7 (Pixabay Content License); Rexness (CC BY 2.0); Nick_the_Photographer (Pixabay Content License); Vanadium Erbium (CC BY 4.0); Robert Kerton, CSIRO (CC BY 3.0)",
+     "last_attempt": "2026-12-23T02:40:05Z",
+     "post_id": "18119639723276193",
+     "status": "published",
+     "updated": "2026-12-23T02:40:38Z",
+     "url": "https://www.instagram.com/reel/DhRk5CwNfgx/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-23T02:40:04Z",
+     "post_id": "DZTmjOCDG9g",
+     "status": "published",
+     "updated": "2026-12-23T02:40:04Z",
+     "url": "https://youtu.be/DZTmjOCDG9g"
+    }
+   },
+   "sha256": "c5af6e5f0ca4920b9af28a741cd6d73e894dbd67712b31d83f8d2a3ed0d3c58c",
+   "title": "The Bird That Mimics Machines"
+  },
   "05-planets-real-footage": {
    "created": "2026-12-14T20:11:38Z",
    "id": "05-planets-real-footage",
@@ -2468,40 +2536,6 @@
    },
    "sha256": "50c36c8d5e50f2a67cea5e6624faaa35be266c60ff7cb6cb132cb3b5a7e29eb2",
    "title": "Earth on Fire | Documentary Teaser"
-  },
-  "043-chameleon-color": {
-   "created": "2026-12-23T00:40:05Z",
-   "id": "043-chameleon-color",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "The Truth About Chameleon Colors\n\nChameleons don't change color only to hide.\n\nHad you heard this before? Which truth fact should we cover next?\n\n#Truth #About #Chameleon\n\nPhotos via Pixabay & Wikimedia Commons: xBriantcx (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); Helmut Rec (CC BY 2.0); Engin_Akyurt (Pixabay Content License); Simonus18 (Pixabay Content License); isuruzampa (Pixabay Content License); RoyBuri (Pixabay Content License)",
-     "last_attempt": "2026-12-23T00:40:41Z",
-     "post_id": "1183060907800092",
-     "status": "published",
-     "updated": "2026-12-23T00:41:10Z",
-     "url": "https://www.facebook.com/reel/1183060907800092/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "The Truth About Chameleon Colors 🤯\n\nChameleons don't change color only to hide.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Truth #About #Chameleon #Colors #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: xBriantcx (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); Helmut Rec (CC BY 2.0); Engin_Akyurt (Pixabay Content License); Simonus18 (Pixabay Content License); isuruzampa (Pixabay Content License); RoyBuri (Pixabay Content License)",
-     "last_attempt": "2026-12-23T00:40:06Z",
-     "post_id": "18025501100953337",
-     "status": "published",
-     "updated": "2026-12-23T00:40:40Z",
-     "url": "https://www.instagram.com/reel/DhRXKSTh59r/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-23T00:40:05Z",
-     "post_id": "swcp-OR_lKw",
-     "status": "published",
-     "updated": "2026-12-23T00:40:05Z",
-     "url": "https://youtu.be/swcp-OR_lKw"
-    }
-   },
-   "sha256": "8dd1adfc14bdd329e52eab3912d6f42705e8dfbbdda0226c9c584dff64cdb6dc",
-   "title": "The Truth About Chameleon Colors"
   }
  }
 }

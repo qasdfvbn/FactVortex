@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-23T01:49Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-23T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 23/12 05:40 | 23/12 02:40 | شورت | 044-lyrebird-mimic | The Bird That Mimics Machines | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/044-lyrebird-mimic.tar (sha256 6766750509) | — |
 | الأربعاء 23/12 07:40 | 23/12 04:40 | شورت إبداعي | c019-lituya-bay-wave | A Wave in Alaska Reached 524 Metres Up a Mountain | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c019-lituya-bay-wave.tar (sha256 ee042f084b) | — |
 | الأربعاء 23/12 09:10 | 23/12 06:10 | مقتطف وثائقي | d10-1-moment-coral-reefs-cities-under-the-sea | Some Hunters Team Up Across Species | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-1-moment-coral-reefs-cities-under-the-sea.tar (sha256 4b9679e9b6) | — |
 | الأربعاء 23/12 15:40 | 23/12 12:40 | شورت إبداعي | c020-record-hailstone | The Biggest Hailstone on Record Was 20 Centimetres Wide | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c020-record-hailstone.tar (sha256 3bc9e9bf90) | — |
@@ -225,6 +224,7 @@
 | الخميس 21/01 18:40 | 21/01 15:40 | شورت | 151-super-glue | Super Glue Was a Failed Invention | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/151-super-glue.tar (sha256 8832f85e00) | — |
 | الخميس 21/01 23:10 | 21/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | الجمعة 22/01 03:40 | 22/01 00:40 | شورت | 152-teflon-accident | Your Non-Stick Pan Began as a Failed Experiment | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/152-teflon-accident.tar (sha256 3b0c4670b8) | — |
+| الجمعة 22/01 05:40 | 22/01 02:40 | شورت | 153-kangaroo-rat | Kangaroo Rats Can Live Without Drinking Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/153-kangaroo-rat.tar (sha256 b6d7fe1701) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -298,3 +298,4 @@
 | 2026-12-22 15:40 | 042-electric-eel | A Fish That Makes Its Own Electricity | [رابط](https://youtu.be/sNAsWLC_vhI) | [رابط](https://www.instagram.com/reel/DhQZXZIA7Cu/) | [رابط](https://www.facebook.com/reel/1495795902654208/) |
 | 2026-12-22 20:11 | 10-coral-reefs-cities-under-the-sea | Cities Under the Sea: The Hidden Life of Coral Reefs | [رابط](https://youtu.be/vwvXx7hFzYQ) | pending | pending |
 | 2026-12-23 00:40 | 043-chameleon-color | The Truth About Chameleon Colors | [رابط](https://youtu.be/swcp-OR_lKw) | [رابط](https://www.instagram.com/reel/DhRXKSTh59r/) | [رابط](https://www.facebook.com/reel/1183060907800092/) |
+| 2026-12-23 02:40 | 044-lyrebird-mimic | The Bird That Mimics Machines | [رابط](https://youtu.be/DZTmjOCDG9g) | [رابط](https://www.instagram.com/reel/DhRk5CwNfgx/) | [رابط](https://www.facebook.com/reel/1736516468091468/) |
