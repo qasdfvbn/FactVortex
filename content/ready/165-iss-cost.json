@@ -1,0 +1,19 @@
+{
+ "id": "165-iss-cost",
+ "kind": "short",
+ "asset": "165-iss-cost.tar",
+ "sha256": "53fac9c719f50c10141b5c815e0d0f4423f8c4fc1184a5a6ce30e20e0ce942de",
+ "bytes": 18882560,
+ "video_key": "f833f6cbe21fe16b0906",
+ "qc": "PASS",
+ "rendered": "2026-12-24T16:20:07Z",
+ "run": "51621889378",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 4,
+  "cover": "CHECK"
+ },
+ "artifact": true
+}

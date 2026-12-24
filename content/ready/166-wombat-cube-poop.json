@@ -1,0 +1,19 @@
+{
+ "id": "166-wombat-cube-poop",
+ "kind": "short",
+ "asset": "166-wombat-cube-poop.tar",
+ "sha256": "f6d0c8cb2e5be9a5da8a5249e50e78a8ab0385d66e3a3350b1b22b11dbc8a8d9",
+ "bytes": 33382400,
+ "video_key": "2cd08c9cbd350163c230",
+ "qc": "PASS",
+ "rendered": "2026-12-24T16:19:09Z",
+ "run": "51621889378",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 5,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
