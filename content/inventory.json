@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-24T02:42Z",
+ "generated": "2026-12-24T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-24T04:40:00Z",
-   "kind": "creative",
-   "id": "c021-coldest-air-vostok",
-   "title": "Antarctica's Air Once Got Colder Than Dry Ice",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "radar",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-24T11:25:00Z",
    "kind": "doc-short",
@@ -2037,25 +2026,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-23T04:40:00Z",
+   "kind": "short",
+   "id": "159-sea-cucumber-guts",
+   "title": "The Animal That Throws Out Its Insides",
+   "category": "Animal Survival",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 110,
-    "video produced": 110,
-    "passed review": 110,
-    "scheduled": 110,
+    "script ready": 111,
+    "video produced": 111,
+    "passed review": 111,
+    "scheduled": 111,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 40,
-    "video produced": 40,
-    "passed review": 40,
-    "scheduled": 40,
+    "script ready": 39,
+    "video produced": 39,
+    "passed review": 39,
+    "scheduled": 39,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2083,17 +2082,17 @@
    }
   },
   "slots": {
-   "creative": 40,
    "doc-short": 31,
-   "short": 110,
+   "creative": 39,
+   "short": 111,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 40,
+   "creative: Ready to Publish": 39,
    "doc-short: Ready to Publish": 31,
    "documentary: Missing": 5,
    "documentary: Ready to Publish": 10,
-   "short: Ready to Publish": 110
+   "short: Ready to Publish": 111
   },
   "short_scripts_in_stock": 123,
   "documentary_scripts_in_stock": 10,
@@ -2101,12 +2100,12 @@
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 26,
    "Ocean and Deep Sea": 17,
    "Strange Science Facts": 34,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
-   "Animal Survival": 9,
+   "Extreme Nature": 25,
+   "Animal Survival": 10,
    "Extraordinary Scientific Discoveries": 9,
    "Human Body": 17,
    "Dinosaurs": 13,

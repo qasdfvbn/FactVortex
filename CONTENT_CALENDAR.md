@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-24T02:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-24T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 40 |
+| creative | Ready to Publish | 39 |
 | doc-short | Ready to Publish | 31 |
 | documentary | Missing | 5 |
 | documentary | Ready to Publish | 10 |
-| short | Ready to Publish | 110 |
+| short | Ready to Publish | 111 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 110 | 110 | 110 | 110 | 0 | 0 | 0 | 0 |
-| creative | 40 | 40 | 40 | 40 | 0 | 0 | 0 | 0 |
+| short | 111 | 111 | 111 | 111 | 0 | 0 | 0 | 0 |
+| creative | 39 | 39 | 39 | 39 | 0 | 0 | 0 | 0 |
 | documentary | 10 | 10 | 10 | 10 | 0 | 0 | 5 | 5 |
 | doc-short | 31 | 31 | 31 | 31 | 0 | 0 | 0 | 0 |
 
@@ -32,12 +32,12 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 36
 - Strange Science Facts: 34
-- Extreme Nature: 26
+- Extreme Nature: 25
 - Space and Astronomy: 23
 - Ocean and Deep Sea: 17
 - Human Body: 17
 - Dinosaurs: 13
-- Animal Survival: 9
+- Animal Survival: 10
 - Extraordinary Scientific Discoveries: 9
 - Scientific Mysteries: 7
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 24 Dec | 07:40 | 04:40 | Creative Short | Antarctica's Air Once Got Colder Than Dry Ice | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 14:25 | 11:25 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 15:40 | 12:40 | Creative Short | Your Phone Finds You by Timing Signals From Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 18:40 | 15:40 | Short | Your DNA Is Surprisingly Long | Ready to Publish | YouTube, Instagram, Facebook |
@@ -250,3 +249,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 22 Jan | 18:40 | 15:40 | Short | When an Opossum Plays Dead, It Isn't Choosing To | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 03:40 | 00:40 | Short | The Lizard That Squirts Blood From Its Eyes | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 05:40 | 02:40 | Short | The Beetle That Fires Boiling Spray | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 07:40 | 04:40 | Short | The Animal That Throws Out Its Insides | Ready to Publish | YouTube, Instagram, Facebook |
