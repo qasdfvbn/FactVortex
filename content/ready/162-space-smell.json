@@ -1,0 +1,19 @@
+{
+ "id": "162-space-smell",
+ "kind": "short",
+ "asset": "162-space-smell.tar",
+ "sha256": "b4d07c43a85c466597f9811e9258e899cdb5e2d7fe704b6857c7cc9122121d70",
+ "bytes": 15288320,
+ "video_key": "3bfe4c02e7b469f496df",
+ "qc": "PASS",
+ "rendered": "2026-12-24T00:58:30Z",
+ "run": "51475938514",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 2,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
