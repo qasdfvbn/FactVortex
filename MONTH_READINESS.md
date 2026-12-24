@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-24T00:00Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-24T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 24/12 03:40 | 24/12 00:40 | شورت | 046-bone-remodeling | Your Bones Are Constantly Rebuilding | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/046-bone-remodeling.tar (sha256 95bc039ff2) | — |
 | الخميس 24/12 05:40 | 24/12 02:40 | شورت | 047-eye-blind-spot | Why Your Brain Has a Blind Spot | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/047-eye-blind-spot.tar (sha256 1b9dd46884) | — |
 | الخميس 24/12 07:40 | 24/12 04:40 | شورت إبداعي | c021-coldest-air-vostok | Antarctica's Air Once Got Colder Than Dry Ice | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c021-coldest-air-vostok.tar (sha256 736e091abf) | — |
 | الخميس 24/12 14:25 | 24/12 11:25 | مقتطف وثائقي | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-3-teaser-coral-reefs-cities-under-the-sea.tar (sha256 5e291d29c1) | — |
@@ -223,6 +222,7 @@
 | الجمعة 22/01 07:40 | 22/01 04:40 | شورت | 154-lungfish-cocoon | The Fish That Survives Years Without Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/154-lungfish-cocoon.tar (sha256 0ca70fed02) | — |
 | الجمعة 22/01 15:40 | 22/01 12:40 | شورت | 155-hagfish-slime | When a Shark Bites a Hagfish, Its Mouth Fills With Slime | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/155-hagfish-slime.tar (sha256 8cb0660826) | — |
 | الجمعة 22/01 18:40 | 22/01 15:40 | شورت | 156-opossum-plays-dead | When an Opossum Plays Dead, It Isn't Choosing To | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/156-opossum-plays-dead.tar (sha256 ccf2d294c1) | — |
+| السبت 23/01 03:40 | 23/01 00:40 | شورت | 157-horned-lizard-blood | The Lizard That Squirts Blood From Its Eyes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/157-horned-lizard-blood.tar (sha256 f0672b65c0) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -302,3 +302,4 @@
 | 2026-12-23 12:40 | c020-record-hailstone | The Biggest Hailstone on Record Was 20 Centimetres Wide | [رابط](https://youtu.be/Hyry_gO9fAQ) | [رابط](https://www.instagram.com/reel/DhSpjdYBTSZ/) | [رابط](https://www.facebook.com/reel/2001684904527208/) |
 | 2026-12-23 15:40 | 045-brain-energy | Your Brain Runs on 20 Watts | [رابط](https://youtu.be/9lc3Ln2CxSA) | [رابط](https://www.instagram.com/reel/DhS-KOIB3EI/) | [رابط](https://www.facebook.com/reel/1505993711633478/) |
 | 2026-12-23 18:10 | d10-2-fact-coral-reefs-cities-under-the-sea | Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone | [رابط](https://youtu.be/XvDRaaG-Iuw) | failed | [رابط](https://www.facebook.com/reel/1746824067058879/) |
+| 2026-12-24 00:40 | 046-bone-remodeling | Your Bones Are Constantly Rebuilding | [رابط](https://youtu.be/Pz1WrGWvucg) | [رابط](https://www.instagram.com/reel/DhT7865zlK1/) | [رابط](https://www.facebook.com/reel/1216661797449482/) |

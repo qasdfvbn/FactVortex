@@ -2706,6 +2706,40 @@
    },
    "sha256": "a6e3f6dd047edf0dbab3414bf727bd57e66a6f8ccd34ba39b87062d942128fa1",
    "title": "Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone"
+  },
+  "046-bone-remodeling": {
+   "created": "2026-12-24T00:40:04Z",
+   "id": "046-bone-remodeling",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Your Bones Are Constantly Rebuilding\n\nYour skeleton isn't a permanent structure.\n\nHad you heard this before? Which your fact should we cover next?\n\n#Your #Bones #Constantly\n\nPhotos via Pixabay & Wikimedia Commons: Chitotriosidase (CC BY 4.0); Mikael Häggström, M.D. Author info - Reu (CC0); olenailinska (Pixabay Content License); Maria Luisa Brandi (CC BY 4.0); blackmarketmusic (Pixabay Content License)",
+     "last_attempt": "2026-12-24T00:40:41Z",
+     "post_id": "1216661797449482",
+     "status": "published",
+     "updated": "2026-12-24T00:41:11Z",
+     "url": "https://www.facebook.com/reel/1216661797449482/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Your Bones Are Constantly Rebuilding 🤯\n\nYour skeleton isn't a permanent structure.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Your #Bones #Constantly #Rebuilding #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Chitotriosidase (CC BY 4.0); Mikael Häggström, M.D. Author info - Reu (CC0); olenailinska (Pixabay Content License); Maria Luisa Brandi (CC BY 4.0); blackmarketmusic (Pixabay Content License)",
+     "last_attempt": "2026-12-24T00:40:06Z",
+     "post_id": "18111544901369115",
+     "status": "published",
+     "updated": "2026-12-24T00:40:40Z",
+     "url": "https://www.instagram.com/reel/DhT7865zlK1/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-24T00:40:04Z",
+     "post_id": "Pz1WrGWvucg",
+     "status": "published",
+     "updated": "2026-12-24T00:40:04Z",
+     "url": "https://youtu.be/Pz1WrGWvucg"
+    }
+   },
+   "sha256": "7211f1f9044dc876c63b6e6e5ee3743b6349797790bc5956132cd9e9b2a46d7e",
+   "title": "Your Bones Are Constantly Rebuilding"
   }
  }
 }

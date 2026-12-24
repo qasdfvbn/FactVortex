@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-24T00:00Z",
+ "generated": "2026-12-24T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-24T00:40:00Z",
-   "kind": "short",
-   "id": "046-bone-remodeling",
-   "title": "Your Bones Are Constantly Rebuilding",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-24T02:40:00Z",
    "kind": "short",
@@ -2037,6 +2027,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-23T00:40:00Z",
+   "kind": "short",
+   "id": "157-horned-lizard-blood",
+   "title": "The Lizard That Squirts Blood From Its Eyes",
+   "category": "Animal Survival",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2095,19 +2095,19 @@
    "documentary: Ready to Publish": 10,
    "short: Ready to Publish": 110
   },
-  "short_scripts_in_stock": 125,
+  "short_scripts_in_stock": 124,
   "documentary_scripts_in_stock": 10,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 35,
    "Human Body": 18,
    "Extreme Nature": 26,
    "Ocean and Deep Sea": 17,
+   "Strange Science Facts": 34,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
-   "Animal Survival": 7,
+   "Animal Survival": 8,
    "Extraordinary Scientific Discoveries": 9,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7

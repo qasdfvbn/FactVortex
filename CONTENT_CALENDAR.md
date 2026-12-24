@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-24T00:00Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-24T00:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **125**; Short slots without a script: **0**
+- Short scripts in stock: **124**; Short slots without a script: **0**
 - Documentary scripts in stock: **10**; documentary slots without a script: **5**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -31,14 +31,14 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 36
-- Strange Science Facts: 35
+- Strange Science Facts: 34
 - Extreme Nature: 26
 - Space and Astronomy: 23
 - Human Body: 18
 - Ocean and Deep Sea: 17
 - Dinosaurs: 13
 - Extraordinary Scientific Discoveries: 9
-- Animal Survival: 7
+- Animal Survival: 8
 - Scientific Mysteries: 7
 
 ## Resources (free limits)
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 24 Dec | 03:40 | 00:40 | Short | Your Bones Are Constantly Rebuilding | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 05:40 | 02:40 | Short | Why Your Brain Has a Blind Spot | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 07:40 | 04:40 | Creative Short | Antarctica's Air Once Got Colder Than Dry Ice | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 14:25 | 11:25 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -250,3 +249,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 22 Jan | 07:40 | 04:40 | Short | The Fish That Survives Years Without Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 22 Jan | 15:40 | 12:40 | Short | When a Shark Bites a Hagfish, Its Mouth Fills With Slime | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 22 Jan | 18:40 | 15:40 | Short | When an Opossum Plays Dead, It Isn't Choosing To | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 03:40 | 00:40 | Short | The Lizard That Squirts Blood From Its Eyes | Ready to Publish | YouTube, Instagram, Facebook |
