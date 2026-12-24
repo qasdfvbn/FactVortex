@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-24T10:59Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-24T11:26Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 111 | 111 | 111 | 111 | 0 | 0 | 0 |
 | شورت إبداعي | 39 | 39 | 39 | 39 | 0 | 0 | 0 |
 | وثائقي | 10 | 10 | 10 | 10 | 0 | 0 | 5 |
-| مقتطف وثائقي | 31 | 31 | 31 | 31 | 0 | 0 | 0 |
-| **المجموع** | 191 | 191 | 191 | 191 | 0 | 0 | 5 |
+| مقتطف وثائقي | 31 | 31 | 31 | 31 | 1 | 0 | 0 |
+| **المجموع** | 191 | 191 | 191 | 191 | 1 | 0 | 5 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 24/12 14:25 | 24/12 11:25 | مقتطف وثائقي | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-3-teaser-coral-reefs-cities-under-the-sea.tar (sha256 5e291d29c1) | — |
+| الخميس 24/12 14:25 | 24/12 11:25 | مقتطف وثائقي | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/2703768396710423/) [instagram](https://www.instagram.com/reel/DhVFxMhM0RC/) [youtube](https://youtu.be/QVbtINJuPcg) |
 | الخميس 24/12 15:40 | 24/12 12:40 | شورت إبداعي | c022-how-gps-works | Your Phone Finds You by Timing Signals From Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c022-how-gps-works.tar (sha256 2f284a9904) | — |
 | الخميس 24/12 18:40 | 24/12 15:40 | شورت | 048-dna-length | Your DNA Is Surprisingly Long | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/048-dna-length.tar (sha256 044c62ce6b) | — |
 | الخميس 24/12 23:10 | 24/12 20:10 | وثائقي | 09-masters-of-disguise | Masters of Disguise: The Secret Art of Animal Camouflage | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/09-masters-of-disguise.tar (sha256 266a1fc897) | — |
@@ -305,3 +305,4 @@
 | 2026-12-24 00:40 | 046-bone-remodeling | Your Bones Are Constantly Rebuilding | [رابط](https://youtu.be/Pz1WrGWvucg) | [رابط](https://www.instagram.com/reel/DhT7865zlK1/) | [رابط](https://www.facebook.com/reel/1216661797449482/) |
 | 2026-12-24 02:40 | 047-eye-blind-spot | Why Your Brain Has a Blind Spot | [رابط](https://youtu.be/Z_TyTFPi2c0) | [رابط](https://www.instagram.com/reel/DhUJr8XJCIR/) | [رابط](https://www.facebook.com/reel/1221110450274040/) |
 | 2026-12-24 04:40 | c021-coldest-air-vostok | Antarctica's Air Once Got Colder Than Dry Ice | [رابط](https://youtu.be/Wd_nd06HbXE) | [رابط](https://www.instagram.com/reel/DhUXatKxc-r/) | [رابط](https://www.facebook.com/reel/1834279117680126/) |
+| 2026-12-24 11:25 | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | [رابط](https://youtu.be/QVbtINJuPcg) | [رابط](https://www.instagram.com/reel/DhVFxMhM0RC/) | [رابط](https://www.facebook.com/reel/2703768396710423/) |

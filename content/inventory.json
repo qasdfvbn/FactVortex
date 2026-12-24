@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:59Z",
+ "generated": "2026-12-24T11:26Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
    "title": "Cities Under the Sea | Documentary Teaser",
    "category": "Ocean and Deep Sea",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2075,7 +2075,7 @@
     "video produced": 31,
     "passed review": 31,
     "scheduled": 31,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2089,7 +2089,8 @@
   },
   "status": {
    "creative: Ready to Publish": 39,
-   "doc-short: Ready to Publish": 31,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 30,
    "documentary: Missing": 5,
    "documentary: Ready to Publish": 10,
    "short: Ready to Publish": 111

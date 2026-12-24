@@ -1,0 +1,100 @@
+{
+ "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
+ "title": "Cities Under the Sea | Documentary Teaser",
+ "thumbnail_text": [
+  "LESS THAN",
+  "1%"
+ ],
+ "beats": [
+  {
+   "text": "Coral reefs cover far less than one percent of the ocean floor.",
+   "keyword": "LESS THAN 1%"
+  },
+  {
+   "text": "Each coral is a colony of tiny animals called polyps.",
+   "keyword": "TINY POLYPS"
+  },
+  {
+   "text": "On a reef, survival often depends on teamwork.",
+   "keyword": "LIVING AMONG"
+  },
+  {
+   "text": "Some fish make their own light.",
+   "keyword": "LIVING FLASHLIGHTS"
+  },
+  {
+   "text": "Sea turtles glide between the corals.",
+   "keyword": "SPONGE EATERS"
+  },
+  {
+   "text": "In 2016 and 2017, back-to-back heatwaves bleached large parts of the Great Barrier Reef.",
+   "keyword": "4TH GLOBAL"
+  },
+  {
+   "text": "This is Cities Under the Sea.",
+   "keyword": "NOW ON FACT VORTEX"
+  },
+  {
+   "text": "Don't miss the full documentary on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "Coral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\nIn 2016 and 2017, back-to-back heatwaves bleached large parts of the Great Barrier Reef.\n\n#CoralReef #CoralReefs #Ocean #SeaTurtle #Documentary #FactVortex #Shorts",
+ "tags": [
+  "coral reef",
+  "coral reefs",
+  "ocean",
+  "sea turtle",
+  "great barrier reef",
+  "marine life",
+  "clownfish",
+  "parrotfish",
+  "cleaner wrasse",
+  "reef shark",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "NOAA Ocean Service and NOAA Coral Reef Conservation Program: coral reef facts, zooxanthellae, bleaching (oceanservice.noaa.gov, coralreef.noaa.gov)",
+  "NOAA (2024) NOAA confirms 4th global coral bleaching event (noaa.gov, 15 April 2024)",
+  "Great Barrier Reef Marine Park Authority: coral spawning, reef facts (gbrmpa.gov.au)",
+  "Smithsonian Ocean: corals, parrotfish, giant clams (ocean.si.edu)",
+  "Kohda et al. (2019) If a fish can pass the mark test, what are the implications for consciousness and self-awareness testing in animals?, PLoS Biology 17",
+  "Bshary et al. (2006) Interspecific communicative and coordinated hunting between groupers and giant moray eels in the Red Sea, PLoS Biology 4"
+ ],
+ "media": [
+  "coral reef",
+  "reef underwater",
+  "coral polyps night",
+  "coral tentacles",
+  "clownfish anemone",
+  "night reef fish",
+  "hawksbill turtle",
+  "coral reef aerial",
+  "Great Barrier Reef",
+  "coral reef",
+  "coral reef aerial"
+ ],
+ "documentary": {
+  "id": "10-coral-reefs-cities-under-the-sea",
+  "title": "Cities Under the Sea: The Hidden Life of Coral Reefs",
+  "short_title": "Cities Under the Sea",
+  "youtube_id": "vwvXx7hFzYQ",
+  "url": "https://youtu.be/vwvXx7hFzYQ"
+ },
+ "doc_short": {
+  "kind": "teaser",
+  "n": 3,
+  "chapters": [
+   1,
+   3,
+   6,
+   7,
+   8
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-24T11:25:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-24T11:26:09Z"
+}

@@ -2808,6 +2808,40 @@
    },
    "sha256": "a6e3f6dd047edf0dbab3414bf727bd57e66a6f8ccd34ba39b87062d942128fa1",
    "title": "Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone"
+  },
+  "d10-3-teaser-coral-reefs-cities-under-the-sea": {
+   "created": "2026-12-24T11:25:05Z",
+   "id": "d10-3-teaser-coral-reefs-cities-under-the-sea",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Cities Under the Sea | Documentary Teaser\n\nCoral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\n#CoralReef #CoralReefs #Ocean\n\n🎬 Watch the full documentary “Cities Under the Sea” on YouTube:\n▶️ https://youtu.be/vwvXx7hFzYQ\n\nPhotos via Pixabay: Jackdrafahl (Pixabay Content License); Hassas_Arts (Pixabay Content License); waiguobox (Pixabay Content License); loilamtan (Pixabay Content License); BennySnuba (Pixabay Content License); Natures_Embrace (Pixabay Content License); Razzak_100 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Engin_Akyurt (Pixabay Content License)",
+     "last_attempt": "2026-12-24T11:25:40Z",
+     "post_id": "2703768396710423",
+     "status": "published",
+     "updated": "2026-12-24T11:26:08Z",
+     "url": "https://www.facebook.com/reel/2703768396710423/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Cities Under the Sea | Documentary Teaser 🤯\n\nCoral reefs cover a tiny fraction of the ocean floor, yet they are home to about a quarter of all marine species.\n\n🎬 Watch the full documentary “Cities Under the Sea” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#CoralReef #CoralReefs #Ocean #SeaTurtle #GreatBarrierReef #MarineLife\n\nPhotos via Pixabay: Jackdrafahl (Pixabay Content License); Hassas_Arts (Pixabay Content License); waiguobox (Pixabay Content License); loilamtan (Pixabay Content License); BennySnuba (Pixabay Content License); Natures_Embrace (Pixabay Content License); Razzak_100 (Pixabay Content License); lainguyen1986 (Pixabay Content License); Engin_Akyurt (Pixabay Content License)",
+     "last_attempt": "2026-12-24T11:25:06Z",
+     "post_id": "18107869568039277",
+     "status": "published",
+     "updated": "2026-12-24T11:25:39Z",
+     "url": "https://www.instagram.com/reel/DhVFxMhM0RC/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-24T11:25:05Z",
+     "post_id": "QVbtINJuPcg",
+     "status": "published",
+     "updated": "2026-12-24T11:25:05Z",
+     "url": "https://youtu.be/QVbtINJuPcg"
+    }
+   },
+   "sha256": "63a8beb860bd646fac570a85fdc6819ab694a1ea5611503c3f6c31002cd1c630",
+   "title": "Cities Under the Sea | Documentary Teaser"
   }
  }
 }
