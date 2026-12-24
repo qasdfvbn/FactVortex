@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-24T02:00Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-24T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 24/12 05:40 | 24/12 02:40 | شورت | 047-eye-blind-spot | Why Your Brain Has a Blind Spot | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/047-eye-blind-spot.tar (sha256 1b9dd46884) | — |
 | الخميس 24/12 07:40 | 24/12 04:40 | شورت إبداعي | c021-coldest-air-vostok | Antarctica's Air Once Got Colder Than Dry Ice | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c021-coldest-air-vostok.tar (sha256 736e091abf) | — |
 | الخميس 24/12 14:25 | 24/12 11:25 | مقتطف وثائقي | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d10-3-teaser-coral-reefs-cities-under-the-sea.tar (sha256 5e291d29c1) | — |
 | الخميس 24/12 15:40 | 24/12 12:40 | شورت إبداعي | c022-how-gps-works | Your Phone Finds You by Timing Signals From Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c022-how-gps-works.tar (sha256 2f284a9904) | — |
@@ -223,6 +222,7 @@
 | الجمعة 22/01 15:40 | 22/01 12:40 | شورت | 155-hagfish-slime | When a Shark Bites a Hagfish, Its Mouth Fills With Slime | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/155-hagfish-slime.tar (sha256 8cb0660826) | — |
 | الجمعة 22/01 18:40 | 22/01 15:40 | شورت | 156-opossum-plays-dead | When an Opossum Plays Dead, It Isn't Choosing To | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/156-opossum-plays-dead.tar (sha256 ccf2d294c1) | — |
 | السبت 23/01 03:40 | 23/01 00:40 | شورت | 157-horned-lizard-blood | The Lizard That Squirts Blood From Its Eyes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/157-horned-lizard-blood.tar (sha256 f0672b65c0) | — |
+| السبت 23/01 05:40 | 23/01 02:40 | شورت | 158-bombardier-beetle | The Beetle That Fires Boiling Spray | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/158-bombardier-beetle.tar (sha256 65b54d57dd) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -303,3 +303,4 @@
 | 2026-12-23 15:40 | 045-brain-energy | Your Brain Runs on 20 Watts | [رابط](https://youtu.be/9lc3Ln2CxSA) | [رابط](https://www.instagram.com/reel/DhS-KOIB3EI/) | [رابط](https://www.facebook.com/reel/1505993711633478/) |
 | 2026-12-23 18:10 | d10-2-fact-coral-reefs-cities-under-the-sea | Polyps Take Minerals From Seawater to Build Hard Skeletons of Limestone | [رابط](https://youtu.be/XvDRaaG-Iuw) | failed | [رابط](https://www.facebook.com/reel/1746824067058879/) |
 | 2026-12-24 00:40 | 046-bone-remodeling | Your Bones Are Constantly Rebuilding | [رابط](https://youtu.be/Pz1WrGWvucg) | [رابط](https://www.instagram.com/reel/DhT7865zlK1/) | [رابط](https://www.facebook.com/reel/1216661797449482/) |
+| 2026-12-24 02:40 | 047-eye-blind-spot | Why Your Brain Has a Blind Spot | [رابط](https://youtu.be/Z_TyTFPi2c0) | [رابط](https://www.instagram.com/reel/DhUJr8XJCIR/) | [رابط](https://www.facebook.com/reel/1221110450274040/) |

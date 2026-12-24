@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-24T02:00Z",
+ "generated": "2026-12-24T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-24T02:40:00Z",
-   "kind": "short",
-   "id": "047-eye-blind-spot",
-   "title": "Why Your Brain Has a Blind Spot",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-24T04:40:00Z",
    "kind": "creative",
@@ -2037,6 +2027,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-23T02:40:00Z",
+   "kind": "short",
+   "id": "158-bombardier-beetle",
+   "title": "The Beetle That Fires Boiling Spray",
+   "category": "Animal Survival",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2083,9 +2083,9 @@
    }
   },
   "slots": {
-   "short": 110,
    "creative": 40,
    "doc-short": 31,
+   "short": 110,
    "documentary": 15
   },
   "status": {
@@ -2095,20 +2095,20 @@
    "documentary: Ready to Publish": 10,
    "short: Ready to Publish": 110
   },
-  "short_scripts_in_stock": 124,
+  "short_scripts_in_stock": 123,
   "documentary_scripts_in_stock": 10,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 5,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 18,
    "Extreme Nature": 26,
    "Ocean and Deep Sea": 17,
    "Strange Science Facts": 34,
    "Wildlife and Animals": 36,
    "Space and Astronomy": 23,
-   "Animal Survival": 8,
+   "Animal Survival": 9,
    "Extraordinary Scientific Discoveries": 9,
+   "Human Body": 17,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
   }
