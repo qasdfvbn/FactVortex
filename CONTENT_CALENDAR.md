@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-24T11:55Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-24T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,19 +11,19 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 39 |
+| creative | Ready to Publish | 38 |
 | doc-short | Published | 1 |
 | doc-short | Ready to Publish | 30 |
 | documentary | Missing | 5 |
 | documentary | Ready to Publish | 10 |
-| short | Ready to Publish | 111 |
+| short | Ready to Publish | 112 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 111 | 111 | 111 | 111 | 0 | 0 | 0 | 0 |
-| creative | 39 | 39 | 39 | 39 | 0 | 0 | 0 | 0 |
+| short | 112 | 112 | 112 | 112 | 0 | 0 | 0 | 0 |
+| creative | 38 | 38 | 38 | 38 | 0 | 0 | 0 | 0 |
 | documentary | 10 | 10 | 10 | 10 | 0 | 0 | 5 | 5 |
 | doc-short | 31 | 31 | 31 | 31 | 1 | 0 | 0 | 0 |
 
@@ -32,9 +32,9 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 36
-- Strange Science Facts: 34
+- Strange Science Facts: 33
 - Extreme Nature: 25
-- Space and Astronomy: 23
+- Space and Astronomy: 24
 - Ocean and Deep Sea: 17
 - Human Body: 17
 - Dinosaurs: 13
@@ -56,7 +56,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
 | Thu 24 Dec | 14:25 | 11:25 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
-| Thu 24 Dec | 15:40 | 12:40 | Creative Short | Your Phone Finds You by Timing Signals From Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 18:40 | 15:40 | Short | Your DNA Is Surprisingly Long | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 23:10 | 20:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Ready to Publish | YouTube |
 | Fri 25 Dec | 03:40 | 00:40 | Short | Mars Has Blue Sunsets | Ready to Publish | YouTube, Instagram, Facebook |
@@ -251,3 +250,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 23 Jan | 03:40 | 00:40 | Short | The Lizard That Squirts Blood From Its Eyes | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 05:40 | 02:40 | Short | The Beetle That Fires Boiling Spray | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 07:40 | 04:40 | Short | The Animal That Throws Out Its Insides | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 15:40 | 12:40 | Short | A Star So Big It Would Swallow Mars | Ready to Publish | YouTube, Instagram, Facebook |

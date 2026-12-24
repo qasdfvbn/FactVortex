@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:55Z",
+ "generated": "2026-12-24T12:41Z",
  "days": 30,
  "items": [
   {
@@ -12,17 +12,6 @@
    "doc": "10-coral-reefs-cities-under-the-sea",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-24T12:40:00Z",
-   "kind": "creative",
-   "id": "c022-how-gps-works",
-   "title": "Your Phone Finds You by Timing Signals From Space",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
   },
   {
    "at": "2026-12-24T15:40:00Z",
@@ -2036,25 +2025,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-23T12:40:00Z",
+   "kind": "short",
+   "id": "160-betelgeuse",
+   "title": "A Star So Big It Would Swallow Mars",
+   "category": "Space and Astronomy",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 111,
-    "video produced": 111,
-    "passed review": 111,
-    "scheduled": 111,
+    "script ready": 112,
+    "video produced": 112,
+    "passed review": 112,
+    "scheduled": 112,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 39,
-    "video produced": 39,
-    "passed review": 39,
-    "scheduled": 39,
+    "script ready": 38,
+    "video produced": 38,
+    "passed review": 38,
+    "scheduled": 38,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2083,17 +2082,17 @@
   },
   "slots": {
    "doc-short": 31,
-   "creative": 39,
-   "short": 111,
-   "documentary": 15
+   "short": 112,
+   "documentary": 15,
+   "creative": 38
   },
   "status": {
-   "creative: Ready to Publish": 39,
+   "creative: Ready to Publish": 38,
    "doc-short: Published": 1,
    "doc-short: Ready to Publish": 30,
    "documentary: Missing": 5,
    "documentary: Ready to Publish": 10,
-   "short: Ready to Publish": 111
+   "short: Ready to Publish": 112
   },
   "short_scripts_in_stock": 123,
   "documentary_scripts_in_stock": 10,
@@ -2102,9 +2101,9 @@
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Ocean and Deep Sea": 17,
-   "Strange Science Facts": 34,
+   "Strange Science Facts": 33,
    "Wildlife and Animals": 36,
-   "Space and Astronomy": 23,
+   "Space and Astronomy": 24,
    "Extreme Nature": 25,
    "Animal Survival": 10,
    "Extraordinary Scientific Discoveries": 9,

@@ -2265,6 +2265,40 @@
    "sha256": "6e739ee9d19024d3a5478c83dae2f75417c3857d705cb3e8ade3576e3039179a",
    "title": "Antarctica's Air Once Got Colder Than Dry Ice"
   },
+  "c022-how-gps-works": {
+   "created": "2026-12-24T12:40:05Z",
+   "id": "c022-how-gps-works",
+   "media": "c022-how-gps-works.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Your Phone Finds You by Timing Signals From Space\n\nGPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3 m) per nanosecond, so a 1 microsecond timing error equals about 300 m.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Technology #Space",
+     "last_attempt": "2026-12-24T12:40:41Z",
+     "post_id": "1186902733714123",
+     "status": "published",
+     "updated": "2026-12-24T12:41:12Z",
+     "url": "https://www.facebook.com/reel/1186902733714123/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Your Phone Finds You by Timing Signals From Space 🤯\n\nGPS.gov: GPS satellites fly in medium Earth orbit at about 20,200 km; each broadcasts its position and the time from onboard atomic clocks; a receiver needs at least 4 satellites to find its position and correct its own clock. Light travels about 30 cm (0.3…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Technology #Space #ScienceExplained #ScienceFacts #DidYouKnow",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-24T12:40:06Z",
+     "status": "failed",
+     "updated": "2026-12-24T12:40:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-24T12:40:05Z",
+     "post_id": "60tQ0agPU9w",
+     "status": "published",
+     "updated": "2026-12-24T12:40:05Z",
+     "url": "https://youtu.be/60tQ0agPU9w"
+    }
+   },
+   "sha256": "60ae72672fba8a977267c80666140ac09ad119cf92974e2786f9c47a04a76cf1",
+   "title": "Your Phone Finds You by Timing Signals From Space"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

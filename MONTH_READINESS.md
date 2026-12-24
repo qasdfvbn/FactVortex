@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-24T11:55Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-24T12:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 111 | 111 | 111 | 111 | 0 | 0 | 0 |
-| شورت إبداعي | 39 | 39 | 39 | 39 | 0 | 0 | 0 |
+| شورت | 112 | 112 | 112 | 112 | 0 | 0 | 0 |
+| شورت إبداعي | 38 | 38 | 38 | 38 | 0 | 0 | 0 |
 | وثائقي | 10 | 10 | 10 | 10 | 0 | 0 | 5 |
 | مقتطف وثائقي | 31 | 31 | 31 | 31 | 1 | 0 | 0 |
 | **المجموع** | 191 | 191 | 191 | 191 | 1 | 0 | 5 |
@@ -28,7 +28,6 @@
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
 | الخميس 24/12 14:25 | 24/12 11:25 | مقتطف وثائقي | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/2703768396710423/) [instagram](https://www.instagram.com/reel/DhVFxMhM0RC/) [youtube](https://youtu.be/QVbtINJuPcg) |
-| الخميس 24/12 15:40 | 24/12 12:40 | شورت إبداعي | c022-how-gps-works | Your Phone Finds You by Timing Signals From Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c022-how-gps-works.tar (sha256 2f284a9904) | — |
 | الخميس 24/12 18:40 | 24/12 15:40 | شورت | 048-dna-length | Your DNA Is Surprisingly Long | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/048-dna-length.tar (sha256 044c62ce6b) | — |
 | الخميس 24/12 23:10 | 24/12 20:10 | وثائقي | 09-masters-of-disguise | Masters of Disguise: The Secret Art of Animal Camouflage | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/09-masters-of-disguise.tar (sha256 266a1fc897) | — |
 | الجمعة 25/12 03:40 | 25/12 00:40 | شورت | 050-mars-blue-sunset | Mars Has Blue Sunsets | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/050-mars-blue-sunset.tar (sha256 c5cff52822) | — |
@@ -223,6 +222,7 @@
 | السبت 23/01 03:40 | 23/01 00:40 | شورت | 157-horned-lizard-blood | The Lizard That Squirts Blood From Its Eyes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/157-horned-lizard-blood.tar (sha256 f0672b65c0) | — |
 | السبت 23/01 05:40 | 23/01 02:40 | شورت | 158-bombardier-beetle | The Beetle That Fires Boiling Spray | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/158-bombardier-beetle.tar (sha256 65b54d57dd) | — |
 | السبت 23/01 07:40 | 23/01 04:40 | شورت | 159-sea-cucumber-guts | The Animal That Throws Out Its Insides | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/159-sea-cucumber-guts.tar (sha256 4c0fa99718) | — |
+| السبت 23/01 15:40 | 23/01 12:40 | شورت | 160-betelgeuse | A Star So Big It Would Swallow Mars | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/160-betelgeuse.tar (sha256 858434d6a8) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -306,3 +306,4 @@
 | 2026-12-24 02:40 | 047-eye-blind-spot | Why Your Brain Has a Blind Spot | [رابط](https://youtu.be/Z_TyTFPi2c0) | [رابط](https://www.instagram.com/reel/DhUJr8XJCIR/) | [رابط](https://www.facebook.com/reel/1221110450274040/) |
 | 2026-12-24 04:40 | c021-coldest-air-vostok | Antarctica's Air Once Got Colder Than Dry Ice | [رابط](https://youtu.be/Wd_nd06HbXE) | [رابط](https://www.instagram.com/reel/DhUXatKxc-r/) | [رابط](https://www.facebook.com/reel/1834279117680126/) |
 | 2026-12-24 11:25 | d10-3-teaser-coral-reefs-cities-under-the-sea | Cities Under the Sea / Documentary Teaser | [رابط](https://youtu.be/QVbtINJuPcg) | [رابط](https://www.instagram.com/reel/DhVFxMhM0RC/) | [رابط](https://www.facebook.com/reel/2703768396710423/) |
+| 2026-12-24 12:40 | c022-how-gps-works | Your Phone Finds You by Timing Signals From Space | [رابط](https://youtu.be/60tQ0agPU9w) | failed | [رابط](https://www.facebook.com/reel/1186902733714123/) |
