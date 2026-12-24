@@ -1427,6 +1427,40 @@
    "sha256": "906f88803d79707af036193e4d694fc619ce39db2994fe74d1126c397a3868bf",
    "title": "Why Your Brain Has a Blind Spot"
   },
+  "048-dna-length": {
+   "created": "2026-12-24T15:40:05Z",
+   "id": "048-dna-length",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Your DNA Is Surprisingly Long\n\nInside most of your body's nucleated cells is roughly two meters of DNA.\n\nHad you heard this before? Which your fact should we cover next?\n\n#Your #Surprisingly #Long\n\nPhotos via NASA & Wikimedia Commons: File:PLoSBiol3.5.Fig7ChromosomesAluFish. (CC BY 2.5); Erin Rod (CC BY 4.0); ZEISS Microscopy from Germany (CC BY 2.0); National Institutes of Health (NIH) (Public domain); Rich Melnick, Todd E. Googins, Michael S (public domain); NASA (public domain); Serena Auñón-Chancellor (public domain); Takuya Onishi (public domain)",
+     "last_attempt": "2026-12-24T15:40:40Z",
+     "post_id": "1484180786578076",
+     "status": "published",
+     "updated": "2026-12-24T15:41:11Z",
+     "url": "https://www.facebook.com/reel/1484180786578076/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Your DNA Is Surprisingly Long 🤯\n\nInside most of your body's nucleated cells is roughly two meters of DNA.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Your #Surprisingly #Long #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Wikimedia Commons: File:PLoSBiol3.5.Fig7ChromosomesAluFish. (CC BY 2.5); Erin Rod (CC BY 4.0); ZEISS Microscopy from Germany (CC BY 2.0); National Institutes of Health (NIH) (Public domain); Rich Melnick, Todd E. Googins, Michael S (public domain); NASA (public domain); Serena Auñón-Chancellor (public domain); Takuya Onishi (public domain)",
+     "last_attempt": "2026-12-24T15:40:06Z",
+     "post_id": "18168438721504834",
+     "status": "published",
+     "updated": "2026-12-24T15:40:40Z",
+     "url": "https://www.instagram.com/reel/DhVi84GhN8N/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-24T15:40:05Z",
+     "post_id": "2M-8s3f6Wlo",
+     "status": "published",
+     "updated": "2026-12-24T15:40:05Z",
+     "url": "https://youtu.be/2M-8s3f6Wlo"
+    }
+   },
+   "sha256": "f8758cc9a2b230c3f401f6d336757d097bd99f61d58e0377c24e6f9323cfbdaf",
+   "title": "Your DNA Is Surprisingly Long"
+  },
   "05-planets-real-footage": {
    "created": "2026-12-14T20:11:38Z",
    "id": "05-planets-real-footage",

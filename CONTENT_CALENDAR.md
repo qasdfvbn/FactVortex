@@ -1,18 +1,17 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-24T12:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-24T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **123**; Short slots without a script: **0**
+- Short scripts in stock: **122**; Short slots without a script: **0**
 - Documentary scripts in stock: **10**; documentary slots without a script: **5**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 38 |
-| doc-short | Published | 1 |
 | doc-short | Ready to Publish | 30 |
 | documentary | Missing | 5 |
 | documentary | Ready to Publish | 10 |
@@ -25,18 +24,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 112 | 112 | 112 | 112 | 0 | 0 | 0 | 0 |
 | creative | 38 | 38 | 38 | 38 | 0 | 0 | 0 | 0 |
 | documentary | 10 | 10 | 10 | 10 | 0 | 0 | 5 | 5 |
-| doc-short | 31 | 31 | 31 | 31 | 1 | 0 | 0 | 0 |
+| doc-short | 30 | 30 | 30 | 30 | 0 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
 ## Categories
 
 - Wildlife and Animals: 36
-- Strange Science Facts: 33
+- Strange Science Facts: 32
+- Space and Astronomy: 25
 - Extreme Nature: 25
-- Space and Astronomy: 24
-- Ocean and Deep Sea: 17
 - Human Body: 17
+- Ocean and Deep Sea: 16
 - Dinosaurs: 13
 - Animal Survival: 10
 - Extraordinary Scientific Discoveries: 9
@@ -44,7 +43,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Resources (free limits)
 
-- 181 Shorts + 15 documentaries ≈ 69.7 runner hours, ≈ 11.5 GB of artifacts if all were pre-rendered at once
+- 180 Shorts + 15 documentaries ≈ 69.5 runner hours, ≈ 11.4 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
@@ -55,8 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 24 Dec | 14:25 | 11:25 | Doc Short | Cities Under the Sea – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
-| Thu 24 Dec | 18:40 | 15:40 | Short | Your DNA Is Surprisingly Long | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 24 Dec | 23:10 | 20:10 | **Documentary** | Masters of Disguise: The Secret Art of Animal Camouflage | Ready to Publish | YouTube |
 | Fri 25 Dec | 03:40 | 00:40 | Short | Mars Has Blue Sunsets | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 05:40 | 02:40 | Short | It May Rain Diamonds on Other Planets | Ready to Publish | YouTube, Instagram, Facebook |
@@ -251,3 +248,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 23 Jan | 05:40 | 02:40 | Short | The Beetle That Fires Boiling Spray | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 07:40 | 04:40 | Short | The Animal That Throws Out Its Insides | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 15:40 | 12:40 | Short | A Star So Big It Would Swallow Mars | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 18:40 | 15:40 | Short | Our Galaxy Is on a Collision Course | Ready to Publish | YouTube, Instagram, Facebook |
