@@ -1,0 +1,19 @@
+{
+ "id": "164-sun-losing-mass",
+ "kind": "short",
+ "asset": "164-sun-losing-mass.tar",
+ "sha256": "24c9495f0b1e79b3d965b641dc0118b90ff1b25c2a058b0d68cca079401358d3",
+ "bytes": 25374720,
+ "video_key": "5d35ac5c268ec9866e6a",
+ "qc": "PASS",
+ "rendered": "2026-12-24T06:16:06Z",
+ "run": "51523860217",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

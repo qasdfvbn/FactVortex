@@ -1,0 +1,19 @@
+{
+ "id": "163-comet-tails",
+ "kind": "short",
+ "asset": "163-comet-tails.tar",
+ "sha256": "ebc01f044d7350f45d670feb54732c59ed6121835f3daa74bb816a8e61876317",
+ "bytes": 14254080,
+ "video_key": "3e7d673e4f08b61961ac",
+ "qc": "PASS",
+ "rendered": "2026-12-24T06:17:52Z",
+ "run": "51523860217",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 10,
+  "video_shots": 10,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
