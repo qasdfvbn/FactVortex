@@ -1,0 +1,39 @@
+{
+ "id": "09-masters-of-disguise",
+ "engine": "real",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 1172.3
+  },
+  {
+   "stage": "footage",
+   "seconds": 876.8
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 40.0
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 986.0
+  }
+ ],
+ "voice_fallback_paragraphs": 0,
+ "narration_minutes": 8.57,
+ "footage": {
+  "shots": 139,
+  "video_shots": 133,
+  "photo_shots": 6,
+  "video_pct_shots": 95.7,
+  "video_pct_screen_time": 96.1,
+  "unique": 118,
+  "missing": 0,
+  "sources": {
+   "Pixabay": 108,
+   "Wikimedia Commons": 10
+  }
+ },
+ "qc": "PASS",
+ "total_seconds": 3251.2
+}
