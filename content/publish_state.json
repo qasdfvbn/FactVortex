@@ -1561,6 +1561,31 @@
    },
    "title": "Earth on Fire: The Power of Volcanoes"
   },
+  "09-masters-of-disguise": {
+   "created": "2026-12-24T16:11:38Z",
+   "id": "09-masters-of-disguise",
+   "platforms": {
+    "facebook": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "instagram": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-24T16:11:38Z",
+     "planned_release": "2026-12-24T20:10:00Z",
+     "post_id": "EnWAyeyPGcE",
+     "public_at": "2026-12-24T16:11:38Z",
+     "status": "published",
+     "updated": "2026-12-24T16:11:38Z",
+     "url": "https://youtu.be/EnWAyeyPGcE"
+    }
+   },
+   "title": "Masters of Disguise: The Secret Art of Animal Camouflage"
+  },
   "10-coral-reefs-cities-under-the-sea": {
    "created": "2026-12-22T20:11:38Z",
    "id": "10-coral-reefs-cities-under-the-sea",

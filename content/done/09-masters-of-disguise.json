@@ -1,0 +1,655 @@
+{
+ "id": "09-masters-of-disguise",
+ "engine": "real",
+ "series": "animal-survival",
+ "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+ "thumbnail_text": [
+  "NOW YOU",
+  "SEE ME"
+ ],
+ "thumb": [
+  0,
+  0
+ ],
+ "description": "Colour-changing cuttlefish, insects that look exactly like sticks and leaves, frogs you can see straight through. This documentary uses real footage to show how animals hide, fool their enemies and disappear in plain sight, and what scientists have discovered about how they do it.",
+ "tags": [
+  "camouflage",
+  "animal camouflage",
+  "chameleon",
+  "cuttlefish",
+  "octopus",
+  "stick insect",
+  "leaf insect",
+  "orchid mantis",
+  "glass frog",
+  "flounder",
+  "snow leopard",
+  "mimicry",
+  "animal survival",
+  "wildlife",
+  "animals",
+  "nature documentary",
+  "science documentary",
+  "science"
+ ],
+ "sources": [
+  "Stevens & Merilaita (2009) Animal camouflage: current issues and new perspectives, Philosophical Transactions of the Royal Society B 364",
+  "Teyssier et al. (2015) Photonic crystals cause active colour change in chameleons, Nature Communications 6",
+  "Hanlon (2007) Cephalopod dynamic camouflage, Current Biology 17; Marshall & Messenger (1996) Colour-blind camouflage, Nature 382",
+  "Norman, Finn & Tregenza (2001) Dynamic mimicry in an Indo-Malayan octopus, Proceedings of the Royal Society B 268",
+  "O'Hanlon et al. (2014) Pollinator deception in the orchid mantis, The American Naturalist 183",
+  "Caro et al. (2019) Benefits of zebra stripes: behaviour of tabanid flies around zebras and horses, PLoS ONE 14",
+  "Vallin et al. (2005) Prey survival by predator intimidation: peacock butterfly defence against blue tits, Proceedings of the Royal Society B 272",
+  "Taboada et al. (2022) Glassfrogs conceal blood in their liver to maintain transparency, Science 378",
+  "Jones & Nishiguchi (2004) Counterillumination in the Hawaiian bobtail squid, Euprymna scolopes, Marine Biology 144",
+  "Fennell et al. (2019) Optimizing colour for camouflage and visibility using deep learning, Journal of the Royal Society Interface 16",
+  "Mills et al. (2013) Camouflage mismatch in seasonal coat color due to decreased snow duration, PNAS 110",
+  "Natural History Museum (London): stick insects (Phobaeticus chani); Encyclopaedia Britannica: stonefish, flatfish, tawny frogmouth, Kallima",
+  "Hanlon R. (2007) Cephalopod dynamic camouflage, Current Biology 17",
+  "Hughes L. & Westoby M. (1992) Capitula on stick insect eggs and elaiosomes on seeds, Functional Ecology 6",
+  "Smithsonian Ocean: decorator crabs"
+ ],
+ "chapters": [
+  {
+   "title": "The Art of Not Being Seen",
+   "ambience": "forest",
+   "fallback": [
+    "camouflage animal",
+    "forest floor",
+    "jungle"
+   ],
+   "paragraphs": [
+    {
+     "text": "In nature, being seen can mean being eaten. And if you are a hunter, being seen can mean going hungry.",
+     "media": [
+      "video:jungle",
+      "video:forest floor",
+      "video:predator eyes"
+     ]
+    },
+    {
+     "text": "So over millions of years, animals have evolved some of the most astonishing disguises on Earth. Some blend into their background. Some change colour in an instant. Some pretend to be something else entirely.",
+     "media": [
+      "video:chameleon",
+      "video:cuttlefish",
+      "video:stick insect"
+     ],
+     "callout": [
+      "NOW YOU",
+      "SEE ME"
+     ]
+    },
+    {
+     "text": "Scientists call it camouflage, and it is one of the oldest contests in nature: eyes searching, and bodies trying not to be found. This is the secret art of disappearing.",
+     "media": [
+      "video:owl camouflage",
+      "video:leaf insect",
+      "video:forest"
+     ],
+     "callout": [
+      "THE ART OF",
+      "DISAPPEARING"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Blending In",
+   "ambience": "ocean",
+   "fallback": [
+    "flounder",
+    "stonefish",
+    "sea floor"
+   ],
+   "paragraphs": [
+    {
+     "text": "The simplest trick is to look like your surroundings. Flatfish such as flounders lie on the sea floor and change the colour and pattern of their skin to match the sand and gravel beneath them.",
+     "media": [
+      "video:flounder",
+      "video:flatfish sea floor",
+      "flounder camouflage"
+     ],
+     "callout": [
+      "MATCH",
+      "THE BACKGROUND"
+     ]
+    },
+    {
+     "text": "Flatfish even have a strange body to go with it. They start life swimming upright, but as they grow, one eye moves across the head, so both eyes end up on the side that faces up.",
+     "media": [
+      "video:flatfish",
+      "video:flounder swimming",
+      "flounder eyes"
+     ],
+     "callout": [
+      "BOTH EYES",
+      "ON ONE SIDE"
+     ]
+    },
+    {
+     "text": "The stonefish takes this further. It looks like a lumpy, algae-covered rock, and it waits motionless for small fish to swim close. It is also one of the most venomous fish in the world, with spines that can inject a painful venom.",
+     "media": [
+      "video:stonefish",
+      "stonefish",
+      "video:reef rock"
+     ],
+     "callout": [
+      "STONEFISH",
+      "A ROCK THAT BITES"
+     ]
+    },
+    {
+     "text": "Some animals change their disguise with the seasons. The snowshoe hare of North America is brown in summer and turns white in winter. The change is timed by the length of the day, not by the arrival of snow.",
+     "media": [
+      "video:snowshoe hare",
+      "video:white hare snow",
+      "snowshoe hare"
+     ],
+     "callout": [
+      "A COAT FOR",
+      "EVERY SEASON"
+     ]
+    },
+    {
+     "text": "On land, the tawny frogmouth of Australia does the same in the trees. When it senses danger, it freezes, points its beak upwards and closes its eyes to slits, looking exactly like a broken branch.",
+     "media": [
+      "video:tawny frogmouth",
+      "tawny frogmouth",
+      "video:owl branch"
+     ],
+     "callout": [
+      "A BROKEN",
+      "BRANCH"
+     ]
+    },
+    {
+     "text": "Decorator crabs build their own disguise. They snip off pieces of seaweed, sponge and other small living things, and fix them onto tiny hooked hairs on their shells. When a decorator crab moves to a new part of the sea floor, it can change its costume, picking new pieces to match its new surroundings.",
+     "media": [
+      "video:tawny frogmouth",
+      "tawny frogmouth",
+      "video:owl branch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Colour Changers",
+   "ambience": "forest",
+   "fallback": [
+    "chameleon",
+    "cuttlefish",
+    "octopus"
+   ],
+   "paragraphs": [
+    {
+     "text": "Chameleons are famous for changing colour, but camouflage is not the main reason they do it. They change colour mostly to signal to other chameleons and to control their body temperature.",
+     "media": [
+      "video:chameleon",
+      "video:chameleon color",
+      "chameleon"
+     ],
+     "callout": [
+      "NOT MAINLY",
+      "FOR HIDING"
+     ]
+    },
+    {
+     "text": "In 2015, scientists discovered how. The skin of the panther chameleon contains a layer of cells packed with tiny crystals. By changing the spacing between those crystals, the chameleon changes which colours of light are reflected.",
+     "media": [
+      "video:panther chameleon",
+      "video:chameleon close up",
+      "chameleon skin"
+     ],
+     "callout": [
+      "TINY",
+      "CRYSTALS"
+     ]
+    },
+    {
+     "text": "The true masters of colour change live in the sea. A cuttlefish has thousands of tiny sacs of pigment in its skin, each one opened and closed by muscles controlled directly by its brain.",
+     "media": [
+      "video:cuttlefish",
+      "video:cuttlefish color",
+      "cuttlefish skin"
+     ],
+     "callout": [
+      "THOUSANDS OF",
+      "COLOUR SACS"
+     ]
+    },
+    {
+     "text": "It can change its colour and pattern in less than a second, and even raise small bumps to copy the texture of rocks and seaweed.",
+     "media": [
+      "video:cuttlefish camouflage",
+      "video:cuttlefish swimming",
+      "cuttlefish"
+     ],
+     "callout": [
+      "UNDER",
+      "ONE SECOND"
+     ]
+    },
+    {
+     "text": "The strangest part is that cuttlefish appear to be colour-blind. Their eyes have only one type of colour receptor, yet they still match their surroundings with incredible accuracy. Scientists are still trying to work out exactly how.",
+     "media": [
+      "video:cuttlefish eye",
+      "video:cuttlefish reef",
+      "cuttlefish eye"
+     ],
+     "callout": [
+      "COLOUR-BLIND",
+      "MASTERS OF COLOUR"
+     ]
+    },
+    {
+     "text": "Cuttlefish may be the fastest colour changers of all. Their skin is packed with tiny sacs of pigment called chromatophores, each one controlled by nerves from the brain. By stretching or squeezing them, a cuttlefish can change its whole pattern in less than a second. Strangely, scientists believe cuttlefish are colour blind, yet they still match their surroundings remarkably well.",
+     "media": [
+      "video:cuttlefish eye",
+      "video:cuttlefish reef",
+      "cuttlefish eye"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Mimic Octopus",
+   "ambience": "ocean",
+   "fallback": [
+    "octopus",
+    "octopus camouflage",
+    "lionfish"
+   ],
+   "paragraphs": [
+    {
+     "text": "Octopuses can also change colour and texture in a flash. A hunting octopus can melt into the reef, then suddenly flash dark to startle its prey.",
+     "media": [
+      "video:octopus",
+      "video:octopus camouflage",
+      "octopus reef"
+     ],
+     "callout": [
+      "MELT INTO",
+      "THE REEF"
+     ]
+    },
+    {
+     "text": "In 1998, divers off the Indonesian island of Sulawesi found an octopus that goes even further. Instead of hiding, it pretends to be other animals.",
+     "media": [
+      "video:octopus sand",
+      "video:Indonesia reef",
+      "mimic octopus"
+     ],
+     "callout": [
+      "THE MIMIC",
+      "OCTOPUS"
+     ]
+    },
+    {
+     "text": "The mimic octopus can flatten itself and glide like a flatfish, spread its arms like the venomous spines of a lionfish, or bury itself and wave two banded arms like a sea snake.",
+     "media": [
+      "video:lionfish",
+      "video:sea snake",
+      "video:octopus swimming"
+     ],
+     "callout": [
+      "LIONFISH",
+      "SEA SNAKE"
+     ]
+    },
+    {
+     "text": "Scientists think it chooses which animal to copy depending on what is threatening it.",
+     "media": [
+      "video:octopus",
+      "video:octopus eye",
+      "octopus"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Living Sticks and Leaves",
+   "ambience": "forest",
+   "fallback": [
+    "stick insect",
+    "leaf insect",
+    "dead leaf butterfly"
+   ],
+   "paragraphs": [
+    {
+     "text": "Some insects do not just match their background. They become a part of it. Stick insects look like twigs, and some species sway gently from side to side, like a twig moving in the breeze.",
+     "media": [
+      "video:stick insect",
+      "video:phasmid",
+      "stick insect"
+     ],
+     "callout": [
+      "A LIVING",
+      "TWIG"
+     ]
+    },
+    {
+     "text": "They include some of the longest insects on Earth. One stick insect from Borneo, kept at London's Natural History Museum, measures more than half a metre with its legs stretched out.",
+     "media": [
+      "video:stick insect branch",
+      "giant stick insect",
+      "video:stick insect walking"
+     ],
+     "callout": [
+      "OVER",
+      "HALF A METRE"
+     ]
+    },
+    {
+     "text": "Many stick insects can even reproduce without males, laying eggs that hatch into daughters. Their eggs often look like plant seeds, and in some species ants carry them away underground, keeping them safe.",
+     "media": [
+      "video:stick insect eggs",
+      "video:ants carrying seeds",
+      "stick insect egg"
+     ],
+     "callout": [
+      "EGGS LIKE",
+      "SEEDS"
+     ]
+    },
+    {
+     "text": "Leaf insects are flat and green, with veins and even brown edges that look like bite marks. The dead leaf butterfly of Asia is brightly coloured on top, but when it closes its wings, it looks exactly like a dry, brown leaf.",
+     "media": [
+      "video:leaf insect",
+      "dead leaf butterfly",
+      "video:butterfly wings closed"
+     ],
+     "callout": [
+      "A PERFECT",
+      "DEAD LEAF"
+     ]
+    },
+    {
+     "text": "The orchid mantis of Southeast Asia looks like a pink and white flower. In experiments, it attracted more pollinating insects than real flowers did. The visitors that came closest became its meal.",
+     "media": [
+      "video:orchid mantis",
+      "video:praying mantis",
+      "orchid mantis"
+     ],
+     "callout": [
+      "A FLOWER",
+      "THAT EATS"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stripes, Spots and Shadows",
+   "ambience": "savanna",
+   "fallback": [
+    "zebra",
+    "leopard",
+    "shark"
+   ],
+   "paragraphs": [
+    {
+     "text": "Bold patterns can hide an animal too. The spots of a leopard break up its outline among the light and shadow of leaves and grass, so the eye does not see the shape of a cat.",
+     "media": [
+      "video:leopard tree",
+      "video:leopard",
+      "leopard"
+     ],
+     "callout": [
+      "BREAK THE",
+      "OUTLINE"
+     ]
+    },
+    {
+     "text": "Many animals are also darker on top and lighter underneath. This is called countershading. Sunlight from above brightens the back and leaves the belly in shadow, and the colours cancel out, making the animal look flat.",
+     "media": [
+      "video:shark swimming",
+      "video:penguin swimming",
+      "video:dolphin"
+     ],
+     "callout": [
+      "COUNTER",
+      "SHADING"
+     ]
+    },
+    {
+     "text": "Sharks and penguins use it in the sea. Seen from above, their dark backs blend with the deep water. Seen from below, their pale bellies blend with the bright surface.",
+     "media": [
+      "video:shark underwater",
+      "video:penguins underwater",
+      "shark"
+     ]
+    },
+    {
+     "text": "And zebras? For more than a century, scientists argued about their stripes. Recent experiments found that biting horseflies have trouble landing on striped coats. Even horses dressed in striped blankets were landed on far less often.",
+     "media": [
+      "video:zebra",
+      "video:zebra herd",
+      "zebra stripes"
+     ],
+     "callout": [
+      "STRIPES VS",
+      "BITING FLIES"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pretending to Be Dangerous",
+   "ambience": "forest",
+   "fallback": [
+    "hoverfly",
+    "wasp",
+    "peacock butterfly"
+   ],
+   "paragraphs": [
+    {
+     "text": "Another way to survive is not to hide at all, but to look dangerous. Hoverflies are harmless, but their yellow and black stripes look so much like a wasp's that many predators leave them alone.",
+     "media": [
+      "video:hoverfly",
+      "video:wasp",
+      "hoverfly flower"
+     ],
+     "callout": [
+      "A FAKE",
+      "WASP"
+     ]
+    },
+    {
+     "text": "Some butterflies and moths carry eyespots on their wings. When a peacock butterfly is disturbed, it flashes open its wings to reveal four large eyes, and it can even make a hissing sound.",
+     "media": [
+      "video:peacock butterfly",
+      "peacock butterfly",
+      "video:butterfly wings"
+     ],
+     "callout": [
+      "FLASHING",
+      "EYES"
+     ]
+    },
+    {
+     "text": "In an experiment, birds called blue tits were often frightened away by the flashing eyespots. Butterflies whose eyespots had been painted over were far more likely to be attacked.",
+     "media": [
+      "video:blue tit",
+      "video:peacock butterfly",
+      "blue tit bird"
+     ],
+     "callout": [
+      "EYESPOTS",
+      "SAVE LIVES"
+     ]
+    },
+    {
+     "text": "Harmless milk snakes carry bands of red, black and yellow that look very much like those of venomous coral snakes, and many predators avoid them.",
+     "media": [
+      "video:milk snake",
+      "milk snake",
+      "video:snake"
+     ],
+     "callout": [
+      "COPYING",
+      "THE VENOMOUS"
+     ]
+    },
+    {
+     "text": "Some caterpillars even look like small snakes, with fake eyes on a swollen head that they rear up when threatened.",
+     "media": [
+      "video:caterpillar",
+      "snake caterpillar",
+      "video:caterpillar leaf"
+     ],
+     "callout": [
+      "A FAKE",
+      "SNAKE"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invisible Animals",
+   "ambience": "forest",
+   "fallback": [
+    "glass frog",
+    "jellyfish",
+    "squid"
+   ],
+   "paragraphs": [
+    {
+     "text": "The ultimate disguise is to be almost invisible. Glass frogs of Central and South America have see-through skin on their bellies, and from below, you can watch their hearts beating.",
+     "media": [
+      "video:glass frog",
+      "glass frog",
+      "video:frog leaf"
+     ],
+     "callout": [
+      "SEE-THROUGH",
+      "SKIN"
+     ]
+    },
+    {
+     "text": "In 2022, scientists discovered their secret. While glass frogs sleep, they pull almost nine in every ten of their red blood cells out of circulation and hide them in their liver, becoming two to three times more transparent.",
+     "media": [
+      "video:glass frog leaf",
+      "video:tree frog night",
+      "glass frog"
+     ],
+     "callout": [
+      "BLOOD HIDDEN",
+      "IN THE LIVER"
+     ]
+    },
+    {
+     "text": "In the open ocean there is nowhere to hide, so many animals, like jellyfish, are almost completely transparent.",
+     "media": [
+      "video:jellyfish",
+      "video:transparent jellyfish",
+      "jellyfish"
+     ],
+     "callout": [
+      "NOWHERE",
+      "TO HIDE"
+     ]
+    },
+    {
+     "text": "Many small fish have silvery sides that work like mirrors. They reflect the blue water around them, so from the side, the fish seems to vanish.",
+     "media": [
+      "video:silver fish school",
+      "video:sardines",
+      "fish school"
+     ],
+     "callout": [
+      "LIVING",
+      "MIRRORS"
+     ]
+    },
+    {
+     "text": "The Hawaiian bobtail squid hunts at night, when the moon could cast its shadow on the sea floor. So it carries glowing bacteria in a special organ and shines a soft light downwards, matching the moonlight from above and erasing its own shadow.",
+     "media": [
+      "video:squid",
+      "video:squid night",
+      "bobtail squid"
+     ],
+     "callout": [
+      "ERASING",
+      "ITS SHADOW"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hunters in Disguise",
+   "ambience": "forest",
+   "fallback": [
+    "tiger",
+    "snow leopard",
+    "praying mantis"
+   ],
+   "paragraphs": [
+    {
+     "text": "Camouflage is not only for prey. Hunters use it too. A tiger's bright orange coat seems impossible to miss.",
+     "media": [
+      "video:tiger",
+      "video:tiger walking",
+      "tiger"
+     ],
+     "callout": [
+      "HIDING",
+      "IN ORANGE"
+     ]
+    },
+    {
+     "text": "But deer, its main prey, cannot tell red from green as we do. To a deer, the orange tiger can blend in with the green forest, and its stripes break up its outline among the grass.",
+     "media": [
+      "video:tiger grass",
+      "video:deer forest",
+      "video:tiger jungle"
+     ],
+     "callout": [
+      "INVISIBLE",
+      "TO DEER"
+     ]
+    },
+    {
+     "text": "In the mountains of Central Asia, the snow leopard's pale, smoky coat melts into the rocks. It is so hard to spot that it is often called the ghost of the mountains.",
+     "media": [
+      "video:snow leopard",
+      "snow leopard",
+      "video:snow leopard rocks"
+     ],
+     "callout": [
+      "GHOST OF",
+      "THE MOUNTAINS"
+     ]
+    },
+    {
+     "text": "This is an endless arms race. As predators evolve sharper eyes, prey evolve better disguises, and as prey hide better, hunters become better at hiding too.",
+     "media": [
+      "video:praying mantis",
+      "video:eagle eye",
+      "video:chameleon"
+     ],
+     "callout": [
+      "AN ENDLESS",
+      "ARMS RACE"
+     ]
+    },
+    {
+     "text": "So the next time you walk through a forest or look at a reef, remember: some of the animals around you are watching, perfectly hidden in plain sight.",
+     "media": [
+      "video:forest",
+      "video:coral reef",
+      "video:owl camouflage"
+     ],
+     "callout": [
+      "HIDDEN IN",
+      "PLAIN SIGHT"
+     ]
+    }
+   ]
+  }
+ ],
+ "youtube_id": "EnWAyeyPGcE",
+ "release": {
+  "planned_release": "2026-12-24T20:10:00Z",
+  "public_at": "2026-12-24T16:11:38Z",
+  "uploaded": true
+ }
+}
