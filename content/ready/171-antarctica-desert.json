@@ -1,0 +1,19 @@
+{
+ "id": "171-antarctica-desert",
+ "kind": "short",
+ "asset": "171-antarctica-desert.tar",
+ "sha256": "6e1dbc8a82c081f954c22dad98a4cd0a7daff1c2f244116a09d87974809e34cc",
+ "bytes": 27566080,
+ "video_key": "fd70a0d2849740ec61c9",
+ "qc": "PASS",
+ "rendered": "2026-12-25T19:06:56Z",
+ "run": "51832817793",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

@@ -1,0 +1,19 @@
+{
+ "id": "170-naked-mole-rat-no-oxygen",
+ "kind": "short",
+ "asset": "170-naked-mole-rat-no-oxygen.tar",
+ "sha256": "5b58fbec7af051f6ff7fe0161c01f2f47498d60995959918398a8fcfd4b87fb4",
+ "bytes": 25374720,
+ "video_key": "347473f056a19cf786b2",
+ "qc": "PASS",
+ "rendered": "2026-12-25T19:04:53Z",
+ "run": "51832817793",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
