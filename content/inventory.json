@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-25T05:57Z",
+ "generated": "2026-12-25T11:04Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-25T05:55:00Z",
-   "kind": "doc-short",
-   "id": "d09-1-moment-masters-of-disguise",
-   "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
-   "category": "Animal Survival",
-   "status": "Published",
-   "doc": "09-masters-of-disguise",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-25T12:40:00Z",
    "kind": "creative",
@@ -2056,25 +2045,24 @@
     "to prepare": 6
    },
    "doc-short": {
-    "script ready": 30,
-    "video produced": 30,
-    "passed review": 30,
-    "scheduled": 30,
-    "published": 1,
+    "script ready": 29,
+    "video produced": 29,
+    "passed review": 29,
+    "scheduled": 29,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 30,
    "creative": 37,
+   "doc-short": 29,
    "short": 113,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 37,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 29,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
@@ -2086,8 +2074,8 @@
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Animal Survival": 10,
    "Strange Science Facts": 31,
+   "Animal Survival": 9,
    "Space and Astronomy": 27,
    "Extraordinary Scientific Discoveries": 9,
    "Extreme Nature": 24,
@@ -2129,9 +2117,9 @@
   }
  },
  "resources": {
-  "shorts": 180,
+  "shorts": 179,
   "documentaries": 15,
-  "runner_hours": 69.5,
+  "runner_hours": 69.3,
   "artifact_gb": 11.4,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

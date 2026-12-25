@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-25T05:57Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-25T11:04Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 113 | 113 | 113 | 113 | 0 | 0 | 0 |
 | شورت إبداعي | 37 | 37 | 37 | 37 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
-| مقتطف وثائقي | 30 | 30 | 30 | 30 | 1 | 0 | 0 |
-| **المجموع** | 189 | 189 | 189 | 189 | 1 | 0 | 6 |
+| مقتطف وثائقي | 29 | 29 | 29 | 29 | 0 | 0 | 0 |
+| **المجموع** | 188 | 188 | 188 | 188 | 0 | 0 | 6 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 25/12 08:55 | 25/12 05:55 | مقتطف وثائقي | d09-1-moment-masters-of-disguise | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower | منشور | — | [facebook](https://www.facebook.com/reel/1852829592712589/) [instagram](https://www.instagram.com/reel/DhXEzO1ByOy/) [youtube](https://youtu.be/Kl4mrp4voqY) |
 | الجمعة 25/12 15:40 | 25/12 12:40 | شورت إبداعي | c024-how-submarines-dive | A Submarine Sinks by Letting the Sea In | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c024-how-submarines-dive.tar (sha256 e08574bd75) | — |
 | الجمعة 25/12 17:10 | 25/12 14:10 | مقتطف وثائقي | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-2-fact-masters-of-disguise.tar (sha256 332efd12d6) | — |
 | الجمعة 25/12 18:40 | 25/12 15:40 | شورت | 052-moon-moving-away | The Moon Is Moving Away | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/052-moon-moving-away.tar (sha256 b91bec8588) | — |
