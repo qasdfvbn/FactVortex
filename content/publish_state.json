@@ -2426,6 +2426,40 @@
    "sha256": "60ae72672fba8a977267c80666140ac09ad119cf92974e2786f9c47a04a76cf1",
    "title": "Your Phone Finds You by Timing Signals From Space"
   },
+  "c023-locating-earthquakes": {
+   "created": "2026-12-25T04:40:04Z",
+   "id": "c023-locating-earthquakes",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "How Scientists Find Where an Earthquake Started\n\nUSGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre (triangulation).\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #Earthquakes",
+     "last_attempt": "2026-12-25T04:40:40Z",
+     "post_id": "2367278734127323",
+     "status": "published",
+     "updated": "2026-12-25T04:41:10Z",
+     "url": "https://www.facebook.com/reel/2367278734127323/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "How Scientists Find Where an Earthquake Started 🤯\n\nUSGS: P waves travel through the crust at about 6 km/s and S waves at about 3.5 km/s, so the delay between them grows with distance: d/3.5 - d/6 = 0.119 d seconds, or about 8.4 km per second of delay. Distances from at least 3 stations locate the epicentre…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #Earthquakes #ScienceExplained #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-25T04:40:06Z",
+     "post_id": "18118341551231760",
+     "status": "published",
+     "updated": "2026-12-25T04:40:39Z",
+     "url": "https://www.instagram.com/reel/DhW8NnIho3t/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-25T04:40:04Z",
+     "post_id": "Pb3hlZdN0Ow",
+     "status": "published",
+     "updated": "2026-12-25T04:40:04Z",
+     "url": "https://youtu.be/Pb3hlZdN0Ow"
+    }
+   },
+   "sha256": "9c058c953d9b0030e11a69d6f6691d4f143de052910ee89d032365b27d752090",
+   "title": "How Scientists Find Where an Earthquake Started"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

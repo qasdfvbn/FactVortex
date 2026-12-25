@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-25T02:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-25T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 38 |
+| creative | Ready to Publish | 37 |
 | doc-short | Ready to Publish | 30 |
 | documentary | Missing | 6 |
 | documentary | Ready to Publish | 9 |
-| short | Ready to Publish | 112 |
+| short | Ready to Publish | 113 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 112 | 112 | 112 | 112 | 0 | 0 | 0 | 0 |
-| creative | 38 | 38 | 38 | 38 | 0 | 0 | 0 | 0 |
+| short | 113 | 113 | 113 | 113 | 0 | 0 | 0 | 0 |
+| creative | 37 | 37 | 37 | 37 | 0 | 0 | 0 | 0 |
 | documentary | 9 | 9 | 9 | 9 | 0 | 0 | 6 | 6 |
 | doc-short | 30 | 30 | 30 | 30 | 0 | 0 | 0 | 0 |
 
@@ -32,8 +32,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 35
 - Strange Science Facts: 31
-- Space and Astronomy: 26
-- Extreme Nature: 25
+- Space and Astronomy: 27
+- Extreme Nature: 24
 - Human Body: 17
 - Ocean and Deep Sea: 16
 - Dinosaurs: 13
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 25 Dec | 07:40 | 04:40 | Creative Short | How Scientists Find Where an Earthquake Started | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 08:55 | 05:55 | Doc Short | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 15:40 | 12:40 | Creative Short | A Submarine Sinks by Letting the Sea In | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 17:10 | 14:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -249,3 +248,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 23 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Sun 24 Jan | 03:40 | 00:40 | Short | Astronauts Say Space Smells Like Steak | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 24 Jan | 05:40 | 02:40 | Short | A Comet's Tail Always Points Away From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 07:40 | 04:40 | Short | The Sun Loses 4 Million Tonnes Every Second | Ready to Publish | YouTube, Instagram, Facebook |

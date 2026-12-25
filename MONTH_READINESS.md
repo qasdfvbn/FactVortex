@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-25T02:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-25T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 112 | 112 | 112 | 112 | 0 | 0 | 0 |
-| شورت إبداعي | 38 | 38 | 38 | 38 | 0 | 0 | 0 |
+| شورت | 113 | 113 | 113 | 113 | 0 | 0 | 0 |
+| شورت إبداعي | 37 | 37 | 37 | 37 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
 | مقتطف وثائقي | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | **المجموع** | 189 | 189 | 189 | 189 | 0 | 0 | 6 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 25/12 07:40 | 25/12 04:40 | شورت إبداعي | c023-locating-earthquakes | How Scientists Find Where an Earthquake Started | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c023-locating-earthquakes.tar (sha256 127abdaab1) | — |
 | الجمعة 25/12 08:55 | 25/12 05:55 | مقتطف وثائقي | d09-1-moment-masters-of-disguise | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-1-moment-masters-of-disguise.tar (sha256 1313d1b181) | — |
 | الجمعة 25/12 15:40 | 25/12 12:40 | شورت إبداعي | c024-how-submarines-dive | A Submarine Sinks by Letting the Sea In | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c024-how-submarines-dive.tar (sha256 e08574bd75) | — |
 | الجمعة 25/12 17:10 | 25/12 14:10 | مقتطف وثائقي | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-2-fact-masters-of-disguise.tar (sha256 332efd12d6) | — |
@@ -222,6 +221,7 @@
 | السبت 23/01 23:10 | 23/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | الأحد 24/01 03:40 | 24/01 00:40 | شورت | 162-space-smell | Astronauts Say Space Smells Like Steak | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/162-space-smell.tar (sha256 b4d07c43a8) | — |
 | الأحد 24/01 05:40 | 24/01 02:40 | شورت | 163-comet-tails | A Comet's Tail Always Points Away From the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/163-comet-tails.tar (sha256 ebc01f044d) | — |
+| الأحد 24/01 07:40 | 24/01 04:40 | شورت | 164-sun-losing-mass | The Sun Loses 4 Million Tonnes Every Second | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/164-sun-losing-mass.tar (sha256 24c9495f0b) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -310,3 +310,4 @@
 | 2026-12-24 16:11 | 09-masters-of-disguise | Masters of Disguise: The Secret Art of Animal Camouflage | [رابط](https://youtu.be/EnWAyeyPGcE) | pending | pending |
 | 2026-12-25 00:40 | 050-mars-blue-sunset | Mars Has Blue Sunsets | [رابط](https://youtu.be/SDLtjjTdX6E) | [رابط](https://www.instagram.com/reel/DhWgwIgMPUw/) | [رابط](https://www.facebook.com/reel/1203770869000618/) |
 | 2026-12-25 02:40 | 051-diamond-rain | It May Rain Diamonds on Other Planets | [رابط](https://youtu.be/jvIl2p5J7x8) | [رابط](https://www.instagram.com/reel/DhWuezoMf4H/) | [رابط](https://www.facebook.com/reel/1207371584967582/) |
+| 2026-12-25 04:40 | c023-locating-earthquakes | How Scientists Find Where an Earthquake Started | [رابط](https://youtu.be/Pb3hlZdN0Ow) | [رابط](https://www.instagram.com/reel/DhW8NnIho3t/) | [رابط](https://www.facebook.com/reel/2367278734127323/) |

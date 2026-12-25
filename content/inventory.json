@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-25T02:42Z",
+ "generated": "2026-12-25T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-25T04:40:00Z",
-   "kind": "creative",
-   "id": "c023-locating-earthquakes",
-   "title": "How Scientists Find Where an Earthquake Started",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "cutaway",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-25T05:55:00Z",
    "kind": "doc-short",
@@ -2022,25 +2011,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-24T04:40:00Z",
+   "kind": "short",
+   "id": "164-sun-losing-mass",
+   "title": "The Sun Loses 4 Million Tonnes Every Second",
+   "category": "Space and Astronomy",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 112,
-    "video produced": 112,
-    "passed review": 112,
-    "scheduled": 112,
+    "script ready": 113,
+    "video produced": 113,
+    "passed review": 113,
+    "scheduled": 113,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 38,
-    "video produced": 38,
-    "passed review": 38,
-    "scheduled": 38,
+    "script ready": 37,
+    "video produced": 37,
+    "passed review": 37,
+    "scheduled": 37,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2068,17 +2067,17 @@
    }
   },
   "slots": {
-   "creative": 38,
    "doc-short": 30,
-   "short": 112,
+   "creative": 37,
+   "short": 113,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 38,
+   "creative: Ready to Publish": 37,
    "doc-short: Ready to Publish": 30,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
-   "short: Ready to Publish": 112
+   "short: Ready to Publish": 113
   },
   "short_scripts_in_stock": 120,
   "documentary_scripts_in_stock": 9,
@@ -2086,11 +2085,11 @@
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 25,
    "Animal Survival": 10,
    "Strange Science Facts": 31,
-   "Space and Astronomy": 26,
+   "Space and Astronomy": 27,
    "Extraordinary Scientific Discoveries": 9,
+   "Extreme Nature": 24,
    "Wildlife and Animals": 35,
    "Human Body": 17,
    "Ocean and Deep Sea": 16,
