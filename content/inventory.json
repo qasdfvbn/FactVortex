@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:12Z",
+ "generated": "2026-12-25T15:41Z",
  "days": 30,
  "items": [
   {
@@ -12,16 +12,6 @@
    "doc": "09-masters-of-disguise",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-25T15:40:00Z",
-   "kind": "short",
-   "id": "052-moon-moving-away",
-   "title": "The Moon Is Moving Away",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
   },
   {
    "at": "2026-12-26T00:40:00Z",
@@ -2009,6 +1999,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-24T15:40:00Z",
+   "kind": "short",
+   "id": "166-wombat-cube-poop",
+   "title": "Wombats Make Cube-Shaped Poop",
+   "category": "Wildlife and Animals",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2068,18 +2068,18 @@
    "documentary: Ready to Publish": 9,
    "short: Ready to Publish": 114
   },
-  "short_scripts_in_stock": 120,
+  "short_scripts_in_stock": 119,
   "documentary_scripts_in_stock": 9,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Animal Survival": 9,
-   "Strange Science Facts": 30,
    "Space and Astronomy": 28,
+   "Strange Science Facts": 29,
    "Extraordinary Scientific Discoveries": 9,
    "Extreme Nature": 24,
-   "Wildlife and Animals": 35,
+   "Wildlife and Animals": 36,
    "Human Body": 17,
    "Ocean and Deep Sea": 16,
    "Dinosaurs": 13,

@@ -1554,6 +1554,40 @@
    "sha256": "dda03617decaac706772d6a53d1d84caaee35acaab786fe5790b2d2234c3c348",
    "title": "It May Rain Diamonds on Other Planets"
   },
+  "052-moon-moving-away": {
+   "created": "2026-12-25T15:40:04Z",
+   "id": "052-moon-moving-away",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Moon Is Moving Away\n\nThe Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nHad you heard this before? Which moon fact should we cover next?\n\n#Moon #Moving #Away\n\nPhotos via Pixabay: Iconikmg (Pixabay Content License); Dans4 (Pixabay Content License); adege (Pixabay Content License); immikhan06 (Pixabay Content License); Kanenori (Pixabay Content License); quimuns (Pixabay Content License); 19168820 (Pixabay Content License); FindingFootage (Pixabay Content License)",
+     "last_attempt": "2026-12-25T15:40:39Z",
+     "post_id": "1227097969990260",
+     "status": "published",
+     "updated": "2026-12-25T15:41:07Z",
+     "url": "https://www.facebook.com/reel/1227097969990260/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Moon Is Moving Away 🤯\n\nThe Moon is slowly moving away from Earth at about 3.8 centimeters every year.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Moon #Moving #Away #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: Iconikmg (Pixabay Content License); Dans4 (Pixabay Content License); adege (Pixabay Content License); immikhan06 (Pixabay Content License); Kanenori (Pixabay Content License); quimuns (Pixabay Content License); 19168820 (Pixabay Content License); FindingFootage (Pixabay Content License)",
+     "last_attempt": "2026-12-25T15:40:05Z",
+     "post_id": "17958847647348177",
+     "status": "published",
+     "updated": "2026-12-25T15:40:37Z",
+     "url": "https://www.instagram.com/reel/DhYHvk4hRUF/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-25T15:40:04Z",
+     "post_id": "WxnfHRlL0LU",
+     "status": "published",
+     "updated": "2026-12-25T15:40:04Z",
+     "url": "https://youtu.be/WxnfHRlL0LU"
+    }
+   },
+   "sha256": "0810a12eb53799bcf47ec26389f4ec9afa5731ee4fa72c947a1b97fd50ec6f19",
+   "title": "The Moon Is Moving Away"
+  },
   "06-ocean-apex-predators": {
    "created": "2026-12-16T16:11:58Z",
    "id": "06-ocean-apex-predators",

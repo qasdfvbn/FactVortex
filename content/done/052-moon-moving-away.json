@@ -39,5 +39,8 @@
  ],
  "sources": [
   "NASA: Lunar Laser Ranging; Apollo retroreflectors"
- ]
+ ],
+ "cta_variant": "control",
+ "format": "real",
+ "published_at": "2026-12-25T15:41:08Z"
 }

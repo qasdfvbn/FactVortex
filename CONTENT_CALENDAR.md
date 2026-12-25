@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-25T14:12Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-25T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **120**; Short slots without a script: **0**
+- Short scripts in stock: **119**; Short slots without a script: **0**
 - Documentary scripts in stock: **9**; documentary slots without a script: **6**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -31,8 +31,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 35
-- Strange Science Facts: 30
+- Wildlife and Animals: 36
+- Strange Science Facts: 29
 - Space and Astronomy: 28
 - Extreme Nature: 24
 - Human Body: 17
@@ -56,7 +56,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
 | Fri 25 Dec | 17:10 | 14:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Published | YouTube, Instagram, Facebook |
-| Fri 25 Dec | 18:40 | 15:40 | Short | The Moon Is Moving Away | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 03:40 | 00:40 | Short | Time Moves Differently in Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 05:40 | 02:40 | Short | Antarctica Is a Desert | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 07:40 | 04:40 | Creative Short | If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight | Ready to Publish | YouTube, Instagram, Facebook |
@@ -249,3 +248,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 24 Jan | 05:40 | 02:40 | Short | A Comet's Tail Always Points Away From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 24 Jan | 07:40 | 04:40 | Short | The Sun Loses 4 Million Tonnes Every Second | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 24 Jan | 15:40 | 12:40 | Short | The Most Expensive Object Ever Built | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 18:40 | 15:40 | Short | Wombats Make Cube-Shaped Poop | Ready to Publish | YouTube, Instagram, Facebook |
