@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-25T05:15Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-25T05:56Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 113 | 113 | 113 | 113 | 0 | 0 | 0 |
 | شورت إبداعي | 37 | 37 | 37 | 37 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
-| مقتطف وثائقي | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| **المجموع** | 189 | 189 | 189 | 189 | 0 | 0 | 6 |
+| مقتطف وثائقي | 30 | 30 | 30 | 30 | 1 | 0 | 0 |
+| **المجموع** | 189 | 189 | 189 | 189 | 1 | 0 | 6 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 25/12 08:55 | 25/12 05:55 | مقتطف وثائقي | d09-1-moment-masters-of-disguise | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-1-moment-masters-of-disguise.tar (sha256 1313d1b181) | — |
+| الجمعة 25/12 08:55 | 25/12 05:55 | مقتطف وثائقي | d09-1-moment-masters-of-disguise | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower | منشور | — | [facebook](https://www.facebook.com/reel/1852829592712589/) [instagram](https://www.instagram.com/reel/DhXEzO1ByOy/) [youtube](https://youtu.be/Kl4mrp4voqY) |
 | الجمعة 25/12 15:40 | 25/12 12:40 | شورت إبداعي | c024-how-submarines-dive | A Submarine Sinks by Letting the Sea In | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c024-how-submarines-dive.tar (sha256 e08574bd75) | — |
 | الجمعة 25/12 17:10 | 25/12 14:10 | مقتطف وثائقي | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-2-fact-masters-of-disguise.tar (sha256 332efd12d6) | — |
 | الجمعة 25/12 18:40 | 25/12 15:40 | شورت | 052-moon-moving-away | The Moon Is Moving Away | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/052-moon-moving-away.tar (sha256 b91bec8588) | — |
@@ -311,3 +311,4 @@
 | 2026-12-25 00:40 | 050-mars-blue-sunset | Mars Has Blue Sunsets | [رابط](https://youtu.be/SDLtjjTdX6E) | [رابط](https://www.instagram.com/reel/DhWgwIgMPUw/) | [رابط](https://www.facebook.com/reel/1203770869000618/) |
 | 2026-12-25 02:40 | 051-diamond-rain | It May Rain Diamonds on Other Planets | [رابط](https://youtu.be/jvIl2p5J7x8) | [رابط](https://www.instagram.com/reel/DhWuezoMf4H/) | [رابط](https://www.facebook.com/reel/1207371584967582/) |
 | 2026-12-25 04:40 | c023-locating-earthquakes | How Scientists Find Where an Earthquake Started | [رابط](https://youtu.be/Pb3hlZdN0Ow) | [رابط](https://www.instagram.com/reel/DhW8NnIho3t/) | [رابط](https://www.facebook.com/reel/2367278734127323/) |
+| 2026-12-25 05:55 | d09-1-moment-masters-of-disguise | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower | [رابط](https://youtu.be/Kl4mrp4voqY) | [رابط](https://www.instagram.com/reel/DhXEzO1ByOy/) | [رابط](https://www.facebook.com/reel/1852829592712589/) |

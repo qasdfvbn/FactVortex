@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-25T05:15Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-25T05:56Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 37 |
-| doc-short | Ready to Publish | 30 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 29 |
 | documentary | Missing | 6 |
 | documentary | Ready to Publish | 9 |
 | short | Ready to Publish | 113 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 113 | 113 | 113 | 113 | 0 | 0 | 0 | 0 |
 | creative | 37 | 37 | 37 | 37 | 0 | 0 | 0 | 0 |
 | documentary | 9 | 9 | 9 | 9 | 0 | 0 | 6 | 6 |
-| doc-short | 30 | 30 | 30 | 30 | 0 | 0 | 0 | 0 |
+| doc-short | 30 | 30 | 30 | 30 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 25 Dec | 08:55 | 05:55 | Doc Short | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 25 Dec | 08:55 | 05:55 | Doc Short | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower (moment) | Published | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 15:40 | 12:40 | Creative Short | A Submarine Sinks by Letting the Sea In | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 17:10 | 14:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 18:40 | 15:40 | Short | The Moon Is Moving Away | Ready to Publish | YouTube, Instagram, Facebook |

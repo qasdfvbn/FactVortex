@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T05:15Z",
+ "generated": "2026-12-25T05:56Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d09-1-moment-masters-of-disguise",
    "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower",
    "category": "Animal Survival",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "09-masters-of-disguise",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2060,7 +2060,7 @@
     "video produced": 30,
     "passed review": 30,
     "scheduled": 30,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2074,7 +2074,8 @@
   },
   "status": {
    "creative: Ready to Publish": 37,
-   "doc-short: Ready to Publish": 30,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 29,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
    "short: Ready to Publish": 113
