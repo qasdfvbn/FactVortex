@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-25T12:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-25T14:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 114 | 114 | 114 | 114 | 0 | 0 | 0 |
 | شورت إبداعي | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
-| مقتطف وثائقي | 29 | 29 | 29 | 29 | 0 | 0 | 0 |
-| **المجموع** | 188 | 188 | 188 | 188 | 0 | 0 | 6 |
+| مقتطف وثائقي | 29 | 29 | 29 | 29 | 1 | 0 | 0 |
+| **المجموع** | 188 | 188 | 188 | 188 | 1 | 0 | 6 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 25/12 17:10 | 25/12 14:10 | مقتطف وثائقي | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-2-fact-masters-of-disguise.tar (sha256 332efd12d6) | — |
+| الجمعة 25/12 17:10 | 25/12 14:10 | مقتطف وثائقي | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | منشور | — | [facebook](https://www.facebook.com/reel/1477462497320923/) [instagram](https://www.instagram.com/reel/DhX9czuPQCY/) [youtube](https://youtu.be/PAeThSdlKDI) |
 | الجمعة 25/12 18:40 | 25/12 15:40 | شورت | 052-moon-moving-away | The Moon Is Moving Away | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/052-moon-moving-away.tar (sha256 b91bec8588) | — |
 | السبت 26/12 03:40 | 26/12 00:40 | شورت | 053-time-dilation | Time Moves Differently in Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/053-time-dilation.tar (sha256 3a26efb9e6) | — |
 | السبت 26/12 05:40 | 26/12 02:40 | شورت | 054-antarctica-desert | Antarctica Is a Desert | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/054-antarctica-desert.tar (sha256 523f70ff4d) | — |
@@ -312,3 +312,4 @@
 | 2026-12-25 04:40 | c023-locating-earthquakes | How Scientists Find Where an Earthquake Started | [رابط](https://youtu.be/Pb3hlZdN0Ow) | [رابط](https://www.instagram.com/reel/DhW8NnIho3t/) | [رابط](https://www.facebook.com/reel/2367278734127323/) |
 | 2026-12-25 05:55 | d09-1-moment-masters-of-disguise | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower | [رابط](https://youtu.be/Kl4mrp4voqY) | [رابط](https://www.instagram.com/reel/DhXEzO1ByOy/) | [رابط](https://www.facebook.com/reel/1852829592712589/) |
 | 2026-12-25 12:40 | c024-how-submarines-dive | A Submarine Sinks by Letting the Sea In | [رابط](https://youtu.be/6dHCmNdhtvo) | [رابط](https://www.instagram.com/reel/DhXzJUeubry/) | [رابط](https://www.facebook.com/reel/1611091324383237/) |
+| 2026-12-25 14:10 | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | [رابط](https://youtu.be/PAeThSdlKDI) | [رابط](https://www.instagram.com/reel/DhX9czuPQCY/) | [رابط](https://www.facebook.com/reel/1477462497320923/) |

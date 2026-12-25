@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-25T12:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-25T14:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 36 |
-| doc-short | Ready to Publish | 29 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 28 |
 | documentary | Missing | 6 |
 | documentary | Ready to Publish | 9 |
 | short | Ready to Publish | 114 |
@@ -24,7 +25,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 114 | 114 | 114 | 114 | 0 | 0 | 0 | 0 |
 | creative | 36 | 36 | 36 | 36 | 0 | 0 | 0 | 0 |
 | documentary | 9 | 9 | 9 | 9 | 0 | 0 | 6 | 6 |
-| doc-short | 29 | 29 | 29 | 29 | 0 | 0 | 0 | 0 |
+| doc-short | 29 | 29 | 29 | 29 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -54,7 +55,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 25 Dec | 17:10 | 14:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 25 Dec | 17:10 | 14:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Published | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 18:40 | 15:40 | Short | The Moon Is Moving Away | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 03:40 | 00:40 | Short | Time Moves Differently in Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 05:40 | 02:40 | Short | Antarctica Is a Desert | Ready to Publish | YouTube, Instagram, Facebook |

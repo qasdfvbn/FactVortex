@@ -1,0 +1,78 @@
+{
+ "id": "d09-2-fact-masters-of-disguise",
+ "title": "The True Masters of Colour Change Live in the Sea",
+ "thumbnail_text": [
+  "THOUSANDS OF",
+  ""
+ ],
+ "beats": [
+  {
+   "text": "The true masters of colour change live in the sea.",
+   "keyword": "THOUSANDS OF"
+  },
+  {
+   "text": "A cuttlefish has thousands of tiny sacs of pigment in its skin, each one opened and closed by muscles controlled directly by its brain.",
+   "keyword": ""
+  },
+  {
+   "text": "It can change its colour and pattern in less than a second, and even raise small bumps to copy the texture of rocks and seaweed.",
+   "keyword": "UNDER ONE SECOND"
+  },
+  {
+   "text": "Discover the full story on our YouTube channel.",
+   "keyword": "FULL DOCUMENTARY"
+  }
+ ],
+ "description": "The true masters of colour change live in the sea. Here is what scientists found.\n\nA cuttlefish has thousands of tiny sacs of pigment in its skin, each one opened and closed by muscles controlled directly by its brain.\n\n#Cuttlefish #Camouflage #AnimalCamouflage #Chameleon #Documentary #FactVortex #Shorts",
+ "tags": [
+  "cuttlefish",
+  "camouflage",
+  "animal camouflage",
+  "chameleon",
+  "octopus",
+  "stick insect",
+  "leaf insect",
+  "orchid mantis",
+  "glass frog",
+  "flounder",
+  "documentary",
+  "shorts"
+ ],
+ "sources": [
+  "Stevens & Merilaita (2009) Animal camouflage: current issues and new perspectives, Philosophical Transactions of the Royal Society B 364",
+  "Teyssier et al. (2015) Photonic crystals cause active colour change in chameleons, Nature Communications 6",
+  "Hanlon (2007) Cephalopod dynamic camouflage, Current Biology 17; Marshall & Messenger (1996) Colour-blind camouflage, Nature 382",
+  "Norman, Finn & Tregenza (2001) Dynamic mimicry in an Indo-Malayan octopus, Proceedings of the Royal Society B 268",
+  "O'Hanlon et al. (2014) Pollinator deception in the orchid mantis, The American Naturalist 183",
+  "Caro et al. (2019) Benefits of zebra stripes: behaviour of tabanid flies around zebras and horses, PLoS ONE 14"
+ ],
+ "media": [
+  "cuttlefish",
+  "cuttlefish skin",
+  "cuttlefish skin",
+  "cuttlefish color",
+  "cuttlefish",
+  "cuttlefish",
+  "cuttlefish swimming",
+  "cuttlefish camouflage",
+  "cuttlefish skin"
+ ],
+ "documentary": {
+  "id": "09-masters-of-disguise",
+  "title": "Masters of Disguise: The Secret Art of Animal Camouflage",
+  "short_title": "Masters of Disguise",
+  "youtube_id": "EnWAyeyPGcE",
+  "url": "https://youtu.be/EnWAyeyPGcE"
+ },
+ "doc_short": {
+  "kind": "fact",
+  "n": 2,
+  "chapters": [
+   2
+  ]
+ },
+ "format": "doc-short",
+ "publish_at": "2026-12-25T14:10:00Z",
+ "platforms": "youtube,instagram,facebook",
+ "published_at": "2026-12-25T14:11:17Z"
+}
