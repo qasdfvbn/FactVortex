@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-25T01:57Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-25T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **121**; Short slots without a script: **0**
+- Short scripts in stock: **120**; Short slots without a script: **0**
 - Documentary scripts in stock: **9**; documentary slots without a script: **6**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 25 Dec | 05:40 | 02:40 | Short | It May Rain Diamonds on Other Planets | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 07:40 | 04:40 | Creative Short | How Scientists Find Where an Earthquake Started | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 08:55 | 05:55 | Doc Short | The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 15:40 | 12:40 | Creative Short | A Submarine Sinks by Letting the Sea In | Ready to Publish | YouTube, Instagram, Facebook |
@@ -249,3 +248,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 23 Jan | 18:40 | 15:40 | Short | Our Galaxy Is on a Collision Course | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Sun 24 Jan | 03:40 | 00:40 | Short | Astronauts Say Space Smells Like Steak | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 05:40 | 02:40 | Short | A Comet's Tail Always Points Away From the Sun | Ready to Publish | YouTube, Instagram, Facebook |

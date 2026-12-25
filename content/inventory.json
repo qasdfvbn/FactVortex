@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-25T01:57Z",
+ "generated": "2026-12-25T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-25T02:40:00Z",
-   "kind": "short",
-   "id": "051-diamond-rain",
-   "title": "It May Rain Diamonds on Other Planets",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-25T04:40:00Z",
    "kind": "creative",
@@ -2022,6 +2012,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-24T02:40:00Z",
+   "kind": "short",
+   "id": "163-comet-tails",
+   "title": "A Comet's Tail Always Points Away From the Sun",
+   "category": "Space and Astronomy",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
@@ -2068,9 +2068,9 @@
    }
   },
   "slots": {
-   "short": 112,
    "creative": 38,
    "doc-short": 30,
+   "short": 112,
    "documentary": 15
   },
   "status": {
@@ -2080,16 +2080,16 @@
    "documentary: Ready to Publish": 9,
    "short: Ready to Publish": 112
   },
-  "short_scripts_in_stock": 121,
+  "short_scripts_in_stock": 120,
   "documentary_scripts_in_stock": 9,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 26,
    "Extreme Nature": 25,
    "Animal Survival": 10,
    "Strange Science Facts": 31,
+   "Space and Astronomy": 26,
    "Extraordinary Scientific Discoveries": 9,
    "Wildlife and Animals": 35,
    "Human Body": 17,

@@ -40,5 +40,8 @@
  ],
  "sources": [
   "SLAC National Accelerator Laboratory: diamond rain experiments (Kraus et al. 2017; He et al. 2022)"
- ]
+ ],
+ "cta_variant": "comment",
+ "format": "real",
+ "published_at": "2026-12-25T02:41:10Z"
 }
