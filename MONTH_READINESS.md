@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-25T15:52Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-25T18:58Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 114 | 114 | 114 | 114 | 0 | 0 | 0 |
 | شورت إبداعي | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
-| مقتطف وثائقي | 29 | 29 | 29 | 29 | 1 | 0 | 0 |
-| **المجموع** | 188 | 188 | 188 | 188 | 1 | 0 | 6 |
+| مقتطف وثائقي | 28 | 28 | 28 | 28 | 0 | 0 | 0 |
+| **المجموع** | 187 | 187 | 187 | 187 | 0 | 0 | 6 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 25/12 17:10 | 25/12 14:10 | مقتطف وثائقي | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | منشور | — | [facebook](https://www.facebook.com/reel/1477462497320923/) [instagram](https://www.instagram.com/reel/DhX9czuPQCY/) [youtube](https://youtu.be/PAeThSdlKDI) |
 | السبت 26/12 03:40 | 26/12 00:40 | شورت | 053-time-dilation | Time Moves Differently in Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/053-time-dilation.tar (sha256 3a26efb9e6) | — |
 | السبت 26/12 05:40 | 26/12 02:40 | شورت | 054-antarctica-desert | Antarctica Is a Desert | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/054-antarctica-desert.tar (sha256 523f70ff4d) | — |
 | السبت 26/12 07:40 | 26/12 04:40 | شورت إبداعي | c025-earth-history-one-day | If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c025-earth-history-one-day.tar (sha256 db91dee24f) | — |

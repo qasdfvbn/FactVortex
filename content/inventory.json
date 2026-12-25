@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-25T15:52Z",
+ "generated": "2026-12-25T18:58Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-25T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d09-2-fact-masters-of-disguise",
-   "title": "The True Masters of Colour Change Live in the Sea",
-   "category": "Animal Survival",
-   "status": "Published",
-   "doc": "09-masters-of-disguise",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-26T00:40:00Z",
    "kind": "short",
@@ -2044,25 +2033,24 @@
     "to prepare": 6
    },
    "doc-short": {
-    "script ready": 29,
-    "video produced": 29,
-    "passed review": 29,
-    "scheduled": 29,
-    "published": 1,
+    "script ready": 28,
+    "video produced": 28,
+    "passed review": 28,
+    "scheduled": 28,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 29,
    "short": 114,
    "creative": 36,
+   "doc-short": 28,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 36,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 28,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
@@ -2074,10 +2062,10 @@
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Animal Survival": 9,
    "Space and Astronomy": 28,
    "Strange Science Facts": 29,
    "Extraordinary Scientific Discoveries": 9,
+   "Animal Survival": 8,
    "Extreme Nature": 24,
    "Wildlife and Animals": 36,
    "Human Body": 17,
@@ -2117,9 +2105,9 @@
   }
  },
  "resources": {
-  "shorts": 179,
+  "shorts": 178,
   "documentaries": 15,
-  "runner_hours": 69.3,
+  "runner_hours": 69.0,
   "artifact_gb": 11.4,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
