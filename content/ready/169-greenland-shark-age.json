@@ -1,0 +1,19 @@
+{
+ "id": "169-greenland-shark-age",
+ "kind": "short",
+ "asset": "169-greenland-shark-age.tar",
+ "sha256": "b6978f5ee4c3a407a7780bf4a279cf0580dd9d17fe8528dd965580a703b1eb4d",
+ "bytes": 25057280,
+ "video_key": "d9d8ad67a911b772d068",
+ "qc": "PASS",
+ "rendered": "2026-12-25T05:13:15Z",
+ "run": "51729182622",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 11,
+  "video_shots": 11,
+  "cover": "PASS"
+ },
+ "artifact": true
+}

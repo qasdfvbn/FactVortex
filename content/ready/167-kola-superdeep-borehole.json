@@ -1,0 +1,19 @@
+{
+ "id": "167-kola-superdeep-borehole",
+ "kind": "short",
+ "asset": "167-kola-superdeep-borehole.tar",
+ "sha256": "73521b5253c289e921cd64795e1bde36947710dfcd2e356f6bc18f172f5796e1",
+ "bytes": 21606400,
+ "video_key": "180974007f8a2724a431",
+ "qc": "PASS",
+ "rendered": "2026-12-25T05:14:26Z",
+ "run": "51729182622",
+ "checks": {
+  "studio_qc": "PASS",
+  "voice": "edge-tts",
+  "sources": 12,
+  "video_shots": 12,
+  "cover": "PASS"
+ },
+ "artifact": true
+}
