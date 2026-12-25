@@ -2460,6 +2460,40 @@
    "sha256": "9c058c953d9b0030e11a69d6f6691d4f143de052910ee89d032365b27d752090",
    "title": "How Scientists Find Where an Earthquake Started"
   },
+  "c024-how-submarines-dive": {
+   "created": "2026-12-25T12:40:05Z",
+   "id": "c024-how-submarines-dive",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Submarine Sinks by Letting the Sea In\n\nA submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control buoyancy with a gas-filled swim bladder.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Ocean #Technology",
+     "last_attempt": "2026-12-25T12:40:36Z",
+     "post_id": "1611091324383237",
+     "status": "published",
+     "updated": "2026-12-25T12:41:04Z",
+     "url": "https://www.facebook.com/reel/1611091324383237/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Submarine Sinks by Letting the Sea In 🤯\n\nA submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Ocean #Technology #ScienceExplained #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-25T12:40:06Z",
+     "post_id": "17888628681524199",
+     "status": "published",
+     "updated": "2026-12-25T12:40:35Z",
+     "url": "https://www.instagram.com/reel/DhXzJUeubry/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-25T12:40:05Z",
+     "post_id": "6dHCmNdhtvo",
+     "status": "published",
+     "updated": "2026-12-25T12:40:05Z",
+     "url": "https://youtu.be/6dHCmNdhtvo"
+    }
+   },
+   "sha256": "c98c08b2f19cd3a0e6d1b8014fa5a815e028ff818e840bf7b8f44e22afbc9a99",
+   "title": "A Submarine Sinks by Letting the Sea In"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
@@ -2936,6 +2970,40 @@
    "sha256": "50c36c8d5e50f2a67cea5e6624faaa35be266c60ff7cb6cb132cb3b5a7e29eb2",
    "title": "Earth on Fire | Documentary Teaser"
   },
+  "d09-1-moment-masters-of-disguise": {
+   "created": "2026-12-25T05:55:04Z",
+   "id": "d09-1-moment-masters-of-disguise",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower\n\nThe orchid mantis of Southeast Asia looks like a pink and white flower. A scene from our documentary Masters of Disguise.\n\n#StickInsect #LeafInsect #OrchidMantis\n\n🎬 Watch the full documentary “Masters of Disguise” on YouTube:\n▶️ https://youtu.be/EnWAyeyPGcE\n\nPhotos via Pixabay: RoyDonskoy (Pixabay Content License); doradoimaging (Pixabay Content License); Vassilis-Lappas (Pixabay Content License); MagicTV (Pixabay Content License); BlenderTimer (Pixabay Content License); kieutruongphoto (Pixabay Content License); Nawalescape (Pixabay Content License); TRAPHITHO (Pixabay Content License); adege (Pixabay Content License); PonVintage (Pixabay Content License)",
+     "last_attempt": "2026-12-25T05:55:41Z",
+     "post_id": "1852829592712589",
+     "status": "published",
+     "updated": "2026-12-25T05:56:21Z",
+     "url": "https://www.facebook.com/reel/1852829592712589/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower 🤯\n\nThe orchid mantis of Southeast Asia looks like a pink and white flower. A scene from our documentary Masters of Disguise.\n\n🎬 Watch the full documentary “Masters of Disguise” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#StickInsect #LeafInsect #OrchidMantis #Camouflage #AnimalCamouflage #Chameleon\n\nPhotos via Pixabay: RoyDonskoy (Pixabay Content License); doradoimaging (Pixabay Content License); Vassilis-Lappas (Pixabay Content License); MagicTV (Pixabay Content License); BlenderTimer (Pixabay Content License); kieutruongphoto (Pixabay Content License); Nawalescape (Pixabay Content License); TRAPHITHO (Pixabay Content License); adege (Pixabay Content License); PonVintage (Pixabay Content License)",
+     "last_attempt": "2026-12-25T05:55:07Z",
+     "post_id": "18124450565059329",
+     "status": "published",
+     "updated": "2026-12-25T05:55:40Z",
+     "url": "https://www.instagram.com/reel/DhXEzO1ByOy/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-25T05:55:04Z",
+     "post_id": "Kl4mrp4voqY",
+     "status": "published",
+     "updated": "2026-12-25T05:55:04Z",
+     "url": "https://youtu.be/Kl4mrp4voqY"
+    }
+   },
+   "sha256": "b46ff06f590b53370fac8cfe7f3abaa37111f5299c07c5958512395d38f2a57c",
+   "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower"
+  },
   "d10-1-moment-coral-reefs-cities-under-the-sea": {
    "created": "2026-12-23T06:10:07Z",
    "id": "d10-1-moment-coral-reefs-cities-under-the-sea",
@@ -3037,40 +3105,6 @@
    },
    "sha256": "63a8beb860bd646fac570a85fdc6819ab694a1ea5611503c3f6c31002cd1c630",
    "title": "Cities Under the Sea | Documentary Teaser"
-  },
-  "d09-1-moment-masters-of-disguise": {
-   "created": "2026-12-25T05:55:04Z",
-   "id": "d09-1-moment-masters-of-disguise",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower\n\nThe orchid mantis of Southeast Asia looks like a pink and white flower. A scene from our documentary Masters of Disguise.\n\n#StickInsect #LeafInsect #OrchidMantis\n\n🎬 Watch the full documentary “Masters of Disguise” on YouTube:\n▶️ https://youtu.be/EnWAyeyPGcE\n\nPhotos via Pixabay: RoyDonskoy (Pixabay Content License); doradoimaging (Pixabay Content License); Vassilis-Lappas (Pixabay Content License); MagicTV (Pixabay Content License); BlenderTimer (Pixabay Content License); kieutruongphoto (Pixabay Content License); Nawalescape (Pixabay Content License); TRAPHITHO (Pixabay Content License); adege (Pixabay Content License); PonVintage (Pixabay Content License)",
-     "last_attempt": "2026-12-25T05:55:41Z",
-     "post_id": "1852829592712589",
-     "status": "published",
-     "updated": "2026-12-25T05:56:21Z",
-     "url": "https://www.facebook.com/reel/1852829592712589/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower 🤯\n\nThe orchid mantis of Southeast Asia looks like a pink and white flower. A scene from our documentary Masters of Disguise.\n\n🎬 Watch the full documentary “Masters of Disguise” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#StickInsect #LeafInsect #OrchidMantis #Camouflage #AnimalCamouflage #Chameleon\n\nPhotos via Pixabay: RoyDonskoy (Pixabay Content License); doradoimaging (Pixabay Content License); Vassilis-Lappas (Pixabay Content License); MagicTV (Pixabay Content License); BlenderTimer (Pixabay Content License); kieutruongphoto (Pixabay Content License); Nawalescape (Pixabay Content License); TRAPHITHO (Pixabay Content License); adege (Pixabay Content License); PonVintage (Pixabay Content License)",
-     "last_attempt": "2026-12-25T05:55:07Z",
-     "post_id": "18124450565059329",
-     "status": "published",
-     "updated": "2026-12-25T05:55:40Z",
-     "url": "https://www.instagram.com/reel/DhXEzO1ByOy/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-25T05:55:04Z",
-     "post_id": "Kl4mrp4voqY",
-     "status": "published",
-     "updated": "2026-12-25T05:55:04Z",
-     "url": "https://youtu.be/Kl4mrp4voqY"
-    }
-   },
-   "sha256": "b46ff06f590b53370fac8cfe7f3abaa37111f5299c07c5958512395d38f2a57c",
-   "title": "The Orchid Mantis of Southeast Asia Looks Like a Pink and White Flower"
   }
  }
 }

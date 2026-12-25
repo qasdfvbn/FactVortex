@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-25T11:46Z",
+ "generated": "2026-12-25T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-25T12:40:00Z",
-   "kind": "creative",
-   "id": "c024-how-submarines-dive",
-   "title": "A Submarine Sinks by Letting the Sea In",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "style": "whiteboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-25T14:10:00Z",
    "kind": "doc-short",
@@ -2010,25 +1999,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-24T12:40:00Z",
+   "kind": "short",
+   "id": "165-iss-cost",
+   "title": "The Most Expensive Object Ever Built",
+   "category": "Space and Astronomy",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 113,
-    "video produced": 113,
-    "passed review": 113,
-    "scheduled": 113,
+    "script ready": 114,
+    "video produced": 114,
+    "passed review": 114,
+    "scheduled": 114,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 37,
-    "video produced": 37,
-    "passed review": 37,
-    "scheduled": 37,
+    "script ready": 36,
+    "video produced": 36,
+    "passed review": 36,
+    "scheduled": 36,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2056,17 +2055,17 @@
    }
   },
   "slots": {
-   "creative": 37,
    "doc-short": 29,
-   "short": 113,
+   "short": 114,
+   "creative": 36,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 37,
+   "creative: Ready to Publish": 36,
    "doc-short: Ready to Publish": 29,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
-   "short: Ready to Publish": 113
+   "short: Ready to Publish": 114
   },
   "short_scripts_in_stock": 120,
   "documentary_scripts_in_stock": 9,
@@ -2074,9 +2073,9 @@
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 31,
    "Animal Survival": 9,
-   "Space and Astronomy": 27,
+   "Strange Science Facts": 30,
+   "Space and Astronomy": 28,
    "Extraordinary Scientific Discoveries": 9,
    "Extreme Nature": 24,
    "Wildlife and Animals": 35,

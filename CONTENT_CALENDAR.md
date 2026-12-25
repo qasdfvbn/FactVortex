@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-25T11:46Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-25T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 37 |
+| creative | Ready to Publish | 36 |
 | doc-short | Ready to Publish | 29 |
 | documentary | Missing | 6 |
 | documentary | Ready to Publish | 9 |
-| short | Ready to Publish | 113 |
+| short | Ready to Publish | 114 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 113 | 113 | 113 | 113 | 0 | 0 | 0 | 0 |
-| creative | 37 | 37 | 37 | 37 | 0 | 0 | 0 | 0 |
+| short | 114 | 114 | 114 | 114 | 0 | 0 | 0 | 0 |
+| creative | 36 | 36 | 36 | 36 | 0 | 0 | 0 | 0 |
 | documentary | 9 | 9 | 9 | 9 | 0 | 0 | 6 | 6 |
 | doc-short | 29 | 29 | 29 | 29 | 0 | 0 | 0 | 0 |
 
@@ -31,8 +31,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 35
-- Strange Science Facts: 31
-- Space and Astronomy: 27
+- Strange Science Facts: 30
+- Space and Astronomy: 28
 - Extreme Nature: 24
 - Human Body: 17
 - Ocean and Deep Sea: 16
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 25 Dec | 15:40 | 12:40 | Creative Short | A Submarine Sinks by Letting the Sea In | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 17:10 | 14:10 | Doc Short | The True Masters of Colour Change Live in the Sea (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 25 Dec | 18:40 | 15:40 | Short | The Moon Is Moving Away | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 03:40 | 00:40 | Short | Time Moves Differently in Space | Ready to Publish | YouTube, Instagram, Facebook |
@@ -248,3 +247,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 24 Jan | 03:40 | 00:40 | Short | Astronauts Say Space Smells Like Steak | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 24 Jan | 05:40 | 02:40 | Short | A Comet's Tail Always Points Away From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 24 Jan | 07:40 | 04:40 | Short | The Sun Loses 4 Million Tonnes Every Second | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 15:40 | 12:40 | Short | The Most Expensive Object Ever Built | Ready to Publish | YouTube, Instagram, Facebook |

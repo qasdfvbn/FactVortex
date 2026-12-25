@@ -1,0 +1,72 @@
+{
+ "id": "c024-how-submarines-dive",
+ "title": "A Submarine Sinks by Letting the Sea In",
+ "thumbnail_text": [
+  "HOW SUBS",
+  "DIVE"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "A submarine sinks by letting the sea in.",
+   "keyword": "LETTING THE SEA IN"
+  },
+  {
+   "text": "Its ballast tanks fill with seawater, until it weighs more than the water it pushes aside.",
+   "keyword": "BALLAST TANKS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Vents open",
+     "Seawater floods the tanks",
+     "Sub gets heavier",
+     "It sinks"
+    ]
+   }
+  },
+  {
+   "text": "To surface, compressed air blasts that water back out.",
+   "keyword": "BLOW THE TANKS",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "Air is released",
+     "Water is pushed out",
+     "Sub gets lighter",
+     "It rises"
+    ]
+   }
+  },
+  {
+   "text": "But to hover at one depth, it fine-tunes small trim tanks and steers with its diving planes.",
+   "keyword": "TRIM TANKS"
+  },
+  {
+   "text": "Many fish do something similar with a gas-filled swim bladder. Follow for one strange fact a day.",
+   "keyword": "SWIM BLADDER"
+  }
+ ],
+ "description": "A submarine dives by flooding its ballast tanks with seawater so it becomes denser than the surrounding water (Archimedes' principle), and surfaces by blowing them out with compressed air; trim tanks and diving planes control depth. Many bony fish control buoyancy with a gas-filled swim bladder.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "physics",
+  "ocean",
+  "technology",
+  "science facts",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica, Submarine (ballast and trim tanks)",
+  "Encyclopaedia Britannica, Swim bladder",
+  "Science Learning Hub (University of Waikato), Buoyancy and submarines"
+ ],
+ "media": [
+  "submarine at sea",
+  "submarine underwater",
+  "fish swimming"
+ ],
+ "category": "Strange Science Facts",
+ "style": "whiteboard",
+ "cta_variant": "control",
+ "published_at": "2026-12-25T12:41:05Z"
+}
