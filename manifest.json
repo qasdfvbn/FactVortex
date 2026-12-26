@@ -1,0 +1,40 @@
+{
+ "id": "11-wild-weather",
+ "engine": "real",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 48.0
+  },
+  {
+   "stage": "footage",
+   "seconds": 1575.6
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 42.3
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 1020.3
+  }
+ ],
+ "voice_fallback_paragraphs": 0,
+ "narration_minutes": 9.08,
+ "footage": {
+  "shots": 143,
+  "video_shots": 128,
+  "photo_shots": 15,
+  "video_pct_shots": 89.5,
+  "video_pct_screen_time": 89.2,
+  "unique": 104,
+  "missing": 0,
+  "sources": {
+   "Wikimedia Commons": 35,
+   "Pixabay": 63,
+   "NASA": 6
+  }
+ },
+ "qc": "PASS",
+ "total_seconds": 2866.7
+}
