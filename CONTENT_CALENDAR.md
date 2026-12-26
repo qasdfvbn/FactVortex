@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-26T15:14Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-26T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **116**; Short slots without a script: **0**
+- Short scripts in stock: **115**; Short slots without a script: **1**
 - Documentary scripts in stock: **9**; documentary slots without a script: **6**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,13 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 27 |
 | documentary | Missing | 6 |
 | documentary | Ready to Publish | 9 |
-| short | Ready to Publish | 116 |
+| short | Missing | 1 |
+| short | Ready to Publish | 115 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 116 | 116 | 116 | 116 | 0 | 0 | 0 | 0 |
+| short | 115 | 115 | 115 | 115 | 0 | 0 | 1 | 1 |
 | creative | 34 | 34 | 34 | 34 | 0 | 0 | 0 | 0 |
 | documentary | 9 | 9 | 9 | 9 | 0 | 0 | 6 | 6 |
 | doc-short | 27 | 27 | 27 | 27 | 0 | 0 | 0 | 0 |
@@ -31,7 +32,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 38
-- Strange Science Facts: 28
+- Strange Science Facts: 27
 - Space and Astronomy: 26
 - Extreme Nature: 25
 - Human Body: 17
@@ -54,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 26 Dec | 18:40 | 15:40 | Short | Water Can Boil and Freeze Together | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 03:10 | 00:10 | **Documentary** | Wild Weather: The Science of Earth's Most Powerful Storms | Ready to Publish | YouTube |
 | Sun 27 Dec | 03:40 | 00:40 | Short | The Earth Has a Hidden Magnetic Shield | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 05:40 | 02:40 | Short | Ancient Romans Made Remarkable Concrete | Ready to Publish | YouTube, Instagram, Facebook |
@@ -246,3 +246,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 25 Jan | 05:40 | 02:40 | Short | Honeybees Give Directions by Dancing | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 25 Jan | 07:40 | 04:40 | Short | The Greenland Shark Can Live for Centuries | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 25 Jan | 15:40 | 12:40 | Short | Naked Mole-Rats Survive 18 Minutes With Zero Oxygen | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 25 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-26T15:14Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-26T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 116 | 116 | 116 | 116 | 0 | 0 | 0 |
+| شورت | 115 | 115 | 115 | 115 | 0 | 0 | 1 |
 | شورت إبداعي | 34 | 34 | 34 | 34 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
 | مقتطف وثائقي | 27 | 27 | 27 | 27 | 0 | 0 | 0 |
-| **المجموع** | 186 | 186 | 186 | 186 | 0 | 0 | 6 |
+| **المجموع** | 185 | 185 | 185 | 185 | 0 | 0 | 7 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 26/12 18:40 | 26/12 15:40 | شورت | 055-water-triple-point | Water Can Boil and Freeze Together | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/055-water-triple-point.tar (sha256 2e92c50f0c) | — |
 | الأحد 27/12 03:10 | 27/12 00:10 | وثائقي | 11-wild-weather | Wild Weather: The Science of Earth's Most Powerful Storms | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/11-wild-weather.tar (sha256 3630368fa7) | — |
 | الأحد 27/12 03:40 | 27/12 00:40 | شورت | 056-earth-magnetic-shield | The Earth Has a Hidden Magnetic Shield | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/056-earth-magnetic-shield.tar (sha256 9b4870b472) | — |
 | الأحد 27/12 05:40 | 27/12 02:40 | شورت | 057-roman-concrete | Ancient Romans Made Remarkable Concrete | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/057-roman-concrete.tar (sha256 99efea115d) | — |
@@ -219,6 +218,7 @@
 | الاثنين 25/01 05:40 | 25/01 02:40 | شورت | 168-honeybee-waggle-dance | Honeybees Give Directions by Dancing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/168-honeybee-waggle-dance.tar (sha256 f72e1bf6f6) | — |
 | الاثنين 25/01 07:40 | 25/01 04:40 | شورت | 169-greenland-shark-age | The Greenland Shark Can Live for Centuries | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/169-greenland-shark-age.tar (sha256 b6978f5ee4) | — |
 | الاثنين 25/01 15:40 | 25/01 12:40 | شورت | 170-naked-mole-rat-no-oxygen | Naked Mole-Rats Survive 18 Minutes With Zero Oxygen | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/170-naked-mole-rat-no-oxygen.tar (sha256 5b58fbec7a) | — |
+| الاثنين 25/01 18:40 | 25/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -317,3 +317,4 @@
 | 2026-12-26 04:40 | c025-earth-history-one-day | If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight | [رابط](https://youtu.be/OCJGTy90Ahg) | [رابط](https://www.instagram.com/reel/DhZhAvghkCE/) | [رابط](https://www.facebook.com/reel/1257075687295177/) |
 | 2026-12-26 08:10 | d09-3-teaser-masters-of-disguise | Masters of Disguise / Documentary Teaser | [رابط](https://youtu.be/UoiIpm99Zz4) | [رابط](https://www.instagram.com/reel/DhZ5CrXMlyO/) | [رابط](https://www.facebook.com/reel/1520592563344071/) |
 | 2026-12-26 12:40 | c026-mars-gravity | On Mars You Would Weigh 38 Percent as Much | [رابط](https://youtu.be/kV5cGgPwEt4) | [رابط](https://www.instagram.com/reel/DhaX8yGo0A-/) | [رابط](https://www.facebook.com/reel/2151832992363586/) |
+| 2026-12-26 15:40 | 055-water-triple-point | Water Can Boil and Freeze Together | [رابط](https://youtu.be/byKlqQweXDg) | [رابط](https://www.instagram.com/reel/DhasikqNX1r/) | [رابط](https://www.facebook.com/reel/2390025635132865/) |

@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-26T15:14Z",
+ "generated": "2026-12-26T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-26T15:40:00Z",
-   "kind": "short",
-   "id": "055-water-triple-point",
-   "title": "Water Can Boil and Freeze Together",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-27T00:10:00Z",
    "kind": "documentary",
@@ -1985,19 +1975,28 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-25T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 116,
-    "video produced": 116,
-    "passed review": 116,
-    "scheduled": 116,
+    "script ready": 115,
+    "video produced": 115,
+    "passed review": 115,
+    "scheduled": 115,
     "published": 0,
     "planned only": 0,
-    "missing": 0,
-    "to prepare": 0
+    "missing": 1,
+    "to prepare": 1
    },
    "creative": {
     "script ready": 34,
@@ -2031,8 +2030,8 @@
    }
   },
   "slots": {
-   "short": 116,
    "documentary": 15,
+   "short": 116,
    "creative": 34,
    "doc-short": 27
   },
@@ -2041,16 +2040,17 @@
    "doc-short: Ready to Publish": 27,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
-   "short: Ready to Publish": 116
+   "short: Missing": 1,
+   "short: Ready to Publish": 115
   },
-  "short_scripts_in_stock": 116,
+  "short_scripts_in_stock": 115,
   "documentary_scripts_in_stock": 9,
-  "short_scripts_needed": 0,
+  "short_scripts_needed": 1,
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 28,
    "Extreme Nature": 25,
+   "Strange Science Facts": 27,
    "Wildlife and Animals": 38,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,

@@ -46,5 +46,8 @@
  ],
  "sources": [
   "NIST: triple point of water (0.01 °C, 611.657 Pa)"
- ]
+ ],
+ "cta_variant": "every_day",
+ "format": "real",
+ "published_at": "2026-12-26T15:41:22Z"
 }

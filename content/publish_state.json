@@ -3343,6 +3343,40 @@
    },
    "sha256": "a8a9d6c14db2d3a9229a5c36a9fea22f6dd018c2a8dfa029e7bc12ca81e8c9c9",
    "title": "On Mars You Would Weigh 38 Percent as Much"
+  },
+  "055-water-triple-point": {
+   "created": "2026-12-26T15:40:05Z",
+   "id": "055-water-triple-point",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Water Can Boil and Freeze Together\n\nUnder very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nHad you heard this before? Which water fact should we cover next?\n\n#Water #Boil #Freeze\n\nPhotos via Pixabay & Wikimedia Commons: Nesnad (CC BY 4.0); adege (Pixabay Content License); Life-Of-Vids (Pixabay Content License); 19168820 (Pixabay Content License); TravelGardenB (Pixabay Content License); Sillerkiil (CC0); Afzaal0001 (Pixabay Content License); u_pe0awg2zhi (Pixabay Content License); KIMDAEJEUNG (Pixabay Content License)",
+     "last_attempt": "2026-12-26T15:40:41Z",
+     "post_id": "2390025635132865",
+     "status": "published",
+     "updated": "2026-12-26T15:41:21Z",
+     "url": "https://www.facebook.com/reel/2390025635132865/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Water Can Boil and Freeze Together 🤯\n\nUnder very specific conditions, solid ice, liquid water, and water vapor can coexist in equilibrium.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Water #Boil #Freeze #Together #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Nesnad (CC BY 4.0); adege (Pixabay Content License); Life-Of-Vids (Pixabay Content License); 19168820 (Pixabay Content License); TravelGardenB (Pixabay Content License); Sillerkiil (CC0); Afzaal0001 (Pixabay Content License); u_pe0awg2zhi (Pixabay Content License); KIMDAEJEUNG (Pixabay Content License)",
+     "last_attempt": "2026-12-26T15:40:06Z",
+     "post_id": "18120624449013658",
+     "status": "published",
+     "updated": "2026-12-26T15:40:40Z",
+     "url": "https://www.instagram.com/reel/DhasikqNX1r/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-26T15:40:05Z",
+     "post_id": "byKlqQweXDg",
+     "status": "published",
+     "updated": "2026-12-26T15:40:05Z",
+     "url": "https://youtu.be/byKlqQweXDg"
+    }
+   },
+   "sha256": "baf0abcd600747532a60401333f58a72d4acea0e4c56c88d1af457b5af8c2569",
+   "title": "Water Can Boil and Freeze Together"
   }
  }
 }
