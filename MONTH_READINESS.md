@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-26T00:32Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-26T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 26/12 03:40 | 26/12 00:40 | شورت | 053-time-dilation | Time Moves Differently in Space | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/053-time-dilation.tar (sha256 3a26efb9e6) | — |
 | السبت 26/12 05:40 | 26/12 02:40 | شورت | 054-antarctica-desert | Antarctica Is a Desert | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/054-antarctica-desert.tar (sha256 523f70ff4d) | — |
 | السبت 26/12 07:40 | 26/12 04:40 | شورت إبداعي | c025-earth-history-one-day | If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c025-earth-history-one-day.tar (sha256 db91dee24f) | — |
 | السبت 26/12 11:10 | 26/12 08:10 | مقتطف وثائقي | d09-3-teaser-masters-of-disguise | Masters of Disguise / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-3-teaser-masters-of-disguise.tar (sha256 3cccf607d8) | — |
@@ -220,6 +219,7 @@
 | الأحد 24/01 07:40 | 24/01 04:40 | شورت | 164-sun-losing-mass | The Sun Loses 4 Million Tonnes Every Second | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/164-sun-losing-mass.tar (sha256 24c9495f0b) | — |
 | الأحد 24/01 15:40 | 24/01 12:40 | شورت | 165-iss-cost | The Most Expensive Object Ever Built | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/165-iss-cost.tar (sha256 53fac9c719) | — |
 | الأحد 24/01 18:40 | 24/01 15:40 | شورت | 166-wombat-cube-poop | Wombats Make Cube-Shaped Poop | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/166-wombat-cube-poop.tar (sha256 f6d0c8cb2e) | — |
+| الاثنين 25/01 03:40 | 25/01 00:40 | شورت | 167-kola-superdeep-borehole | The Deepest Hole Humans Ever Dug | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/167-kola-superdeep-borehole.tar (sha256 73521b5253) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -313,3 +313,4 @@
 | 2026-12-25 12:40 | c024-how-submarines-dive | A Submarine Sinks by Letting the Sea In | [رابط](https://youtu.be/6dHCmNdhtvo) | [رابط](https://www.instagram.com/reel/DhXzJUeubry/) | [رابط](https://www.facebook.com/reel/1611091324383237/) |
 | 2026-12-25 14:10 | d09-2-fact-masters-of-disguise | The True Masters of Colour Change Live in the Sea | [رابط](https://youtu.be/PAeThSdlKDI) | [رابط](https://www.instagram.com/reel/DhX9czuPQCY/) | [رابط](https://www.facebook.com/reel/1477462497320923/) |
 | 2026-12-25 15:40 | 052-moon-moving-away | The Moon Is Moving Away | [رابط](https://youtu.be/WxnfHRlL0LU) | [رابط](https://www.instagram.com/reel/DhYHvk4hRUF/) | [رابط](https://www.facebook.com/reel/1227097969990260/) |
+| 2026-12-26 00:40 | 053-time-dilation | Time Moves Differently in Space | [رابط](https://youtu.be/etG4jbjbpKE) | [رابط](https://www.instagram.com/reel/DhZFizbhACS/) | [رابط](https://www.facebook.com/reel/2224387608152587/) |

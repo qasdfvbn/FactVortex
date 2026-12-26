@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-26T00:32Z",
+ "generated": "2026-12-26T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-26T00:40:00Z",
-   "kind": "short",
-   "id": "053-time-dilation",
-   "title": "Time Moves Differently in Space",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-26T02:40:00Z",
    "kind": "short",
@@ -1998,6 +1988,16 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-25T00:40:00Z",
+   "kind": "short",
+   "id": "167-kola-superdeep-borehole",
+   "title": "The Deepest Hole Humans Ever Dug",
+   "category": "Extreme Nature",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 3
   }
  ],
  "summary": {
@@ -2056,17 +2056,17 @@
    "documentary: Ready to Publish": 9,
    "short: Ready to Publish": 114
   },
-  "short_scripts_in_stock": 119,
+  "short_scripts_in_stock": 118,
   "documentary_scripts_in_stock": 9,
   "short_scripts_needed": 0,
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 28,
    "Strange Science Facts": 29,
    "Extraordinary Scientific Discoveries": 9,
    "Animal Survival": 8,
-   "Extreme Nature": 24,
+   "Space and Astronomy": 27,
+   "Extreme Nature": 25,
    "Wildlife and Animals": 36,
    "Human Body": 17,
    "Ocean and Deep Sea": 16,

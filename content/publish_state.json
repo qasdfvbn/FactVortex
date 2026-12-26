@@ -3173,6 +3173,40 @@
    },
    "sha256": "63a8beb860bd646fac570a85fdc6819ab694a1ea5611503c3f6c31002cd1c630",
    "title": "Cities Under the Sea | Documentary Teaser"
+  },
+  "053-time-dilation": {
+   "created": "2026-12-26T00:40:05Z",
+   "id": "053-time-dilation",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Time Moves Differently in Space\n\nTime doesn't pass at exactly the same rate everywhere.\n\nHad you heard this before? Which time fact should we cover next?\n\n#Time #Moves #Differently\n\nPhotos via NASA: Ryan Fitzgibbons, Kelly Brunt, Adriana M (public domain); NASA (public domain); Joy Ng, Emil Lawrence Kepko, Charles E.  (public domain); Genna Duberstein, Ernie Wright (public domain); Ryan Fitzgibbons, Adriana Manrique Gutie (public domain)",
+     "last_attempt": "2026-12-26T00:40:40Z",
+     "post_id": "2224387608152587",
+     "status": "published",
+     "updated": "2026-12-26T00:41:10Z",
+     "url": "https://www.facebook.com/reel/2224387608152587/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Time Moves Differently in Space 🤯\n\nTime doesn't pass at exactly the same rate everywhere.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Time #Moves #Differently #Space #ScienceFacts #DidYouKnow\n\nPhotos via NASA: Ryan Fitzgibbons, Kelly Brunt, Adriana M (public domain); NASA (public domain); Joy Ng, Emil Lawrence Kepko, Charles E.  (public domain); Genna Duberstein, Ernie Wright (public domain); Ryan Fitzgibbons, Adriana Manrique Gutie (public domain)",
+     "last_attempt": "2026-12-26T00:40:06Z",
+     "post_id": "17988732240130394",
+     "status": "published",
+     "updated": "2026-12-26T00:40:40Z",
+     "url": "https://www.instagram.com/reel/DhZFizbhACS/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-26T00:40:05Z",
+     "post_id": "etG4jbjbpKE",
+     "status": "published",
+     "updated": "2026-12-26T00:40:05Z",
+     "url": "https://youtu.be/etG4jbjbpKE"
+    }
+   },
+   "sha256": "fa09ce3cac9b7c02b348c3ae01fbb57872832fb30a96ea8b048edf186a013d50",
+   "title": "Time Moves Differently in Space"
   }
  }
 }
