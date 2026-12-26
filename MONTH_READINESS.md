@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-26T02:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-26T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,8 +17,8 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 114 | 114 | 114 | 114 | 0 | 0 | 0 |
-| شورت إبداعي | 36 | 36 | 36 | 36 | 0 | 0 | 0 |
+| شورت | 115 | 115 | 115 | 115 | 0 | 0 | 0 |
+| شورت إبداعي | 35 | 35 | 35 | 35 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
 | مقتطف وثائقي | 28 | 28 | 28 | 28 | 0 | 0 | 0 |
 | **المجموع** | 187 | 187 | 187 | 187 | 0 | 0 | 6 |
@@ -27,7 +27,6 @@
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 26/12 07:40 | 26/12 04:40 | شورت إبداعي | c025-earth-history-one-day | If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c025-earth-history-one-day.tar (sha256 db91dee24f) | — |
 | السبت 26/12 11:10 | 26/12 08:10 | مقتطف وثائقي | d09-3-teaser-masters-of-disguise | Masters of Disguise / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d09-3-teaser-masters-of-disguise.tar (sha256 3cccf607d8) | — |
 | السبت 26/12 15:40 | 26/12 12:40 | شورت إبداعي | c026-mars-gravity | On Mars You Would Weigh 38 Percent as Much | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c026-mars-gravity.tar (sha256 52281d794e) | — |
 | السبت 26/12 18:40 | 26/12 15:40 | شورت | 055-water-triple-point | Water Can Boil and Freeze Together | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/055-water-triple-point.tar (sha256 2e92c50f0c) | — |
@@ -220,6 +219,7 @@
 | الأحد 24/01 18:40 | 24/01 15:40 | شورت | 166-wombat-cube-poop | Wombats Make Cube-Shaped Poop | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/166-wombat-cube-poop.tar (sha256 f6d0c8cb2e) | — |
 | الاثنين 25/01 03:40 | 25/01 00:40 | شورت | 167-kola-superdeep-borehole | The Deepest Hole Humans Ever Dug | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/167-kola-superdeep-borehole.tar (sha256 73521b5253) | — |
 | الاثنين 25/01 05:40 | 25/01 02:40 | شورت | 168-honeybee-waggle-dance | Honeybees Give Directions by Dancing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/168-honeybee-waggle-dance.tar (sha256 f72e1bf6f6) | — |
+| الاثنين 25/01 07:40 | 25/01 04:40 | شورت | 169-greenland-shark-age | The Greenland Shark Can Live for Centuries | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/169-greenland-shark-age.tar (sha256 b6978f5ee4) | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -315,3 +315,4 @@
 | 2026-12-25 15:40 | 052-moon-moving-away | The Moon Is Moving Away | [رابط](https://youtu.be/WxnfHRlL0LU) | [رابط](https://www.instagram.com/reel/DhYHvk4hRUF/) | [رابط](https://www.facebook.com/reel/1227097969990260/) |
 | 2026-12-26 00:40 | 053-time-dilation | Time Moves Differently in Space | [رابط](https://youtu.be/etG4jbjbpKE) | [رابط](https://www.instagram.com/reel/DhZFizbhACS/) | [رابط](https://www.facebook.com/reel/2224387608152587/) |
 | 2026-12-26 02:40 | 054-antarctica-desert | Antarctica Is a Desert | [رابط](https://youtu.be/UKwZHbxBr1U) | [رابط](https://www.instagram.com/reel/DhZTR5qKuzY/) | [رابط](https://www.facebook.com/reel/1076466078817623/) |
+| 2026-12-26 04:40 | c025-earth-history-one-day | If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight | [رابط](https://youtu.be/OCJGTy90Ahg) | [رابط](https://www.instagram.com/reel/DhZhAvghkCE/) | [رابط](https://www.facebook.com/reel/1257075687295177/) |

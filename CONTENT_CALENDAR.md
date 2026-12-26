@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-26T02:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-26T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -11,18 +11,18 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 36 |
+| creative | Ready to Publish | 35 |
 | doc-short | Ready to Publish | 28 |
 | documentary | Missing | 6 |
 | documentary | Ready to Publish | 9 |
-| short | Ready to Publish | 114 |
+| short | Ready to Publish | 115 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 114 | 114 | 114 | 114 | 0 | 0 | 0 | 0 |
-| creative | 36 | 36 | 36 | 36 | 0 | 0 | 0 | 0 |
+| short | 115 | 115 | 115 | 115 | 0 | 0 | 0 | 0 |
+| creative | 35 | 35 | 35 | 35 | 0 | 0 | 0 | 0 |
 | documentary | 9 | 9 | 9 | 9 | 0 | 0 | 6 | 6 |
 | doc-short | 28 | 28 | 28 | 28 | 0 | 0 | 0 | 0 |
 
@@ -35,10 +35,10 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Space and Astronomy: 27
 - Extreme Nature: 25
 - Human Body: 17
-- Ocean and Deep Sea: 16
+- Ocean and Deep Sea: 17
 - Dinosaurs: 13
-- Extraordinary Scientific Discoveries: 9
 - Animal Survival: 8
+- Extraordinary Scientific Discoveries: 8
 - Scientific Mysteries: 7
 
 ## Resources (free limits)
@@ -54,7 +54,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 26 Dec | 07:40 | 04:40 | Creative Short | If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 11:10 | 08:10 | Doc Short | Masters of Disguise – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 15:40 | 12:40 | Creative Short | On Mars You Would Weigh 38 Percent as Much | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 26 Dec | 18:40 | 15:40 | Short | Water Can Boil and Freeze Together | Ready to Publish | YouTube, Instagram, Facebook |
@@ -247,3 +246,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 24 Jan | 18:40 | 15:40 | Short | Wombats Make Cube-Shaped Poop | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 25 Jan | 03:40 | 00:40 | Short | The Deepest Hole Humans Ever Dug | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 25 Jan | 05:40 | 02:40 | Short | Honeybees Give Directions by Dancing | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 25 Jan | 07:40 | 04:40 | Short | The Greenland Shark Can Live for Centuries | Ready to Publish | YouTube, Instagram, Facebook |

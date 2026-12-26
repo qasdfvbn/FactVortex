@@ -1,0 +1,75 @@
+{
+ "id": "c025-earth-history-one-day",
+ "title": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight",
+ "thumbnail_text": [
+  "6 SECONDS",
+  "TO MIDNIGHT"
+ ],
+ "format": "creative",
+ "beats": [
+  {
+   "text": "Make Earth's history one day. Humans appear 6 seconds before midnight.",
+   "keyword": "ONE DAY",
+   "visual": {
+    "type": "steps",
+    "items": [
+     "00:00 Earth forms",
+     "04:26 First signs of life",
+     "21:09 Shelled animals",
+     "23:39 Dinosaurs vanish"
+    ]
+   }
+  },
+  {
+   "text": "Earth forms at midnight, 4.54 billion years ago.",
+   "keyword": "00:00",
+   "visual": {
+    "type": "number",
+    "value": 4.54,
+    "unit": "billion years",
+    "label": "ago"
+   }
+  },
+  {
+   "text": "The earliest signs of life appear by about half past 4 in the morning.",
+   "keyword": "04:26"
+  },
+  {
+   "text": "And yet animals with hard shells only show up around 9 in the evening, and the dinosaurs vanish at 11:39 p.m.",
+   "keyword": "23:39"
+  },
+  {
+   "text": "And modern humans? We appear just 6 seconds before midnight. Follow for one strange fact a day.",
+   "keyword": "23:59:54",
+   "visual": {
+    "type": "number",
+    "value": 6,
+    "unit": "seconds",
+    "label": "before midnight"
+   }
+  }
+ ],
+ "description": "Scaling Earth's 4.54 billion years (USGS) to 24 hours: the earliest signs of life about 3.7 billion years ago fall at about 04:26; the Cambrian explosion of shelled animals (538.8 million years ago) at about 21:09; the end-Cretaceous extinction (66 million years ago) at 23:39 (11:39 p.m.); Homo sapiens (about 300,000 years, Hublin et al. 2017, Nature) at about 5.7 seconds before midnight.\n\nFollow Fact Vortex for one real fact a day.",
+ "tags": [
+  "earth",
+  "evolution",
+  "geology",
+  "discovery",
+  "science explained",
+  "shorts"
+ ],
+ "sources": [
+  "USGS, Age of the Earth (4.54 billion years)",
+  "International Commission on Stratigraphy, Chronostratigraphic Chart (Cambrian 538.8 Ma; K-Pg 66 Ma)",
+  "Hublin J.-J. et al. (2017), New fossils from Jebel Irhoud, Nature 546"
+ ],
+ "media": [
+  "earth from space",
+  "fossil",
+  "clock"
+ ],
+ "category": "Extraordinary Scientific Discoveries",
+ "style": "radar",
+ "cta_variant": "more_like",
+ "published_at": "2026-12-26T04:41:08Z"
+}

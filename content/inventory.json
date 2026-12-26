@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-26T02:42Z",
+ "generated": "2026-12-26T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-26T04:40:00Z",
-   "kind": "creative",
-   "id": "c025-earth-history-one-day",
-   "title": "If Earth's History Were One Day, Humans Arrive 6 Seconds Before Midnight",
-   "category": "Extraordinary Scientific Discoveries",
-   "status": "Ready to Publish",
-   "style": "radar",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-26T08:10:00Z",
    "kind": "doc-short",
@@ -1998,25 +1987,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-25T04:40:00Z",
+   "kind": "short",
+   "id": "169-greenland-shark-age",
+   "title": "The Greenland Shark Can Live for Centuries",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 114,
-    "video produced": 114,
-    "passed review": 114,
-    "scheduled": 114,
+    "script ready": 115,
+    "video produced": 115,
+    "passed review": 115,
+    "scheduled": 115,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 36,
-    "video produced": 36,
-    "passed review": 36,
-    "scheduled": 36,
+    "script ready": 35,
+    "video produced": 35,
+    "passed review": 35,
+    "scheduled": 35,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2044,17 +2043,17 @@
    }
   },
   "slots": {
-   "creative": 36,
    "doc-short": 28,
-   "short": 114,
+   "creative": 35,
+   "short": 115,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 36,
+   "creative: Ready to Publish": 35,
    "doc-short: Ready to Publish": 28,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
-   "short: Ready to Publish": 114
+   "short: Ready to Publish": 115
   },
   "short_scripts_in_stock": 116,
   "documentary_scripts_in_stock": 9,
@@ -2062,14 +2061,14 @@
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extraordinary Scientific Discoveries": 9,
    "Animal Survival": 8,
    "Space and Astronomy": 27,
    "Strange Science Facts": 28,
    "Extreme Nature": 25,
    "Wildlife and Animals": 37,
+   "Extraordinary Scientific Discoveries": 8,
    "Human Body": 17,
-   "Ocean and Deep Sea": 16,
+   "Ocean and Deep Sea": 17,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7
   }
