@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-26T08:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-26T10:40Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 115 | 115 | 115 | 115 | 0 | 0 | 0 |
 | شورت إبداعي | 35 | 35 | 35 | 35 | 0 | 0 | 0 |
 | وثائقي | 9 | 9 | 9 | 9 | 0 | 0 | 6 |
-| مقتطف وثائقي | 28 | 28 | 28 | 28 | 1 | 0 | 0 |
-| **المجموع** | 187 | 187 | 187 | 187 | 1 | 0 | 6 |
+| مقتطف وثائقي | 27 | 27 | 27 | 27 | 0 | 0 | 0 |
+| **المجموع** | 186 | 186 | 186 | 186 | 0 | 0 | 6 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 26/12 11:10 | 26/12 08:10 | مقتطف وثائقي | d09-3-teaser-masters-of-disguise | Masters of Disguise / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1520592563344071/) [instagram](https://www.instagram.com/reel/DhZ5CrXMlyO/) [youtube](https://youtu.be/UoiIpm99Zz4) |
 | السبت 26/12 15:40 | 26/12 12:40 | شورت إبداعي | c026-mars-gravity | On Mars You Would Weigh 38 Percent as Much | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c026-mars-gravity.tar (sha256 52281d794e) | — |
 | السبت 26/12 18:40 | 26/12 15:40 | شورت | 055-water-triple-point | Water Can Boil and Freeze Together | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/055-water-triple-point.tar (sha256 2e92c50f0c) | — |
 | الأحد 27/12 03:10 | 27/12 00:10 | وثائقي | 11-wild-weather | Wild Weather: The Science of Earth's Most Powerful Storms | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/11-wild-weather.tar (sha256 3630368fa7) | — |

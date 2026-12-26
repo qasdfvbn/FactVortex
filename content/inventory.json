@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-26T08:11Z",
+ "generated": "2026-12-26T10:40Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-26T08:10:00Z",
-   "kind": "doc-short",
-   "id": "d09-3-teaser-masters-of-disguise",
-   "title": "Masters of Disguise | Documentary Teaser",
-   "category": "Animal Survival",
-   "status": "Published",
-   "doc": "09-masters-of-disguise",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-26T12:40:00Z",
    "kind": "creative",
@@ -2032,25 +2021,24 @@
     "to prepare": 6
    },
    "doc-short": {
-    "script ready": 28,
-    "video produced": 28,
-    "passed review": 28,
-    "scheduled": 28,
-    "published": 1,
+    "script ready": 27,
+    "video produced": 27,
+    "passed review": 27,
+    "scheduled": 27,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 28,
    "creative": 35,
    "short": 115,
-   "documentary": 15
+   "documentary": 15,
+   "doc-short": 27
   },
   "status": {
    "creative: Ready to Publish": 35,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 27,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
@@ -2062,7 +2050,6 @@
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Animal Survival": 8,
    "Space and Astronomy": 27,
    "Strange Science Facts": 28,
    "Extreme Nature": 25,
@@ -2071,7 +2058,8 @@
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
    "Dinosaurs": 13,
-   "Scientific Mysteries": 7
+   "Scientific Mysteries": 7,
+   "Animal Survival": 7
   }
  },
  "batch": {
@@ -2105,9 +2093,9 @@
   }
  },
  "resources": {
-  "shorts": 178,
+  "shorts": 177,
   "documentaries": 15,
-  "runner_hours": 69.0,
+  "runner_hours": 68.8,
   "artifact_gb": 11.4,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
