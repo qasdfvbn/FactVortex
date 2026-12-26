@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-26T12:00Z",
+ "generated": "2026-12-26T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-26T12:40:00Z",
-   "kind": "creative",
-   "id": "c026-mars-gravity",
-   "title": "On Mars You Would Weigh 38 Percent as Much",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "style": "scale",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-26T15:40:00Z",
    "kind": "short",
@@ -1986,25 +1975,35 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-25T12:40:00Z",
+   "kind": "short",
+   "id": "170-naked-mole-rat-no-oxygen",
+   "title": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen",
+   "category": "Wildlife and Animals",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 115,
-    "video produced": 115,
-    "passed review": 115,
-    "scheduled": 115,
+    "script ready": 116,
+    "video produced": 116,
+    "passed review": 116,
+    "scheduled": 116,
     "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    },
    "creative": {
-    "script ready": 35,
-    "video produced": 35,
-    "passed review": 35,
-    "scheduled": 35,
+    "script ready": 34,
+    "video produced": 34,
+    "passed review": 34,
+    "scheduled": 34,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2032,17 +2031,17 @@
    }
   },
   "slots": {
-   "creative": 35,
-   "short": 115,
+   "short": 116,
    "documentary": 15,
+   "creative": 34,
    "doc-short": 27
   },
   "status": {
-   "creative: Ready to Publish": 35,
+   "creative: Ready to Publish": 34,
    "doc-short: Ready to Publish": 27,
    "documentary: Missing": 6,
    "documentary: Ready to Publish": 9,
-   "short: Ready to Publish": 115
+   "short: Ready to Publish": 116
   },
   "short_scripts_in_stock": 116,
   "documentary_scripts_in_stock": 9,
@@ -2050,11 +2049,11 @@
   "documentary_scripts_needed": 6,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 27,
    "Strange Science Facts": 28,
    "Extreme Nature": 25,
-   "Wildlife and Animals": 37,
+   "Wildlife and Animals": 38,
    "Extraordinary Scientific Discoveries": 8,
+   "Space and Astronomy": 26,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
    "Dinosaurs": 13,

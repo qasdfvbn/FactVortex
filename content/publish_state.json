@@ -3309,6 +3309,40 @@
    },
    "sha256": "63a8beb860bd646fac570a85fdc6819ab694a1ea5611503c3f6c31002cd1c630",
    "title": "Cities Under the Sea | Documentary Teaser"
+  },
+  "c026-mars-gravity": {
+   "created": "2026-12-26T12:40:07Z",
+   "id": "c026-mars-gravity",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "On Mars You Would Weigh 38 Percent as Much\n\nNASA fact sheets: surface gravity is 9.81 m/s² on Earth, 3.71 on Mars (about 38 percent) and 1.62 on the Moon. Mars is 6,779 km across (Earth 12,742 km) with 0.107 of Earth's mass. Jump height scales as 1/g: 1 / 0.38 = 2.6.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Mars #Planets",
+     "last_attempt": "2026-12-26T12:40:46Z",
+     "post_id": "2151832992363586",
+     "status": "published",
+     "updated": "2026-12-26T12:41:17Z",
+     "url": "https://www.facebook.com/reel/2151832992363586/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "On Mars You Would Weigh 38 Percent as Much 🤯\n\nNASA fact sheets: surface gravity is 9.81 m/s² on Earth, 3.71 on Mars (about 38 percent) and 1.62 on the Moon. Mars is 6,779 km across (Earth 12,742 km) with 0.107 of Earth's mass.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Mars #Planets #Physics #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-26T12:40:08Z",
+     "post_id": "18112614107356910",
+     "status": "published",
+     "updated": "2026-12-26T12:40:46Z",
+     "url": "https://www.instagram.com/reel/DhaX8yGo0A-/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-26T12:40:07Z",
+     "post_id": "kV5cGgPwEt4",
+     "status": "published",
+     "updated": "2026-12-26T12:40:07Z",
+     "url": "https://youtu.be/kV5cGgPwEt4"
+    }
+   },
+   "sha256": "a8a9d6c14db2d3a9229a5c36a9fea22f6dd018c2a8dfa029e7bc12ca81e8c9c9",
+   "title": "On Mars You Would Weigh 38 Percent as Much"
   }
  }
 }
