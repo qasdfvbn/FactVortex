@@ -3572,6 +3572,40 @@
    },
    "sha256": "c90be9ad56cbae1a18a7dc71ef2fd32f582a0adea7b8baead3151041ff23ec89",
    "title": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth"
+  },
+  "058-underground-fungal-networks": {
+   "created": "2026-12-27T15:40:05Z",
+   "id": "058-underground-fungal-networks",
+   "media": "058-underground-fungal-networks.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Some Trees Share Resources Underground\n\nBeneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nHad you heard this before? Which some fact should we cover next?\n\n#Some #Trees #Share\n\nPhotos via Pixabay: Kamen_A (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); Motionwell (Pixabay Content License); zillurrahman1 (Pixabay Content License); tham_ms (Pixabay Content License); caelan (Pixabay Content License); plugrafico (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License)",
+     "last_attempt": "2026-12-27T15:40:40Z",
+     "post_id": "1526292806095319",
+     "status": "published",
+     "updated": "2026-12-27T15:41:12Z",
+     "url": "https://www.facebook.com/reel/1526292806095319/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Some Trees Share Resources Underground 🤯\n\nBeneath a forest floor, fungal threads can connect with the roots of multiple plants.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Some #Trees #Share #Resources #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: Kamen_A (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License); Motionwell (Pixabay Content License); zillurrahman1 (Pixabay Content License); tham_ms (Pixabay Content License); caelan (Pixabay Content License); plugrafico (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-27T15:40:06Z",
+     "status": "failed",
+     "updated": "2026-12-27T15:40:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-27T15:40:05Z",
+     "post_id": "c9sQBVZcFlw",
+     "status": "published",
+     "updated": "2026-12-27T15:40:05Z",
+     "url": "https://youtu.be/c9sQBVZcFlw"
+    }
+   },
+   "sha256": "250cfc81934c95e21df7a35dc953244c5652ab1d85f60edbf9f70cf181374223",
+   "title": "Some Trees Share Resources Underground"
   }
  }
 }

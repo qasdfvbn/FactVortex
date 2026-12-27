@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-27T15:37Z",
+ "generated": "2026-12-27T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-27T15:40:00Z",
-   "kind": "short",
-   "id": "058-underground-fungal-networks",
-   "title": "Some Trees Share Resources Underground",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-27T18:10:00Z",
    "kind": "doc-short",
@@ -1965,19 +1955,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-26T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 113,
-    "video produced": 113,
-    "passed review": 113,
-    "scheduled": 113,
+    "script ready": 112,
+    "video produced": 112,
+    "passed review": 112,
+    "scheduled": 112,
     "published": 0,
     "planned only": 0,
-    "missing": 5,
-    "to prepare": 5
+    "missing": 6,
+    "to prepare": 6
    },
    "creative": {
     "script ready": 32,
@@ -2011,8 +2010,8 @@
    }
   },
   "slots": {
-   "short": 118,
    "doc-short": 26,
+   "short": 118,
    "creative": 32,
    "documentary": 15
   },
@@ -2021,18 +2020,18 @@
    "doc-short: Ready to Publish": 26,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 5,
-   "short: Ready to Publish": 113
+   "short: Missing": 6,
+   "short: Ready to Publish": 112
   },
-  "short_scripts_in_stock": 113,
+  "short_scripts_in_stock": 112,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 5,
+  "short_scripts_needed": 6,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 25,
    "Extreme Nature": 22,
    "Wildlife and Animals": 37,
+   "Strange Science Facts": 24,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
    "Human Body": 17,

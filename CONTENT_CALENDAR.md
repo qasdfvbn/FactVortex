@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-27T15:37Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-27T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **113**; Short slots without a script: **5**
+- Short scripts in stock: **112**; Short slots without a script: **6**
 - Documentary scripts in stock: **8**; documentary slots without a script: **7**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 26 |
 | documentary | Missing | 7 |
 | documentary | Ready to Publish | 8 |
-| short | Missing | 5 |
-| short | Ready to Publish | 113 |
+| short | Missing | 6 |
+| short | Ready to Publish | 112 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 113 | 113 | 113 | 113 | 0 | 0 | 5 | 5 |
+| short | 112 | 112 | 112 | 112 | 0 | 0 | 6 | 6 |
 | creative | 32 | 32 | 32 | 32 | 0 | 0 | 0 | 0 |
 | documentary | 8 | 8 | 8 | 8 | 0 | 0 | 7 | 7 |
 | doc-short | 26 | 26 | 26 | 26 | 0 | 0 | 0 | 0 |
@@ -33,7 +33,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 - Wildlife and Animals: 37
 - Space and Astronomy: 26
-- Strange Science Facts: 25
+- Strange Science Facts: 24
 - Extreme Nature: 22
 - Human Body: 17
 - Ocean and Deep Sea: 17
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 27 Dec | 18:40 | 15:40 | Short | Some Trees Share Resources Underground | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 21:10 | 18:10 | Doc Short | Lightning Can Travel Astonishing Distances (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 03:40 | 00:40 | Short | Bees Give Directions by Dancing | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 05:40 | 02:40 | Short | This Plant Can Grow Almost a Meter a Day | Ready to Publish | YouTube, Instagram, Facebook |
@@ -246,3 +245,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Tue 26 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 26 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 26 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Tue 26 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
