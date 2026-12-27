@@ -40,5 +40,8 @@
  ],
  "sources": [
   "NASA: Earth's magnetosphere"
- ]
+ ],
+ "cta_variant": "every_day",
+ "format": "real",
+ "published_at": "2026-12-27T00:41:11Z"
 }

@@ -1690,6 +1690,40 @@
    "sha256": "baf0abcd600747532a60401333f58a72d4acea0e4c56c88d1af457b5af8c2569",
    "title": "Water Can Boil and Freeze Together"
   },
+  "056-earth-magnetic-shield": {
+   "created": "2026-12-27T00:40:05Z",
+   "id": "056-earth-magnetic-shield",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Earth Has a Hidden Magnetic Shield\n\nEarth is surrounded by an invisible magnetic field that helps protect us from charged particles coming from the Sun.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Hidden #Magnetic\n\nPhotos via NASA & Wikimedia Commons: NASA (public domain); Harriniva Hotels&Safaris (CC BY 3.0); Genna Duberstein, Tom Bridgman (public domain); JPSS imagery: CSU/CIRA & NOAA/NESDIS (Public domain); Genna Duberstein, Tom Bridgman, Karen Fo (public domain); Scott Wiessinger, Tom Bridgman, Genna Du (public domain); Genna Duberstein, Tom Bridgman, William  (public domain); Genna Duberstein, Scott Wiessinger, Kare (public domain)",
+     "last_attempt": "2026-12-27T00:40:40Z",
+     "post_id": "1913215893146827",
+     "status": "published",
+     "updated": "2026-12-27T00:41:10Z",
+     "url": "https://www.facebook.com/reel/1913215893146827/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Earth Has a Hidden Magnetic Shield 🤯\n\nEarth is surrounded by an invisible magnetic field that helps protect us from charged particles coming from the Sun.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Hidden #Magnetic #Shield #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Wikimedia Commons: NASA (public domain); Harriniva Hotels&Safaris (CC BY 3.0); Genna Duberstein, Tom Bridgman (public domain); JPSS imagery: CSU/CIRA & NOAA/NESDIS (Public domain); Genna Duberstein, Tom Bridgman, Karen Fo (public domain); Scott Wiessinger, Tom Bridgman, Genna Du (public domain); Genna Duberstein, Tom Bridgman, William  (public domain); Genna Duberstein, Scott Wiessinger, Kare (public domain)",
+     "last_attempt": "2026-12-27T00:40:06Z",
+     "post_id": "18586682638077308",
+     "status": "published",
+     "updated": "2026-12-27T00:40:39Z",
+     "url": "https://www.instagram.com/reel/DhbqVrjB3s_/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-27T00:40:05Z",
+     "post_id": "SeTZxGte5bo",
+     "status": "published",
+     "updated": "2026-12-27T00:40:05Z",
+     "url": "https://youtu.be/SeTZxGte5bo"
+    }
+   },
+   "sha256": "77e933bf7d292d23fa73fe7a0f3370517d8ca49aa34c007ab5b6e3ed8425f8db",
+   "title": "The Earth Has a Hidden Magnetic Shield"
+  },
   "06-ocean-apex-predators": {
    "created": "2026-12-16T16:11:58Z",
    "id": "06-ocean-apex-predators",
