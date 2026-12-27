@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-27T10:49Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-27T12:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 113 | 113 | 113 | 113 | 0 | 0 | 4 |
-| شورت إبداعي | 33 | 33 | 33 | 33 | 0 | 0 | 0 |
+| شورت | 113 | 113 | 113 | 113 | 0 | 0 | 5 |
+| شورت إبداعي | 32 | 32 | 32 | 32 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
 | مقتطف وثائقي | 26 | 26 | 26 | 26 | 0 | 0 | 0 |
-| **المجموع** | 180 | 180 | 180 | 180 | 0 | 0 | 11 |
+| **المجموع** | 179 | 179 | 179 | 179 | 0 | 0 | 12 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 27/12 15:40 | 27/12 12:40 | شورت إبداعي | c028-ant-count | There Are About 20 Quadrillion Ants on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c028-ant-count.tar (sha256 8cb54a5756) | — |
 | الأحد 27/12 18:40 | 27/12 15:40 | شورت | 058-underground-fungal-networks | Some Trees Share Resources Underground | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/058-underground-fungal-networks.tar (sha256 77bdf8c901) | — |
 | الأحد 27/12 21:10 | 27/12 18:10 | مقتطف وثائقي | d11-2-fact-wild-weather | Lightning Can Travel Astonishing Distances | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-2-fact-wild-weather.tar (sha256 5350b7abeb) | — |
 | الاثنين 28/12 03:40 | 28/12 00:40 | شورت | 059-bee-waggle-dance | Bees Give Directions by Dancing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/059-bee-waggle-dance.tar (sha256 2df801a7dd) | — |
@@ -218,6 +217,7 @@
 | الثلاثاء 26/01 03:40 | 26/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الثلاثاء 26/01 05:40 | 26/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الثلاثاء 26/01 07:40 | 26/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الثلاثاء 26/01 15:40 | 26/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -322,3 +322,4 @@
 | 2026-12-27 02:40 | 057-roman-concrete | Ancient Romans Made Remarkable Concrete | [رابط](https://youtu.be/X9EHE5HsEt4) | [رابط](https://www.instagram.com/reel/Dhb4EmXNeaM/) | [رابط](https://www.facebook.com/reel/2136708560301886/) |
 | 2026-12-27 04:40 | c027-weight-of-air | Every Square Metre Carries 10 Tonnes of Air | [رابط](https://youtu.be/DqJ3Rat1Spg) | [رابط](https://www.instagram.com/reel/DhcFzU0szy9/) | [رابط](https://www.facebook.com/reel/1834547691852216/) |
 | 2026-12-27 06:10 | d11-1-moment-wild-weather | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth | [رابط](https://youtu.be/wjJp02x-NBI) | [رابط](https://www.instagram.com/reel/DhcQG04yN_O/) | [رابط](https://www.facebook.com/reel/2077558792909174/) |
+| 2026-12-27 12:40 | c028-ant-count | There Are About 20 Quadrillion Ants on Earth | [رابط](https://youtu.be/ZKkDtTMVXws) | [رابط](https://www.instagram.com/reel/Dhc8vLYTxFi/) | [رابط](https://www.facebook.com/reel/2628205957692741/) |

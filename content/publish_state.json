@@ -2825,6 +2825,40 @@
    "sha256": "36d39b3346fc0447ceb8b5c653c7f6fe27873801e0e824412bb513deeadbc16a",
    "title": "Every Square Metre Carries 10 Tonnes of Air"
   },
+  "c028-ant-count": {
+   "created": "2026-12-27T12:40:05Z",
+   "id": "c028-ant-count",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "There Are About 20 Quadrillion Ants on Earth\n\nSchultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al. 2018, PNAS); they call the estimate conservative.\n\nHad you heard this before? Which science fact should we cover next?\n\n#Animals #Insects #AnimalFacts\n\nPhotos via Wikimedia Commons: CanyonlandsNPS (Public domain); shstrng (CC BY 2.0); Rance.hesketh (CC BY 3.0); Basile Morin (CC BY 4.0); Plant pests and diseases (CC0); gailhampshire from Cradley, Malvern, U.K (CC BY 2.0); Igor da Bari (CC BY 4.0); Ryan Schwark (CC0); Joshua Ryan (CC0)",
+     "last_attempt": "2026-12-27T12:40:41Z",
+     "post_id": "2628205957692741",
+     "status": "published",
+     "updated": "2026-12-27T12:41:11Z",
+     "url": "https://www.facebook.com/reel/2628205957692741/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "There Are About 20 Quadrillion Ants on Earth 🤯\n\nSchultheiss et al. (2022, PNAS) combined 489 studies to estimate about 20 quadrillion (20 x 10^15) ants on Earth, with a biomass of about 12 megatons of carbon, more than wild birds and wild mammals combined (about 2 + 7 = 9 megatons, Bar-On et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Animals #Insects #AnimalFacts #Research #ScienceExplained #ScienceFacts\n\nPhotos via Wikimedia Commons: CanyonlandsNPS (Public domain); shstrng (CC BY 2.0); Rance.hesketh (CC BY 3.0); Basile Morin (CC BY 4.0); Plant pests and diseases (CC0); gailhampshire from Cradley, Malvern, U.K (CC BY 2.0); Igor da Bari (CC BY 4.0); Ryan Schwark (CC0); Joshua Ryan (CC0)",
+     "last_attempt": "2026-12-27T12:40:06Z",
+     "post_id": "18084939539395314",
+     "status": "published",
+     "updated": "2026-12-27T12:40:40Z",
+     "url": "https://www.instagram.com/reel/Dhc8vLYTxFi/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-27T12:40:05Z",
+     "post_id": "ZKkDtTMVXws",
+     "status": "published",
+     "updated": "2026-12-27T12:40:05Z",
+     "url": "https://youtu.be/ZKkDtTMVXws"
+    }
+   },
+   "sha256": "f6391577c18811338d24e382b6befcd5229fb9980a75d001506963c327c69546",
+   "title": "There Are About 20 Quadrillion Ants on Earth"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

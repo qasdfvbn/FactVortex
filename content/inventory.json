@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-27T10:49Z",
+ "generated": "2026-12-27T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-27T12:40:00Z",
-   "kind": "creative",
-   "id": "c028-ant-count",
-   "title": "There Are About 20 Quadrillion Ants on Earth",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "style": "investigation",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-27T15:40:00Z",
    "kind": "short",
@@ -1967,6 +1956,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-26T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1978,14 +1976,14 @@
     "scheduled": 113,
     "published": 0,
     "planned only": 0,
-    "missing": 4,
-    "to prepare": 4
+    "missing": 5,
+    "to prepare": 5
    },
    "creative": {
-    "script ready": 33,
-    "video produced": 33,
-    "passed review": 33,
-    "scheduled": 33,
+    "script ready": 32,
+    "video produced": 32,
+    "passed review": 32,
+    "scheduled": 32,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2013,28 +2011,28 @@
    }
   },
   "slots": {
-   "creative": 33,
-   "short": 117,
+   "short": 118,
    "doc-short": 26,
+   "creative": 32,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 33,
+   "creative: Ready to Publish": 32,
    "doc-short: Ready to Publish": 26,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 4,
+   "short: Missing": 5,
    "short: Ready to Publish": 113
   },
   "short_scripts_in_stock": 113,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 4,
+  "short_scripts_needed": 5,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 38,
    "Strange Science Facts": 25,
    "Extreme Nature": 22,
+   "Wildlife and Animals": 37,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
    "Human Body": 17,
