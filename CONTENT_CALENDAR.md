@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-27T04:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-27T06:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 33 |
-| doc-short | Ready to Publish | 27 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 26 |
 | documentary | Missing | 7 |
 | documentary | Ready to Publish | 8 |
 | short | Missing | 4 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 113 | 113 | 113 | 113 | 0 | 0 | 4 | 4 |
 | creative | 33 | 33 | 33 | 33 | 0 | 0 | 0 | 0 |
 | documentary | 8 | 8 | 8 | 8 | 0 | 0 | 7 | 7 |
-| doc-short | 27 | 27 | 27 | 27 | 0 | 0 | 0 | 0 |
+| doc-short | 27 | 27 | 27 | 27 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 27 Dec | 09:10 | 06:10 | Doc Short | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 27 Dec | 09:10 | 06:10 | Doc Short | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth (moment) | Published | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 15:40 | 12:40 | Creative Short | There Are About 20 Quadrillion Ants on Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 18:40 | 15:40 | Short | Some Trees Share Resources Underground | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 21:10 | 18:10 | Doc Short | Lightning Can Travel Astonishing Distances (fact) | Ready to Publish | YouTube, Instagram, Facebook |

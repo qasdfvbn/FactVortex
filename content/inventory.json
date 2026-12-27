@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T04:42Z",
+ "generated": "2026-12-27T06:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d11-1-moment-wild-weather",
    "title": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth",
    "category": "Extreme Nature",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "11-wild-weather",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -2017,7 +2017,7 @@
     "video produced": 27,
     "passed review": 27,
     "scheduled": 27,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2031,7 +2031,8 @@
   },
   "status": {
    "creative: Ready to Publish": 33,
-   "doc-short: Ready to Publish": 27,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 26,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
    "short: Missing": 4,

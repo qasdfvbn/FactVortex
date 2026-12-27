@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-27T04:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-27T06:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 113 | 113 | 113 | 113 | 0 | 0 | 4 |
 | شورت إبداعي | 33 | 33 | 33 | 33 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
-| مقتطف وثائقي | 27 | 27 | 27 | 27 | 0 | 0 | 0 |
-| **المجموع** | 181 | 181 | 181 | 181 | 0 | 0 | 11 |
+| مقتطف وثائقي | 27 | 27 | 27 | 27 | 1 | 0 | 0 |
+| **المجموع** | 181 | 181 | 181 | 181 | 1 | 0 | 11 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 27/12 09:10 | 27/12 06:10 | مقتطف وثائقي | d11-1-moment-wild-weather | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-1-moment-wild-weather.tar (sha256 1980bbc33c) | — |
+| الأحد 27/12 09:10 | 27/12 06:10 | مقتطف وثائقي | d11-1-moment-wild-weather | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth | منشور | — | [facebook](https://www.facebook.com/reel/2077558792909174/) [instagram](https://www.instagram.com/reel/DhcQG04yN_O/) [youtube](https://youtu.be/wjJp02x-NBI) |
 | الأحد 27/12 15:40 | 27/12 12:40 | شورت إبداعي | c028-ant-count | There Are About 20 Quadrillion Ants on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c028-ant-count.tar (sha256 8cb54a5756) | — |
 | الأحد 27/12 18:40 | 27/12 15:40 | شورت | 058-underground-fungal-networks | Some Trees Share Resources Underground | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/058-underground-fungal-networks.tar (sha256 77bdf8c901) | — |
 | الأحد 27/12 21:10 | 27/12 18:10 | مقتطف وثائقي | d11-2-fact-wild-weather | Lightning Can Travel Astonishing Distances | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-2-fact-wild-weather.tar (sha256 5350b7abeb) | — |
@@ -322,3 +322,4 @@
 | 2026-12-27 00:40 | 056-earth-magnetic-shield | The Earth Has a Hidden Magnetic Shield | [رابط](https://youtu.be/SeTZxGte5bo) | [رابط](https://www.instagram.com/reel/DhbqVrjB3s_/) | [رابط](https://www.facebook.com/reel/1913215893146827/) |
 | 2026-12-27 02:40 | 057-roman-concrete | Ancient Romans Made Remarkable Concrete | [رابط](https://youtu.be/X9EHE5HsEt4) | [رابط](https://www.instagram.com/reel/Dhb4EmXNeaM/) | [رابط](https://www.facebook.com/reel/2136708560301886/) |
 | 2026-12-27 04:40 | c027-weight-of-air | Every Square Metre Carries 10 Tonnes of Air | [رابط](https://youtu.be/DqJ3Rat1Spg) | [رابط](https://www.instagram.com/reel/DhcFzU0szy9/) | [رابط](https://www.facebook.com/reel/1834547691852216/) |
+| 2026-12-27 06:10 | d11-1-moment-wild-weather | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth | [رابط](https://youtu.be/wjJp02x-NBI) | [رابط](https://www.instagram.com/reel/DhcQG04yN_O/) | [رابط](https://www.facebook.com/reel/2077558792909174/) |
