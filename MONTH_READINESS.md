@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-27T18:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-27T20:14Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 112 | 112 | 112 | 112 | 0 | 0 | 6 |
 | شورت إبداعي | 32 | 32 | 32 | 32 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
-| مقتطف وثائقي | 26 | 26 | 26 | 26 | 1 | 0 | 0 |
-| **المجموع** | 178 | 178 | 178 | 178 | 1 | 0 | 13 |
+| مقتطف وثائقي | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
+| **المجموع** | 177 | 177 | 177 | 177 | 0 | 0 | 13 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 27/12 21:10 | 27/12 18:10 | مقتطف وثائقي | d11-2-fact-wild-weather | Lightning Can Travel Astonishing Distances | منشور | — | [facebook](https://www.facebook.com/reel/1859038428571688/) [instagram](https://www.instagram.com/reel/DhdigKHgphD/) [youtube](https://youtu.be/FxjbPDaafbw) |
 | الاثنين 28/12 03:40 | 28/12 00:40 | شورت | 059-bee-waggle-dance | Bees Give Directions by Dancing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/059-bee-waggle-dance.tar (sha256 2df801a7dd) | — |
 | الاثنين 28/12 05:40 | 28/12 02:40 | شورت | 060-bamboo-growth | This Plant Can Grow Almost a Meter a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/060-bamboo-growth.tar (sha256 44ae1e2043) | — |
 | الاثنين 28/12 07:40 | 28/12 04:40 | شورت إبداعي | c029-antarctic-ice | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c029-antarctic-ice.tar (sha256 36d1f11487) | — |

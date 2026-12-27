@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-27T18:11Z",
+ "generated": "2026-12-27T20:14Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-27T18:10:00Z",
-   "kind": "doc-short",
-   "id": "d11-2-fact-wild-weather",
-   "title": "Lightning Can Travel Astonishing Distances",
-   "category": "Extreme Nature",
-   "status": "Published",
-   "doc": "11-wild-weather",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-28T00:40:00Z",
    "kind": "short",
@@ -1999,25 +1988,24 @@
     "to prepare": 7
    },
    "doc-short": {
-    "script ready": 26,
-    "video produced": 26,
-    "passed review": 26,
-    "scheduled": 26,
-    "published": 1,
+    "script ready": 25,
+    "video produced": 25,
+    "passed review": 25,
+    "scheduled": 25,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 26,
    "short": 118,
    "creative": 32,
+   "doc-short": 25,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 32,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 25,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
@@ -2030,9 +2018,9 @@
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 22,
    "Wildlife and Animals": 37,
    "Strange Science Facts": 24,
+   "Extreme Nature": 21,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
    "Human Body": 17,
@@ -2073,9 +2061,9 @@
   }
  },
  "resources": {
-  "shorts": 176,
+  "shorts": 175,
   "documentaries": 15,
-  "runner_hours": 68.6,
+  "runner_hours": 68.3,
   "artifact_gb": 11.3,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
