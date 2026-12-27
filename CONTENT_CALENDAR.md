@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-27T15:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-27T18:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 32 |
-| doc-short | Ready to Publish | 26 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 25 |
 | documentary | Missing | 7 |
 | documentary | Ready to Publish | 8 |
 | short | Missing | 6 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 112 | 112 | 112 | 112 | 0 | 0 | 6 | 6 |
 | creative | 32 | 32 | 32 | 32 | 0 | 0 | 0 | 0 |
 | documentary | 8 | 8 | 8 | 8 | 0 | 0 | 7 | 7 |
-| doc-short | 26 | 26 | 26 | 26 | 0 | 0 | 0 | 0 |
+| doc-short | 26 | 26 | 26 | 26 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 27 Dec | 21:10 | 18:10 | Doc Short | Lightning Can Travel Astonishing Distances (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 27 Dec | 21:10 | 18:10 | Doc Short | Lightning Can Travel Astonishing Distances (fact) | Published | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 03:40 | 00:40 | Short | Bees Give Directions by Dancing | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 05:40 | 02:40 | Short | This Plant Can Grow Almost a Meter a Day | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 07:40 | 04:40 | Creative Short | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | Ready to Publish | YouTube, Instagram, Facebook |
