@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-27T00:41Z",
+ "generated": "2026-12-27T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-27T02:40:00Z",
-   "kind": "short",
-   "id": "057-roman-concrete",
-   "title": "Ancient Romans Made Remarkable Concrete",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-27T04:40:00Z",
    "kind": "creative",
@@ -1981,19 +1971,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-26T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 114,
-    "video produced": 114,
-    "passed review": 114,
-    "scheduled": 114,
+    "script ready": 113,
+    "video produced": 113,
+    "passed review": 113,
+    "scheduled": 113,
     "published": 0,
     "planned only": 0,
-    "missing": 2,
-    "to prepare": 2
+    "missing": 3,
+    "to prepare": 3
    },
    "creative": {
     "script ready": 34,
@@ -2027,9 +2026,9 @@
    }
   },
   "slots": {
-   "short": 116,
    "creative": 34,
    "doc-short": 27,
+   "short": 116,
    "documentary": 15
   },
   "status": {
@@ -2037,16 +2036,16 @@
    "doc-short: Ready to Publish": 27,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 2,
-   "short: Ready to Publish": 114
+   "short: Missing": 3,
+   "short: Ready to Publish": 113
   },
-  "short_scripts_in_stock": 114,
+  "short_scripts_in_stock": 113,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 2,
+  "short_scripts_needed": 3,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 27,
+   "Strange Science Facts": 26,
    "Extreme Nature": 23,
    "Wildlife and Animals": 38,
    "Extraordinary Scientific Discoveries": 8,

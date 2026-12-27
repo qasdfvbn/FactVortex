@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-27T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-27T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 114 | 114 | 114 | 114 | 0 | 0 | 2 |
+| شورت | 113 | 113 | 113 | 113 | 0 | 0 | 3 |
 | شورت إبداعي | 34 | 34 | 34 | 34 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
 | مقتطف وثائقي | 27 | 27 | 27 | 27 | 0 | 0 | 0 |
-| **المجموع** | 183 | 183 | 183 | 183 | 0 | 0 | 9 |
+| **المجموع** | 182 | 182 | 182 | 182 | 0 | 0 | 10 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأحد 27/12 05:40 | 27/12 02:40 | شورت | 057-roman-concrete | Ancient Romans Made Remarkable Concrete | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/057-roman-concrete.tar (sha256 99efea115d) | — |
 | الأحد 27/12 07:40 | 27/12 04:40 | شورت إبداعي | c027-weight-of-air | Every Square Metre Carries 10 Tonnes of Air | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c027-weight-of-air.tar (sha256 2690253ea1) | — |
 | الأحد 27/12 09:10 | 27/12 06:10 | مقتطف وثائقي | d11-1-moment-wild-weather | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-1-moment-wild-weather.tar (sha256 1980bbc33c) | — |
 | الأحد 27/12 15:40 | 27/12 12:40 | شورت إبداعي | c028-ant-count | There Are About 20 Quadrillion Ants on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c028-ant-count.tar (sha256 8cb54a5756) | — |
@@ -219,6 +218,7 @@
 | الاثنين 25/01 18:40 | 25/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الاثنين 25/01 23:10 | 25/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | الثلاثاء 26/01 03:40 | 26/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الثلاثاء 26/01 05:40 | 26/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -320,3 +320,4 @@
 | 2026-12-26 15:40 | 055-water-triple-point | Water Can Boil and Freeze Together | [رابط](https://youtu.be/byKlqQweXDg) | [رابط](https://www.instagram.com/reel/DhasikqNX1r/) | [رابط](https://www.facebook.com/reel/2390025635132865/) |
 | 2026-12-26 20:11 | 11-wild-weather | Wild Weather: The Science of Earth's Most Powerful Storms | [رابط](https://youtu.be/yf8KTC02q6k) | pending | pending |
 | 2026-12-27 00:40 | 056-earth-magnetic-shield | The Earth Has a Hidden Magnetic Shield | [رابط](https://youtu.be/SeTZxGte5bo) | [رابط](https://www.instagram.com/reel/DhbqVrjB3s_/) | [رابط](https://www.facebook.com/reel/1913215893146827/) |
+| 2026-12-27 02:40 | 057-roman-concrete | Ancient Romans Made Remarkable Concrete | [رابط](https://youtu.be/X9EHE5HsEt4) | [رابط](https://www.instagram.com/reel/Dhb4EmXNeaM/) | [رابط](https://www.facebook.com/reel/2136708560301886/) |
