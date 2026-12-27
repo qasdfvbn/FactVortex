@@ -1,29 +1,29 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-27T04:01Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-27T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **113**; Short slots without a script: **3**
+- Short scripts in stock: **113**; Short slots without a script: **4**
 - Documentary scripts in stock: **8**; documentary slots without a script: **7**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 34 |
+| creative | Ready to Publish | 33 |
 | doc-short | Ready to Publish | 27 |
 | documentary | Missing | 7 |
 | documentary | Ready to Publish | 8 |
-| short | Missing | 3 |
+| short | Missing | 4 |
 | short | Ready to Publish | 113 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 113 | 113 | 113 | 113 | 0 | 0 | 3 | 3 |
-| creative | 34 | 34 | 34 | 34 | 0 | 0 | 0 | 0 |
+| short | 113 | 113 | 113 | 113 | 0 | 0 | 4 | 4 |
+| creative | 33 | 33 | 33 | 33 | 0 | 0 | 0 | 0 |
 | documentary | 8 | 8 | 8 | 8 | 0 | 0 | 7 | 7 |
 | doc-short | 27 | 27 | 27 | 27 | 0 | 0 | 0 | 0 |
 
@@ -32,8 +32,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 38
-- Strange Science Facts: 26
 - Space and Astronomy: 26
+- Strange Science Facts: 25
 - Extreme Nature: 23
 - Human Body: 17
 - Ocean and Deep Sea: 17
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sun 27 Dec | 07:40 | 04:40 | Creative Short | Every Square Metre Carries 10 Tonnes of Air | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 09:10 | 06:10 | Doc Short | At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 15:40 | 12:40 | Creative Short | There Are About 20 Quadrillion Ants on Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 27 Dec | 18:40 | 15:40 | Short | Some Trees Share Resources Underground | Ready to Publish | YouTube, Instagram, Facebook |
@@ -247,3 +246,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 25 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Tue 26 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Tue 26 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Tue 26 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

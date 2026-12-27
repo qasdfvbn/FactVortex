@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-27T04:01Z",
+ "generated": "2026-12-27T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-27T04:40:00Z",
-   "kind": "creative",
-   "id": "c027-weight-of-air",
-   "title": "Every Square Metre Carries 10 Tonnes of Air",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-27T06:10:00Z",
    "kind": "doc-short",
@@ -1980,6 +1969,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-26T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1991,14 +1989,14 @@
     "scheduled": 113,
     "published": 0,
     "planned only": 0,
-    "missing": 3,
-    "to prepare": 3
+    "missing": 4,
+    "to prepare": 4
    },
    "creative": {
-    "script ready": 34,
-    "video produced": 34,
-    "passed review": 34,
-    "scheduled": 34,
+    "script ready": 33,
+    "video produced": 33,
+    "passed review": 33,
+    "scheduled": 33,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -2026,28 +2024,28 @@
    }
   },
   "slots": {
-   "creative": 34,
    "doc-short": 27,
-   "short": 116,
+   "creative": 33,
+   "short": 117,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 34,
+   "creative: Ready to Publish": 33,
    "doc-short: Ready to Publish": 27,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 3,
+   "short: Missing": 4,
    "short: Ready to Publish": 113
   },
   "short_scripts_in_stock": 113,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 3,
+  "short_scripts_needed": 4,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 26,
    "Extreme Nature": 23,
    "Wildlife and Animals": 38,
+   "Strange Science Facts": 25,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
    "Human Body": 17,

@@ -3470,6 +3470,40 @@
    },
    "sha256": "63a8beb860bd646fac570a85fdc6819ab694a1ea5611503c3f6c31002cd1c630",
    "title": "Cities Under the Sea | Documentary Teaser"
+  },
+  "c027-weight-of-air": {
+   "created": "2026-12-27T04:40:04Z",
+   "id": "c027-weight-of-air",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Every Square Metre Carries 10 Tonnes of Air\n\nStandard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al. 1983 measured 253 torr = 33.7 kPa), about a third of sea level.\n\nHad you heard this before? Which physics fact should we cover next?\n\n#Physics #Atmosphere #Air",
+     "last_attempt": "2026-12-27T04:40:40Z",
+     "post_id": "1834547691852216",
+     "status": "published",
+     "updated": "2026-12-27T04:41:09Z",
+     "url": "https://www.facebook.com/reel/1834547691852216/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Every Square Metre Carries 10 Tonnes of Air 🤯\n\nStandard sea-level pressure is 101.3 kPa, the weight of about 10,330 kg (about 10 tonnes) of air on each square metre, or about 1 kg per square centimetre. Pressure in Denver (1,609 m) is about 83 kPa; on the summit of Everest about 34 kPa (West et al.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Physics #Atmosphere #Air #ScienceExplained #ScienceFacts #DidYouKnow",
+     "last_attempt": "2026-12-27T04:40:05Z",
+     "post_id": "18123563813321285",
+     "status": "published",
+     "updated": "2026-12-27T04:40:39Z",
+     "url": "https://www.instagram.com/reel/DhcFzU0szy9/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-27T04:40:04Z",
+     "post_id": "DqJ3Rat1Spg",
+     "status": "published",
+     "updated": "2026-12-27T04:40:04Z",
+     "url": "https://youtu.be/DqJ3Rat1Spg"
+    }
+   },
+   "sha256": "36d39b3346fc0447ceb8b5c653c7f6fe27873801e0e824412bb513deeadbc16a",
+   "title": "Every Square Metre Carries 10 Tonnes of Air"
   }
  }
 }
