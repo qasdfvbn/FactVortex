@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-27T06:41Z",
+ "generated": "2026-12-27T10:49Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-27T06:10:00Z",
-   "kind": "doc-short",
-   "id": "d11-1-moment-wild-weather",
-   "title": "At Any Moment, Around 2,000 Thunderstorms Are Rumbling Somewhere on Earth",
-   "category": "Extreme Nature",
-   "status": "Published",
-   "doc": "11-wild-weather",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-27T12:40:00Z",
    "kind": "creative",
@@ -2013,25 +2002,24 @@
     "to prepare": 7
    },
    "doc-short": {
-    "script ready": 27,
-    "video produced": 27,
-    "passed review": 27,
-    "scheduled": 27,
-    "published": 1,
+    "script ready": 26,
+    "video produced": 26,
+    "passed review": 26,
+    "scheduled": 26,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 27,
    "creative": 33,
    "short": 117,
+   "doc-short": 26,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 33,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 26,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
@@ -2044,9 +2032,9 @@
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 23,
    "Wildlife and Animals": 38,
    "Strange Science Facts": 25,
+   "Extreme Nature": 22,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
    "Human Body": 17,
@@ -2087,10 +2075,10 @@
   }
  },
  "resources": {
-  "shorts": 177,
+  "shorts": 176,
   "documentaries": 15,
-  "runner_hours": 68.8,
-  "artifact_gb": 11.4,
+  "runner_hours": 68.6,
+  "artifact_gb": 11.3,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
