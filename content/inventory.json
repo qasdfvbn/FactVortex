@@ -1,28 +1,7 @@
 {
- "generated": "2026-12-28T12:42Z",
+ "generated": "2026-12-28T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-28T11:25:00Z",
-   "kind": "doc-short",
-   "id": "d11-3-teaser-wild-weather",
-   "title": "Wild Weather | Documentary Teaser",
-   "category": "Extreme Nature",
-   "status": "Published",
-   "doc": "11-wild-weather",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-28T15:40:00Z",
-   "kind": "short",
-   "id": "061-owl-neck",
-   "title": "Owls Can't Move Their Eyes",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-28T20:10:00Z",
    "kind": "documentary",
@@ -1946,19 +1925,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-27T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 109,
-    "video produced": 109,
-    "passed review": 109,
-    "scheduled": 109,
+    "script ready": 108,
+    "video produced": 108,
+    "passed review": 108,
+    "scheduled": 108,
     "published": 0,
     "planned only": 0,
-    "missing": 11,
-    "to prepare": 11
+    "missing": 12,
+    "to prepare": 12
    },
    "creative": {
     "script ready": 30,
@@ -1981,41 +1969,40 @@
     "to prepare": 7
    },
    "doc-short": {
-    "script ready": 25,
-    "video produced": 25,
-    "passed review": 25,
-    "scheduled": 25,
-    "published": 1,
+    "script ready": 24,
+    "video produced": 24,
+    "passed review": 24,
+    "scheduled": 24,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 25,
-   "short": 120,
    "documentary": 15,
-   "creative": 30
+   "short": 120,
+   "creative": 30,
+   "doc-short": 24
   },
   "status": {
    "creative: Ready to Publish": 30,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 24,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 11,
-   "short: Ready to Publish": 109
+   "short: Missing": 12,
+   "short: Ready to Publish": 108
   },
-  "short_scripts_in_stock": 109,
+  "short_scripts_in_stock": 108,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 11,
+  "short_scripts_needed": 12,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 19,
-   "Wildlife and Animals": 35,
+   "Wildlife and Animals": 34,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
+   "Extreme Nature": 18,
    "Strange Science Facts": 23,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
@@ -2055,9 +2042,9 @@
   }
  },
  "resources": {
-  "shorts": 175,
+  "shorts": 174,
   "documentaries": 15,
-  "runner_hours": 68.3,
+  "runner_hours": 68.1,
   "artifact_gb": 11.3,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

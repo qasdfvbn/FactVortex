@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-28T12:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-28T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,18 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 109 | 109 | 109 | 109 | 0 | 0 | 11 |
+| شورت | 108 | 108 | 108 | 108 | 0 | 0 | 12 |
 | شورت إبداعي | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
-| مقتطف وثائقي | 25 | 25 | 25 | 25 | 1 | 0 | 0 |
-| **المجموع** | 172 | 172 | 172 | 172 | 1 | 0 | 18 |
+| مقتطف وثائقي | 24 | 24 | 24 | 24 | 0 | 0 | 0 |
+| **المجموع** | 170 | 170 | 170 | 170 | 0 | 0 | 19 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 28/12 14:25 | 28/12 11:25 | مقتطف وثائقي | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1484236003333244/) [instagram](https://www.instagram.com/reel/DhfY8pQi8FZ/) [youtube](https://youtu.be/nvvwlKI20XU) |
-| الاثنين 28/12 18:40 | 28/12 15:40 | شورت | 061-owl-neck | Owls Can't Move Their Eyes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/061-owl-neck.tar (sha256 91fa56e4c9) | — |
 | الاثنين 28/12 23:10 | 28/12 20:10 | وثائقي | 12-great-migrations | The Great Migrations: Epic Journeys of the Animal Kingdom | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/12-great-migrations.tar (sha256 01682417e4) | — |
 | الثلاثاء 29/12 03:40 | 29/12 00:40 | شورت | 062-platypus-glow | Platypuses Glow Under UV Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/062-platypus-glow.tar (sha256 c5a947ad72) | — |
 | الثلاثاء 29/12 05:40 | 29/12 02:40 | شورت | 063-cats-sweet | Cats Can't Taste Sweet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/063-cats-sweet.tar (sha256 0672d8579d) | — |
@@ -217,6 +215,7 @@
 | الأربعاء 27/01 05:40 | 27/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأربعاء 27/01 07:40 | 27/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأربعاء 27/01 15:40 | 27/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الأربعاء 27/01 18:40 | 27/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -329,3 +328,4 @@
 | 2026-12-28 04:40 | c029-antarctic-ice | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | [رابط](https://youtu.be/upw5fporlwk) | [رابط](https://www.instagram.com/reel/DheqmT9x5kq/) | [رابط](https://www.facebook.com/reel/1508566001398434/) |
 | 2026-12-28 11:25 | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | [رابط](https://youtu.be/nvvwlKI20XU) | [رابط](https://www.instagram.com/reel/DhfY8pQi8FZ/) | [رابط](https://www.facebook.com/reel/1484236003333244/) |
 | 2026-12-28 12:40 | c030-amazon-river-flow | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | [رابط](https://youtu.be/CUZmiBD4ISU) | [رابط](https://www.instagram.com/reel/DhfhiY2ISB0/) | [رابط](https://www.facebook.com/reel/1729705672151562/) |
+| 2026-12-28 15:40 | 061-owl-neck | Owls Can't Move Their Eyes | [رابط](https://youtu.be/fPJ3nIy2H0s) | [رابط](https://www.instagram.com/reel/Dhf2Ii7tEVq/) | [رابط](https://www.facebook.com/reel/1524666136315266/) |
