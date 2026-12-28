@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:36Z",
+ "generated": "2026-12-28T11:26Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d11-3-teaser-wild-weather",
    "title": "Wild Weather | Documentary Teaser",
    "category": "Extreme Nature",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "11-wild-weather",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1987,7 +1987,7 @@
     "video produced": 25,
     "passed review": 25,
     "scheduled": 25,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -2001,7 +2001,8 @@
   },
   "status": {
    "creative: Ready to Publish": 31,
-   "doc-short: Ready to Publish": 25,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 24,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
    "short: Missing": 10,

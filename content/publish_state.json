@@ -3742,6 +3742,40 @@
    },
    "sha256": "3faf2c7727f06a73010aade063af3a3f17d25ac445a5d0b6a0f560ecdf5310bb",
    "title": "Lightning Can Travel Astonishing Distances"
+  },
+  "d11-3-teaser-wild-weather": {
+   "created": "2026-12-28T11:25:04Z",
+   "id": "d11-3-teaser-wild-weather",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Wild Weather | Documentary Teaser\n\nThunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\n#Weather #ExtremeWeather #Storms\n\n🎬 Watch the full documentary “Wild Weather” on YouTube:\n▶️ https://youtu.be/yf8KTC02q6k\n\nPhotos via Pixabay & Wikimedia Commons: nosolomarcas (Pixabay Content License); Vlad_Aivazovsky (Pixabay Content License); NickyPe (Pixabay Content License); stimulator (CC BY 3.0); Jacques_Barrette (Pixabay Content License); Trek_Jason (Pixabay Content License); RuslanSikunov (Pixabay Content License); NASA Goddard Space Flight Center from Gr (CC BY 2.0)",
+     "last_attempt": "2026-12-28T11:25:37Z",
+     "post_id": "1484236003333244",
+     "status": "published",
+     "updated": "2026-12-28T11:26:12Z",
+     "url": "https://www.facebook.com/reel/1484236003333244/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Wild Weather | Documentary Teaser 🤯\n\nThunderstorms taller than Everest, hailstones the size of melons, tornadoes with the fastest winds on Earth and hurricanes that release staggering energy.\n\n🎬 Watch the full documentary “Wild Weather” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Weather #ExtremeWeather #Storms #Thunderstorm #Earth #Lightning\n\nPhotos via Pixabay & Wikimedia Commons: nosolomarcas (Pixabay Content License); Vlad_Aivazovsky (Pixabay Content License); NickyPe (Pixabay Content License); stimulator (CC BY 3.0); Jacques_Barrette (Pixabay Content License); Trek_Jason (Pixabay Content License); RuslanSikunov (Pixabay Content License); NASA Goddard Space Flight Center from Gr (CC BY 2.0)",
+     "last_attempt": "2026-12-28T11:25:05Z",
+     "post_id": "18195944968416157",
+     "status": "published",
+     "updated": "2026-12-28T11:25:36Z",
+     "url": "https://www.instagram.com/reel/DhfY8pQi8FZ/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-28T11:25:04Z",
+     "post_id": "nvvwlKI20XU",
+     "status": "published",
+     "updated": "2026-12-28T11:25:04Z",
+     "url": "https://youtu.be/nvvwlKI20XU"
+    }
+   },
+   "sha256": "6579fb91d4988c9499d6a7b93e6df0eb0ce71ffce21f1ca9cc6e8387d578fad8",
+   "title": "Wild Weather | Documentary Teaser"
   }
  }
 }

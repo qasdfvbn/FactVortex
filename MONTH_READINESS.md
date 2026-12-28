@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-28T10:36Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-28T11:26Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 109 | 109 | 109 | 109 | 0 | 0 | 10 |
 | شورت إبداعي | 31 | 31 | 31 | 31 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
-| مقتطف وثائقي | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
-| **المجموع** | 173 | 173 | 173 | 173 | 0 | 0 | 17 |
+| مقتطف وثائقي | 25 | 25 | 25 | 25 | 1 | 0 | 0 |
+| **المجموع** | 173 | 173 | 173 | 173 | 1 | 0 | 17 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 28/12 14:25 | 28/12 11:25 | مقتطف وثائقي | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-3-teaser-wild-weather.tar (sha256 5d15582b13) | — |
+| الاثنين 28/12 14:25 | 28/12 11:25 | مقتطف وثائقي | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | منشور | — | [facebook](https://www.facebook.com/reel/1484236003333244/) [instagram](https://www.instagram.com/reel/DhfY8pQi8FZ/) [youtube](https://youtu.be/nvvwlKI20XU) |
 | الاثنين 28/12 15:40 | 28/12 12:40 | شورت إبداعي | c030-amazon-river-flow | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c030-amazon-river-flow.tar (sha256 6276563a6a) | — |
 | الاثنين 28/12 18:40 | 28/12 15:40 | شورت | 061-owl-neck | Owls Can't Move Their Eyes | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/061-owl-neck.tar (sha256 91fa56e4c9) | — |
 | الاثنين 28/12 23:10 | 28/12 20:10 | وثائقي | 12-great-migrations | The Great Migrations: Epic Journeys of the Animal Kingdom | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/12-great-migrations.tar (sha256 01682417e4) | — |
@@ -327,3 +327,4 @@
 | 2026-12-28 00:40 | 059-bee-waggle-dance | Bees Give Directions by Dancing | [رابط](https://youtu.be/bWtfz21ApOM) | [رابط](https://www.instagram.com/reel/DhePI1jo9H9/) | [رابط](https://www.facebook.com/reel/1171267588829892/) |
 | 2026-12-28 02:40 | 060-bamboo-growth | This Plant Can Grow Almost a Meter a Day | [رابط](https://youtu.be/WJA3x7apXvo) | [رابط](https://www.instagram.com/reel/Dhec31EBT8L/) | [رابط](https://www.facebook.com/reel/2515416915652449/) |
 | 2026-12-28 04:40 | c029-antarctic-ice | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | [رابط](https://youtu.be/upw5fporlwk) | [رابط](https://www.instagram.com/reel/DheqmT9x5kq/) | [رابط](https://www.facebook.com/reel/1508566001398434/) |
+| 2026-12-28 11:25 | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | [رابط](https://youtu.be/nvvwlKI20XU) | [رابط](https://www.instagram.com/reel/DhfY8pQi8FZ/) | [رابط](https://www.facebook.com/reel/1484236003333244/) |

@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-28T10:36Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-28T11:26Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 31 |
-| doc-short | Ready to Publish | 25 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 24 |
 | documentary | Missing | 7 |
 | documentary | Ready to Publish | 8 |
 | short | Missing | 10 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 109 | 109 | 109 | 109 | 0 | 0 | 10 | 10 |
 | creative | 31 | 31 | 31 | 31 | 0 | 0 | 0 | 0 |
 | documentary | 8 | 8 | 8 | 8 | 0 | 0 | 7 | 7 |
-| doc-short | 25 | 25 | 25 | 25 | 0 | 0 | 0 | 0 |
+| doc-short | 25 | 25 | 25 | 25 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Mon 28 Dec | 14:25 | 11:25 | Doc Short | Wild Weather – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 28 Dec | 14:25 | 11:25 | Doc Short | Wild Weather – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 15:40 | 12:40 | Creative Short | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 18:40 | 15:40 | Short | Owls Can't Move Their Eyes | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 23:10 | 20:10 | **Documentary** | The Great Migrations: Epic Journeys of the Animal Kingdom | Ready to Publish | YouTube |
