@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-28T00:01Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-28T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 112 | 112 | 112 | 112 | 0 | 0 | 6 |
+| شورت | 110 | 110 | 110 | 110 | 0 | 0 | 8 |
 | شورت إبداعي | 32 | 32 | 32 | 32 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
 | مقتطف وثائقي | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
-| **المجموع** | 177 | 177 | 177 | 177 | 0 | 0 | 13 |
+| **المجموع** | 175 | 175 | 175 | 175 | 0 | 0 | 15 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 28/12 03:40 | 28/12 00:40 | شورت | 059-bee-waggle-dance | Bees Give Directions by Dancing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/059-bee-waggle-dance.tar (sha256 2df801a7dd) | — |
 | الاثنين 28/12 05:40 | 28/12 02:40 | شورت | 060-bamboo-growth | This Plant Can Grow Almost a Meter a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/060-bamboo-growth.tar (sha256 44ae1e2043) | — |
 | الاثنين 28/12 07:40 | 28/12 04:40 | شورت إبداعي | c029-antarctic-ice | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c029-antarctic-ice.tar (sha256 36d1f11487) | — |
 | الاثنين 28/12 14:25 | 28/12 11:25 | مقتطف وثائقي | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-3-teaser-wild-weather.tar (sha256 5d15582b13) | — |
@@ -207,9 +206,9 @@
 | الأحد 24/01 15:40 | 24/01 12:40 | شورت | 165-iss-cost | The Most Expensive Object Ever Built | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/165-iss-cost.tar (sha256 53fac9c719) | — |
 | الأحد 24/01 18:40 | 24/01 15:40 | شورت | 166-wombat-cube-poop | Wombats Make Cube-Shaped Poop | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/166-wombat-cube-poop.tar (sha256 f6d0c8cb2e) | — |
 | الاثنين 25/01 03:40 | 25/01 00:40 | شورت | 167-kola-superdeep-borehole | The Deepest Hole Humans Ever Dug | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/167-kola-superdeep-borehole.tar (sha256 73521b5253) | — |
-| الاثنين 25/01 05:40 | 25/01 02:40 | شورت | 168-honeybee-waggle-dance | Honeybees Give Directions by Dancing | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/168-honeybee-waggle-dance.tar (sha256 f72e1bf6f6) | — |
-| الاثنين 25/01 07:40 | 25/01 04:40 | شورت | 169-greenland-shark-age | The Greenland Shark Can Live for Centuries | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/169-greenland-shark-age.tar (sha256 b6978f5ee4) | — |
-| الاثنين 25/01 15:40 | 25/01 12:40 | شورت | 170-naked-mole-rat-no-oxygen | Naked Mole-Rats Survive 18 Minutes With Zero Oxygen | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/170-naked-mole-rat-no-oxygen.tar (sha256 5b58fbec7a) | — |
+| الاثنين 25/01 05:40 | 25/01 02:40 | شورت | 169-greenland-shark-age | The Greenland Shark Can Live for Centuries | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/169-greenland-shark-age.tar (sha256 b6978f5ee4) | — |
+| الاثنين 25/01 07:40 | 25/01 04:40 | شورت | 170-naked-mole-rat-no-oxygen | Naked Mole-Rats Survive 18 Minutes With Zero Oxygen | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/170-naked-mole-rat-no-oxygen.tar (sha256 5b58fbec7a) | — |
+| الاثنين 25/01 15:40 | 25/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الاثنين 25/01 18:40 | 25/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الاثنين 25/01 23:10 | 25/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | الثلاثاء 26/01 03:40 | 26/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
@@ -217,6 +216,7 @@
 | الثلاثاء 26/01 07:40 | 26/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الثلاثاء 26/01 15:40 | 26/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الثلاثاء 26/01 18:40 | 26/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الأربعاء 27/01 03:40 | 27/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -324,3 +324,4 @@
 | 2026-12-27 12:40 | c028-ant-count | There Are About 20 Quadrillion Ants on Earth | [رابط](https://youtu.be/ZKkDtTMVXws) | [رابط](https://www.instagram.com/reel/Dhc8vLYTxFi/) | [رابط](https://www.facebook.com/reel/2628205957692741/) |
 | 2026-12-27 15:40 | 058-underground-fungal-networks | Some Trees Share Resources Underground | [رابط](https://youtu.be/c9sQBVZcFlw) | failed | [رابط](https://www.facebook.com/reel/1526292806095319/) |
 | 2026-12-27 18:10 | d11-2-fact-wild-weather | Lightning Can Travel Astonishing Distances | [رابط](https://youtu.be/FxjbPDaafbw) | [رابط](https://www.instagram.com/reel/DhdigKHgphD/) | [رابط](https://www.facebook.com/reel/1859038428571688/) |
+| 2026-12-28 00:40 | 059-bee-waggle-dance | Bees Give Directions by Dancing | [رابط](https://youtu.be/bWtfz21ApOM) | [رابط](https://www.instagram.com/reel/DhePI1jo9H9/) | [رابط](https://www.facebook.com/reel/1171267588829892/) |

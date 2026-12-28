@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-28T00:01Z",
+ "generated": "2026-12-28T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-28T00:40:00Z",
-   "kind": "short",
-   "id": "059-bee-waggle-dance",
-   "title": "Bees Give Directions by Dancing",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-28T02:40:00Z",
    "kind": "short",
@@ -1864,16 +1854,6 @@
   {
    "at": "2027-01-25T02:40:00Z",
    "kind": "short",
-   "id": "168-honeybee-waggle-dance",
-   "title": "Honeybees Give Directions by Dancing",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2027-01-25T04:40:00Z",
-   "kind": "short",
    "id": "169-greenland-shark-age",
    "title": "The Greenland Shark Can Live for Centuries",
    "category": "Ocean and Deep Sea",
@@ -1882,7 +1862,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-25T12:40:00Z",
+   "at": "2027-01-25T04:40:00Z",
    "kind": "short",
    "id": "170-naked-mole-rat-no-oxygen",
    "title": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen",
@@ -1890,6 +1870,15 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
+  },
+  {
+   "at": "2027-01-25T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-25T15:40:00Z",
@@ -1953,19 +1942,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-27T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 112,
-    "video produced": 112,
-    "passed review": 112,
-    "scheduled": 112,
+    "script ready": 110,
+    "video produced": 110,
+    "passed review": 110,
+    "scheduled": 110,
     "published": 0,
     "planned only": 0,
-    "missing": 6,
-    "to prepare": 6
+    "missing": 8,
+    "to prepare": 8
    },
    "creative": {
     "script ready": 32,
@@ -2009,18 +2007,18 @@
    "doc-short: Ready to Publish": 25,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 6,
-   "short: Ready to Publish": 112
+   "short: Missing": 8,
+   "short: Ready to Publish": 110
   },
-  "short_scripts_in_stock": 112,
+  "short_scripts_in_stock": 110,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 6,
+  "short_scripts_needed": 8,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 37,
    "Strange Science Facts": 24,
    "Extreme Nature": 21,
+   "Wildlife and Animals": 35,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
    "Human Body": 17,

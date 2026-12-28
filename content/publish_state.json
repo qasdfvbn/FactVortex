@@ -3640,6 +3640,40 @@
    },
    "sha256": "3faf2c7727f06a73010aade063af3a3f17d25ac445a5d0b6a0f560ecdf5310bb",
    "title": "Lightning Can Travel Astonishing Distances"
+  },
+  "059-bee-waggle-dance": {
+   "created": "2026-12-28T00:40:04Z",
+   "id": "059-bee-waggle-dance",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Bees Give Directions by Dancing\n\nHoneybees communicate the direction and distance of food with the waggle dance, decoded by Karl von Frisch (Nobel Prize 1973).\n\nHad you heard this before? Which bees fact should we cover next?\n\n#Bees #Honeybee #AnimalFacts\n\nPhotos via Pixabay: mike-media (Pixabay Content License); RaimundoMaciel (Pixabay Content License); jensb (Pixabay Content License); NickyPe (Pixabay Content License); Josh_Malic (Pixabay Content License); adege (Pixabay Content License); Ella_Angelika (Pixabay Content License)",
+     "last_attempt": "2026-12-28T00:40:41Z",
+     "post_id": "1171267588829892",
+     "status": "published",
+     "updated": "2026-12-28T00:41:14Z",
+     "url": "https://www.facebook.com/reel/1171267588829892/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Bees Give Directions by Dancing 🤯\n\nHoneybees communicate the direction and distance of food with the waggle dance, decoded by Karl von Frisch (Nobel Prize 1973).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bees #Honeybee #AnimalFacts #Insects #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: mike-media (Pixabay Content License); RaimundoMaciel (Pixabay Content License); jensb (Pixabay Content License); NickyPe (Pixabay Content License); Josh_Malic (Pixabay Content License); adege (Pixabay Content License); Ella_Angelika (Pixabay Content License)",
+     "last_attempt": "2026-12-28T00:40:05Z",
+     "post_id": "18055696328830648",
+     "status": "published",
+     "updated": "2026-12-28T00:40:41Z",
+     "url": "https://www.instagram.com/reel/DhePI1jo9H9/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-28T00:40:04Z",
+     "post_id": "bWtfz21ApOM",
+     "status": "published",
+     "updated": "2026-12-28T00:40:04Z",
+     "url": "https://youtu.be/bWtfz21ApOM"
+    }
+   },
+   "sha256": "050ae2ee51e702962a7b13f1b18c294b18b8839d3f0818f564209ff452877c0c",
+   "title": "Bees Give Directions by Dancing"
   }
  }
 }
