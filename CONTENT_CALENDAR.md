@@ -1,30 +1,30 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-28T12:34Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-28T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **109**; Short slots without a script: **10**
+- Short scripts in stock: **109**; Short slots without a script: **11**
 - Documentary scripts in stock: **8**; documentary slots without a script: **7**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 31 |
+| creative | Ready to Publish | 30 |
 | doc-short | Published | 1 |
 | doc-short | Ready to Publish | 24 |
 | documentary | Missing | 7 |
 | documentary | Ready to Publish | 8 |
-| short | Missing | 10 |
+| short | Missing | 11 |
 | short | Ready to Publish | 109 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 109 | 109 | 109 | 109 | 0 | 0 | 10 | 10 |
-| creative | 31 | 31 | 31 | 31 | 0 | 0 | 0 | 0 |
+| short | 109 | 109 | 109 | 109 | 0 | 0 | 11 | 11 |
+| creative | 30 | 30 | 30 | 30 | 0 | 0 | 0 | 0 |
 | documentary | 8 | 8 | 8 | 8 | 0 | 0 | 7 | 7 |
 | doc-short | 25 | 25 | 25 | 25 | 1 | 0 | 0 | 0 |
 
@@ -35,7 +35,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 35
 - Space and Astronomy: 26
 - Strange Science Facts: 23
-- Extreme Nature: 20
+- Extreme Nature: 19
 - Human Body: 17
 - Ocean and Deep Sea: 17
 - Dinosaurs: 13
@@ -57,7 +57,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
 | Mon 28 Dec | 14:25 | 11:25 | Doc Short | Wild Weather – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
-| Mon 28 Dec | 15:40 | 12:40 | Creative Short | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 18:40 | 15:40 | Short | Owls Can't Move Their Eyes | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 28 Dec | 23:10 | 20:10 | **Documentary** | The Great Migrations: Epic Journeys of the Animal Kingdom | Ready to Publish | YouTube |
 | Tue 29 Dec | 03:40 | 00:40 | Short | Platypuses Glow Under UV Light | Ready to Publish | YouTube, Instagram, Facebook |
@@ -246,3 +245,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 27 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Wed 27 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Wed 27 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Wed 27 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

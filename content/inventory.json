@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:34Z",
+ "generated": "2026-12-28T12:41Z",
  "days": 30,
  "items": [
   {
@@ -12,17 +12,6 @@
    "doc": "11-wild-weather",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-28T12:40:00Z",
-   "kind": "creative",
-   "id": "c030-amazon-river-flow",
-   "title": "Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "investigation",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
   },
   {
    "at": "2026-12-28T15:40:00Z",
@@ -1948,6 +1937,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-27T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1959,14 +1957,14 @@
     "scheduled": 109,
     "published": 0,
     "planned only": 0,
-    "missing": 10,
-    "to prepare": 10
+    "missing": 11,
+    "to prepare": 11
    },
    "creative": {
-    "script ready": 31,
-    "video produced": 31,
-    "passed review": 31,
-    "scheduled": 31,
+    "script ready": 30,
+    "video produced": 30,
+    "passed review": 30,
+    "scheduled": 30,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1995,26 +1993,26 @@
   },
   "slots": {
    "doc-short": 25,
-   "creative": 31,
-   "short": 119,
-   "documentary": 15
+   "short": 120,
+   "documentary": 15,
+   "creative": 30
   },
   "status": {
-   "creative: Ready to Publish": 31,
+   "creative: Ready to Publish": 30,
    "doc-short: Published": 1,
    "doc-short: Ready to Publish": 24,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 10,
+   "short: Missing": 11,
    "short: Ready to Publish": 109
   },
   "short_scripts_in_stock": 109,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 10,
+  "short_scripts_needed": 11,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 20,
+   "Extreme Nature": 19,
    "Wildlife and Animals": 35,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
