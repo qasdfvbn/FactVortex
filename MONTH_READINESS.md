@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-28T02:01Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-28T02:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 110 | 110 | 110 | 110 | 0 | 0 | 8 |
+| شورت | 109 | 109 | 109 | 109 | 0 | 0 | 9 |
 | شورت إبداعي | 32 | 32 | 32 | 32 | 0 | 0 | 0 |
 | وثائقي | 8 | 8 | 8 | 8 | 0 | 0 | 7 |
 | مقتطف وثائقي | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
-| **المجموع** | 175 | 175 | 175 | 175 | 0 | 0 | 15 |
+| **المجموع** | 174 | 174 | 174 | 174 | 0 | 0 | 16 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الاثنين 28/12 05:40 | 28/12 02:40 | شورت | 060-bamboo-growth | This Plant Can Grow Almost a Meter a Day | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/060-bamboo-growth.tar (sha256 44ae1e2043) | — |
 | الاثنين 28/12 07:40 | 28/12 04:40 | شورت إبداعي | c029-antarctic-ice | If Antarctica's Ice Melted, Seas Would Rise About 58 Metres | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c029-antarctic-ice.tar (sha256 36d1f11487) | — |
 | الاثنين 28/12 14:25 | 28/12 11:25 | مقتطف وثائقي | d11-3-teaser-wild-weather | Wild Weather / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d11-3-teaser-wild-weather.tar (sha256 5d15582b13) | — |
 | الاثنين 28/12 15:40 | 28/12 12:40 | شورت إبداعي | c030-amazon-river-flow | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c030-amazon-river-flow.tar (sha256 6276563a6a) | — |
@@ -217,6 +216,7 @@
 | الثلاثاء 26/01 15:40 | 26/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الثلاثاء 26/01 18:40 | 26/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأربعاء 27/01 03:40 | 27/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الأربعاء 27/01 05:40 | 27/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -325,3 +325,4 @@
 | 2026-12-27 15:40 | 058-underground-fungal-networks | Some Trees Share Resources Underground | [رابط](https://youtu.be/c9sQBVZcFlw) | failed | [رابط](https://www.facebook.com/reel/1526292806095319/) |
 | 2026-12-27 18:10 | d11-2-fact-wild-weather | Lightning Can Travel Astonishing Distances | [رابط](https://youtu.be/FxjbPDaafbw) | [رابط](https://www.instagram.com/reel/DhdigKHgphD/) | [رابط](https://www.facebook.com/reel/1859038428571688/) |
 | 2026-12-28 00:40 | 059-bee-waggle-dance | Bees Give Directions by Dancing | [رابط](https://youtu.be/bWtfz21ApOM) | [رابط](https://www.instagram.com/reel/DhePI1jo9H9/) | [رابط](https://www.facebook.com/reel/1171267588829892/) |
+| 2026-12-28 02:40 | 060-bamboo-growth | This Plant Can Grow Almost a Meter a Day | [رابط](https://youtu.be/WJA3x7apXvo) | [رابط](https://www.instagram.com/reel/Dhec31EBT8L/) | [رابط](https://www.facebook.com/reel/2515416915652449/) |

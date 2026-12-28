@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-28T02:01Z",
+ "generated": "2026-12-28T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-28T02:40:00Z",
-   "kind": "short",
-   "id": "060-bamboo-growth",
-   "title": "This Plant Can Grow Almost a Meter a Day",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-28T04:40:00Z",
    "kind": "creative",
@@ -1951,19 +1941,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-27T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 110,
-    "video produced": 110,
-    "passed review": 110,
-    "scheduled": 110,
+    "script ready": 109,
+    "video produced": 109,
+    "passed review": 109,
+    "scheduled": 109,
     "published": 0,
     "planned only": 0,
-    "missing": 8,
-    "to prepare": 8
+    "missing": 9,
+    "to prepare": 9
    },
    "creative": {
     "script ready": 32,
@@ -1997,9 +1996,9 @@
    }
   },
   "slots": {
-   "short": 118,
    "creative": 32,
    "doc-short": 25,
+   "short": 118,
    "documentary": 15
   },
   "status": {
@@ -2007,20 +2006,20 @@
    "doc-short: Ready to Publish": 25,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 8,
-   "short: Ready to Publish": 110
+   "short: Missing": 9,
+   "short: Ready to Publish": 109
   },
-  "short_scripts_in_stock": 110,
+  "short_scripts_in_stock": 109,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 8,
+  "short_scripts_needed": 9,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 24,
    "Extreme Nature": 21,
    "Wildlife and Animals": 35,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
+   "Strange Science Facts": 23,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
    "Dinosaurs": 13,

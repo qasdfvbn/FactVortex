@@ -3674,6 +3674,40 @@
    },
    "sha256": "050ae2ee51e702962a7b13f1b18c294b18b8839d3f0818f564209ff452877c0c",
    "title": "Bees Give Directions by Dancing"
+  },
+  "060-bamboo-growth": {
+   "created": "2026-12-28T02:40:05Z",
+   "id": "060-bamboo-growth",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "This Plant Can Grow Almost a Meter a Day\n\nCertain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nHad you heard this before? Which bamboo fact should we cover next?\n\n#Bamboo #PlantFacts #Nature\n\nPhotos via Pixabay & Wikimedia Commons: Engin_Akyurt (Pixabay Content License); Σ64 (CC BY 4.0); 小划 (Pixabay Content License); ShikiRyu (Pixabay Content License); Aktim (Pixabay Content License); TatianaTz (Pixabay Content License); clubsilencio (Pixabay Content License); Domka_1611 (Pixabay Content License); Strangeeye 294 (CC BY 3.0)",
+     "last_attempt": "2026-12-28T02:40:43Z",
+     "post_id": "2515416915652449",
+     "status": "published",
+     "updated": "2026-12-28T02:41:15Z",
+     "url": "https://www.facebook.com/reel/2515416915652449/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "This Plant Can Grow Almost a Meter a Day 🤯\n\nCertain bamboo species can grow up to about 91 cm (35 inches) in a day, making bamboo the fastest-growing plant.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bamboo #PlantFacts #Nature #Grass #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Engin_Akyurt (Pixabay Content License); Σ64 (CC BY 4.0); 小划 (Pixabay Content License); ShikiRyu (Pixabay Content License); Aktim (Pixabay Content License); TatianaTz (Pixabay Content License); clubsilencio (Pixabay Content License); Domka_1611 (Pixabay Content License); Strangeeye 294 (CC BY 3.0)",
+     "last_attempt": "2026-12-28T02:40:07Z",
+     "post_id": "18090493667737078",
+     "status": "published",
+     "updated": "2026-12-28T02:40:42Z",
+     "url": "https://www.instagram.com/reel/Dhec31EBT8L/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-28T02:40:05Z",
+     "post_id": "WJA3x7apXvo",
+     "status": "published",
+     "updated": "2026-12-28T02:40:05Z",
+     "url": "https://youtu.be/WJA3x7apXvo"
+    }
+   },
+   "sha256": "3d690f454f0fbd12702189a38202dc64cdb7e4f90701300310fcff240c736acb",
+   "title": "This Plant Can Grow Almost a Meter a Day"
   }
  }
 }
