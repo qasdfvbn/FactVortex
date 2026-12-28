@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-28T02:42Z",
+ "generated": "2026-12-28T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-28T04:40:00Z",
-   "kind": "creative",
-   "id": "c029-antarctic-ice",
-   "title": "If Antarctica's Ice Melted, Seas Would Rise About 58 Metres",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "cutaway",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-28T11:25:00Z",
    "kind": "doc-short",
@@ -1950,6 +1939,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-27T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1961,14 +1959,14 @@
     "scheduled": 109,
     "published": 0,
     "planned only": 0,
-    "missing": 9,
-    "to prepare": 9
+    "missing": 10,
+    "to prepare": 10
    },
    "creative": {
-    "script ready": 32,
-    "video produced": 32,
-    "passed review": 32,
-    "scheduled": 32,
+    "script ready": 31,
+    "video produced": 31,
+    "passed review": 31,
+    "scheduled": 31,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1996,26 +1994,26 @@
    }
   },
   "slots": {
-   "creative": 32,
    "doc-short": 25,
-   "short": 118,
+   "creative": 31,
+   "short": 119,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 32,
+   "creative: Ready to Publish": 31,
    "doc-short: Ready to Publish": 25,
    "documentary: Missing": 7,
    "documentary: Ready to Publish": 8,
-   "short: Missing": 9,
+   "short: Missing": 10,
    "short: Ready to Publish": 109
   },
   "short_scripts_in_stock": 109,
   "documentary_scripts_in_stock": 8,
-  "short_scripts_needed": 9,
+  "short_scripts_needed": 10,
   "documentary_scripts_needed": 7,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 21,
+   "Extreme Nature": 20,
    "Wildlife and Animals": 35,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 26,
