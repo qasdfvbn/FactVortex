@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-29T13:43Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-29T14:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 28 |
-| doc-short | Ready to Publish | 23 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 22 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
 | short | Missing | 16 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 106 | 106 | 106 | 106 | 0 | 0 | 16 | 16 |
 | creative | 28 | 28 | 28 | 28 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
-| doc-short | 23 | 23 | 23 | 23 | 0 | 0 | 0 | 0 |
+| doc-short | 23 | 23 | 23 | 23 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 29 Dec | 17:10 | 14:10 | Doc Short | Many Living Things Keep Time by the Moon (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 29 Dec | 17:10 | 14:10 | Doc Short | Many Living Things Keep Time by the Moon (fact) | Published | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 18:40 | 15:40 | Short | Dolphins Have Names | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 03:40 | 00:40 | Short | Rats Laugh When You Tickle Them | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 05:40 | 02:40 | Short | One of the Largest Living Things Is a Forest | Ready to Publish | YouTube, Instagram, Facebook |

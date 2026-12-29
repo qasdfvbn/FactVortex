@@ -4039,6 +4039,40 @@
    },
    "sha256": "c344d35ce894897db3cdd4c818357680aeb4a77983a0bfa87c2b9bfe858e1146",
    "title": "Some Thunderclouds Tower Twice as High as Everest"
+  },
+  "d13-2-fact-the-moon": {
+   "created": "2026-12-29T14:10:04Z",
+   "id": "d13-2-fact-the-moon",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Many Living Things Keep Time by the Moon\n\nMany living things keep time by the Moon. Here is what scientists found.\n\n#Moon #TheMoon #FarSideOfTheMoon\n\n🎬 Watch the full documentary “The Moon” on YouTube:\n▶️ https://youtu.be/920SSP0biPw\n\nPhotos via NASA & Wikimedia Commons: Joy Ng, Emil Lawrence Kepko, Charles E.  (public domain); GOES imagery: CSU/CIRA & NOAA (Public domain); David Ladd (public domain); NASA (public domain)",
+     "last_attempt": "2026-12-29T14:10:47Z",
+     "post_id": "1519316666818730",
+     "status": "published",
+     "updated": "2026-12-29T14:11:18Z",
+     "url": "https://www.facebook.com/reel/1519316666818730/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Many Living Things Keep Time by the Moon 🤯\n\nMany living things keep time by the Moon. Here is what scientists found.\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Moon #TheMoon #FarSideOfTheMoon #Apollo #Apollo11 #Nasa\n\nPhotos via NASA & Wikimedia Commons: Joy Ng, Emil Lawrence Kepko, Charles E.  (public domain); GOES imagery: CSU/CIRA & NOAA (Public domain); David Ladd (public domain); NASA (public domain)",
+     "last_attempt": "2026-12-29T14:10:05Z",
+     "post_id": "18496004995113122",
+     "status": "published",
+     "updated": "2026-12-29T14:10:47Z",
+     "url": "https://www.instagram.com/reel/DhiQoBfTAJ9/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T14:10:04Z",
+     "post_id": "3rUZhhaMWr4",
+     "status": "published",
+     "updated": "2026-12-29T14:10:04Z",
+     "url": "https://youtu.be/3rUZhhaMWr4"
+    }
+   },
+   "sha256": "d7bb08fda453c42eebb24c6931872c20edea0dc1703ace875491e4e2ea0e4cf0",
+   "title": "Many Living Things Keep Time by the Moon"
   }
  }
 }

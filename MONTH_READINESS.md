@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-29T13:43Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-29T14:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 106 | 106 | 106 | 106 | 0 | 0 | 16 |
 | شورت إبداعي | 28 | 28 | 28 | 28 | 0 | 0 | 0 |
 | وثائقي | 7 | 7 | 7 | 7 | 0 | 0 | 8 |
-| مقتطف وثائقي | 23 | 23 | 23 | 23 | 0 | 0 | 0 |
-| **المجموع** | 164 | 164 | 164 | 164 | 0 | 0 | 24 |
+| مقتطف وثائقي | 23 | 23 | 23 | 23 | 1 | 0 | 0 |
+| **المجموع** | 164 | 164 | 164 | 164 | 1 | 0 | 24 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 29/12 17:10 | 29/12 14:10 | مقتطف وثائقي | d13-2-fact-the-moon | Many Living Things Keep Time by the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-2-fact-the-moon.tar (sha256 e60f29e720) | — |
+| الثلاثاء 29/12 17:10 | 29/12 14:10 | مقتطف وثائقي | d13-2-fact-the-moon | Many Living Things Keep Time by the Moon | منشور | — | [facebook](https://www.facebook.com/reel/1519316666818730/) [instagram](https://www.instagram.com/reel/DhiQoBfTAJ9/) [youtube](https://youtu.be/3rUZhhaMWr4) |
 | الثلاثاء 29/12 18:40 | 29/12 15:40 | شورت | 064-dolphin-names | Dolphins Have Names | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/064-dolphin-names.tar (sha256 80670aa85c) | — |
 | الأربعاء 30/12 03:40 | 30/12 00:40 | شورت | 065-rats-laugh | Rats Laugh When You Tickle Them | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/065-rats-laugh.tar (sha256 8270b353f0) | — |
 | الأربعاء 30/12 05:40 | 30/12 02:40 | شورت | 066-pando-forest | One of the Largest Living Things Is a Forest | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/066-pando-forest.tar (sha256 de11ae25bf) | — |
@@ -334,3 +334,4 @@
 | 2026-12-29 04:40 | c031-oldest-tree | A Living Tree in California Is Older Than the Great Pyramid | [رابط](https://youtu.be/sY8pQDqQdFk) | [رابط](https://www.instagram.com/reel/DhhPZYgPhc6/) | [رابط](https://www.facebook.com/reel/1535368098489388/) |
 | 2026-12-29 05:55 | d13-1-moment-the-moon | Look at the Moon Through Binoculars, and You Can See Its Scars | [رابط](https://youtu.be/OKBUjPqIYCM) | failed | [رابط](https://www.facebook.com/reel/1159155100272824/) |
 | 2026-12-29 12:40 | c032-thundercloud-height | Some Thunderclouds Tower Twice as High as Everest | [رابط](https://youtu.be/QuUBheiWDes) | [رابط](https://www.instagram.com/reel/DhiGU9oOgz6/) | blocked |
+| 2026-12-29 14:10 | d13-2-fact-the-moon | Many Living Things Keep Time by the Moon | [رابط](https://youtu.be/3rUZhhaMWr4) | [رابط](https://www.instagram.com/reel/DhiQoBfTAJ9/) | [رابط](https://www.facebook.com/reel/1519316666818730/) |

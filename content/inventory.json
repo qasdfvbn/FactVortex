@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:43Z",
+ "generated": "2026-12-29T14:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d13-2-fact-the-moon",
    "title": "Many Living Things Keep Time by the Moon",
    "category": "Space and Astronomy",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "13-the-moon",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1954,7 +1954,7 @@
     "video produced": 23,
     "passed review": 23,
     "scheduled": 23,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1968,7 +1968,8 @@
   },
   "status": {
    "creative: Ready to Publish": 28,
-   "doc-short: Ready to Publish": 23,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 22,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
    "short: Missing": 16,
