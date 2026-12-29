@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-29T12:01Z",
+ "generated": "2026-12-29T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-29T12:40:00Z",
-   "kind": "creative",
-   "id": "c032-thundercloud-height",
-   "title": "Some Thunderclouds Tower Twice as High as Everest",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "whiteboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-29T14:10:00Z",
    "kind": "doc-short",
@@ -57,13 +46,13 @@
   {
    "at": "2026-12-30T04:40:00Z",
    "kind": "creative",
-   "id": "c033-ancient-starlight",
-   "title": "You Can See Light That Left 2.5 Million Years Ago",
-   "category": "Space and Astronomy",
+   "id": "c032-thundercloud-height",
+   "title": "Some Thunderclouds Tower Twice as High as Everest",
+   "category": "Extreme Nature",
    "status": "Ready to Publish",
-   "style": "chalkboard",
+   "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
+   "sources": 2
   },
   {
    "at": "2026-12-30T08:10:00Z",
@@ -79,13 +68,13 @@
   {
    "at": "2026-12-30T12:40:00Z",
    "kind": "creative",
-   "id": "c034-raindrop-shape",
-   "title": "Raindrops Aren't Shaped Like Tears",
-   "category": "Strange Science Facts",
+   "id": "c033-ancient-starlight",
+   "title": "You Can See Light That Left 2.5 Million Years Ago",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "radar",
+   "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
+   "sources": 3
   },
   {
    "at": "2026-12-30T15:40:00Z",
@@ -131,11 +120,11 @@
   {
    "at": "2026-12-31T04:40:00Z",
    "kind": "creative",
-   "id": "c035-insect-species",
-   "title": "Most Insect Species Have Never Been Named",
-   "category": "Wildlife and Animals",
+   "id": "c034-raindrop-shape",
+   "title": "Raindrops Aren't Shaped Like Tears",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "scale",
+   "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -153,13 +142,13 @@
   {
    "at": "2026-12-31T12:40:00Z",
    "kind": "creative",
-   "id": "c036-mantis-shrimp-colour",
-   "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours",
-   "category": "Ocean and Deep Sea",
+   "id": "c035-insect-species",
+   "title": "Most Insect Species Have Never Been Named",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
-   "style": "chalkboard",
+   "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
+   "sources": 2
   },
   {
    "at": "2026-12-31T15:40:00Z",
@@ -205,13 +194,13 @@
   {
    "at": "2027-01-01T04:40:00Z",
    "kind": "creative",
-   "id": "c037-earth-layers",
-   "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre",
-   "category": "Extreme Nature",
+   "id": "c036-mantis-shrimp-colour",
+   "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours",
+   "category": "Ocean and Deep Sea",
    "status": "Ready to Publish",
-   "style": "cutaway",
+   "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
+   "sources": 1
   },
   {
    "at": "2027-01-01T11:25:00Z",
@@ -227,11 +216,11 @@
   {
    "at": "2027-01-01T12:40:00Z",
    "kind": "creative",
-   "id": "c038-water-residence",
-   "title": "Water Stays in the Air for Only About 9 Days",
+   "id": "c037-earth-layers",
+   "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre",
    "category": "Extreme Nature",
    "status": "Ready to Publish",
-   "style": "whiteboard",
+   "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -279,11 +268,11 @@
   {
    "at": "2027-01-02T04:40:00Z",
    "kind": "creative",
-   "id": "c039-highest-flying-birds",
-   "title": "A Vulture Once Hit a Plane 11,300 Metres Up",
-   "category": "Wildlife and Animals",
+   "id": "c038-water-residence",
+   "title": "Water Stays in the Air for Only About 9 Days",
+   "category": "Extreme Nature",
    "status": "Ready to Publish",
-   "style": "investigation",
+   "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -301,11 +290,11 @@
   {
    "at": "2027-01-02T12:40:00Z",
    "kind": "creative",
-   "id": "c040-venus-hotter-than-mercury",
-   "title": "Venus Is Hotter Than Mercury, Though Farther From the Sun",
-   "category": "Space and Astronomy",
+   "id": "c039-highest-flying-birds",
+   "title": "A Vulture Once Hit a Plane 11,300 Metres Up",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
-   "style": "radar",
+   "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -353,11 +342,11 @@
   {
    "at": "2027-01-03T04:40:00Z",
    "kind": "creative",
-   "id": "c041-milky-way-black-hole",
-   "title": "Our Galaxy's Central Black Hole Weighs 4 Million Suns",
+   "id": "c040-venus-hotter-than-mercury",
+   "title": "Venus Is Hotter Than Mercury, Though Farther From the Sun",
    "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "scale",
+   "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -375,11 +364,11 @@
   {
    "at": "2027-01-03T12:40:00Z",
    "kind": "creative",
-   "id": "c042-atoms-empty-space",
-   "title": "Atoms Are Almost Entirely Empty Space",
-   "category": "Strange Science Facts",
+   "id": "c041-milky-way-black-hole",
+   "title": "Our Galaxy's Central Black Hole Weighs 4 Million Suns",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "chalkboard",
+   "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -427,13 +416,13 @@
   {
    "at": "2027-01-04T04:40:00Z",
    "kind": "creative",
-   "id": "c043-why-ice-floats",
-   "title": "Ice Floats Because Water Expands When It Freezes",
+   "id": "c042-atoms-empty-space",
+   "title": "Atoms Are Almost Entirely Empty Space",
    "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "cutaway",
+   "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
+   "sources": 2
   },
   {
    "at": "2027-01-04T06:10:00Z",
@@ -449,13 +438,13 @@
   {
    "at": "2027-01-04T12:40:00Z",
    "kind": "creative",
-   "id": "c044-flying-on-titan",
-   "title": "On Saturn's Moon Titan, You Could Fly by Flapping Wings",
-   "category": "Space and Astronomy",
+   "id": "c043-why-ice-floats",
+   "title": "Ice Floats Because Water Expands When It Freezes",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "radar",
+   "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
+   "sources": 3
   },
   {
    "at": "2027-01-04T15:40:00Z",
@@ -501,11 +490,11 @@
   {
    "at": "2027-01-05T04:40:00Z",
    "kind": "creative",
-   "id": "c045-moon-one-face",
-   "title": "We Only Ever See One Side of the Moon",
+   "id": "c044-flying-on-titan",
+   "title": "On Saturn's Moon Titan, You Could Fly by Flapping Wings",
    "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "whiteboard",
+   "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -523,11 +512,11 @@
   {
    "at": "2027-01-05T12:40:00Z",
    "kind": "creative",
-   "id": "c046-sun-energy-journey",
-   "title": "Energy From the Sun's Core Takes Thousands of Years to Escape",
+   "id": "c045-moon-one-face",
+   "title": "We Only Ever See One Side of the Moon",
    "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "scale",
+   "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -575,11 +564,11 @@
   {
    "at": "2027-01-06T04:40:00Z",
    "kind": "creative",
-   "id": "c047-dog-nose",
-   "title": "A Dog's Nose Has Up to 300 Million Scent Receptors",
-   "category": "Wildlife and Animals",
+   "id": "c046-sun-energy-journey",
+   "title": "Energy From the Sun's Core Takes Thousands of Years to Escape",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "investigation",
+   "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -597,11 +586,11 @@
   {
    "at": "2027-01-06T12:40:00Z",
    "kind": "creative",
-   "id": "c048-distance-to-horizon",
-   "title": "The Horizon Is Less Than 5 Kilometres Away",
-   "category": "Strange Science Facts",
+   "id": "c047-dog-nose",
+   "title": "A Dog's Nose Has Up to 300 Million Scent Receptors",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
-   "style": "radar",
+   "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -649,11 +638,11 @@
   {
    "at": "2027-01-07T04:40:00Z",
    "kind": "creative",
-   "id": "c049-onions-tears",
-   "title": "Onions Make You Cry With a Chemical Defence",
+   "id": "c048-distance-to-horizon",
+   "title": "The Horizon Is Less Than 5 Kilometres Away",
    "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "investigation",
+   "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -671,11 +660,11 @@
   {
    "at": "2027-01-07T12:40:00Z",
    "kind": "creative",
-   "id": "c050-rainbows-are-circles",
-   "title": "Every Rainbow Is Actually a Circle",
+   "id": "c049-onions-tears",
+   "title": "Onions Make You Cry With a Chemical Defence",
    "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "whiteboard",
+   "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -723,11 +712,11 @@
   {
    "at": "2027-01-08T04:40:00Z",
    "kind": "creative",
-   "id": "c051-bay-of-fundy-tides",
-   "title": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres",
-   "category": "Ocean and Deep Sea",
+   "id": "c050-rainbows-are-circles",
+   "title": "Every Rainbow Is Actually a Circle",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "chalkboard",
+   "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -745,13 +734,13 @@
   {
    "at": "2027-01-08T12:40:00Z",
    "kind": "creative",
-   "id": "c052-asteroid-belt-empty",
-   "title": "The Asteroid Belt Is Mostly Empty Space",
-   "category": "Space and Astronomy",
+   "id": "c051-bay-of-fundy-tides",
+   "title": "Tides in Canada's Bay of Fundy Rise Up to 16 Metres",
+   "category": "Ocean and Deep Sea",
    "status": "Ready to Publish",
-   "style": "radar",
+   "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
+   "sources": 2
   },
   {
    "at": "2027-01-08T15:40:00Z",
@@ -797,11 +786,11 @@
   {
    "at": "2027-01-09T04:40:00Z",
    "kind": "creative",
-   "id": "c053-hair-nail-growth",
-   "title": "Your Fingernails Grow About Twice as Fast as Your Toenails",
-   "category": "Human Body",
+   "id": "c052-asteroid-belt-empty",
+   "title": "The Asteroid Belt Is Mostly Empty Space",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "cutaway",
+   "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
   },
@@ -819,13 +808,13 @@
   {
    "at": "2027-01-09T12:40:00Z",
    "kind": "creative",
-   "id": "c054-earth-closest-in-january",
-   "title": "Earth Is Closest to the Sun in January",
-   "category": "Space and Astronomy",
+   "id": "c053-hair-nail-growth",
+   "title": "Your Fingernails Grow About Twice as Fast as Your Toenails",
+   "category": "Human Body",
    "status": "Ready to Publish",
-   "style": "whiteboard",
+   "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
+   "sources": 3
   },
   {
    "at": "2027-01-09T15:40:00Z",
@@ -871,11 +860,11 @@
   {
    "at": "2027-01-10T04:40:00Z",
    "kind": "creative",
-   "id": "c055-snowflake-six-sides",
-   "title": "Every Snowflake Has 6 Sides Because of Water Itself",
-   "category": "Strange Science Facts",
+   "id": "c054-earth-closest-in-january",
+   "title": "Earth Is Closest to the Sun in January",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "scale",
+   "style": "whiteboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -893,13 +882,13 @@
   {
    "at": "2027-01-10T12:40:00Z",
    "kind": "creative",
-   "id": "c056-fastest-glacier",
-   "title": "A Greenland Glacier Once Moved 46 Metres a Day",
-   "category": "Extreme Nature",
+   "id": "c055-snowflake-six-sides",
+   "title": "Every Snowflake Has 6 Sides Because of Water Itself",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "investigation",
+   "style": "scale",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
+   "sources": 2
   },
   {
    "at": "2027-01-10T14:10:00Z",
@@ -945,13 +934,13 @@
   {
    "at": "2027-01-11T04:40:00Z",
    "kind": "creative",
-   "id": "c057-galactic-year",
-   "title": "The Sun Takes About 230 Million Years to Circle the Galaxy",
-   "category": "Space and Astronomy",
+   "id": "c056-fastest-glacier",
+   "title": "A Greenland Glacier Once Moved 46 Metres a Day",
+   "category": "Extreme Nature",
    "status": "Ready to Publish",
-   "style": "chalkboard",
+   "style": "investigation",
    "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
+   "sources": 3
   },
   {
    "at": "2027-01-11T08:10:00Z",
@@ -967,11 +956,11 @@
   {
    "at": "2027-01-11T12:40:00Z",
    "kind": "creative",
-   "id": "c058-concorde-speed",
-   "title": "Concorde Flew at About Twice the Speed of Sound",
-   "category": "Strange Science Facts",
+   "id": "c057-galactic-year",
+   "title": "The Sun Takes About 230 Million Years to Circle the Galaxy",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
-   "style": "cutaway",
+   "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1019,11 +1008,11 @@
   {
    "at": "2027-01-12T04:40:00Z",
    "kind": "creative",
-   "id": "c059-brain-neurons",
-   "title": "Most of Your Brain Cells Are in the Small Part at the Back",
-   "category": "Human Body",
+   "id": "c058-concorde-speed",
+   "title": "Concorde Flew at About Twice the Speed of Sound",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
-   "style": "radar",
+   "style": "cutaway",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1041,11 +1030,11 @@
   {
    "at": "2027-01-12T12:40:00Z",
    "kind": "creative",
-   "id": "c060-mercury-day-two-years",
-   "title": "On Mercury, One Day Lasts 2 Years",
-   "category": "Space and Astronomy",
+   "id": "c059-brain-neurons",
+   "title": "Most of Your Brain Cells Are in the Small Part at the Back",
+   "category": "Human Body",
    "status": "Ready to Publish",
-   "style": "chalkboard",
+   "style": "radar",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1092,11 +1081,12 @@
   },
   {
    "at": "2027-01-13T04:40:00Z",
-   "kind": "short",
-   "id": "109-trex-stegosaurus-time",
-   "title": "T. rex Lived Closer to Us Than to Stegosaurus",
-   "category": "Dinosaurs",
+   "kind": "creative",
+   "id": "c060-mercury-day-two-years",
+   "title": "On Mercury, One Day Lasts 2 Years",
+   "category": "Space and Astronomy",
    "status": "Ready to Publish",
+   "style": "chalkboard",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
   },
@@ -1114,22 +1104,22 @@
   {
    "at": "2027-01-13T12:40:00Z",
    "kind": "short",
+   "id": "109-trex-stegosaurus-time",
+   "title": "T. rex Lived Closer to Us Than to Stegosaurus",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-13T15:40:00Z",
+   "kind": "short",
    "id": "110-argentinosaurus",
    "title": "One of the Biggest Animals Ever to Walk the Earth",
    "category": "Dinosaurs",
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 3
-  },
-  {
-   "at": "2027-01-13T15:40:00Z",
-   "kind": "short",
-   "id": "111-velociraptor-size",
-   "title": "Velociraptor Was the Size of a Turkey",
-   "category": "Dinosaurs",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
   },
   {
    "at": "2027-01-13T20:10:00Z",
@@ -1143,6 +1133,16 @@
   {
    "at": "2027-01-14T00:40:00Z",
    "kind": "short",
+   "id": "111-velociraptor-size",
+   "title": "Velociraptor Was the Size of a Turkey",
+   "category": "Dinosaurs",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-14T02:40:00Z",
+   "kind": "short",
    "id": "112-trex-arms",
    "title": "T. Rex Arms Were Tiny but Strong",
    "category": "Dinosaurs",
@@ -1151,7 +1151,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-14T02:40:00Z",
+   "at": "2027-01-14T04:40:00Z",
    "kind": "short",
    "id": "113-antarctic-dinosaurs",
    "title": "Dinosaurs Lived in Antarctica",
@@ -1161,7 +1161,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-14T04:40:00Z",
+   "at": "2027-01-14T12:40:00Z",
    "kind": "short",
    "id": "114-dinosaur-mummy",
    "title": "This Dinosaur Fossil Still Has Its Skin and Last Meal",
@@ -1171,7 +1171,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-14T12:40:00Z",
+   "at": "2027-01-14T15:40:00Z",
    "kind": "short",
    "id": "115-quetzalcoatlus",
    "title": "A Flying Reptile as Tall as a Giraffe",
@@ -1181,7 +1181,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-14T15:40:00Z",
+   "at": "2027-01-15T00:40:00Z",
    "kind": "short",
    "id": "116-dinosaur-cancer",
    "title": "Dinosaurs Got Cancer Too",
@@ -1191,7 +1191,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-15T00:40:00Z",
+   "at": "2027-01-15T02:40:00Z",
    "kind": "short",
    "id": "117-gastroliths",
    "title": "Some Dinosaurs Swallowed Stones",
@@ -1201,7 +1201,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-15T02:40:00Z",
+   "at": "2027-01-15T04:40:00Z",
    "kind": "short",
    "id": "118-box-jellyfish-eyes",
    "title": "This Jellyfish Has 24 Eyes",
@@ -1211,7 +1211,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-15T04:40:00Z",
+   "at": "2027-01-15T12:40:00Z",
    "kind": "short",
    "id": "119-flying-fish",
    "title": "Fish That Glide Through the Air",
@@ -1221,20 +1221,10 @@
    "sources": 2
   },
   {
-   "at": "2027-01-15T12:40:00Z",
+   "at": "2027-01-15T15:40:00Z",
    "kind": "short",
    "id": "120-seahorse-fathers",
    "title": "In Seahorses, the Fathers Give Birth",
-   "category": "Ocean and Deep Sea",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2027-01-15T15:40:00Z",
-   "kind": "short",
-   "id": "121-seafloor-maps",
-   "title": "We Have Better Maps of Mars Than Our Ocean Floor",
    "category": "Ocean and Deep Sea",
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
@@ -1252,6 +1242,16 @@
   {
    "at": "2027-01-16T00:40:00Z",
    "kind": "short",
+   "id": "121-seafloor-maps",
+   "title": "We Have Better Maps of Mars Than Our Ocean Floor",
+   "category": "Ocean and Deep Sea",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-16T02:40:00Z",
+   "kind": "short",
    "id": "122-turtle-sand-temperature",
    "title": "Sand Temperature Decides If Turtles Are Boys or Girls",
    "category": "Ocean and Deep Sea",
@@ -1260,7 +1260,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-16T02:40:00Z",
+   "at": "2027-01-16T04:40:00Z",
    "kind": "short",
    "id": "123-sunfish-eggs",
    "title": "This Fish Lays 300 Million Eggs",
@@ -1270,7 +1270,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-16T04:40:00Z",
+   "at": "2027-01-16T12:40:00Z",
    "kind": "short",
    "id": "124-dolphin-half-sleep",
    "title": "Dolphins Sleep With Half Their Brain",
@@ -1280,7 +1280,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-16T12:40:00Z",
+   "at": "2027-01-16T15:40:00Z",
    "kind": "short",
    "id": "125-pufferfish-sand-art",
    "title": "A Tiny Pufferfish Builds Giant Patterns in the Sand",
@@ -1290,7 +1290,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-16T15:40:00Z",
+   "at": "2027-01-17T00:40:00Z",
    "kind": "short",
    "id": "126-taller-morning",
    "title": "You Are Taller in the Morning",
@@ -1300,7 +1300,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-17T00:40:00Z",
+   "at": "2027-01-17T02:40:00Z",
    "kind": "short",
    "id": "127-earwax-genes",
    "title": "Your Earwax Type Is in Your Genes",
@@ -1310,7 +1310,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-17T02:40:00Z",
+   "at": "2027-01-17T04:40:00Z",
    "kind": "short",
    "id": "128-hiccups",
    "title": "Why Do We Hiccup? Scientists Still Aren't Sure",
@@ -1320,7 +1320,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-17T04:40:00Z",
+   "at": "2027-01-17T12:40:00Z",
    "kind": "short",
    "id": "129-tickle-yourself",
    "title": "Why You Can't Tickle Yourself",
@@ -1330,20 +1330,10 @@
    "sources": 2
   },
   {
-   "at": "2027-01-17T12:40:00Z",
+   "at": "2027-01-17T15:40:00Z",
    "kind": "short",
    "id": "130-upside-down-eyes",
    "title": "Your Eyes See the World Upside Down",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2027-01-17T15:40:00Z",
-   "kind": "short",
-   "id": "131-tooth-enamel",
-   "title": "The Hardest Thing in Your Body",
    "category": "Human Body",
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
@@ -1361,6 +1351,16 @@
   {
    "at": "2027-01-18T00:40:00Z",
    "kind": "short",
+   "id": "131-tooth-enamel",
+   "title": "The Hardest Thing in Your Body",
+   "category": "Human Body",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-18T02:40:00Z",
+   "kind": "short",
    "id": "132-babies-salt",
    "title": "Newborn Babies Can't Taste Salt",
    "category": "Human Body",
@@ -1369,7 +1369,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-18T02:40:00Z",
+   "at": "2027-01-18T04:40:00Z",
    "kind": "short",
    "id": "133-hair-follicles",
    "title": "You Are as Hairy as a Chimpanzee",
@@ -1379,7 +1379,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-18T04:40:00Z",
+   "at": "2027-01-18T12:40:00Z",
    "kind": "short",
    "id": "134-catatumbo-lightning",
    "title": "The Place With the Most Lightning on Earth",
@@ -1389,7 +1389,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-18T12:40:00Z",
+   "at": "2027-01-18T15:40:00Z",
    "kind": "short",
    "id": "135-denmark-strait-cataract",
    "title": "The World's Biggest Waterfall Is Underwater",
@@ -1399,7 +1399,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-18T15:40:00Z",
+   "at": "2027-01-19T00:40:00Z",
    "kind": "short",
    "id": "136-brinicle",
    "title": "Brinicles: Icicles That Grow Down Into the Ocean",
@@ -1409,7 +1409,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-19T00:40:00Z",
+   "at": "2027-01-19T02:40:00Z",
    "kind": "short",
    "id": "137-rogue-waves",
    "title": "Sailors' Walls of Water Turned Out to Be Real",
@@ -1419,7 +1419,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-19T02:40:00Z",
+   "at": "2027-01-19T04:40:00Z",
    "kind": "short",
    "id": "138-penitentes",
    "title": "Fields of Ice Spikes Taller Than People",
@@ -1429,7 +1429,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-19T04:40:00Z",
+   "at": "2027-01-19T12:40:00Z",
    "kind": "short",
    "id": "139-boiling-river",
    "title": "This River Is Hot Enough to Cook an Animal",
@@ -1439,21 +1439,11 @@
    "sources": 2
   },
   {
-   "at": "2027-01-19T12:40:00Z",
+   "at": "2027-01-19T15:40:00Z",
    "kind": "short",
    "id": "140-chimborazo",
    "title": "Everest Isn't the Closest Point to Space",
    "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2027-01-19T15:40:00Z",
-   "kind": "short",
-   "id": "141-cat-purr",
-   "title": "We Still Don't Fully Know Why Cats Purr",
-   "category": "Scientific Mysteries",
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
@@ -1470,6 +1460,16 @@
   {
    "at": "2027-01-20T00:40:00Z",
    "kind": "short",
+   "id": "141-cat-purr",
+   "title": "We Still Don't Fully Know Why Cats Purr",
+   "category": "Scientific Mysteries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-20T02:40:00Z",
+   "kind": "short",
    "id": "142-fast-radio-bursts",
    "title": "Mysterious Flashes From Deep Space",
    "category": "Scientific Mysteries",
@@ -1478,7 +1478,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-20T02:40:00Z",
+   "at": "2027-01-20T04:40:00Z",
    "kind": "short",
    "id": "143-wrinkly-fingers",
    "title": "Why Fingers Wrinkle in Water",
@@ -1488,7 +1488,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-20T04:40:00Z",
+   "at": "2027-01-20T12:40:00Z",
    "kind": "short",
    "id": "144-tully-monster",
    "title": "The Tully Monster: An Animal Scientists Still Argue About",
@@ -1498,7 +1498,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-20T12:40:00Z",
+   "at": "2027-01-20T15:40:00Z",
    "kind": "short",
    "id": "145-open-label-placebo",
    "title": "Placebos Can Work Even When You Know",
@@ -1508,7 +1508,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-20T15:40:00Z",
+   "at": "2027-01-21T00:40:00Z",
    "kind": "short",
    "id": "146-sun-corona",
    "title": "The Sun's Atmosphere Is Hotter Than Its Surface",
@@ -1518,7 +1518,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-21T00:40:00Z",
+   "at": "2027-01-21T02:40:00Z",
    "kind": "short",
    "id": "147-microwave-chocolate",
    "title": "The Microwave Oven Was Invented by Accident",
@@ -1528,7 +1528,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-21T02:40:00Z",
+   "at": "2027-01-21T04:40:00Z",
    "kind": "short",
    "id": "148-velcro-burrs",
    "title": "Velcro Was Inspired by a Dog Walk",
@@ -1538,7 +1538,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-21T04:40:00Z",
+   "at": "2027-01-21T12:40:00Z",
    "kind": "short",
    "id": "149-coelacanth",
    "title": "A Fish Thought Extinct for 66 Million Years",
@@ -1548,20 +1548,10 @@
    "sources": 2
   },
   {
-   "at": "2027-01-21T12:40:00Z",
+   "at": "2027-01-21T15:40:00Z",
    "kind": "short",
    "id": "150-graphene-sticky-tape",
    "title": "A Nobel Prize Discovery Made With Sticky Tape",
-   "category": "Extraordinary Scientific Discoveries",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2027-01-21T15:40:00Z",
-   "kind": "short",
-   "id": "151-super-glue",
-   "title": "Super Glue Was a Failed Invention",
    "category": "Extraordinary Scientific Discoveries",
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
@@ -1579,6 +1569,16 @@
   {
    "at": "2027-01-22T00:40:00Z",
    "kind": "short",
+   "id": "151-super-glue",
+   "title": "Super Glue Was a Failed Invention",
+   "category": "Extraordinary Scientific Discoveries",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-22T02:40:00Z",
+   "kind": "short",
    "id": "152-teflon-accident",
    "title": "Your Non-Stick Pan Began as a Failed Experiment",
    "category": "Extraordinary Scientific Discoveries",
@@ -1587,7 +1587,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-22T02:40:00Z",
+   "at": "2027-01-22T04:40:00Z",
    "kind": "short",
    "id": "153-kangaroo-rat",
    "title": "Kangaroo Rats Can Live Without Drinking Water",
@@ -1597,7 +1597,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-22T04:40:00Z",
+   "at": "2027-01-22T12:40:00Z",
    "kind": "short",
    "id": "154-lungfish-cocoon",
    "title": "The Fish That Survives Years Without Water",
@@ -1607,7 +1607,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-22T12:40:00Z",
+   "at": "2027-01-22T15:40:00Z",
    "kind": "short",
    "id": "155-hagfish-slime",
    "title": "When a Shark Bites a Hagfish, Its Mouth Fills With Slime",
@@ -1617,7 +1617,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-22T15:40:00Z",
+   "at": "2027-01-23T00:40:00Z",
    "kind": "short",
    "id": "156-opossum-plays-dead",
    "title": "When an Opossum Plays Dead, It Isn't Choosing To",
@@ -1627,7 +1627,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-23T00:40:00Z",
+   "at": "2027-01-23T02:40:00Z",
    "kind": "short",
    "id": "157-horned-lizard-blood",
    "title": "The Lizard That Squirts Blood From Its Eyes",
@@ -1637,7 +1637,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-23T02:40:00Z",
+   "at": "2027-01-23T04:40:00Z",
    "kind": "short",
    "id": "158-bombardier-beetle",
    "title": "The Beetle That Fires Boiling Spray",
@@ -1647,7 +1647,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-23T04:40:00Z",
+   "at": "2027-01-23T12:40:00Z",
    "kind": "short",
    "id": "159-sea-cucumber-guts",
    "title": "The Animal That Throws Out Its Insides",
@@ -1657,20 +1657,10 @@
    "sources": 2
   },
   {
-   "at": "2027-01-23T12:40:00Z",
+   "at": "2027-01-23T15:40:00Z",
    "kind": "short",
    "id": "160-betelgeuse",
    "title": "A Star So Big It Would Swallow Mars",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
-  {
-   "at": "2027-01-23T15:40:00Z",
-   "kind": "short",
-   "id": "161-andromeda-collision",
-   "title": "Our Galaxy Is on a Collision Course",
    "category": "Space and Astronomy",
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
@@ -1688,6 +1678,16 @@
   {
    "at": "2027-01-24T00:40:00Z",
    "kind": "short",
+   "id": "161-andromeda-collision",
+   "title": "Our Galaxy Is on a Collision Course",
+   "category": "Space and Astronomy",
+   "status": "Ready to Publish",
+   "platforms": "YouTube, Instagram, Facebook",
+   "sources": 2
+  },
+  {
+   "at": "2027-01-24T02:40:00Z",
+   "kind": "short",
    "id": "162-space-smell",
    "title": "Astronauts Say Space Smells Like Steak",
    "category": "Space and Astronomy",
@@ -1696,7 +1696,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-24T02:40:00Z",
+   "at": "2027-01-24T04:40:00Z",
    "kind": "short",
    "id": "163-comet-tails",
    "title": "A Comet's Tail Always Points Away From the Sun",
@@ -1706,7 +1706,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-24T04:40:00Z",
+   "at": "2027-01-24T12:40:00Z",
    "kind": "short",
    "id": "164-sun-losing-mass",
    "title": "The Sun Loses 4 Million Tonnes Every Second",
@@ -1716,7 +1716,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-24T12:40:00Z",
+   "at": "2027-01-24T15:40:00Z",
    "kind": "short",
    "id": "165-iss-cost",
    "title": "The Most Expensive Object Ever Built",
@@ -1726,7 +1726,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-24T15:40:00Z",
+   "at": "2027-01-25T00:40:00Z",
    "kind": "short",
    "id": "166-wombat-cube-poop",
    "title": "Wombats Make Cube-Shaped Poop",
@@ -1736,7 +1736,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-25T00:40:00Z",
+   "at": "2027-01-25T02:40:00Z",
    "kind": "short",
    "id": "167-kola-superdeep-borehole",
    "title": "The Deepest Hole Humans Ever Dug",
@@ -1746,7 +1746,7 @@
    "sources": 3
   },
   {
-   "at": "2027-01-25T02:40:00Z",
+   "at": "2027-01-25T04:40:00Z",
    "kind": "short",
    "id": "169-greenland-shark-age",
    "title": "The Greenland Shark Can Live for Centuries",
@@ -1756,7 +1756,7 @@
    "sources": 2
   },
   {
-   "at": "2027-01-25T04:40:00Z",
+   "at": "2027-01-25T12:40:00Z",
    "kind": "short",
    "id": "170-naked-mole-rat-no-oxygen",
    "title": "Naked Mole-Rats Survive 18 Minutes With Zero Oxygen",
@@ -1764,15 +1764,6 @@
    "status": "Ready to Publish",
    "platforms": "YouTube, Instagram, Facebook",
    "sources": 2
-  },
-  {
-   "at": "2027-01-25T12:40:00Z",
-   "kind": "short",
-   "id": null,
-   "title": "— script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube, Instagram, Facebook"
   },
   {
    "at": "2027-01-25T15:40:00Z",
@@ -1917,6 +1908,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-28T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1963,9 +1963,9 @@
    }
   },
   "slots": {
-   "creative": 29,
    "doc-short": 23,
    "short": 121,
+   "creative": 29,
    "documentary": 15
   },
   "status": {
@@ -1982,10 +1982,10 @@
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 18,
    "Space and Astronomy": 24,
    "Wildlife and Animals": 32,
    "Strange Science Facts": 23,
+   "Extreme Nature": 18,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
    "Dinosaurs": 13,
@@ -2007,13 +2007,13 @@
   },
   "done": {
    "short": 90,
-   "creative": 60,
+   "creative": 59,
    "documentary": 15,
    "doc-short": 46
   },
   "remaining": {
    "short": 0,
-   "creative": 0,
+   "creative": 1,
    "documentary": 0,
    "doc-short": 0
   },
