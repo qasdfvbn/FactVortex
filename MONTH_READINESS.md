@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-29T04:48Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-29T05:56Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 106 | 106 | 106 | 106 | 0 | 0 | 15 |
 | شورت إبداعي | 29 | 29 | 29 | 29 | 0 | 0 | 0 |
 | وثائقي | 7 | 7 | 7 | 7 | 0 | 0 | 8 |
-| مقتطف وثائقي | 24 | 24 | 24 | 24 | 0 | 0 | 0 |
-| **المجموع** | 166 | 166 | 166 | 166 | 0 | 0 | 23 |
+| مقتطف وثائقي | 24 | 24 | 24 | 24 | 1 | 0 | 0 |
+| **المجموع** | 166 | 166 | 166 | 166 | 1 | 0 | 23 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 29/12 08:55 | 29/12 05:55 | مقتطف وثائقي | d13-1-moment-the-moon | Look at the Moon Through Binoculars, and You Can See Its Scars | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-1-moment-the-moon.tar (sha256 e818a4be6c) | — |
+| الثلاثاء 29/12 08:55 | 29/12 05:55 | مقتطف وثائقي | d13-1-moment-the-moon | Look at the Moon Through Binoculars, and You Can See Its Scars | منشور | ready-media/d13-1-moment-the-moon.tar (sha256 e818a4be6c) | [facebook](https://www.facebook.com/reel/1159155100272824/) [youtube](https://youtu.be/OKBUjPqIYCM) |
 | الثلاثاء 29/12 15:40 | 29/12 12:40 | شورت إبداعي | c032-thundercloud-height | Some Thunderclouds Tower Twice as High as Everest | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c032-thundercloud-height.tar (sha256 6b04656332) | — |
 | الثلاثاء 29/12 17:10 | 29/12 14:10 | مقتطف وثائقي | d13-2-fact-the-moon | Many Living Things Keep Time by the Moon | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-2-fact-the-moon.tar (sha256 e60f29e720) | — |
 | الثلاثاء 29/12 18:40 | 29/12 15:40 | شورت | 064-dolphin-names | Dolphins Have Names | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/064-dolphin-names.tar (sha256 80670aa85c) | — |
@@ -333,3 +333,4 @@
 | 2026-12-29 00:40 | 062-platypus-glow | Platypuses Glow Under UV Light | [رابط](https://youtu.be/ohnFhJwZHnA) | failed | [رابط](https://www.facebook.com/reel/1668692691662397/) |
 | 2026-12-29 02:40 | 063-cats-sweet | Cats Can't Taste Sweet | [رابط](https://youtu.be/kL44ekBzfNs) | [رابط](https://www.instagram.com/reel/DhhBqOdBVGg/) | [رابط](https://www.facebook.com/reel/1723569362807007/) |
 | 2026-12-29 04:40 | c031-oldest-tree | A Living Tree in California Is Older Than the Great Pyramid | [رابط](https://youtu.be/sY8pQDqQdFk) | [رابط](https://www.instagram.com/reel/DhhPZYgPhc6/) | [رابط](https://www.facebook.com/reel/1535368098489388/) |
+| 2026-12-29 05:55 | d13-1-moment-the-moon | Look at the Moon Through Binoculars, and You Can See Its Scars | [رابط](https://youtu.be/OKBUjPqIYCM) | failed | [رابط](https://www.facebook.com/reel/1159155100272824/) |

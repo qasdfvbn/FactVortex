@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:48Z",
+ "generated": "2026-12-29T05:56Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d13-1-moment-the-moon",
    "title": "Look at the Moon Through Binoculars, and You Can See Its Scars",
    "category": "Space and Astronomy",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "13-the-moon",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1967,7 +1967,7 @@
     "video produced": 24,
     "passed review": 24,
     "scheduled": 24,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1981,7 +1981,8 @@
   },
   "status": {
    "creative: Ready to Publish": 29,
-   "doc-short: Ready to Publish": 24,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 23,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
    "short: Missing": 15,

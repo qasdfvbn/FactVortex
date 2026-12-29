@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-29T04:48Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-29T05:56Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 29 |
-| doc-short | Ready to Publish | 24 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 23 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
 | short | Missing | 15 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 106 | 106 | 106 | 106 | 0 | 0 | 15 | 15 |
 | creative | 29 | 29 | 29 | 29 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
-| doc-short | 24 | 24 | 24 | 24 | 0 | 0 | 0 | 0 |
+| doc-short | 24 | 24 | 24 | 24 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 29 Dec | 08:55 | 05:55 | Doc Short | Look at the Moon Through Binoculars, and You Can See Its Scars (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 29 Dec | 08:55 | 05:55 | Doc Short | Look at the Moon Through Binoculars, and You Can See Its Scars (moment) | Published | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 15:40 | 12:40 | Creative Short | Some Thunderclouds Tower Twice as High as Everest | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 17:10 | 14:10 | Doc Short | Many Living Things Keep Time by the Moon (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 18:40 | 15:40 | Short | Dolphins Have Names | Ready to Publish | YouTube, Instagram, Facebook |

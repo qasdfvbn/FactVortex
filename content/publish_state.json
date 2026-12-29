@@ -3971,6 +3971,40 @@
    },
    "sha256": "6579fb91d4988c9499d6a7b93e6df0eb0ce71ffce21f1ca9cc6e8387d578fad8",
    "title": "Wild Weather | Documentary Teaser"
+  },
+  "d13-1-moment-the-moon": {
+   "created": "2026-12-29T05:55:05Z",
+   "id": "d13-1-moment-the-moon",
+   "media": "d13-1-moment-the-moon.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Look at the Moon Through Binoculars, and You Can See Its Scars\n\nLook at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\n#Moon #TheMoon #FarSideOfTheMoon\n\n🎬 Watch the full documentary “The Moon” on YouTube:\n▶️ https://youtu.be/920SSP0biPw\n\nPhotos via NASA & Wikimedia Commons: division, CSIRO (CC BY 3.0); NASA (public domain); David Ladd (public domain); ESO/Y. Beletsky (CC BY 4.0); Michael Democker (public domain); NASA (Public domain); NASA Marshall Space Flight Center (Public domain); Vasco Marques (CC BY 3.0)",
+     "last_attempt": "2026-12-29T05:55:41Z",
+     "post_id": "1159155100272824",
+     "status": "published",
+     "updated": "2026-12-29T05:56:22Z",
+     "url": "https://www.facebook.com/reel/1159155100272824/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Look at the Moon Through Binoculars, and You Can See Its Scars 🤯\n\nLook at the Moon through binoculars, and you can see its scars. A scene from our documentary The Moon.\n\n🎬 Watch the full documentary “The Moon” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#Moon #TheMoon #FarSideOfTheMoon #Apollo #Apollo11 #Nasa\n\nPhotos via NASA & Wikimedia Commons: division, CSIRO (CC BY 3.0); NASA (public domain); David Ladd (public domain); ESO/Y. Beletsky (CC BY 4.0); Michael Democker (public domain); NASA (Public domain); NASA Marshall Space Flight Center (Public domain); Vasco Marques (CC BY 3.0)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-29T05:55:06Z",
+     "status": "failed",
+     "updated": "2026-12-29T05:55:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T05:55:05Z",
+     "post_id": "OKBUjPqIYCM",
+     "status": "published",
+     "updated": "2026-12-29T05:55:05Z",
+     "url": "https://youtu.be/OKBUjPqIYCM"
+    }
+   },
+   "sha256": "a3804e2d7d8776e3700a09d7742b0ce64d32584deaad148a64182b02b8df5270",
+   "title": "Look at the Moon Through Binoculars, and You Can See Its Scars"
   }
  }
 }
