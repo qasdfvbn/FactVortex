@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-29T15:43Z",
+ "generated": "2026-12-29T17:28Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-29T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d13-2-fact-the-moon",
-   "title": "Many Living Things Keep Time by the Moon",
-   "category": "Space and Astronomy",
-   "status": "Published",
-   "doc": "13-the-moon",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-30T00:40:00Z",
    "kind": "short",
@@ -1949,25 +1938,24 @@
     "to prepare": 8
    },
    "doc-short": {
-    "script ready": 23,
-    "video produced": 23,
-    "passed review": 23,
-    "scheduled": 23,
-    "published": 1,
+    "script ready": 22,
+    "video produced": 22,
+    "passed review": 22,
+    "scheduled": 22,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 23,
    "short": 122,
    "creative": 28,
+   "doc-short": 22,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 28,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 22,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
@@ -1980,9 +1968,9 @@
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 24,
    "Wildlife and Animals": 31,
    "Strange Science Facts": 23,
+   "Space and Astronomy": 23,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
    "Extreme Nature": 17,
@@ -2023,10 +2011,10 @@
   }
  },
  "resources": {
-  "shorts": 173,
+  "shorts": 172,
   "documentaries": 15,
-  "runner_hours": 67.9,
-  "artifact_gb": 11.3,
+  "runner_hours": 67.6,
+  "artifact_gb": 11.2,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
