@@ -3869,6 +3869,40 @@
     }
    },
    "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images"
+  },
+  "062-platypus-glow": {
+   "created": "2026-12-29T00:40:05Z",
+   "id": "062-platypus-glow",
+   "media": "062-platypus-glow.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Platypuses Glow Under UV Light\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nHad you heard this before? Which platypus fact should we cover next?\n\n#Platypus #AnimalFacts #Australia\n\nPhotos via Wikimedia Commons: george_vaughan (CC0); Igor Zagrebin (CC0); Alan Couch from Canberra, ACT, Australia (CC BY 2.0); Samuel Wiki (CC0); Steven Penton from Bakers Beach, Tasmani (CC BY 2.0); Wairambar Rainforest (CC BY 4.0); robertpaulyoung (CC BY 2.0)",
+     "last_attempt": "2026-12-29T00:40:41Z",
+     "post_id": "1668692691662397",
+     "status": "published",
+     "updated": "2026-12-29T00:41:01Z",
+     "url": "https://www.facebook.com/reel/1668692691662397/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Platypuses Glow Under UV Light 🤯\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Platypus #AnimalFacts #Australia #Biofluorescence #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: george_vaughan (CC0); Igor Zagrebin (CC0); Alan Couch from Canberra, ACT, Australia (CC BY 2.0); Samuel Wiki (CC0); Steven Penton from Bakers Beach, Tasmani (CC BY 2.0); Wairambar Rainforest (CC BY 4.0); robertpaulyoung (CC BY 2.0)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-29T00:40:06Z",
+     "status": "failed",
+     "updated": "2026-12-29T00:40:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T00:40:05Z",
+     "post_id": "ohnFhJwZHnA",
+     "status": "published",
+     "updated": "2026-12-29T00:40:05Z",
+     "url": "https://youtu.be/ohnFhJwZHnA"
+    }
+   },
+   "sha256": "d2b8ba04a17754cfd2c7a51a191102ebe8bc82d4c1e95bcbb627403bdf08e1c0",
+   "title": "Platypuses Glow Under UV Light"
   }
  }
 }

@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-29T00:01Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-29T00:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **108**; Short slots without a script: **12**
+- Short scripts in stock: **107**; Short slots without a script: **13**
 - Documentary scripts in stock: **7**; documentary slots without a script: **8**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 24 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
-| short | Missing | 12 |
-| short | Ready to Publish | 108 |
+| short | Missing | 13 |
+| short | Ready to Publish | 107 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 108 | 108 | 108 | 108 | 0 | 0 | 12 | 12 |
+| short | 107 | 107 | 107 | 107 | 0 | 0 | 13 | 13 |
 | creative | 30 | 30 | 30 | 30 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
 | doc-short | 24 | 24 | 24 | 24 | 0 | 0 | 0 | 0 |
@@ -31,7 +31,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 34
+- Wildlife and Animals: 33
 - Space and Astronomy: 25
 - Strange Science Facts: 23
 - Extreme Nature: 18
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 29 Dec | 03:40 | 00:40 | Short | Platypuses Glow Under UV Light | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 05:40 | 02:40 | Short | Cats Can't Taste Sweet | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 07:40 | 04:40 | Creative Short | A Living Tree in California Is Older Than the Great Pyramid | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 08:55 | 05:55 | Doc Short | Look at the Moon Through Binoculars, and You Can See Its Scars (moment) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -244,3 +243,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 27 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Wed 27 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Wed 27 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
+| Thu 28 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

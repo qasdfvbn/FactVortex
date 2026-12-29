@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-29T00:01Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-29T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 108 | 108 | 108 | 108 | 0 | 0 | 12 |
+| شورت | 107 | 107 | 107 | 107 | 0 | 0 | 13 |
 | شورت إبداعي | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | وثائقي | 7 | 7 | 7 | 7 | 0 | 0 | 8 |
 | مقتطف وثائقي | 24 | 24 | 24 | 24 | 0 | 0 | 0 |
-| **المجموع** | 169 | 169 | 169 | 169 | 0 | 0 | 20 |
+| **المجموع** | 168 | 168 | 168 | 168 | 0 | 0 | 21 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الثلاثاء 29/12 03:40 | 29/12 00:40 | شورت | 062-platypus-glow | Platypuses Glow Under UV Light | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/062-platypus-glow.tar (sha256 c5a947ad72) | — |
 | الثلاثاء 29/12 05:40 | 29/12 02:40 | شورت | 063-cats-sweet | Cats Can't Taste Sweet | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/063-cats-sweet.tar (sha256 0672d8579d) | — |
 | الثلاثاء 29/12 07:40 | 29/12 04:40 | شورت إبداعي | c031-oldest-tree | A Living Tree in California Is Older Than the Great Pyramid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c031-oldest-tree.tar (sha256 ed67612c6d) | — |
 | الثلاثاء 29/12 08:55 | 29/12 05:55 | مقتطف وثائقي | d13-1-moment-the-moon | Look at the Moon Through Binoculars, and You Can See Its Scars | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-1-moment-the-moon.tar (sha256 e818a4be6c) | — |
@@ -216,6 +215,7 @@
 | الأربعاء 27/01 15:40 | 27/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأربعاء 27/01 18:40 | 27/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأربعاء 27/01 23:10 | 27/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
+| الخميس 28/01 03:40 | 28/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -330,3 +330,4 @@
 | 2026-12-28 12:40 | c030-amazon-river-flow | Every Second the Amazon Pours 209,000 Tonnes of Water Into the Sea | [رابط](https://youtu.be/CUZmiBD4ISU) | [رابط](https://www.instagram.com/reel/DhfhiY2ISB0/) | [رابط](https://www.facebook.com/reel/1729705672151562/) |
 | 2026-12-28 15:40 | 061-owl-neck | Owls Can't Move Their Eyes | [رابط](https://youtu.be/fPJ3nIy2H0s) | [رابط](https://www.instagram.com/reel/Dhf2Ii7tEVq/) | [رابط](https://www.facebook.com/reel/1524666136315266/) |
 | 2026-12-28 16:12 | 13-the-moon | The Moon: Secrets of Our Closest Neighbour in Real NASA Images | [رابط](https://youtu.be/920SSP0biPw) | pending | pending |
+| 2026-12-29 00:40 | 062-platypus-glow | Platypuses Glow Under UV Light | [رابط](https://youtu.be/ohnFhJwZHnA) | failed | [رابط](https://www.facebook.com/reel/1668692691662397/) |

@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-29T00:01Z",
+ "generated": "2026-12-29T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-29T00:40:00Z",
-   "kind": "short",
-   "id": "062-platypus-glow",
-   "title": "Platypuses Glow Under UV Light",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-29T02:40:00Z",
    "kind": "short",
@@ -1932,19 +1922,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-28T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 108,
-    "video produced": 108,
-    "passed review": 108,
-    "scheduled": 108,
+    "script ready": 107,
+    "video produced": 107,
+    "passed review": 107,
+    "scheduled": 107,
     "published": 0,
     "planned only": 0,
-    "missing": 12,
-    "to prepare": 12
+    "missing": 13,
+    "to prepare": 13
    },
    "creative": {
     "script ready": 30,
@@ -1988,16 +1987,16 @@
    "doc-short: Ready to Publish": 24,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 12,
-   "short: Ready to Publish": 108
+   "short: Missing": 13,
+   "short: Ready to Publish": 107
   },
-  "short_scripts_in_stock": 108,
+  "short_scripts_in_stock": 107,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 12,
+  "short_scripts_needed": 13,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 34,
+   "Wildlife and Animals": 33,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 25,
    "Extreme Nature": 18,
