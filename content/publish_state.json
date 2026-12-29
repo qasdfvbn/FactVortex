@@ -4005,6 +4005,40 @@
    },
    "sha256": "a3804e2d7d8776e3700a09d7742b0ce64d32584deaad148a64182b02b8df5270",
    "title": "Look at the Moon Through Binoculars, and You Can See Its Scars"
+  },
+  "c032-thundercloud-height": {
+   "created": "2026-12-29T12:40:06Z",
+   "id": "c032-thundercloud-height",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Some Thunderclouds Tower Twice as High as Everest\n\nNOAA: tops of strong thunderstorms (cumulonimbus) can reach about 60,000 ft (18 km), about twice the height of Mount Everest (8,849 m); airliners usually cruise around 10 to 12 km (about 11). The rising air spreads out at the tropopause, forming the flat anvil; collisions between ice particles in updrafts separate electric charge.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Clouds #Storms",
+     "error": "permanent code 100/33: Unsupported get request. Object with ID '3336168890106684' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+     "last_attempt": "2026-12-29T12:40:47Z",
+     "post_id": "3336168890106684",
+     "status": "blocked",
+     "updated": "2026-12-29T12:40:54Z"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Some Thunderclouds Tower Twice as High as Everest 🤯\n\nNOAA: tops of strong thunderstorms (cumulonimbus) can reach about 60,000 ft (18 km), about twice the height of Mount Everest (8,849 m); airliners usually cruise around 10 to 12 km (about 11). The rising air spreads out at the tropopause, forming the flat…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Clouds #Storms #NaturalPhenomena #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-29T12:40:07Z",
+     "post_id": "17982846672187414",
+     "status": "published",
+     "updated": "2026-12-29T12:40:46Z",
+     "url": "https://www.instagram.com/reel/DhiGU9oOgz6/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T12:40:06Z",
+     "post_id": "QuUBheiWDes",
+     "status": "published",
+     "updated": "2026-12-29T12:40:06Z",
+     "url": "https://youtu.be/QuUBheiWDes"
+    }
+   },
+   "sha256": "c344d35ce894897db3cdd4c818357680aeb4a77983a0bfa87c2b9bfe858e1146",
+   "title": "Some Thunderclouds Tower Twice as High as Everest"
   }
  }
 }
