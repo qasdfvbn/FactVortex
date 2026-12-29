@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-29T00:42Z",
+ "generated": "2026-12-29T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-29T02:40:00Z",
-   "kind": "short",
-   "id": "063-cats-sweet",
-   "title": "Cats Can't Taste Sweet",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-29T04:40:00Z",
    "kind": "creative",
@@ -1931,19 +1921,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-28T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 107,
-    "video produced": 107,
-    "passed review": 107,
-    "scheduled": 107,
+    "script ready": 106,
+    "video produced": 106,
+    "passed review": 106,
+    "scheduled": 106,
     "published": 0,
     "planned only": 0,
-    "missing": 13,
-    "to prepare": 13
+    "missing": 14,
+    "to prepare": 14
    },
    "creative": {
     "script ready": 30,
@@ -1977,9 +1976,9 @@
    }
   },
   "slots": {
-   "short": 120,
    "creative": 30,
    "doc-short": 24,
+   "short": 120,
    "documentary": 15
   },
   "status": {
@@ -1987,19 +1986,19 @@
    "doc-short: Ready to Publish": 24,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 13,
-   "short: Ready to Publish": 107
+   "short: Missing": 14,
+   "short: Ready to Publish": 106
   },
-  "short_scripts_in_stock": 107,
+  "short_scripts_in_stock": 106,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 13,
+  "short_scripts_needed": 14,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 33,
    "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 25,
    "Extreme Nature": 18,
+   "Wildlife and Animals": 32,
    "Strange Science Facts": 23,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,

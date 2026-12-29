@@ -1919,6 +1919,74 @@
    "sha256": "2097b91233b417cae263ac1a55141a661886a3589677ff67b87561318f2b9d01",
    "title": "Owls Can't Move Their Eyes"
   },
+  "062-platypus-glow": {
+   "created": "2026-12-29T00:40:05Z",
+   "id": "062-platypus-glow",
+   "media": "062-platypus-glow.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Platypuses Glow Under UV Light\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nHad you heard this before? Which platypus fact should we cover next?\n\n#Platypus #AnimalFacts #Australia\n\nPhotos via Wikimedia Commons: george_vaughan (CC0); Igor Zagrebin (CC0); Alan Couch from Canberra, ACT, Australia (CC BY 2.0); Samuel Wiki (CC0); Steven Penton from Bakers Beach, Tasmani (CC BY 2.0); Wairambar Rainforest (CC BY 4.0); robertpaulyoung (CC BY 2.0)",
+     "last_attempt": "2026-12-29T00:40:41Z",
+     "post_id": "1668692691662397",
+     "status": "published",
+     "updated": "2026-12-29T00:41:01Z",
+     "url": "https://www.facebook.com/reel/1668692691662397/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Platypuses Glow Under UV Light 🤯\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Platypus #AnimalFacts #Australia #Biofluorescence #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: george_vaughan (CC0); Igor Zagrebin (CC0); Alan Couch from Canberra, ACT, Australia (CC BY 2.0); Samuel Wiki (CC0); Steven Penton from Bakers Beach, Tasmani (CC BY 2.0); Wairambar Rainforest (CC BY 4.0); robertpaulyoung (CC BY 2.0)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-29T00:40:06Z",
+     "status": "failed",
+     "updated": "2026-12-29T00:40:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T00:40:05Z",
+     "post_id": "ohnFhJwZHnA",
+     "status": "published",
+     "updated": "2026-12-29T00:40:05Z",
+     "url": "https://youtu.be/ohnFhJwZHnA"
+    }
+   },
+   "sha256": "d2b8ba04a17754cfd2c7a51a191102ebe8bc82d4c1e95bcbb627403bdf08e1c0",
+   "title": "Platypuses Glow Under UV Light"
+  },
+  "063-cats-sweet": {
+   "created": "2026-12-29T02:40:04Z",
+   "id": "063-cats-sweet",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Cats Can't Taste Sweet\n\nDomestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nHad you heard this before? Which cat fact should we cover next?\n\n#CatFacts #Cats #AnimalFacts\n\nPhotos via Pixabay: NickyPe (Pixabay Content License); yeracastelan (Pixabay Content License); dasmintu8617537726 (Pixabay Content License); klimkin (Pixabay Content License); Jari-Lobo (Pixabay Content License); u_g0anzkkvlg (Pixabay Content License); BoVibol (Pixabay Content License); Mohamedksm (Pixabay Content License); ChristianBodhi (Pixabay Content License)",
+     "last_attempt": "2026-12-29T02:40:47Z",
+     "post_id": "1723569362807007",
+     "status": "published",
+     "updated": "2026-12-29T02:41:15Z",
+     "url": "https://www.facebook.com/reel/1723569362807007/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Cats Can't Taste Sweet 🤯\n\nDomestic cats and other felids carry a pseudogene for the Tas1r2 sweet receptor, so they cannot taste sweetness.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#CatFacts #Cats #AnimalFacts #Taste #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: NickyPe (Pixabay Content License); yeracastelan (Pixabay Content License); dasmintu8617537726 (Pixabay Content License); klimkin (Pixabay Content License); Jari-Lobo (Pixabay Content License); u_g0anzkkvlg (Pixabay Content License); BoVibol (Pixabay Content License); Mohamedksm (Pixabay Content License); ChristianBodhi (Pixabay Content License)",
+     "last_attempt": "2026-12-29T02:40:05Z",
+     "post_id": "18065145122803863",
+     "status": "published",
+     "updated": "2026-12-29T02:40:46Z",
+     "url": "https://www.instagram.com/reel/DhhBqOdBVGg/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T02:40:04Z",
+     "post_id": "kL44ekBzfNs",
+     "status": "published",
+     "updated": "2026-12-29T02:40:04Z",
+     "url": "https://youtu.be/kL44ekBzfNs"
+    }
+   },
+   "sha256": "6d11eeaaec4ed9245ecff2f56764072fa3ea741c97c631037c409c52bf27d873",
+   "title": "Cats Can't Taste Sweet"
+  },
   "07-arctic-survivors": {
    "created": "2026-12-18T20:11:38Z",
    "id": "07-arctic-survivors",
@@ -2043,6 +2111,31 @@
     }
    },
    "title": "Wild Weather: The Science of Earth's Most Powerful Storms"
+  },
+  "13-the-moon": {
+   "created": "2026-12-28T16:12:07Z",
+   "id": "13-the-moon",
+   "platforms": {
+    "facebook": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "instagram": {
+     "attempts": 0,
+     "status": "pending"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-28T16:12:07Z",
+     "planned_release": "2026-12-28T20:10:00Z",
+     "post_id": "920SSP0biPw",
+     "public_at": "2026-12-28T16:12:07Z",
+     "status": "published",
+     "updated": "2026-12-28T16:12:07Z",
+     "url": "https://youtu.be/920SSP0biPw"
+    }
+   },
+   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images"
   },
   "c001-bat-echolocation": {
    "created": "2026-12-14T04:40:04Z",
@@ -3844,65 +3937,6 @@
    },
    "sha256": "6579fb91d4988c9499d6a7b93e6df0eb0ce71ffce21f1ca9cc6e8387d578fad8",
    "title": "Wild Weather | Documentary Teaser"
-  },
-  "13-the-moon": {
-   "created": "2026-12-28T16:12:07Z",
-   "id": "13-the-moon",
-   "platforms": {
-    "facebook": {
-     "attempts": 0,
-     "status": "pending"
-    },
-    "instagram": {
-     "attempts": 0,
-     "status": "pending"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-28T16:12:07Z",
-     "planned_release": "2026-12-28T20:10:00Z",
-     "post_id": "920SSP0biPw",
-     "public_at": "2026-12-28T16:12:07Z",
-     "status": "published",
-     "updated": "2026-12-28T16:12:07Z",
-     "url": "https://youtu.be/920SSP0biPw"
-    }
-   },
-   "title": "The Moon: Secrets of Our Closest Neighbour in Real NASA Images"
-  },
-  "062-platypus-glow": {
-   "created": "2026-12-29T00:40:05Z",
-   "id": "062-platypus-glow",
-   "media": "062-platypus-glow.mp4",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "Platypuses Glow Under UV Light\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nHad you heard this before? Which platypus fact should we cover next?\n\n#Platypus #AnimalFacts #Australia\n\nPhotos via Wikimedia Commons: george_vaughan (CC0); Igor Zagrebin (CC0); Alan Couch from Canberra, ACT, Australia (CC BY 2.0); Samuel Wiki (CC0); Steven Penton from Bakers Beach, Tasmani (CC BY 2.0); Wairambar Rainforest (CC BY 4.0); robertpaulyoung (CC BY 2.0)",
-     "last_attempt": "2026-12-29T00:40:41Z",
-     "post_id": "1668692691662397",
-     "status": "published",
-     "updated": "2026-12-29T00:41:01Z",
-     "url": "https://www.facebook.com/reel/1668692691662397/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "Platypuses Glow Under UV Light 🤯\n\nIn 2020 researchers reported that platypus fur fluoresces blue-green under ultraviolet light; its purpose is unknown.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Platypus #AnimalFacts #Australia #Biofluorescence #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: george_vaughan (CC0); Igor Zagrebin (CC0); Alan Couch from Canberra, ACT, Australia (CC BY 2.0); Samuel Wiki (CC0); Steven Penton from Bakers Beach, Tasmani (CC BY 2.0); Wairambar Rainforest (CC BY 4.0); robertpaulyoung (CC BY 2.0)",
-     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
-     "last_attempt": "2026-12-29T00:40:06Z",
-     "status": "failed",
-     "updated": "2026-12-29T00:40:40Z"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-29T00:40:05Z",
-     "post_id": "ohnFhJwZHnA",
-     "status": "published",
-     "updated": "2026-12-29T00:40:05Z",
-     "url": "https://youtu.be/ohnFhJwZHnA"
-    }
-   },
-   "sha256": "d2b8ba04a17754cfd2c7a51a191102ebe8bc82d4c1e95bcbb627403bdf08e1c0",
-   "title": "Platypuses Glow Under UV Light"
   }
  }
 }
