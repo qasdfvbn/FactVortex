@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-29T03:12Z",
+ "generated": "2026-12-29T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-29T04:40:00Z",
-   "kind": "creative",
-   "id": "c031-oldest-tree",
-   "title": "A Living Tree in California Is Older Than the Great Pyramid",
-   "category": "Extraordinary Scientific Discoveries",
-   "status": "Ready to Publish",
-   "style": "investigation",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-29T05:55:00Z",
    "kind": "doc-short",
@@ -1930,6 +1919,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-28T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1941,14 +1939,14 @@
     "scheduled": 106,
     "published": 0,
     "planned only": 0,
-    "missing": 14,
-    "to prepare": 14
+    "missing": 15,
+    "to prepare": 15
    },
    "creative": {
-    "script ready": 30,
-    "video produced": 30,
-    "passed review": 30,
-    "scheduled": 30,
+    "script ready": 29,
+    "video produced": 29,
+    "passed review": 29,
+    "scheduled": 29,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1976,26 +1974,25 @@
    }
   },
   "slots": {
-   "creative": 30,
    "doc-short": 24,
-   "short": 120,
+   "creative": 29,
+   "short": 121,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 30,
+   "creative: Ready to Publish": 29,
    "doc-short: Ready to Publish": 24,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 14,
+   "short: Missing": 15,
    "short: Ready to Publish": 106
   },
   "short_scripts_in_stock": 106,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 14,
+  "short_scripts_needed": 15,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extraordinary Scientific Discoveries": 8,
    "Space and Astronomy": 25,
    "Extreme Nature": 18,
    "Wildlife and Animals": 32,
@@ -2004,6 +2001,7 @@
    "Ocean and Deep Sea": 17,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7,
+   "Extraordinary Scientific Discoveries": 7,
    "Animal Survival": 7
   }
  },

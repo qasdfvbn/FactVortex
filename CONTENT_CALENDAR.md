@@ -1,29 +1,29 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-29T03:12Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-29T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **106**; Short slots without a script: **14**
+- Short scripts in stock: **106**; Short slots without a script: **15**
 - Documentary scripts in stock: **7**; documentary slots without a script: **8**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 30 |
+| creative | Ready to Publish | 29 |
 | doc-short | Ready to Publish | 24 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
-| short | Missing | 14 |
+| short | Missing | 15 |
 | short | Ready to Publish | 106 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 106 | 106 | 106 | 106 | 0 | 0 | 14 | 14 |
-| creative | 30 | 30 | 30 | 30 | 0 | 0 | 0 | 0 |
+| short | 106 | 106 | 106 | 106 | 0 | 0 | 15 | 15 |
+| creative | 29 | 29 | 29 | 29 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
 | doc-short | 24 | 24 | 24 | 24 | 0 | 0 | 0 | 0 |
 
@@ -38,8 +38,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Human Body: 17
 - Ocean and Deep Sea: 17
 - Dinosaurs: 13
-- Extraordinary Scientific Discoveries: 8
 - Scientific Mysteries: 7
+- Extraordinary Scientific Discoveries: 7
 - Animal Survival: 7
 
 ## Resources (free limits)
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Tue 29 Dec | 07:40 | 04:40 | Creative Short | A Living Tree in California Is Older Than the Great Pyramid | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 08:55 | 05:55 | Doc Short | Look at the Moon Through Binoculars, and You Can See Its Scars (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 15:40 | 12:40 | Creative Short | Some Thunderclouds Tower Twice as High as Everest | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 29 Dec | 17:10 | 14:10 | Doc Short | Many Living Things Keep Time by the Moon (fact) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -244,3 +243,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Wed 27 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Thu 28 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 28 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Thu 28 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
