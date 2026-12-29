@@ -1987,6 +1987,40 @@
    "sha256": "6d11eeaaec4ed9245ecff2f56764072fa3ea741c97c631037c409c52bf27d873",
    "title": "Cats Can't Taste Sweet"
   },
+  "064-dolphin-names": {
+   "created": "2026-12-29T15:40:05Z",
+   "id": "064-dolphin-names",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Dolphins Have Names\n\nBottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nHad you heard this before? Which dolphin fact should we cover next?\n\n#Dolphin #Dolphins #Ocean\n\nPhotos via Pixabay & Wikimedia Commons: NASA (Public domain); Adam Fish (CC BY 3.0); PaulsAdventures (Pixabay Content License); James St. John (CC BY 2.0); Kiloueka (CC0); mdherren (Pixabay Content License); ozz13x (CC BY 2.0)",
+     "last_attempt": "2026-12-29T15:40:51Z",
+     "post_id": "1473478558297306",
+     "status": "published",
+     "updated": "2026-12-29T15:41:28Z",
+     "url": "https://www.facebook.com/reel/1473478558297306/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Dolphins Have Names 🤯\n\nBottlenose dolphins develop individual signature whistles that others imitate to address them, and remember them for 20+ years.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Dolphin #Dolphins #Ocean #AnimalFacts #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: NASA (Public domain); Adam Fish (CC BY 3.0); PaulsAdventures (Pixabay Content License); James St. John (CC BY 2.0); Kiloueka (CC0); mdherren (Pixabay Content License); ozz13x (CC BY 2.0)",
+     "last_attempt": "2026-12-29T15:40:06Z",
+     "post_id": "17911082187356593",
+     "status": "published",
+     "updated": "2026-12-29T15:40:50Z",
+     "url": "https://www.instagram.com/reel/Dhia7sWCvKz/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T15:40:05Z",
+     "post_id": "wORlfAKx7dU",
+     "status": "published",
+     "updated": "2026-12-29T15:40:05Z",
+     "url": "https://youtu.be/wORlfAKx7dU"
+    }
+   },
+   "sha256": "6872063de1db84965b866eda0a429cebceab79787c673429235e3975a7016247",
+   "title": "Dolphins Have Names"
+  },
   "07-arctic-survivors": {
    "created": "2026-12-18T20:11:38Z",
    "id": "07-arctic-survivors",
@@ -3190,6 +3224,40 @@
    "sha256": "7dc8c00980098b0888063721a1eb8c300291ab97e8bd010f01752cb0f28648e1",
    "title": "A Living Tree in California Is Older Than the Great Pyramid"
   },
+  "c032-thundercloud-height": {
+   "created": "2026-12-29T12:40:06Z",
+   "id": "c032-thundercloud-height",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Some Thunderclouds Tower Twice as High as Everest\n\nNOAA: tops of strong thunderstorms (cumulonimbus) can reach about 60,000 ft (18 km), about twice the height of Mount Everest (8,849 m); airliners usually cruise around 10 to 12 km (about 11). The rising air spreads out at the tropopause, forming the flat anvil; collisions between ice particles in updrafts separate electric charge.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Clouds #Storms",
+     "error": "permanent code 100/33: Unsupported get request. Object with ID '3336168890106684' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+     "last_attempt": "2026-12-29T12:40:47Z",
+     "post_id": "3336168890106684",
+     "status": "blocked",
+     "updated": "2026-12-29T12:40:54Z"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Some Thunderclouds Tower Twice as High as Everest 🤯\n\nNOAA: tops of strong thunderstorms (cumulonimbus) can reach about 60,000 ft (18 km), about twice the height of Mount Everest (8,849 m); airliners usually cruise around 10 to 12 km (about 11). The rising air spreads out at the tropopause, forming the flat…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Clouds #Storms #NaturalPhenomena #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-29T12:40:07Z",
+     "post_id": "17982846672187414",
+     "status": "published",
+     "updated": "2026-12-29T12:40:46Z",
+     "url": "https://www.instagram.com/reel/DhiGU9oOgz6/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-29T12:40:06Z",
+     "post_id": "QuUBheiWDes",
+     "status": "published",
+     "updated": "2026-12-29T12:40:06Z",
+     "url": "https://youtu.be/QuUBheiWDes"
+    }
+   },
+   "sha256": "c344d35ce894897db3cdd4c818357680aeb4a77983a0bfa87c2b9bfe858e1146",
+   "title": "Some Thunderclouds Tower Twice as High as Everest"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
@@ -4005,40 +4073,6 @@
    },
    "sha256": "a3804e2d7d8776e3700a09d7742b0ce64d32584deaad148a64182b02b8df5270",
    "title": "Look at the Moon Through Binoculars, and You Can See Its Scars"
-  },
-  "c032-thundercloud-height": {
-   "created": "2026-12-29T12:40:06Z",
-   "id": "c032-thundercloud-height",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "Some Thunderclouds Tower Twice as High as Everest\n\nNOAA: tops of strong thunderstorms (cumulonimbus) can reach about 60,000 ft (18 km), about twice the height of Mount Everest (8,849 m); airliners usually cruise around 10 to 12 km (about 11). The rising air spreads out at the tropopause, forming the flat anvil; collisions between ice particles in updrafts separate electric charge.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Clouds #Storms",
-     "error": "permanent code 100/33: Unsupported get request. Object with ID '3336168890106684' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-     "last_attempt": "2026-12-29T12:40:47Z",
-     "post_id": "3336168890106684",
-     "status": "blocked",
-     "updated": "2026-12-29T12:40:54Z"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "Some Thunderclouds Tower Twice as High as Everest 🤯\n\nNOAA: tops of strong thunderstorms (cumulonimbus) can reach about 60,000 ft (18 km), about twice the height of Mount Everest (8,849 m); airliners usually cruise around 10 to 12 km (about 11). The rising air spreads out at the tropopause, forming the flat…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Clouds #Storms #NaturalPhenomena #ScienceExplained #ScienceFacts",
-     "last_attempt": "2026-12-29T12:40:07Z",
-     "post_id": "17982846672187414",
-     "status": "published",
-     "updated": "2026-12-29T12:40:46Z",
-     "url": "https://www.instagram.com/reel/DhiGU9oOgz6/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-29T12:40:06Z",
-     "post_id": "QuUBheiWDes",
-     "status": "published",
-     "updated": "2026-12-29T12:40:06Z",
-     "url": "https://youtu.be/QuUBheiWDes"
-    }
-   },
-   "sha256": "c344d35ce894897db3cdd4c818357680aeb4a77983a0bfa87c2b9bfe858e1146",
-   "title": "Some Thunderclouds Tower Twice as High as Everest"
   },
   "d13-2-fact-the-moon": {
    "created": "2026-12-29T14:10:04Z",

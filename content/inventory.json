@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:12Z",
+ "generated": "2026-12-29T15:41Z",
  "days": 30,
  "items": [
   {
@@ -12,16 +12,6 @@
    "doc": "13-the-moon",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2026-12-29T15:40:00Z",
-   "kind": "short",
-   "id": "064-dolphin-names",
-   "title": "Dolphins Have Names",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
   },
   {
    "at": "2026-12-30T00:40:00Z",
@@ -1915,19 +1905,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-28T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 106,
-    "video produced": 106,
-    "passed review": 106,
-    "scheduled": 106,
+    "script ready": 105,
+    "video produced": 105,
+    "passed review": 105,
+    "scheduled": 105,
     "published": 0,
     "planned only": 0,
-    "missing": 16,
-    "to prepare": 16
+    "missing": 17,
+    "to prepare": 17
    },
    "creative": {
     "script ready": 28,
@@ -1972,17 +1971,17 @@
    "doc-short: Ready to Publish": 22,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 16,
-   "short: Ready to Publish": 106
+   "short: Missing": 17,
+   "short: Ready to Publish": 105
   },
-  "short_scripts_in_stock": 106,
+  "short_scripts_in_stock": 105,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 16,
+  "short_scripts_needed": 17,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Space and Astronomy": 24,
-   "Wildlife and Animals": 32,
+   "Wildlife and Animals": 31,
    "Strange Science Facts": 23,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
