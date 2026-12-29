@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-29T07:46Z",
+ "generated": "2026-12-29T12:01Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-29T05:55:00Z",
-   "kind": "doc-short",
-   "id": "d13-1-moment-the-moon",
-   "title": "Look at the Moon Through Binoculars, and You Can See Its Scars",
-   "category": "Space and Astronomy",
-   "status": "Published",
-   "doc": "13-the-moon",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-29T12:40:00Z",
    "kind": "creative",
@@ -1963,25 +1952,24 @@
     "to prepare": 8
    },
    "doc-short": {
-    "script ready": 24,
-    "video produced": 24,
-    "passed review": 24,
-    "scheduled": 24,
-    "published": 1,
+    "script ready": 23,
+    "video produced": 23,
+    "passed review": 23,
+    "scheduled": 23,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 24,
    "creative": 29,
+   "doc-short": 23,
    "short": 121,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 29,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 23,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
@@ -1994,8 +1982,8 @@
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 25,
    "Extreme Nature": 18,
+   "Space and Astronomy": 24,
    "Wildlife and Animals": 32,
    "Strange Science Facts": 23,
    "Human Body": 17,
@@ -2037,9 +2025,9 @@
   }
  },
  "resources": {
-  "shorts": 174,
+  "shorts": 173,
   "documentaries": 15,
-  "runner_hours": 68.1,
+  "runner_hours": 67.9,
   "artifact_gb": 11.3,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
