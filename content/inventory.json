@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-30T04:00Z",
+ "generated": "2026-12-30T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-30T04:40:00Z",
-   "kind": "creative",
-   "id": "c033-ancient-starlight",
-   "title": "You Can See Light That Left 2.5 Million Years Ago",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 3
-  },
   {
    "at": "2026-12-30T08:10:00Z",
    "kind": "doc-short",
@@ -1900,6 +1889,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-29T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1911,14 +1909,14 @@
     "scheduled": 102,
     "published": 0,
     "planned only": 0,
-    "missing": 20,
-    "to prepare": 20
+    "missing": 21,
+    "to prepare": 21
    },
    "creative": {
-    "script ready": 28,
-    "video produced": 28,
-    "passed review": 28,
-    "scheduled": 28,
+    "script ready": 27,
+    "video produced": 27,
+    "passed review": 27,
+    "scheduled": 27,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1946,26 +1944,26 @@
    }
   },
   "slots": {
-   "creative": 28,
    "doc-short": 22,
-   "short": 122,
+   "creative": 27,
+   "short": 123,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 28,
+   "creative: Ready to Publish": 27,
    "doc-short: Ready to Publish": 22,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 20,
+   "short: Missing": 21,
    "short: Ready to Publish": 102
   },
   "short_scripts_in_stock": 102,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 20,
+  "short_scripts_needed": 21,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 23,
+   "Space and Astronomy": 22,
    "Strange Science Facts": 22,
    "Wildlife and Animals": 30,
    "Human Body": 17,

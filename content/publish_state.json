@@ -4175,6 +4175,40 @@
    },
    "sha256": "d7bb08fda453c42eebb24c6931872c20edea0dc1703ace875491e4e2ea0e4cf0",
    "title": "Many Living Things Keep Time by the Moon"
+  },
+  "c033-ancient-starlight": {
+   "created": "2026-12-30T04:40:04Z",
+   "id": "c033-ancient-starlight",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "You Can See Light That Left 2.5 Million Years Ago\n\nNASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the brightest star in the night sky, is about 8.6 light-years away.\n\nHad you heard this before? Which space fact should we cover next?\n\n#Space #Astronomy #Stars",
+     "last_attempt": "2026-12-30T04:40:32Z",
+     "post_id": "2691677794590580",
+     "status": "published",
+     "updated": "2026-12-30T04:41:00Z",
+     "url": "https://www.facebook.com/reel/2691677794590580/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "You Can See Light That Left 2.5 Million Years Ago 🤯\n\nNASA: the Andromeda galaxy is about 2.5 million light-years away and is visible to the naked eye under dark skies; its light left before Homo sapiens appeared (about 300,000 years ago). Alpha Centauri A and B are about 4.37 light-years away; Sirius, the…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Space #Astronomy #Stars #Universe #ScienceExplained #ScienceFacts",
+     "last_attempt": "2026-12-30T04:40:04Z",
+     "post_id": "18122291867089899",
+     "status": "published",
+     "updated": "2026-12-30T04:40:32Z",
+     "url": "https://www.instagram.com/reel/Dhj0LyNhpgW/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-30T04:40:04Z",
+     "post_id": "gxO0w5IIjD0",
+     "status": "published",
+     "updated": "2026-12-30T04:40:04Z",
+     "url": "https://youtu.be/gxO0w5IIjD0"
+    }
+   },
+   "sha256": "d4516a1f48b8ef33b5002f4947969e420c2b9e9fa0650bfdb3435a64690819d8",
+   "title": "You Can See Light That Left 2.5 Million Years Ago"
   }
  }
 }

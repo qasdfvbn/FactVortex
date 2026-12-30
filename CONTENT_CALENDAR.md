@@ -1,29 +1,29 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-30T04:00Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-30T04:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **102**; Short slots without a script: **20**
+- Short scripts in stock: **102**; Short slots without a script: **21**
 - Documentary scripts in stock: **7**; documentary slots without a script: **8**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 28 |
+| creative | Ready to Publish | 27 |
 | doc-short | Ready to Publish | 22 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
-| short | Missing | 20 |
+| short | Missing | 21 |
 | short | Ready to Publish | 102 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 102 | 102 | 102 | 102 | 0 | 0 | 20 | 20 |
-| creative | 28 | 28 | 28 | 28 | 0 | 0 | 0 | 0 |
+| short | 102 | 102 | 102 | 102 | 0 | 0 | 21 | 21 |
+| creative | 27 | 27 | 27 | 27 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
 | doc-short | 22 | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
 
@@ -32,7 +32,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 30
-- Space and Astronomy: 23
+- Space and Astronomy: 22
 - Strange Science Facts: 22
 - Human Body: 17
 - Extreme Nature: 17
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 30 Dec | 07:40 | 04:40 | Creative Short | You Can See Light That Left 2.5 Million Years Ago | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 15:40 | 12:40 | Creative Short | Raindrops Aren't Shaped Like Tears | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 18:40 | 15:40 | Short | The Tallest Volcano in the Solar System | Ready to Publish | YouTube, Instagram, Facebook |
@@ -242,3 +241,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 28 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 29 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 29 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Fri 29 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
