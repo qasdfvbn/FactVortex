@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-30T12:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-30T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 102 | 102 | 102 | 102 | 0 | 0 | 22 |
+| شورت | 101 | 101 | 101 | 101 | 0 | 0 | 23 |
 | شورت إبداعي | 26 | 26 | 26 | 26 | 0 | 0 | 0 |
 | وثائقي | 7 | 7 | 7 | 7 | 0 | 0 | 8 |
 | مقتطف وثائقي | 21 | 21 | 21 | 21 | 0 | 0 | 0 |
-| **المجموع** | 156 | 156 | 156 | 156 | 0 | 0 | 30 |
+| **المجموع** | 155 | 155 | 155 | 155 | 0 | 0 | 31 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 30/12 18:40 | 30/12 15:40 | شورت | 067-olympus-mons | The Tallest Volcano in the Solar System | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/067-olympus-mons.tar (sha256 30c9174f36) | — |
 | الخميس 31/12 03:10 | 31/12 00:10 | وثائقي | 12-great-migrations | The Great Migrations: Epic Journeys of the Animal Kingdom | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/12-great-migrations.tar (sha256 01682417e4) | — |
 | الخميس 31/12 03:40 | 31/12 00:40 | شورت | 068-great-red-spot | A Storm Bigger Than Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/068-great-red-spot.tar (sha256 0737f438c7) | — |
 | الخميس 31/12 05:40 | 31/12 02:40 | شورت | 069-half-microbe | You're About Half Microbe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/069-half-microbe.tar (sha256 09e459cf4c) | — |
@@ -213,6 +212,7 @@
 | الجمعة 29/01 05:40 | 29/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الجمعة 29/01 07:40 | 29/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الجمعة 29/01 15:40 | 29/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الجمعة 29/01 18:40 | 29/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -339,3 +339,4 @@
 | 2026-12-30 04:40 | c033-ancient-starlight | You Can See Light That Left 2.5 Million Years Ago | [رابط](https://youtu.be/gxO0w5IIjD0) | [رابط](https://www.instagram.com/reel/Dhj0LyNhpgW/) | [رابط](https://www.facebook.com/reel/2691677794590580/) |
 | 2026-12-30 08:10 | d13-3-teaser-the-moon | The Moon / Documentary Teaser | [رابط](https://youtu.be/FEXQYyOs5UM) | failed | [رابط](https://www.facebook.com/reel/1837756757331881/) |
 | 2026-12-30 12:40 | c034-raindrop-shape | Raindrops Aren't Shaped Like Tears | [رابط](https://youtu.be/KUquU0eEElg) | failed | [رابط](https://www.facebook.com/reel/2269829817277991/) |
+| 2026-12-30 15:40 | 067-olympus-mons | The Tallest Volcano in the Solar System | [رابط](https://youtu.be/OcctZOxJWPU) | [رابط](https://www.instagram.com/reel/Dhk_uRRMihO/) | [رابط](https://www.facebook.com/reel/1551704943444854/) |

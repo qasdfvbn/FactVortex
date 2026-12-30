@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-30T12:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-30T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **102**; Short slots without a script: **22**
+- Short scripts in stock: **101**; Short slots without a script: **23**
 - Documentary scripts in stock: **7**; documentary slots without a script: **8**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 21 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
-| short | Missing | 22 |
-| short | Ready to Publish | 102 |
+| short | Missing | 23 |
+| short | Ready to Publish | 101 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 102 | 102 | 102 | 102 | 0 | 0 | 22 | 22 |
+| short | 101 | 101 | 101 | 101 | 0 | 0 | 23 | 23 |
 | creative | 26 | 26 | 26 | 26 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
 | doc-short | 21 | 21 | 21 | 21 | 0 | 0 | 0 | 0 |
@@ -32,8 +32,8 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 30
-- Space and Astronomy: 21
 - Strange Science Facts: 21
+- Space and Astronomy: 20
 - Human Body: 17
 - Extreme Nature: 17
 - Ocean and Deep Sea: 16
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 30 Dec | 18:40 | 15:40 | Short | The Tallest Volcano in the Solar System | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 03:10 | 00:10 | **Documentary** | The Great Migrations: Epic Journeys of the Animal Kingdom | Ready to Publish | YouTube |
 | Thu 31 Dec | 03:40 | 00:40 | Short | A Storm Bigger Than Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 05:40 | 02:40 | Short | You're About Half Microbe | Ready to Publish | YouTube, Instagram, Facebook |
@@ -241,3 +240,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 29 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 29 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 29 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Fri 29 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

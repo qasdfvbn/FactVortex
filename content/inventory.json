@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-30T12:42Z",
+ "generated": "2026-12-30T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-30T15:40:00Z",
-   "kind": "short",
-   "id": "067-olympus-mons",
-   "title": "The Tallest Volcano in the Solar System",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-31T00:10:00Z",
    "kind": "documentary",
@@ -1885,19 +1875,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-29T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 102,
-    "video produced": 102,
-    "passed review": 102,
-    "scheduled": 102,
+    "script ready": 101,
+    "video produced": 101,
+    "passed review": 101,
+    "scheduled": 101,
     "published": 0,
     "planned only": 0,
-    "missing": 22,
-    "to prepare": 22
+    "missing": 23,
+    "to prepare": 23
    },
    "creative": {
     "script ready": 26,
@@ -1931,8 +1930,8 @@
    }
   },
   "slots": {
-   "short": 124,
    "documentary": 15,
+   "short": 124,
    "creative": 26,
    "doc-short": 21
   },
@@ -1941,17 +1940,17 @@
    "doc-short: Ready to Publish": 21,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 22,
-   "short: Ready to Publish": 102
+   "short: Missing": 23,
+   "short: Ready to Publish": 101
   },
-  "short_scripts_in_stock": 102,
+  "short_scripts_in_stock": 101,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 22,
+  "short_scripts_needed": 23,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 21,
    "Wildlife and Animals": 30,
+   "Space and Astronomy": 20,
    "Human Body": 17,
    "Ocean and Deep Sea": 16,
    "Strange Science Facts": 21,
