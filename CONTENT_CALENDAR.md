@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-30T07:25Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-30T08:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 27 |
-| doc-short | Ready to Publish | 22 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 21 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
 | short | Missing | 21 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 102 | 102 | 102 | 102 | 0 | 0 | 21 | 21 |
 | creative | 27 | 27 | 27 | 27 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
-| doc-short | 22 | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
+| doc-short | 22 | 22 | 22 | 22 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 15:40 | 12:40 | Creative Short | Raindrops Aren't Shaped Like Tears | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 18:40 | 15:40 | Short | The Tallest Volcano in the Solar System | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 03:10 | 00:10 | **Documentary** | The Great Migrations: Epic Journeys of the Animal Kingdom | Ready to Publish | YouTube |

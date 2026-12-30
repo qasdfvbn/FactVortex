@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:25Z",
+ "generated": "2026-12-30T08:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d13-3-teaser-the-moon",
    "title": "The Moon | Documentary Teaser",
    "category": "Space and Astronomy",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "13-the-moon",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1937,7 +1937,7 @@
     "video produced": 22,
     "passed review": 22,
     "scheduled": 22,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1951,7 +1951,8 @@
   },
   "status": {
    "creative: Ready to Publish": 27,
-   "doc-short: Ready to Publish": 22,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 21,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
    "short: Missing": 21,

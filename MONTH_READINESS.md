@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-30T07:25Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-30T08:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 102 | 102 | 102 | 102 | 0 | 0 | 21 |
 | شورت إبداعي | 27 | 27 | 27 | 27 | 0 | 0 | 0 |
 | وثائقي | 7 | 7 | 7 | 7 | 0 | 0 | 8 |
-| مقتطف وثائقي | 22 | 22 | 22 | 22 | 0 | 0 | 0 |
-| **المجموع** | 158 | 158 | 158 | 158 | 0 | 0 | 29 |
+| مقتطف وثائقي | 22 | 22 | 22 | 22 | 1 | 0 | 0 |
+| **المجموع** | 158 | 158 | 158 | 158 | 1 | 0 | 29 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 30/12 11:10 | 30/12 08:10 | مقتطف وثائقي | d13-3-teaser-the-moon | The Moon / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-3-teaser-the-moon.tar (sha256 a4cc3849f7) | — |
+| الأربعاء 30/12 11:10 | 30/12 08:10 | مقتطف وثائقي | d13-3-teaser-the-moon | The Moon / Documentary Teaser | منشور | ready-media/d13-3-teaser-the-moon.tar (sha256 a4cc3849f7) | [facebook](https://www.facebook.com/reel/1837756757331881/) [youtube](https://youtu.be/FEXQYyOs5UM) |
 | الأربعاء 30/12 15:40 | 30/12 12:40 | شورت إبداعي | c034-raindrop-shape | Raindrops Aren't Shaped Like Tears | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c034-raindrop-shape.tar (sha256 bc65892abb) | — |
 | الأربعاء 30/12 18:40 | 30/12 15:40 | شورت | 067-olympus-mons | The Tallest Volcano in the Solar System | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/067-olympus-mons.tar (sha256 30c9174f36) | — |
 | الخميس 31/12 03:10 | 31/12 00:10 | وثائقي | 12-great-migrations | The Great Migrations: Epic Journeys of the Animal Kingdom | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/12-great-migrations.tar (sha256 01682417e4) | — |
@@ -338,3 +338,4 @@
 | 2026-12-30 00:40 | 065-rats-laugh | Rats Laugh When You Tickle Them | [رابط](https://youtu.be/WTgCQqe5LsU) | failed | [رابط](https://www.facebook.com/reel/1204808198941238/) |
 | 2026-12-30 02:40 | 066-pando-forest | One of the Largest Living Things Is a Forest | [رابط](https://youtu.be/U9Ks_2oAe6g) | [رابط](https://www.instagram.com/reel/DhjmdK2BAIk/) | blocked |
 | 2026-12-30 04:40 | c033-ancient-starlight | You Can See Light That Left 2.5 Million Years Ago | [رابط](https://youtu.be/gxO0w5IIjD0) | [رابط](https://www.instagram.com/reel/Dhj0LyNhpgW/) | [رابط](https://www.facebook.com/reel/2691677794590580/) |
+| 2026-12-30 08:10 | d13-3-teaser-the-moon | The Moon / Documentary Teaser | [رابط](https://youtu.be/FEXQYyOs5UM) | failed | [رابط](https://www.facebook.com/reel/1837756757331881/) |
