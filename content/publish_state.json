@@ -2021,6 +2021,40 @@
    "sha256": "6872063de1db84965b866eda0a429cebceab79787c673429235e3975a7016247",
    "title": "Dolphins Have Names"
   },
+  "065-rats-laugh": {
+   "created": "2026-12-30T00:40:03Z",
+   "id": "065-rats-laugh",
+   "media": "065-rats-laugh.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Rats Laugh When You Tickle Them\n\nRats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nHad you heard this before? Which rats fact should we cover next?\n\n#Rats #AnimalFacts #AnimalBehavior\n\nPhotos via Pixabay & Wikimedia Commons: InspiredImages (Pixabay Content License); Jethro Busby (CC BY 4.0); Cat Ball (CC0); John Robert McPherson (CC0); John Ruby, aka Satyadasa at en.wikipedia (CC0); trolleway (CC0); No machine-readable author provided. Pem (Public domain); Giselle Sterry (CC BY 4.0)",
+     "last_attempt": "2026-12-30T00:40:39Z",
+     "post_id": "1204808198941238",
+     "status": "published",
+     "updated": "2026-12-30T00:41:07Z",
+     "url": "https://www.facebook.com/reel/1204808198941238/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Rats Laugh When You Tickle Them 🤯\n\nRats emit 50-kHz ultrasonic vocalisations when tickled and seek out more tickling (Panksepp & Burgdorf).\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Rats #AnimalFacts #AnimalBehavior #Science #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: InspiredImages (Pixabay Content License); Jethro Busby (CC BY 4.0); Cat Ball (CC0); John Robert McPherson (CC0); John Ruby, aka Satyadasa at en.wikipedia (CC0); trolleway (CC0); No machine-readable author provided. Pem (Public domain); Giselle Sterry (CC BY 4.0)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-30T00:40:05Z",
+     "status": "failed",
+     "updated": "2026-12-30T00:40:38Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-30T00:40:03Z",
+     "post_id": "WTgCQqe5LsU",
+     "status": "published",
+     "updated": "2026-12-30T00:40:03Z",
+     "url": "https://youtu.be/WTgCQqe5LsU"
+    }
+   },
+   "sha256": "749826c39dfc7b54af976de56653d1c46e397ee30e284bd35378d9a2b35e38fc",
+   "title": "Rats Laugh When You Tickle Them"
+  },
   "07-arctic-survivors": {
    "created": "2026-12-18T20:11:38Z",
    "id": "07-arctic-survivors",

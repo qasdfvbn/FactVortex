@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-29T23:57Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-30T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 105 | 105 | 105 | 105 | 0 | 0 | 17 |
+| شورت | 104 | 104 | 104 | 104 | 0 | 0 | 18 |
 | شورت إبداعي | 28 | 28 | 28 | 28 | 0 | 0 | 0 |
 | وثائقي | 7 | 7 | 7 | 7 | 0 | 0 | 8 |
 | مقتطف وثائقي | 22 | 22 | 22 | 22 | 0 | 0 | 0 |
-| **المجموع** | 162 | 162 | 162 | 162 | 0 | 0 | 25 |
+| **المجموع** | 161 | 161 | 161 | 161 | 0 | 0 | 26 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الأربعاء 30/12 03:40 | 30/12 00:40 | شورت | 065-rats-laugh | Rats Laugh When You Tickle Them | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/065-rats-laugh.tar (sha256 8270b353f0) | — |
 | الأربعاء 30/12 05:40 | 30/12 02:40 | شورت | 066-pando-forest | One of the Largest Living Things Is a Forest | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/066-pando-forest.tar (sha256 de11ae25bf) | — |
 | الأربعاء 30/12 07:40 | 30/12 04:40 | شورت إبداعي | c033-ancient-starlight | You Can See Light That Left 2.5 Million Years Ago | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c033-ancient-starlight.tar (sha256 872a4e9dbe) | — |
 | الأربعاء 30/12 11:10 | 30/12 08:10 | مقتطف وثائقي | d13-3-teaser-the-moon | The Moon / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d13-3-teaser-the-moon.tar (sha256 a4cc3849f7) | — |
@@ -214,6 +213,7 @@
 | الخميس 28/01 07:40 | 28/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الخميس 28/01 15:40 | 28/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الخميس 28/01 18:40 | 28/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الجمعة 29/01 03:40 | 29/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -335,3 +335,4 @@
 | 2026-12-29 12:40 | c032-thundercloud-height | Some Thunderclouds Tower Twice as High as Everest | [رابط](https://youtu.be/QuUBheiWDes) | [رابط](https://www.instagram.com/reel/DhiGU9oOgz6/) | blocked |
 | 2026-12-29 14:10 | d13-2-fact-the-moon | Many Living Things Keep Time by the Moon | [رابط](https://youtu.be/3rUZhhaMWr4) | [رابط](https://www.instagram.com/reel/DhiQoBfTAJ9/) | [رابط](https://www.facebook.com/reel/1519316666818730/) |
 | 2026-12-29 15:40 | 064-dolphin-names | Dolphins Have Names | [رابط](https://youtu.be/wORlfAKx7dU) | [رابط](https://www.instagram.com/reel/Dhia7sWCvKz/) | [رابط](https://www.facebook.com/reel/1473478558297306/) |
+| 2026-12-30 00:40 | 065-rats-laugh | Rats Laugh When You Tickle Them | [رابط](https://youtu.be/WTgCQqe5LsU) | failed | [رابط](https://www.facebook.com/reel/1204808198941238/) |

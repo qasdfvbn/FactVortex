@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-29T23:57Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-30T00:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **105**; Short slots without a script: **17**
+- Short scripts in stock: **104**; Short slots without a script: **18**
 - Documentary scripts in stock: **7**; documentary slots without a script: **8**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 22 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
-| short | Missing | 17 |
-| short | Ready to Publish | 105 |
+| short | Missing | 18 |
+| short | Ready to Publish | 104 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 105 | 105 | 105 | 105 | 0 | 0 | 17 | 17 |
+| short | 104 | 104 | 104 | 104 | 0 | 0 | 18 | 18 |
 | creative | 28 | 28 | 28 | 28 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
 | doc-short | 22 | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
@@ -31,7 +31,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 31
+- Wildlife and Animals: 30
 - Strange Science Facts: 23
 - Space and Astronomy: 23
 - Human Body: 17
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 30 Dec | 03:40 | 00:40 | Short | Rats Laugh When You Tickle Them | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 05:40 | 02:40 | Short | One of the Largest Living Things Is a Forest | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 07:40 | 04:40 | Creative Short | You Can See Light That Left 2.5 Million Years Ago | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -242,3 +241,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 28 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 28 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 28 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Fri 29 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

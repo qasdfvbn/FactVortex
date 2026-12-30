@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-29T23:57Z",
+ "generated": "2026-12-30T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-30T00:40:00Z",
-   "kind": "short",
-   "id": "065-rats-laugh",
-   "title": "Rats Laugh When You Tickle Them",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-30T02:40:00Z",
    "kind": "short",
@@ -1903,19 +1893,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-29T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 105,
-    "video produced": 105,
-    "passed review": 105,
-    "scheduled": 105,
+    "script ready": 104,
+    "video produced": 104,
+    "passed review": 104,
+    "scheduled": 104,
     "published": 0,
     "planned only": 0,
-    "missing": 17,
-    "to prepare": 17
+    "missing": 18,
+    "to prepare": 18
    },
    "creative": {
     "script ready": 28,
@@ -1959,18 +1958,18 @@
    "doc-short: Ready to Publish": 22,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 17,
-   "short: Ready to Publish": 105
+   "short: Missing": 18,
+   "short: Ready to Publish": 104
   },
-  "short_scripts_in_stock": 105,
+  "short_scripts_in_stock": 104,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 17,
+  "short_scripts_needed": 18,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 31,
    "Strange Science Facts": 23,
    "Space and Astronomy": 23,
+   "Wildlife and Animals": 30,
    "Human Body": 17,
    "Ocean and Deep Sea": 17,
    "Extreme Nature": 17,
