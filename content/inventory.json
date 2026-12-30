@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-30T08:12Z",
+ "generated": "2026-12-30T12:01Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-30T08:10:00Z",
-   "kind": "doc-short",
-   "id": "d13-3-teaser-the-moon",
-   "title": "The Moon | Documentary Teaser",
-   "category": "Space and Astronomy",
-   "status": "Published",
-   "doc": "13-the-moon",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-30T12:40:00Z",
    "kind": "creative",
@@ -1933,25 +1922,24 @@
     "to prepare": 8
    },
    "doc-short": {
-    "script ready": 22,
-    "video produced": 22,
-    "passed review": 22,
-    "scheduled": 22,
-    "published": 1,
+    "script ready": 21,
+    "video produced": 21,
+    "passed review": 21,
+    "scheduled": 21,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 22,
    "creative": 27,
    "short": 123,
-   "documentary": 15
+   "documentary": 15,
+   "doc-short": 21
   },
   "status": {
    "creative: Ready to Publish": 27,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 21,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
@@ -1964,8 +1952,8 @@
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 22,
    "Strange Science Facts": 22,
+   "Space and Astronomy": 21,
    "Wildlife and Animals": 30,
    "Human Body": 17,
    "Ocean and Deep Sea": 16,
@@ -2007,9 +1995,9 @@
   }
  },
  "resources": {
-  "shorts": 172,
+  "shorts": 171,
   "documentaries": 15,
-  "runner_hours": 67.6,
+  "runner_hours": 67.4,
   "artifact_gb": 11.2,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
