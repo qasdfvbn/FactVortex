@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-30T00:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-30T02:40Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **104**; Short slots without a script: **18**
+- Short scripts in stock: **102**; Short slots without a script: **20**
 - Documentary scripts in stock: **7**; documentary slots without a script: **8**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 22 |
 | documentary | Missing | 8 |
 | documentary | Ready to Publish | 7 |
-| short | Missing | 18 |
-| short | Ready to Publish | 104 |
+| short | Missing | 20 |
+| short | Ready to Publish | 102 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 104 | 104 | 104 | 104 | 0 | 0 | 18 | 18 |
+| short | 102 | 102 | 102 | 102 | 0 | 0 | 20 | 20 |
 | creative | 28 | 28 | 28 | 28 | 0 | 0 | 0 | 0 |
 | documentary | 7 | 7 | 7 | 7 | 0 | 0 | 8 | 8 |
 | doc-short | 22 | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
@@ -32,11 +32,11 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 30
-- Strange Science Facts: 23
 - Space and Astronomy: 23
+- Strange Science Facts: 22
 - Human Body: 17
-- Ocean and Deep Sea: 17
 - Extreme Nature: 17
+- Ocean and Deep Sea: 16
 - Dinosaurs: 13
 - Scientific Mysteries: 7
 - Extraordinary Scientific Discoveries: 7
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Wed 30 Dec | 05:40 | 02:40 | Short | One of the Largest Living Things Is a Forest | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 07:40 | 04:40 | Creative Short | You Can See Light That Left 2.5 Million Years Ago | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 11:10 | 08:10 | Doc Short | The Moon – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 30 Dec | 15:40 | 12:40 | Creative Short | Raindrops Aren't Shaped Like Tears | Ready to Publish | YouTube, Instagram, Facebook |
@@ -138,90 +137,90 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 10 Jan | 15:40 | 12:40 | Creative Short | A Greenland Glacier Once Moved 46 Metres a Day | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 10 Jan | 17:10 | 14:10 | Doc Short | Until 1995, Nobody Knew for Sure Whether Other Stars Had Planets Like Ours (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 10 Jan | 18:40 | 15:40 | Short | The Crushing Pressure at the Bottom of the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 03:40 | 00:40 | Short | The Largest Structure Built by Living Things | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 05:40 | 02:40 | Short | Saturn's Rings Are Thinner Than a Building | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 03:40 | 00:40 | Short | Saturn's Rings Are Thinner Than a Building | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 05:40 | 02:40 | Short | Astronauts See 16 Sunrises Every Day | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 11 Jan | 07:40 | 04:40 | Creative Short | The Sun Takes About 230 Million Years to Circle the Galaxy | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 11 Jan | 11:10 | 08:10 | Doc Short | Eureka – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 11 Jan | 15:40 | 12:40 | Creative Short | Concorde Flew at About Twice the Speed of Sound | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 11 Jan | 18:40 | 15:40 | Short | Astronauts See 16 Sunrises Every Day | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 11 Jan | 18:40 | 15:40 | Short | Your Body Makes Millions of Blood Cells Every Second | Ready to Publish | YouTube, Instagram, Facebook |
 | Mon 11 Jan | 23:10 | 20:10 | **Documentary** | Rainforest: Inside the Wildest Places on Earth | Ready to Publish | YouTube |
-| Tue 12 Jan | 03:40 | 00:40 | Short | Your Body Makes Millions of Blood Cells Every Second | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 05:40 | 02:40 | Short | The Hottest Place Ever Measured on Earth | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 03:40 | 00:40 | Short | The Hottest Place Ever Measured on Earth | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 05:40 | 02:40 | Short | Scientists Still Don't Know Why We Yawn | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 07:40 | 04:40 | Creative Short | Most of Your Brain Cells Are in the Small Part at the Back | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 08:55 | 05:55 | Doc Short | The Harpy Eagle Snatches Monkeys and Sloths Straight From the Branches (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 15:40 | 12:40 | Creative Short | On Mercury, One Day Lasts 2 Years | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 12 Jan | 17:10 | 14:10 | Doc Short | A Rainforest Is Built in Layers (fact) | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 12 Jan | 18:40 | 15:40 | Short | Scientists Still Don't Know Why We Yawn | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 03:40 | 00:40 | Short | The Accident That Saved Millions of Lives | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 05:40 | 02:40 | Short | Honeybees Air-Condition Their Hive | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 07:40 | 04:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 12 Jan | 18:40 | 15:40 | Short | The Accident That Saved Millions of Lives | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 03:40 | 00:40 | Short | Honeybees Air-Condition Their Hive | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 05:40 | 02:40 | Short | T. rex Lived Closer to Us Than to Stegosaurus | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 07:40 | 04:40 | Short | One of the Biggest Animals Ever to Walk the Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 11:10 | 08:10 | Doc Short | Rainforest – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 15:40 | 12:40 | Short | One of the Biggest Animals Ever to Walk the Earth | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 13 Jan | 18:40 | 15:40 | Short | Velociraptor Was the Size of a Turkey | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 15:40 | 12:40 | Short | Velociraptor Was the Size of a Turkey | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 13 Jan | 18:40 | 15:40 | Short | T. Rex Arms Were Tiny but Strong | Ready to Publish | YouTube, Instagram, Facebook |
 | Wed 13 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
-| Thu 14 Jan | 03:40 | 00:40 | Short | T. Rex Arms Were Tiny but Strong | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 14 Jan | 05:40 | 02:40 | Short | Dinosaurs Lived in Antarctica | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 14 Jan | 07:40 | 04:40 | Short | This Dinosaur Fossil Still Has Its Skin and Last Meal | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 14 Jan | 15:40 | 12:40 | Short | A Flying Reptile as Tall as a Giraffe | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 14 Jan | 18:40 | 15:40 | Short | Dinosaurs Got Cancer Too | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 15 Jan | 03:40 | 00:40 | Short | Some Dinosaurs Swallowed Stones | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 15 Jan | 05:40 | 02:40 | Short | This Jellyfish Has 24 Eyes | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 15 Jan | 07:40 | 04:40 | Short | Fish That Glide Through the Air | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 15 Jan | 15:40 | 12:40 | Short | In Seahorses, the Fathers Give Birth | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 15 Jan | 18:40 | 15:40 | Short | We Have Better Maps of Mars Than Our Ocean Floor | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 03:40 | 00:40 | Short | Dinosaurs Lived in Antarctica | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 05:40 | 02:40 | Short | This Dinosaur Fossil Still Has Its Skin and Last Meal | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 07:40 | 04:40 | Short | A Flying Reptile as Tall as a Giraffe | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 15:40 | 12:40 | Short | Dinosaurs Got Cancer Too | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 14 Jan | 18:40 | 15:40 | Short | Some Dinosaurs Swallowed Stones | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 03:40 | 00:40 | Short | This Jellyfish Has 24 Eyes | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 05:40 | 02:40 | Short | Fish That Glide Through the Air | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 07:40 | 04:40 | Short | In Seahorses, the Fathers Give Birth | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 15:40 | 12:40 | Short | We Have Better Maps of Mars Than Our Ocean Floor | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 15 Jan | 18:40 | 15:40 | Short | Sand Temperature Decides If Turtles Are Boys or Girls | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 15 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
-| Sat 16 Jan | 03:40 | 00:40 | Short | Sand Temperature Decides If Turtles Are Boys or Girls | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 16 Jan | 05:40 | 02:40 | Short | This Fish Lays 300 Million Eggs | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 16 Jan | 07:40 | 04:40 | Short | Dolphins Sleep With Half Their Brain | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 16 Jan | 15:40 | 12:40 | Short | A Tiny Pufferfish Builds Giant Patterns in the Sand | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 16 Jan | 18:40 | 15:40 | Short | You Are Taller in the Morning | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 17 Jan | 03:40 | 00:40 | Short | Your Earwax Type Is in Your Genes | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 17 Jan | 05:40 | 02:40 | Short | Why Do We Hiccup? Scientists Still Aren't Sure | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 17 Jan | 07:40 | 04:40 | Short | Why You Can't Tickle Yourself | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 17 Jan | 15:40 | 12:40 | Short | Your Eyes See the World Upside Down | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 17 Jan | 18:40 | 15:40 | Short | The Hardest Thing in Your Body | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 16 Jan | 03:40 | 00:40 | Short | This Fish Lays 300 Million Eggs | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 16 Jan | 05:40 | 02:40 | Short | Dolphins Sleep With Half Their Brain | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 16 Jan | 07:40 | 04:40 | Short | A Tiny Pufferfish Builds Giant Patterns in the Sand | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 16 Jan | 15:40 | 12:40 | Short | You Are Taller in the Morning | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 16 Jan | 18:40 | 15:40 | Short | Your Earwax Type Is in Your Genes | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 17 Jan | 03:40 | 00:40 | Short | Why Do We Hiccup? Scientists Still Aren't Sure | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 17 Jan | 05:40 | 02:40 | Short | Why You Can't Tickle Yourself | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 17 Jan | 07:40 | 04:40 | Short | Your Eyes See the World Upside Down | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 17 Jan | 15:40 | 12:40 | Short | The Hardest Thing in Your Body | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 17 Jan | 18:40 | 15:40 | Short | Newborn Babies Can't Taste Salt | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 17 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
-| Mon 18 Jan | 03:40 | 00:40 | Short | Newborn Babies Can't Taste Salt | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 18 Jan | 05:40 | 02:40 | Short | You Are as Hairy as a Chimpanzee | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 18 Jan | 07:40 | 04:40 | Short | The Place With the Most Lightning on Earth | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 18 Jan | 15:40 | 12:40 | Short | The World's Biggest Waterfall Is Underwater | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 18 Jan | 18:40 | 15:40 | Short | Brinicles: Icicles That Grow Down Into the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 19 Jan | 03:40 | 00:40 | Short | Sailors' Walls of Water Turned Out to Be Real | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 19 Jan | 05:40 | 02:40 | Short | Fields of Ice Spikes Taller Than People | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 19 Jan | 07:40 | 04:40 | Short | This River Is Hot Enough to Cook an Animal | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 19 Jan | 15:40 | 12:40 | Short | Everest Isn't the Closest Point to Space | Ready to Publish | YouTube, Instagram, Facebook |
-| Tue 19 Jan | 18:40 | 15:40 | Short | We Still Don't Fully Know Why Cats Purr | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 18 Jan | 03:40 | 00:40 | Short | You Are as Hairy as a Chimpanzee | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 18 Jan | 05:40 | 02:40 | Short | The Place With the Most Lightning on Earth | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 18 Jan | 07:40 | 04:40 | Short | The World's Biggest Waterfall Is Underwater | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 18 Jan | 15:40 | 12:40 | Short | Brinicles: Icicles That Grow Down Into the Ocean | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 18 Jan | 18:40 | 15:40 | Short | Sailors' Walls of Water Turned Out to Be Real | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 03:40 | 00:40 | Short | Fields of Ice Spikes Taller Than People | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 05:40 | 02:40 | Short | This River Is Hot Enough to Cook an Animal | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 07:40 | 04:40 | Short | Everest Isn't the Closest Point to Space | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 15:40 | 12:40 | Short | We Still Don't Fully Know Why Cats Purr | Ready to Publish | YouTube, Instagram, Facebook |
+| Tue 19 Jan | 18:40 | 15:40 | Short | Mysterious Flashes From Deep Space | Ready to Publish | YouTube, Instagram, Facebook |
 | Tue 19 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
-| Wed 20 Jan | 03:40 | 00:40 | Short | Mysterious Flashes From Deep Space | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 20 Jan | 05:40 | 02:40 | Short | Why Fingers Wrinkle in Water | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 20 Jan | 07:40 | 04:40 | Short | The Tully Monster: An Animal Scientists Still Argue About | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 20 Jan | 15:40 | 12:40 | Short | Placebos Can Work Even When You Know | Ready to Publish | YouTube, Instagram, Facebook |
-| Wed 20 Jan | 18:40 | 15:40 | Short | The Sun's Atmosphere Is Hotter Than Its Surface | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 21 Jan | 03:40 | 00:40 | Short | The Microwave Oven Was Invented by Accident | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 21 Jan | 05:40 | 02:40 | Short | Velcro Was Inspired by a Dog Walk | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 21 Jan | 07:40 | 04:40 | Short | A Fish Thought Extinct for 66 Million Years | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 21 Jan | 15:40 | 12:40 | Short | A Nobel Prize Discovery Made With Sticky Tape | Ready to Publish | YouTube, Instagram, Facebook |
-| Thu 21 Jan | 18:40 | 15:40 | Short | Super Glue Was a Failed Invention | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 03:40 | 00:40 | Short | Why Fingers Wrinkle in Water | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 05:40 | 02:40 | Short | The Tully Monster: An Animal Scientists Still Argue About | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 07:40 | 04:40 | Short | Placebos Can Work Even When You Know | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 15:40 | 12:40 | Short | The Sun's Atmosphere Is Hotter Than Its Surface | Ready to Publish | YouTube, Instagram, Facebook |
+| Wed 20 Jan | 18:40 | 15:40 | Short | The Microwave Oven Was Invented by Accident | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 03:40 | 00:40 | Short | Velcro Was Inspired by a Dog Walk | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 05:40 | 02:40 | Short | A Fish Thought Extinct for 66 Million Years | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 07:40 | 04:40 | Short | A Nobel Prize Discovery Made With Sticky Tape | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 15:40 | 12:40 | Short | Super Glue Was a Failed Invention | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 21 Jan | 18:40 | 15:40 | Short | Your Non-Stick Pan Began as a Failed Experiment | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 21 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
-| Fri 22 Jan | 03:40 | 00:40 | Short | Your Non-Stick Pan Began as a Failed Experiment | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 22 Jan | 05:40 | 02:40 | Short | Kangaroo Rats Can Live Without Drinking Water | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 22 Jan | 07:40 | 04:40 | Short | The Fish That Survives Years Without Water | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 22 Jan | 15:40 | 12:40 | Short | When a Shark Bites a Hagfish, Its Mouth Fills With Slime | Ready to Publish | YouTube, Instagram, Facebook |
-| Fri 22 Jan | 18:40 | 15:40 | Short | When an Opossum Plays Dead, It Isn't Choosing To | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 23 Jan | 03:40 | 00:40 | Short | The Lizard That Squirts Blood From Its Eyes | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 23 Jan | 05:40 | 02:40 | Short | The Beetle That Fires Boiling Spray | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 23 Jan | 07:40 | 04:40 | Short | The Animal That Throws Out Its Insides | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 23 Jan | 15:40 | 12:40 | Short | A Star So Big It Would Swallow Mars | Ready to Publish | YouTube, Instagram, Facebook |
-| Sat 23 Jan | 18:40 | 15:40 | Short | Our Galaxy Is on a Collision Course | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 03:40 | 00:40 | Short | Kangaroo Rats Can Live Without Drinking Water | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 05:40 | 02:40 | Short | The Fish That Survives Years Without Water | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 07:40 | 04:40 | Short | When a Shark Bites a Hagfish, Its Mouth Fills With Slime | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 15:40 | 12:40 | Short | When an Opossum Plays Dead, It Isn't Choosing To | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 22 Jan | 18:40 | 15:40 | Short | The Lizard That Squirts Blood From Its Eyes | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 03:40 | 00:40 | Short | The Beetle That Fires Boiling Spray | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 05:40 | 02:40 | Short | The Animal That Throws Out Its Insides | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 07:40 | 04:40 | Short | A Star So Big It Would Swallow Mars | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 15:40 | 12:40 | Short | Our Galaxy Is on a Collision Course | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 23 Jan | 18:40 | 15:40 | Short | Astronauts Say Space Smells Like Steak | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 23 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
-| Sun 24 Jan | 03:40 | 00:40 | Short | Astronauts Say Space Smells Like Steak | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 24 Jan | 05:40 | 02:40 | Short | A Comet's Tail Always Points Away From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 24 Jan | 07:40 | 04:40 | Short | The Sun Loses 4 Million Tonnes Every Second | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 24 Jan | 15:40 | 12:40 | Short | The Most Expensive Object Ever Built | Ready to Publish | YouTube, Instagram, Facebook |
-| Sun 24 Jan | 18:40 | 15:40 | Short | Wombats Make Cube-Shaped Poop | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 25 Jan | 03:40 | 00:40 | Short | The Deepest Hole Humans Ever Dug | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 25 Jan | 05:40 | 02:40 | Short | The Greenland Shark Can Live for Centuries | Ready to Publish | YouTube, Instagram, Facebook |
-| Mon 25 Jan | 07:40 | 04:40 | Short | Naked Mole-Rats Survive 18 Minutes With Zero Oxygen | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 03:40 | 00:40 | Short | A Comet's Tail Always Points Away From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 05:40 | 02:40 | Short | The Sun Loses 4 Million Tonnes Every Second | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 07:40 | 04:40 | Short | The Most Expensive Object Ever Built | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 15:40 | 12:40 | Short | Wombats Make Cube-Shaped Poop | Ready to Publish | YouTube, Instagram, Facebook |
+| Sun 24 Jan | 18:40 | 15:40 | Short | The Deepest Hole Humans Ever Dug | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 25 Jan | 03:40 | 00:40 | Short | The Greenland Shark Can Live for Centuries | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 25 Jan | 05:40 | 02:40 | Short | Naked Mole-Rats Survive 18 Minutes With Zero Oxygen | Ready to Publish | YouTube, Instagram, Facebook |
+| Mon 25 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 25 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 25 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 25 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
@@ -242,3 +241,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Thu 28 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Thu 28 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 29 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Fri 29 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
