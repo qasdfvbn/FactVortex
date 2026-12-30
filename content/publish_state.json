@@ -4243,6 +4243,40 @@
    },
    "sha256": "900727268a9f12b9fabc21f00aa602c14eee482d1106f6b4bb2f0b6dd6f83632",
    "title": "The Moon | Documentary Teaser"
+  },
+  "c034-raindrop-shape": {
+   "created": "2026-12-30T12:40:06Z",
+   "id": "c034-raindrop-shape",
+   "media": "c034-raindrop-shape.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Raindrops Aren't Shaped Like Tears\n\nUSGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for drizzle-size drops and about 9 m/s for the largest raindrops.\n\nHad you heard this before? Which weather fact should we cover next?\n\n#Weather #Physics #Rain",
+     "last_attempt": "2026-12-30T12:40:40Z",
+     "post_id": "2269829817277991",
+     "status": "published",
+     "updated": "2026-12-30T12:41:17Z",
+     "url": "https://www.facebook.com/reel/2269829817277991/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Raindrops Aren't Shaped Like Tears 🤯\n\nUSGS Water Science School: small raindrops (under about 1 mm) are spherical; larger drops are flattened like a hamburger bun by air resistance, and drops larger than about 4.5 mm break apart. Gunn and Kinzer (1949) measured terminal speeds of about 2 m/s for…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Weather #Physics #Rain #ScienceExplained #ScienceFacts #DidYouKnow",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-30T12:40:07Z",
+     "status": "failed",
+     "updated": "2026-12-30T12:40:39Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-30T12:40:06Z",
+     "post_id": "KUquU0eEElg",
+     "status": "published",
+     "updated": "2026-12-30T12:40:06Z",
+     "url": "https://youtu.be/KUquU0eEElg"
+    }
+   },
+   "sha256": "e79dd8b807cba1d3ff90f4325f4eb85229de46863d20b28c684d22e5cfdf34a7",
+   "title": "Raindrops Aren't Shaped Like Tears"
   }
  }
 }

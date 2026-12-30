@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-30T12:01Z",
+ "generated": "2026-12-30T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-30T12:40:00Z",
-   "kind": "creative",
-   "id": "c034-raindrop-shape",
-   "title": "Raindrops Aren't Shaped Like Tears",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "style": "radar",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-30T15:40:00Z",
    "kind": "short",
@@ -1887,6 +1876,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-29T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1898,14 +1896,14 @@
     "scheduled": 102,
     "published": 0,
     "planned only": 0,
-    "missing": 21,
-    "to prepare": 21
+    "missing": 22,
+    "to prepare": 22
    },
    "creative": {
-    "script ready": 27,
-    "video produced": 27,
-    "passed review": 27,
-    "scheduled": 27,
+    "script ready": 26,
+    "video produced": 26,
+    "passed review": 26,
+    "scheduled": 26,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1933,30 +1931,30 @@
    }
   },
   "slots": {
-   "creative": 27,
-   "short": 123,
+   "short": 124,
    "documentary": 15,
+   "creative": 26,
    "doc-short": 21
   },
   "status": {
-   "creative: Ready to Publish": 27,
+   "creative: Ready to Publish": 26,
    "doc-short: Ready to Publish": 21,
    "documentary: Missing": 8,
    "documentary: Ready to Publish": 7,
-   "short: Missing": 21,
+   "short: Missing": 22,
    "short: Ready to Publish": 102
   },
   "short_scripts_in_stock": 102,
   "documentary_scripts_in_stock": 7,
-  "short_scripts_needed": 21,
+  "short_scripts_needed": 22,
   "documentary_scripts_needed": 8,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 22,
    "Space and Astronomy": 21,
    "Wildlife and Animals": 30,
    "Human Body": 17,
    "Ocean and Deep Sea": 16,
+   "Strange Science Facts": 21,
    "Extreme Nature": 17,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7,
