@@ -2216,6 +2216,40 @@
    },
    "title": "Frozen Kingdom: How Animals Survive the Arctic"
   },
+  "070-glass-myth": {
+   "created": "2026-12-31T15:40:07Z",
+   "id": "070-glass-myth",
+   "media": "070-glass-myth.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Old Windows Don't Prove Glass Is Liquid\n\nMedieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nHad you heard this before? Which glass fact should we cover next?\n\n#Glass #Myths #Physics\n\nPhotos via Pixabay: caelan (Pixabay Content License); NickyPe (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); AttilaPergel (Pixabay Content License); zillurrahman1 (Pixabay Content License); Oleh_1977 (Pixabay Content License); TungArt7 (Pixabay Content License); tarlamu (Pixabay Content License)",
+     "last_attempt": "2026-12-31T15:40:44Z",
+     "post_id": "4342364672721710",
+     "status": "published",
+     "updated": "2026-12-31T15:41:15Z",
+     "url": "https://www.facebook.com/reel/4342364672721710/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Old Windows Don't Prove Glass Is Liquid 🤯\n\nMedieval windows are uneven because of how the glass was made, not because glass flows; at room temperature its flow is immeasurably slow.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Glass #Myths #Physics #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: caelan (Pixabay Content License); NickyPe (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); AttilaPergel (Pixabay Content License); zillurrahman1 (Pixabay Content License); Oleh_1977 (Pixabay Content License); TungArt7 (Pixabay Content License); tarlamu (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-31T15:40:09Z",
+     "status": "failed",
+     "updated": "2026-12-31T15:40:43Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-31T15:40:07Z",
+     "post_id": "L5-WEfJX678",
+     "status": "published",
+     "updated": "2026-12-31T15:40:07Z",
+     "url": "https://youtu.be/L5-WEfJX678"
+    }
+   },
+   "sha256": "177369c3f86218ce4fcb13e32d5484c4ff19e5ffff85321ed8c8bdc05bdfddd1",
+   "title": "Old Windows Don't Prove Glass Is Liquid"
+  },
   "08-volcanoes-earth-on-fire": {
    "created": "2026-12-20T16:12:14Z",
    "id": "08-volcanoes-earth-on-fire",

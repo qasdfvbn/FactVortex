@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-31T12:42Z",
+ "generated": "2026-12-31T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T15:40:00Z",
-   "kind": "short",
-   "id": "070-glass-myth",
-   "title": "Old Windows Don't Prove Glass Is Liquid",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-31T18:10:00Z",
    "kind": "doc-short",
@@ -1865,19 +1855,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-30T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 99,
-    "video produced": 99,
-    "passed review": 99,
-    "scheduled": 99,
+    "script ready": 98,
+    "video produced": 98,
+    "passed review": 98,
+    "scheduled": 98,
     "published": 0,
     "planned only": 0,
-    "missing": 27,
-    "to prepare": 27
+    "missing": 28,
+    "to prepare": 28
    },
    "creative": {
     "script ready": 24,
@@ -1911,8 +1910,8 @@
    }
   },
   "slots": {
-   "short": 126,
    "doc-short": 20,
+   "short": 126,
    "creative": 24,
    "documentary": 15
   },
@@ -1921,18 +1920,18 @@
    "doc-short: Ready to Publish": 20,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 27,
-   "short: Ready to Publish": 99
+   "short: Missing": 28,
+   "short: Ready to Publish": 98
   },
-  "short_scripts_in_stock": 99,
+  "short_scripts_in_stock": 98,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 27,
+  "short_scripts_needed": 28,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 21,
    "Wildlife and Animals": 27,
    "Extreme Nature": 17,
+   "Strange Science Facts": 20,
    "Dinosaurs": 13,
    "Human Body": 16,
    "Space and Astronomy": 19,

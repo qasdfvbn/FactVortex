@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-31T12:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-31T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 99 | 99 | 99 | 99 | 0 | 0 | 27 |
+| شورت | 98 | 98 | 98 | 98 | 0 | 0 | 28 |
 | شورت إبداعي | 24 | 24 | 24 | 24 | 0 | 0 | 0 |
 | وثائقي | 6 | 6 | 6 | 6 | 0 | 0 | 9 |
 | مقتطف وثائقي | 20 | 20 | 20 | 20 | 0 | 0 | 0 |
-| **المجموع** | 149 | 149 | 149 | 149 | 0 | 0 | 36 |
+| **المجموع** | 148 | 148 | 148 | 148 | 0 | 0 | 37 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 31/12 18:40 | 31/12 15:40 | شورت | 070-glass-myth | Old Windows Don't Prove Glass Is Liquid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/070-glass-myth.tar (sha256 5fa6f7faff) | — |
 | الخميس 31/12 21:10 | 31/12 18:10 | مقتطف وثائقي | d12-2-fact-great-migrations | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-2-fact-great-migrations.tar (sha256 ef72f33f35) | — |
 | الجمعة 01/01 03:40 | 01/01 00:40 | شورت | 071-bats-flight | The Only Mammals That Truly Fly | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/071-bats-flight.tar (sha256 8cab75ae7c) | — |
 | الجمعة 01/01 05:40 | 01/01 02:40 | شورت | 072-starfish-no-blood | Starfish Have No Blood | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/072-starfish-no-blood.tar (sha256 d02ce45ffa) | — |
@@ -212,6 +211,7 @@
 | السبت 30/01 05:40 | 30/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 30/01 07:40 | 30/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 30/01 15:40 | 30/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| السبت 30/01 18:40 | 30/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -345,3 +345,4 @@
 | 2026-12-31 04:40 | c035-insect-species | Most Insect Species Have Never Been Named | [رابط](https://youtu.be/2DzX4cZE5RY) | failed | [رابط](https://www.facebook.com/reel/1716781973522341/) |
 | 2026-12-31 06:10 | d12-1-moment-great-migrations | Wildebeest Are Chasing Fresh Grass | [رابط](https://youtu.be/mCdcUiM7CGs) | [رابط](https://www.instagram.com/reel/DhmjSjYI_rz/) | [رابط](https://www.facebook.com/reel/1520730316686855/) |
 | 2026-12-31 12:40 | c036-mantis-shrimp-colour | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | [رابط](https://youtu.be/GQnfkAs3DhY) | failed | [رابط](https://www.facebook.com/reel/2151925425754069/) |
+| 2026-12-31 15:40 | 070-glass-myth | Old Windows Don't Prove Glass Is Liquid | [رابط](https://youtu.be/L5-WEfJX678) | failed | [رابط](https://www.facebook.com/reel/4342364672721710/) |

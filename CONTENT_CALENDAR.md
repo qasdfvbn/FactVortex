@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-31T12:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-31T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **99**; Short slots without a script: **27**
+- Short scripts in stock: **98**; Short slots without a script: **28**
 - Documentary scripts in stock: **6**; documentary slots without a script: **9**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 20 |
 | documentary | Missing | 9 |
 | documentary | Ready to Publish | 6 |
-| short | Missing | 27 |
-| short | Ready to Publish | 99 |
+| short | Missing | 28 |
+| short | Ready to Publish | 98 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 99 | 99 | 99 | 99 | 0 | 0 | 27 | 27 |
+| short | 98 | 98 | 98 | 98 | 0 | 0 | 28 | 28 |
 | creative | 24 | 24 | 24 | 24 | 0 | 0 | 0 | 0 |
 | documentary | 6 | 6 | 6 | 6 | 0 | 0 | 9 | 9 |
 | doc-short | 20 | 20 | 20 | 20 | 0 | 0 | 0 | 0 |
@@ -32,7 +32,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 27
-- Strange Science Facts: 21
+- Strange Science Facts: 20
 - Space and Astronomy: 19
 - Extreme Nature: 17
 - Human Body: 16
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 31 Dec | 18:40 | 15:40 | Short | Old Windows Don't Prove Glass Is Liquid | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 21:10 | 18:10 | Doc Short | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 03:40 | 00:40 | Short | The Only Mammals That Truly Fly | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 05:40 | 02:40 | Short | Starfish Have No Blood | Ready to Publish | YouTube, Instagram, Facebook |
@@ -240,3 +239,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 30 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sat 30 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sat 30 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Sat 30 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
