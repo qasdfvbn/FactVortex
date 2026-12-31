@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-31T00:42Z",
+ "generated": "2026-12-31T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T02:40:00Z",
-   "kind": "short",
-   "id": "069-half-microbe",
-   "title": "You're About Half Microbe",
-   "category": "Human Body",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-31T04:40:00Z",
    "kind": "creative",
@@ -1881,19 +1871,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-30T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 100,
-    "video produced": 100,
-    "passed review": 100,
-    "scheduled": 100,
+    "script ready": 99,
+    "video produced": 99,
+    "passed review": 99,
+    "scheduled": 99,
     "published": 0,
     "planned only": 0,
-    "missing": 24,
-    "to prepare": 24
+    "missing": 25,
+    "to prepare": 25
    },
    "creative": {
     "script ready": 26,
@@ -1927,9 +1926,9 @@
    }
   },
   "slots": {
-   "short": 124,
    "creative": 26,
    "doc-short": 21,
+   "short": 124,
    "documentary": 15
   },
   "status": {
@@ -1937,21 +1936,21 @@
    "doc-short: Ready to Publish": 21,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 24,
-   "short: Ready to Publish": 100
+   "short: Missing": 25,
+   "short: Ready to Publish": 99
   },
-  "short_scripts_in_stock": 100,
+  "short_scripts_in_stock": 99,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 24,
+  "short_scripts_needed": 25,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 17,
    "Wildlife and Animals": 29,
    "Ocean and Deep Sea": 16,
    "Strange Science Facts": 21,
    "Extreme Nature": 17,
    "Dinosaurs": 13,
+   "Human Body": 16,
    "Space and Astronomy": 19,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,

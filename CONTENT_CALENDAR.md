@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-31T00:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-31T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **100**; Short slots without a script: **24**
+- Short scripts in stock: **99**; Short slots without a script: **25**
 - Documentary scripts in stock: **6**; documentary slots without a script: **9**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 21 |
 | documentary | Missing | 9 |
 | documentary | Ready to Publish | 6 |
-| short | Missing | 24 |
-| short | Ready to Publish | 100 |
+| short | Missing | 25 |
+| short | Ready to Publish | 99 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 100 | 100 | 100 | 100 | 0 | 0 | 24 | 24 |
+| short | 99 | 99 | 99 | 99 | 0 | 0 | 25 | 25 |
 | creative | 26 | 26 | 26 | 26 | 0 | 0 | 0 | 0 |
 | documentary | 6 | 6 | 6 | 6 | 0 | 0 | 9 | 9 |
 | doc-short | 21 | 21 | 21 | 21 | 0 | 0 | 0 | 0 |
@@ -34,9 +34,9 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 29
 - Strange Science Facts: 21
 - Space and Astronomy: 19
-- Human Body: 17
 - Extreme Nature: 17
 - Ocean and Deep Sea: 16
+- Human Body: 16
 - Dinosaurs: 13
 - Scientific Mysteries: 7
 - Extraordinary Scientific Discoveries: 7
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 31 Dec | 05:40 | 02:40 | Short | You're About Half Microbe | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 07:40 | 04:40 | Creative Short | Most Insect Species Have Never Been Named | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 09:10 | 06:10 | Doc Short | Wildebeest Are Chasing Fresh Grass (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 15:40 | 12:40 | Creative Short | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | Ready to Publish | YouTube, Instagram, Facebook |
@@ -241,3 +240,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Fri 29 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Fri 29 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Sat 30 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Sat 30 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
