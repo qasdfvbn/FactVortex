@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-31T11:27Z",
+ "generated": "2026-12-31T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T12:40:00Z",
-   "kind": "creative",
-   "id": "c036-mantis-shrimp-colour",
-   "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours",
-   "category": "Ocean and Deep Sea",
-   "status": "Ready to Publish",
-   "style": "chalkboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-31T15:40:00Z",
    "kind": "short",
@@ -1867,6 +1856,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-30T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1878,14 +1876,14 @@
     "scheduled": 99,
     "published": 0,
     "planned only": 0,
-    "missing": 26,
-    "to prepare": 26
+    "missing": 27,
+    "to prepare": 27
    },
    "creative": {
-    "script ready": 25,
-    "video produced": 25,
-    "passed review": 25,
-    "scheduled": 25,
+    "script ready": 24,
+    "video produced": 24,
+    "passed review": 24,
+    "scheduled": 24,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1913,32 +1911,32 @@
    }
   },
   "slots": {
-   "creative": 25,
-   "short": 125,
+   "short": 126,
    "doc-short": 20,
+   "creative": 24,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 25,
+   "creative: Ready to Publish": 24,
    "doc-short: Ready to Publish": 20,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 26,
+   "short: Missing": 27,
    "short: Ready to Publish": 99
   },
   "short_scripts_in_stock": 99,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 26,
+  "short_scripts_needed": 27,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Ocean and Deep Sea": 16,
    "Strange Science Facts": 21,
    "Wildlife and Animals": 27,
    "Extreme Nature": 17,
    "Dinosaurs": 13,
    "Human Body": 16,
    "Space and Astronomy": 19,
+   "Ocean and Deep Sea": 15,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,
    "Animal Survival": 7

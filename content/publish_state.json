@@ -3555,6 +3555,40 @@
    "sha256": "34fb23919d80bae982c7d0568e1808dfa6d90bb2d86b9fab55e8726ab3602e74",
    "title": "Most Insect Species Have Never Been Named"
   },
+  "c036-mantis-shrimp-colour": {
+   "created": "2026-12-31T12:40:04Z",
+   "id": "c036-mantis-shrimp-colour",
+   "media": "c036-mantis-shrimp-colour.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours\n\nThoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed a fast recognition-style colour vision.\n\nHad you heard this before? Which marine life fact should we cover next?\n\n#MarineLife #Ocean #AnimalFacts",
+     "last_attempt": "2026-12-31T12:40:37Z",
+     "post_id": "2151925425754069",
+     "status": "published",
+     "updated": "2026-12-31T12:41:05Z",
+     "url": "https://www.facebook.com/reel/2151925425754069/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours 🤯\n\nThoen et al. (2014, Science) found mantis shrimps, with 12 photoreceptor types for colour (humans have 3 cone types; many birds 4, including ultraviolet), could not discriminate wavelengths 12 to 25 nm apart, while humans discriminate 1 to 4 nm; they proposed…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#MarineLife #Ocean #AnimalFacts #Research #ScienceExplained #ScienceFacts",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-31T12:40:05Z",
+     "status": "failed",
+     "updated": "2026-12-31T12:40:36Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-31T12:40:04Z",
+     "post_id": "GQnfkAs3DhY",
+     "status": "published",
+     "updated": "2026-12-31T12:40:04Z",
+     "url": "https://youtu.be/GQnfkAs3DhY"
+    }
+   },
+   "sha256": "c490aedfe7f4f21431825fd3a5f567443bf1206426e758bce5fbdb64b2c33e18",
+   "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
