@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-31T04:01Z",
+ "generated": "2026-12-31T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T04:40:00Z",
-   "kind": "creative",
-   "id": "c035-insect-species",
-   "title": "Most Insect Species Have Never Been Named",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "style": "scale",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2026-12-31T06:10:00Z",
    "kind": "doc-short",
@@ -1880,6 +1869,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-30T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1891,14 +1889,14 @@
     "scheduled": 99,
     "published": 0,
     "planned only": 0,
-    "missing": 25,
-    "to prepare": 25
+    "missing": 26,
+    "to prepare": 26
    },
    "creative": {
-    "script ready": 26,
-    "video produced": 26,
-    "passed review": 26,
-    "scheduled": 26,
+    "script ready": 25,
+    "video produced": 25,
+    "passed review": 25,
+    "scheduled": 25,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1926,26 +1924,26 @@
    }
   },
   "slots": {
-   "creative": 26,
    "doc-short": 21,
-   "short": 124,
+   "creative": 25,
+   "short": 125,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 26,
+   "creative: Ready to Publish": 25,
    "doc-short: Ready to Publish": 21,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 25,
+   "short: Missing": 26,
    "short: Ready to Publish": 99
   },
   "short_scripts_in_stock": 99,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 25,
+  "short_scripts_needed": 26,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 29,
+   "Wildlife and Animals": 28,
    "Ocean and Deep Sea": 16,
    "Strange Science Facts": 21,
    "Extreme Nature": 17,

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-31T04:01Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-31T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 99 | 99 | 99 | 99 | 0 | 0 | 25 |
-| شورت إبداعي | 26 | 26 | 26 | 26 | 0 | 0 | 0 |
+| شورت | 99 | 99 | 99 | 99 | 0 | 0 | 26 |
+| شورت إبداعي | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
 | وثائقي | 6 | 6 | 6 | 6 | 0 | 0 | 9 |
 | مقتطف وثائقي | 21 | 21 | 21 | 21 | 0 | 0 | 0 |
-| **المجموع** | 152 | 152 | 152 | 152 | 0 | 0 | 34 |
+| **المجموع** | 151 | 151 | 151 | 151 | 0 | 0 | 35 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 31/12 07:40 | 31/12 04:40 | شورت إبداعي | c035-insect-species | Most Insect Species Have Never Been Named | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c035-insect-species.tar (sha256 fce2b013ee) | — |
 | الخميس 31/12 09:10 | 31/12 06:10 | مقتطف وثائقي | d12-1-moment-great-migrations | Wildebeest Are Chasing Fresh Grass | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-1-moment-great-migrations.tar (sha256 4caea1448d) | — |
 | الخميس 31/12 15:40 | 31/12 12:40 | شورت إبداعي | c036-mantis-shrimp-colour | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c036-mantis-shrimp-colour.tar (sha256 cf0f5f2d89) | — |
 | الخميس 31/12 18:40 | 31/12 15:40 | شورت | 070-glass-myth | Old Windows Don't Prove Glass Is Liquid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/070-glass-myth.tar (sha256 5fa6f7faff) | — |
@@ -213,6 +212,7 @@
 | الجمعة 29/01 23:10 | 29/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 30/01 03:40 | 30/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 30/01 05:40 | 30/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| السبت 30/01 07:40 | 30/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -343,3 +343,4 @@
 | 2026-12-30 20:11 | 12-great-migrations | The Great Migrations: Epic Journeys of the Animal Kingdom | [رابط](https://youtu.be/tDYkC8QvK8Q) | pending | pending |
 | 2026-12-31 00:40 | 068-great-red-spot | A Storm Bigger Than Earth | [رابط](https://youtu.be/2rQiGaUv7LY) | failed | [رابط](https://www.facebook.com/reel/1614925993995956/) |
 | 2026-12-31 02:40 | 069-half-microbe | You're About Half Microbe | [رابط](https://youtu.be/ZqP-jvYha2Y) | failed | [رابط](https://www.facebook.com/reel/1894368235142667/) |
+| 2026-12-31 04:40 | c035-insect-species | Most Insect Species Have Never Been Named | [رابط](https://youtu.be/2DzX4cZE5RY) | failed | [رابط](https://www.facebook.com/reel/1716781973522341/) |
