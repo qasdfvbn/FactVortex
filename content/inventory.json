@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-31T07:29Z",
+ "generated": "2026-12-31T11:26Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T06:10:00Z",
-   "kind": "doc-short",
-   "id": "d12-1-moment-great-migrations",
-   "title": "Wildebeest Are Chasing Fresh Grass",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "12-great-migrations",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2026-12-31T12:40:00Z",
    "kind": "creative",
@@ -1913,25 +1902,24 @@
     "to prepare": 9
    },
    "doc-short": {
-    "script ready": 21,
-    "video produced": 21,
-    "passed review": 21,
-    "scheduled": 21,
-    "published": 1,
+    "script ready": 20,
+    "video produced": 20,
+    "passed review": 20,
+    "scheduled": 20,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 21,
    "creative": 25,
    "short": 125,
+   "doc-short": 20,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 25,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 20,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
@@ -1944,9 +1932,9 @@
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 28,
    "Ocean and Deep Sea": 16,
    "Strange Science Facts": 21,
+   "Wildlife and Animals": 27,
    "Extreme Nature": 17,
    "Dinosaurs": 13,
    "Human Body": 16,
@@ -1987,9 +1975,9 @@
   }
  },
  "resources": {
-  "shorts": 171,
+  "shorts": 170,
   "documentaries": 15,
-  "runner_hours": 67.4,
+  "runner_hours": 67.2,
   "artifact_gb": 11.2,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
