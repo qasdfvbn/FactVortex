@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-31T00:01Z",
+ "generated": "2026-12-31T00:12Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T00:10:00Z",
-   "kind": "documentary",
-   "id": "14-dinosaurs-what-fossils-reveal",
-   "title": "Dinosaurs: What the Fossils Really Reveal",
-   "category": "Dinosaurs",
-   "status": "Ready to Publish",
-   "platforms": "YouTube",
-   "minutes": 9.5,
-   "sources": 15
-  },
   {
    "at": "2026-12-31T00:40:00Z",
    "kind": "short",
@@ -153,12 +142,12 @@
   {
    "at": "2027-01-01T20:10:00Z",
    "kind": "documentary",
-   "id": "15-human-body-incredible-machine",
-   "title": "The Human Body: The Incredible Machine Inside You",
-   "category": "Human Body",
+   "id": "14-dinosaurs-what-fossils-reveal",
+   "title": "Dinosaurs: What the Fossils Really Reveal",
+   "category": "Dinosaurs",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
+   "minutes": 9.5,
    "sources": 15
   },
   {
@@ -301,13 +290,13 @@
   {
    "at": "2027-01-04T00:10:00Z",
    "kind": "documentary",
-   "id": "16-strange-science",
-   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
-   "category": "Strange Science Facts",
+   "id": "15-human-body-incredible-machine",
+   "title": "The Human Body: The Incredible Machine Inside You",
+   "category": "Human Body",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.4,
-   "sources": 16
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-04T00:40:00Z",
@@ -449,13 +438,13 @@
   {
    "at": "2027-01-05T20:10:00Z",
    "kind": "documentary",
-   "id": "17-scientific-mysteries",
-   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
-   "category": "Scientific Mysteries",
+   "id": "16-strange-science",
+   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 14
+   "minutes": 9.4,
+   "sources": 16
   },
   {
    "at": "2027-01-06T00:40:00Z",
@@ -597,13 +586,13 @@
   {
    "at": "2027-01-08T00:10:00Z",
    "kind": "documentary",
-   "id": "18-scientific-discoveries",
-   "title": "Eureka: Discoveries That Changed How We See the Universe",
-   "category": "Extraordinary Scientific Discoveries",
+   "id": "17-scientific-mysteries",
+   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
+   "category": "Scientific Mysteries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.2,
-   "sources": 11
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2027-01-08T00:40:00Z",
@@ -745,13 +734,13 @@
   {
    "at": "2027-01-09T20:10:00Z",
    "kind": "documentary",
-   "id": "19-rainforests-wildest-jungles",
-   "title": "Rainforest: Inside the Wildest Places on Earth",
-   "category": "Wildlife and Animals",
+   "id": "18-scientific-discoveries",
+   "title": "Eureka: Discoveries That Changed How We See the Universe",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 15
+   "minutes": 9.2,
+   "sources": 11
   },
   {
    "at": "2027-01-10T00:40:00Z",
@@ -893,11 +882,13 @@
   {
    "at": "2027-01-11T20:10:00Z",
    "kind": "documentary",
-   "id": null,
-   "title": "— documentary script needed —",
-   "category": "",
-   "status": "Missing",
-   "platforms": "YouTube"
+   "id": "19-rainforests-wildest-jungles",
+   "title": "Rainforest: Inside the Wildest Places on Earth",
+   "category": "Wildlife and Animals",
+   "status": "Ready to Publish",
+   "platforms": "YouTube",
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-12T00:40:00Z",
@@ -1922,8 +1913,8 @@
     "scheduled": 6,
     "published": 0,
     "planned only": 0,
-    "missing": 10,
-    "to prepare": 10
+    "missing": 9,
+    "to prepare": 9
    },
    "doc-short": {
     "script ready": 21,
@@ -1937,15 +1928,15 @@
    }
   },
   "slots": {
-   "documentary": 16,
    "short": 124,
    "creative": 26,
-   "doc-short": 21
+   "doc-short": 21,
+   "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 26,
    "doc-short: Ready to Publish": 21,
-   "documentary: Missing": 10,
+   "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
    "short: Missing": 23,
    "short: Ready to Publish": 101
@@ -1953,16 +1944,16 @@
   "short_scripts_in_stock": 101,
   "documentary_scripts_in_stock": 6,
   "short_scripts_needed": 23,
-  "documentary_scripts_needed": 10,
-  "first_gap": "2027-01-11 20:10 UTC",
+  "documentary_scripts_needed": 9,
+  "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Dinosaurs": 13,
    "Space and Astronomy": 20,
    "Human Body": 17,
    "Wildlife and Animals": 29,
    "Ocean and Deep Sea": 16,
    "Strange Science Facts": 21,
    "Extreme Nature": 17,
+   "Dinosaurs": 13,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,
    "Animal Survival": 7
@@ -2000,9 +1991,9 @@
  },
  "resources": {
   "shorts": 171,
-  "documentaries": 16,
-  "runner_hours": 69.2,
-  "artifact_gb": 11.7,
+  "documentaries": 15,
+  "runner_hours": 67.4,
+  "artifact_gb": 11.2,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",
