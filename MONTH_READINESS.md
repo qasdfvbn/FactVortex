@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-31T04:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-31T06:11Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,14 @@
 | شورت | 99 | 99 | 99 | 99 | 0 | 0 | 26 |
 | شورت إبداعي | 25 | 25 | 25 | 25 | 0 | 0 | 0 |
 | وثائقي | 6 | 6 | 6 | 6 | 0 | 0 | 9 |
-| مقتطف وثائقي | 21 | 21 | 21 | 21 | 0 | 0 | 0 |
-| **المجموع** | 151 | 151 | 151 | 151 | 0 | 0 | 35 |
+| مقتطف وثائقي | 21 | 21 | 21 | 21 | 1 | 0 | 0 |
+| **المجموع** | 151 | 151 | 151 | 151 | 1 | 0 | 35 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 31/12 09:10 | 31/12 06:10 | مقتطف وثائقي | d12-1-moment-great-migrations | Wildebeest Are Chasing Fresh Grass | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-1-moment-great-migrations.tar (sha256 4caea1448d) | — |
+| الخميس 31/12 09:10 | 31/12 06:10 | مقتطف وثائقي | d12-1-moment-great-migrations | Wildebeest Are Chasing Fresh Grass | منشور | — | [facebook](https://www.facebook.com/reel/1520730316686855/) [instagram](https://www.instagram.com/reel/DhmjSjYI_rz/) [youtube](https://youtu.be/mCdcUiM7CGs) |
 | الخميس 31/12 15:40 | 31/12 12:40 | شورت إبداعي | c036-mantis-shrimp-colour | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c036-mantis-shrimp-colour.tar (sha256 cf0f5f2d89) | — |
 | الخميس 31/12 18:40 | 31/12 15:40 | شورت | 070-glass-myth | Old Windows Don't Prove Glass Is Liquid | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/070-glass-myth.tar (sha256 5fa6f7faff) | — |
 | الخميس 31/12 21:10 | 31/12 18:10 | مقتطف وثائقي | d12-2-fact-great-migrations | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-2-fact-great-migrations.tar (sha256 ef72f33f35) | — |
@@ -344,3 +344,4 @@
 | 2026-12-31 00:40 | 068-great-red-spot | A Storm Bigger Than Earth | [رابط](https://youtu.be/2rQiGaUv7LY) | failed | [رابط](https://www.facebook.com/reel/1614925993995956/) |
 | 2026-12-31 02:40 | 069-half-microbe | You're About Half Microbe | [رابط](https://youtu.be/ZqP-jvYha2Y) | failed | [رابط](https://www.facebook.com/reel/1894368235142667/) |
 | 2026-12-31 04:40 | c035-insect-species | Most Insect Species Have Never Been Named | [رابط](https://youtu.be/2DzX4cZE5RY) | failed | [رابط](https://www.facebook.com/reel/1716781973522341/) |
+| 2026-12-31 06:10 | d12-1-moment-great-migrations | Wildebeest Are Chasing Fresh Grass | [رابط](https://youtu.be/mCdcUiM7CGs) | [رابط](https://www.instagram.com/reel/DhmjSjYI_rz/) | [رابط](https://www.facebook.com/reel/1520730316686855/) |

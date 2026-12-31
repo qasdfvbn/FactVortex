@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2026-12-31T04:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2026-12-31T06:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 25 |
-| doc-short | Ready to Publish | 21 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 20 |
 | documentary | Missing | 9 |
 | documentary | Ready to Publish | 6 |
 | short | Missing | 26 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 99 | 99 | 99 | 99 | 0 | 0 | 26 | 26 |
 | creative | 25 | 25 | 25 | 25 | 0 | 0 | 0 | 0 |
 | documentary | 6 | 6 | 6 | 6 | 0 | 0 | 9 | 9 |
-| doc-short | 21 | 21 | 21 | 21 | 0 | 0 | 0 | 0 |
+| doc-short | 21 | 21 | 21 | 21 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Thu 31 Dec | 09:10 | 06:10 | Doc Short | Wildebeest Are Chasing Fresh Grass (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Thu 31 Dec | 09:10 | 06:10 | Doc Short | Wildebeest Are Chasing Fresh Grass (moment) | Published | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 15:40 | 12:40 | Creative Short | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 18:40 | 15:40 | Short | Old Windows Don't Prove Glass Is Liquid | Ready to Publish | YouTube, Instagram, Facebook |
 | Thu 31 Dec | 21:10 | 18:10 | Doc Short | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red (fact) | Ready to Publish | YouTube, Instagram, Facebook |

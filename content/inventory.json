@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:42Z",
+ "generated": "2026-12-31T06:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d12-1-moment-great-migrations",
    "title": "Wildebeest Are Chasing Fresh Grass",
    "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "12-great-migrations",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1917,7 +1917,7 @@
     "video produced": 21,
     "passed review": 21,
     "scheduled": 21,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1931,7 +1931,8 @@
   },
   "status": {
    "creative: Ready to Publish": 25,
-   "doc-short: Ready to Publish": 21,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 20,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
    "short: Missing": 26,
