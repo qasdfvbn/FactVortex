@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:34Z",
+ "generated": "2026-12-31T18:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d12-2-fact-great-migrations",
    "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red",
    "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "12-great-migrations",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1903,7 +1903,7 @@
     "video produced": 20,
     "passed review": 20,
     "scheduled": 20,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1917,7 +1917,8 @@
   },
   "status": {
    "creative: Ready to Publish": 24,
-   "doc-short: Ready to Publish": 20,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 19,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
    "short: Missing": 28,

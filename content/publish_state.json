@@ -4540,6 +4540,40 @@
    },
    "sha256": "900727268a9f12b9fabc21f00aa602c14eee482d1106f6b4bb2f0b6dd6f83632",
    "title": "The Moon | Documentary Teaser"
+  },
+  "d12-2-fact-great-migrations": {
+   "created": "2026-12-31T18:10:05Z",
+   "id": "d12-2-fact-great-migrations",
+   "media": "d12-2-fact-great-migrations.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red\n\nOn Christmas Island in the Indian Ocean, the forest floor turns red. Here is what scientists found.\n\n#RedCrabs #AnimalMigration #Migration\n\n🎬 Watch the full documentary “The Great Migrations” on YouTube:\n▶️ https://youtu.be/tDYkC8QvK8Q\n\nPhotos via Pixabay: CreativeSoumen (Pixabay Content License); GuruKde (Pixabay Content License); Irewolede (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); santorihan (Pixabay Content License); PaulsAdventures (Pixabay Content License); scym (Pixabay Content License); LisaRedfern (Pixabay Content License); Alexas_Fotos (Pixabay Content License)",
+     "last_attempt": "2026-12-31T18:10:42Z",
+     "post_id": "29341469978887001",
+     "status": "published",
+     "updated": "2026-12-31T18:11:14Z",
+     "url": "https://www.facebook.com/reel/29341469978887001/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red 🤯\n\nOn Christmas Island in the Indian Ocean, the forest floor turns red. Here is what scientists found.\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#RedCrabs #AnimalMigration #Migration #Wildebeest #Serengeti #MonarchButterfly\n\nPhotos via Pixabay: CreativeSoumen (Pixabay Content License); GuruKde (Pixabay Content License); Irewolede (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); santorihan (Pixabay Content License); PaulsAdventures (Pixabay Content License); scym (Pixabay Content License); LisaRedfern (Pixabay Content License); Alexas_Fotos (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-31T18:10:06Z",
+     "status": "failed",
+     "updated": "2026-12-31T18:10:41Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-31T18:10:05Z",
+     "post_id": "jvQ5Ps5Snrg",
+     "status": "published",
+     "updated": "2026-12-31T18:10:05Z",
+     "url": "https://youtu.be/jvQ5Ps5Snrg"
+    }
+   },
+   "sha256": "9459739cf626d108832b43abed459448656a3744eb26396b0fe18bd19809aa32",
+   "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red"
   }
  }
 }
