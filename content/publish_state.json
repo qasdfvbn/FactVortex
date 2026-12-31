@@ -4336,6 +4336,40 @@
    },
    "sha256": "900727268a9f12b9fabc21f00aa602c14eee482d1106f6b4bb2f0b6dd6f83632",
    "title": "The Moon | Documentary Teaser"
+  },
+  "068-great-red-spot": {
+   "created": "2026-12-31T00:40:04Z",
+   "id": "068-great-red-spot",
+   "media": "068-great-red-spot.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "A Storm Bigger Than Earth\n\nJupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nHad you heard this before? Which jupiter fact should we cover next?\n\n#Jupiter #SpaceFacts #Planets\n\nPhotos via NASA & Wikimedia Commons: Kevin M. Gill (CC BY 2.0); NASA (public domain); NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichst (Public domain); Andrea Luck (CC BY 2.0)",
+     "last_attempt": "2026-12-31T00:40:38Z",
+     "post_id": "1614925993995956",
+     "status": "published",
+     "updated": "2026-12-31T00:41:05Z",
+     "url": "https://www.facebook.com/reel/1614925993995956/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "A Storm Bigger Than Earth 🤯\n\nJupiter's Great Red Spot is wider than Earth, has been observed for over 150 years, and has been shrinking.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Jupiter #SpaceFacts #Planets #Storm #ScienceFacts #DidYouKnow\n\nPhotos via NASA & Wikimedia Commons: Kevin M. Gill (CC BY 2.0); NASA (public domain); NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichst (Public domain); Andrea Luck (CC BY 2.0)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-31T00:40:05Z",
+     "status": "failed",
+     "updated": "2026-12-31T00:40:37Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-31T00:40:04Z",
+     "post_id": "2rQiGaUv7LY",
+     "status": "published",
+     "updated": "2026-12-31T00:40:04Z",
+     "url": "https://youtu.be/2rQiGaUv7LY"
+    }
+   },
+   "sha256": "554a35c5a75f54ebc58c700cb8bd93880444ef9d5047d71d1b8131b4c43ba86f",
+   "title": "A Storm Bigger Than Earth"
   }
  }
 }

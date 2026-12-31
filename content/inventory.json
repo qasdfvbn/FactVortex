@@ -1,17 +1,7 @@
 {
- "generated": "2026-12-31T00:12Z",
+ "generated": "2026-12-31T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T00:40:00Z",
-   "kind": "short",
-   "id": "068-great-red-spot",
-   "title": "A Storm Bigger Than Earth",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 1
-  },
   {
    "at": "2026-12-31T02:40:00Z",
    "kind": "short",
@@ -1882,19 +1872,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
+  },
+  {
+   "at": "2027-01-30T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 101,
-    "video produced": 101,
-    "passed review": 101,
-    "scheduled": 101,
+    "script ready": 100,
+    "video produced": 100,
+    "passed review": 100,
+    "scheduled": 100,
     "published": 0,
     "planned only": 0,
-    "missing": 23,
-    "to prepare": 23
+    "missing": 24,
+    "to prepare": 24
    },
    "creative": {
     "script ready": 26,
@@ -1938,22 +1937,22 @@
    "doc-short: Ready to Publish": 21,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 23,
-   "short: Ready to Publish": 101
+   "short: Missing": 24,
+   "short: Ready to Publish": 100
   },
-  "short_scripts_in_stock": 101,
+  "short_scripts_in_stock": 100,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 23,
+  "short_scripts_needed": 24,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 20,
    "Human Body": 17,
    "Wildlife and Animals": 29,
    "Ocean and Deep Sea": 16,
    "Strange Science Facts": 21,
    "Extreme Nature": 17,
    "Dinosaurs": 13,
+   "Space and Astronomy": 19,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,
    "Animal Survival": 7
