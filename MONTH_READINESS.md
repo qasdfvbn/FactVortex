@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2026-12-31T18:29Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2026-12-31T23:56Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 98 | 98 | 98 | 98 | 0 | 0 | 28 |
 | شورت إبداعي | 24 | 24 | 24 | 24 | 0 | 0 | 0 |
 | وثائقي | 6 | 6 | 6 | 6 | 0 | 0 | 9 |
-| مقتطف وثائقي | 20 | 20 | 20 | 20 | 1 | 0 | 0 |
-| **المجموع** | 148 | 148 | 148 | 148 | 1 | 0 | 37 |
+| مقتطف وثائقي | 19 | 19 | 19 | 19 | 0 | 0 | 0 |
+| **المجموع** | 147 | 147 | 147 | 147 | 0 | 0 | 37 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الخميس 31/12 21:10 | 31/12 18:10 | مقتطف وثائقي | d12-2-fact-great-migrations | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red | منشور | ready-media/d12-2-fact-great-migrations.tar (sha256 ef72f33f35) | [facebook](https://www.facebook.com/reel/29341469978887001/) [youtube](https://youtu.be/jvQ5Ps5Snrg) |
 | الجمعة 01/01 03:40 | 01/01 00:40 | شورت | 071-bats-flight | The Only Mammals That Truly Fly | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/071-bats-flight.tar (sha256 8cab75ae7c) | — |
 | الجمعة 01/01 05:40 | 01/01 02:40 | شورت | 072-starfish-no-blood | Starfish Have No Blood | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/072-starfish-no-blood.tar (sha256 d02ce45ffa) | — |
 | الجمعة 01/01 07:40 | 01/01 04:40 | شورت إبداعي | c037-earth-layers | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c037-earth-layers.tar (sha256 ea00ddc984) | — |

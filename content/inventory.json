@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-31T18:29Z",
+ "generated": "2026-12-31T23:56Z",
  "days": 30,
  "items": [
-  {
-   "at": "2026-12-31T18:10:00Z",
-   "kind": "doc-short",
-   "id": "d12-2-fact-great-migrations",
-   "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "12-great-migrations",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2027-01-01T00:40:00Z",
    "kind": "short",
@@ -1899,25 +1888,24 @@
     "to prepare": 9
    },
    "doc-short": {
-    "script ready": 20,
-    "video produced": 20,
-    "passed review": 20,
-    "scheduled": 20,
-    "published": 1,
+    "script ready": 19,
+    "video produced": 19,
+    "passed review": 19,
+    "scheduled": 19,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 20,
    "short": 126,
    "creative": 24,
+   "doc-short": 19,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 24,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 19,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
@@ -1930,7 +1918,7 @@
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 27,
+   "Wildlife and Animals": 26,
    "Extreme Nature": 17,
    "Strange Science Facts": 20,
    "Dinosaurs": 13,
@@ -1973,9 +1961,9 @@
   }
  },
  "resources": {
-  "shorts": 170,
+  "shorts": 169,
   "documentaries": 15,
-  "runner_hours": 67.2,
+  "runner_hours": 66.9,
   "artifact_gb": 11.2,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
