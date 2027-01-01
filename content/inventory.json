@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:00Z",
+ "generated": "2027-01-01T12:41Z",
  "days": 30,
  "items": [
   {
@@ -12,17 +12,6 @@
    "doc": "12-great-migrations",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-01T12:40:00Z",
-   "kind": "creative",
-   "id": "c038-water-residence",
-   "title": "Water Stays in the Air for Only About 9 Days",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "whiteboard",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
   },
   {
    "at": "2027-01-01T15:40:00Z",
@@ -1849,6 +1838,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-31T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1860,14 +1858,14 @@
     "scheduled": 96,
     "published": 0,
     "planned only": 0,
-    "missing": 31,
-    "to prepare": 31
+    "missing": 32,
+    "to prepare": 32
    },
    "creative": {
-    "script ready": 23,
-    "video produced": 23,
-    "passed review": 23,
-    "scheduled": 23,
+    "script ready": 22,
+    "video produced": 22,
+    "passed review": 22,
+    "scheduled": 22,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1896,32 +1894,32 @@
   },
   "slots": {
    "doc-short": 19,
-   "creative": 23,
-   "short": 127,
-   "documentary": 15
+   "short": 128,
+   "documentary": 15,
+   "creative": 22
   },
   "status": {
-   "creative: Ready to Publish": 23,
+   "creative: Ready to Publish": 22,
    "doc-short: Published": 1,
    "doc-short: Ready to Publish": 18,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 31,
+   "short: Missing": 32,
    "short: Ready to Publish": 96
   },
   "short_scripts_in_stock": 96,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 31,
+  "short_scripts_needed": 32,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Wildlife and Animals": 24,
-   "Extreme Nature": 16,
    "Strange Science Facts": 20,
    "Dinosaurs": 13,
    "Human Body": 16,
    "Space and Astronomy": 19,
    "Ocean and Deep Sea": 15,
+   "Extreme Nature": 15,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,
    "Animal Survival": 7

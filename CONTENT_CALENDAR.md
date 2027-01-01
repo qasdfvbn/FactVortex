@@ -1,30 +1,30 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-01T12:00Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-01T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **96**; Short slots without a script: **31**
+- Short scripts in stock: **96**; Short slots without a script: **32**
 - Documentary scripts in stock: **6**; documentary slots without a script: **9**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 23 |
+| creative | Ready to Publish | 22 |
 | doc-short | Published | 1 |
 | doc-short | Ready to Publish | 18 |
 | documentary | Missing | 9 |
 | documentary | Ready to Publish | 6 |
-| short | Missing | 31 |
+| short | Missing | 32 |
 | short | Ready to Publish | 96 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 96 | 96 | 96 | 96 | 0 | 0 | 31 | 31 |
-| creative | 23 | 23 | 23 | 23 | 0 | 0 | 0 | 0 |
+| short | 96 | 96 | 96 | 96 | 0 | 0 | 32 | 32 |
+| creative | 22 | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
 | documentary | 6 | 6 | 6 | 6 | 0 | 0 | 9 | 9 |
 | doc-short | 19 | 19 | 19 | 19 | 1 | 0 | 0 | 0 |
 
@@ -35,9 +35,9 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 24
 - Strange Science Facts: 20
 - Space and Astronomy: 19
-- Extreme Nature: 16
 - Human Body: 16
 - Ocean and Deep Sea: 15
+- Extreme Nature: 15
 - Dinosaurs: 13
 - Scientific Mysteries: 7
 - Extraordinary Scientific Discoveries: 7
@@ -57,7 +57,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
 | Fri 01 Jan | 14:25 | 11:25 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
-| Fri 01 Jan | 15:40 | 12:40 | Creative Short | Water Stays in the Air for Only About 9 Days | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 18:40 | 15:40 | Short | Penguins Dive Deeper Than Submarines Once Did | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 23:10 | 20:10 | **Documentary** | Dinosaurs: What the Fossils Really Reveal | Ready to Publish | YouTube |
 | Sat 02 Jan | 03:40 | 00:40 | Short | Strawberries Aren't Berries | Ready to Publish | YouTube, Instagram, Facebook |
@@ -240,3 +239,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 31 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 31 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 31 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Sun 31 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
