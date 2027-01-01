@@ -4574,6 +4574,40 @@
    },
    "sha256": "9459739cf626d108832b43abed459448656a3744eb26396b0fe18bd19809aa32",
    "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red"
+  },
+  "071-bats-flight": {
+   "created": "2027-01-01T00:40:04Z",
+   "id": "071-bats-flight",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Only Mammals That Truly Fly\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Mammals #AnimalFacts\n\nPhotos via Wikimedia Commons: Jakub Hałun (CC BY 4.0); Caroline Jones (CC BY 2.0); U.S. Fish and Wildlife Service Headquart (Public domain); shankar s. from Dubai, united arab emira (CC BY 2.0)",
+     "last_attempt": "2027-01-01T00:40:36Z",
+     "post_id": "1570948031591912",
+     "status": "published",
+     "updated": "2027-01-01T00:40:55Z",
+     "url": "https://www.facebook.com/reel/1570948031591912/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Only Mammals That Truly Fly 🤯\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Mammals #AnimalFacts #Flight #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: Jakub Hałun (CC BY 4.0); Caroline Jones (CC BY 2.0); U.S. Fish and Wildlife Service Headquart (Public domain); shankar s. from Dubai, united arab emira (CC BY 2.0)",
+     "last_attempt": "2027-01-01T00:40:05Z",
+     "post_id": "18137960587747967",
+     "status": "published",
+     "updated": "2027-01-01T00:40:35Z",
+     "url": "https://www.instagram.com/reel/DhoiT2Nyk7T/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-01T00:40:04Z",
+     "post_id": "P6trIPP0J10",
+     "status": "published",
+     "updated": "2027-01-01T00:40:04Z",
+     "url": "https://youtu.be/P6trIPP0J10"
+    }
+   },
+   "sha256": "a42368cea8a70bc54a05444f9a90f8e30c8b3d74b5f3ce1be1a8093aeb82612f",
+   "title": "The Only Mammals That Truly Fly"
   }
  }
 }

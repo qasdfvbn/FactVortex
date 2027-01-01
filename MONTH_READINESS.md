@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2027-01-01T00:01Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2027-01-01T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 98 | 98 | 98 | 98 | 0 | 0 | 28 |
+| شورت | 97 | 97 | 97 | 97 | 0 | 0 | 29 |
 | شورت إبداعي | 24 | 24 | 24 | 24 | 0 | 0 | 0 |
 | وثائقي | 6 | 6 | 6 | 6 | 0 | 0 | 9 |
 | مقتطف وثائقي | 19 | 19 | 19 | 19 | 0 | 0 | 0 |
-| **المجموع** | 147 | 147 | 147 | 147 | 0 | 0 | 37 |
+| **المجموع** | 146 | 146 | 146 | 146 | 0 | 0 | 38 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 01/01 03:40 | 01/01 00:40 | شورت | 071-bats-flight | The Only Mammals That Truly Fly | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/071-bats-flight.tar (sha256 8cab75ae7c) | — |
 | الجمعة 01/01 05:40 | 01/01 02:40 | شورت | 072-starfish-no-blood | Starfish Have No Blood | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/072-starfish-no-blood.tar (sha256 d02ce45ffa) | — |
 | الجمعة 01/01 07:40 | 01/01 04:40 | شورت إبداعي | c037-earth-layers | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c037-earth-layers.tar (sha256 ea00ddc984) | — |
 | الجمعة 01/01 14:25 | 01/01 11:25 | مقتطف وثائقي | d12-3-teaser-great-migrations | The Great Migrations / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-3-teaser-great-migrations.tar (sha256 08e566156d) | — |
@@ -211,6 +210,7 @@
 | السبت 30/01 07:40 | 30/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 30/01 15:40 | 30/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | السبت 30/01 18:40 | 30/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الأحد 31/01 03:40 | 31/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -346,3 +346,4 @@
 | 2026-12-31 12:40 | c036-mantis-shrimp-colour | Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours | [رابط](https://youtu.be/GQnfkAs3DhY) | failed | [رابط](https://www.facebook.com/reel/2151925425754069/) |
 | 2026-12-31 15:40 | 070-glass-myth | Old Windows Don't Prove Glass Is Liquid | [رابط](https://youtu.be/L5-WEfJX678) | failed | [رابط](https://www.facebook.com/reel/4342364672721710/) |
 | 2026-12-31 18:10 | d12-2-fact-great-migrations | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red | [رابط](https://youtu.be/jvQ5Ps5Snrg) | failed | [رابط](https://www.facebook.com/reel/29341469978887001/) |
+| 2027-01-01 00:40 | 071-bats-flight | The Only Mammals That Truly Fly | [رابط](https://youtu.be/P6trIPP0J10) | [رابط](https://www.instagram.com/reel/DhoiT2Nyk7T/) | [رابط](https://www.facebook.com/reel/1570948031591912/) |

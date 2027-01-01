@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-01T00:01Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-01T00:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **98**; Short slots without a script: **28**
+- Short scripts in stock: **97**; Short slots without a script: **29**
 - Documentary scripts in stock: **6**; documentary slots without a script: **9**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 19 |
 | documentary | Missing | 9 |
 | documentary | Ready to Publish | 6 |
-| short | Missing | 28 |
-| short | Ready to Publish | 98 |
+| short | Missing | 29 |
+| short | Ready to Publish | 97 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 98 | 98 | 98 | 98 | 0 | 0 | 28 | 28 |
+| short | 97 | 97 | 97 | 97 | 0 | 0 | 29 | 29 |
 | creative | 24 | 24 | 24 | 24 | 0 | 0 | 0 | 0 |
 | documentary | 6 | 6 | 6 | 6 | 0 | 0 | 9 | 9 |
 | doc-short | 19 | 19 | 19 | 19 | 0 | 0 | 0 | 0 |
@@ -31,7 +31,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 26
+- Wildlife and Animals: 25
 - Strange Science Facts: 20
 - Space and Astronomy: 19
 - Extreme Nature: 17
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 01 Jan | 03:40 | 00:40 | Short | The Only Mammals That Truly Fly | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 05:40 | 02:40 | Short | Starfish Have No Blood | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 07:40 | 04:40 | Creative Short | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 14:25 | 11:25 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
@@ -239,3 +238,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sat 30 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sat 30 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sat 30 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Sun 31 Jan | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
