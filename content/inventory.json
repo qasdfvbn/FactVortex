@@ -1,17 +1,7 @@
 {
- "generated": "2027-01-01T01:37Z",
+ "generated": "2027-01-01T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-01T02:40:00Z",
-   "kind": "short",
-   "id": "072-starfish-no-blood",
-   "title": "Starfish Have No Blood",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2027-01-01T04:40:00Z",
    "kind": "creative",
@@ -1852,19 +1842,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-31T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 97,
-    "video produced": 97,
-    "passed review": 97,
-    "scheduled": 97,
+    "script ready": 96,
+    "video produced": 96,
+    "passed review": 96,
+    "scheduled": 96,
     "published": 0,
     "planned only": 0,
-    "missing": 29,
-    "to prepare": 29
+    "missing": 30,
+    "to prepare": 30
    },
    "creative": {
     "script ready": 24,
@@ -1898,9 +1897,9 @@
    }
   },
   "slots": {
-   "short": 126,
    "creative": 24,
    "doc-short": 19,
+   "short": 126,
    "documentary": 15
   },
   "status": {
@@ -1908,17 +1907,17 @@
    "doc-short: Ready to Publish": 19,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 29,
-   "short: Ready to Publish": 97
+   "short: Missing": 30,
+   "short: Ready to Publish": 96
   },
-  "short_scripts_in_stock": 97,
+  "short_scripts_in_stock": 96,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 29,
+  "short_scripts_needed": 30,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 25,
    "Extreme Nature": 17,
+   "Wildlife and Animals": 24,
    "Strange Science Facts": 20,
    "Dinosaurs": 13,
    "Human Body": 16,

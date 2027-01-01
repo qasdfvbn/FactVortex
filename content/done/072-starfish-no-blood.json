@@ -51,5 +51,8 @@
  "sources": [
   "NOAA Ocean Service: Is a starfish a fish?",
   "Smithsonian Ocean: Sea Stars"
- ]
+ ],
+ "cta_variant": "control",
+ "format": "real",
+ "published_at": "2027-01-01T02:41:21Z"
 }

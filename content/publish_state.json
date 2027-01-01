@@ -2250,6 +2250,74 @@
    "sha256": "177369c3f86218ce4fcb13e32d5484c4ff19e5ffff85321ed8c8bdc05bdfddd1",
    "title": "Old Windows Don't Prove Glass Is Liquid"
   },
+  "071-bats-flight": {
+   "created": "2027-01-01T00:40:04Z",
+   "id": "071-bats-flight",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Only Mammals That Truly Fly\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Mammals #AnimalFacts\n\nPhotos via Wikimedia Commons: Jakub Hałun (CC BY 4.0); Caroline Jones (CC BY 2.0); U.S. Fish and Wildlife Service Headquart (Public domain); shankar s. from Dubai, united arab emira (CC BY 2.0)",
+     "last_attempt": "2027-01-01T00:40:36Z",
+     "post_id": "1570948031591912",
+     "status": "published",
+     "updated": "2027-01-01T00:40:55Z",
+     "url": "https://www.facebook.com/reel/1570948031591912/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Only Mammals That Truly Fly 🤯\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Mammals #AnimalFacts #Flight #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: Jakub Hałun (CC BY 4.0); Caroline Jones (CC BY 2.0); U.S. Fish and Wildlife Service Headquart (Public domain); shankar s. from Dubai, united arab emira (CC BY 2.0)",
+     "last_attempt": "2027-01-01T00:40:05Z",
+     "post_id": "18137960587747967",
+     "status": "published",
+     "updated": "2027-01-01T00:40:35Z",
+     "url": "https://www.instagram.com/reel/DhoiT2Nyk7T/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-01T00:40:04Z",
+     "post_id": "P6trIPP0J10",
+     "status": "published",
+     "updated": "2027-01-01T00:40:04Z",
+     "url": "https://youtu.be/P6trIPP0J10"
+    }
+   },
+   "sha256": "a42368cea8a70bc54a05444f9a90f8e30c8b3d74b5f3ce1be1a8093aeb82612f",
+   "title": "The Only Mammals That Truly Fly"
+  },
+  "072-starfish-no-blood": {
+   "created": "2027-01-01T02:40:05Z",
+   "id": "072-starfish-no-blood",
+   "media": "072-starfish-no-blood.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Starfish Have No Blood\n\nSea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nHad you heard this before? Which starfish fact should we cover next?\n\n#Starfish #SeaStar #Ocean\n\nPhotos via Pixabay & Wikimedia Commons: Rhetos, Sabine Heim (CC0); PaulsAdventures (Pixabay Content License); National Marine Sanctuaries (Public domain); NOAA Photo Library (CC BY 2.0); João D'Andretta (CC BY 4.0); Klaus Kevin Kristensen (CC BY 4.0); James St. John (CC BY 2.0); Olympic National Park (Public domain); Olivier Dugornay (IFREMER, Pôle Images,  (CC BY 4.0)",
+     "last_attempt": "2027-01-01T02:40:44Z",
+     "post_id": "1257290820567615",
+     "status": "published",
+     "updated": "2027-01-01T02:41:16Z",
+     "url": "https://www.facebook.com/reel/1257290820567615/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Starfish Have No Blood 🤯\n\nSea stars have no blood; a water vascular system moves seawater to operate their tube feet. They have a nerve ring instead of a brain.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Starfish #SeaStar #Ocean #AnimalFacts #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: Rhetos, Sabine Heim (CC0); PaulsAdventures (Pixabay Content License); National Marine Sanctuaries (Public domain); NOAA Photo Library (CC BY 2.0); João D'Andretta (CC BY 4.0); Klaus Kevin Kristensen (CC BY 4.0); James St. John (CC BY 2.0); Olympic National Park (Public domain); Olivier Dugornay (IFREMER, Pôle Images,  (CC BY 4.0)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2027-01-01T02:40:06Z",
+     "status": "failed",
+     "updated": "2027-01-01T02:40:42Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-01T02:40:05Z",
+     "post_id": "AK_QbAFGQoE",
+     "status": "published",
+     "updated": "2027-01-01T02:40:05Z",
+     "url": "https://youtu.be/AK_QbAFGQoE"
+    }
+   },
+   "sha256": "e218cd197675bc25c3b7c7c4b30f380b7315591fff52cf95a3949505f838e34c",
+   "title": "Starfish Have No Blood"
+  },
   "08-volcanoes-earth-on-fire": {
    "created": "2026-12-20T16:12:14Z",
    "id": "08-volcanoes-earth-on-fire",
@@ -4439,6 +4507,40 @@
    "sha256": "83c80a8456901de39892b727ec18c4f0ed8a1cdb0cd3b487c44b3d7c1bcc8b14",
    "title": "Wildebeest Are Chasing Fresh Grass"
   },
+  "d12-2-fact-great-migrations": {
+   "created": "2026-12-31T18:10:05Z",
+   "id": "d12-2-fact-great-migrations",
+   "media": "d12-2-fact-great-migrations.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red\n\nOn Christmas Island in the Indian Ocean, the forest floor turns red. Here is what scientists found.\n\n#RedCrabs #AnimalMigration #Migration\n\n🎬 Watch the full documentary “The Great Migrations” on YouTube:\n▶️ https://youtu.be/tDYkC8QvK8Q\n\nPhotos via Pixabay: CreativeSoumen (Pixabay Content License); GuruKde (Pixabay Content License); Irewolede (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); santorihan (Pixabay Content License); PaulsAdventures (Pixabay Content License); scym (Pixabay Content License); LisaRedfern (Pixabay Content License); Alexas_Fotos (Pixabay Content License)",
+     "last_attempt": "2026-12-31T18:10:42Z",
+     "post_id": "29341469978887001",
+     "status": "published",
+     "updated": "2026-12-31T18:11:14Z",
+     "url": "https://www.facebook.com/reel/29341469978887001/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red 🤯\n\nOn Christmas Island in the Indian Ocean, the forest floor turns red. Here is what scientists found.\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#RedCrabs #AnimalMigration #Migration #Wildebeest #Serengeti #MonarchButterfly\n\nPhotos via Pixabay: CreativeSoumen (Pixabay Content License); GuruKde (Pixabay Content License); Irewolede (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); santorihan (Pixabay Content License); PaulsAdventures (Pixabay Content License); scym (Pixabay Content License); LisaRedfern (Pixabay Content License); Alexas_Fotos (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2026-12-31T18:10:06Z",
+     "status": "failed",
+     "updated": "2026-12-31T18:10:41Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2026-12-31T18:10:05Z",
+     "post_id": "jvQ5Ps5Snrg",
+     "status": "published",
+     "updated": "2026-12-31T18:10:05Z",
+     "url": "https://youtu.be/jvQ5Ps5Snrg"
+    }
+   },
+   "sha256": "9459739cf626d108832b43abed459448656a3744eb26396b0fe18bd19809aa32",
+   "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red"
+  },
   "d13-1-moment-the-moon": {
    "created": "2026-12-29T05:55:05Z",
    "id": "d13-1-moment-the-moon",
@@ -4540,74 +4642,6 @@
    },
    "sha256": "900727268a9f12b9fabc21f00aa602c14eee482d1106f6b4bb2f0b6dd6f83632",
    "title": "The Moon | Documentary Teaser"
-  },
-  "d12-2-fact-great-migrations": {
-   "created": "2026-12-31T18:10:05Z",
-   "id": "d12-2-fact-great-migrations",
-   "media": "d12-2-fact-great-migrations.mp4",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red\n\nOn Christmas Island in the Indian Ocean, the forest floor turns red. Here is what scientists found.\n\n#RedCrabs #AnimalMigration #Migration\n\n🎬 Watch the full documentary “The Great Migrations” on YouTube:\n▶️ https://youtu.be/tDYkC8QvK8Q\n\nPhotos via Pixabay: CreativeSoumen (Pixabay Content License); GuruKde (Pixabay Content License); Irewolede (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); santorihan (Pixabay Content License); PaulsAdventures (Pixabay Content License); scym (Pixabay Content License); LisaRedfern (Pixabay Content License); Alexas_Fotos (Pixabay Content License)",
-     "last_attempt": "2026-12-31T18:10:42Z",
-     "post_id": "29341469978887001",
-     "status": "published",
-     "updated": "2026-12-31T18:11:14Z",
-     "url": "https://www.facebook.com/reel/29341469978887001/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red 🤯\n\nOn Christmas Island in the Indian Ocean, the forest floor turns red. Here is what scientists found.\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#RedCrabs #AnimalMigration #Migration #Wildebeest #Serengeti #MonarchButterfly\n\nPhotos via Pixabay: CreativeSoumen (Pixabay Content License); GuruKde (Pixabay Content License); Irewolede (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); santorihan (Pixabay Content License); PaulsAdventures (Pixabay Content License); scym (Pixabay Content License); LisaRedfern (Pixabay Content License); Alexas_Fotos (Pixabay Content License)",
-     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
-     "last_attempt": "2026-12-31T18:10:06Z",
-     "status": "failed",
-     "updated": "2026-12-31T18:10:41Z"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2026-12-31T18:10:05Z",
-     "post_id": "jvQ5Ps5Snrg",
-     "status": "published",
-     "updated": "2026-12-31T18:10:05Z",
-     "url": "https://youtu.be/jvQ5Ps5Snrg"
-    }
-   },
-   "sha256": "9459739cf626d108832b43abed459448656a3744eb26396b0fe18bd19809aa32",
-   "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red"
-  },
-  "071-bats-flight": {
-   "created": "2027-01-01T00:40:04Z",
-   "id": "071-bats-flight",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "The Only Mammals That Truly Fly\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nHad you heard this before? Which bats fact should we cover next?\n\n#Bats #Mammals #AnimalFacts\n\nPhotos via Wikimedia Commons: Jakub Hałun (CC BY 4.0); Caroline Jones (CC BY 2.0); U.S. Fish and Wildlife Service Headquart (Public domain); shankar s. from Dubai, united arab emira (CC BY 2.0)",
-     "last_attempt": "2027-01-01T00:40:36Z",
-     "post_id": "1570948031591912",
-     "status": "published",
-     "updated": "2027-01-01T00:40:55Z",
-     "url": "https://www.facebook.com/reel/1570948031591912/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "The Only Mammals That Truly Fly 🤯\n\nBats are the only mammals capable of powered flight; their wings are modified hands, and they make up about 20% of mammal species.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Bats #Mammals #AnimalFacts #Flight #ScienceFacts #DidYouKnow\n\nPhotos via Wikimedia Commons: Jakub Hałun (CC BY 4.0); Caroline Jones (CC BY 2.0); U.S. Fish and Wildlife Service Headquart (Public domain); shankar s. from Dubai, united arab emira (CC BY 2.0)",
-     "last_attempt": "2027-01-01T00:40:05Z",
-     "post_id": "18137960587747967",
-     "status": "published",
-     "updated": "2027-01-01T00:40:35Z",
-     "url": "https://www.instagram.com/reel/DhoiT2Nyk7T/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2027-01-01T00:40:04Z",
-     "post_id": "P6trIPP0J10",
-     "status": "published",
-     "updated": "2027-01-01T00:40:04Z",
-     "url": "https://youtu.be/P6trIPP0J10"
-    }
-   },
-   "sha256": "a42368cea8a70bc54a05444f9a90f8e30c8b3d74b5f3ce1be1a8093aeb82612f",
-   "title": "The Only Mammals That Truly Fly"
   }
  }
 }
