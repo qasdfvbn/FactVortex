@@ -4575,6 +4575,40 @@
    "sha256": "9459739cf626d108832b43abed459448656a3744eb26396b0fe18bd19809aa32",
    "title": "On Christmas Island in the Indian Ocean, the Forest Floor Turns Red"
   },
+  "d12-3-teaser-great-migrations": {
+   "created": "2027-01-01T11:25:04Z",
+   "id": "d12-3-teaser-great-migrations",
+   "media": "d12-3-teaser-great-migrations.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "The Great Migrations | Documentary Teaser\n\nMillions of wildebeest crossing crocodile rivers, butterflies flying thousands of kilometres to a forest they have never seen, a bird that flies for eleven days without landing.\n\n#AnimalMigration #Migration #Animals\n\n🎬 Watch the full documentary “The Great Migrations” on YouTube:\n▶️ https://youtu.be/tDYkC8QvK8Q\n\nPhotos via Pixabay: Natures_Embrace (Pixabay Content License); VarietycinemaProduction (Pixabay Content License); danydory (Pixabay Content License); Garyuk31 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Thamnguyen_TBVN (Pixabay Content License); Kanenori (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); Arje-Sakari-Silander (Pixabay Content License); MingMedia (Pixabay Content License); NickyPe (Pixabay Content License)",
+     "last_attempt": "2027-01-01T11:25:41Z",
+     "post_id": "3868159333323324",
+     "status": "published",
+     "updated": "2027-01-01T11:26:21Z",
+     "url": "https://www.facebook.com/reel/3868159333323324/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "The Great Migrations | Documentary Teaser 🤯\n\nMillions of wildebeest crossing crocodile rivers, butterflies flying thousands of kilometres to a forest they have never seen, a bird that flies for eleven days without landing.\n\n🎬 Watch the full documentary “The Great Migrations” on the Fact Vortex YouTube channel.\nFollow @fact.vortexofficial for more.\n\n#AnimalMigration #Migration #Animals #Wildebeest #Serengeti #MonarchButterfly\n\nPhotos via Pixabay: Natures_Embrace (Pixabay Content License); VarietycinemaProduction (Pixabay Content License); danydory (Pixabay Content License); Garyuk31 (Pixabay Content License); Jackdrafahl (Pixabay Content License); Thamnguyen_TBVN (Pixabay Content License); Kanenori (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); Arje-Sakari-Silander (Pixabay Content License); MingMedia (Pixabay Content License); NickyPe (Pixabay Content License)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2027-01-01T11:25:05Z",
+     "status": "failed",
+     "updated": "2027-01-01T11:25:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-01T11:25:04Z",
+     "post_id": "j0TyxXeVh5o",
+     "status": "published",
+     "updated": "2027-01-01T11:25:04Z",
+     "url": "https://youtu.be/j0TyxXeVh5o"
+    }
+   },
+   "sha256": "58c05c6ba13438afe5ff40fe3ab653a3cc228199e8a98f69b25b96f0c082d9ea",
+   "title": "The Great Migrations | Documentary Teaser"
+  },
   "d13-1-moment-the-moon": {
    "created": "2026-12-29T05:55:05Z",
    "id": "d13-1-moment-the-moon",

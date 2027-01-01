@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-01T07:44Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-01T11:26Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 23 |
-| doc-short | Ready to Publish | 19 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 18 |
 | documentary | Missing | 9 |
 | documentary | Ready to Publish | 6 |
 | short | Missing | 31 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 96 | 96 | 96 | 96 | 0 | 0 | 31 | 31 |
 | creative | 23 | 23 | 23 | 23 | 0 | 0 | 0 | 0 |
 | documentary | 6 | 6 | 6 | 6 | 0 | 0 | 9 | 9 |
-| doc-short | 19 | 19 | 19 | 19 | 0 | 0 | 0 | 0 |
+| doc-short | 19 | 19 | 19 | 19 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 01 Jan | 14:25 | 11:25 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Ready to Publish | YouTube, Instagram, Facebook |
+| Fri 01 Jan | 14:25 | 11:25 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 15:40 | 12:40 | Creative Short | Water Stays in the Air for Only About 9 Days | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 18:40 | 15:40 | Short | Penguins Dive Deeper Than Submarines Once Did | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 23:10 | 20:10 | **Documentary** | Dinosaurs: What the Fossils Really Reveal | Ready to Publish | YouTube |

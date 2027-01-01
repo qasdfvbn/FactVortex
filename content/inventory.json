@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:44Z",
+ "generated": "2027-01-01T11:26Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d12-3-teaser-great-migrations",
    "title": "The Great Migrations | Documentary Teaser",
    "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "12-great-migrations",
    "doc_kind": "teaser",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1888,7 +1888,7 @@
     "video produced": 19,
     "passed review": 19,
     "scheduled": 19,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1902,7 +1902,8 @@
   },
   "status": {
    "creative: Ready to Publish": 23,
-   "doc-short: Ready to Publish": 19,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 18,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
    "short: Missing": 31,
