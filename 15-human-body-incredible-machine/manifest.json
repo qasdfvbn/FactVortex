@@ -1,0 +1,39 @@
+{
+ "id": "15-human-body-incredible-machine",
+ "engine": "real",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 650.9
+  },
+  {
+   "stage": "footage",
+   "seconds": 1242.5
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 30.4
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 726.0
+  }
+ ],
+ "voice_fallback_paragraphs": 0,
+ "narration_minutes": 8.42,
+ "footage": {
+  "shots": 150,
+  "video_shots": 121,
+  "photo_shots": 29,
+  "video_pct_shots": 80.7,
+  "video_pct_screen_time": 79.4,
+  "unique": 128,
+  "missing": 0,
+  "sources": {
+   "Pixabay": 80,
+   "Wikimedia Commons": 48
+  }
+ },
+ "qc": "PASS",
+ "total_seconds": 2788.3
+}
