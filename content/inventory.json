@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:49Z",
+ "generated": "2027-01-01T16:18Z",
  "days": 30,
  "items": [
   {
@@ -153,13 +153,13 @@
   {
    "at": "2027-01-04T00:10:00Z",
    "kind": "documentary",
-   "id": "15-human-body-incredible-machine",
-   "title": "The Human Body: The Incredible Machine Inside You",
-   "category": "Human Body",
+   "id": "16-strange-science",
+   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
+   "category": "Strange Science Facts",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 15
+   "minutes": 9.4,
+   "sources": 16
   },
   {
    "at": "2027-01-04T00:40:00Z",
@@ -301,13 +301,13 @@
   {
    "at": "2027-01-05T20:10:00Z",
    "kind": "documentary",
-   "id": "16-strange-science",
-   "title": "Strange Science: Nature's Weirdest Phenomena Explained",
-   "category": "Strange Science Facts",
+   "id": "17-scientific-mysteries",
+   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
+   "category": "Scientific Mysteries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.4,
-   "sources": 16
+   "minutes": 9.3,
+   "sources": 14
   },
   {
    "at": "2027-01-06T00:40:00Z",
@@ -449,13 +449,13 @@
   {
    "at": "2027-01-08T00:10:00Z",
    "kind": "documentary",
-   "id": "17-scientific-mysteries",
-   "title": "Unsolved: The Biggest Mysteries Science Still Can't Explain",
-   "category": "Scientific Mysteries",
+   "id": "18-scientific-discoveries",
+   "title": "Eureka: Discoveries That Changed How We See the Universe",
+   "category": "Extraordinary Scientific Discoveries",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 14
+   "minutes": 9.2,
+   "sources": 11
   },
   {
    "at": "2027-01-08T00:40:00Z",
@@ -597,13 +597,13 @@
   {
    "at": "2027-01-09T20:10:00Z",
    "kind": "documentary",
-   "id": "18-scientific-discoveries",
-   "title": "Eureka: Discoveries That Changed How We See the Universe",
-   "category": "Extraordinary Scientific Discoveries",
+   "id": "19-rainforests-wildest-jungles",
+   "title": "Rainforest: Inside the Wildest Places on Earth",
+   "category": "Wildlife and Animals",
    "status": "Ready to Publish",
    "platforms": "YouTube",
-   "minutes": 9.2,
-   "sources": 11
+   "minutes": 9.3,
+   "sources": 15
   },
   {
    "at": "2027-01-10T00:40:00Z",
@@ -745,13 +745,11 @@
   {
    "at": "2027-01-11T20:10:00Z",
    "kind": "documentary",
-   "id": "19-rainforests-wildest-jungles",
-   "title": "Rainforest: Inside the Wildest Places on Earth",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube",
-   "minutes": 9.3,
-   "sources": 15
+   "id": null,
+   "title": "— documentary script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube"
   },
   {
    "at": "2027-01-12T00:40:00Z",
@@ -1860,14 +1858,14 @@
     "to prepare": 0
    },
    "documentary": {
-    "script ready": 6,
-    "video produced": 6,
-    "passed review": 6,
-    "scheduled": 6,
+    "script ready": 5,
+    "video produced": 5,
+    "passed review": 5,
+    "scheduled": 5,
     "published": 0,
     "planned only": 0,
-    "missing": 9,
-    "to prepare": 9
+    "missing": 10,
+    "to prepare": 10
    },
    "doc-short": {
     "script ready": 18,
@@ -1889,21 +1887,21 @@
   "status": {
    "creative: Ready to Publish": 22,
    "doc-short: Ready to Publish": 18,
-   "documentary: Missing": 9,
-   "documentary: Ready to Publish": 6,
+   "documentary: Missing": 10,
+   "documentary: Ready to Publish": 5,
    "short: Missing": 33,
    "short: Ready to Publish": 95
   },
   "short_scripts_in_stock": 95,
-  "documentary_scripts_in_stock": 6,
+  "documentary_scripts_in_stock": 5,
   "short_scripts_needed": 33,
-  "documentary_scripts_needed": 9,
-  "first_gap": "2027-01-13 20:10 UTC",
+  "documentary_scripts_needed": 10,
+  "first_gap": "2027-01-11 20:10 UTC",
   "categories": {
    "Dinosaurs": 13,
    "Strange Science Facts": 19,
    "Wildlife and Animals": 23,
-   "Human Body": 16,
+   "Human Body": 15,
    "Space and Astronomy": 19,
    "Ocean and Deep Sea": 15,
    "Extreme Nature": 15,
