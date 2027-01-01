@@ -3691,6 +3691,40 @@
    "sha256": "c490aedfe7f4f21431825fd3a5f567443bf1206426e758bce5fbdb64b2c33e18",
    "title": "Mantis Shrimp Have 12 Colour Receptors but Struggle With Colours"
   },
+  "c037-earth-layers": {
+   "created": "2027-01-01T04:40:05Z",
+   "id": "c037-earth-layers",
+   "media": "c037-earth-layers.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre\n\nUSGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field; the solid inner core (radius about 1,221 km) exceeds 5,000 °C but stays solid under immense pressure. Layer values in the diagram: 35 +…\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Geology #Planet",
+     "last_attempt": "2027-01-01T04:40:41Z",
+     "post_id": "1187128967633365",
+     "status": "published",
+     "updated": "2027-01-01T04:41:12Z",
+     "url": "https://www.facebook.com/reel/1187128967633365/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre 🤯\n\nUSGS and Encyclopaedia Britannica: Earth's mean radius is 6,371 km; continental crust averages about 35 km and oceanic crust about 7 km; the mantle extends to about 2,890 km depth; the liquid iron outer core to about 5,150 km and generates the magnetic field;…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Geology #Planet #ScienceExplained #ScienceFacts #DidYouKnow",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2027-01-01T04:40:07Z",
+     "status": "failed",
+     "updated": "2027-01-01T04:40:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-01T04:40:05Z",
+     "post_id": "TRGE0EbhzM4",
+     "status": "published",
+     "updated": "2027-01-01T04:40:05Z",
+     "url": "https://youtu.be/TRGE0EbhzM4"
+    }
+   },
+   "sha256": "92e9397c0b715200d4a52cc63b61bbb926ea6bb9993dc214b614977bc13c7da0",
+   "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",

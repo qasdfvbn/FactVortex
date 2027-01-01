@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2027-01-01T02:42Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2027-01-01T04:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 96 | 96 | 96 | 96 | 0 | 0 | 30 |
-| شورت إبداعي | 24 | 24 | 24 | 24 | 0 | 0 | 0 |
+| شورت | 96 | 96 | 96 | 96 | 0 | 0 | 31 |
+| شورت إبداعي | 23 | 23 | 23 | 23 | 0 | 0 | 0 |
 | وثائقي | 6 | 6 | 6 | 6 | 0 | 0 | 9 |
 | مقتطف وثائقي | 19 | 19 | 19 | 19 | 0 | 0 | 0 |
-| **المجموع** | 145 | 145 | 145 | 145 | 0 | 0 | 39 |
+| **المجموع** | 144 | 144 | 144 | 144 | 0 | 0 | 40 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 01/01 07:40 | 01/01 04:40 | شورت إبداعي | c037-earth-layers | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c037-earth-layers.tar (sha256 ea00ddc984) | — |
 | الجمعة 01/01 14:25 | 01/01 11:25 | مقتطف وثائقي | d12-3-teaser-great-migrations | The Great Migrations / Documentary Teaser | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d12-3-teaser-great-migrations.tar (sha256 08e566156d) | — |
 | الجمعة 01/01 15:40 | 01/01 12:40 | شورت إبداعي | c038-water-residence | Water Stays in the Air for Only About 9 Days | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c038-water-residence.tar (sha256 8480514e06) | — |
 | الجمعة 01/01 18:40 | 01/01 15:40 | شورت | 073-emperor-penguin-dive | Penguins Dive Deeper Than Submarines Once Did | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/073-emperor-penguin-dive.tar (sha256 55f2a9d395) | — |
@@ -211,6 +210,7 @@
 | السبت 30/01 18:40 | 30/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأحد 31/01 03:40 | 31/01 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأحد 31/01 05:40 | 31/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الأحد 31/01 07:40 | 31/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -348,3 +348,4 @@
 | 2026-12-31 18:10 | d12-2-fact-great-migrations | On Christmas Island in the Indian Ocean, the Forest Floor Turns Red | [رابط](https://youtu.be/jvQ5Ps5Snrg) | failed | [رابط](https://www.facebook.com/reel/29341469978887001/) |
 | 2027-01-01 00:40 | 071-bats-flight | The Only Mammals That Truly Fly | [رابط](https://youtu.be/P6trIPP0J10) | [رابط](https://www.instagram.com/reel/DhoiT2Nyk7T/) | [رابط](https://www.facebook.com/reel/1570948031591912/) |
 | 2027-01-01 02:40 | 072-starfish-no-blood | Starfish Have No Blood | [رابط](https://youtu.be/AK_QbAFGQoE) | failed | [رابط](https://www.facebook.com/reel/1257290820567615/) |
+| 2027-01-01 04:40 | c037-earth-layers | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | [رابط](https://youtu.be/TRGE0EbhzM4) | failed | [رابط](https://www.facebook.com/reel/1187128967633365/) |

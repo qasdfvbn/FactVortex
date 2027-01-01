@@ -1,18 +1,7 @@
 {
- "generated": "2027-01-01T02:42Z",
+ "generated": "2027-01-01T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-01T04:40:00Z",
-   "kind": "creative",
-   "id": "c037-earth-layers",
-   "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre",
-   "category": "Extreme Nature",
-   "status": "Ready to Publish",
-   "style": "cutaway",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2027-01-01T11:25:00Z",
    "kind": "doc-short",
@@ -1851,6 +1840,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-31T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1862,14 +1860,14 @@
     "scheduled": 96,
     "published": 0,
     "planned only": 0,
-    "missing": 30,
-    "to prepare": 30
+    "missing": 31,
+    "to prepare": 31
    },
    "creative": {
-    "script ready": 24,
-    "video produced": 24,
-    "passed review": 24,
-    "scheduled": 24,
+    "script ready": 23,
+    "video produced": 23,
+    "passed review": 23,
+    "scheduled": 23,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1897,27 +1895,27 @@
    }
   },
   "slots": {
-   "creative": 24,
    "doc-short": 19,
-   "short": 126,
+   "creative": 23,
+   "short": 127,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 24,
+   "creative: Ready to Publish": 23,
    "doc-short: Ready to Publish": 19,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 30,
+   "short: Missing": 31,
    "short: Ready to Publish": 96
   },
   "short_scripts_in_stock": 96,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 30,
+  "short_scripts_needed": 31,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Extreme Nature": 17,
    "Wildlife and Animals": 24,
+   "Extreme Nature": 16,
    "Strange Science Facts": 20,
    "Dinosaurs": 13,
    "Human Body": 16,
