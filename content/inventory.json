@@ -1,28 +1,7 @@
 {
- "generated": "2027-01-01T13:09Z",
+ "generated": "2027-01-01T15:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-01T11:25:00Z",
-   "kind": "doc-short",
-   "id": "d12-3-teaser-great-migrations",
-   "title": "The Great Migrations | Documentary Teaser",
-   "category": "Wildlife and Animals",
-   "status": "Published",
-   "doc": "12-great-migrations",
-   "doc_kind": "teaser",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-01T15:40:00Z",
-   "kind": "short",
-   "id": "073-emperor-penguin-dive",
-   "title": "Penguins Dive Deeper Than Submarines Once Did",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2027-01-01T20:10:00Z",
    "kind": "documentary",
@@ -1847,19 +1826,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-01-31T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 96,
-    "video produced": 96,
-    "passed review": 96,
-    "scheduled": 96,
+    "script ready": 95,
+    "video produced": 95,
+    "passed review": 95,
+    "scheduled": 95,
     "published": 0,
     "planned only": 0,
-    "missing": 32,
-    "to prepare": 32
+    "missing": 33,
+    "to prepare": 33
    },
    "creative": {
     "script ready": 22,
@@ -1882,40 +1870,39 @@
     "to prepare": 9
    },
    "doc-short": {
-    "script ready": 19,
-    "video produced": 19,
-    "passed review": 19,
-    "scheduled": 19,
-    "published": 1,
+    "script ready": 18,
+    "video produced": 18,
+    "passed review": 18,
+    "scheduled": 18,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 19,
-   "short": 128,
    "documentary": 15,
-   "creative": 22
+   "short": 128,
+   "creative": 22,
+   "doc-short": 18
   },
   "status": {
    "creative: Ready to Publish": 22,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 18,
    "documentary: Missing": 9,
    "documentary: Ready to Publish": 6,
-   "short: Missing": 32,
-   "short: Ready to Publish": 96
+   "short: Missing": 33,
+   "short: Ready to Publish": 95
   },
-  "short_scripts_in_stock": 96,
+  "short_scripts_in_stock": 95,
   "documentary_scripts_in_stock": 6,
-  "short_scripts_needed": 32,
+  "short_scripts_needed": 33,
   "documentary_scripts_needed": 9,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 24,
-   "Strange Science Facts": 20,
    "Dinosaurs": 13,
+   "Strange Science Facts": 19,
+   "Wildlife and Animals": 23,
    "Human Body": 16,
    "Space and Astronomy": 19,
    "Ocean and Deep Sea": 15,
@@ -1956,10 +1943,10 @@
   }
  },
  "resources": {
-  "shorts": 169,
+  "shorts": 168,
   "documentaries": 15,
-  "runner_hours": 66.9,
-  "artifact_gb": 11.2,
+  "runner_hours": 66.7,
+  "artifact_gb": 11.1,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
    "Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.",

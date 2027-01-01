@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2027-01-01T13:09Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2027-01-01T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,18 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 96 | 96 | 96 | 96 | 0 | 0 | 32 |
+| شورت | 95 | 95 | 95 | 95 | 0 | 0 | 33 |
 | شورت إبداعي | 22 | 22 | 22 | 22 | 0 | 0 | 0 |
 | وثائقي | 6 | 6 | 6 | 6 | 0 | 0 | 9 |
-| مقتطف وثائقي | 19 | 19 | 19 | 19 | 1 | 0 | 0 |
-| **المجموع** | 143 | 143 | 143 | 143 | 1 | 0 | 41 |
+| مقتطف وثائقي | 18 | 18 | 18 | 18 | 0 | 0 | 0 |
+| **المجموع** | 141 | 141 | 141 | 141 | 0 | 0 | 42 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| الجمعة 01/01 14:25 | 01/01 11:25 | مقتطف وثائقي | d12-3-teaser-great-migrations | The Great Migrations / Documentary Teaser | منشور | ready-media/d12-3-teaser-great-migrations.tar (sha256 08e566156d) | [facebook](https://www.facebook.com/reel/3868159333323324/) [youtube](https://youtu.be/j0TyxXeVh5o) |
-| الجمعة 01/01 18:40 | 01/01 15:40 | شورت | 073-emperor-penguin-dive | Penguins Dive Deeper Than Submarines Once Did | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/073-emperor-penguin-dive.tar (sha256 55f2a9d395) | — |
 | الجمعة 01/01 23:10 | 01/01 20:10 | وثائقي | 14-dinosaurs-what-fossils-reveal | Dinosaurs: What the Fossils Really Reveal | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/14-dinosaurs-what-fossils-reveal.tar (sha256 68694ed84c) | — |
 | السبت 02/01 03:40 | 02/01 00:40 | شورت | 074-strawberry-not-berry | Strawberries Aren't Berries | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/074-strawberry-not-berry.tar (sha256 5e2f403ab2) | — |
 | السبت 02/01 05:40 | 02/01 02:40 | شورت | 075-peregrine-falcon | The Fastest Animal on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/075-peregrine-falcon.tar (sha256 928085c868) | — |
@@ -211,6 +209,7 @@
 | الأحد 31/01 05:40 | 31/01 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأحد 31/01 07:40 | 31/01 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأحد 31/01 15:40 | 31/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الأحد 31/01 18:40 | 31/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -351,3 +350,4 @@
 | 2027-01-01 04:40 | c037-earth-layers | What You'd Pass Digging 6,371 Kilometres to Earth's Centre | [رابط](https://youtu.be/TRGE0EbhzM4) | failed | [رابط](https://www.facebook.com/reel/1187128967633365/) |
 | 2027-01-01 11:25 | d12-3-teaser-great-migrations | The Great Migrations / Documentary Teaser | [رابط](https://youtu.be/j0TyxXeVh5o) | failed | [رابط](https://www.facebook.com/reel/3868159333323324/) |
 | 2027-01-01 12:40 | c038-water-residence | Water Stays in the Air for Only About 9 Days | [رابط](https://youtu.be/REup8KE5YP4) | [رابط](https://www.instagram.com/reel/Dhp0tK2nX6b/) | [رابط](https://www.facebook.com/reel/1211340998215164/) |
+| 2027-01-01 15:40 | 073-emperor-penguin-dive | Penguins Dive Deeper Than Submarines Once Did | [رابط](https://youtu.be/Nd46DSO0Khg) | failed | [رابط](https://www.facebook.com/reel/1199883516107092/) |

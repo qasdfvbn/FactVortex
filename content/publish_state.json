@@ -2318,6 +2318,40 @@
    "sha256": "e218cd197675bc25c3b7c7c4b30f380b7315591fff52cf95a3949505f838e34c",
    "title": "Starfish Have No Blood"
   },
+  "073-emperor-penguin-dive": {
+   "created": "2027-01-01T15:40:04Z",
+   "id": "073-emperor-penguin-dive",
+   "media": "073-emperor-penguin-dive.mp4",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Penguins Dive Deeper Than Submarines Once Did\n\nEmperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nHad you heard this before? Which penguin fact should we cover next?\n\n#Penguin #EmperorPenguin #Antarctica\n\nPhotos via Pixabay & Wikimedia Commons: santosjesus90 (Pixabay Content License); Eaktas06 (Pixabay Content License); Blagoj Klincharski (CC BY 3.0); Michael Van Woert, NOAA NESDIS, ORA (Public domain); Christopher Michel (CC BY 2.0); Discovering Antarctica (CC BY 3.0)",
+     "last_attempt": "2027-01-01T15:40:40Z",
+     "post_id": "1199883516107092",
+     "status": "published",
+     "updated": "2027-01-01T15:41:09Z",
+     "url": "https://www.facebook.com/reel/1199883516107092/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Penguins Dive Deeper Than Submarines Once Did 🤯\n\nEmperor penguins have been recorded diving deeper than 500 m and for more than 20 minutes, using a lowered heart rate and oxygen stores.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Penguin #EmperorPenguin #Antarctica #BirdFacts #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: santosjesus90 (Pixabay Content License); Eaktas06 (Pixabay Content License); Blagoj Klincharski (CC BY 3.0); Michael Van Woert, NOAA NESDIS, ORA (Public domain); Christopher Michel (CC BY 2.0); Discovering Antarctica (CC BY 3.0)",
+     "error": "transient: HTTP 400: ProcessingFailedError Request processing failed",
+     "last_attempt": "2027-01-01T15:40:05Z",
+     "status": "failed",
+     "updated": "2027-01-01T15:40:40Z"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-01T15:40:04Z",
+     "post_id": "Nd46DSO0Khg",
+     "status": "published",
+     "updated": "2027-01-01T15:40:04Z",
+     "url": "https://youtu.be/Nd46DSO0Khg"
+    }
+   },
+   "sha256": "3e998acd41bfb2e8169474a41c7f5f4b13f5af94efe10f2681c321b20d75bd89",
+   "title": "Penguins Dive Deeper Than Submarines Once Did"
+  },
   "08-volcanoes-earth-on-fire": {
    "created": "2026-12-20T16:12:14Z",
    "id": "08-volcanoes-earth-on-fire",
@@ -3725,6 +3759,40 @@
    "sha256": "92e9397c0b715200d4a52cc63b61bbb926ea6bb9993dc214b614977bc13c7da0",
    "title": "What You'd Pass Digging 6,371 Kilometres to Earth's Centre"
   },
+  "c038-water-residence": {
+   "created": "2027-01-01T12:40:04Z",
+   "id": "c038-water-residence",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Water Stays in the Air for Only About 9 Days\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about 20,000 years.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Water #Weather",
+     "last_attempt": "2027-01-01T12:40:36Z",
+     "post_id": "1211340998215164",
+     "status": "published",
+     "updated": "2027-01-01T12:41:04Z",
+     "url": "https://www.facebook.com/reel/1211340998215164/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Water Stays in the Air for Only About 9 Days 🤯\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Water #Weather #ScienceExplained #ScienceFacts #DidYouKnow",
+     "last_attempt": "2027-01-01T12:40:05Z",
+     "post_id": "18032190536944386",
+     "status": "published",
+     "updated": "2027-01-01T12:40:36Z",
+     "url": "https://www.instagram.com/reel/Dhp0tK2nX6b/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-01T12:40:04Z",
+     "post_id": "REup8KE5YP4",
+     "status": "published",
+     "updated": "2027-01-01T12:40:04Z",
+     "url": "https://youtu.be/REup8KE5YP4"
+    }
+   },
+   "sha256": "1356e319c19f7a97d7302e5b3b903ec32e93b4625441572b0af9f37aa8be2481",
+   "title": "Water Stays in the Air for Only About 9 Days"
+  },
   "d04-1-moment-savanna-predators": {
    "created": "2026-12-13T20:40:04Z",
    "id": "d04-1-moment-savanna-predators",
@@ -4710,40 +4778,6 @@
    },
    "sha256": "900727268a9f12b9fabc21f00aa602c14eee482d1106f6b4bb2f0b6dd6f83632",
    "title": "The Moon | Documentary Teaser"
-  },
-  "c038-water-residence": {
-   "created": "2027-01-01T12:40:04Z",
-   "id": "c038-water-residence",
-   "platforms": {
-    "facebook": {
-     "attempts": 1,
-     "caption": "Water Stays in the Air for Only About 9 Days\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about 20,000 years.\n\nHad you heard this before? Which earth fact should we cover next?\n\n#Earth #Water #Weather",
-     "last_attempt": "2027-01-01T12:40:36Z",
-     "post_id": "1211340998215164",
-     "status": "published",
-     "updated": "2027-01-01T12:41:04Z",
-     "url": "https://www.facebook.com/reel/1211340998215164/"
-    },
-    "instagram": {
-     "attempts": 1,
-     "caption": "Water Stays in the Air for Only About 9 Days 🤯\n\nAverage residence times (Pidwirny, Fundamentals of Physical Geography, University of British Columbia Okanagan, from Environment Canada): atmosphere about 9 days, rivers 2 to 6 months, lakes 50 to 100 years, oceans about 3,200 years, Antarctic ice about…\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Earth #Water #Weather #ScienceExplained #ScienceFacts #DidYouKnow",
-     "last_attempt": "2027-01-01T12:40:05Z",
-     "post_id": "18032190536944386",
-     "status": "published",
-     "updated": "2027-01-01T12:40:36Z",
-     "url": "https://www.instagram.com/reel/Dhp0tK2nX6b/"
-    },
-    "youtube": {
-     "attempts": 1,
-     "last_attempt": "2027-01-01T12:40:04Z",
-     "post_id": "REup8KE5YP4",
-     "status": "published",
-     "updated": "2027-01-01T12:40:04Z",
-     "url": "https://youtu.be/REup8KE5YP4"
-    }
-   },
-   "sha256": "1356e319c19f7a97d7302e5b3b903ec32e93b4625441572b0af9f37aa8be2481",
-   "title": "Water Stays in the Air for Only About 9 Days"
   }
  }
 }

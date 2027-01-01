@@ -1,39 +1,38 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-01T13:09Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-01T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **96**; Short slots without a script: **32**
+- Short scripts in stock: **95**; Short slots without a script: **33**
 - Documentary scripts in stock: **6**; documentary slots without a script: **9**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 22 |
-| doc-short | Published | 1 |
 | doc-short | Ready to Publish | 18 |
 | documentary | Missing | 9 |
 | documentary | Ready to Publish | 6 |
-| short | Missing | 32 |
-| short | Ready to Publish | 96 |
+| short | Missing | 33 |
+| short | Ready to Publish | 95 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 96 | 96 | 96 | 96 | 0 | 0 | 32 | 32 |
+| short | 95 | 95 | 95 | 95 | 0 | 0 | 33 | 33 |
 | creative | 22 | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
 | documentary | 6 | 6 | 6 | 6 | 0 | 0 | 9 | 9 |
-| doc-short | 19 | 19 | 19 | 19 | 1 | 0 | 0 | 0 |
+| doc-short | 18 | 18 | 18 | 18 | 0 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
 ## Categories
 
-- Wildlife and Animals: 24
-- Strange Science Facts: 20
+- Wildlife and Animals: 23
+- Strange Science Facts: 19
 - Space and Astronomy: 19
 - Human Body: 16
 - Ocean and Deep Sea: 15
@@ -45,7 +44,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Resources (free limits)
 
-- 169 Shorts + 15 documentaries ≈ 66.9 runner hours, ≈ 11.2 GB of artifacts if all were pre-rendered at once
+- 168 Shorts + 15 documentaries ≈ 66.7 runner hours, ≈ 11.1 GB of artifacts if all were pre-rendered at once
 - GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.
 - Artifacts: kept 14-30 days; full documentary renders ~480 MB, Shorts ~15-30 MB.
 - YouTube Data API (official quota page): videos.insert has its own bucket, 1 unit per upload, default 100 uploads per day and 100 per minute per project; all other methods share 10,000 units per day; reset at midnight Pacific time. Our project's actual limits are NOT verified (Google Cloud console > Quotas; not readable with our tokens). The channel's own upload limit is separate. A real error keeps only the YouTube upload in YouTube's queue (rate limit: 15 min; daily quota: after midnight Pacific; channel limit: 24 h).
@@ -56,8 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Fri 01 Jan | 14:25 | 11:25 | Doc Short | The Great Migrations – Documentary Teaser (teaser) | Published | YouTube, Instagram, Facebook |
-| Fri 01 Jan | 18:40 | 15:40 | Short | Penguins Dive Deeper Than Submarines Once Did | Ready to Publish | YouTube, Instagram, Facebook |
 | Fri 01 Jan | 23:10 | 20:10 | **Documentary** | Dinosaurs: What the Fossils Really Reveal | Ready to Publish | YouTube |
 | Sat 02 Jan | 03:40 | 00:40 | Short | Strawberries Aren't Berries | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 05:40 | 02:40 | Short | The Fastest Animal on Earth | Ready to Publish | YouTube, Instagram, Facebook |
@@ -240,3 +237,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 31 Jan | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 31 Jan | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 31 Jan | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Sun 31 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
