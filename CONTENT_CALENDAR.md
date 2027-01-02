@@ -1,29 +1,29 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-02T11:23Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-02T12:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **93**; Short slots without a script: **36**
+- Short scripts in stock: **93**; Short slots without a script: **37**
 - Documentary scripts in stock: **5**; documentary slots without a script: **10**
 - First empty slot: 2027-01-13 20:10 UTC
 
 | Kind | Status | Count |
 |---|---|---|
-| creative | Ready to Publish | 21 |
+| creative | Ready to Publish | 20 |
 | doc-short | Ready to Publish | 17 |
 | documentary | Missing | 10 |
 | documentary | Ready to Publish | 5 |
-| short | Missing | 36 |
+| short | Missing | 37 |
 | short | Ready to Publish | 93 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 93 | 93 | 93 | 93 | 0 | 0 | 36 | 36 |
-| creative | 21 | 21 | 21 | 21 | 0 | 0 | 0 | 0 |
+| short | 93 | 93 | 93 | 93 | 0 | 0 | 37 | 37 |
+| creative | 20 | 20 | 20 | 20 | 0 | 0 | 0 | 0 |
 | documentary | 5 | 5 | 5 | 5 | 0 | 0 | 10 | 10 |
 | doc-short | 17 | 17 | 17 | 17 | 0 | 0 | 0 | 0 |
 
@@ -32,7 +32,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 ## Categories
 
 - Wildlife and Animals: 21
-- Space and Astronomy: 19
+- Space and Astronomy: 18
 - Strange Science Facts: 18
 - Ocean and Deep Sea: 15
 - Extreme Nature: 15
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 02 Jan | 15:40 | 12:40 | Creative Short | Venus Is Hotter Than Mercury, Though Farther From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 17:10 | 14:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 18:40 | 15:40 | Short | Sound Travels 4 Times Faster in Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 03:40 | 00:40 | Short | The Coldest Place in the Universe | Ready to Publish | YouTube, Instagram, Facebook |
@@ -237,3 +236,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 01 Feb | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 01 Feb | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 01 Feb | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Mon 01 Feb | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |

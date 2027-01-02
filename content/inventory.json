@@ -1,18 +1,7 @@
 {
- "generated": "2027-01-02T11:23Z",
+ "generated": "2027-01-02T12:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-02T12:40:00Z",
-   "kind": "creative",
-   "id": "c040-venus-hotter-than-mercury",
-   "title": "Venus Is Hotter Than Mercury, Though Farther From the Sun",
-   "category": "Space and Astronomy",
-   "status": "Ready to Publish",
-   "style": "radar",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2027-01-02T14:10:00Z",
    "kind": "doc-short",
@@ -1818,6 +1807,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-02-01T12:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1829,14 +1827,14 @@
     "scheduled": 93,
     "published": 0,
     "planned only": 0,
-    "missing": 36,
-    "to prepare": 36
+    "missing": 37,
+    "to prepare": 37
    },
    "creative": {
-    "script ready": 21,
-    "video produced": 21,
-    "passed review": 21,
-    "scheduled": 21,
+    "script ready": 20,
+    "video produced": 20,
+    "passed review": 20,
+    "scheduled": 20,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1864,28 +1862,28 @@
    }
   },
   "slots": {
-   "creative": 21,
    "doc-short": 17,
-   "short": 129,
+   "short": 130,
+   "creative": 20,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 21,
+   "creative: Ready to Publish": 20,
    "doc-short: Ready to Publish": 17,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
-   "short: Missing": 36,
+   "short: Missing": 37,
    "short: Ready to Publish": 93
   },
   "short_scripts_in_stock": 93,
   "documentary_scripts_in_stock": 5,
-  "short_scripts_needed": 36,
+  "short_scripts_needed": 37,
   "documentary_scripts_needed": 10,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Space and Astronomy": 19,
    "Human Body": 14,
    "Ocean and Deep Sea": 15,
+   "Space and Astronomy": 18,
    "Extreme Nature": 15,
    "Strange Science Facts": 18,
    "Dinosaurs": 13,
