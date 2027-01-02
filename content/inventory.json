@@ -1,18 +1,7 @@
 {
- "generated": "2027-01-02T07:21Z",
+ "generated": "2027-01-02T11:22Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-02T05:55:00Z",
-   "kind": "doc-short",
-   "id": "d15-1-moment-human-body-incredible-machine",
-   "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
-   "category": "Human Body",
-   "status": "Published",
-   "doc": "15-human-body-incredible-machine",
-   "doc_kind": "moment",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2027-01-02T12:40:00Z",
    "kind": "creative",
@@ -1864,25 +1853,24 @@
     "to prepare": 10
    },
    "doc-short": {
-    "script ready": 18,
-    "video produced": 18,
-    "passed review": 18,
-    "scheduled": 18,
-    "published": 1,
+    "script ready": 17,
+    "video produced": 17,
+    "passed review": 17,
+    "scheduled": 17,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 18,
    "creative": 21,
+   "doc-short": 17,
    "short": 129,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 21,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 17,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
@@ -1895,8 +1883,8 @@
   "documentary_scripts_needed": 10,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 15,
    "Space and Astronomy": 19,
+   "Human Body": 14,
    "Ocean and Deep Sea": 15,
    "Extreme Nature": 15,
    "Strange Science Facts": 18,
@@ -1938,9 +1926,9 @@
   }
  },
  "resources": {
-  "shorts": 168,
+  "shorts": 167,
   "documentaries": 15,
-  "runner_hours": 66.7,
+  "runner_hours": 66.5,
   "artifact_gb": 11.1,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",

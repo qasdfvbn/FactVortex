@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2027-01-02T07:21Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2027-01-02T11:22Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 93 | 93 | 93 | 93 | 0 | 0 | 36 |
 | شورت إبداعي | 21 | 21 | 21 | 21 | 0 | 0 | 0 |
 | وثائقي | 5 | 5 | 5 | 5 | 0 | 0 | 10 |
-| مقتطف وثائقي | 18 | 18 | 18 | 18 | 1 | 0 | 0 |
-| **المجموع** | 137 | 137 | 137 | 137 | 1 | 0 | 46 |
+| مقتطف وثائقي | 17 | 17 | 17 | 17 | 0 | 0 | 0 |
+| **المجموع** | 136 | 136 | 136 | 136 | 0 | 0 | 46 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 02/01 08:55 | 02/01 05:55 | مقتطف وثائقي | d15-1-moment-human-body-incredible-machine | Your First Line of Defence Is Your Skin, Your Body's Largest Organ | منشور | — | [facebook](https://www.facebook.com/reel/1943264650426489/) [instagram](https://www.instagram.com/reel/DhrrKTfJ-6D/) [youtube](https://youtu.be/1guGzPqcJ_A) |
 | السبت 02/01 15:40 | 02/01 12:40 | شورت إبداعي | c040-venus-hotter-than-mercury | Venus Is Hotter Than Mercury, Though Farther From the Sun | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c040-venus-hotter-than-mercury.tar (sha256 a073e97102) | — |
 | السبت 02/01 17:10 | 02/01 14:10 | مقتطف وثائقي | d15-2-fact-human-body-incredible-machine | An Adult Skeleton Has 206 Bones | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d15-2-fact-human-body-incredible-machine.tar (sha256 14ddac4267) | — |
 | السبت 02/01 18:40 | 02/01 15:40 | شورت | 076-sound-in-water | Sound Travels 4 Times Faster in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/076-sound-in-water.tar (sha256 a86c834fa1) | — |
