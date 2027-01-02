@@ -1,17 +1,7 @@
 {
- "generated": "2027-01-02T00:19Z",
+ "generated": "2027-01-02T00:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-02T00:40:00Z",
-   "kind": "short",
-   "id": "074-strawberry-not-berry",
-   "title": "Strawberries Aren't Berries",
-   "category": "Strange Science Facts",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2027-01-02T02:40:00Z",
    "kind": "short",
@@ -1833,19 +1823,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube"
+  },
+  {
+   "at": "2027-02-01T00:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 95,
-    "video produced": 95,
-    "passed review": 95,
-    "scheduled": 95,
+    "script ready": 94,
+    "video produced": 94,
+    "passed review": 94,
+    "scheduled": 94,
     "published": 0,
     "planned only": 0,
-    "missing": 33,
-    "to prepare": 33
+    "missing": 34,
+    "to prepare": 34
    },
    "creative": {
     "script ready": 22,
@@ -1889,21 +1888,21 @@
    "doc-short: Ready to Publish": 18,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
-   "short: Missing": 33,
-   "short: Ready to Publish": 95
+   "short: Missing": 34,
+   "short: Ready to Publish": 94
   },
-  "short_scripts_in_stock": 95,
+  "short_scripts_in_stock": 94,
   "documentary_scripts_in_stock": 5,
-  "short_scripts_needed": 33,
+  "short_scripts_needed": 34,
   "documentary_scripts_needed": 10,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Strange Science Facts": 19,
    "Wildlife and Animals": 23,
    "Human Body": 15,
    "Space and Astronomy": 19,
    "Ocean and Deep Sea": 15,
    "Extreme Nature": 15,
+   "Strange Science Facts": 18,
    "Dinosaurs": 13,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,

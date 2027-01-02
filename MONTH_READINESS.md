@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2027-01-02T00:19Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2027-01-02T00:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,17 +17,16 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 95 | 95 | 95 | 95 | 0 | 0 | 33 |
+| شورت | 94 | 94 | 94 | 94 | 0 | 0 | 34 |
 | شورت إبداعي | 22 | 22 | 22 | 22 | 0 | 0 | 0 |
 | وثائقي | 5 | 5 | 5 | 5 | 0 | 0 | 10 |
 | مقتطف وثائقي | 18 | 18 | 18 | 18 | 0 | 0 | 0 |
-| **المجموع** | 140 | 140 | 140 | 140 | 0 | 0 | 43 |
+| **المجموع** | 139 | 139 | 139 | 139 | 0 | 0 | 44 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 02/01 03:40 | 02/01 00:40 | شورت | 074-strawberry-not-berry | Strawberries Aren't Berries | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/074-strawberry-not-berry.tar (sha256 5e2f403ab2) | — |
 | السبت 02/01 05:40 | 02/01 02:40 | شورت | 075-peregrine-falcon | The Fastest Animal on Earth | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/075-peregrine-falcon.tar (sha256 928085c868) | — |
 | السبت 02/01 07:40 | 02/01 04:40 | شورت إبداعي | c039-highest-flying-birds | A Vulture Once Hit a Plane 11,300 Metres Up | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c039-highest-flying-birds.tar (sha256 3509af177b) | — |
 | السبت 02/01 08:55 | 02/01 05:55 | مقتطف وثائقي | d15-1-moment-human-body-incredible-machine | Your First Line of Defence Is Your Skin, Your Body's Largest Organ | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/d15-1-moment-human-body-incredible-machine.tar (sha256 f1edab4a3d) | — |
@@ -210,6 +209,7 @@
 | الأحد 31/01 15:40 | 31/01 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأحد 31/01 18:40 | 31/01 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الأحد 31/01 23:10 | 31/01 20:10 | وثائقي | — | — documentary script needed — | ناقص: يحتاج نصًا | — | — |
+| الاثنين 01/02 03:40 | 01/02 00:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -352,3 +352,4 @@
 | 2027-01-01 12:40 | c038-water-residence | Water Stays in the Air for Only About 9 Days | [رابط](https://youtu.be/REup8KE5YP4) | [رابط](https://www.instagram.com/reel/Dhp0tK2nX6b/) | [رابط](https://www.facebook.com/reel/1211340998215164/) |
 | 2027-01-01 15:40 | 073-emperor-penguin-dive | Penguins Dive Deeper Than Submarines Once Did | [رابط](https://youtu.be/Nd46DSO0Khg) | failed | [رابط](https://www.facebook.com/reel/1199883516107092/) |
 | 2027-01-01 16:18 | 15-human-body-incredible-machine | The Human Body: The Incredible Machine Inside You | [رابط](https://youtu.be/KsuzmtO1EeU) | pending | pending |
+| 2027-01-02 00:40 | 074-strawberry-not-berry | Strawberries Aren't Berries | [رابط](https://youtu.be/3ClNpSnFY74) | [رابط](https://www.instagram.com/reel/DhrHGrqBFr0/) | [رابط](https://www.facebook.com/reel/2273326446934146/) |

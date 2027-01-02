@@ -4803,6 +4803,40 @@
    },
    "sha256": "900727268a9f12b9fabc21f00aa602c14eee482d1106f6b4bb2f0b6dd6f83632",
    "title": "The Moon | Documentary Teaser"
+  },
+  "074-strawberry-not-berry": {
+   "created": "2027-01-02T00:40:04Z",
+   "id": "074-strawberry-not-berry",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Strawberries Aren't Berries\n\nBotanically, bananas, tomatoes and grapes are berries; strawberries are aggregate accessory fruits whose 'seeds' are achenes.\n\nHad you heard this before? Which fruit fact should we cover next?\n\n#Fruit #Botany #Plants\n\nPhotos via Pixabay: My_movie (Pixabay Content License); adege (Pixabay Content License); TRAPHITHO (Pixabay Content License); PHNguyen (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); ElenLackner (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License)",
+     "last_attempt": "2027-01-02T00:40:40Z",
+     "post_id": "2273326446934146",
+     "status": "published",
+     "updated": "2027-01-02T00:41:08Z",
+     "url": "https://www.facebook.com/reel/2273326446934146/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Strawberries Aren't Berries 🤯\n\nBotanically, bananas, tomatoes and grapes are berries; strawberries are aggregate accessory fruits whose 'seeds' are achenes.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Fruit #Botany #Plants #FoodFacts #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay: My_movie (Pixabay Content License); adege (Pixabay Content License); TRAPHITHO (Pixabay Content License); PHNguyen (Pixabay Content License); Matthias_Groeneveld (Pixabay Content License); ElenLackner (Pixabay Content License); Tolmachev_Alexander (Pixabay Content License)",
+     "last_attempt": "2027-01-02T00:40:05Z",
+     "post_id": "18105685190531992",
+     "status": "published",
+     "updated": "2027-01-02T00:40:39Z",
+     "url": "https://www.instagram.com/reel/DhrHGrqBFr0/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-02T00:40:04Z",
+     "post_id": "3ClNpSnFY74",
+     "status": "published",
+     "updated": "2027-01-02T00:40:04Z",
+     "url": "https://youtu.be/3ClNpSnFY74"
+    }
+   },
+   "sha256": "6294f57b8108d1c33834b17327aff63f7cdbe0f4a9ddbbeaf96ddb7b69ad6626",
+   "title": "Strawberries Aren't Berries"
   }
  }
 }
