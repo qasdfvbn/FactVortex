@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2027-01-02T15:47Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2027-01-02T16:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -20,14 +20,13 @@
 | شورت | 92 | 92 | 92 | 92 | 0 | 0 | 38 |
 | شورت إبداعي | 20 | 20 | 20 | 20 | 0 | 0 | 0 |
 | وثائقي | 5 | 5 | 5 | 5 | 0 | 0 | 10 |
-| مقتطف وثائقي | 17 | 17 | 17 | 17 | 1 | 0 | 0 |
-| **المجموع** | 134 | 134 | 134 | 134 | 1 | 0 | 48 |
+| مقتطف وثائقي | 16 | 16 | 16 | 16 | 0 | 0 | 0 |
+| **المجموع** | 133 | 133 | 133 | 133 | 0 | 0 | 48 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
-| السبت 02/01 17:10 | 02/01 14:10 | مقتطف وثائقي | d15-2-fact-human-body-incredible-machine | An Adult Skeleton Has 206 Bones | منشور | ready-media/d15-2-fact-human-body-incredible-machine.tar (sha256 14ddac4267) | [facebook](https://www.facebook.com/reel/1171004155568584/) [youtube](https://youtu.be/9_AnnWK1-tE) |
 | الأحد 03/01 03:40 | 03/01 00:40 | شورت | 077-boomerang-nebula | The Coldest Place in the Universe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/077-boomerang-nebula.tar (sha256 856d81beb0) | — |
 | الأحد 03/01 05:40 | 03/01 02:40 | شورت | 078-earth-core-heat | Earth's Core Is as Hot as the Sun's Surface | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/078-earth-core-heat.tar (sha256 7635fdbea9) | — |
 | الأحد 03/01 07:40 | 03/01 04:40 | شورت إبداعي | c041-milky-way-black-hole | Our Galaxy's Central Black Hole Weighs 4 Million Suns | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c041-milky-way-black-hole.tar (sha256 9c60f60480) | — |

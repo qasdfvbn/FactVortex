@@ -1,18 +1,7 @@
 {
- "generated": "2027-01-02T15:47Z",
+ "generated": "2027-01-02T16:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-02T14:10:00Z",
-   "kind": "doc-short",
-   "id": "d15-2-fact-human-body-incredible-machine",
-   "title": "An Adult Skeleton Has 206 Bones",
-   "category": "Human Body",
-   "status": "Published",
-   "doc": "15-human-body-incredible-machine",
-   "doc_kind": "fact",
-   "platforms": "YouTube, Instagram, Facebook"
-  },
   {
    "at": "2027-01-03T00:40:00Z",
    "kind": "short",
@@ -1850,25 +1839,24 @@
     "to prepare": 10
    },
    "doc-short": {
-    "script ready": 17,
-    "video produced": 17,
-    "passed review": 17,
-    "scheduled": 17,
-    "published": 1,
+    "script ready": 16,
+    "video produced": 16,
+    "passed review": 16,
+    "scheduled": 16,
+    "published": 0,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
    }
   },
   "slots": {
-   "doc-short": 17,
    "short": 130,
    "creative": 20,
+   "doc-short": 16,
    "documentary": 15
   },
   "status": {
    "creative: Ready to Publish": 20,
-   "doc-short: Published": 1,
    "doc-short: Ready to Publish": 16,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
@@ -1881,9 +1869,9 @@
   "documentary_scripts_needed": 10,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Human Body": 14,
    "Space and Astronomy": 18,
    "Extreme Nature": 15,
+   "Human Body": 13,
    "Strange Science Facts": 18,
    "Dinosaurs": 13,
    "Wildlife and Animals": 21,
@@ -1924,9 +1912,9 @@
   }
  },
  "resources": {
-  "shorts": 167,
+  "shorts": 166,
   "documentaries": 15,
-  "runner_hours": 66.5,
+  "runner_hours": 66.2,
   "artifact_gb": 11.1,
   "notes": [
    "GitHub Actions: standard runners are free for public repositories (no minute cap); a job may run 6 h.",
