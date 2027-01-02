@@ -5007,6 +5007,40 @@
    },
    "sha256": "f4d836f22caf67a7c7b2ac34186311ba2090bf6c496af1f301ffed78d475dd76",
    "title": "An Adult Skeleton Has 206 Bones"
+  },
+  "076-sound-in-water": {
+   "created": "2027-01-02T15:40:04Z",
+   "id": "076-sound-in-water",
+   "platforms": {
+    "facebook": {
+     "attempts": 1,
+     "caption": "Sound Travels 4 Times Faster in Water\n\nSound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nHad you heard this before? Which sound fact should we cover next?\n\n#Sound #Physics #Ocean\n\nPhotos via Pixabay & Wikimedia Commons: LisaOlivia (Pixabay Content License); National Marine Sanctuaries (Public domain); NPS / Kaitlin Thoreson (Public domain); moshehar (Pixabay Content License); National Marine Sanctuaries (CC BY 2.0); LisaRedfern (Pixabay Content License); Jackdrafahl (Pixabay Content License); NSF/USAP photo by Steve Clabuesch; uploa (Public domain)",
+     "last_attempt": "2027-01-02T15:40:42Z",
+     "post_id": "1793596045458557",
+     "status": "published",
+     "updated": "2027-01-02T15:41:11Z",
+     "url": "https://www.facebook.com/reel/1793596045458557/"
+    },
+    "instagram": {
+     "attempts": 1,
+     "caption": "Sound Travels 4 Times Faster in Water 🤯\n\nSound travels at about 343 m/s in air and roughly 1,500 m/s in seawater; low-frequency whale calls can travel very long distances.\n\nFollow @fact.vortexofficial for one mind-blowing fact every day. Save this one for later.\n\n#Sound #Physics #Ocean #Whales #ScienceFacts #DidYouKnow\n\nPhotos via Pixabay & Wikimedia Commons: LisaOlivia (Pixabay Content License); National Marine Sanctuaries (Public domain); NPS / Kaitlin Thoreson (Public domain); moshehar (Pixabay Content License); National Marine Sanctuaries (CC BY 2.0); LisaRedfern (Pixabay Content License); Jackdrafahl (Pixabay Content License); NSF/USAP photo by Steve Clabuesch; uploa (Public domain)",
+     "last_attempt": "2027-01-02T15:40:06Z",
+     "post_id": "18173186023468944",
+     "status": "published",
+     "updated": "2027-01-02T15:40:41Z",
+     "url": "https://www.instagram.com/reel/DhsuG5GgKcC/"
+    },
+    "youtube": {
+     "attempts": 1,
+     "last_attempt": "2027-01-02T15:40:04Z",
+     "post_id": "FX0yB_SWX30",
+     "status": "published",
+     "updated": "2027-01-02T15:40:04Z",
+     "url": "https://youtu.be/FX0yB_SWX30"
+    }
+   },
+   "sha256": "bfa95c54bff0c0cd246f85cd7440655e0d0e7ef8a5b4e3c7fc68bd65ec308ce0",
+   "title": "Sound Travels 4 Times Faster in Water"
   }
  }
 }

@@ -1,6 +1,6 @@
 # MONTH_READINESS — كل قطعة في الأيام الثلاثين القادمة
 
-أُنشئ 2027-01-02T15:35Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
+أُنشئ 2027-01-02T15:41Z من `python -m growth.inventory` (يُعاد بناؤه بعد كل حفظ).
 
 ## دفعة التسليم الحالية
 
@@ -17,18 +17,17 @@
 
 | النوع | نص جاهز | فيديو مُنتَج | اجتاز المراجعة | مجدول بملف نهائي | منشور | مخطط فقط | المتبقي للتجهيز |
 |---|---|---|---|---|---|---|---|
-| شورت | 93 | 93 | 93 | 93 | 0 | 0 | 37 |
+| شورت | 92 | 92 | 92 | 92 | 0 | 0 | 38 |
 | شورت إبداعي | 20 | 20 | 20 | 20 | 0 | 0 | 0 |
 | وثائقي | 5 | 5 | 5 | 5 | 0 | 0 | 10 |
 | مقتطف وثائقي | 17 | 17 | 17 | 17 | 1 | 0 | 0 |
-| **المجموع** | 135 | 135 | 135 | 135 | 1 | 0 | 47 |
+| **المجموع** | 134 | 134 | 134 | 134 | 1 | 0 | 48 |
 
 "اجتاز المراجعة" = فحوص آلية: فحص المحتوى، تطابق اللقطات مع النص، فحص الاستوديو (إطارات سوداء، المدة، الصوت، الترجمة)، الصوت الطبيعي، وفحوص الوثائقي/المقتطف. لا توجد مراجعة بشرية.
 
 | موعد الأردن | UTC | النوع | المعرّف | الموضوع | الحالة | الملف النهائي | الروابط |
 |---|---|---|---|---|---|---|---|
 | السبت 02/01 17:10 | 02/01 14:10 | مقتطف وثائقي | d15-2-fact-human-body-incredible-machine | An Adult Skeleton Has 206 Bones | منشور | ready-media/d15-2-fact-human-body-incredible-machine.tar (sha256 14ddac4267) | [facebook](https://www.facebook.com/reel/1171004155568584/) [youtube](https://youtu.be/9_AnnWK1-tE) |
-| السبت 02/01 18:40 | 02/01 15:40 | شورت | 076-sound-in-water | Sound Travels 4 Times Faster in Water | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/076-sound-in-water.tar (sha256 a86c834fa1) | — |
 | الأحد 03/01 03:40 | 03/01 00:40 | شورت | 077-boomerang-nebula | The Coldest Place in the Universe | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/077-boomerang-nebula.tar (sha256 856d81beb0) | — |
 | الأحد 03/01 05:40 | 03/01 02:40 | شورت | 078-earth-core-heat | Earth's Core Is as Hot as the Sun's Surface | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/078-earth-core-heat.tar (sha256 7635fdbea9) | — |
 | الأحد 03/01 07:40 | 03/01 04:40 | شورت إبداعي | c041-milky-way-black-hole | Our Galaxy's Central Black Hole Weighs 4 Million Suns | ملف نهائي جاهز: اجتاز الفحص ومجدول | ready-media/c041-milky-way-black-hole.tar (sha256 9c60f60480) | — |
@@ -209,6 +208,7 @@
 | الاثنين 01/02 05:40 | 01/02 02:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الاثنين 01/02 07:40 | 01/02 04:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 | الاثنين 01/02 15:40 | 01/02 12:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
+| الاثنين 01/02 18:40 | 01/02 15:40 | شورت | — | — script needed — | ناقص: يحتاج نصًا | — | — |
 
 ## منشور منذ 2026-12-13 (روابط مؤكدة من سجل النشر)
 
@@ -357,3 +357,4 @@
 | 2027-01-02 05:55 | d15-1-moment-human-body-incredible-machine | Your First Line of Defence Is Your Skin, Your Body's Largest Organ | [رابط](https://youtu.be/1guGzPqcJ_A) | [رابط](https://www.instagram.com/reel/DhrrKTfJ-6D/) | [رابط](https://www.facebook.com/reel/1943264650426489/) |
 | 2027-01-02 12:40 | c040-venus-hotter-than-mercury | Venus Is Hotter Than Mercury, Though Farther From the Sun | [رابط](https://youtu.be/ueY2jRwh7Y0) | failed | [رابط](https://www.facebook.com/reel/1539106131560806/) |
 | 2027-01-02 14:10 | d15-2-fact-human-body-incredible-machine | An Adult Skeleton Has 206 Bones | [رابط](https://youtu.be/9_AnnWK1-tE) | failed | [رابط](https://www.facebook.com/reel/1171004155568584/) |
+| 2027-01-02 15:40 | 076-sound-in-water | Sound Travels 4 Times Faster in Water | [رابط](https://youtu.be/FX0yB_SWX30) | [رابط](https://www.instagram.com/reel/DhsuG5GgKcC/) | [رابط](https://www.facebook.com/reel/1793596045458557/) |

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:35Z",
+ "generated": "2027-01-02T15:41Z",
  "days": 30,
  "items": [
   {
@@ -12,16 +12,6 @@
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
-  },
-  {
-   "at": "2027-01-02T15:40:00Z",
-   "kind": "short",
-   "id": "076-sound-in-water",
-   "title": "Sound Travels 4 Times Faster in Water",
-   "category": "Ocean and Deep Sea",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
   },
   {
    "at": "2027-01-03T00:40:00Z",
@@ -1816,19 +1806,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-02-01T15:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 93,
-    "video produced": 93,
-    "passed review": 93,
-    "scheduled": 93,
+    "script ready": 92,
+    "video produced": 92,
+    "passed review": 92,
+    "scheduled": 92,
     "published": 0,
     "planned only": 0,
-    "missing": 37,
-    "to prepare": 37
+    "missing": 38,
+    "to prepare": 38
    },
    "creative": {
     "script ready": 20,
@@ -1873,22 +1872,22 @@
    "doc-short: Ready to Publish": 16,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
-   "short: Missing": 37,
-   "short: Ready to Publish": 93
+   "short: Missing": 38,
+   "short: Ready to Publish": 92
   },
-  "short_scripts_in_stock": 93,
+  "short_scripts_in_stock": 92,
   "documentary_scripts_in_stock": 5,
-  "short_scripts_needed": 37,
+  "short_scripts_needed": 38,
   "documentary_scripts_needed": 10,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
    "Human Body": 14,
-   "Ocean and Deep Sea": 15,
    "Space and Astronomy": 18,
    "Extreme Nature": 15,
    "Strange Science Facts": 18,
    "Dinosaurs": 13,
    "Wildlife and Animals": 21,
+   "Ocean and Deep Sea": 14,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,
    "Animal Survival": 7

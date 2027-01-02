@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-02T15:35Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-02T15:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **93**; Short slots without a script: **37**
+- Short scripts in stock: **92**; Short slots without a script: **38**
 - Documentary scripts in stock: **5**; documentary slots without a script: **10**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -16,14 +16,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 16 |
 | documentary | Missing | 10 |
 | documentary | Ready to Publish | 5 |
-| short | Missing | 37 |
-| short | Ready to Publish | 93 |
+| short | Missing | 38 |
+| short | Ready to Publish | 92 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 93 | 93 | 93 | 93 | 0 | 0 | 37 | 37 |
+| short | 92 | 92 | 92 | 92 | 0 | 0 | 38 | 38 |
 | creative | 20 | 20 | 20 | 20 | 0 | 0 | 0 | 0 |
 | documentary | 5 | 5 | 5 | 5 | 0 | 0 | 10 | 10 |
 | doc-short | 17 | 17 | 17 | 17 | 1 | 0 | 0 | 0 |
@@ -35,9 +35,9 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 - Wildlife and Animals: 21
 - Space and Astronomy: 18
 - Strange Science Facts: 18
-- Ocean and Deep Sea: 15
 - Extreme Nature: 15
 - Human Body: 14
+- Ocean and Deep Sea: 14
 - Dinosaurs: 13
 - Scientific Mysteries: 7
 - Extraordinary Scientific Discoveries: 7
@@ -57,7 +57,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
 | Sat 02 Jan | 17:10 | 14:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Published | YouTube, Instagram, Facebook |
-| Sat 02 Jan | 18:40 | 15:40 | Short | Sound Travels 4 Times Faster in Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 03:40 | 00:40 | Short | The Coldest Place in the Universe | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 05:40 | 02:40 | Short | Earth's Core Is as Hot as the Sun's Surface | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 07:40 | 04:40 | Creative Short | Our Galaxy's Central Black Hole Weighs 4 Million Suns | Ready to Publish | YouTube, Instagram, Facebook |
@@ -238,3 +237,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Mon 01 Feb | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 01 Feb | 07:40 | 04:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Mon 01 Feb | 15:40 | 12:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Mon 01 Feb | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
