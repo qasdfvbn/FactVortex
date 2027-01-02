@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-02T12:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-02T14:11Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 20 |
-| doc-short | Ready to Publish | 17 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 16 |
 | documentary | Missing | 10 |
 | documentary | Ready to Publish | 5 |
 | short | Missing | 37 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 93 | 93 | 93 | 93 | 0 | 0 | 37 | 37 |
 | creative | 20 | 20 | 20 | 20 | 0 | 0 | 0 | 0 |
 | documentary | 5 | 5 | 5 | 5 | 0 | 0 | 10 | 10 |
-| doc-short | 17 | 17 | 17 | 17 | 0 | 0 | 0 | 0 |
+| doc-short | 17 | 17 | 17 | 17 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 02 Jan | 17:10 | 14:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 02 Jan | 17:10 | 14:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Published | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 18:40 | 15:40 | Short | Sound Travels 4 Times Faster in Water | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 03:40 | 00:40 | Short | The Coldest Place in the Universe | Ready to Publish | YouTube, Instagram, Facebook |
 | Sun 03 Jan | 05:40 | 02:40 | Short | Earth's Core Is as Hot as the Sun's Surface | Ready to Publish | YouTube, Instagram, Facebook |

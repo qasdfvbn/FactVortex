@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:42Z",
+ "generated": "2027-01-02T14:11Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d15-2-fact-human-body-incredible-machine",
    "title": "An Adult Skeleton Has 206 Bones",
    "category": "Human Body",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "fact",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1855,7 +1855,7 @@
     "video produced": 17,
     "passed review": 17,
     "scheduled": 17,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1869,7 +1869,8 @@
   },
   "status": {
    "creative: Ready to Publish": 20,
-   "doc-short: Ready to Publish": 17,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 16,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
    "short: Missing": 37,
