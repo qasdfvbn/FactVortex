@@ -1,18 +1,7 @@
 {
- "generated": "2027-01-02T04:01Z",
+ "generated": "2027-01-02T04:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-02T04:40:00Z",
-   "kind": "creative",
-   "id": "c039-highest-flying-birds",
-   "title": "A Vulture Once Hit a Plane 11,300 Metres Up",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "style": "investigation",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2027-01-02T05:55:00Z",
    "kind": "doc-short",
@@ -1831,6 +1820,15 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-02-01T04:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
@@ -1842,14 +1840,14 @@
     "scheduled": 93,
     "published": 0,
     "planned only": 0,
-    "missing": 35,
-    "to prepare": 35
+    "missing": 36,
+    "to prepare": 36
    },
    "creative": {
-    "script ready": 22,
-    "video produced": 22,
-    "passed review": 22,
-    "scheduled": 22,
+    "script ready": 21,
+    "video produced": 21,
+    "passed review": 21,
+    "scheduled": 21,
     "published": 0,
     "planned only": 0,
     "missing": 0,
@@ -1877,32 +1875,32 @@
    }
   },
   "slots": {
-   "creative": 22,
    "doc-short": 18,
-   "short": 128,
+   "creative": 21,
+   "short": 129,
    "documentary": 15
   },
   "status": {
-   "creative: Ready to Publish": 22,
+   "creative: Ready to Publish": 21,
    "doc-short: Ready to Publish": 18,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
-   "short: Missing": 35,
+   "short: Missing": 36,
    "short: Ready to Publish": 93
   },
   "short_scripts_in_stock": 93,
   "documentary_scripts_in_stock": 5,
-  "short_scripts_needed": 35,
+  "short_scripts_needed": 36,
   "documentary_scripts_needed": 10,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 22,
    "Human Body": 15,
    "Space and Astronomy": 19,
    "Ocean and Deep Sea": 15,
    "Extreme Nature": 15,
    "Strange Science Facts": 18,
    "Dinosaurs": 13,
+   "Wildlife and Animals": 21,
    "Scientific Mysteries": 7,
    "Extraordinary Scientific Discoveries": 7,
    "Animal Survival": 7
