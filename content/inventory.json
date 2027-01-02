@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T04:42Z",
+ "generated": "2027-01-02T05:56Z",
  "days": 30,
  "items": [
   {
@@ -8,7 +8,7 @@
    "id": "d15-1-moment-human-body-incredible-machine",
    "title": "Your First Line of Defence Is Your Skin, Your Body's Largest Organ",
    "category": "Human Body",
-   "status": "Ready to Publish",
+   "status": "Published",
    "doc": "15-human-body-incredible-machine",
    "doc_kind": "moment",
    "platforms": "YouTube, Instagram, Facebook"
@@ -1868,7 +1868,7 @@
     "video produced": 18,
     "passed review": 18,
     "scheduled": 18,
-    "published": 0,
+    "published": 1,
     "planned only": 0,
     "missing": 0,
     "to prepare": 0
@@ -1882,7 +1882,8 @@
   },
   "status": {
    "creative: Ready to Publish": 21,
-   "doc-short: Ready to Publish": 18,
+   "doc-short: Published": 1,
+   "doc-short: Ready to Publish": 17,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
    "short: Missing": 36,

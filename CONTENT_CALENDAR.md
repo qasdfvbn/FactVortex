@@ -1,6 +1,6 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-02T04:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-02T05:56Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
@@ -12,7 +12,8 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | Kind | Status | Count |
 |---|---|---|
 | creative | Ready to Publish | 21 |
-| doc-short | Ready to Publish | 18 |
+| doc-short | Published | 1 |
+| doc-short | Ready to Publish | 17 |
 | documentary | Missing | 10 |
 | documentary | Ready to Publish | 5 |
 | short | Missing | 36 |
@@ -25,7 +26,7 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | short | 93 | 93 | 93 | 93 | 0 | 0 | 36 | 36 |
 | creative | 21 | 21 | 21 | 21 | 0 | 0 | 0 | 0 |
 | documentary | 5 | 5 | 5 | 5 | 0 | 0 | 10 | 10 |
-| doc-short | 18 | 18 | 18 | 18 | 0 | 0 | 0 | 0 |
+| doc-short | 18 | 18 | 18 | 18 | 1 | 0 | 0 | 0 |
 
 _Final files are rendered ahead by prerender.yml and kept only when every check passes (ready store: release "ready-media" + content/ready/). The month is prepared when "still to prepare" is 0; publishing then follows the calendar. Documentary Shorts are extra to the 5 daily Shorts; "planned only" = their scripts are not written yet._
 
@@ -55,7 +56,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 02 Jan | 08:55 | 05:55 | Doc Short | Your First Line of Defence Is Your Skin, Your Body's Largest Organ (moment) | Ready to Publish | YouTube, Instagram, Facebook |
+| Sat 02 Jan | 08:55 | 05:55 | Doc Short | Your First Line of Defence Is Your Skin, Your Body's Largest Organ (moment) | Published | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 15:40 | 12:40 | Creative Short | Venus Is Hotter Than Mercury, Though Farther From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 17:10 | 14:10 | Doc Short | An Adult Skeleton Has 206 Bones (fact) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 18:40 | 15:40 | Short | Sound Travels 4 Times Faster in Water | Ready to Publish | YouTube, Instagram, Facebook |
