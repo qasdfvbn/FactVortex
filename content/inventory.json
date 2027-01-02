@@ -1,17 +1,7 @@
 {
- "generated": "2027-01-02T00:42Z",
+ "generated": "2027-01-02T02:41Z",
  "days": 30,
  "items": [
-  {
-   "at": "2027-01-02T02:40:00Z",
-   "kind": "short",
-   "id": "075-peregrine-falcon",
-   "title": "The Fastest Animal on Earth",
-   "category": "Wildlife and Animals",
-   "status": "Ready to Publish",
-   "platforms": "YouTube, Instagram, Facebook",
-   "sources": 2
-  },
   {
    "at": "2027-01-02T04:40:00Z",
    "kind": "creative",
@@ -1832,19 +1822,28 @@
    "category": "",
    "status": "Missing",
    "platforms": "YouTube, Instagram, Facebook"
+  },
+  {
+   "at": "2027-02-01T02:40:00Z",
+   "kind": "short",
+   "id": null,
+   "title": "— script needed —",
+   "category": "",
+   "status": "Missing",
+   "platforms": "YouTube, Instagram, Facebook"
   }
  ],
  "summary": {
   "stages": {
    "short": {
-    "script ready": 94,
-    "video produced": 94,
-    "passed review": 94,
-    "scheduled": 94,
+    "script ready": 93,
+    "video produced": 93,
+    "passed review": 93,
+    "scheduled": 93,
     "published": 0,
     "planned only": 0,
-    "missing": 34,
-    "to prepare": 34
+    "missing": 35,
+    "to prepare": 35
    },
    "creative": {
     "script ready": 22,
@@ -1878,9 +1877,9 @@
    }
   },
   "slots": {
-   "short": 128,
    "creative": 22,
    "doc-short": 18,
+   "short": 128,
    "documentary": 15
   },
   "status": {
@@ -1888,16 +1887,16 @@
    "doc-short: Ready to Publish": 18,
    "documentary: Missing": 10,
    "documentary: Ready to Publish": 5,
-   "short: Missing": 34,
-   "short: Ready to Publish": 94
+   "short: Missing": 35,
+   "short: Ready to Publish": 93
   },
-  "short_scripts_in_stock": 94,
+  "short_scripts_in_stock": 93,
   "documentary_scripts_in_stock": 5,
-  "short_scripts_needed": 34,
+  "short_scripts_needed": 35,
   "documentary_scripts_needed": 10,
   "first_gap": "2027-01-13 20:10 UTC",
   "categories": {
-   "Wildlife and Animals": 23,
+   "Wildlife and Animals": 22,
    "Human Body": 15,
    "Space and Astronomy": 19,
    "Ocean and Deep Sea": 15,

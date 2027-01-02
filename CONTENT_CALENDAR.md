@@ -1,11 +1,11 @@
 # CONTENT_CALENDAR — Fact Vortex (next 30 days)
 
-Generated 2027-01-02T00:42Z by `python -m growth.inventory` (rebuilt after every publication).
+Generated 2027-01-02T02:41Z by `python -m growth.inventory` (rebuilt after every publication).
 Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; documentaries to YouTube.
 
 ## Stock
 
-- Short scripts in stock: **94**; Short slots without a script: **34**
+- Short scripts in stock: **93**; Short slots without a script: **35**
 - Documentary scripts in stock: **5**; documentary slots without a script: **10**
 - First empty slot: 2027-01-13 20:10 UTC
 
@@ -15,14 +15,14 @@ Times: Jordan (UTC+3) and UTC. Shorts go to YouTube, Instagram and Facebook; doc
 | doc-short | Ready to Publish | 18 |
 | documentary | Missing | 10 |
 | documentary | Ready to Publish | 5 |
-| short | Missing | 34 |
-| short | Ready to Publish | 94 |
+| short | Missing | 35 |
+| short | Ready to Publish | 93 |
 
 ## Stage of each item (cumulative)
 
 | Kind | script ready | video produced | passed review | scheduled | published | planned only | missing | still to prepare |
 |---|---|---|---|---|---|---|---|---|
-| short | 94 | 94 | 94 | 94 | 0 | 0 | 34 | 34 |
+| short | 93 | 93 | 93 | 93 | 0 | 0 | 35 | 35 |
 | creative | 22 | 22 | 22 | 22 | 0 | 0 | 0 | 0 |
 | documentary | 5 | 5 | 5 | 5 | 0 | 0 | 10 | 10 |
 | doc-short | 18 | 18 | 18 | 18 | 0 | 0 | 0 | 0 |
@@ -31,7 +31,7 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 ## Categories
 
-- Wildlife and Animals: 23
+- Wildlife and Animals: 22
 - Space and Astronomy: 19
 - Strange Science Facts: 18
 - Human Body: 15
@@ -55,7 +55,6 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 
 | Date (Jordan) | Time (Jordan) | UTC | Type | Title | Status | Platforms |
 |---|---|---|---|---|---|---|
-| Sat 02 Jan | 05:40 | 02:40 | Short | The Fastest Animal on Earth | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 07:40 | 04:40 | Creative Short | A Vulture Once Hit a Plane 11,300 Metres Up | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 08:55 | 05:55 | Doc Short | Your First Line of Defence Is Your Skin, Your Body's Largest Organ (moment) | Ready to Publish | YouTube, Instagram, Facebook |
 | Sat 02 Jan | 15:40 | 12:40 | Creative Short | Venus Is Hotter Than Mercury, Though Farther From the Sun | Ready to Publish | YouTube, Instagram, Facebook |
@@ -238,3 +237,4 @@ _Final files are rendered ahead by prerender.yml and kept only when every check 
 | Sun 31 Jan | 18:40 | 15:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
 | Sun 31 Jan | 23:10 | 20:10 | **Documentary** | — documentary script needed — | Missing | YouTube |
 | Mon 01 Feb | 03:40 | 00:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
+| Mon 01 Feb | 05:40 | 02:40 | Short | — script needed — | Missing | YouTube, Instagram, Facebook |
