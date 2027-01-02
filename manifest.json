@@ -1,0 +1,39 @@
+{
+ "id": "14-dinosaurs-what-fossils-reveal",
+ "engine": "real",
+ "stages": [
+  {
+   "stage": "narration",
+   "seconds": 475.3
+  },
+  {
+   "stage": "footage",
+   "seconds": 887.1
+  },
+  {
+   "stage": "sound_design",
+   "seconds": 62.2
+  },
+  {
+   "stage": "render+encode",
+   "seconds": 1421.9
+  }
+ ],
+ "voice_fallback_paragraphs": 4,
+ "narration_minutes": 9.51,
+ "footage": {
+  "shots": 155,
+  "video_shots": 134,
+  "photo_shots": 21,
+  "video_pct_shots": 86.5,
+  "video_pct_screen_time": 84.3,
+  "unique": 119,
+  "missing": 8,
+  "sources": {
+   "Pixabay": 92,
+   "Wikimedia Commons": 27
+  }
+ },
+ "qc": "PASS",
+ "total_seconds": 3125.7
+}
